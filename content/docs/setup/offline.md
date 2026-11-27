@@ -43,7 +43,7 @@ Pigsty 默认从互联网上游 [**安装**](/docs/setup/install/) 所需软件�
 
 当前公开稳定版 [**v4.6.0**](https://github.com/pgsty/pigsty/releases/tag/v4.6.0) 提供 **14 个离线包**，覆盖七个操作系统基线与 `x86_64`、`aarch64` 两种架构。以下为该版本发布时的验证基线；选择时应同时匹配 Pigsty 版本、系统小版本和 CPU 架构。
 
-| Linux 发行版 | 系统代码 | 基线小版本 | x86_64 | aarch64 |
+| Linux 发行版 | 系统代码 | v4.6.0 离线包小版本 | x86_64 | aarch64 |
 |:------------|:---------|:-----------|:-------|:--------|
 | Rocky Linux 9 | `el9` | `9.8` | [**下载 x86_64**](https://github.com/pgsty/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.el9.x86_64.tgz) | [**下载 aarch64**](https://github.com/pgsty/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.el9.aarch64.tgz) |
 | Rocky Linux 10 | `el10` | `10.2` | [**下载 x86_64**](https://github.com/pgsty/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.el10.x86_64.tgz) | [**下载 aarch64**](https://github.com/pgsty/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.el10.aarch64.tgz) |
@@ -65,7 +65,7 @@ bin/get-pkg -c -o el9.x86_64 -p /var/tmp/pkg.tgz  # 下载指定系统与架构�
 发布页面同时提供源码包、`checksums` 校验文件及对应的 `.asc` GPG 签名，每个发布资产也在 [**GitHub 发布页面**](https://github.com/pgsty/pigsty/releases/tag/v4.6.0) 展示 SHA-256 摘要；验证方法详见 [**GPG 签名**](/docs/repo/gpg/#github-发布资产验证)。旧版离线包可从 [**历史发布页面**](https://github.com/pgsty/pigsty/releases) 获取。
 
 > [!WARNING] 离线软件包面向特定的 Linux 操作系统小版本
-> 跨小版本可能因 OpenSSL 或其他系统库变化导致安装失败。若目标基线不匹配，请在相同操作系统的小版本与架构上 [**制作离线包**](#制作离线软件包)，或联系 [**支持服务**](/docs/about/service/)。
+> 如果目标主机使用 Rocky Linux 10.3、9.9 或 Debian 13.8，请在相同的系统小版本和架构上 [**制作离线包**](#制作离线软件包)。跨小版本安装可能因 OpenSSL 或其他系统库的依赖差异而失败。更多基线见 [**Linux 兼容性**](/docs/ref/linux/)，定制离线包可联系 [**支持服务**](/docs/about/service/)。
 
 
 

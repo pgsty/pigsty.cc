@@ -11,7 +11,7 @@ categories: [教程]
 
 Pigsty 需要 Linux 环境运行，您可以使用 Vagrant 轻松在本地创建 Linux 虚拟机进行测试。
 
-当前推荐并验证的基线为 Rocky Linux 9.8 / 10.2、Debian 12.15 / 13.7，以及 Ubuntu 22.04.5 / 24.04.5 / 26.04.1；Vagrant 的大版本别名会映射到对应的固定 Box 版本。
+Vagrant 的大版本别名（如 `el9`、`d13`）会选用固定的 Box 构建。各别名对应的版本见 [**支持的镜像**](#支持的镜像)，生产主机的推荐版本见 [**Linux 兼容性**](/docs/ref/linux/)。
 
 
 ------

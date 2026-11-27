@@ -13,7 +13,7 @@ Pigsty 不使用任何虚拟化容器化技术，直接运行于裸操作系统�
 
 ## 概述
 
-Pigsty 推荐使用的操作系统版本：Rocky Linux 9.8 / 10.2、Debian 12.15 / 13.7、Ubuntu 22.04.5 / 24.04.5 / 26.04.1。
+Pigsty 当前推荐的宿主系统版本为 **Rocky Linux 10.3 / 9.9**、**Debian 13.8 / 12.15** 和 **Ubuntu 22.04.5 / 24.04.5 / 26.04.1**。
 
 | 发行版                       |                 架构                 |                                              系统代码                                               |                       PG18                       |                       PG17                       |                       PG16                       |                       PG15                       |                       PG14                       |
 |:--------------------------|:----------------------------------:|:-----------------------------------------------------------------------------------------------:|:------------------------------------------------:|:------------------------------------------------:|:------------------------------------------------:|:------------------------------------------------:|:------------------------------------------------:|
@@ -33,7 +33,7 @@ Pigsty 推荐使用的操作系统版本：Rocky Linux 9.8 / 10.2、Debian 12.15
 | Debian 12 (`bookworm`)    | <b class="text-danger">aarch64</b> |  [`d12.aarch64`](https://github.com/pgsty/pigsty/blob/main/roles/node_id/vars/d12.aarch64.yml)  | <i class="fas fa-circle-check text-primary"></i> | <i class="fas fa-circle-check text-primary"></i> | <i class="fas fa-circle-check text-primary"></i> | <i class="fas fa-circle-check text-primary"></i> | <i class="fas fa-circle-check text-primary"></i> |
 {.full-width .wide .expand}
 
-以上七个小版本是当前验证基线。扩展仓库仍保留 EL8 双架构兼容性，因此完整软件包矩阵共有 16 个 Linux 平台；EL8 已进入退役过渡期，不再属于推荐部署基线。
+以上七个小版本适用于在线部署。扩展仓库仍保留 EL8 双架构兼容性，因此完整软件包矩阵共有 16 个 Linux 平台；EL8 已进入退役过渡期，不再属于推荐部署基线。
 
 
 ----------------
@@ -54,9 +54,8 @@ Pigsty 支持 RHEL / Rocky / Alma / Anolis / CentOS 8、9、10 版本。
 | RHEL7 / CentOS7           | <b class="text-danger">aarch64</b> |                                                -                                                |                                                    |                                                    |                                                    |                                                         |                                                         |
 {.full-width .wide .expand}
 
-> [!TIP] 推荐使用 Rocky Linux 9.8 / 10.2
-> 请注意，[PGDG Yum 仓库](https://www.postgresql.org/about/news/postgresql-rpm-repository-now-supports-multiple-rhel-minor-versions-3202/) 从 EL9 / EL10 开始，针对 **EL 小版本** 进行构建，目前建议使用的小版本为：9.8 / 10.2。
-> 建议离线安装包/自建离线仓库与系统 **EL 小版本**（例如 Rocky Linux 9.8 / 10.2）保持一致，跨小版本可能因 OpenSSL 等依赖版本跳变导致不可用。
+> [!TIP] 推荐使用 Rocky Linux 10.3 / 9.9
+> PGDG 按 EL9、EL10 的小版本构建 RPM 包。离线包或自建仓库应与目标主机的 EL 小版本一致，否则 OpenSSL 等系统库的版本差异可能导致安装失败。 [**PGDG 小版本仓库说明**](https://www.postgresql.org/about/news/postgresql-rpm-repository-now-supports-multiple-rhel-minor-versions-3202/)
 
 > [!WARNING] EL8 即将不再支持
 > EL8 将于 2029 年进入 EOL，建议尽早规划升级。鉴于 EL10 适配已经完成，我们将在下个版本移除对 EL8 的支持。
@@ -90,7 +89,7 @@ Pigsty 支持 Ubuntu 26.04 / 24.04 / 22.04：
 
 ## Debian
 
-Pigsty 支持 Debian 12 / 13，推荐使用最新的 Debian 13.7。
+Pigsty 支持 Debian 12 和 13，新部署推荐使用 Debian 13.8（Trixie）。
 
 | Debian 发行版             |                 架构                 |                                             系统代码                                              |                       PG18                       |                       PG17                       |                          PG16                           |                          PG15                           |                          PG14                           |
 |:-----------------------|:----------------------------------:|:---------------------------------------------------------------------------------------------:|:------------------------------------------------:|:------------------------------------------------:|:-------------------------------------------------------:|:-------------------------------------------------------:|:-------------------------------------------------------:|
@@ -102,7 +101,7 @@ Pigsty 支持 Debian 12 / 13，推荐使用最新的 Debian 13.7。
 | Debian 11 (`bullseye`) | <b class="text-danger">aarch64</b> |                                               -                                               |                                                  |                                                  |                                                         |                                                         |                                                         |
 {.full-width .wide .expand}
 
-> [!TIP] 推荐使用 Debian 12.15 / 13.7
+> [!TIP] 推荐使用 Debian 13.8 / 12.15
 
 > [!CAUTION] Debian 11 LTS 已结束
 > Debian 11 的常规支持于 2024-08-14 结束，LTS 于 **2026-08-31** 结束，详见 [**Debian 官方生命周期说明**](https://www.debian.org/releases/bullseye/)。当前 Pigsty 基线为 Debian 12 / 13；旧系统支持范围请咨询 [**专业订阅服务**](/docs/about/service)。
@@ -112,7 +111,7 @@ Pigsty 支持 Debian 12 / 13，推荐使用最新的 Debian 13.7。
 
 ## Vagrant
 
-当您使用本地虚拟机部署 Pigsty 时，可以考虑使用以下 Vagrant 操作系统镜像，这也是 Pigsty 开发测试使用的镜像。
+下表列出本地开发和测试所用的 Vagrant 基础镜像及其自带的系统版本。具体 Box 构建号见 [**Vagrant 镜像列表**](/docs/deploy/vagrant/#支持的镜像)。
 
 | **系统**         | 镜像                                                                                                         |
 |:---------------|:-----------------------------------------------------------------------------------------------------------|
@@ -131,16 +130,16 @@ Pigsty 支持 Debian 12 / 13，推荐使用最新的 Debian 13.7。
 
 ## OpenTofu
 
-当您使用云服务器部署 Pigsty 时，可以考虑在 [**OpenTofu**](/docs/deploy/terraform/) 模板中使用以下操作系统基础镜像，以 [**阿里云**](https://help.aliyun.com/zh/ecs/release-notes-2/) 为例：
+下表列出 OpenTofu 模板在阿里云上海地域（`cn-shanghai`）选用的公共镜像前缀。2026-11-27 核对时，两个架构上可用的是 Rocky Linux 9.8 / 10.2 和 Debian 13.7。详见 [**OpenTofu 镜像说明**](/docs/deploy/terraform/#支持的镜像)。
 
 | **x86_64**     | 阿里云镜像前缀                |
 |:---------------|:-----------------------|
 | Rocky 8.10     | `rockylinux_8_10_x64`  |
 | Rocky 9.8      | `rockylinux_9_8_x64`   |
 | Rocky 10.2     | `rockylinux_10_2_x64`  |
-| Ubuntu 22.04.5 | `ubuntu_22_04_x64_20G` |
-| Ubuntu 24.04.5 | `ubuntu_24_04_x64_20G` |
-| Ubuntu 26.04.1 | `ubuntu_26_04_x64_20G` |
+| Ubuntu 22.04   | `ubuntu_22_04_x64_20G` |
+| Ubuntu 24.04   | `ubuntu_24_04_x64_20G` |
+| Ubuntu 26.04   | `ubuntu_26_04_x64_20G` |
 | Debian 12.15   | `debian_12_15_x64`     |
 | Debian 13.7    | `debian_13_7_x64`      |
 {.full-width}
@@ -151,11 +150,11 @@ Pigsty 支持 Debian 12 / 13，推荐使用最新的 Debian 13.7。
 | Rocky 8.10     | `rockylinux_8_10_arm64`  |
 | Rocky 9.8      | `rockylinux_9_8_arm64`   |
 | Rocky 10.2     | `rockylinux_10_2_arm64`  |
-| Ubuntu 22.04.5 | `ubuntu_22_04_arm64_20G` |
-| Ubuntu 24.04.5 | `ubuntu_24_04_arm64_20G` |
-| Ubuntu 26.04.1 | `ubuntu_26_04_arm64_20G` |
+| Ubuntu 22.04   | `ubuntu_22_04_arm64_20G` |
+| Ubuntu 24.04   | `ubuntu_24_04_arm64_20G` |
+| Ubuntu 26.04   | `ubuntu_26_04_arm64_20G` |
 | Debian 12.15   | `debian_12_15_arm64`     |
 | Debian 13.7    | `debian_13_7_arm64`      |
 {.full-width}
 
-> 注：阿里云公共镜像选择器按前缀自动匹配最新基线构建（例如 Debian 13.7 对应 `debian_13_7_x64_20G_alibase_20261019.vhd` 与 `debian_13_7_arm64_20G_alibase_20261019.vhd`）。
+> 模板选取与前缀匹配的最新构建。例如，`d13` 在两个架构上分别匹配 `debian_13_7_x64_20G_alibase_20261019.vhd` 和 `debian_13_7_arm64_20G_alibase_20261019.vhd`。

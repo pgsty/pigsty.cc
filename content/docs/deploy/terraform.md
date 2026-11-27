@@ -190,9 +190,9 @@ export ALICLOUD_REGION="cn-shanghai"
 
 ### 支持的镜像
 
-以下是阿里云中常用的 [**ECS 公共操作系统镜像**](https://help.aliyun.com/zh/ecs/user-guide/public-mirroring-overview) 前缀：
+Pigsty 当前推荐 Rocky Linux 10.3 / 9.9 和 Debian 13.8 / 12.15，完整列表见 [**Linux 兼容性**](/docs/ref/linux/)。
 
-当前推荐并验证的上游基线为 Rocky Linux 9.8 / 10.2、Debian 12.15 / 13.7，以及 Ubuntu 22.04.5 / 24.04.5 / 26.04.1，阿里云公共镜像已与该基线对齐（如 `debian_13_7_x64_20G_alibase_20261019.vhd` / `arm64`）。
+下表列出阿里云模板使用的公共镜像前缀。2026-11-27 核对上海地域（`cn-shanghai`）时，`el9`、`el10`、`d13` 在两种架构上分别匹配 Rocky Linux 9.8、10.2 和 Debian 13.7。`al3` 在两种架构上均匹配 `20261119` 构建（ECS 镜像版本 `v2026.11.23`）。 [**阿里云公共镜像**](https://help.aliyun.com/zh/ecs/user-guide/public-mirroring-overview)
 
 | 发行版                   | 代码     | x86_64 镜像前缀                       | aarch64 镜像前缀                        |
 |-----------------------|--------|-----------------------------------|-------------------------------------|
@@ -203,9 +203,9 @@ export ALICLOUD_REGION="cn-shanghai"
 | Debian 11.11          | `d11`  | `debian_11_11_x64`                | -                                   |
 | Debian 12.15          | `d12`  | `debian_12_15_x64`                | `debian_12_15_arm64`                |
 | Debian 13.7           | `d13`  | `debian_13_7_x64`                 | `debian_13_7_arm64`                 |
-| Ubuntu 22.04.5 LTS    | `u22`  | `ubuntu_22_04_x64_20G`            | `ubuntu_22_04_arm64_20G`            |
-| Ubuntu 24.04.5 LTS    | `u24`  | `ubuntu_24_04_x64_20G`            | `ubuntu_24_04_arm64_20G`            |
-| Ubuntu 26.04.1 LTS    | `u26`  | `ubuntu_26_04_x64_20G`            | `ubuntu_26_04_arm64_20G`            |
+| Ubuntu 22.04 LTS      | `u22`  | `ubuntu_22_04_x64_20G`            | `ubuntu_22_04_arm64_20G`            |
+| Ubuntu 24.04 LTS      | `u24`  | `ubuntu_24_04_x64_20G`            | `ubuntu_24_04_arm64_20G`            |
+| Ubuntu 26.04 LTS      | `u26`  | `ubuntu_26_04_x64_20G`            | `ubuntu_26_04_arm64_20G`            |
 | Anolis 8.10           | `an8`  | `anolisos_8_10_x64`               | `anolisos_8_10_arm64`               |
 | Alibaba Cloud Linux 3 | `al3`  | `aliyun_3_x64_20G_alibase_[0-9]+` | `aliyun_3_arm64_20G_alibase_[0-9]+` |
 {.full-width .wide .expand}
@@ -250,7 +250,7 @@ aws_secret_access_key = <AWS_ACCESS_SECRET>
 ```
 
 > [!WARNING] AWS 模板需要调整
-> `aws.tf` 使用 Debian 官方 AMI 的滚动查询；`aws-cn.tf` 使用中国区硬编码 AMI 与 `~/.aws/pigsty-key.pub`，部署前应核对目标区域、AMI 与密钥。
+> `aws.tf` 按发行版和架构选择最新的 Debian 官方 AMI。2026-11-27 核对时，`us-west-2` 的 Debian 12 和 13 构建号分别为 `20261117-2665` 和 `20261123-2671`。`aws-cn.tf` 使用中国区固定 AMI 和 `~/.aws/pigsty-key.pub`，部署前应核对目标区域、AMI 与密钥。
 
 
 ----------------
