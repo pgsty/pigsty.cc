@@ -38,7 +38,7 @@ weight: 4690
 {.ext-table .ext-table--rel}
 
 
-> Release Cargo/CI support PostgreSQL 13-17 with pgrx 0.18.1; no PG18 feature. This is statistical computation, not server monitoring.
+> PG18 and PG19 use the Pigsty compatibility patch.
 
 
 ## 版本
@@ -46,77 +46,107 @@ weight: 4690
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#func) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.1.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_statkit` | - |
-| [**RPM**](/ext/rpm#func) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.1.0` | {{< pgvers "17,16,15" >}} | `pg_statkit_$v` | - |
-| [**DEB**](/ext/deb#func) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.1.0` | {{< pgvers "17,16,15" >}} | `postgresql-$v-pg-statkit` | - |
+| [**RPM**](/ext/rpm#func) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.1.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_statkit_$v` | - |
+| [**DEB**](/ext/deb#func) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.1.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-statkit` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
 | **OS / PG** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| el8.x86_64 | N/A PIGSTY - 0 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
-| el8.aarch64 | N/A PIGSTY - 0 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
+| el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
+| el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
+| el9.x86_64 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
+| el9.aarch64 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
+| el10.x86_64 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
+| el10.aarch64 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
+| d12.x86_64 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
+| d12.aarch64 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
+| d13.x86_64 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
+| d13.aarch64 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
+| u22.x86_64 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
+| u22.aarch64 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
+| u24.x86_64 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
+| u24.aarch64 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
+| u26.x86_64 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
+| u26.aarch64 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 |
+@ el9.x86_64 19 pg_statkit_19 pg_statkit_19-1.1.0-2PGSTY.el9.x86_64.rpm pigsty 1.1.0 263.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_statkit_19-1.1.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_statkit_19 pg_statkit_19-1.1.0-2PGSTY.el9.aarch64.rpm pigsty 1.1.0 255.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_statkit_19-1.1.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_statkit_19 pg_statkit_19-1.1.0-2PGSTY.el10.x86_64.rpm pigsty 1.1.0 263.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_statkit_19-1.1.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_statkit_19 pg_statkit_19-1.1.0-2PGSTY.el10.aarch64.rpm pigsty 1.1.0 256.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_statkit_19-1.1.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-statkit postgresql-19-pg-statkit_1.1.0-2PGSTY~bookworm_amd64.deb pigsty 1.1.0 182.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-statkit/postgresql-19-pg-statkit_1.1.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-statkit postgresql-19-pg-statkit_1.1.0-2PGSTY~bookworm_arm64.deb pigsty 1.1.0 161.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-statkit/postgresql-19-pg-statkit_1.1.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-statkit postgresql-19-pg-statkit_1.1.0-2PGSTY~trixie_amd64.deb pigsty 1.1.0 182.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-statkit/postgresql-19-pg-statkit_1.1.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-statkit postgresql-19-pg-statkit_1.1.0-2PGSTY~trixie_arm64.deb pigsty 1.1.0 161.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-statkit/postgresql-19-pg-statkit_1.1.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-statkit postgresql-19-pg-statkit_1.1.0-2PGSTY~jammy_amd64.deb pigsty 1.1.0 200.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-statkit/postgresql-19-pg-statkit_1.1.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-statkit postgresql-19-pg-statkit_1.1.0-2PGSTY~jammy_arm64.deb pigsty 1.1.0 187.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-statkit/postgresql-19-pg-statkit_1.1.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-statkit postgresql-19-pg-statkit_1.1.0-2PGSTY~noble_amd64.deb pigsty 1.1.0 198.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-statkit/postgresql-19-pg-statkit_1.1.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-statkit postgresql-19-pg-statkit_1.1.0-2PGSTY~noble_arm64.deb pigsty 1.1.0 187.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-statkit/postgresql-19-pg-statkit_1.1.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-statkit postgresql-19-pg-statkit_1.1.0-2PGSTY~resolute_amd64.deb pigsty 1.1.0 198.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-statkit/postgresql-19-pg-statkit_1.1.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-statkit postgresql-19-pg-statkit_1.1.0-2PGSTY~resolute_arm64.deb pigsty 1.1.0 187.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-statkit/postgresql-19-pg-statkit_1.1.0-2PGSTY~resolute_arm64.deb
+@ el8.x86_64 18 pg_statkit_18 pg_statkit_18-1.1.0-2PGSTY.el8.x86_64.rpm pigsty 1.1.0 218.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_statkit_18-1.1.0-2PGSTY.el8.x86_64.rpm
+@ el8.aarch64 18 pg_statkit_18 pg_statkit_18-1.1.0-2PGSTY.el8.aarch64.rpm pigsty 1.1.0 200.7KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_statkit_18-1.1.0-2PGSTY.el8.aarch64.rpm
+@ el9.x86_64 18 pg_statkit_18 pg_statkit_18-1.1.0-2PGSTY.el9.x86_64.rpm pigsty 1.1.0 258.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_statkit_18-1.1.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_statkit_18 pg_statkit_18-1.1.0-2PGSTY.el9.aarch64.rpm pigsty 1.1.0 251.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_statkit_18-1.1.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_statkit_18 pg_statkit_18-1.1.0-2PGSTY.el10.x86_64.rpm pigsty 1.1.0 258.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_statkit_18-1.1.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_statkit_18 pg_statkit_18-1.1.0-2PGSTY.el10.aarch64.rpm pigsty 1.1.0 251.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_statkit_18-1.1.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-statkit postgresql-18-pg-statkit_1.1.0-2PGSTY~bookworm_amd64.deb pigsty 1.1.0 180.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-statkit/postgresql-18-pg-statkit_1.1.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-statkit postgresql-18-pg-statkit_1.1.0-2PGSTY~bookworm_arm64.deb pigsty 1.1.0 159.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-statkit/postgresql-18-pg-statkit_1.1.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-statkit postgresql-18-pg-statkit_1.1.0-2PGSTY~trixie_amd64.deb pigsty 1.1.0 180.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-statkit/postgresql-18-pg-statkit_1.1.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-statkit postgresql-18-pg-statkit_1.1.0-2PGSTY~trixie_arm64.deb pigsty 1.1.0 160.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-statkit/postgresql-18-pg-statkit_1.1.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-statkit postgresql-18-pg-statkit_1.1.0-2PGSTY~jammy_amd64.deb pigsty 1.1.0 197.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-statkit/postgresql-18-pg-statkit_1.1.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-statkit postgresql-18-pg-statkit_1.1.0-2PGSTY~jammy_arm64.deb pigsty 1.1.0 185.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-statkit/postgresql-18-pg-statkit_1.1.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-statkit postgresql-18-pg-statkit_1.1.0-2PGSTY~noble_amd64.deb pigsty 1.1.0 195.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-statkit/postgresql-18-pg-statkit_1.1.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-statkit postgresql-18-pg-statkit_1.1.0-2PGSTY~noble_arm64.deb pigsty 1.1.0 185.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-statkit/postgresql-18-pg-statkit_1.1.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-statkit postgresql-18-pg-statkit_1.1.0-2PGSTY~resolute_amd64.deb pigsty 1.1.0 195.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-statkit/postgresql-18-pg-statkit_1.1.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-statkit postgresql-18-pg-statkit_1.1.0-2PGSTY~resolute_arm64.deb pigsty 1.1.0 184.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-statkit/postgresql-18-pg-statkit_1.1.0-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_statkit_17 pg_statkit_17-1.1.0-1PGSTY.el8.x86_64.rpm pigsty 1.1.0 196.4KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_statkit_17-1.1.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_statkit_17 pg_statkit_17-1.1.0-1PGSTY.el8.aarch64.rpm pigsty 1.1.0 175.7KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_statkit_17-1.1.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_statkit_17 pg_statkit_17-1.1.0-1PGSTY.el9.x86_64.rpm pigsty 1.1.0 200.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_statkit_17-1.1.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_statkit_17 pg_statkit_17-1.1.0-1PGSTY.el9.aarch64.rpm pigsty 1.1.0 188.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_statkit_17-1.1.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_statkit_17 pg_statkit_17-1.1.0-1PGSTY.el10.x86_64.rpm pigsty 1.1.0 200.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_statkit_17-1.1.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_statkit_17 pg_statkit_17-1.1.0-1PGSTY.el10.aarch64.rpm pigsty 1.1.0 189.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_statkit_17-1.1.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-statkit postgresql-17-pg-statkit_1.1.0-1PGSTY~bookworm_amd64.deb pigsty 1.1.0 164.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-statkit/postgresql-17-pg-statkit_1.1.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-statkit postgresql-17-pg-statkit_1.1.0-1PGSTY~bookworm_arm64.deb pigsty 1.1.0 143.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-statkit/postgresql-17-pg-statkit_1.1.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-statkit postgresql-17-pg-statkit_1.1.0-1PGSTY~trixie_amd64.deb pigsty 1.1.0 163.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-statkit/postgresql-17-pg-statkit_1.1.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-statkit postgresql-17-pg-statkit_1.1.0-1PGSTY~trixie_arm64.deb pigsty 1.1.0 143.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-statkit/postgresql-17-pg-statkit_1.1.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-statkit postgresql-17-pg-statkit_1.1.0-1PGSTY~jammy_amd64.deb pigsty 1.1.0 177.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-statkit/postgresql-17-pg-statkit_1.1.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-statkit postgresql-17-pg-statkit_1.1.0-1PGSTY~jammy_arm64.deb pigsty 1.1.0 166.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-statkit/postgresql-17-pg-statkit_1.1.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-statkit postgresql-17-pg-statkit_1.1.0-1PGSTY~noble_amd64.deb pigsty 1.1.0 174.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-statkit/postgresql-17-pg-statkit_1.1.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-statkit postgresql-17-pg-statkit_1.1.0-1PGSTY~noble_arm64.deb pigsty 1.1.0 166.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-statkit/postgresql-17-pg-statkit_1.1.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-statkit postgresql-17-pg-statkit_1.1.0-1PGSTY~resolute_amd64.deb pigsty 1.1.0 174.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-statkit/postgresql-17-pg-statkit_1.1.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-statkit postgresql-17-pg-statkit_1.1.0-1PGSTY~resolute_arm64.deb pigsty 1.1.0 165.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-statkit/postgresql-17-pg-statkit_1.1.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_statkit_17 pg_statkit_17-1.1.0-2PGSTY.el9.x86_64.rpm pigsty 1.1.0 254.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_statkit_17-1.1.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_statkit_17 pg_statkit_17-1.1.0-2PGSTY.el9.aarch64.rpm pigsty 1.1.0 247.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_statkit_17-1.1.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_statkit_17 pg_statkit_17-1.1.0-2PGSTY.el10.x86_64.rpm pigsty 1.1.0 254.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_statkit_17-1.1.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_statkit_17 pg_statkit_17-1.1.0-2PGSTY.el10.aarch64.rpm pigsty 1.1.0 247.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_statkit_17-1.1.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-statkit postgresql-17-pg-statkit_1.1.0-2PGSTY~bookworm_amd64.deb pigsty 1.1.0 178.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-statkit/postgresql-17-pg-statkit_1.1.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-statkit postgresql-17-pg-statkit_1.1.0-2PGSTY~bookworm_arm64.deb pigsty 1.1.0 157.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-statkit/postgresql-17-pg-statkit_1.1.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-statkit postgresql-17-pg-statkit_1.1.0-2PGSTY~trixie_amd64.deb pigsty 1.1.0 178.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-statkit/postgresql-17-pg-statkit_1.1.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-statkit postgresql-17-pg-statkit_1.1.0-2PGSTY~trixie_arm64.deb pigsty 1.1.0 157.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-statkit/postgresql-17-pg-statkit_1.1.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-statkit postgresql-17-pg-statkit_1.1.0-2PGSTY~jammy_amd64.deb pigsty 1.1.0 195.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-statkit/postgresql-17-pg-statkit_1.1.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-statkit postgresql-17-pg-statkit_1.1.0-2PGSTY~jammy_arm64.deb pigsty 1.1.0 183.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-statkit/postgresql-17-pg-statkit_1.1.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-statkit postgresql-17-pg-statkit_1.1.0-2PGSTY~noble_amd64.deb pigsty 1.1.0 193.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-statkit/postgresql-17-pg-statkit_1.1.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-statkit postgresql-17-pg-statkit_1.1.0-2PGSTY~noble_arm64.deb pigsty 1.1.0 182.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-statkit/postgresql-17-pg-statkit_1.1.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-statkit postgresql-17-pg-statkit_1.1.0-2PGSTY~resolute_amd64.deb pigsty 1.1.0 192.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-statkit/postgresql-17-pg-statkit_1.1.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-statkit postgresql-17-pg-statkit_1.1.0-2PGSTY~resolute_arm64.deb pigsty 1.1.0 182.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-statkit/postgresql-17-pg-statkit_1.1.0-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_statkit_16 pg_statkit_16-1.1.0-1PGSTY.el8.x86_64.rpm pigsty 1.1.0 196.4KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_statkit_16-1.1.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_statkit_16 pg_statkit_16-1.1.0-1PGSTY.el8.aarch64.rpm pigsty 1.1.0 175.7KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_statkit_16-1.1.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_statkit_16 pg_statkit_16-1.1.0-1PGSTY.el9.x86_64.rpm pigsty 1.1.0 200.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_statkit_16-1.1.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_statkit_16 pg_statkit_16-1.1.0-1PGSTY.el9.aarch64.rpm pigsty 1.1.0 189.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_statkit_16-1.1.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_statkit_16 pg_statkit_16-1.1.0-1PGSTY.el10.x86_64.rpm pigsty 1.1.0 200.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_statkit_16-1.1.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_statkit_16 pg_statkit_16-1.1.0-1PGSTY.el10.aarch64.rpm pigsty 1.1.0 189.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_statkit_16-1.1.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-statkit postgresql-16-pg-statkit_1.1.0-1PGSTY~bookworm_amd64.deb pigsty 1.1.0 164.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-statkit/postgresql-16-pg-statkit_1.1.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-statkit postgresql-16-pg-statkit_1.1.0-1PGSTY~bookworm_arm64.deb pigsty 1.1.0 144.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-statkit/postgresql-16-pg-statkit_1.1.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-statkit postgresql-16-pg-statkit_1.1.0-1PGSTY~trixie_amd64.deb pigsty 1.1.0 164.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-statkit/postgresql-16-pg-statkit_1.1.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-statkit postgresql-16-pg-statkit_1.1.0-1PGSTY~trixie_arm64.deb pigsty 1.1.0 144.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-statkit/postgresql-16-pg-statkit_1.1.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-statkit postgresql-16-pg-statkit_1.1.0-1PGSTY~jammy_amd64.deb pigsty 1.1.0 177.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-statkit/postgresql-16-pg-statkit_1.1.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-statkit postgresql-16-pg-statkit_1.1.0-1PGSTY~jammy_arm64.deb pigsty 1.1.0 166.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-statkit/postgresql-16-pg-statkit_1.1.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-statkit postgresql-16-pg-statkit_1.1.0-1PGSTY~noble_amd64.deb pigsty 1.1.0 174.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-statkit/postgresql-16-pg-statkit_1.1.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-statkit postgresql-16-pg-statkit_1.1.0-1PGSTY~noble_arm64.deb pigsty 1.1.0 166.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-statkit/postgresql-16-pg-statkit_1.1.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-statkit postgresql-16-pg-statkit_1.1.0-1PGSTY~resolute_amd64.deb pigsty 1.1.0 174.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-statkit/postgresql-16-pg-statkit_1.1.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-statkit postgresql-16-pg-statkit_1.1.0-1PGSTY~resolute_arm64.deb pigsty 1.1.0 165.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-statkit/postgresql-16-pg-statkit_1.1.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_statkit_16 pg_statkit_16-1.1.0-2PGSTY.el9.x86_64.rpm pigsty 1.1.0 252.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_statkit_16-1.1.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_statkit_16 pg_statkit_16-1.1.0-2PGSTY.el9.aarch64.rpm pigsty 1.1.0 245.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_statkit_16-1.1.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_statkit_16 pg_statkit_16-1.1.0-2PGSTY.el10.x86_64.rpm pigsty 1.1.0 251.9KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_statkit_16-1.1.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_statkit_16 pg_statkit_16-1.1.0-2PGSTY.el10.aarch64.rpm pigsty 1.1.0 245.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_statkit_16-1.1.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-statkit postgresql-16-pg-statkit_1.1.0-2PGSTY~bookworm_amd64.deb pigsty 1.1.0 177.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-statkit/postgresql-16-pg-statkit_1.1.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-statkit postgresql-16-pg-statkit_1.1.0-2PGSTY~bookworm_arm64.deb pigsty 1.1.0 157.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-statkit/postgresql-16-pg-statkit_1.1.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-statkit postgresql-16-pg-statkit_1.1.0-2PGSTY~trixie_amd64.deb pigsty 1.1.0 177.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-statkit/postgresql-16-pg-statkit_1.1.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-statkit postgresql-16-pg-statkit_1.1.0-2PGSTY~trixie_arm64.deb pigsty 1.1.0 156.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-statkit/postgresql-16-pg-statkit_1.1.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-statkit postgresql-16-pg-statkit_1.1.0-2PGSTY~jammy_amd64.deb pigsty 1.1.0 193.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-statkit/postgresql-16-pg-statkit_1.1.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-statkit postgresql-16-pg-statkit_1.1.0-2PGSTY~jammy_arm64.deb pigsty 1.1.0 182.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-statkit/postgresql-16-pg-statkit_1.1.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-statkit postgresql-16-pg-statkit_1.1.0-2PGSTY~noble_amd64.deb pigsty 1.1.0 191.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-statkit/postgresql-16-pg-statkit_1.1.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-statkit postgresql-16-pg-statkit_1.1.0-2PGSTY~noble_arm64.deb pigsty 1.1.0 181.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-statkit/postgresql-16-pg-statkit_1.1.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-statkit postgresql-16-pg-statkit_1.1.0-2PGSTY~resolute_amd64.deb pigsty 1.1.0 191.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-statkit/postgresql-16-pg-statkit_1.1.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-statkit postgresql-16-pg-statkit_1.1.0-2PGSTY~resolute_arm64.deb pigsty 1.1.0 180.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-statkit/postgresql-16-pg-statkit_1.1.0-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_statkit_15 pg_statkit_15-1.1.0-1PGSTY.el8.x86_64.rpm pigsty 1.1.0 196.4KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_statkit_15-1.1.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pg_statkit_15 pg_statkit_15-1.1.0-1PGSTY.el8.aarch64.rpm pigsty 1.1.0 175.7KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_statkit_15-1.1.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_statkit_15 pg_statkit_15-1.1.0-1PGSTY.el9.x86_64.rpm pigsty 1.1.0 200.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_statkit_15-1.1.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_statkit_15 pg_statkit_15-1.1.0-1PGSTY.el9.aarch64.rpm pigsty 1.1.0 188.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_statkit_15-1.1.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_statkit_15 pg_statkit_15-1.1.0-1PGSTY.el10.x86_64.rpm pigsty 1.1.0 200.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_statkit_15-1.1.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_statkit_15 pg_statkit_15-1.1.0-1PGSTY.el10.aarch64.rpm pigsty 1.1.0 189.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_statkit_15-1.1.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pg-statkit postgresql-15-pg-statkit_1.1.0-1PGSTY~bookworm_amd64.deb pigsty 1.1.0 164.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-statkit/postgresql-15-pg-statkit_1.1.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pg-statkit postgresql-15-pg-statkit_1.1.0-1PGSTY~bookworm_arm64.deb pigsty 1.1.0 143.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-statkit/postgresql-15-pg-statkit_1.1.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pg-statkit postgresql-15-pg-statkit_1.1.0-1PGSTY~trixie_amd64.deb pigsty 1.1.0 164.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-statkit/postgresql-15-pg-statkit_1.1.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pg-statkit postgresql-15-pg-statkit_1.1.0-1PGSTY~trixie_arm64.deb pigsty 1.1.0 144.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-statkit/postgresql-15-pg-statkit_1.1.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pg-statkit postgresql-15-pg-statkit_1.1.0-1PGSTY~jammy_amd64.deb pigsty 1.1.0 177.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-statkit/postgresql-15-pg-statkit_1.1.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pg-statkit postgresql-15-pg-statkit_1.1.0-1PGSTY~jammy_arm64.deb pigsty 1.1.0 166.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-statkit/postgresql-15-pg-statkit_1.1.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pg-statkit postgresql-15-pg-statkit_1.1.0-1PGSTY~noble_amd64.deb pigsty 1.1.0 174.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-statkit/postgresql-15-pg-statkit_1.1.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pg-statkit postgresql-15-pg-statkit_1.1.0-1PGSTY~noble_arm64.deb pigsty 1.1.0 166.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-statkit/postgresql-15-pg-statkit_1.1.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pg-statkit postgresql-15-pg-statkit_1.1.0-1PGSTY~resolute_amd64.deb pigsty 1.1.0 174.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-statkit/postgresql-15-pg-statkit_1.1.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pg-statkit postgresql-15-pg-statkit_1.1.0-1PGSTY~resolute_arm64.deb pigsty 1.1.0 165.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-statkit/postgresql-15-pg-statkit_1.1.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pg_statkit_15 pg_statkit_15-1.1.0-2PGSTY.el9.x86_64.rpm pigsty 1.1.0 246.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_statkit_15-1.1.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_statkit_15 pg_statkit_15-1.1.0-2PGSTY.el9.aarch64.rpm pigsty 1.1.0 239.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_statkit_15-1.1.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_statkit_15 pg_statkit_15-1.1.0-2PGSTY.el10.x86_64.rpm pigsty 1.1.0 246.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_statkit_15-1.1.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_statkit_15 pg_statkit_15-1.1.0-2PGSTY.el10.aarch64.rpm pigsty 1.1.0 240.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_statkit_15-1.1.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pg-statkit postgresql-15-pg-statkit_1.1.0-2PGSTY~bookworm_amd64.deb pigsty 1.1.0 174.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-statkit/postgresql-15-pg-statkit_1.1.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-statkit postgresql-15-pg-statkit_1.1.0-2PGSTY~bookworm_arm64.deb pigsty 1.1.0 154.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-statkit/postgresql-15-pg-statkit_1.1.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-statkit postgresql-15-pg-statkit_1.1.0-2PGSTY~trixie_amd64.deb pigsty 1.1.0 174.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-statkit/postgresql-15-pg-statkit_1.1.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-statkit postgresql-15-pg-statkit_1.1.0-2PGSTY~trixie_arm64.deb pigsty 1.1.0 153.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-statkit/postgresql-15-pg-statkit_1.1.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-statkit postgresql-15-pg-statkit_1.1.0-2PGSTY~jammy_amd64.deb pigsty 1.1.0 190.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-statkit/postgresql-15-pg-statkit_1.1.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-statkit postgresql-15-pg-statkit_1.1.0-2PGSTY~jammy_arm64.deb pigsty 1.1.0 179.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-statkit/postgresql-15-pg-statkit_1.1.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-statkit postgresql-15-pg-statkit_1.1.0-2PGSTY~noble_amd64.deb pigsty 1.1.0 188.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-statkit/postgresql-15-pg-statkit_1.1.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-statkit postgresql-15-pg-statkit_1.1.0-2PGSTY~noble_arm64.deb pigsty 1.1.0 178.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-statkit/postgresql-15-pg-statkit_1.1.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-statkit postgresql-15-pg-statkit_1.1.0-2PGSTY~resolute_amd64.deb pigsty 1.1.0 187.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-statkit/postgresql-15-pg-statkit_1.1.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-statkit postgresql-15-pg-statkit_1.1.0-2PGSTY~resolute_arm64.deb pigsty 1.1.0 177.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-statkit/postgresql-15-pg-statkit_1.1.0-2PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -139,7 +169,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_statkit;          # 当前活跃 PG 版本安装
+pig install pg_statkit
 ```
 
 ```bash {tab="pig" value="pig"}

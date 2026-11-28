@@ -42,8 +42,8 @@ weight: 2895
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.0` | {{< pgvers "15,16,17,18,19" >}} | `pg_kv` | - |
-| [**RPM**](/ext/rpm#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.0` | {{< pgvers "15,16,17,18" >}} | `pg_kv_$v` | - |
-| [**DEB**](/ext/deb#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.0` | {{< pgvers "15,16,17,18" >}} | `postgresql-$v-pg-kv` | - |
+| [**RPM**](/ext/rpm#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.0` | {{< pgvers "15,16,17,18,19" >}} | `pg_kv_$v` | - |
+| [**DEB**](/ext/deb#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.0` | {{< pgvers "15,16,17,18,19" >}} | `postgresql-$v-pg-kv` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -51,84 +51,98 @@ weight: 2895
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+@ el9.x86_64 19 pg_kv_19 pg_kv_19-0.1.0-2PGSTY.el9.x86_64.rpm pigsty 0.1.0 307.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_kv_19-0.1.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_kv_19 pg_kv_19-0.1.0-2PGSTY.el9.aarch64.rpm pigsty 0.1.0 299.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_kv_19-0.1.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_kv_19 pg_kv_19-0.1.0-2PGSTY.el10.x86_64.rpm pigsty 0.1.0 307.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_kv_19-0.1.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_kv_19 pg_kv_19-0.1.0-2PGSTY.el10.aarch64.rpm pigsty 0.1.0 301.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_kv_19-0.1.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-kv postgresql-19-pg-kv_0.1.0-2PGSTY~bookworm_amd64.deb pigsty 0.1.0 217.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kv/postgresql-19-pg-kv_0.1.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-kv postgresql-19-pg-kv_0.1.0-2PGSTY~bookworm_arm64.deb pigsty 0.1.0 192.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kv/postgresql-19-pg-kv_0.1.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-kv postgresql-19-pg-kv_0.1.0-2PGSTY~trixie_amd64.deb pigsty 0.1.0 218.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kv/postgresql-19-pg-kv_0.1.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-kv postgresql-19-pg-kv_0.1.0-2PGSTY~trixie_arm64.deb pigsty 0.1.0 193.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kv/postgresql-19-pg-kv_0.1.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-kv postgresql-19-pg-kv_0.1.0-2PGSTY~jammy_amd64.deb pigsty 0.1.0 235.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kv/postgresql-19-pg-kv_0.1.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-kv postgresql-19-pg-kv_0.1.0-2PGSTY~jammy_arm64.deb pigsty 0.1.0 222.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kv/postgresql-19-pg-kv_0.1.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-kv postgresql-19-pg-kv_0.1.0-2PGSTY~noble_amd64.deb pigsty 0.1.0 233.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kv/postgresql-19-pg-kv_0.1.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-kv postgresql-19-pg-kv_0.1.0-2PGSTY~noble_arm64.deb pigsty 0.1.0 221.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kv/postgresql-19-pg-kv_0.1.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-kv postgresql-19-pg-kv_0.1.0-2PGSTY~resolute_amd64.deb pigsty 0.1.0 232.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kv/postgresql-19-pg-kv_0.1.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-kv postgresql-19-pg-kv_0.1.0-2PGSTY~resolute_arm64.deb pigsty 0.1.0 220.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kv/postgresql-19-pg-kv_0.1.0-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_kv_18 pg_kv_18-0.1.0-1PGSTY.el8.x86_64.rpm pigsty 0.1.0 242.2KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_kv_18-0.1.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_kv_18 pg_kv_18-0.1.0-1PGSTY.el8.aarch64.rpm pigsty 0.1.0 213.2KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_kv_18-0.1.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_kv_18 pg_kv_18-0.1.0-1PGSTY.el9.x86_64.rpm pigsty 0.1.0 246.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_kv_18-0.1.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_kv_18 pg_kv_18-0.1.0-1PGSTY.el9.aarch64.rpm pigsty 0.1.0 229.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_kv_18-0.1.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_kv_18 pg_kv_18-0.1.0-1PGSTY.el10.x86_64.rpm pigsty 0.1.0 246.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_kv_18-0.1.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_kv_18 pg_kv_18-0.1.0-1PGSTY.el10.aarch64.rpm pigsty 0.1.0 229.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_kv_18-0.1.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-kv postgresql-18-pg-kv_0.1.0-1PGSTY~bookworm_amd64.deb pigsty 0.1.0 209.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kv/postgresql-18-pg-kv_0.1.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-kv postgresql-18-pg-kv_0.1.0-1PGSTY~bookworm_arm64.deb pigsty 0.1.0 181.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kv/postgresql-18-pg-kv_0.1.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-kv postgresql-18-pg-kv_0.1.0-1PGSTY~trixie_amd64.deb pigsty 0.1.0 209.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kv/postgresql-18-pg-kv_0.1.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-kv postgresql-18-pg-kv_0.1.0-1PGSTY~trixie_arm64.deb pigsty 0.1.0 181.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kv/postgresql-18-pg-kv_0.1.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-kv postgresql-18-pg-kv_0.1.0-1PGSTY~jammy_amd64.deb pigsty 0.1.0 224.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kv/postgresql-18-pg-kv_0.1.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-kv postgresql-18-pg-kv_0.1.0-1PGSTY~jammy_arm64.deb pigsty 0.1.0 208.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kv/postgresql-18-pg-kv_0.1.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-kv postgresql-18-pg-kv_0.1.0-1PGSTY~noble_amd64.deb pigsty 0.1.0 223.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kv/postgresql-18-pg-kv_0.1.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-kv postgresql-18-pg-kv_0.1.0-1PGSTY~noble_arm64.deb pigsty 0.1.0 206.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kv/postgresql-18-pg-kv_0.1.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-kv postgresql-18-pg-kv_0.1.0-1PGSTY~resolute_amd64.deb pigsty 0.1.0 223.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kv/postgresql-18-pg-kv_0.1.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-kv postgresql-18-pg-kv_0.1.0-1PGSTY~resolute_arm64.deb pigsty 0.1.0 206.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kv/postgresql-18-pg-kv_0.1.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_kv_18 pg_kv_18-0.1.0-2PGSTY.el9.x86_64.rpm pigsty 0.1.0 301.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_kv_18-0.1.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_kv_18 pg_kv_18-0.1.0-2PGSTY.el9.aarch64.rpm pigsty 0.1.0 294.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_kv_18-0.1.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_kv_18 pg_kv_18-0.1.0-2PGSTY.el10.x86_64.rpm pigsty 0.1.0 302.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_kv_18-0.1.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_kv_18 pg_kv_18-0.1.0-2PGSTY.el10.aarch64.rpm pigsty 0.1.0 295.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_kv_18-0.1.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-kv postgresql-18-pg-kv_0.1.0-2PGSTY~bookworm_amd64.deb pigsty 0.1.0 215.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kv/postgresql-18-pg-kv_0.1.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-kv postgresql-18-pg-kv_0.1.0-2PGSTY~bookworm_arm64.deb pigsty 0.1.0 190.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kv/postgresql-18-pg-kv_0.1.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-kv postgresql-18-pg-kv_0.1.0-2PGSTY~trixie_amd64.deb pigsty 0.1.0 215.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kv/postgresql-18-pg-kv_0.1.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-kv postgresql-18-pg-kv_0.1.0-2PGSTY~trixie_arm64.deb pigsty 0.1.0 190.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kv/postgresql-18-pg-kv_0.1.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-kv postgresql-18-pg-kv_0.1.0-2PGSTY~jammy_amd64.deb pigsty 0.1.0 232.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kv/postgresql-18-pg-kv_0.1.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-kv postgresql-18-pg-kv_0.1.0-2PGSTY~jammy_arm64.deb pigsty 0.1.0 219.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kv/postgresql-18-pg-kv_0.1.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-kv postgresql-18-pg-kv_0.1.0-2PGSTY~noble_amd64.deb pigsty 0.1.0 230.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kv/postgresql-18-pg-kv_0.1.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-kv postgresql-18-pg-kv_0.1.0-2PGSTY~noble_arm64.deb pigsty 0.1.0 219.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kv/postgresql-18-pg-kv_0.1.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-kv postgresql-18-pg-kv_0.1.0-2PGSTY~resolute_amd64.deb pigsty 0.1.0 229.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kv/postgresql-18-pg-kv_0.1.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-kv postgresql-18-pg-kv_0.1.0-2PGSTY~resolute_arm64.deb pigsty 0.1.0 218.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kv/postgresql-18-pg-kv_0.1.0-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_kv_17 pg_kv_17-0.1.0-1PGSTY.el8.x86_64.rpm pigsty 0.1.0 242.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_kv_17-0.1.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_kv_17 pg_kv_17-0.1.0-1PGSTY.el8.aarch64.rpm pigsty 0.1.0 213.3KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_kv_17-0.1.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_kv_17 pg_kv_17-0.1.0-1PGSTY.el9.x86_64.rpm pigsty 0.1.0 246.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_kv_17-0.1.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_kv_17 pg_kv_17-0.1.0-1PGSTY.el9.aarch64.rpm pigsty 0.1.0 229.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_kv_17-0.1.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_kv_17 pg_kv_17-0.1.0-1PGSTY.el10.x86_64.rpm pigsty 0.1.0 246.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_kv_17-0.1.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_kv_17 pg_kv_17-0.1.0-1PGSTY.el10.aarch64.rpm pigsty 0.1.0 229.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_kv_17-0.1.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-kv postgresql-17-pg-kv_0.1.0-1PGSTY~bookworm_amd64.deb pigsty 0.1.0 209.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kv/postgresql-17-pg-kv_0.1.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-kv postgresql-17-pg-kv_0.1.0-1PGSTY~bookworm_arm64.deb pigsty 0.1.0 181.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kv/postgresql-17-pg-kv_0.1.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-kv postgresql-17-pg-kv_0.1.0-1PGSTY~trixie_amd64.deb pigsty 0.1.0 209.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kv/postgresql-17-pg-kv_0.1.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-kv postgresql-17-pg-kv_0.1.0-1PGSTY~trixie_arm64.deb pigsty 0.1.0 181.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kv/postgresql-17-pg-kv_0.1.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-kv postgresql-17-pg-kv_0.1.0-1PGSTY~jammy_amd64.deb pigsty 0.1.0 224.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kv/postgresql-17-pg-kv_0.1.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-kv postgresql-17-pg-kv_0.1.0-1PGSTY~jammy_arm64.deb pigsty 0.1.0 208.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kv/postgresql-17-pg-kv_0.1.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-kv postgresql-17-pg-kv_0.1.0-1PGSTY~noble_amd64.deb pigsty 0.1.0 223.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kv/postgresql-17-pg-kv_0.1.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-kv postgresql-17-pg-kv_0.1.0-1PGSTY~noble_arm64.deb pigsty 0.1.0 206.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kv/postgresql-17-pg-kv_0.1.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-kv postgresql-17-pg-kv_0.1.0-1PGSTY~resolute_amd64.deb pigsty 0.1.0 223.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kv/postgresql-17-pg-kv_0.1.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-kv postgresql-17-pg-kv_0.1.0-1PGSTY~resolute_arm64.deb pigsty 0.1.0 206.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kv/postgresql-17-pg-kv_0.1.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_kv_17 pg_kv_17-0.1.0-2PGSTY.el9.x86_64.rpm pigsty 0.1.0 296.9KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_kv_17-0.1.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_kv_17 pg_kv_17-0.1.0-2PGSTY.el9.aarch64.rpm pigsty 0.1.0 289.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_kv_17-0.1.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_kv_17 pg_kv_17-0.1.0-2PGSTY.el10.x86_64.rpm pigsty 0.1.0 297.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_kv_17-0.1.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_kv_17 pg_kv_17-0.1.0-2PGSTY.el10.aarch64.rpm pigsty 0.1.0 290.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_kv_17-0.1.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-kv postgresql-17-pg-kv_0.1.0-2PGSTY~bookworm_amd64.deb pigsty 0.1.0 214.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kv/postgresql-17-pg-kv_0.1.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-kv postgresql-17-pg-kv_0.1.0-2PGSTY~bookworm_arm64.deb pigsty 0.1.0 189.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kv/postgresql-17-pg-kv_0.1.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-kv postgresql-17-pg-kv_0.1.0-2PGSTY~trixie_amd64.deb pigsty 0.1.0 213.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kv/postgresql-17-pg-kv_0.1.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-kv postgresql-17-pg-kv_0.1.0-2PGSTY~trixie_arm64.deb pigsty 0.1.0 188.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kv/postgresql-17-pg-kv_0.1.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-kv postgresql-17-pg-kv_0.1.0-2PGSTY~jammy_amd64.deb pigsty 0.1.0 230.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kv/postgresql-17-pg-kv_0.1.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-kv postgresql-17-pg-kv_0.1.0-2PGSTY~jammy_arm64.deb pigsty 0.1.0 216.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kv/postgresql-17-pg-kv_0.1.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-kv postgresql-17-pg-kv_0.1.0-2PGSTY~noble_amd64.deb pigsty 0.1.0 228.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kv/postgresql-17-pg-kv_0.1.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-kv postgresql-17-pg-kv_0.1.0-2PGSTY~noble_arm64.deb pigsty 0.1.0 216.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kv/postgresql-17-pg-kv_0.1.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-kv postgresql-17-pg-kv_0.1.0-2PGSTY~resolute_amd64.deb pigsty 0.1.0 227.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kv/postgresql-17-pg-kv_0.1.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-kv postgresql-17-pg-kv_0.1.0-2PGSTY~resolute_arm64.deb pigsty 0.1.0 215.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kv/postgresql-17-pg-kv_0.1.0-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_kv_16 pg_kv_16-0.1.0-1PGSTY.el8.x86_64.rpm pigsty 0.1.0 242.2KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_kv_16-0.1.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_kv_16 pg_kv_16-0.1.0-1PGSTY.el8.aarch64.rpm pigsty 0.1.0 213.3KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_kv_16-0.1.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_kv_16 pg_kv_16-0.1.0-1PGSTY.el9.x86_64.rpm pigsty 0.1.0 246.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_kv_16-0.1.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_kv_16 pg_kv_16-0.1.0-1PGSTY.el9.aarch64.rpm pigsty 0.1.0 229.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_kv_16-0.1.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_kv_16 pg_kv_16-0.1.0-1PGSTY.el10.x86_64.rpm pigsty 0.1.0 246.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_kv_16-0.1.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_kv_16 pg_kv_16-0.1.0-1PGSTY.el10.aarch64.rpm pigsty 0.1.0 229.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_kv_16-0.1.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-kv postgresql-16-pg-kv_0.1.0-1PGSTY~bookworm_amd64.deb pigsty 0.1.0 209.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kv/postgresql-16-pg-kv_0.1.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-kv postgresql-16-pg-kv_0.1.0-1PGSTY~bookworm_arm64.deb pigsty 0.1.0 181.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kv/postgresql-16-pg-kv_0.1.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-kv postgresql-16-pg-kv_0.1.0-1PGSTY~trixie_amd64.deb pigsty 0.1.0 209.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kv/postgresql-16-pg-kv_0.1.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-kv postgresql-16-pg-kv_0.1.0-1PGSTY~trixie_arm64.deb pigsty 0.1.0 181.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kv/postgresql-16-pg-kv_0.1.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-kv postgresql-16-pg-kv_0.1.0-1PGSTY~jammy_amd64.deb pigsty 0.1.0 224.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kv/postgresql-16-pg-kv_0.1.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-kv postgresql-16-pg-kv_0.1.0-1PGSTY~jammy_arm64.deb pigsty 0.1.0 208.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kv/postgresql-16-pg-kv_0.1.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-kv postgresql-16-pg-kv_0.1.0-1PGSTY~noble_amd64.deb pigsty 0.1.0 223.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kv/postgresql-16-pg-kv_0.1.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-kv postgresql-16-pg-kv_0.1.0-1PGSTY~noble_arm64.deb pigsty 0.1.0 206.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kv/postgresql-16-pg-kv_0.1.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-kv postgresql-16-pg-kv_0.1.0-1PGSTY~resolute_amd64.deb pigsty 0.1.0 223.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kv/postgresql-16-pg-kv_0.1.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-kv postgresql-16-pg-kv_0.1.0-1PGSTY~resolute_arm64.deb pigsty 0.1.0 205.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kv/postgresql-16-pg-kv_0.1.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_kv_16 pg_kv_16-0.1.0-2PGSTY.el9.x86_64.rpm pigsty 0.1.0 294.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_kv_16-0.1.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_kv_16 pg_kv_16-0.1.0-2PGSTY.el9.aarch64.rpm pigsty 0.1.0 287.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_kv_16-0.1.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_kv_16 pg_kv_16-0.1.0-2PGSTY.el10.x86_64.rpm pigsty 0.1.0 294.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_kv_16-0.1.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_kv_16 pg_kv_16-0.1.0-2PGSTY.el10.aarch64.rpm pigsty 0.1.0 288.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_kv_16-0.1.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-kv postgresql-16-pg-kv_0.1.0-2PGSTY~bookworm_amd64.deb pigsty 0.1.0 212.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kv/postgresql-16-pg-kv_0.1.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-kv postgresql-16-pg-kv_0.1.0-2PGSTY~bookworm_arm64.deb pigsty 0.1.0 187.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kv/postgresql-16-pg-kv_0.1.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-kv postgresql-16-pg-kv_0.1.0-2PGSTY~trixie_amd64.deb pigsty 0.1.0 212.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kv/postgresql-16-pg-kv_0.1.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-kv postgresql-16-pg-kv_0.1.0-2PGSTY~trixie_arm64.deb pigsty 0.1.0 188.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kv/postgresql-16-pg-kv_0.1.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-kv postgresql-16-pg-kv_0.1.0-2PGSTY~jammy_amd64.deb pigsty 0.1.0 228.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kv/postgresql-16-pg-kv_0.1.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-kv postgresql-16-pg-kv_0.1.0-2PGSTY~jammy_arm64.deb pigsty 0.1.0 215.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kv/postgresql-16-pg-kv_0.1.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-kv postgresql-16-pg-kv_0.1.0-2PGSTY~noble_amd64.deb pigsty 0.1.0 226.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kv/postgresql-16-pg-kv_0.1.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-kv postgresql-16-pg-kv_0.1.0-2PGSTY~noble_arm64.deb pigsty 0.1.0 214.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kv/postgresql-16-pg-kv_0.1.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-kv postgresql-16-pg-kv_0.1.0-2PGSTY~resolute_amd64.deb pigsty 0.1.0 226.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kv/postgresql-16-pg-kv_0.1.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-kv postgresql-16-pg-kv_0.1.0-2PGSTY~resolute_arm64.deb pigsty 0.1.0 214.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kv/postgresql-16-pg-kv_0.1.0-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_kv_15 pg_kv_15-0.1.0-1PGSTY.el8.x86_64.rpm pigsty 0.1.0 242.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_kv_15-0.1.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pg_kv_15 pg_kv_15-0.1.0-1PGSTY.el8.aarch64.rpm pigsty 0.1.0 213.3KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_kv_15-0.1.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_kv_15 pg_kv_15-0.1.0-1PGSTY.el9.x86_64.rpm pigsty 0.1.0 246.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_kv_15-0.1.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_kv_15 pg_kv_15-0.1.0-1PGSTY.el9.aarch64.rpm pigsty 0.1.0 229.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_kv_15-0.1.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_kv_15 pg_kv_15-0.1.0-1PGSTY.el10.x86_64.rpm pigsty 0.1.0 246.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_kv_15-0.1.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_kv_15 pg_kv_15-0.1.0-1PGSTY.el10.aarch64.rpm pigsty 0.1.0 229.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_kv_15-0.1.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pg-kv postgresql-15-pg-kv_0.1.0-1PGSTY~bookworm_amd64.deb pigsty 0.1.0 209.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kv/postgresql-15-pg-kv_0.1.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pg-kv postgresql-15-pg-kv_0.1.0-1PGSTY~bookworm_arm64.deb pigsty 0.1.0 181.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kv/postgresql-15-pg-kv_0.1.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pg-kv postgresql-15-pg-kv_0.1.0-1PGSTY~trixie_amd64.deb pigsty 0.1.0 209.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kv/postgresql-15-pg-kv_0.1.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pg-kv postgresql-15-pg-kv_0.1.0-1PGSTY~trixie_arm64.deb pigsty 0.1.0 181.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kv/postgresql-15-pg-kv_0.1.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pg-kv postgresql-15-pg-kv_0.1.0-1PGSTY~jammy_amd64.deb pigsty 0.1.0 224.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kv/postgresql-15-pg-kv_0.1.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pg-kv postgresql-15-pg-kv_0.1.0-1PGSTY~jammy_arm64.deb pigsty 0.1.0 208.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kv/postgresql-15-pg-kv_0.1.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pg-kv postgresql-15-pg-kv_0.1.0-1PGSTY~noble_amd64.deb pigsty 0.1.0 223.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kv/postgresql-15-pg-kv_0.1.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pg-kv postgresql-15-pg-kv_0.1.0-1PGSTY~noble_arm64.deb pigsty 0.1.0 206.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kv/postgresql-15-pg-kv_0.1.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pg-kv postgresql-15-pg-kv_0.1.0-1PGSTY~resolute_amd64.deb pigsty 0.1.0 223.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kv/postgresql-15-pg-kv_0.1.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pg-kv postgresql-15-pg-kv_0.1.0-1PGSTY~resolute_arm64.deb pigsty 0.1.0 205.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kv/postgresql-15-pg-kv_0.1.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pg_kv_15 pg_kv_15-0.1.0-2PGSTY.el9.x86_64.rpm pigsty 0.1.0 288.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_kv_15-0.1.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_kv_15 pg_kv_15-0.1.0-2PGSTY.el9.aarch64.rpm pigsty 0.1.0 281.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_kv_15-0.1.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_kv_15 pg_kv_15-0.1.0-2PGSTY.el10.x86_64.rpm pigsty 0.1.0 288.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_kv_15-0.1.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_kv_15 pg_kv_15-0.1.0-2PGSTY.el10.aarch64.rpm pigsty 0.1.0 281.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_kv_15-0.1.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pg-kv postgresql-15-pg-kv_0.1.0-2PGSTY~bookworm_amd64.deb pigsty 0.1.0 209.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kv/postgresql-15-pg-kv_0.1.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-kv postgresql-15-pg-kv_0.1.0-2PGSTY~bookworm_arm64.deb pigsty 0.1.0 185.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kv/postgresql-15-pg-kv_0.1.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-kv postgresql-15-pg-kv_0.1.0-2PGSTY~trixie_amd64.deb pigsty 0.1.0 209.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kv/postgresql-15-pg-kv_0.1.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-kv postgresql-15-pg-kv_0.1.0-2PGSTY~trixie_arm64.deb pigsty 0.1.0 185.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kv/postgresql-15-pg-kv_0.1.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-kv postgresql-15-pg-kv_0.1.0-2PGSTY~jammy_amd64.deb pigsty 0.1.0 224.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kv/postgresql-15-pg-kv_0.1.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-kv postgresql-15-pg-kv_0.1.0-2PGSTY~jammy_arm64.deb pigsty 0.1.0 212.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kv/postgresql-15-pg-kv_0.1.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-kv postgresql-15-pg-kv_0.1.0-2PGSTY~noble_amd64.deb pigsty 0.1.0 223.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kv/postgresql-15-pg-kv_0.1.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-kv postgresql-15-pg-kv_0.1.0-2PGSTY~noble_arm64.deb pigsty 0.1.0 211.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kv/postgresql-15-pg-kv_0.1.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-kv postgresql-15-pg-kv_0.1.0-2PGSTY~resolute_amd64.deb pigsty 0.1.0 222.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kv/postgresql-15-pg-kv_0.1.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-kv postgresql-15-pg-kv_0.1.0-2PGSTY~resolute_arm64.deb pigsty 0.1.0 211.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kv/postgresql-15-pg-kv_0.1.0-2PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -151,7 +165,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_kv;          # 当前活跃 PG 版本安装
+pig install pg_kv
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -181,7 +195,7 @@ apt install -y postgresql-15-pg-kv   # PG 15
 
 **预加载配置**：
 
-```bash
+```ini
 shared_preload_libraries = 'pg_kv';
 ```
 

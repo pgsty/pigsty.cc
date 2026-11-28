@@ -43,8 +43,8 @@ weight: 5200
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#admin) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_orphaned` | - |
-| [**RPM**](/ext/rpm#admin) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_orphaned_$v` | - |
-| [**DEB**](/ext/deb#admin) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-orphaned` | - |
+| [**RPM**](/ext/rpm#admin) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.0.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_orphaned_$v` | - |
+| [**DEB**](/ext/deb#admin) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.0.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-orphaned` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -52,98 +52,98 @@ weight: 5200
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
-| el9.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
-| el9.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
-| el10.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
-| el10.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
-| d12.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
-| d12.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
-| d13.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
-| d13.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
-| u22.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
-| u22.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
-| u24.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
-| u24.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
-| u26.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
-| u26.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
-@ el9.x86_64 19 pg_orphaned_19 pg_orphaned_19-1.0-2.git20260427.4e23c9cPGSTY.el9.x86_64.rpm pigsty 1.0 39.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_orphaned_19-1.0-2.git20260427.4e23c9cPGSTY.el9.x86_64.rpm
-@ el9.aarch64 19 pg_orphaned_19 pg_orphaned_19-1.0-2.git20260427.4e23c9cPGSTY.el9.aarch64.rpm pigsty 1.0 39.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_orphaned_19-1.0-2.git20260427.4e23c9cPGSTY.el9.aarch64.rpm
-@ el10.x86_64 19 pg_orphaned_19 pg_orphaned_19-1.0-2.git20260427.4e23c9cPGSTY.el10.x86_64.rpm pigsty 1.0 39.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_orphaned_19-1.0-2.git20260427.4e23c9cPGSTY.el10.x86_64.rpm
-@ el10.aarch64 19 pg_orphaned_19 pg_orphaned_19-1.0-2.git20260427.4e23c9cPGSTY.el10.aarch64.rpm pigsty 1.0 39.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_orphaned_19-1.0-2.git20260427.4e23c9cPGSTY.el10.aarch64.rpm
-@ d12.x86_64 19 postgresql-19-pg-orphaned postgresql-19-pg-orphaned_1.0+git20260427-1PGSTY~bookworm_amd64.deb pigsty 1.0 29.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-orphaned/postgresql-19-pg-orphaned_1.0+git20260427-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 19 postgresql-19-pg-orphaned postgresql-19-pg-orphaned_1.0+git20260427-1PGSTY~bookworm_arm64.deb pigsty 1.0 29.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-orphaned/postgresql-19-pg-orphaned_1.0+git20260427-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 19 postgresql-19-pg-orphaned postgresql-19-pg-orphaned_1.0+git20260427-1PGSTY~trixie_amd64.deb pigsty 1.0 29.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-orphaned/postgresql-19-pg-orphaned_1.0+git20260427-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 19 postgresql-19-pg-orphaned postgresql-19-pg-orphaned_1.0+git20260427-1PGSTY~trixie_arm64.deb pigsty 1.0 29.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-orphaned/postgresql-19-pg-orphaned_1.0+git20260427-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 19 postgresql-19-pg-orphaned postgresql-19-pg-orphaned_1.0+git20260427-1PGSTY~jammy_amd64.deb pigsty 1.0 31.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-orphaned/postgresql-19-pg-orphaned_1.0+git20260427-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 19 postgresql-19-pg-orphaned postgresql-19-pg-orphaned_1.0+git20260427-1PGSTY~jammy_arm64.deb pigsty 1.0 31.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-orphaned/postgresql-19-pg-orphaned_1.0+git20260427-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 19 postgresql-19-pg-orphaned postgresql-19-pg-orphaned_1.0+git20260427-1PGSTY~noble_amd64.deb pigsty 1.0 30.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-orphaned/postgresql-19-pg-orphaned_1.0+git20260427-1PGSTY~noble_amd64.deb
-@ u24.aarch64 19 postgresql-19-pg-orphaned postgresql-19-pg-orphaned_1.0+git20260427-1PGSTY~noble_arm64.deb pigsty 1.0 31.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-orphaned/postgresql-19-pg-orphaned_1.0+git20260427-1PGSTY~noble_arm64.deb
-@ u26.x86_64 19 postgresql-19-pg-orphaned postgresql-19-pg-orphaned_1.0+git20260427-1PGSTY~resolute_amd64.deb pigsty 1.0 30.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-orphaned/postgresql-19-pg-orphaned_1.0+git20260427-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 19 postgresql-19-pg-orphaned postgresql-19-pg-orphaned_1.0+git20260427-1PGSTY~resolute_arm64.deb pigsty 1.0 30.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-orphaned/postgresql-19-pg-orphaned_1.0+git20260427-1PGSTY~resolute_arm64.deb
+| el9.x86_64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 |
+| el9.aarch64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 |
+| el10.x86_64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 |
+| el10.aarch64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 |
+| d12.x86_64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 |
+| d12.aarch64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 |
+| d13.x86_64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 |
+| d13.aarch64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 |
+| u22.x86_64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 |
+| u22.aarch64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 |
+| u24.x86_64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 |
+| u24.aarch64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 |
+| u26.x86_64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 |
+| u26.aarch64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 |
+@ el9.x86_64 19 pg_orphaned_19 pg_orphaned_19-1.0.0-1PGSTY.el9.x86_64.rpm pigsty 1.0.0 39.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_orphaned_19-1.0.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_orphaned_19 pg_orphaned_19-1.0.0-1PGSTY.el9.aarch64.rpm pigsty 1.0.0 39.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_orphaned_19-1.0.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_orphaned_19 pg_orphaned_19-1.0.0-1PGSTY.el10.x86_64.rpm pigsty 1.0.0 39.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_orphaned_19-1.0.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_orphaned_19 pg_orphaned_19-1.0.0-1PGSTY.el10.aarch64.rpm pigsty 1.0.0 39.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_orphaned_19-1.0.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-orphaned postgresql-19-pg-orphaned_1.0.0-1PGSTY~bookworm_amd64.deb pigsty 1.0.0 29.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-orphaned/postgresql-19-pg-orphaned_1.0.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-orphaned postgresql-19-pg-orphaned_1.0.0-1PGSTY~bookworm_arm64.deb pigsty 1.0.0 29.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-orphaned/postgresql-19-pg-orphaned_1.0.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-orphaned postgresql-19-pg-orphaned_1.0.0-1PGSTY~trixie_amd64.deb pigsty 1.0.0 29.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-orphaned/postgresql-19-pg-orphaned_1.0.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-orphaned postgresql-19-pg-orphaned_1.0.0-1PGSTY~trixie_arm64.deb pigsty 1.0.0 29.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-orphaned/postgresql-19-pg-orphaned_1.0.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-orphaned postgresql-19-pg-orphaned_1.0.0-1PGSTY~jammy_amd64.deb pigsty 1.0.0 31.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-orphaned/postgresql-19-pg-orphaned_1.0.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-orphaned postgresql-19-pg-orphaned_1.0.0-1PGSTY~jammy_arm64.deb pigsty 1.0.0 31.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-orphaned/postgresql-19-pg-orphaned_1.0.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-orphaned postgresql-19-pg-orphaned_1.0.0-1PGSTY~noble_amd64.deb pigsty 1.0.0 30.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-orphaned/postgresql-19-pg-orphaned_1.0.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-orphaned postgresql-19-pg-orphaned_1.0.0-1PGSTY~noble_arm64.deb pigsty 1.0.0 31.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-orphaned/postgresql-19-pg-orphaned_1.0.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-orphaned postgresql-19-pg-orphaned_1.0.0-1PGSTY~resolute_amd64.deb pigsty 1.0.0 30.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-orphaned/postgresql-19-pg-orphaned_1.0.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-orphaned postgresql-19-pg-orphaned_1.0.0-1PGSTY~resolute_arm64.deb pigsty 1.0.0 30.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-orphaned/postgresql-19-pg-orphaned_1.0.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_orphaned_18 pg_orphaned_18-1.0-2.git20260427.4e23c9cPGSTY.el8.x86_64.rpm pigsty 1.0 38.6KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_orphaned_18-1.0-2.git20260427.4e23c9cPGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_orphaned_18 pg_orphaned_18-1.0-2.git20260427.4e23c9cPGSTY.el8.aarch64.rpm pigsty 1.0 38.4KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_orphaned_18-1.0-2.git20260427.4e23c9cPGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_orphaned_18 pg_orphaned_18-1.0-2.git20260427.4e23c9cPGSTY.el9.x86_64.rpm pigsty 1.0 39.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_orphaned_18-1.0-2.git20260427.4e23c9cPGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_orphaned_18 pg_orphaned_18-1.0-2.git20260427.4e23c9cPGSTY.el9.aarch64.rpm pigsty 1.0 39.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_orphaned_18-1.0-2.git20260427.4e23c9cPGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_orphaned_18 pg_orphaned_18-1.0-2.git20260427.4e23c9cPGSTY.el10.x86_64.rpm pigsty 1.0 39.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_orphaned_18-1.0-2.git20260427.4e23c9cPGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_orphaned_18 pg_orphaned_18-1.0-2.git20260427.4e23c9cPGSTY.el10.aarch64.rpm pigsty 1.0 39.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_orphaned_18-1.0-2.git20260427.4e23c9cPGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-orphaned postgresql-18-pg-orphaned_1.0+git20260427-1PGSTY~bookworm_amd64.deb pigsty 1.0 29.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-orphaned/postgresql-18-pg-orphaned_1.0+git20260427-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-orphaned postgresql-18-pg-orphaned_1.0+git20260427-1PGSTY~bookworm_arm64.deb pigsty 1.0 29.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-orphaned/postgresql-18-pg-orphaned_1.0+git20260427-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-orphaned postgresql-18-pg-orphaned_1.0+git20260427-1PGSTY~trixie_amd64.deb pigsty 1.0 29.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-orphaned/postgresql-18-pg-orphaned_1.0+git20260427-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-orphaned postgresql-18-pg-orphaned_1.0+git20260427-1PGSTY~trixie_arm64.deb pigsty 1.0 29.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-orphaned/postgresql-18-pg-orphaned_1.0+git20260427-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-orphaned postgresql-18-pg-orphaned_1.0+git20260427-1PGSTY~jammy_amd64.deb pigsty 1.0 31.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-orphaned/postgresql-18-pg-orphaned_1.0+git20260427-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-orphaned postgresql-18-pg-orphaned_1.0+git20260427-1PGSTY~jammy_arm64.deb pigsty 1.0 31.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-orphaned/postgresql-18-pg-orphaned_1.0+git20260427-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-orphaned postgresql-18-pg-orphaned_1.0+git20260427-1PGSTY~noble_amd64.deb pigsty 1.0 30.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-orphaned/postgresql-18-pg-orphaned_1.0+git20260427-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-orphaned postgresql-18-pg-orphaned_1.0+git20260427-1PGSTY~noble_arm64.deb pigsty 1.0 31.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-orphaned/postgresql-18-pg-orphaned_1.0+git20260427-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-orphaned postgresql-18-pg-orphaned_1.0+git20260427-1PGSTY~resolute_amd64.deb pigsty 1.0 30.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-orphaned/postgresql-18-pg-orphaned_1.0+git20260427-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-orphaned postgresql-18-pg-orphaned_1.0+git20260427-1PGSTY~resolute_arm64.deb pigsty 1.0 30.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-orphaned/postgresql-18-pg-orphaned_1.0+git20260427-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_orphaned_18 pg_orphaned_18-1.0.0-1PGSTY.el9.x86_64.rpm pigsty 1.0.0 39.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_orphaned_18-1.0.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_orphaned_18 pg_orphaned_18-1.0.0-1PGSTY.el9.aarch64.rpm pigsty 1.0.0 39.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_orphaned_18-1.0.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_orphaned_18 pg_orphaned_18-1.0.0-1PGSTY.el10.x86_64.rpm pigsty 1.0.0 39.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_orphaned_18-1.0.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_orphaned_18 pg_orphaned_18-1.0.0-1PGSTY.el10.aarch64.rpm pigsty 1.0.0 39.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_orphaned_18-1.0.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-orphaned postgresql-18-pg-orphaned_1.0.0-1PGSTY~bookworm_amd64.deb pigsty 1.0.0 29.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-orphaned/postgresql-18-pg-orphaned_1.0.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-orphaned postgresql-18-pg-orphaned_1.0.0-1PGSTY~bookworm_arm64.deb pigsty 1.0.0 29.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-orphaned/postgresql-18-pg-orphaned_1.0.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-orphaned postgresql-18-pg-orphaned_1.0.0-1PGSTY~trixie_amd64.deb pigsty 1.0.0 29.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-orphaned/postgresql-18-pg-orphaned_1.0.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-orphaned postgresql-18-pg-orphaned_1.0.0-1PGSTY~trixie_arm64.deb pigsty 1.0.0 29.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-orphaned/postgresql-18-pg-orphaned_1.0.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-orphaned postgresql-18-pg-orphaned_1.0.0-1PGSTY~jammy_amd64.deb pigsty 1.0.0 31.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-orphaned/postgresql-18-pg-orphaned_1.0.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-orphaned postgresql-18-pg-orphaned_1.0.0-1PGSTY~jammy_arm64.deb pigsty 1.0.0 31.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-orphaned/postgresql-18-pg-orphaned_1.0.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-orphaned postgresql-18-pg-orphaned_1.0.0-1PGSTY~noble_amd64.deb pigsty 1.0.0 30.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-orphaned/postgresql-18-pg-orphaned_1.0.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-orphaned postgresql-18-pg-orphaned_1.0.0-1PGSTY~noble_arm64.deb pigsty 1.0.0 31.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-orphaned/postgresql-18-pg-orphaned_1.0.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-orphaned postgresql-18-pg-orphaned_1.0.0-1PGSTY~resolute_amd64.deb pigsty 1.0.0 30.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-orphaned/postgresql-18-pg-orphaned_1.0.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-orphaned postgresql-18-pg-orphaned_1.0.0-1PGSTY~resolute_arm64.deb pigsty 1.0.0 30.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-orphaned/postgresql-18-pg-orphaned_1.0.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_orphaned_17 pg_orphaned_17-1.0-2.git20260427.4e23c9cPGSTY.el8.x86_64.rpm pigsty 1.0 38.5KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_orphaned_17-1.0-2.git20260427.4e23c9cPGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_orphaned_17 pg_orphaned_17-1.0-2.git20260427.4e23c9cPGSTY.el8.aarch64.rpm pigsty 1.0 38.3KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_orphaned_17-1.0-2.git20260427.4e23c9cPGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_orphaned_17 pg_orphaned_17-1.0-2.git20260427.4e23c9cPGSTY.el9.x86_64.rpm pigsty 1.0 39.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_orphaned_17-1.0-2.git20260427.4e23c9cPGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_orphaned_17 pg_orphaned_17-1.0-2.git20260427.4e23c9cPGSTY.el9.aarch64.rpm pigsty 1.0 39.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_orphaned_17-1.0-2.git20260427.4e23c9cPGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_orphaned_17 pg_orphaned_17-1.0-2.git20260427.4e23c9cPGSTY.el10.x86_64.rpm pigsty 1.0 39.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_orphaned_17-1.0-2.git20260427.4e23c9cPGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_orphaned_17 pg_orphaned_17-1.0-2.git20260427.4e23c9cPGSTY.el10.aarch64.rpm pigsty 1.0 39.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_orphaned_17-1.0-2.git20260427.4e23c9cPGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-orphaned postgresql-17-pg-orphaned_1.0+git20260427-1PGSTY~bookworm_amd64.deb pigsty 1.0 29.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-orphaned/postgresql-17-pg-orphaned_1.0+git20260427-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-orphaned postgresql-17-pg-orphaned_1.0+git20260427-1PGSTY~bookworm_arm64.deb pigsty 1.0 29.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-orphaned/postgresql-17-pg-orphaned_1.0+git20260427-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-orphaned postgresql-17-pg-orphaned_1.0+git20260427-1PGSTY~trixie_amd64.deb pigsty 1.0 29.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-orphaned/postgresql-17-pg-orphaned_1.0+git20260427-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-orphaned postgresql-17-pg-orphaned_1.0+git20260427-1PGSTY~trixie_arm64.deb pigsty 1.0 29.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-orphaned/postgresql-17-pg-orphaned_1.0+git20260427-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-orphaned postgresql-17-pg-orphaned_1.0+git20260427-1PGSTY~jammy_amd64.deb pigsty 1.0 35.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-orphaned/postgresql-17-pg-orphaned_1.0+git20260427-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-orphaned postgresql-17-pg-orphaned_1.0+git20260427-1PGSTY~jammy_arm64.deb pigsty 1.0 35.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-orphaned/postgresql-17-pg-orphaned_1.0+git20260427-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-orphaned postgresql-17-pg-orphaned_1.0+git20260427-1PGSTY~noble_amd64.deb pigsty 1.0 30.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-orphaned/postgresql-17-pg-orphaned_1.0+git20260427-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-orphaned postgresql-17-pg-orphaned_1.0+git20260427-1PGSTY~noble_arm64.deb pigsty 1.0 31.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-orphaned/postgresql-17-pg-orphaned_1.0+git20260427-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-orphaned postgresql-17-pg-orphaned_1.0+git20260427-1PGSTY~resolute_amd64.deb pigsty 1.0 30.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-orphaned/postgresql-17-pg-orphaned_1.0+git20260427-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-orphaned postgresql-17-pg-orphaned_1.0+git20260427-1PGSTY~resolute_arm64.deb pigsty 1.0 30.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-orphaned/postgresql-17-pg-orphaned_1.0+git20260427-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_orphaned_17 pg_orphaned_17-1.0.0-1PGSTY.el9.x86_64.rpm pigsty 1.0.0 39.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_orphaned_17-1.0.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_orphaned_17 pg_orphaned_17-1.0.0-1PGSTY.el9.aarch64.rpm pigsty 1.0.0 39.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_orphaned_17-1.0.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_orphaned_17 pg_orphaned_17-1.0.0-1PGSTY.el10.x86_64.rpm pigsty 1.0.0 39.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_orphaned_17-1.0.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_orphaned_17 pg_orphaned_17-1.0.0-1PGSTY.el10.aarch64.rpm pigsty 1.0.0 39.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_orphaned_17-1.0.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-orphaned postgresql-17-pg-orphaned_1.0.0-1PGSTY~bookworm_amd64.deb pigsty 1.0.0 29.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-orphaned/postgresql-17-pg-orphaned_1.0.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-orphaned postgresql-17-pg-orphaned_1.0.0-1PGSTY~bookworm_arm64.deb pigsty 1.0.0 29.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-orphaned/postgresql-17-pg-orphaned_1.0.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-orphaned postgresql-17-pg-orphaned_1.0.0-1PGSTY~trixie_amd64.deb pigsty 1.0.0 29.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-orphaned/postgresql-17-pg-orphaned_1.0.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-orphaned postgresql-17-pg-orphaned_1.0.0-1PGSTY~trixie_arm64.deb pigsty 1.0.0 29.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-orphaned/postgresql-17-pg-orphaned_1.0.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-orphaned postgresql-17-pg-orphaned_1.0.0-1PGSTY~jammy_amd64.deb pigsty 1.0.0 35.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-orphaned/postgresql-17-pg-orphaned_1.0.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-orphaned postgresql-17-pg-orphaned_1.0.0-1PGSTY~jammy_arm64.deb pigsty 1.0.0 35.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-orphaned/postgresql-17-pg-orphaned_1.0.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-orphaned postgresql-17-pg-orphaned_1.0.0-1PGSTY~noble_amd64.deb pigsty 1.0.0 30.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-orphaned/postgresql-17-pg-orphaned_1.0.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-orphaned postgresql-17-pg-orphaned_1.0.0-1PGSTY~noble_arm64.deb pigsty 1.0.0 31.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-orphaned/postgresql-17-pg-orphaned_1.0.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-orphaned postgresql-17-pg-orphaned_1.0.0-1PGSTY~resolute_amd64.deb pigsty 1.0.0 30.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-orphaned/postgresql-17-pg-orphaned_1.0.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-orphaned postgresql-17-pg-orphaned_1.0.0-1PGSTY~resolute_arm64.deb pigsty 1.0.0 30.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-orphaned/postgresql-17-pg-orphaned_1.0.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_orphaned_16 pg_orphaned_16-1.0-2.git20260427.4e23c9cPGSTY.el8.x86_64.rpm pigsty 1.0 38.6KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_orphaned_16-1.0-2.git20260427.4e23c9cPGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_orphaned_16 pg_orphaned_16-1.0-2.git20260427.4e23c9cPGSTY.el8.aarch64.rpm pigsty 1.0 38.3KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_orphaned_16-1.0-2.git20260427.4e23c9cPGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_orphaned_16 pg_orphaned_16-1.0-2.git20260427.4e23c9cPGSTY.el9.x86_64.rpm pigsty 1.0 39.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_orphaned_16-1.0-2.git20260427.4e23c9cPGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_orphaned_16 pg_orphaned_16-1.0-2.git20260427.4e23c9cPGSTY.el9.aarch64.rpm pigsty 1.0 39.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_orphaned_16-1.0-2.git20260427.4e23c9cPGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_orphaned_16 pg_orphaned_16-1.0-2.git20260427.4e23c9cPGSTY.el10.x86_64.rpm pigsty 1.0 39.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_orphaned_16-1.0-2.git20260427.4e23c9cPGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_orphaned_16 pg_orphaned_16-1.0-2.git20260427.4e23c9cPGSTY.el10.aarch64.rpm pigsty 1.0 39.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_orphaned_16-1.0-2.git20260427.4e23c9cPGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-orphaned postgresql-16-pg-orphaned_1.0+git20260427-1PGSTY~bookworm_amd64.deb pigsty 1.0 29.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-orphaned/postgresql-16-pg-orphaned_1.0+git20260427-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-orphaned postgresql-16-pg-orphaned_1.0+git20260427-1PGSTY~bookworm_arm64.deb pigsty 1.0 29.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-orphaned/postgresql-16-pg-orphaned_1.0+git20260427-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-orphaned postgresql-16-pg-orphaned_1.0+git20260427-1PGSTY~trixie_amd64.deb pigsty 1.0 29.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-orphaned/postgresql-16-pg-orphaned_1.0+git20260427-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-orphaned postgresql-16-pg-orphaned_1.0+git20260427-1PGSTY~trixie_arm64.deb pigsty 1.0 29.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-orphaned/postgresql-16-pg-orphaned_1.0+git20260427-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-orphaned postgresql-16-pg-orphaned_1.0+git20260427-1PGSTY~jammy_amd64.deb pigsty 1.0 35.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-orphaned/postgresql-16-pg-orphaned_1.0+git20260427-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-orphaned postgresql-16-pg-orphaned_1.0+git20260427-1PGSTY~jammy_arm64.deb pigsty 1.0 35.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-orphaned/postgresql-16-pg-orphaned_1.0+git20260427-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-orphaned postgresql-16-pg-orphaned_1.0+git20260427-1PGSTY~noble_amd64.deb pigsty 1.0 30.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-orphaned/postgresql-16-pg-orphaned_1.0+git20260427-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-orphaned postgresql-16-pg-orphaned_1.0+git20260427-1PGSTY~noble_arm64.deb pigsty 1.0 31.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-orphaned/postgresql-16-pg-orphaned_1.0+git20260427-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-orphaned postgresql-16-pg-orphaned_1.0+git20260427-1PGSTY~resolute_amd64.deb pigsty 1.0 30.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-orphaned/postgresql-16-pg-orphaned_1.0+git20260427-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-orphaned postgresql-16-pg-orphaned_1.0+git20260427-1PGSTY~resolute_arm64.deb pigsty 1.0 30.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-orphaned/postgresql-16-pg-orphaned_1.0+git20260427-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_orphaned_16 pg_orphaned_16-1.0.0-1PGSTY.el9.x86_64.rpm pigsty 1.0.0 39.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_orphaned_16-1.0.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_orphaned_16 pg_orphaned_16-1.0.0-1PGSTY.el9.aarch64.rpm pigsty 1.0.0 39.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_orphaned_16-1.0.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_orphaned_16 pg_orphaned_16-1.0.0-1PGSTY.el10.x86_64.rpm pigsty 1.0.0 39.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_orphaned_16-1.0.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_orphaned_16 pg_orphaned_16-1.0.0-1PGSTY.el10.aarch64.rpm pigsty 1.0.0 39.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_orphaned_16-1.0.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-orphaned postgresql-16-pg-orphaned_1.0.0-1PGSTY~bookworm_amd64.deb pigsty 1.0.0 29.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-orphaned/postgresql-16-pg-orphaned_1.0.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-orphaned postgresql-16-pg-orphaned_1.0.0-1PGSTY~bookworm_arm64.deb pigsty 1.0.0 29.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-orphaned/postgresql-16-pg-orphaned_1.0.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-orphaned postgresql-16-pg-orphaned_1.0.0-1PGSTY~trixie_amd64.deb pigsty 1.0.0 29.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-orphaned/postgresql-16-pg-orphaned_1.0.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-orphaned postgresql-16-pg-orphaned_1.0.0-1PGSTY~trixie_arm64.deb pigsty 1.0.0 29.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-orphaned/postgresql-16-pg-orphaned_1.0.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-orphaned postgresql-16-pg-orphaned_1.0.0-1PGSTY~jammy_amd64.deb pigsty 1.0.0 35.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-orphaned/postgresql-16-pg-orphaned_1.0.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-orphaned postgresql-16-pg-orphaned_1.0.0-1PGSTY~jammy_arm64.deb pigsty 1.0.0 35.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-orphaned/postgresql-16-pg-orphaned_1.0.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-orphaned postgresql-16-pg-orphaned_1.0.0-1PGSTY~noble_amd64.deb pigsty 1.0.0 30.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-orphaned/postgresql-16-pg-orphaned_1.0.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-orphaned postgresql-16-pg-orphaned_1.0.0-1PGSTY~noble_arm64.deb pigsty 1.0.0 31.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-orphaned/postgresql-16-pg-orphaned_1.0.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-orphaned postgresql-16-pg-orphaned_1.0.0-1PGSTY~resolute_amd64.deb pigsty 1.0.0 30.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-orphaned/postgresql-16-pg-orphaned_1.0.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-orphaned postgresql-16-pg-orphaned_1.0.0-1PGSTY~resolute_arm64.deb pigsty 1.0.0 30.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-orphaned/postgresql-16-pg-orphaned_1.0.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_orphaned_15 pg_orphaned_15-1.0-2.git20260427.4e23c9cPGSTY.el8.x86_64.rpm pigsty 1.0 38.5KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_orphaned_15-1.0-2.git20260427.4e23c9cPGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pg_orphaned_15 pg_orphaned_15-1.0-2.git20260427.4e23c9cPGSTY.el8.aarch64.rpm pigsty 1.0 38.3KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_orphaned_15-1.0-2.git20260427.4e23c9cPGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_orphaned_15 pg_orphaned_15-1.0-2.git20260427.4e23c9cPGSTY.el9.x86_64.rpm pigsty 1.0 39.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_orphaned_15-1.0-2.git20260427.4e23c9cPGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_orphaned_15 pg_orphaned_15-1.0-2.git20260427.4e23c9cPGSTY.el9.aarch64.rpm pigsty 1.0 39.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_orphaned_15-1.0-2.git20260427.4e23c9cPGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_orphaned_15 pg_orphaned_15-1.0-2.git20260427.4e23c9cPGSTY.el10.x86_64.rpm pigsty 1.0 39.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_orphaned_15-1.0-2.git20260427.4e23c9cPGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_orphaned_15 pg_orphaned_15-1.0-2.git20260427.4e23c9cPGSTY.el10.aarch64.rpm pigsty 1.0 39.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_orphaned_15-1.0-2.git20260427.4e23c9cPGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pg-orphaned postgresql-15-pg-orphaned_1.0+git20260427-1PGSTY~bookworm_amd64.deb pigsty 1.0 29.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-orphaned/postgresql-15-pg-orphaned_1.0+git20260427-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pg-orphaned postgresql-15-pg-orphaned_1.0+git20260427-1PGSTY~bookworm_arm64.deb pigsty 1.0 29.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-orphaned/postgresql-15-pg-orphaned_1.0+git20260427-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pg-orphaned postgresql-15-pg-orphaned_1.0+git20260427-1PGSTY~trixie_amd64.deb pigsty 1.0 29.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-orphaned/postgresql-15-pg-orphaned_1.0+git20260427-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pg-orphaned postgresql-15-pg-orphaned_1.0+git20260427-1PGSTY~trixie_arm64.deb pigsty 1.0 29.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-orphaned/postgresql-15-pg-orphaned_1.0+git20260427-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pg-orphaned postgresql-15-pg-orphaned_1.0+git20260427-1PGSTY~jammy_amd64.deb pigsty 1.0 35.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-orphaned/postgresql-15-pg-orphaned_1.0+git20260427-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pg-orphaned postgresql-15-pg-orphaned_1.0+git20260427-1PGSTY~jammy_arm64.deb pigsty 1.0 35.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-orphaned/postgresql-15-pg-orphaned_1.0+git20260427-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pg-orphaned postgresql-15-pg-orphaned_1.0+git20260427-1PGSTY~noble_amd64.deb pigsty 1.0 30.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-orphaned/postgresql-15-pg-orphaned_1.0+git20260427-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pg-orphaned postgresql-15-pg-orphaned_1.0+git20260427-1PGSTY~noble_arm64.deb pigsty 1.0 31.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-orphaned/postgresql-15-pg-orphaned_1.0+git20260427-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pg-orphaned postgresql-15-pg-orphaned_1.0+git20260427-1PGSTY~resolute_amd64.deb pigsty 1.0 30.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-orphaned/postgresql-15-pg-orphaned_1.0+git20260427-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pg-orphaned postgresql-15-pg-orphaned_1.0+git20260427-1PGSTY~resolute_arm64.deb pigsty 1.0 30.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-orphaned/postgresql-15-pg-orphaned_1.0+git20260427-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pg_orphaned_15 pg_orphaned_15-1.0.0-1PGSTY.el9.x86_64.rpm pigsty 1.0.0 39.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_orphaned_15-1.0.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_orphaned_15 pg_orphaned_15-1.0.0-1PGSTY.el9.aarch64.rpm pigsty 1.0.0 39.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_orphaned_15-1.0.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_orphaned_15 pg_orphaned_15-1.0.0-1PGSTY.el10.x86_64.rpm pigsty 1.0.0 39.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_orphaned_15-1.0.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_orphaned_15 pg_orphaned_15-1.0.0-1PGSTY.el10.aarch64.rpm pigsty 1.0.0 39.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_orphaned_15-1.0.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pg-orphaned postgresql-15-pg-orphaned_1.0.0-1PGSTY~bookworm_amd64.deb pigsty 1.0.0 29.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-orphaned/postgresql-15-pg-orphaned_1.0.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-orphaned postgresql-15-pg-orphaned_1.0.0-1PGSTY~bookworm_arm64.deb pigsty 1.0.0 29.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-orphaned/postgresql-15-pg-orphaned_1.0.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-orphaned postgresql-15-pg-orphaned_1.0.0-1PGSTY~trixie_amd64.deb pigsty 1.0.0 29.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-orphaned/postgresql-15-pg-orphaned_1.0.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-orphaned postgresql-15-pg-orphaned_1.0.0-1PGSTY~trixie_arm64.deb pigsty 1.0.0 29.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-orphaned/postgresql-15-pg-orphaned_1.0.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-orphaned postgresql-15-pg-orphaned_1.0.0-1PGSTY~jammy_amd64.deb pigsty 1.0.0 35.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-orphaned/postgresql-15-pg-orphaned_1.0.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-orphaned postgresql-15-pg-orphaned_1.0.0-1PGSTY~jammy_arm64.deb pigsty 1.0.0 35.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-orphaned/postgresql-15-pg-orphaned_1.0.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-orphaned postgresql-15-pg-orphaned_1.0.0-1PGSTY~noble_amd64.deb pigsty 1.0.0 30.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-orphaned/postgresql-15-pg-orphaned_1.0.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-orphaned postgresql-15-pg-orphaned_1.0.0-1PGSTY~noble_arm64.deb pigsty 1.0.0 31.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-orphaned/postgresql-15-pg-orphaned_1.0.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-orphaned postgresql-15-pg-orphaned_1.0.0-1PGSTY~resolute_amd64.deb pigsty 1.0.0 30.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-orphaned/postgresql-15-pg-orphaned_1.0.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-orphaned postgresql-15-pg-orphaned_1.0.0-1PGSTY~resolute_arm64.deb pigsty 1.0.0 30.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-orphaned/postgresql-15-pg-orphaned_1.0.0-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -166,7 +166,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_orphaned;          # 当前活跃 PG 版本安装
+pig install pg_orphaned
 ```
 
 ```bash {tab="pig" value="pig"}

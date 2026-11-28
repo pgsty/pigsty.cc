@@ -166,7 +166,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install session_variable;          # 当前活跃 PG 版本安装
+pig install session_variable
 ```
 
 ```bash {tab="pig" value="pig"}

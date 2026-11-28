@@ -45,7 +45,7 @@ weight: 1521
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#gis) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `1.2.5` | {{< pgvers "19,18,17,16,15" >}} | `pointcloud` | `postgis`, `pointcloud` |
 | [**RPM**](/ext/rpm#gis) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `1.2.5` | {{< pgvers "19,18,17,16,15" >}} | `pointcloud_$v` | - |
-| [**DEB**](/ext/deb#gis) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `1.2.5` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pointcloud` | - |
+| [**DEB**](/ext/deb#gis) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `1.2.5` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pointcloud` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -57,24 +57,24 @@ weight: 1521
 | el9.aarch64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PGDG 1.2.5 1 | AVAIL PGDG 1.2.5 1 | AVAIL PGDG 1.2.5 1 | AVAIL PGDG 1.2.5 1 |
 | el10.x86_64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PGDG 1.2.5 1 | AVAIL PGDG 1.2.5 1 | AVAIL PGDG 1.2.5 1 | AVAIL PGDG 1.2.5 1 |
 | el10.aarch64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PGDG 1.2.5 5 | AVAIL PGDG 1.2.5 5 | AVAIL PGDG 1.2.5 5 | AVAIL PGDG 1.2.5 5 |
-| d12.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 |
-| d12.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 |
-| d13.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 |
-| d13.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 |
-| u22.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 |
-| u22.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 |
-| u24.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 |
-| u24.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 |
-| u26.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 |
-| u26.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 |
+| d12.x86_64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 |
+| d12.aarch64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 |
+| d13.x86_64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 |
+| d13.aarch64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 |
+| u22.x86_64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 |
+| u22.aarch64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 |
+| u24.x86_64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 |
+| u24.aarch64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 |
+| u26.x86_64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 |
+| u26.aarch64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 | AVAIL PGDG 1.2.5 3 |
 {{< /pgext_matrix >}}
 
 ## 构建
 
-您可以使用 `pig build` 命令构建 `pointcloud` 扩展的 RPM 包：
+您可以使用 `pig build` 命令构建 `pointcloud` 扩展的 RPM / DEB 包：
 
 ```bash
-pig build pkg pointcloud         # 构建 RPM 包
+pig build pkg pointcloud         # 构建 RPM / DEB 包
 ```
 
 
@@ -89,7 +89,7 @@ pig repo add pgdg -u          # 添加 PGDG 仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pointcloud;          # 当前活跃 PG 版本安装
+pig install pointcloud
 ```
 
 ```bash {tab="pig" value="pig"}

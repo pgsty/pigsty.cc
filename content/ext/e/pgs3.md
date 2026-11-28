@@ -11,10 +11,10 @@ weight: 9430
     <div class="ext-card__title">pgsty/pgs3</div>
     <div class="ext-card__desc">https://github.com/pgsty/pgs3</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pgs3-0.1.1.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pgs3-0.1.2.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">pgs3-0.1.1.tar.gz</div>
-    <div class="ext-card__desc">pgs3-0.1.1.tar.gz</div>
+    <div class="ext-card__title">pgs3-0.1.2.tar.gz</div>
+    <div class="ext-card__desc">pgs3-0.1.2.tar.gz</div>
   </a>
 </div>
 
@@ -25,7 +25,7 @@ weight: 9430
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`pgs3`**](/ext/e/pgs3) | `0.1.1` | <a class="ext-badge ext-badge--cate sim" href="/ext/cate/sim">SIM</a> | <a class="ext-badge ext-badge--license apache20" href="/ext/license#apache20">Apache-2.0</a> | <a class="ext-badge ext-badge--lang rust" href="/ext/language#rust">Rust</a> |
+| [**`pgs3`**](/ext/e/pgs3) | `0.1.2` | <a class="ext-badge ext-badge--cate sim" href="/ext/cate/sim">SIM</a> | <a class="ext-badge ext-badge--license apache20" href="/ext/license#apache20">Apache-2.0</a> | <a class="ext-badge ext-badge--lang rust" href="/ext/language#rust">Rust</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -38,16 +38,16 @@ weight: 9430
 {.ext-table .ext-table--rel}
 
 
-> Early alpha; PG17-18; endpoint startup requires preload or pgs3.start(); TLS terminates externally; small-object and 100,000-object Fork performance gates remain unmet.
+> Alpha. Start the endpoint via preload or pgs3.start(). Terminate TLS externally. Small-object and large Fork performance targets remain unmet.
 
 
 ## 版本
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#sim) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.1` | {{< pgvers "19,18,17" >}} | `pgs3` | - |
-| [**RPM**](/ext/rpm#sim) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.1` | {{< pgvers "18,17" >}} | `pgs3_$v` | - |
-| [**DEB**](/ext/deb#sim) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.1` | {{< pgvers "18,17" >}} | `postgresql-$v-pgs3` | - |
+| [**EXT**](/ext/list#sim) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.2` | {{< pgvers "19,18,17" >}} | `pgs3` | - |
+| [**RPM**](/ext/rpm#sim) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.2` | {{< pgvers "19,18,17" >}} | `pgs3_$v` | - |
+| [**DEB**](/ext/deb#sim) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.2` | {{< pgvers "19,18,17" >}} | `postgresql-$v-pgs3` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,52 +55,66 @@ weight: 9430
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el9.x86_64 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el9.aarch64 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el10.x86_64 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el10.aarch64 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d12.x86_64 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d12.aarch64 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d13.x86_64 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d13.aarch64 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u22.x86_64 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u22.aarch64 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u24.x86_64 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u24.aarch64 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u26.x86_64 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u26.aarch64 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+@ el9.x86_64 19 pgs3_19 pgs3_19-0.1.2-1PGSTY.el9.x86_64.rpm pigsty 0.1.2 692.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgs3_19-0.1.2-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pgs3_19 pgs3_19-0.1.2-1PGSTY.el9.aarch64.rpm pigsty 0.1.2 667.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgs3_19-0.1.2-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pgs3_19 pgs3_19-0.1.2-1PGSTY.el10.x86_64.rpm pigsty 0.1.2 693.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgs3_19-0.1.2-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pgs3_19 pgs3_19-0.1.2-1PGSTY.el10.aarch64.rpm pigsty 0.1.2 668.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgs3_19-0.1.2-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pgs3 postgresql-19-pgs3_0.1.2-1PGSTY~bookworm_amd64.deb pigsty 0.1.2 609.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgs3/postgresql-19-pgs3_0.1.2-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pgs3 postgresql-19-pgs3_0.1.2-1PGSTY~bookworm_arm64.deb pigsty 0.1.2 545.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgs3/postgresql-19-pgs3_0.1.2-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pgs3 postgresql-19-pgs3_0.1.2-1PGSTY~trixie_amd64.deb pigsty 0.1.2 609.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgs3/postgresql-19-pgs3_0.1.2-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pgs3 postgresql-19-pgs3_0.1.2-1PGSTY~trixie_arm64.deb pigsty 0.1.2 545.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgs3/postgresql-19-pgs3_0.1.2-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pgs3 postgresql-19-pgs3_0.1.2-1PGSTY~jammy_amd64.deb pigsty 0.1.2 658.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgs3/postgresql-19-pgs3_0.1.2-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pgs3 postgresql-19-pgs3_0.1.2-1PGSTY~jammy_arm64.deb pigsty 0.1.2 629.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgs3/postgresql-19-pgs3_0.1.2-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pgs3 postgresql-19-pgs3_0.1.2-1PGSTY~noble_amd64.deb pigsty 0.1.2 652.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgs3/postgresql-19-pgs3_0.1.2-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pgs3 postgresql-19-pgs3_0.1.2-1PGSTY~noble_arm64.deb pigsty 0.1.2 624.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgs3/postgresql-19-pgs3_0.1.2-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pgs3 postgresql-19-pgs3_0.1.2-1PGSTY~resolute_amd64.deb pigsty 0.1.2 652.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgs3/postgresql-19-pgs3_0.1.2-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pgs3 postgresql-19-pgs3_0.1.2-1PGSTY~resolute_arm64.deb pigsty 0.1.2 623.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgs3/postgresql-19-pgs3_0.1.2-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pgs3_18 pgs3_18-0.1.1-1PGSTY.el8.x86_64.rpm pigsty 0.1.1 919.2KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgs3_18-0.1.1-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pgs3_18 pgs3_18-0.1.1-1PGSTY.el8.aarch64.rpm pigsty 0.1.1 740.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgs3_18-0.1.1-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pgs3_18 pgs3_18-0.1.1-1PGSTY.el9.x86_64.rpm pigsty 0.1.1 892.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgs3_18-0.1.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pgs3_18 pgs3_18-0.1.1-1PGSTY.el9.aarch64.rpm pigsty 0.1.1 795.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgs3_18-0.1.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pgs3_18 pgs3_18-0.1.1-1PGSTY.el10.x86_64.rpm pigsty 0.1.1 892.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgs3_18-0.1.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pgs3_18 pgs3_18-0.1.1-1PGSTY.el10.aarch64.rpm pigsty 0.1.1 796.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgs3_18-0.1.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pgs3 postgresql-18-pgs3_0.1.1-1PGSTY~bookworm_amd64.deb pigsty 0.1.1 796.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgs3/postgresql-18-pgs3_0.1.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pgs3 postgresql-18-pgs3_0.1.1-1PGSTY~bookworm_arm64.deb pigsty 0.1.1 655.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgs3/postgresql-18-pgs3_0.1.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pgs3 postgresql-18-pgs3_0.1.1-1PGSTY~trixie_amd64.deb pigsty 0.1.1 796.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgs3/postgresql-18-pgs3_0.1.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pgs3 postgresql-18-pgs3_0.1.1-1PGSTY~trixie_arm64.deb pigsty 0.1.1 657.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgs3/postgresql-18-pgs3_0.1.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pgs3 postgresql-18-pgs3_0.1.1-1PGSTY~jammy_amd64.deb pigsty 0.1.1 863.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgs3/postgresql-18-pgs3_0.1.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pgs3 postgresql-18-pgs3_0.1.1-1PGSTY~jammy_arm64.deb pigsty 0.1.1 767.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgs3/postgresql-18-pgs3_0.1.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pgs3 postgresql-18-pgs3_0.1.1-1PGSTY~noble_amd64.deb pigsty 0.1.1 858.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgs3/postgresql-18-pgs3_0.1.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pgs3 postgresql-18-pgs3_0.1.1-1PGSTY~noble_arm64.deb pigsty 0.1.1 762.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgs3/postgresql-18-pgs3_0.1.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pgs3 postgresql-18-pgs3_0.1.1-1PGSTY~resolute_amd64.deb pigsty 0.1.1 856.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgs3/postgresql-18-pgs3_0.1.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pgs3 postgresql-18-pgs3_0.1.1-1PGSTY~resolute_arm64.deb pigsty 0.1.1 760.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgs3/postgresql-18-pgs3_0.1.1-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pgs3_18 pgs3_18-0.1.2-1PGSTY.el9.x86_64.rpm pigsty 0.1.2 689.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgs3_18-0.1.2-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pgs3_18 pgs3_18-0.1.2-1PGSTY.el9.aarch64.rpm pigsty 0.1.2 665.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgs3_18-0.1.2-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pgs3_18 pgs3_18-0.1.2-1PGSTY.el10.x86_64.rpm pigsty 0.1.2 689.9KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgs3_18-0.1.2-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pgs3_18 pgs3_18-0.1.2-1PGSTY.el10.aarch64.rpm pigsty 0.1.2 664.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgs3_18-0.1.2-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pgs3 postgresql-18-pgs3_0.1.2-1PGSTY~bookworm_amd64.deb pigsty 0.1.2 608.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgs3/postgresql-18-pgs3_0.1.2-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pgs3 postgresql-18-pgs3_0.1.2-1PGSTY~bookworm_arm64.deb pigsty 0.1.2 543.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgs3/postgresql-18-pgs3_0.1.2-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pgs3 postgresql-18-pgs3_0.1.2-1PGSTY~trixie_amd64.deb pigsty 0.1.2 608.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgs3/postgresql-18-pgs3_0.1.2-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pgs3 postgresql-18-pgs3_0.1.2-1PGSTY~trixie_arm64.deb pigsty 0.1.2 543.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgs3/postgresql-18-pgs3_0.1.2-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pgs3 postgresql-18-pgs3_0.1.2-1PGSTY~jammy_amd64.deb pigsty 0.1.2 656.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgs3/postgresql-18-pgs3_0.1.2-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pgs3 postgresql-18-pgs3_0.1.2-1PGSTY~jammy_arm64.deb pigsty 0.1.2 627.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgs3/postgresql-18-pgs3_0.1.2-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pgs3 postgresql-18-pgs3_0.1.2-1PGSTY~noble_amd64.deb pigsty 0.1.2 650.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgs3/postgresql-18-pgs3_0.1.2-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pgs3 postgresql-18-pgs3_0.1.2-1PGSTY~noble_arm64.deb pigsty 0.1.2 623.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgs3/postgresql-18-pgs3_0.1.2-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pgs3 postgresql-18-pgs3_0.1.2-1PGSTY~resolute_amd64.deb pigsty 0.1.2 649.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgs3/postgresql-18-pgs3_0.1.2-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pgs3 postgresql-18-pgs3_0.1.2-1PGSTY~resolute_arm64.deb pigsty 0.1.2 621.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgs3/postgresql-18-pgs3_0.1.2-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pgs3_17 pgs3_17-0.1.1-1PGSTY.el8.x86_64.rpm pigsty 0.1.1 919.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgs3_17-0.1.1-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pgs3_17 pgs3_17-0.1.1-1PGSTY.el8.aarch64.rpm pigsty 0.1.1 740.0KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgs3_17-0.1.1-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pgs3_17 pgs3_17-0.1.1-1PGSTY.el9.x86_64.rpm pigsty 0.1.1 892.9KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgs3_17-0.1.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pgs3_17 pgs3_17-0.1.1-1PGSTY.el9.aarch64.rpm pigsty 0.1.1 796.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgs3_17-0.1.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pgs3_17 pgs3_17-0.1.1-1PGSTY.el10.x86_64.rpm pigsty 0.1.1 892.9KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgs3_17-0.1.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pgs3_17 pgs3_17-0.1.1-1PGSTY.el10.aarch64.rpm pigsty 0.1.1 794.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgs3_17-0.1.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pgs3 postgresql-17-pgs3_0.1.1-1PGSTY~bookworm_amd64.deb pigsty 0.1.1 796.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgs3/postgresql-17-pgs3_0.1.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pgs3 postgresql-17-pgs3_0.1.1-1PGSTY~bookworm_arm64.deb pigsty 0.1.1 654.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgs3/postgresql-17-pgs3_0.1.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pgs3 postgresql-17-pgs3_0.1.1-1PGSTY~trixie_amd64.deb pigsty 0.1.1 796.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgs3/postgresql-17-pgs3_0.1.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pgs3 postgresql-17-pgs3_0.1.1-1PGSTY~trixie_arm64.deb pigsty 0.1.1 654.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgs3/postgresql-17-pgs3_0.1.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pgs3 postgresql-17-pgs3_0.1.1-1PGSTY~jammy_amd64.deb pigsty 0.1.1 862.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgs3/postgresql-17-pgs3_0.1.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pgs3 postgresql-17-pgs3_0.1.1-1PGSTY~jammy_arm64.deb pigsty 0.1.1 767.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgs3/postgresql-17-pgs3_0.1.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pgs3 postgresql-17-pgs3_0.1.1-1PGSTY~noble_amd64.deb pigsty 0.1.1 858.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgs3/postgresql-17-pgs3_0.1.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pgs3 postgresql-17-pgs3_0.1.1-1PGSTY~noble_arm64.deb pigsty 0.1.1 762.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgs3/postgresql-17-pgs3_0.1.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pgs3 postgresql-17-pgs3_0.1.1-1PGSTY~resolute_amd64.deb pigsty 0.1.1 856.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgs3/postgresql-17-pgs3_0.1.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pgs3 postgresql-17-pgs3_0.1.1-1PGSTY~resolute_arm64.deb pigsty 0.1.1 759.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgs3/postgresql-17-pgs3_0.1.1-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pgs3_17 pgs3_17-0.1.2-1PGSTY.el9.x86_64.rpm pigsty 0.1.2 686.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgs3_17-0.1.2-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pgs3_17 pgs3_17-0.1.2-1PGSTY.el9.aarch64.rpm pigsty 0.1.2 660.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgs3_17-0.1.2-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pgs3_17 pgs3_17-0.1.2-1PGSTY.el10.x86_64.rpm pigsty 0.1.2 686.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgs3_17-0.1.2-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pgs3_17 pgs3_17-0.1.2-1PGSTY.el10.aarch64.rpm pigsty 0.1.2 661.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgs3_17-0.1.2-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pgs3 postgresql-17-pgs3_0.1.2-1PGSTY~bookworm_amd64.deb pigsty 0.1.2 605.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgs3/postgresql-17-pgs3_0.1.2-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pgs3 postgresql-17-pgs3_0.1.2-1PGSTY~bookworm_arm64.deb pigsty 0.1.2 542.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgs3/postgresql-17-pgs3_0.1.2-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pgs3 postgresql-17-pgs3_0.1.2-1PGSTY~trixie_amd64.deb pigsty 0.1.2 606.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgs3/postgresql-17-pgs3_0.1.2-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pgs3 postgresql-17-pgs3_0.1.2-1PGSTY~trixie_arm64.deb pigsty 0.1.2 541.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgs3/postgresql-17-pgs3_0.1.2-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pgs3 postgresql-17-pgs3_0.1.2-1PGSTY~jammy_amd64.deb pigsty 0.1.2 653.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgs3/postgresql-17-pgs3_0.1.2-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pgs3 postgresql-17-pgs3_0.1.2-1PGSTY~jammy_arm64.deb pigsty 0.1.2 625.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgs3/postgresql-17-pgs3_0.1.2-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pgs3 postgresql-17-pgs3_0.1.2-1PGSTY~noble_amd64.deb pigsty 0.1.2 647.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgs3/postgresql-17-pgs3_0.1.2-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pgs3 postgresql-17-pgs3_0.1.2-1PGSTY~noble_arm64.deb pigsty 0.1.2 620.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgs3/postgresql-17-pgs3_0.1.2-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pgs3 postgresql-17-pgs3_0.1.2-1PGSTY~resolute_amd64.deb pigsty 0.1.2 646.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgs3/postgresql-17-pgs3_0.1.2-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pgs3 postgresql-17-pgs3_0.1.2-1PGSTY~resolute_arm64.deb pigsty 0.1.2 618.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgs3/postgresql-17-pgs3_0.1.2-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -123,7 +137,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pgs3;          # 当前活跃 PG 版本安装
+pig install pgs3
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -147,7 +161,7 @@ apt install -y postgresql-17-pgs3   # PG 17
 
 **预加载配置**：
 
-```bash
+```ini
 shared_preload_libraries = 'pgs3';
 ```
 
@@ -162,14 +176,14 @@ CREATE EXTENSION pgs3;
 
 来源：
 
-- [官方版本 v0.1.1](https://github.com/pgsty/pgs3/releases/tag/v0.1.1)
-- [官方 README v0.1.1](https://github.com/pgsty/pgs3/blob/v0.1.1/README.md)
-- [扩展控制文件](https://github.com/pgsty/pgs3/blob/v0.1.1/pgs3.control)
-- [配置参数参考](https://github.com/pgsty/pgs3/blob/v0.1.1/docs/guc.md)
-- [运维指南](https://github.com/pgsty/pgs3/blob/v0.1.1/docs/operations.md)
-- [已知限制](https://github.com/pgsty/pgs3/blob/v0.1.1/docs/known-limitations.md)
+- [官方版本 v0.1.2](https://github.com/pgsty/pgs3/releases/tag/v0.1.2)
+- [官方 README v0.1.2](https://github.com/pgsty/pgs3/blob/v0.1.2/README.md)
+- [扩展控制文件](https://github.com/pgsty/pgs3/blob/v0.1.2/pgs3.control)
+- [配置参数参考](https://github.com/pgsty/pgs3/blob/v0.1.2/docs/guc.md)
+- [运维指南](https://github.com/pgsty/pgs3/blob/v0.1.2/docs/operations.md)
+- [已知限制](https://github.com/pgsty/pgs3/blob/v0.1.2/docs/known-limitations.md)
 
-`pgs3` 0.1.1 将一个 PostgreSQL 数据库变成仅支持 path-style 的 S3 兼容端点。PostgreSQL 后台 worker 验证 SigV4 请求，并在普通 SQL 表上执行带版本的对象操作，因此对象 metadata、payload、授权、WAL、物理备份与恢复都留在 PostgreSQL 内部。它面向 PostgreSQL 17 与 18，目前仍属于早期 alpha 软件。
+`pgs3` 0.1.2 将一个 PostgreSQL 数据库变成仅支持 path-style 的 S3 兼容端点。PostgreSQL 后台 worker 验证 SigV4 请求，并在普通 SQL 表上执行带版本的对象操作，因此对象 metadata、payload、授权、WAL、物理备份与恢复都留在 PostgreSQL 内部。它面向 PostgreSQL 17–19，目前仍属于早期 alpha 软件。
 
 ### 核心流程
 
@@ -229,6 +243,15 @@ SigV4 需要可逆存储 secret，因此数据库备份与副本包含 credentia
 
 ### 兼容性与限制
 
-当前打包和上游支持路径为 PostgreSQL 17、18 与 pgrx 0.19.2。版本 0.1.1 包含已验证的 `0.1.0 -> 0.1.1` 扩展升级边。
+上游 0.1.2 支持 PostgreSQL 17–19，使用 pgrx 0.20.1，并提供 `0.1.0 -> 0.1.1 -> 0.1.2` 升级链，保留现有 SQL 对象和数据。以 PostgreSQL 17.12 或 18.7 头文件构建的二进制要求服务器至少达到对应次版本。
 
 `pgs3` 不是通用生产级 S3 替代品。它尚未实现 virtual-host addressing、内置 TLS、IAM 或 bucket policy 语言、ACL、lifecycle rule 与跨数据库路由；小对象 GET/PUT 目标和十万对象 Fork 目标也未达成，完整对象 GET 当前还会在内存中物化响应。部署时应设置适合自身场景的对象大小上限，并在暴露 endpoint 前阅读上游限制。
+
+### 升级到 0.1.2
+
+安装匹配的库与生成的安装、升级 SQL 文件，重启 PostgreSQL，然后更新每个已安装扩展的数据库：
+
+```sql
+ALTER EXTENSION pgs3 UPDATE;
+SELECT pgs3.extension_version();
+```

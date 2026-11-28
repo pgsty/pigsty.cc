@@ -46,7 +46,7 @@ weight: 9820
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#etl) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `2.0.1` | {{< pgvers "19,18,17,16,15" >}} | `pg_fact_loader` | - |
-| [**RPM**](/ext/rpm#etl) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `2.0.1` | {{< pgvers "18,17,16,15" >}} | `pg_fact_loader_$v` | - |
+| [**RPM**](/ext/rpm#etl) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `2.0.1` | {{< pgvers "19,18,17,16,15" >}} | `pg_fact_loader_$v` | - |
 | [**DEB**](/ext/deb#etl) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `2.0.1` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-fact-loader` | - |
 {.ext-table .wide .expand}
 
@@ -55,10 +55,10 @@ weight: 9820
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 2.0.1 1 | AVAIL PGDG 2.0.1 2 | AVAIL PGDG 2.0.1 3 | AVAIL PGDG 2.0.1 3 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 2.0.1 1 | AVAIL PGDG 2.0.1 2 | AVAIL PGDG 2.0.1 2 | AVAIL PGDG 2.0.1 2 |
-| el9.x86_64 | MISS PGDG - 0 | MISS PGDG - 0 | MISS PGDG - 0 | MISS PGDG - 0 | MISS PGDG - 0 |
-| el9.aarch64 | MISS PGDG - 0 | MISS PGDG - 0 | MISS PGDG - 0 | MISS PGDG - 0 | MISS PGDG - 0 |
-| el10.x86_64 | MISS PGDG - 0 | MISS PGDG - 0 | MISS PGDG - 0 | MISS PGDG - 0 | MISS PGDG - 0 |
-| el10.aarch64 | MISS PGDG - 0 | AVAIL PGDG 2.0.1 2 | AVAIL PGDG 2.0.1 2 | AVAIL PGDG 2.0.1 2 | AVAIL PGDG 2.0.1 2 |
+| el9.x86_64 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 |
+| el9.aarch64 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 |
+| el10.x86_64 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 |
+| el10.aarch64 | AVAIL PIGSTY 2.0.1 1 | AVAIL PGDG 2.0.1 2 | AVAIL PGDG 2.0.1 2 | AVAIL PGDG 2.0.1 2 | AVAIL PGDG 2.0.1 2 |
 | d12.x86_64 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 | AVAIL PGDG 2.0.1 1 | AVAIL PGDG 2.0.1 1 | AVAIL PGDG 2.0.1 1 |
 | d12.aarch64 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 | AVAIL PGDG 2.0.1 1 | AVAIL PGDG 2.0.1 1 | AVAIL PGDG 2.0.1 1 |
 | d13.x86_64 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 | AVAIL PGDG 2.0.1 1 | AVAIL PGDG 2.0.1 1 | AVAIL PGDG 2.0.1 1 |
@@ -69,6 +69,10 @@ weight: 9820
 | u24.aarch64 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 | AVAIL PGDG 2.0.1 1 | AVAIL PGDG 2.0.1 1 | AVAIL PGDG 2.0.1 1 |
 | u26.x86_64 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 |
 | u26.aarch64 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 |
+@ el9.x86_64 19 pg_fact_loader_19 pg_fact_loader_19-2.0.1-1PGSTY.el9.noarch.rpm pigsty 2.0.1 42.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_fact_loader_19-2.0.1-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 19 pg_fact_loader_19 pg_fact_loader_19-2.0.1-1PGSTY.el9.noarch.rpm pigsty 2.0.1 42.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_fact_loader_19-2.0.1-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 19 pg_fact_loader_19 pg_fact_loader_19-2.0.1-1PGSTY.el10.noarch.rpm pigsty 2.0.1 42.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_fact_loader_19-2.0.1-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 19 pg_fact_loader_19 pg_fact_loader_19-2.0.1-1PGSTY.el10.noarch.rpm pigsty 2.0.1 42.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_fact_loader_19-2.0.1-1PGSTY.el10.noarch.rpm
 @ d12.x86_64 19 postgresql-19-pg-fact-loader postgresql-19-pg-fact-loader_2.0.1-3PGSTY~bookworm_all.deb pigsty 2.0.1 39.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-fact-loader/postgresql-19-pg-fact-loader_2.0.1-3PGSTY~bookworm_all.deb
 @ d12.aarch64 19 postgresql-19-pg-fact-loader postgresql-19-pg-fact-loader_2.0.1-3PGSTY~bookworm_all.deb pigsty 2.0.1 39.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-fact-loader/postgresql-19-pg-fact-loader_2.0.1-3PGSTY~bookworm_all.deb
 @ d13.x86_64 19 postgresql-19-pg-fact-loader postgresql-19-pg-fact-loader_2.0.1-3PGSTY~trixie_all.deb pigsty 2.0.1 39.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-fact-loader/postgresql-19-pg-fact-loader_2.0.1-3PGSTY~trixie_all.deb
@@ -81,6 +85,9 @@ weight: 9820
 @ u26.aarch64 19 postgresql-19-pg-fact-loader postgresql-19-pg-fact-loader_2.0.1-3PGSTY~resolute_all.deb pigsty 2.0.1 40.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-fact-loader/postgresql-19-pg-fact-loader_2.0.1-3PGSTY~resolute_all.deb
 @ el8.x86_64 18 pg_fact_loader_18 pg_fact_loader_18-2.0.1-3PGDG.rhel8.noarch.rpm pgdg 2.0.1 36.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pg_fact_loader_18-2.0.1-3PGDG.rhel8.noarch.rpm
 @ el8.aarch64 18 pg_fact_loader_18 pg_fact_loader_18-2.0.1-3PGDG.rhel8.noarch.rpm pgdg 2.0.1 36.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_fact_loader_18-2.0.1-3PGDG.rhel8.noarch.rpm
+@ el9.x86_64 18 pg_fact_loader_18 pg_fact_loader_18-2.0.1-1PGSTY.el9.noarch.rpm pigsty 2.0.1 42.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_fact_loader_18-2.0.1-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 18 pg_fact_loader_18 pg_fact_loader_18-2.0.1-1PGSTY.el9.noarch.rpm pigsty 2.0.1 42.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_fact_loader_18-2.0.1-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 18 pg_fact_loader_18 pg_fact_loader_18-2.0.1-1PGSTY.el10.noarch.rpm pigsty 2.0.1 42.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_fact_loader_18-2.0.1-1PGSTY.el10.noarch.rpm
 @ el10.aarch64 18 pg_fact_loader_18 pg_fact_loader_18-2.0.1-3PGDG.rhel10.2.noarch.rpm pgdg 2.0.1 34.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_fact_loader_18-2.0.1-3PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 18 pg_fact_loader_18 pg_fact_loader_18-2.0.1-3PGDG.rhel10.noarch.rpm pgdg 2.0.1 35.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_fact_loader_18-2.0.1-3PGDG.rhel10.noarch.rpm
 @ d12.x86_64 18 postgresql-18-pg-fact-loader postgresql-18-pg-fact-loader_2.0.1-3PGSTY~bookworm_all.deb pigsty 2.0.1 39.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-fact-loader/postgresql-18-pg-fact-loader_2.0.1-3PGSTY~bookworm_all.deb
@@ -97,6 +104,9 @@ weight: 9820
 @ el8.x86_64 17 pg_fact_loader_17 pg_fact_loader_17-2.0.1-2PGDG.rhel8.noarch.rpm pgdg 2.0.1 36.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pg_fact_loader_17-2.0.1-2PGDG.rhel8.noarch.rpm
 @ el8.aarch64 17 pg_fact_loader_17 pg_fact_loader_17-2.0.1-3PGDG.rhel8.noarch.rpm pgdg 2.0.1 36.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_fact_loader_17-2.0.1-3PGDG.rhel8.noarch.rpm
 @ el8.aarch64 17 pg_fact_loader_17 pg_fact_loader_17-2.0.1-2PGDG.rhel8.noarch.rpm pgdg 2.0.1 36.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_fact_loader_17-2.0.1-2PGDG.rhel8.noarch.rpm
+@ el9.x86_64 17 pg_fact_loader_17 pg_fact_loader_17-2.0.1-1PGSTY.el9.noarch.rpm pigsty 2.0.1 42.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_fact_loader_17-2.0.1-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 17 pg_fact_loader_17 pg_fact_loader_17-2.0.1-1PGSTY.el9.noarch.rpm pigsty 2.0.1 42.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_fact_loader_17-2.0.1-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 17 pg_fact_loader_17 pg_fact_loader_17-2.0.1-1PGSTY.el10.noarch.rpm pigsty 2.0.1 42.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_fact_loader_17-2.0.1-1PGSTY.el10.noarch.rpm
 @ el10.aarch64 17 pg_fact_loader_17 pg_fact_loader_17-2.0.1-3PGDG.rhel10.2.noarch.rpm pgdg 2.0.1 34.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_fact_loader_17-2.0.1-3PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 17 pg_fact_loader_17 pg_fact_loader_17-2.0.1-3PGDG.rhel10.noarch.rpm pgdg 2.0.1 35.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_fact_loader_17-2.0.1-3PGDG.rhel10.noarch.rpm
 @ d12.x86_64 17 postgresql-17-pg-fact-loader postgresql-17-pg-fact-loader_2.0.1-5.pgdg120+1_amd64.deb pgdg 2.0.1 40.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-fact-loader/postgresql-17-pg-fact-loader_2.0.1-5.pgdg120+1_amd64.deb
@@ -114,6 +124,9 @@ weight: 9820
 @ el8.x86_64 16 pg_fact_loader_16 pg_fact_loader_16-2.0.1-1PGDG.f42.noarch.rpm pgdg 2.0.1 36.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/pg_fact_loader_16-2.0.1-1PGDG.f42.noarch.rpm
 @ el8.aarch64 16 pg_fact_loader_16 pg_fact_loader_16-2.0.1-3PGDG.rhel8.noarch.rpm pgdg 2.0.1 36.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_fact_loader_16-2.0.1-3PGDG.rhel8.noarch.rpm
 @ el8.aarch64 16 pg_fact_loader_16 pg_fact_loader_16-2.0.1-2PGDG.rhel8.noarch.rpm pgdg 2.0.1 36.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_fact_loader_16-2.0.1-2PGDG.rhel8.noarch.rpm
+@ el9.x86_64 16 pg_fact_loader_16 pg_fact_loader_16-2.0.1-1PGSTY.el9.noarch.rpm pigsty 2.0.1 42.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_fact_loader_16-2.0.1-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 16 pg_fact_loader_16 pg_fact_loader_16-2.0.1-1PGSTY.el9.noarch.rpm pigsty 2.0.1 42.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_fact_loader_16-2.0.1-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 16 pg_fact_loader_16 pg_fact_loader_16-2.0.1-1PGSTY.el10.noarch.rpm pigsty 2.0.1 42.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_fact_loader_16-2.0.1-1PGSTY.el10.noarch.rpm
 @ el10.aarch64 16 pg_fact_loader_16 pg_fact_loader_16-2.0.1-3PGDG.rhel10.2.noarch.rpm pgdg 2.0.1 34.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_fact_loader_16-2.0.1-3PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 16 pg_fact_loader_16 pg_fact_loader_16-2.0.1-3PGDG.rhel10.noarch.rpm pgdg 2.0.1 35.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_fact_loader_16-2.0.1-3PGDG.rhel10.noarch.rpm
 @ d12.x86_64 16 postgresql-16-pg-fact-loader postgresql-16-pg-fact-loader_2.0.1-5.pgdg120+1_amd64.deb pgdg 2.0.1 40.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-fact-loader/postgresql-16-pg-fact-loader_2.0.1-5.pgdg120+1_amd64.deb
@@ -131,6 +144,9 @@ weight: 9820
 @ el8.x86_64 15 pg_fact_loader_15 pg_fact_loader_15-2.0.1-1PGDG.f42.noarch.rpm pgdg 2.0.1 36.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/pg_fact_loader_15-2.0.1-1PGDG.f42.noarch.rpm
 @ el8.aarch64 15 pg_fact_loader_15 pg_fact_loader_15-2.0.1-3PGDG.rhel8.noarch.rpm pgdg 2.0.1 36.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_fact_loader_15-2.0.1-3PGDG.rhel8.noarch.rpm
 @ el8.aarch64 15 pg_fact_loader_15 pg_fact_loader_15-2.0.1-2PGDG.rhel8.noarch.rpm pgdg 2.0.1 36.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_fact_loader_15-2.0.1-2PGDG.rhel8.noarch.rpm
+@ el9.x86_64 15 pg_fact_loader_15 pg_fact_loader_15-2.0.1-1PGSTY.el9.noarch.rpm pigsty 2.0.1 42.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_fact_loader_15-2.0.1-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 15 pg_fact_loader_15 pg_fact_loader_15-2.0.1-1PGSTY.el9.noarch.rpm pigsty 2.0.1 42.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_fact_loader_15-2.0.1-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 15 pg_fact_loader_15 pg_fact_loader_15-2.0.1-1PGSTY.el10.noarch.rpm pigsty 2.0.1 42.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_fact_loader_15-2.0.1-1PGSTY.el10.noarch.rpm
 @ el10.aarch64 15 pg_fact_loader_15 pg_fact_loader_15-2.0.1-3PGDG.rhel10.2.noarch.rpm pgdg 2.0.1 34.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_fact_loader_15-2.0.1-3PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 15 pg_fact_loader_15 pg_fact_loader_15-2.0.1-3PGDG.rhel10.noarch.rpm pgdg 2.0.1 35.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_fact_loader_15-2.0.1-3PGDG.rhel10.noarch.rpm
 @ d12.x86_64 15 postgresql-15-pg-fact-loader postgresql-15-pg-fact-loader_2.0.1-5.pgdg120+1_amd64.deb pgdg 2.0.1 40.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-fact-loader/postgresql-15-pg-fact-loader_2.0.1-5.pgdg120+1_amd64.deb
@@ -147,10 +163,10 @@ weight: 9820
 
 ## 构建
 
-您可以使用 `pig build` 命令构建 `pg_fact_loader` 扩展的 DEB 包：
+您可以使用 `pig build` 命令构建 `pg_fact_loader` 扩展的 RPM / DEB 包：
 
 ```bash
-pig build pkg pg_fact_loader         # 构建 DEB 包
+pig build pkg pg_fact_loader         # 构建 RPM / DEB 包
 ```
 
 
@@ -165,7 +181,7 @@ pig repo add pgdg -u          # 添加 PGDG 仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_fact_loader;          # 当前活跃 PG 版本安装
+pig install pg_fact_loader
 ```
 
 ```bash {tab="pig" value="pig"}

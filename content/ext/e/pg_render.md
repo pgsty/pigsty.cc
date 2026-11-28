@@ -11,10 +11,10 @@ weight: 4290
     <div class="ext-card__title">mkaski/pg_render</div>
     <div class="ext-card__desc">https://github.com/mkaski/pg_render</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_render-0.1.3.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_render-0.1.4.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">pg_render-0.1.3.tar.gz</div>
-    <div class="ext-card__desc">pg_render-0.1.3.tar.gz</div>
+    <div class="ext-card__title">pg_render-0.1.4.tar.gz</div>
+    <div class="ext-card__desc">pg_render-0.1.4.tar.gz</div>
   </a>
 </div>
 
@@ -25,7 +25,7 @@ weight: 4290
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`pg_render`**](/ext/e/pg_render) | `0.1.3` | <a class="ext-badge ext-badge--cate util" href="/ext/cate/util">UTIL</a> | <a class="ext-badge ext-badge--license mit" href="/ext/license#mit">MIT</a> | <a class="ext-badge ext-badge--lang rust" href="/ext/language#rust">Rust</a> |
+| [**`pg_render`**](/ext/e/pg_render) | `0.1.4` | <a class="ext-badge ext-badge--cate util" href="/ext/cate/util">UTIL</a> | <a class="ext-badge ext-badge--license mit" href="/ext/license#mit">MIT</a> | <a class="ext-badge ext-badge--lang rust" href="/ext/language#rust">Rust</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -42,9 +42,9 @@ weight: 4290
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#util) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.3` | {{< pgvers "19,18,17,16,15" >}} | `pg_render` | - |
-| [**RPM**](/ext/rpm#util) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.3` | {{< pgvers "18,17,16,15" >}} | `pg_render_$v` | - |
-| [**DEB**](/ext/deb#util) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.3` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pg-render` | - |
+| [**EXT**](/ext/list#util) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.4` | {{< pgvers "19,18,17,16,15" >}} | `pg_render` | - |
+| [**RPM**](/ext/rpm#util) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.4` | {{< pgvers "19,18,17,16,15" >}} | `pg_render_$v` | - |
+| [**DEB**](/ext/deb#util) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.4` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-render` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -52,84 +52,98 @@ weight: 4290
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 | AVAIL PIGSTY 0.1.3 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 |
+@ el9.x86_64 19 pg_render_19 pg_render_19-0.1.4-1PGSTY.el9.x86_64.rpm pigsty 0.1.4 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_render_19-0.1.4-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_render_19 pg_render_19-0.1.4-1PGSTY.el9.aarch64.rpm pigsty 0.1.4 1.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_render_19-0.1.4-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_render_19 pg_render_19-0.1.4-1PGSTY.el10.x86_64.rpm pigsty 0.1.4 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_render_19-0.1.4-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_render_19 pg_render_19-0.1.4-1PGSTY.el10.aarch64.rpm pigsty 0.1.4 1.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_render_19-0.1.4-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-render postgresql-19-pg-render_0.1.4-1PGSTY~bookworm_amd64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-render/postgresql-19-pg-render_0.1.4-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-render postgresql-19-pg-render_0.1.4-1PGSTY~bookworm_arm64.deb pigsty 0.1.4 1.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-render/postgresql-19-pg-render_0.1.4-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-render postgresql-19-pg-render_0.1.4-1PGSTY~trixie_amd64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-render/postgresql-19-pg-render_0.1.4-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-render postgresql-19-pg-render_0.1.4-1PGSTY~trixie_arm64.deb pigsty 0.1.4 1.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-render/postgresql-19-pg-render_0.1.4-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-render postgresql-19-pg-render_0.1.4-1PGSTY~jammy_amd64.deb pigsty 0.1.4 1.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-render/postgresql-19-pg-render_0.1.4-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-render postgresql-19-pg-render_0.1.4-1PGSTY~jammy_arm64.deb pigsty 0.1.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-render/postgresql-19-pg-render_0.1.4-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-render postgresql-19-pg-render_0.1.4-1PGSTY~noble_amd64.deb pigsty 0.1.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-render/postgresql-19-pg-render_0.1.4-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-render postgresql-19-pg-render_0.1.4-1PGSTY~noble_arm64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-render/postgresql-19-pg-render_0.1.4-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-render postgresql-19-pg-render_0.1.4-1PGSTY~resolute_amd64.deb pigsty 0.1.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-render/postgresql-19-pg-render_0.1.4-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-render postgresql-19-pg-render_0.1.4-1PGSTY~resolute_arm64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-render/postgresql-19-pg-render_0.1.4-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_render_18 pg_render_18-0.1.3-3PIGSTY.el8.x86_64.rpm pigsty 0.1.3 1.7MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_render_18-0.1.3-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_render_18 pg_render_18-0.1.3-3PIGSTY.el8.aarch64.rpm pigsty 0.1.3 1.6MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_render_18-0.1.3-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_render_18 pg_render_18-0.1.3-3PIGSTY.el9.x86_64.rpm pigsty 0.1.3 1.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_render_18-0.1.3-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_render_18 pg_render_18-0.1.3-3PIGSTY.el9.aarch64.rpm pigsty 0.1.3 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_render_18-0.1.3-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_render_18 pg_render_18-0.1.3-3PIGSTY.el10.x86_64.rpm pigsty 0.1.3 1.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_render_18-0.1.3-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_render_18 pg_render_18-0.1.3-3PIGSTY.el10.aarch64.rpm pigsty 0.1.3 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_render_18-0.1.3-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-render postgresql-18-pg-render_0.1.3-3PIGSTY~bookworm_amd64.deb pigsty 0.1.3 1.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-render/postgresql-18-pg-render_0.1.3-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-render postgresql-18-pg-render_0.1.3-3PIGSTY~bookworm_arm64.deb pigsty 0.1.3 1.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-render/postgresql-18-pg-render_0.1.3-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-render postgresql-18-pg-render_0.1.3-3PIGSTY~trixie_amd64.deb pigsty 0.1.3 1.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-render/postgresql-18-pg-render_0.1.3-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-render postgresql-18-pg-render_0.1.3-3PIGSTY~trixie_arm64.deb pigsty 0.1.3 1.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-render/postgresql-18-pg-render_0.1.3-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-render postgresql-18-pg-render_0.1.3-3PIGSTY~jammy_amd64.deb pigsty 0.1.3 1.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-render/postgresql-18-pg-render_0.1.3-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-render postgresql-18-pg-render_0.1.3-3PIGSTY~jammy_arm64.deb pigsty 0.1.3 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-render/postgresql-18-pg-render_0.1.3-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-render postgresql-18-pg-render_0.1.3-3PIGSTY~noble_amd64.deb pigsty 0.1.3 1.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-render/postgresql-18-pg-render_0.1.3-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-render postgresql-18-pg-render_0.1.3-3PIGSTY~noble_arm64.deb pigsty 0.1.3 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-render/postgresql-18-pg-render_0.1.3-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-render postgresql-18-pg-render_0.1.3-3PIGSTY~resolute_amd64.deb pigsty 0.1.3 1.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-render/postgresql-18-pg-render_0.1.3-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-render postgresql-18-pg-render_0.1.3-3PIGSTY~resolute_arm64.deb pigsty 0.1.3 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-render/postgresql-18-pg-render_0.1.3-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_render_18 pg_render_18-0.1.4-1PGSTY.el9.x86_64.rpm pigsty 0.1.4 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_render_18-0.1.4-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_render_18 pg_render_18-0.1.4-1PGSTY.el9.aarch64.rpm pigsty 0.1.4 1.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_render_18-0.1.4-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_render_18 pg_render_18-0.1.4-1PGSTY.el10.x86_64.rpm pigsty 0.1.4 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_render_18-0.1.4-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_render_18 pg_render_18-0.1.4-1PGSTY.el10.aarch64.rpm pigsty 0.1.4 1.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_render_18-0.1.4-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-render postgresql-18-pg-render_0.1.4-1PGSTY~bookworm_amd64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-render/postgresql-18-pg-render_0.1.4-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-render postgresql-18-pg-render_0.1.4-1PGSTY~bookworm_arm64.deb pigsty 0.1.4 1.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-render/postgresql-18-pg-render_0.1.4-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-render postgresql-18-pg-render_0.1.4-1PGSTY~trixie_amd64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-render/postgresql-18-pg-render_0.1.4-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-render postgresql-18-pg-render_0.1.4-1PGSTY~trixie_arm64.deb pigsty 0.1.4 1.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-render/postgresql-18-pg-render_0.1.4-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-render postgresql-18-pg-render_0.1.4-1PGSTY~jammy_amd64.deb pigsty 0.1.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-render/postgresql-18-pg-render_0.1.4-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-render postgresql-18-pg-render_0.1.4-1PGSTY~jammy_arm64.deb pigsty 0.1.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-render/postgresql-18-pg-render_0.1.4-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-render postgresql-18-pg-render_0.1.4-1PGSTY~noble_amd64.deb pigsty 0.1.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-render/postgresql-18-pg-render_0.1.4-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-render postgresql-18-pg-render_0.1.4-1PGSTY~noble_arm64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-render/postgresql-18-pg-render_0.1.4-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-render postgresql-18-pg-render_0.1.4-1PGSTY~resolute_amd64.deb pigsty 0.1.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-render/postgresql-18-pg-render_0.1.4-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-render postgresql-18-pg-render_0.1.4-1PGSTY~resolute_arm64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-render/postgresql-18-pg-render_0.1.4-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_render_17 pg_render_17-0.1.3-3PIGSTY.el8.x86_64.rpm pigsty 0.1.3 1.7MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_render_17-0.1.3-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_render_17 pg_render_17-0.1.3-3PIGSTY.el8.aarch64.rpm pigsty 0.1.3 1.6MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_render_17-0.1.3-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_render_17 pg_render_17-0.1.3-3PIGSTY.el9.x86_64.rpm pigsty 0.1.3 1.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_render_17-0.1.3-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_render_17 pg_render_17-0.1.3-3PIGSTY.el9.aarch64.rpm pigsty 0.1.3 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_render_17-0.1.3-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_render_17 pg_render_17-0.1.3-3PIGSTY.el10.x86_64.rpm pigsty 0.1.3 1.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_render_17-0.1.3-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_render_17 pg_render_17-0.1.3-3PIGSTY.el10.aarch64.rpm pigsty 0.1.3 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_render_17-0.1.3-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-render postgresql-17-pg-render_0.1.3-3PIGSTY~bookworm_amd64.deb pigsty 0.1.3 1.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-render/postgresql-17-pg-render_0.1.3-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-render postgresql-17-pg-render_0.1.3-3PIGSTY~bookworm_arm64.deb pigsty 0.1.3 1.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-render/postgresql-17-pg-render_0.1.3-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-render postgresql-17-pg-render_0.1.3-3PIGSTY~trixie_amd64.deb pigsty 0.1.3 1.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-render/postgresql-17-pg-render_0.1.3-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-render postgresql-17-pg-render_0.1.3-3PIGSTY~trixie_arm64.deb pigsty 0.1.3 1.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-render/postgresql-17-pg-render_0.1.3-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-render postgresql-17-pg-render_0.1.3-3PIGSTY~jammy_amd64.deb pigsty 0.1.3 1.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-render/postgresql-17-pg-render_0.1.3-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-render postgresql-17-pg-render_0.1.3-3PIGSTY~jammy_arm64.deb pigsty 0.1.3 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-render/postgresql-17-pg-render_0.1.3-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-render postgresql-17-pg-render_0.1.3-3PIGSTY~noble_amd64.deb pigsty 0.1.3 1.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-render/postgresql-17-pg-render_0.1.3-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-render postgresql-17-pg-render_0.1.3-3PIGSTY~noble_arm64.deb pigsty 0.1.3 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-render/postgresql-17-pg-render_0.1.3-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-render postgresql-17-pg-render_0.1.3-3PIGSTY~resolute_amd64.deb pigsty 0.1.3 1.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-render/postgresql-17-pg-render_0.1.3-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-render postgresql-17-pg-render_0.1.3-3PIGSTY~resolute_arm64.deb pigsty 0.1.3 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-render/postgresql-17-pg-render_0.1.3-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_render_17 pg_render_17-0.1.4-1PGSTY.el9.x86_64.rpm pigsty 0.1.4 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_render_17-0.1.4-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_render_17 pg_render_17-0.1.4-1PGSTY.el9.aarch64.rpm pigsty 0.1.4 1.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_render_17-0.1.4-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_render_17 pg_render_17-0.1.4-1PGSTY.el10.x86_64.rpm pigsty 0.1.4 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_render_17-0.1.4-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_render_17 pg_render_17-0.1.4-1PGSTY.el10.aarch64.rpm pigsty 0.1.4 1.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_render_17-0.1.4-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-render postgresql-17-pg-render_0.1.4-1PGSTY~bookworm_amd64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-render/postgresql-17-pg-render_0.1.4-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-render postgresql-17-pg-render_0.1.4-1PGSTY~bookworm_arm64.deb pigsty 0.1.4 1.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-render/postgresql-17-pg-render_0.1.4-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-render postgresql-17-pg-render_0.1.4-1PGSTY~trixie_amd64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-render/postgresql-17-pg-render_0.1.4-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-render postgresql-17-pg-render_0.1.4-1PGSTY~trixie_arm64.deb pigsty 0.1.4 1.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-render/postgresql-17-pg-render_0.1.4-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-render postgresql-17-pg-render_0.1.4-1PGSTY~jammy_amd64.deb pigsty 0.1.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-render/postgresql-17-pg-render_0.1.4-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-render postgresql-17-pg-render_0.1.4-1PGSTY~jammy_arm64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-render/postgresql-17-pg-render_0.1.4-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-render postgresql-17-pg-render_0.1.4-1PGSTY~noble_amd64.deb pigsty 0.1.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-render/postgresql-17-pg-render_0.1.4-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-render postgresql-17-pg-render_0.1.4-1PGSTY~noble_arm64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-render/postgresql-17-pg-render_0.1.4-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-render postgresql-17-pg-render_0.1.4-1PGSTY~resolute_amd64.deb pigsty 0.1.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-render/postgresql-17-pg-render_0.1.4-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-render postgresql-17-pg-render_0.1.4-1PGSTY~resolute_arm64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-render/postgresql-17-pg-render_0.1.4-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_render_16 pg_render_16-0.1.3-3PIGSTY.el8.x86_64.rpm pigsty 0.1.3 1.7MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_render_16-0.1.3-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_render_16 pg_render_16-0.1.3-3PIGSTY.el8.aarch64.rpm pigsty 0.1.3 1.6MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_render_16-0.1.3-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_render_16 pg_render_16-0.1.3-3PIGSTY.el9.x86_64.rpm pigsty 0.1.3 1.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_render_16-0.1.3-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_render_16 pg_render_16-0.1.3-3PIGSTY.el9.aarch64.rpm pigsty 0.1.3 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_render_16-0.1.3-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_render_16 pg_render_16-0.1.3-3PIGSTY.el10.x86_64.rpm pigsty 0.1.3 1.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_render_16-0.1.3-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_render_16 pg_render_16-0.1.3-3PIGSTY.el10.aarch64.rpm pigsty 0.1.3 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_render_16-0.1.3-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-render postgresql-16-pg-render_0.1.3-3PIGSTY~bookworm_amd64.deb pigsty 0.1.3 1.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-render/postgresql-16-pg-render_0.1.3-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-render postgresql-16-pg-render_0.1.3-3PIGSTY~bookworm_arm64.deb pigsty 0.1.3 1.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-render/postgresql-16-pg-render_0.1.3-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-render postgresql-16-pg-render_0.1.3-3PIGSTY~trixie_amd64.deb pigsty 0.1.3 1.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-render/postgresql-16-pg-render_0.1.3-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-render postgresql-16-pg-render_0.1.3-3PIGSTY~trixie_arm64.deb pigsty 0.1.3 1.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-render/postgresql-16-pg-render_0.1.3-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-render postgresql-16-pg-render_0.1.3-3PIGSTY~jammy_amd64.deb pigsty 0.1.3 1.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-render/postgresql-16-pg-render_0.1.3-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-render postgresql-16-pg-render_0.1.3-3PIGSTY~jammy_arm64.deb pigsty 0.1.3 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-render/postgresql-16-pg-render_0.1.3-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-render postgresql-16-pg-render_0.1.3-3PIGSTY~noble_amd64.deb pigsty 0.1.3 1.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-render/postgresql-16-pg-render_0.1.3-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-render postgresql-16-pg-render_0.1.3-3PIGSTY~noble_arm64.deb pigsty 0.1.3 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-render/postgresql-16-pg-render_0.1.3-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-render postgresql-16-pg-render_0.1.3-3PIGSTY~resolute_amd64.deb pigsty 0.1.3 1.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-render/postgresql-16-pg-render_0.1.3-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-render postgresql-16-pg-render_0.1.3-3PIGSTY~resolute_arm64.deb pigsty 0.1.3 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-render/postgresql-16-pg-render_0.1.3-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_render_16 pg_render_16-0.1.4-1PGSTY.el9.x86_64.rpm pigsty 0.1.4 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_render_16-0.1.4-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_render_16 pg_render_16-0.1.4-1PGSTY.el9.aarch64.rpm pigsty 0.1.4 1.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_render_16-0.1.4-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_render_16 pg_render_16-0.1.4-1PGSTY.el10.x86_64.rpm pigsty 0.1.4 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_render_16-0.1.4-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_render_16 pg_render_16-0.1.4-1PGSTY.el10.aarch64.rpm pigsty 0.1.4 1.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_render_16-0.1.4-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-render postgresql-16-pg-render_0.1.4-1PGSTY~bookworm_amd64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-render/postgresql-16-pg-render_0.1.4-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-render postgresql-16-pg-render_0.1.4-1PGSTY~bookworm_arm64.deb pigsty 0.1.4 1.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-render/postgresql-16-pg-render_0.1.4-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-render postgresql-16-pg-render_0.1.4-1PGSTY~trixie_amd64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-render/postgresql-16-pg-render_0.1.4-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-render postgresql-16-pg-render_0.1.4-1PGSTY~trixie_arm64.deb pigsty 0.1.4 1.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-render/postgresql-16-pg-render_0.1.4-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-render postgresql-16-pg-render_0.1.4-1PGSTY~jammy_amd64.deb pigsty 0.1.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-render/postgresql-16-pg-render_0.1.4-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-render postgresql-16-pg-render_0.1.4-1PGSTY~jammy_arm64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-render/postgresql-16-pg-render_0.1.4-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-render postgresql-16-pg-render_0.1.4-1PGSTY~noble_amd64.deb pigsty 0.1.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-render/postgresql-16-pg-render_0.1.4-1PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-render postgresql-16-pg-render_0.1.4-1PGSTY~noble_arm64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-render/postgresql-16-pg-render_0.1.4-1PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-render postgresql-16-pg-render_0.1.4-1PGSTY~resolute_amd64.deb pigsty 0.1.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-render/postgresql-16-pg-render_0.1.4-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-render postgresql-16-pg-render_0.1.4-1PGSTY~resolute_arm64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-render/postgresql-16-pg-render_0.1.4-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_render_15 pg_render_15-0.1.3-3PIGSTY.el8.x86_64.rpm pigsty 0.1.3 1.7MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_render_15-0.1.3-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pg_render_15 pg_render_15-0.1.3-3PIGSTY.el8.aarch64.rpm pigsty 0.1.3 1.5MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_render_15-0.1.3-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_render_15 pg_render_15-0.1.3-3PIGSTY.el9.x86_64.rpm pigsty 0.1.3 1.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_render_15-0.1.3-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_render_15 pg_render_15-0.1.3-3PIGSTY.el9.aarch64.rpm pigsty 0.1.3 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_render_15-0.1.3-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_render_15 pg_render_15-0.1.3-3PIGSTY.el10.x86_64.rpm pigsty 0.1.3 1.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_render_15-0.1.3-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_render_15 pg_render_15-0.1.3-3PIGSTY.el10.aarch64.rpm pigsty 0.1.3 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_render_15-0.1.3-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pg-render postgresql-15-pg-render_0.1.3-3PIGSTY~bookworm_amd64.deb pigsty 0.1.3 1.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-render/postgresql-15-pg-render_0.1.3-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pg-render postgresql-15-pg-render_0.1.3-3PIGSTY~bookworm_arm64.deb pigsty 0.1.3 1.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-render/postgresql-15-pg-render_0.1.3-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pg-render postgresql-15-pg-render_0.1.3-3PIGSTY~trixie_amd64.deb pigsty 0.1.3 1.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-render/postgresql-15-pg-render_0.1.3-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pg-render postgresql-15-pg-render_0.1.3-3PIGSTY~trixie_arm64.deb pigsty 0.1.3 1.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-render/postgresql-15-pg-render_0.1.3-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pg-render postgresql-15-pg-render_0.1.3-3PIGSTY~jammy_amd64.deb pigsty 0.1.3 1.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-render/postgresql-15-pg-render_0.1.3-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pg-render postgresql-15-pg-render_0.1.3-3PIGSTY~jammy_arm64.deb pigsty 0.1.3 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-render/postgresql-15-pg-render_0.1.3-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pg-render postgresql-15-pg-render_0.1.3-3PIGSTY~noble_amd64.deb pigsty 0.1.3 1.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-render/postgresql-15-pg-render_0.1.3-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pg-render postgresql-15-pg-render_0.1.3-3PIGSTY~noble_arm64.deb pigsty 0.1.3 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-render/postgresql-15-pg-render_0.1.3-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pg-render postgresql-15-pg-render_0.1.3-3PIGSTY~resolute_amd64.deb pigsty 0.1.3 1.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-render/postgresql-15-pg-render_0.1.3-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pg-render postgresql-15-pg-render_0.1.3-3PIGSTY~resolute_arm64.deb pigsty 0.1.3 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-render/postgresql-15-pg-render_0.1.3-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pg_render_15 pg_render_15-0.1.4-1PGSTY.el9.x86_64.rpm pigsty 0.1.4 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_render_15-0.1.4-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_render_15 pg_render_15-0.1.4-1PGSTY.el9.aarch64.rpm pigsty 0.1.4 1.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_render_15-0.1.4-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_render_15 pg_render_15-0.1.4-1PGSTY.el10.x86_64.rpm pigsty 0.1.4 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_render_15-0.1.4-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_render_15 pg_render_15-0.1.4-1PGSTY.el10.aarch64.rpm pigsty 0.1.4 1.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_render_15-0.1.4-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pg-render postgresql-15-pg-render_0.1.4-1PGSTY~bookworm_amd64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-render/postgresql-15-pg-render_0.1.4-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-render postgresql-15-pg-render_0.1.4-1PGSTY~bookworm_arm64.deb pigsty 0.1.4 1.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-render/postgresql-15-pg-render_0.1.4-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-render postgresql-15-pg-render_0.1.4-1PGSTY~trixie_amd64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-render/postgresql-15-pg-render_0.1.4-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-render postgresql-15-pg-render_0.1.4-1PGSTY~trixie_arm64.deb pigsty 0.1.4 1.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-render/postgresql-15-pg-render_0.1.4-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-render postgresql-15-pg-render_0.1.4-1PGSTY~jammy_amd64.deb pigsty 0.1.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-render/postgresql-15-pg-render_0.1.4-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-render postgresql-15-pg-render_0.1.4-1PGSTY~jammy_arm64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-render/postgresql-15-pg-render_0.1.4-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-render postgresql-15-pg-render_0.1.4-1PGSTY~noble_amd64.deb pigsty 0.1.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-render/postgresql-15-pg-render_0.1.4-1PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-render postgresql-15-pg-render_0.1.4-1PGSTY~noble_arm64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-render/postgresql-15-pg-render_0.1.4-1PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-render postgresql-15-pg-render_0.1.4-1PGSTY~resolute_amd64.deb pigsty 0.1.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-render/postgresql-15-pg-render_0.1.4-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-render postgresql-15-pg-render_0.1.4-1PGSTY~resolute_arm64.deb pigsty 0.1.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-render/postgresql-15-pg-render_0.1.4-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -152,7 +166,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_render;          # 当前活跃 PG 版本安装
+pig install pg_render
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -186,34 +200,42 @@ apt install -y postgresql-15-pg-render   # PG 15
 CREATE EXTENSION pg_render;
 ```
 
-
-
-
 ## 用法
 
-> [pg_render: PostgreSQL 的 Liquid 模板渲染](https://github.com/mkaski/pg_render)
+来源：
+
+- [README](https://github.com/mkaski/pg_render/blob/v0.1.4/README.md)
+- [Control](https://github.com/mkaski/pg_render/blob/v0.1.4/pg_render.control)
+- [Cargo](https://github.com/mkaski/pg_render/blob/v0.1.4/Cargo.toml)
+- [Release](https://github.com/mkaski/pg_render/releases/tag/v0.1.4)
+
+`pg_render` 0.1.4 使用 SQL 值、JSON 和查询结果渲染 Liquid 模板。该版本支持 PostgreSQL 15–19，较早版本还支持 PostgreSQL 14。创建扩展需要超级用户，无需共享预加载或重启。
+
+```sql
+CREATE EXTENSION pg_render;
+```
 
 ### `render(template text, input json|array|value)`
 
 使用 [Liquid](https://shopify.github.io/liquid/) 语法，用查询结果渲染模板：
 
 ```sql
--- 单个值
+-- Single value
 SELECT render('Total: {{ value }}', (SELECT count(*) FROM posts));
 
--- 单行多列
+-- Multiple columns from one row
 SELECT render(
     '<h1>{{ title }}</h1><p>{{ text }}</p>',
     (SELECT to_json(r) FROM (SELECT title, text FROM posts WHERE id = 1) r)
 );
 
--- 遍历数组
+-- Loop over an array
 SELECT render(
     '{% for v in values %} {{ v }} {% endfor %}',
     (SELECT array(SELECT title FROM posts))
 );
 
--- 遍历多行多列
+-- Loop over multiple rows with multiple columns
 SELECT render(
     '{% for row in rows %} {{ row.title }} - {{ row.author }} {% endfor %}',
     json_agg(to_json(posts.*))
@@ -225,11 +247,11 @@ SELECT render(
 聚合渲染函数 -- 为每一行渲染模板：
 
 ```sql
--- 从派生表逐行渲染
+-- Render each row from a derived table
 SELECT render_agg('{{ title }} {{ text }}', props)
 FROM (SELECT title, text FROM posts) AS props;
 
--- 使用 json_build_object 渲染
+-- Render using json_build_object
 SELECT render_agg(
     '<article><h1>{{ title }}</h1></article>',
     json_build_object('title', title)
@@ -252,5 +274,5 @@ CREATE FUNCTION api.index() RETURNS "text/html" AS $$
 SELECT render(
     '<html><body><h1>{{ title }}</h1></body></html>',
     (SELECT to_json(r) FROM (SELECT title FROM posts WHERE id = 1) r)
-) $$;
+ ) $$ LANGUAGE sql;
 ```

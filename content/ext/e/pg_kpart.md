@@ -209,7 +209,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_kpart;          # 当前活跃 PG 版本安装
+pig install pg_kpart
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -239,7 +239,7 @@ apt install -y postgresql-15-pg-kpart   # PG 15
 
 **预加载配置**：
 
-```bash
+```ini
 shared_preload_libraries = 'pg_kpart';
 ```
 

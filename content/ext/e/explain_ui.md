@@ -46,8 +46,8 @@ weight: 6540
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#stat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.0.2` | {{< pgvers "19,18,17,16,15" >}} | `pg_explain_ui` | - |
-| [**RPM**](/ext/rpm#stat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.0.2` | {{< pgvers "18,17,16,15" >}} | `pg_explain_ui_$v` | - |
-| [**DEB**](/ext/deb#stat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.0.2` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pg-explain-ui` | - |
+| [**RPM**](/ext/rpm#stat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.0.2` | {{< pgvers "19,18,17,16,15" >}} | `pg_explain_ui_$v` | - |
+| [**DEB**](/ext/deb#stat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.0.2` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-explain-ui` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,84 +55,98 @@ weight: 6540
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 | AVAIL PIGSTY 0.0.2 1 |
+@ el9.x86_64 19 pg_explain_ui_19 pg_explain_ui_19-0.0.2-5PGSTY.el9.x86_64.rpm pigsty 0.0.2 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_explain_ui_19-0.0.2-5PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_explain_ui_19 pg_explain_ui_19-0.0.2-5PGSTY.el9.aarch64.rpm pigsty 0.0.2 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_explain_ui_19-0.0.2-5PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_explain_ui_19 pg_explain_ui_19-0.0.2-5PGSTY.el10.x86_64.rpm pigsty 0.0.2 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_explain_ui_19-0.0.2-5PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_explain_ui_19 pg_explain_ui_19-0.0.2-5PGSTY.el10.aarch64.rpm pigsty 0.0.2 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_explain_ui_19-0.0.2-5PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-explain-ui postgresql-19-pg-explain-ui_0.0.2-5PGSTY~bookworm_amd64.deb pigsty 0.0.2 1.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-explain-ui/postgresql-19-pg-explain-ui_0.0.2-5PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-explain-ui postgresql-19-pg-explain-ui_0.0.2-5PGSTY~bookworm_arm64.deb pigsty 0.0.2 1.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-explain-ui/postgresql-19-pg-explain-ui_0.0.2-5PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-explain-ui postgresql-19-pg-explain-ui_0.0.2-5PGSTY~trixie_amd64.deb pigsty 0.0.2 1.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-explain-ui/postgresql-19-pg-explain-ui_0.0.2-5PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-explain-ui postgresql-19-pg-explain-ui_0.0.2-5PGSTY~trixie_arm64.deb pigsty 0.0.2 1.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-explain-ui/postgresql-19-pg-explain-ui_0.0.2-5PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-explain-ui postgresql-19-pg-explain-ui_0.0.2-5PGSTY~jammy_amd64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-explain-ui/postgresql-19-pg-explain-ui_0.0.2-5PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-explain-ui postgresql-19-pg-explain-ui_0.0.2-5PGSTY~jammy_arm64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-explain-ui/postgresql-19-pg-explain-ui_0.0.2-5PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-explain-ui postgresql-19-pg-explain-ui_0.0.2-5PGSTY~noble_amd64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-explain-ui/postgresql-19-pg-explain-ui_0.0.2-5PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-explain-ui postgresql-19-pg-explain-ui_0.0.2-5PGSTY~noble_arm64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-explain-ui/postgresql-19-pg-explain-ui_0.0.2-5PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-explain-ui postgresql-19-pg-explain-ui_0.0.2-5PGSTY~resolute_amd64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-explain-ui/postgresql-19-pg-explain-ui_0.0.2-5PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-explain-ui postgresql-19-pg-explain-ui_0.0.2-5PGSTY~resolute_arm64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-explain-ui/postgresql-19-pg-explain-ui_0.0.2-5PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_explain_ui_18 pg_explain_ui_18-0.0.2-4PGSTY.el8.x86_64.rpm pigsty 0.0.2 2.0MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_explain_ui_18-0.0.2-4PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_explain_ui_18 pg_explain_ui_18-0.0.2-4PGSTY.el8.aarch64.rpm pigsty 0.0.2 1.8MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_explain_ui_18-0.0.2-4PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_explain_ui_18 pg_explain_ui_18-0.0.2-4PGSTY.el9.x86_64.rpm pigsty 0.0.2 2.0MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_explain_ui_18-0.0.2-4PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_explain_ui_18 pg_explain_ui_18-0.0.2-4PGSTY.el9.aarch64.rpm pigsty 0.0.2 2.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_explain_ui_18-0.0.2-4PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_explain_ui_18 pg_explain_ui_18-0.0.2-4PGSTY.el10.x86_64.rpm pigsty 0.0.2 2.0MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_explain_ui_18-0.0.2-4PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_explain_ui_18 pg_explain_ui_18-0.0.2-4PGSTY.el10.aarch64.rpm pigsty 0.0.2 1.9MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_explain_ui_18-0.0.2-4PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-explain-ui postgresql-18-pg-explain-ui_0.0.2-4PGSTY~bookworm_amd64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-explain-ui/postgresql-18-pg-explain-ui_0.0.2-4PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-explain-ui postgresql-18-pg-explain-ui_0.0.2-4PGSTY~bookworm_arm64.deb pigsty 0.0.2 1.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-explain-ui/postgresql-18-pg-explain-ui_0.0.2-4PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-explain-ui postgresql-18-pg-explain-ui_0.0.2-4PGSTY~trixie_amd64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-explain-ui/postgresql-18-pg-explain-ui_0.0.2-4PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-explain-ui postgresql-18-pg-explain-ui_0.0.2-4PGSTY~trixie_arm64.deb pigsty 0.0.2 1.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-explain-ui/postgresql-18-pg-explain-ui_0.0.2-4PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-explain-ui postgresql-18-pg-explain-ui_0.0.2-4PGSTY~jammy_amd64.deb pigsty 0.0.2 1.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-explain-ui/postgresql-18-pg-explain-ui_0.0.2-4PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-explain-ui postgresql-18-pg-explain-ui_0.0.2-4PGSTY~jammy_arm64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-explain-ui/postgresql-18-pg-explain-ui_0.0.2-4PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-explain-ui postgresql-18-pg-explain-ui_0.0.2-4PGSTY~noble_amd64.deb pigsty 0.0.2 1.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-explain-ui/postgresql-18-pg-explain-ui_0.0.2-4PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-explain-ui postgresql-18-pg-explain-ui_0.0.2-4PGSTY~noble_arm64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-explain-ui/postgresql-18-pg-explain-ui_0.0.2-4PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-explain-ui postgresql-18-pg-explain-ui_0.0.2-4PGSTY~resolute_amd64.deb pigsty 0.0.2 1.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-explain-ui/postgresql-18-pg-explain-ui_0.0.2-4PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-explain-ui postgresql-18-pg-explain-ui_0.0.2-4PGSTY~resolute_arm64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-explain-ui/postgresql-18-pg-explain-ui_0.0.2-4PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_explain_ui_18 pg_explain_ui_18-0.0.2-5PGSTY.el9.x86_64.rpm pigsty 0.0.2 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_explain_ui_18-0.0.2-5PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_explain_ui_18 pg_explain_ui_18-0.0.2-5PGSTY.el9.aarch64.rpm pigsty 0.0.2 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_explain_ui_18-0.0.2-5PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_explain_ui_18 pg_explain_ui_18-0.0.2-5PGSTY.el10.x86_64.rpm pigsty 0.0.2 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_explain_ui_18-0.0.2-5PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_explain_ui_18 pg_explain_ui_18-0.0.2-5PGSTY.el10.aarch64.rpm pigsty 0.0.2 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_explain_ui_18-0.0.2-5PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-explain-ui postgresql-18-pg-explain-ui_0.0.2-5PGSTY~bookworm_amd64.deb pigsty 0.0.2 1.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-explain-ui/postgresql-18-pg-explain-ui_0.0.2-5PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-explain-ui postgresql-18-pg-explain-ui_0.0.2-5PGSTY~bookworm_arm64.deb pigsty 0.0.2 1.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-explain-ui/postgresql-18-pg-explain-ui_0.0.2-5PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-explain-ui postgresql-18-pg-explain-ui_0.0.2-5PGSTY~trixie_amd64.deb pigsty 0.0.2 1.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-explain-ui/postgresql-18-pg-explain-ui_0.0.2-5PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-explain-ui postgresql-18-pg-explain-ui_0.0.2-5PGSTY~trixie_arm64.deb pigsty 0.0.2 1.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-explain-ui/postgresql-18-pg-explain-ui_0.0.2-5PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-explain-ui postgresql-18-pg-explain-ui_0.0.2-5PGSTY~jammy_amd64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-explain-ui/postgresql-18-pg-explain-ui_0.0.2-5PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-explain-ui postgresql-18-pg-explain-ui_0.0.2-5PGSTY~jammy_arm64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-explain-ui/postgresql-18-pg-explain-ui_0.0.2-5PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-explain-ui postgresql-18-pg-explain-ui_0.0.2-5PGSTY~noble_amd64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-explain-ui/postgresql-18-pg-explain-ui_0.0.2-5PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-explain-ui postgresql-18-pg-explain-ui_0.0.2-5PGSTY~noble_arm64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-explain-ui/postgresql-18-pg-explain-ui_0.0.2-5PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-explain-ui postgresql-18-pg-explain-ui_0.0.2-5PGSTY~resolute_amd64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-explain-ui/postgresql-18-pg-explain-ui_0.0.2-5PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-explain-ui postgresql-18-pg-explain-ui_0.0.2-5PGSTY~resolute_arm64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-explain-ui/postgresql-18-pg-explain-ui_0.0.2-5PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_explain_ui_17 pg_explain_ui_17-0.0.2-4PGSTY.el8.x86_64.rpm pigsty 0.0.2 1.9MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_explain_ui_17-0.0.2-4PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_explain_ui_17 pg_explain_ui_17-0.0.2-4PGSTY.el8.aarch64.rpm pigsty 0.0.2 1.8MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_explain_ui_17-0.0.2-4PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_explain_ui_17 pg_explain_ui_17-0.0.2-4PGSTY.el9.x86_64.rpm pigsty 0.0.2 2.0MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_explain_ui_17-0.0.2-4PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_explain_ui_17 pg_explain_ui_17-0.0.2-4PGSTY.el9.aarch64.rpm pigsty 0.0.2 2.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_explain_ui_17-0.0.2-4PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_explain_ui_17 pg_explain_ui_17-0.0.2-4PGSTY.el10.x86_64.rpm pigsty 0.0.2 2.0MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_explain_ui_17-0.0.2-4PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_explain_ui_17 pg_explain_ui_17-0.0.2-4PGSTY.el10.aarch64.rpm pigsty 0.0.2 1.9MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_explain_ui_17-0.0.2-4PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-explain-ui postgresql-17-pg-explain-ui_0.0.2-4PGSTY~bookworm_amd64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-explain-ui/postgresql-17-pg-explain-ui_0.0.2-4PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-explain-ui postgresql-17-pg-explain-ui_0.0.2-4PGSTY~bookworm_arm64.deb pigsty 0.0.2 1.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-explain-ui/postgresql-17-pg-explain-ui_0.0.2-4PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-explain-ui postgresql-17-pg-explain-ui_0.0.2-4PGSTY~trixie_amd64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-explain-ui/postgresql-17-pg-explain-ui_0.0.2-4PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-explain-ui postgresql-17-pg-explain-ui_0.0.2-4PGSTY~trixie_arm64.deb pigsty 0.0.2 1.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-explain-ui/postgresql-17-pg-explain-ui_0.0.2-4PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-explain-ui postgresql-17-pg-explain-ui_0.0.2-4PGSTY~jammy_amd64.deb pigsty 0.0.2 1.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-explain-ui/postgresql-17-pg-explain-ui_0.0.2-4PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-explain-ui postgresql-17-pg-explain-ui_0.0.2-4PGSTY~jammy_arm64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-explain-ui/postgresql-17-pg-explain-ui_0.0.2-4PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-explain-ui postgresql-17-pg-explain-ui_0.0.2-4PGSTY~noble_amd64.deb pigsty 0.0.2 1.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-explain-ui/postgresql-17-pg-explain-ui_0.0.2-4PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-explain-ui postgresql-17-pg-explain-ui_0.0.2-4PGSTY~noble_arm64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-explain-ui/postgresql-17-pg-explain-ui_0.0.2-4PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-explain-ui postgresql-17-pg-explain-ui_0.0.2-4PGSTY~resolute_amd64.deb pigsty 0.0.2 1.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-explain-ui/postgresql-17-pg-explain-ui_0.0.2-4PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-explain-ui postgresql-17-pg-explain-ui_0.0.2-4PGSTY~resolute_arm64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-explain-ui/postgresql-17-pg-explain-ui_0.0.2-4PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_explain_ui_17 pg_explain_ui_17-0.0.2-5PGSTY.el9.x86_64.rpm pigsty 0.0.2 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_explain_ui_17-0.0.2-5PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_explain_ui_17 pg_explain_ui_17-0.0.2-5PGSTY.el9.aarch64.rpm pigsty 0.0.2 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_explain_ui_17-0.0.2-5PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_explain_ui_17 pg_explain_ui_17-0.0.2-5PGSTY.el10.x86_64.rpm pigsty 0.0.2 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_explain_ui_17-0.0.2-5PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_explain_ui_17 pg_explain_ui_17-0.0.2-5PGSTY.el10.aarch64.rpm pigsty 0.0.2 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_explain_ui_17-0.0.2-5PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-explain-ui postgresql-17-pg-explain-ui_0.0.2-5PGSTY~bookworm_amd64.deb pigsty 0.0.2 1.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-explain-ui/postgresql-17-pg-explain-ui_0.0.2-5PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-explain-ui postgresql-17-pg-explain-ui_0.0.2-5PGSTY~bookworm_arm64.deb pigsty 0.0.2 1.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-explain-ui/postgresql-17-pg-explain-ui_0.0.2-5PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-explain-ui postgresql-17-pg-explain-ui_0.0.2-5PGSTY~trixie_amd64.deb pigsty 0.0.2 1.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-explain-ui/postgresql-17-pg-explain-ui_0.0.2-5PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-explain-ui postgresql-17-pg-explain-ui_0.0.2-5PGSTY~trixie_arm64.deb pigsty 0.0.2 1.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-explain-ui/postgresql-17-pg-explain-ui_0.0.2-5PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-explain-ui postgresql-17-pg-explain-ui_0.0.2-5PGSTY~jammy_amd64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-explain-ui/postgresql-17-pg-explain-ui_0.0.2-5PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-explain-ui postgresql-17-pg-explain-ui_0.0.2-5PGSTY~jammy_arm64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-explain-ui/postgresql-17-pg-explain-ui_0.0.2-5PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-explain-ui postgresql-17-pg-explain-ui_0.0.2-5PGSTY~noble_amd64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-explain-ui/postgresql-17-pg-explain-ui_0.0.2-5PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-explain-ui postgresql-17-pg-explain-ui_0.0.2-5PGSTY~noble_arm64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-explain-ui/postgresql-17-pg-explain-ui_0.0.2-5PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-explain-ui postgresql-17-pg-explain-ui_0.0.2-5PGSTY~resolute_amd64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-explain-ui/postgresql-17-pg-explain-ui_0.0.2-5PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-explain-ui postgresql-17-pg-explain-ui_0.0.2-5PGSTY~resolute_arm64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-explain-ui/postgresql-17-pg-explain-ui_0.0.2-5PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_explain_ui_16 pg_explain_ui_16-0.0.2-4PGSTY.el8.x86_64.rpm pigsty 0.0.2 1.9MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_explain_ui_16-0.0.2-4PGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_explain_ui_16 pg_explain_ui_16-0.0.2-4PGSTY.el8.aarch64.rpm pigsty 0.0.2 1.8MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_explain_ui_16-0.0.2-4PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_explain_ui_16 pg_explain_ui_16-0.0.2-4PGSTY.el9.x86_64.rpm pigsty 0.0.2 2.0MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_explain_ui_16-0.0.2-4PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_explain_ui_16 pg_explain_ui_16-0.0.2-4PGSTY.el9.aarch64.rpm pigsty 0.0.2 2.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_explain_ui_16-0.0.2-4PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_explain_ui_16 pg_explain_ui_16-0.0.2-4PGSTY.el10.x86_64.rpm pigsty 0.0.2 2.0MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_explain_ui_16-0.0.2-4PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_explain_ui_16 pg_explain_ui_16-0.0.2-4PGSTY.el10.aarch64.rpm pigsty 0.0.2 1.9MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_explain_ui_16-0.0.2-4PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-explain-ui postgresql-16-pg-explain-ui_0.0.2-4PGSTY~bookworm_amd64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-explain-ui/postgresql-16-pg-explain-ui_0.0.2-4PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-explain-ui postgresql-16-pg-explain-ui_0.0.2-4PGSTY~bookworm_arm64.deb pigsty 0.0.2 1.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-explain-ui/postgresql-16-pg-explain-ui_0.0.2-4PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-explain-ui postgresql-16-pg-explain-ui_0.0.2-4PGSTY~trixie_amd64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-explain-ui/postgresql-16-pg-explain-ui_0.0.2-4PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-explain-ui postgresql-16-pg-explain-ui_0.0.2-4PGSTY~trixie_arm64.deb pigsty 0.0.2 1.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-explain-ui/postgresql-16-pg-explain-ui_0.0.2-4PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-explain-ui postgresql-16-pg-explain-ui_0.0.2-4PGSTY~jammy_amd64.deb pigsty 0.0.2 1.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-explain-ui/postgresql-16-pg-explain-ui_0.0.2-4PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-explain-ui postgresql-16-pg-explain-ui_0.0.2-4PGSTY~jammy_arm64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-explain-ui/postgresql-16-pg-explain-ui_0.0.2-4PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-explain-ui postgresql-16-pg-explain-ui_0.0.2-4PGSTY~noble_amd64.deb pigsty 0.0.2 1.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-explain-ui/postgresql-16-pg-explain-ui_0.0.2-4PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-explain-ui postgresql-16-pg-explain-ui_0.0.2-4PGSTY~noble_arm64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-explain-ui/postgresql-16-pg-explain-ui_0.0.2-4PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-explain-ui postgresql-16-pg-explain-ui_0.0.2-4PGSTY~resolute_amd64.deb pigsty 0.0.2 1.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-explain-ui/postgresql-16-pg-explain-ui_0.0.2-4PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-explain-ui postgresql-16-pg-explain-ui_0.0.2-4PGSTY~resolute_arm64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-explain-ui/postgresql-16-pg-explain-ui_0.0.2-4PGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_explain_ui_16 pg_explain_ui_16-0.0.2-5PGSTY.el9.x86_64.rpm pigsty 0.0.2 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_explain_ui_16-0.0.2-5PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_explain_ui_16 pg_explain_ui_16-0.0.2-5PGSTY.el9.aarch64.rpm pigsty 0.0.2 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_explain_ui_16-0.0.2-5PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_explain_ui_16 pg_explain_ui_16-0.0.2-5PGSTY.el10.x86_64.rpm pigsty 0.0.2 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_explain_ui_16-0.0.2-5PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_explain_ui_16 pg_explain_ui_16-0.0.2-5PGSTY.el10.aarch64.rpm pigsty 0.0.2 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_explain_ui_16-0.0.2-5PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-explain-ui postgresql-16-pg-explain-ui_0.0.2-5PGSTY~bookworm_amd64.deb pigsty 0.0.2 1.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-explain-ui/postgresql-16-pg-explain-ui_0.0.2-5PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-explain-ui postgresql-16-pg-explain-ui_0.0.2-5PGSTY~bookworm_arm64.deb pigsty 0.0.2 1.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-explain-ui/postgresql-16-pg-explain-ui_0.0.2-5PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-explain-ui postgresql-16-pg-explain-ui_0.0.2-5PGSTY~trixie_amd64.deb pigsty 0.0.2 1.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-explain-ui/postgresql-16-pg-explain-ui_0.0.2-5PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-explain-ui postgresql-16-pg-explain-ui_0.0.2-5PGSTY~trixie_arm64.deb pigsty 0.0.2 1.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-explain-ui/postgresql-16-pg-explain-ui_0.0.2-5PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-explain-ui postgresql-16-pg-explain-ui_0.0.2-5PGSTY~jammy_amd64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-explain-ui/postgresql-16-pg-explain-ui_0.0.2-5PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-explain-ui postgresql-16-pg-explain-ui_0.0.2-5PGSTY~jammy_arm64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-explain-ui/postgresql-16-pg-explain-ui_0.0.2-5PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-explain-ui postgresql-16-pg-explain-ui_0.0.2-5PGSTY~noble_amd64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-explain-ui/postgresql-16-pg-explain-ui_0.0.2-5PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-explain-ui postgresql-16-pg-explain-ui_0.0.2-5PGSTY~noble_arm64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-explain-ui/postgresql-16-pg-explain-ui_0.0.2-5PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-explain-ui postgresql-16-pg-explain-ui_0.0.2-5PGSTY~resolute_amd64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-explain-ui/postgresql-16-pg-explain-ui_0.0.2-5PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-explain-ui postgresql-16-pg-explain-ui_0.0.2-5PGSTY~resolute_arm64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-explain-ui/postgresql-16-pg-explain-ui_0.0.2-5PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_explain_ui_15 pg_explain_ui_15-0.0.2-4PGSTY.el8.x86_64.rpm pigsty 0.0.2 1.9MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_explain_ui_15-0.0.2-4PGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pg_explain_ui_15 pg_explain_ui_15-0.0.2-4PGSTY.el8.aarch64.rpm pigsty 0.0.2 1.8MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_explain_ui_15-0.0.2-4PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_explain_ui_15 pg_explain_ui_15-0.0.2-4PGSTY.el9.x86_64.rpm pigsty 0.0.2 2.0MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_explain_ui_15-0.0.2-4PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_explain_ui_15 pg_explain_ui_15-0.0.2-4PGSTY.el9.aarch64.rpm pigsty 0.0.2 1.9MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_explain_ui_15-0.0.2-4PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_explain_ui_15 pg_explain_ui_15-0.0.2-4PGSTY.el10.x86_64.rpm pigsty 0.0.2 2.0MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_explain_ui_15-0.0.2-4PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_explain_ui_15 pg_explain_ui_15-0.0.2-4PGSTY.el10.aarch64.rpm pigsty 0.0.2 1.9MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_explain_ui_15-0.0.2-4PGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pg-explain-ui postgresql-15-pg-explain-ui_0.0.2-4PGSTY~bookworm_amd64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-explain-ui/postgresql-15-pg-explain-ui_0.0.2-4PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pg-explain-ui postgresql-15-pg-explain-ui_0.0.2-4PGSTY~bookworm_arm64.deb pigsty 0.0.2 1.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-explain-ui/postgresql-15-pg-explain-ui_0.0.2-4PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pg-explain-ui postgresql-15-pg-explain-ui_0.0.2-4PGSTY~trixie_amd64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-explain-ui/postgresql-15-pg-explain-ui_0.0.2-4PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pg-explain-ui postgresql-15-pg-explain-ui_0.0.2-4PGSTY~trixie_arm64.deb pigsty 0.0.2 1.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-explain-ui/postgresql-15-pg-explain-ui_0.0.2-4PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pg-explain-ui postgresql-15-pg-explain-ui_0.0.2-4PGSTY~jammy_amd64.deb pigsty 0.0.2 1.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-explain-ui/postgresql-15-pg-explain-ui_0.0.2-4PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pg-explain-ui postgresql-15-pg-explain-ui_0.0.2-4PGSTY~jammy_arm64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-explain-ui/postgresql-15-pg-explain-ui_0.0.2-4PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pg-explain-ui postgresql-15-pg-explain-ui_0.0.2-4PGSTY~noble_amd64.deb pigsty 0.0.2 1.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-explain-ui/postgresql-15-pg-explain-ui_0.0.2-4PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pg-explain-ui postgresql-15-pg-explain-ui_0.0.2-4PGSTY~noble_arm64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-explain-ui/postgresql-15-pg-explain-ui_0.0.2-4PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pg-explain-ui postgresql-15-pg-explain-ui_0.0.2-4PGSTY~resolute_amd64.deb pigsty 0.0.2 1.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-explain-ui/postgresql-15-pg-explain-ui_0.0.2-4PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pg-explain-ui postgresql-15-pg-explain-ui_0.0.2-4PGSTY~resolute_arm64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-explain-ui/postgresql-15-pg-explain-ui_0.0.2-4PGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pg_explain_ui_15 pg_explain_ui_15-0.0.2-5PGSTY.el9.x86_64.rpm pigsty 0.0.2 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_explain_ui_15-0.0.2-5PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_explain_ui_15 pg_explain_ui_15-0.0.2-5PGSTY.el9.aarch64.rpm pigsty 0.0.2 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_explain_ui_15-0.0.2-5PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_explain_ui_15 pg_explain_ui_15-0.0.2-5PGSTY.el10.x86_64.rpm pigsty 0.0.2 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_explain_ui_15-0.0.2-5PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_explain_ui_15 pg_explain_ui_15-0.0.2-5PGSTY.el10.aarch64.rpm pigsty 0.0.2 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_explain_ui_15-0.0.2-5PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pg-explain-ui postgresql-15-pg-explain-ui_0.0.2-5PGSTY~bookworm_amd64.deb pigsty 0.0.2 1.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-explain-ui/postgresql-15-pg-explain-ui_0.0.2-5PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-explain-ui postgresql-15-pg-explain-ui_0.0.2-5PGSTY~bookworm_arm64.deb pigsty 0.0.2 1.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-explain-ui/postgresql-15-pg-explain-ui_0.0.2-5PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-explain-ui postgresql-15-pg-explain-ui_0.0.2-5PGSTY~trixie_amd64.deb pigsty 0.0.2 1.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-explain-ui/postgresql-15-pg-explain-ui_0.0.2-5PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-explain-ui postgresql-15-pg-explain-ui_0.0.2-5PGSTY~trixie_arm64.deb pigsty 0.0.2 1.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-explain-ui/postgresql-15-pg-explain-ui_0.0.2-5PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-explain-ui postgresql-15-pg-explain-ui_0.0.2-5PGSTY~jammy_amd64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-explain-ui/postgresql-15-pg-explain-ui_0.0.2-5PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-explain-ui postgresql-15-pg-explain-ui_0.0.2-5PGSTY~jammy_arm64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-explain-ui/postgresql-15-pg-explain-ui_0.0.2-5PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-explain-ui postgresql-15-pg-explain-ui_0.0.2-5PGSTY~noble_amd64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-explain-ui/postgresql-15-pg-explain-ui_0.0.2-5PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-explain-ui postgresql-15-pg-explain-ui_0.0.2-5PGSTY~noble_arm64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-explain-ui/postgresql-15-pg-explain-ui_0.0.2-5PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-explain-ui postgresql-15-pg-explain-ui_0.0.2-5PGSTY~resolute_amd64.deb pigsty 0.0.2 1.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-explain-ui/postgresql-15-pg-explain-ui_0.0.2-5PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-explain-ui postgresql-15-pg-explain-ui_0.0.2-5PGSTY~resolute_arm64.deb pigsty 0.0.2 1.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-explain-ui/postgresql-15-pg-explain-ui_0.0.2-5PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -155,7 +169,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_explain_ui;          # 当前活跃 PG 版本安装
+pig install pg_explain_ui
 ```
 
 ```bash {tab="pig" value="pig"}

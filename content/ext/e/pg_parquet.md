@@ -11,10 +11,10 @@ weight: 2480
     <div class="ext-card__title">CrunchyData/pg_parquet</div>
     <div class="ext-card__desc">https://github.com/CrunchyData/pg_parquet/</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_parquet-v0.6.1.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_parquet-v0.6.2.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">pg_parquet-v0.6.1.tar.gz</div>
-    <div class="ext-card__desc">pg_parquet-v0.6.1.tar.gz</div>
+    <div class="ext-card__title">pg_parquet-v0.6.2.tar.gz</div>
+    <div class="ext-card__desc">pg_parquet-v0.6.2.tar.gz</div>
   </a>
 </div>
 
@@ -25,7 +25,7 @@ weight: 2480
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`pg_parquet`**](/ext/e/pg_parquet) | `0.6.1` | <a class="ext-badge ext-badge--cate olap" href="/ext/cate/olap">OLAP</a> | <a class="ext-badge ext-badge--license postgresql" href="/ext/license#postgresql">PostgreSQL</a> | <a class="ext-badge ext-badge--lang rust" href="/ext/language#rust">Rust</a> |
+| [**`pg_parquet`**](/ext/e/pg_parquet) | `0.6.2` | <a class="ext-badge ext-badge--cate olap" href="/ext/cate/olap">OLAP</a> | <a class="ext-badge ext-badge--license postgresql" href="/ext/license#postgresql">PostgreSQL</a> | <a class="ext-badge ext-badge--lang rust" href="/ext/language#rust">Rust</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -45,9 +45,9 @@ weight: 2480
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.6.1` | {{< pgvers "19,18,17,16,15" >}} | `pg_parquet` | - |
-| [**RPM**](/ext/rpm#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.1` | {{< pgvers "18,17,16,15" >}} | `pg_parquet_$v` | - |
-| [**DEB**](/ext/deb#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.1` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pg-parquet` | - |
+| [**EXT**](/ext/list#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.6.2` | {{< pgvers "19,18,17,16,15" >}} | `pg_parquet` | - |
+| [**RPM**](/ext/rpm#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.6.2` | {{< pgvers "19,18,17,16,15" >}} | `pg_parquet_$v` | - |
+| [**DEB**](/ext/deb#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.6.2` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-parquet` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,124 +55,178 @@ weight: 2480
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.5.1 3 | AVAIL PIGSTY 0.5.1 3 | AVAIL PIGSTY 0.5.1 3 | AVAIL PIGSTY 0.5.1 3 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.5.1 3 | AVAIL PIGSTY 0.5.1 3 | AVAIL PIGSTY 0.5.1 3 | AVAIL PIGSTY 0.5.1 3 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 2 | AVAIL PIGSTY 0.5.1 2 | AVAIL PIGSTY 0.5.1 2 | AVAIL PIGSTY 0.5.1 2 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 2 | AVAIL PIGSTY 0.5.1 2 | AVAIL PIGSTY 0.5.1 2 | AVAIL PIGSTY 0.5.1 2 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 2 | AVAIL PIGSTY 0.5.1 2 | AVAIL PIGSTY 0.5.1 2 | AVAIL PIGSTY 0.5.1 2 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 4 | AVAIL PIGSTY 0.5.1 4 | AVAIL PIGSTY 0.5.1 4 | AVAIL PIGSTY 0.5.1 4 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.6.2 3 | AVAIL PIGSTY 0.6.2 4 | AVAIL PIGSTY 0.6.2 4 | AVAIL PIGSTY 0.6.2 4 | AVAIL PIGSTY 0.6.2 4 |
+| el9.aarch64 | AVAIL PIGSTY 0.6.2 3 | AVAIL PIGSTY 0.6.2 4 | AVAIL PIGSTY 0.6.2 4 | AVAIL PIGSTY 0.6.2 4 | AVAIL PIGSTY 0.6.2 4 |
+| el10.x86_64 | AVAIL PIGSTY 0.6.2 3 | AVAIL PIGSTY 0.6.2 4 | AVAIL PIGSTY 0.6.2 4 | AVAIL PIGSTY 0.6.2 4 | AVAIL PIGSTY 0.6.2 4 |
+| el10.aarch64 | AVAIL PIGSTY 0.6.2 3 | AVAIL PIGSTY 0.6.2 6 | AVAIL PIGSTY 0.6.2 6 | AVAIL PIGSTY 0.6.2 6 | AVAIL PIGSTY 0.6.2 6 |
+| d12.x86_64 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 | AVAIL PIGSTY 0.6.2 1 |
+@ el9.x86_64 19 pg_parquet_19 pg_parquet_19-0.6.2-1PGSTY.el9.x86_64.rpm pigsty 0.6.2 7.9MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_parquet_19-0.6.2-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 19 pg_parquet_19 pg_parquet_19-0.6.2-1PGDG.rhel9.9.x86_64.rpm pgdg 0.6.2 8.3MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_parquet_19-0.6.2-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 pg_parquet_19 pg_parquet_19-0.6.1-1PGDG.rhel9.9.x86_64.rpm pgdg 0.6.1 8.3MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_parquet_19-0.6.1-1PGDG.rhel9.9.x86_64.rpm
+@ el9.aarch64 19 pg_parquet_19 pg_parquet_19-0.6.2-1PGSTY.el9.aarch64.rpm pigsty 0.6.2 7.4MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_parquet_19-0.6.2-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 19 pg_parquet_19 pg_parquet_19-0.6.2-1PGDG.rhel9.9.aarch64.rpm pgdg 0.6.2 7.7MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_parquet_19-0.6.2-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 pg_parquet_19 pg_parquet_19-0.6.1-1PGDG.rhel9.9.aarch64.rpm pgdg 0.6.1 7.7MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_parquet_19-0.6.1-1PGDG.rhel9.9.aarch64.rpm
+@ el10.x86_64 19 pg_parquet_19 pg_parquet_19-0.6.2-1PGSTY.el10.x86_64.rpm pigsty 0.6.2 7.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_parquet_19-0.6.2-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 19 pg_parquet_19 pg_parquet_19-0.6.2-1PGDG.rhel10.3.x86_64.rpm pgdg 0.6.2 8.1MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_parquet_19-0.6.2-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 pg_parquet_19 pg_parquet_19-0.6.1-1PGDG.rhel10.3.x86_64.rpm pgdg 0.6.1 8.1MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_parquet_19-0.6.1-1PGDG.rhel10.3.x86_64.rpm
+@ el10.aarch64 19 pg_parquet_19 pg_parquet_19-0.6.2-1PGSTY.el10.aarch64.rpm pigsty 0.6.2 7.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_parquet_19-0.6.2-1PGSTY.el10.aarch64.rpm
+@ el10.aarch64 19 pg_parquet_19 pg_parquet_19-0.6.2-1PGDG.rhel10.3.aarch64.rpm pgdg 0.6.2 7.4MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_parquet_19-0.6.2-1PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 pg_parquet_19 pg_parquet_19-0.6.1-1PGDG.rhel10.3.aarch64.rpm pgdg 0.6.1 7.4MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_parquet_19-0.6.1-1PGDG.rhel10.3.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-parquet postgresql-19-pg-parquet_0.6.2-1PGSTY~bookworm_amd64.deb pigsty 0.6.2 7.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-parquet/postgresql-19-pg-parquet_0.6.2-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-parquet postgresql-19-pg-parquet_0.6.2-1PGSTY~bookworm_arm64.deb pigsty 0.6.2 6.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-parquet/postgresql-19-pg-parquet_0.6.2-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-parquet postgresql-19-pg-parquet_0.6.2-1PGSTY~trixie_amd64.deb pigsty 0.6.2 7.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-parquet/postgresql-19-pg-parquet_0.6.2-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-parquet postgresql-19-pg-parquet_0.6.2-1PGSTY~trixie_arm64.deb pigsty 0.6.2 6.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-parquet/postgresql-19-pg-parquet_0.6.2-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-parquet postgresql-19-pg-parquet_0.6.2-1PGSTY~jammy_amd64.deb pigsty 0.6.2 7.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-parquet/postgresql-19-pg-parquet_0.6.2-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-parquet postgresql-19-pg-parquet_0.6.2-1PGSTY~jammy_arm64.deb pigsty 0.6.2 7.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-parquet/postgresql-19-pg-parquet_0.6.2-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-parquet postgresql-19-pg-parquet_0.6.2-1PGSTY~noble_amd64.deb pigsty 0.6.2 7.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-parquet/postgresql-19-pg-parquet_0.6.2-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-parquet postgresql-19-pg-parquet_0.6.2-1PGSTY~noble_arm64.deb pigsty 0.6.2 7.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-parquet/postgresql-19-pg-parquet_0.6.2-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-parquet postgresql-19-pg-parquet_0.6.2-1PGSTY~resolute_amd64.deb pigsty 0.6.2 7.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-parquet/postgresql-19-pg-parquet_0.6.2-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-parquet postgresql-19-pg-parquet_0.6.2-1PGSTY~resolute_arm64.deb pigsty 0.6.2 7.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-parquet/postgresql-19-pg-parquet_0.6.2-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_parquet_18 pg_parquet_18-0.5.1-4PGSTY.el8.x86_64.rpm pigsty 0.5.1 9.8MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_parquet_18-0.5.1-4PGSTY.el8.x86_64.rpm
 @ el8.x86_64 18 pg_parquet_18 pg_parquet_18-0.5.1-2PGDG.rhel8.10.x86_64.rpm pgdg 0.5.1 7.1MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pg_parquet_18-0.5.1-2PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 pg_parquet_18 pg_parquet_18-0.5.1-1PGDG.rhel8.10.x86_64.rpm pgdg 0.5.1 7.1MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pg_parquet_18-0.5.1-1PGDG.rhel8.10.x86_64.rpm
 @ el8.aarch64 18 pg_parquet_18 pg_parquet_18-0.5.1-4PGSTY.el8.aarch64.rpm pigsty 0.5.1 8.8MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_parquet_18-0.5.1-4PGSTY.el8.aarch64.rpm
 @ el8.aarch64 18 pg_parquet_18 pg_parquet_18-0.5.1-2PGDG.rhel8.10.aarch64.rpm pgdg 0.5.1 6.2MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_parquet_18-0.5.1-2PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pg_parquet_18 pg_parquet_18-0.5.1-1PGDG.rhel8.10.aarch64.rpm pgdg 0.5.1 6.2MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_parquet_18-0.5.1-1PGDG.rhel8.10.aarch64.rpm
-@ el9.x86_64 18 pg_parquet_18 pg_parquet_18-0.5.1-4PGSTY.el9.x86_64.rpm pigsty 0.5.1 9.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_parquet_18-0.5.1-4PGSTY.el9.x86_64.rpm
+@ el9.x86_64 18 pg_parquet_18 pg_parquet_18-0.6.2-1PGSTY.el9.x86_64.rpm pigsty 0.6.2 7.9MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_parquet_18-0.6.2-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 18 pg_parquet_18 pg_parquet_18-0.6.2-1PGDG.rhel9.9.x86_64.rpm pgdg 0.6.2 8.3MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_parquet_18-0.6.2-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pg_parquet_18 pg_parquet_18-0.6.1-1PGDG.rhel9.9.x86_64.rpm pgdg 0.6.1 8.3MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_parquet_18-0.6.1-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 18 pg_parquet_18 pg_parquet_18-0.5.1-3PGDG.rhel9.9.x86_64.rpm pgdg 0.5.1 6.8MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_parquet_18-0.5.1-3PGDG.rhel9.9.x86_64.rpm
-@ el9.aarch64 18 pg_parquet_18 pg_parquet_18-0.5.1-4PGSTY.el9.aarch64.rpm pigsty 0.5.1 9.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_parquet_18-0.5.1-4PGSTY.el9.aarch64.rpm
+@ el9.aarch64 18 pg_parquet_18 pg_parquet_18-0.6.2-1PGSTY.el9.aarch64.rpm pigsty 0.6.2 7.4MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_parquet_18-0.6.2-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 18 pg_parquet_18 pg_parquet_18-0.6.2-1PGDG.rhel9.9.aarch64.rpm pgdg 0.6.2 7.7MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_parquet_18-0.6.2-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pg_parquet_18 pg_parquet_18-0.6.1-1PGDG.rhel9.9.aarch64.rpm pgdg 0.6.1 7.7MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_parquet_18-0.6.1-1PGDG.rhel9.9.aarch64.rpm
 @ el9.aarch64 18 pg_parquet_18 pg_parquet_18-0.5.1-3PGDG.rhel9.9.aarch64.rpm pgdg 0.5.1 6.3MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_parquet_18-0.5.1-3PGDG.rhel9.9.aarch64.rpm
-@ el10.x86_64 18 pg_parquet_18 pg_parquet_18-0.5.1-4PGSTY.el10.x86_64.rpm pigsty 0.5.1 9.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_parquet_18-0.5.1-4PGSTY.el10.x86_64.rpm
+@ el10.x86_64 18 pg_parquet_18 pg_parquet_18-0.6.2-1PGSTY.el10.x86_64.rpm pigsty 0.6.2 7.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_parquet_18-0.6.2-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 18 pg_parquet_18 pg_parquet_18-0.6.2-1PGDG.rhel10.3.x86_64.rpm pgdg 0.6.2 8.1MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_parquet_18-0.6.2-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pg_parquet_18 pg_parquet_18-0.6.1-1PGDG.rhel10.3.x86_64.rpm pgdg 0.6.1 8.1MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_parquet_18-0.6.1-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 18 pg_parquet_18 pg_parquet_18-0.5.1-3PGDG.rhel10.3.x86_64.rpm pgdg 0.5.1 6.7MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_parquet_18-0.5.1-3PGDG.rhel10.3.x86_64.rpm
-@ el10.aarch64 18 pg_parquet_18 pg_parquet_18-0.5.1-4PGSTY.el10.aarch64.rpm pigsty 0.5.1 9.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_parquet_18-0.5.1-4PGSTY.el10.aarch64.rpm
+@ el10.aarch64 18 pg_parquet_18 pg_parquet_18-0.6.2-1PGSTY.el10.aarch64.rpm pigsty 0.6.2 7.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_parquet_18-0.6.2-1PGSTY.el10.aarch64.rpm
+@ el10.aarch64 18 pg_parquet_18 pg_parquet_18-0.6.2-1PGDG.rhel10.3.aarch64.rpm pgdg 0.6.2 7.4MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_parquet_18-0.6.2-1PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 18 pg_parquet_18 pg_parquet_18-0.6.1-1PGDG.rhel10.3.aarch64.rpm pgdg 0.6.1 7.4MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_parquet_18-0.6.1-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pg_parquet_18 pg_parquet_18-0.5.1-3PGDG.rhel10.3.aarch64.rpm pgdg 0.5.1 6.2MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_parquet_18-0.5.1-3PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pg_parquet_18 pg_parquet_18-0.5.1-2PGDG.rhel10.2.aarch64.rpm pgdg 0.5.1 6.4MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_parquet_18-0.5.1-2PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pg_parquet_18 pg_parquet_18-0.5.1-1PGDG.rhel10.2.aarch64.rpm pgdg 0.5.1 6.4MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_parquet_18-0.5.1-1PGDG.rhel10.2.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-parquet postgresql-18-pg-parquet_0.5.1-4PGSTY~bookworm_amd64.deb pigsty 0.5.1 8.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-parquet/postgresql-18-pg-parquet_0.5.1-4PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-parquet postgresql-18-pg-parquet_0.5.1-4PGSTY~bookworm_arm64.deb pigsty 0.5.1 7.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-parquet/postgresql-18-pg-parquet_0.5.1-4PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-parquet postgresql-18-pg-parquet_0.5.1-4PGSTY~trixie_amd64.deb pigsty 0.5.1 8.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-parquet/postgresql-18-pg-parquet_0.5.1-4PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-parquet postgresql-18-pg-parquet_0.5.1-4PGSTY~trixie_arm64.deb pigsty 0.5.1 7.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-parquet/postgresql-18-pg-parquet_0.5.1-4PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-parquet postgresql-18-pg-parquet_0.5.1-4PGSTY~jammy_amd64.deb pigsty 0.5.1 9.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-parquet/postgresql-18-pg-parquet_0.5.1-4PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-parquet postgresql-18-pg-parquet_0.5.1-4PGSTY~jammy_arm64.deb pigsty 0.5.1 8.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-parquet/postgresql-18-pg-parquet_0.5.1-4PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-parquet postgresql-18-pg-parquet_0.5.1-4PGSTY~noble_amd64.deb pigsty 0.5.1 9.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-parquet/postgresql-18-pg-parquet_0.5.1-4PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-parquet postgresql-18-pg-parquet_0.5.1-4PGSTY~noble_arm64.deb pigsty 0.5.1 8.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-parquet/postgresql-18-pg-parquet_0.5.1-4PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-parquet postgresql-18-pg-parquet_0.5.1-4PGSTY~resolute_amd64.deb pigsty 0.5.1 9.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-parquet/postgresql-18-pg-parquet_0.5.1-4PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-parquet postgresql-18-pg-parquet_0.5.1-4PGSTY~resolute_arm64.deb pigsty 0.5.1 8.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-parquet/postgresql-18-pg-parquet_0.5.1-4PGSTY~resolute_arm64.deb
+@ d12.x86_64 18 postgresql-18-pg-parquet postgresql-18-pg-parquet_0.6.2-1PGSTY~bookworm_amd64.deb pigsty 0.6.2 7.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-parquet/postgresql-18-pg-parquet_0.6.2-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-parquet postgresql-18-pg-parquet_0.6.2-1PGSTY~bookworm_arm64.deb pigsty 0.6.2 6.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-parquet/postgresql-18-pg-parquet_0.6.2-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-parquet postgresql-18-pg-parquet_0.6.2-1PGSTY~trixie_amd64.deb pigsty 0.6.2 7.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-parquet/postgresql-18-pg-parquet_0.6.2-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-parquet postgresql-18-pg-parquet_0.6.2-1PGSTY~trixie_arm64.deb pigsty 0.6.2 6.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-parquet/postgresql-18-pg-parquet_0.6.2-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-parquet postgresql-18-pg-parquet_0.6.2-1PGSTY~jammy_amd64.deb pigsty 0.6.2 7.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-parquet/postgresql-18-pg-parquet_0.6.2-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-parquet postgresql-18-pg-parquet_0.6.2-1PGSTY~jammy_arm64.deb pigsty 0.6.2 7.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-parquet/postgresql-18-pg-parquet_0.6.2-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-parquet postgresql-18-pg-parquet_0.6.2-1PGSTY~noble_amd64.deb pigsty 0.6.2 7.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-parquet/postgresql-18-pg-parquet_0.6.2-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-parquet postgresql-18-pg-parquet_0.6.2-1PGSTY~noble_arm64.deb pigsty 0.6.2 7.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-parquet/postgresql-18-pg-parquet_0.6.2-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-parquet postgresql-18-pg-parquet_0.6.2-1PGSTY~resolute_amd64.deb pigsty 0.6.2 7.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-parquet/postgresql-18-pg-parquet_0.6.2-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-parquet postgresql-18-pg-parquet_0.6.2-1PGSTY~resolute_arm64.deb pigsty 0.6.2 7.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-parquet/postgresql-18-pg-parquet_0.6.2-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_parquet_17 pg_parquet_17-0.5.1-4PGSTY.el8.x86_64.rpm pigsty 0.5.1 9.8MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_parquet_17-0.5.1-4PGSTY.el8.x86_64.rpm
 @ el8.x86_64 17 pg_parquet_17 pg_parquet_17-0.5.1-2PGDG.rhel8.10.x86_64.rpm pgdg 0.5.1 7.1MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pg_parquet_17-0.5.1-2PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 17 pg_parquet_17 pg_parquet_17-0.5.1-1PGDG.rhel8.10.x86_64.rpm pgdg 0.5.1 7.1MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pg_parquet_17-0.5.1-1PGDG.rhel8.10.x86_64.rpm
 @ el8.aarch64 17 pg_parquet_17 pg_parquet_17-0.5.1-4PGSTY.el8.aarch64.rpm pigsty 0.5.1 8.8MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_parquet_17-0.5.1-4PGSTY.el8.aarch64.rpm
 @ el8.aarch64 17 pg_parquet_17 pg_parquet_17-0.5.1-2PGDG.rhel8.10.aarch64.rpm pgdg 0.5.1 6.2MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_parquet_17-0.5.1-2PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 pg_parquet_17 pg_parquet_17-0.5.1-1PGDG.rhel8.10.aarch64.rpm pgdg 0.5.1 6.2MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_parquet_17-0.5.1-1PGDG.rhel8.10.aarch64.rpm
-@ el9.x86_64 17 pg_parquet_17 pg_parquet_17-0.5.1-4PGSTY.el9.x86_64.rpm pigsty 0.5.1 9.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_parquet_17-0.5.1-4PGSTY.el9.x86_64.rpm
+@ el9.x86_64 17 pg_parquet_17 pg_parquet_17-0.6.2-1PGSTY.el9.x86_64.rpm pigsty 0.6.2 7.9MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_parquet_17-0.6.2-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 17 pg_parquet_17 pg_parquet_17-0.6.2-1PGDG.rhel9.9.x86_64.rpm pgdg 0.6.2 8.3MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_parquet_17-0.6.2-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pg_parquet_17 pg_parquet_17-0.6.1-1PGDG.rhel9.9.x86_64.rpm pgdg 0.6.1 8.3MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_parquet_17-0.6.1-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 17 pg_parquet_17 pg_parquet_17-0.5.1-3PGDG.rhel9.9.x86_64.rpm pgdg 0.5.1 6.8MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_parquet_17-0.5.1-3PGDG.rhel9.9.x86_64.rpm
-@ el9.aarch64 17 pg_parquet_17 pg_parquet_17-0.5.1-4PGSTY.el9.aarch64.rpm pigsty 0.5.1 9.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_parquet_17-0.5.1-4PGSTY.el9.aarch64.rpm
+@ el9.aarch64 17 pg_parquet_17 pg_parquet_17-0.6.2-1PGSTY.el9.aarch64.rpm pigsty 0.6.2 7.4MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_parquet_17-0.6.2-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 17 pg_parquet_17 pg_parquet_17-0.6.2-1PGDG.rhel9.9.aarch64.rpm pgdg 0.6.2 7.7MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_parquet_17-0.6.2-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pg_parquet_17 pg_parquet_17-0.6.1-1PGDG.rhel9.9.aarch64.rpm pgdg 0.6.1 7.7MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_parquet_17-0.6.1-1PGDG.rhel9.9.aarch64.rpm
 @ el9.aarch64 17 pg_parquet_17 pg_parquet_17-0.5.1-3PGDG.rhel9.9.aarch64.rpm pgdg 0.5.1 6.3MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_parquet_17-0.5.1-3PGDG.rhel9.9.aarch64.rpm
-@ el10.x86_64 17 pg_parquet_17 pg_parquet_17-0.5.1-4PGSTY.el10.x86_64.rpm pigsty 0.5.1 9.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_parquet_17-0.5.1-4PGSTY.el10.x86_64.rpm
+@ el10.x86_64 17 pg_parquet_17 pg_parquet_17-0.6.2-1PGSTY.el10.x86_64.rpm pigsty 0.6.2 7.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_parquet_17-0.6.2-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 17 pg_parquet_17 pg_parquet_17-0.6.2-1PGDG.rhel10.3.x86_64.rpm pgdg 0.6.2 8.1MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_parquet_17-0.6.2-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pg_parquet_17 pg_parquet_17-0.6.1-1PGDG.rhel10.3.x86_64.rpm pgdg 0.6.1 8.1MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_parquet_17-0.6.1-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 17 pg_parquet_17 pg_parquet_17-0.5.1-3PGDG.rhel10.3.x86_64.rpm pgdg 0.5.1 6.7MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_parquet_17-0.5.1-3PGDG.rhel10.3.x86_64.rpm
-@ el10.aarch64 17 pg_parquet_17 pg_parquet_17-0.5.1-4PGSTY.el10.aarch64.rpm pigsty 0.5.1 9.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_parquet_17-0.5.1-4PGSTY.el10.aarch64.rpm
+@ el10.aarch64 17 pg_parquet_17 pg_parquet_17-0.6.2-1PGSTY.el10.aarch64.rpm pigsty 0.6.2 7.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_parquet_17-0.6.2-1PGSTY.el10.aarch64.rpm
+@ el10.aarch64 17 pg_parquet_17 pg_parquet_17-0.6.2-1PGDG.rhel10.3.aarch64.rpm pgdg 0.6.2 7.4MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_parquet_17-0.6.2-1PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 17 pg_parquet_17 pg_parquet_17-0.6.1-1PGDG.rhel10.3.aarch64.rpm pgdg 0.6.1 7.4MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_parquet_17-0.6.1-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pg_parquet_17 pg_parquet_17-0.5.1-3PGDG.rhel10.3.aarch64.rpm pgdg 0.5.1 6.2MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_parquet_17-0.5.1-3PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pg_parquet_17 pg_parquet_17-0.5.1-2PGDG.rhel10.2.aarch64.rpm pgdg 0.5.1 6.4MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_parquet_17-0.5.1-2PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pg_parquet_17 pg_parquet_17-0.5.1-1PGDG.rhel10.2.aarch64.rpm pgdg 0.5.1 6.4MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_parquet_17-0.5.1-1PGDG.rhel10.2.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-parquet postgresql-17-pg-parquet_0.5.1-4PGSTY~bookworm_amd64.deb pigsty 0.5.1 8.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-parquet/postgresql-17-pg-parquet_0.5.1-4PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-parquet postgresql-17-pg-parquet_0.5.1-4PGSTY~bookworm_arm64.deb pigsty 0.5.1 7.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-parquet/postgresql-17-pg-parquet_0.5.1-4PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-parquet postgresql-17-pg-parquet_0.5.1-4PGSTY~trixie_amd64.deb pigsty 0.5.1 8.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-parquet/postgresql-17-pg-parquet_0.5.1-4PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-parquet postgresql-17-pg-parquet_0.5.1-4PGSTY~trixie_arm64.deb pigsty 0.5.1 7.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-parquet/postgresql-17-pg-parquet_0.5.1-4PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-parquet postgresql-17-pg-parquet_0.5.1-4PGSTY~jammy_amd64.deb pigsty 0.5.1 9.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-parquet/postgresql-17-pg-parquet_0.5.1-4PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-parquet postgresql-17-pg-parquet_0.5.1-4PGSTY~jammy_arm64.deb pigsty 0.5.1 8.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-parquet/postgresql-17-pg-parquet_0.5.1-4PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-parquet postgresql-17-pg-parquet_0.5.1-4PGSTY~noble_amd64.deb pigsty 0.5.1 9.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-parquet/postgresql-17-pg-parquet_0.5.1-4PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-parquet postgresql-17-pg-parquet_0.5.1-4PGSTY~noble_arm64.deb pigsty 0.5.1 8.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-parquet/postgresql-17-pg-parquet_0.5.1-4PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-parquet postgresql-17-pg-parquet_0.5.1-4PGSTY~resolute_amd64.deb pigsty 0.5.1 9.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-parquet/postgresql-17-pg-parquet_0.5.1-4PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-parquet postgresql-17-pg-parquet_0.5.1-4PGSTY~resolute_arm64.deb pigsty 0.5.1 8.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-parquet/postgresql-17-pg-parquet_0.5.1-4PGSTY~resolute_arm64.deb
+@ d12.x86_64 17 postgresql-17-pg-parquet postgresql-17-pg-parquet_0.6.2-1PGSTY~bookworm_amd64.deb pigsty 0.6.2 7.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-parquet/postgresql-17-pg-parquet_0.6.2-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-parquet postgresql-17-pg-parquet_0.6.2-1PGSTY~bookworm_arm64.deb pigsty 0.6.2 6.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-parquet/postgresql-17-pg-parquet_0.6.2-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-parquet postgresql-17-pg-parquet_0.6.2-1PGSTY~trixie_amd64.deb pigsty 0.6.2 7.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-parquet/postgresql-17-pg-parquet_0.6.2-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-parquet postgresql-17-pg-parquet_0.6.2-1PGSTY~trixie_arm64.deb pigsty 0.6.2 6.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-parquet/postgresql-17-pg-parquet_0.6.2-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-parquet postgresql-17-pg-parquet_0.6.2-1PGSTY~jammy_amd64.deb pigsty 0.6.2 7.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-parquet/postgresql-17-pg-parquet_0.6.2-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-parquet postgresql-17-pg-parquet_0.6.2-1PGSTY~jammy_arm64.deb pigsty 0.6.2 7.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-parquet/postgresql-17-pg-parquet_0.6.2-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-parquet postgresql-17-pg-parquet_0.6.2-1PGSTY~noble_amd64.deb pigsty 0.6.2 7.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-parquet/postgresql-17-pg-parquet_0.6.2-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-parquet postgresql-17-pg-parquet_0.6.2-1PGSTY~noble_arm64.deb pigsty 0.6.2 7.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-parquet/postgresql-17-pg-parquet_0.6.2-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-parquet postgresql-17-pg-parquet_0.6.2-1PGSTY~resolute_amd64.deb pigsty 0.6.2 7.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-parquet/postgresql-17-pg-parquet_0.6.2-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-parquet postgresql-17-pg-parquet_0.6.2-1PGSTY~resolute_arm64.deb pigsty 0.6.2 7.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-parquet/postgresql-17-pg-parquet_0.6.2-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_parquet_16 pg_parquet_16-0.5.1-4PGSTY.el8.x86_64.rpm pigsty 0.5.1 9.8MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_parquet_16-0.5.1-4PGSTY.el8.x86_64.rpm
 @ el8.x86_64 16 pg_parquet_16 pg_parquet_16-0.5.1-2PGDG.rhel8.10.x86_64.rpm pgdg 0.5.1 7.1MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/pg_parquet_16-0.5.1-2PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 16 pg_parquet_16 pg_parquet_16-0.5.1-1PGDG.rhel8.10.x86_64.rpm pgdg 0.5.1 7.1MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/pg_parquet_16-0.5.1-1PGDG.rhel8.10.x86_64.rpm
 @ el8.aarch64 16 pg_parquet_16 pg_parquet_16-0.5.1-4PGSTY.el8.aarch64.rpm pigsty 0.5.1 8.8MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_parquet_16-0.5.1-4PGSTY.el8.aarch64.rpm
 @ el8.aarch64 16 pg_parquet_16 pg_parquet_16-0.5.1-2PGDG.rhel8.10.aarch64.rpm pgdg 0.5.1 6.2MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_parquet_16-0.5.1-2PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 pg_parquet_16 pg_parquet_16-0.5.1-1PGDG.rhel8.10.aarch64.rpm pgdg 0.5.1 6.2MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_parquet_16-0.5.1-1PGDG.rhel8.10.aarch64.rpm
-@ el9.x86_64 16 pg_parquet_16 pg_parquet_16-0.5.1-4PGSTY.el9.x86_64.rpm pigsty 0.5.1 9.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_parquet_16-0.5.1-4PGSTY.el9.x86_64.rpm
+@ el9.x86_64 16 pg_parquet_16 pg_parquet_16-0.6.2-1PGSTY.el9.x86_64.rpm pigsty 0.6.2 7.9MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_parquet_16-0.6.2-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 16 pg_parquet_16 pg_parquet_16-0.6.2-1PGDG.rhel9.9.x86_64.rpm pgdg 0.6.2 8.3MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_parquet_16-0.6.2-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pg_parquet_16 pg_parquet_16-0.6.1-1PGDG.rhel9.9.x86_64.rpm pgdg 0.6.1 8.3MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_parquet_16-0.6.1-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 16 pg_parquet_16 pg_parquet_16-0.5.1-3PGDG.rhel9.9.x86_64.rpm pgdg 0.5.1 6.8MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_parquet_16-0.5.1-3PGDG.rhel9.9.x86_64.rpm
-@ el9.aarch64 16 pg_parquet_16 pg_parquet_16-0.5.1-4PGSTY.el9.aarch64.rpm pigsty 0.5.1 9.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_parquet_16-0.5.1-4PGSTY.el9.aarch64.rpm
+@ el9.aarch64 16 pg_parquet_16 pg_parquet_16-0.6.2-1PGSTY.el9.aarch64.rpm pigsty 0.6.2 7.4MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_parquet_16-0.6.2-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 16 pg_parquet_16 pg_parquet_16-0.6.2-1PGDG.rhel9.9.aarch64.rpm pgdg 0.6.2 7.7MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_parquet_16-0.6.2-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pg_parquet_16 pg_parquet_16-0.6.1-1PGDG.rhel9.9.aarch64.rpm pgdg 0.6.1 7.7MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_parquet_16-0.6.1-1PGDG.rhel9.9.aarch64.rpm
 @ el9.aarch64 16 pg_parquet_16 pg_parquet_16-0.5.1-3PGDG.rhel9.9.aarch64.rpm pgdg 0.5.1 6.3MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_parquet_16-0.5.1-3PGDG.rhel9.9.aarch64.rpm
-@ el10.x86_64 16 pg_parquet_16 pg_parquet_16-0.5.1-4PGSTY.el10.x86_64.rpm pigsty 0.5.1 9.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_parquet_16-0.5.1-4PGSTY.el10.x86_64.rpm
+@ el10.x86_64 16 pg_parquet_16 pg_parquet_16-0.6.2-1PGSTY.el10.x86_64.rpm pigsty 0.6.2 7.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_parquet_16-0.6.2-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 16 pg_parquet_16 pg_parquet_16-0.6.2-1PGDG.rhel10.3.x86_64.rpm pgdg 0.6.2 8.1MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_parquet_16-0.6.2-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pg_parquet_16 pg_parquet_16-0.6.1-1PGDG.rhel10.3.x86_64.rpm pgdg 0.6.1 8.1MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_parquet_16-0.6.1-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 16 pg_parquet_16 pg_parquet_16-0.5.1-3PGDG.rhel10.3.x86_64.rpm pgdg 0.5.1 6.7MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_parquet_16-0.5.1-3PGDG.rhel10.3.x86_64.rpm
-@ el10.aarch64 16 pg_parquet_16 pg_parquet_16-0.5.1-4PGSTY.el10.aarch64.rpm pigsty 0.5.1 9.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_parquet_16-0.5.1-4PGSTY.el10.aarch64.rpm
+@ el10.aarch64 16 pg_parquet_16 pg_parquet_16-0.6.2-1PGSTY.el10.aarch64.rpm pigsty 0.6.2 7.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_parquet_16-0.6.2-1PGSTY.el10.aarch64.rpm
+@ el10.aarch64 16 pg_parquet_16 pg_parquet_16-0.6.2-1PGDG.rhel10.3.aarch64.rpm pgdg 0.6.2 7.4MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_parquet_16-0.6.2-1PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 16 pg_parquet_16 pg_parquet_16-0.6.1-1PGDG.rhel10.3.aarch64.rpm pgdg 0.6.1 7.4MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_parquet_16-0.6.1-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pg_parquet_16 pg_parquet_16-0.5.1-3PGDG.rhel10.3.aarch64.rpm pgdg 0.5.1 6.2MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_parquet_16-0.5.1-3PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pg_parquet_16 pg_parquet_16-0.5.1-2PGDG.rhel10.2.aarch64.rpm pgdg 0.5.1 6.4MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_parquet_16-0.5.1-2PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pg_parquet_16 pg_parquet_16-0.5.1-1PGDG.rhel10.2.aarch64.rpm pgdg 0.5.1 6.4MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_parquet_16-0.5.1-1PGDG.rhel10.2.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-parquet postgresql-16-pg-parquet_0.5.1-4PGSTY~bookworm_amd64.deb pigsty 0.5.1 8.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-parquet/postgresql-16-pg-parquet_0.5.1-4PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-parquet postgresql-16-pg-parquet_0.5.1-4PGSTY~bookworm_arm64.deb pigsty 0.5.1 7.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-parquet/postgresql-16-pg-parquet_0.5.1-4PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-parquet postgresql-16-pg-parquet_0.5.1-4PGSTY~trixie_amd64.deb pigsty 0.5.1 8.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-parquet/postgresql-16-pg-parquet_0.5.1-4PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-parquet postgresql-16-pg-parquet_0.5.1-4PGSTY~trixie_arm64.deb pigsty 0.5.1 7.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-parquet/postgresql-16-pg-parquet_0.5.1-4PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-parquet postgresql-16-pg-parquet_0.5.1-4PGSTY~jammy_amd64.deb pigsty 0.5.1 9.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-parquet/postgresql-16-pg-parquet_0.5.1-4PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-parquet postgresql-16-pg-parquet_0.5.1-4PGSTY~jammy_arm64.deb pigsty 0.5.1 8.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-parquet/postgresql-16-pg-parquet_0.5.1-4PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-parquet postgresql-16-pg-parquet_0.5.1-4PGSTY~noble_amd64.deb pigsty 0.5.1 9.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-parquet/postgresql-16-pg-parquet_0.5.1-4PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-parquet postgresql-16-pg-parquet_0.5.1-4PGSTY~noble_arm64.deb pigsty 0.5.1 8.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-parquet/postgresql-16-pg-parquet_0.5.1-4PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-parquet postgresql-16-pg-parquet_0.5.1-4PGSTY~resolute_amd64.deb pigsty 0.5.1 9.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-parquet/postgresql-16-pg-parquet_0.5.1-4PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-parquet postgresql-16-pg-parquet_0.5.1-4PGSTY~resolute_arm64.deb pigsty 0.5.1 8.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-parquet/postgresql-16-pg-parquet_0.5.1-4PGSTY~resolute_arm64.deb
+@ d12.x86_64 16 postgresql-16-pg-parquet postgresql-16-pg-parquet_0.6.2-1PGSTY~bookworm_amd64.deb pigsty 0.6.2 7.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-parquet/postgresql-16-pg-parquet_0.6.2-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-parquet postgresql-16-pg-parquet_0.6.2-1PGSTY~bookworm_arm64.deb pigsty 0.6.2 6.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-parquet/postgresql-16-pg-parquet_0.6.2-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-parquet postgresql-16-pg-parquet_0.6.2-1PGSTY~trixie_amd64.deb pigsty 0.6.2 7.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-parquet/postgresql-16-pg-parquet_0.6.2-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-parquet postgresql-16-pg-parquet_0.6.2-1PGSTY~trixie_arm64.deb pigsty 0.6.2 6.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-parquet/postgresql-16-pg-parquet_0.6.2-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-parquet postgresql-16-pg-parquet_0.6.2-1PGSTY~jammy_amd64.deb pigsty 0.6.2 7.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-parquet/postgresql-16-pg-parquet_0.6.2-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-parquet postgresql-16-pg-parquet_0.6.2-1PGSTY~jammy_arm64.deb pigsty 0.6.2 7.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-parquet/postgresql-16-pg-parquet_0.6.2-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-parquet postgresql-16-pg-parquet_0.6.2-1PGSTY~noble_amd64.deb pigsty 0.6.2 7.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-parquet/postgresql-16-pg-parquet_0.6.2-1PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-parquet postgresql-16-pg-parquet_0.6.2-1PGSTY~noble_arm64.deb pigsty 0.6.2 7.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-parquet/postgresql-16-pg-parquet_0.6.2-1PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-parquet postgresql-16-pg-parquet_0.6.2-1PGSTY~resolute_amd64.deb pigsty 0.6.2 7.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-parquet/postgresql-16-pg-parquet_0.6.2-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-parquet postgresql-16-pg-parquet_0.6.2-1PGSTY~resolute_arm64.deb pigsty 0.6.2 7.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-parquet/postgresql-16-pg-parquet_0.6.2-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_parquet_15 pg_parquet_15-0.5.1-4PGSTY.el8.x86_64.rpm pigsty 0.5.1 9.8MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_parquet_15-0.5.1-4PGSTY.el8.x86_64.rpm
 @ el8.x86_64 15 pg_parquet_15 pg_parquet_15-0.5.1-2PGDG.rhel8.10.x86_64.rpm pgdg 0.5.1 7.1MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/pg_parquet_15-0.5.1-2PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 15 pg_parquet_15 pg_parquet_15-0.5.1-1PGDG.rhel8.10.x86_64.rpm pgdg 0.5.1 7.1MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/pg_parquet_15-0.5.1-1PGDG.rhel8.10.x86_64.rpm
 @ el8.aarch64 15 pg_parquet_15 pg_parquet_15-0.5.1-4PGSTY.el8.aarch64.rpm pigsty 0.5.1 8.8MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_parquet_15-0.5.1-4PGSTY.el8.aarch64.rpm
 @ el8.aarch64 15 pg_parquet_15 pg_parquet_15-0.5.1-2PGDG.rhel8.10.aarch64.rpm pgdg 0.5.1 6.2MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_parquet_15-0.5.1-2PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 pg_parquet_15 pg_parquet_15-0.5.1-1PGDG.rhel8.10.aarch64.rpm pgdg 0.5.1 6.2MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_parquet_15-0.5.1-1PGDG.rhel8.10.aarch64.rpm
-@ el9.x86_64 15 pg_parquet_15 pg_parquet_15-0.5.1-4PGSTY.el9.x86_64.rpm pigsty 0.5.1 9.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_parquet_15-0.5.1-4PGSTY.el9.x86_64.rpm
+@ el9.x86_64 15 pg_parquet_15 pg_parquet_15-0.6.2-1PGSTY.el9.x86_64.rpm pigsty 0.6.2 7.9MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_parquet_15-0.6.2-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 15 pg_parquet_15 pg_parquet_15-0.6.2-1PGDG.rhel9.9.x86_64.rpm pgdg 0.6.2 8.3MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_parquet_15-0.6.2-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pg_parquet_15 pg_parquet_15-0.6.1-1PGDG.rhel9.9.x86_64.rpm pgdg 0.6.1 8.3MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_parquet_15-0.6.1-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 15 pg_parquet_15 pg_parquet_15-0.5.1-3PGDG.rhel9.9.x86_64.rpm pgdg 0.5.1 6.8MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_parquet_15-0.5.1-3PGDG.rhel9.9.x86_64.rpm
-@ el9.aarch64 15 pg_parquet_15 pg_parquet_15-0.5.1-4PGSTY.el9.aarch64.rpm pigsty 0.5.1 9.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_parquet_15-0.5.1-4PGSTY.el9.aarch64.rpm
+@ el9.aarch64 15 pg_parquet_15 pg_parquet_15-0.6.2-1PGSTY.el9.aarch64.rpm pigsty 0.6.2 7.4MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_parquet_15-0.6.2-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 15 pg_parquet_15 pg_parquet_15-0.6.2-1PGDG.rhel9.9.aarch64.rpm pgdg 0.6.2 7.7MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_parquet_15-0.6.2-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pg_parquet_15 pg_parquet_15-0.6.1-1PGDG.rhel9.9.aarch64.rpm pgdg 0.6.1 7.7MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_parquet_15-0.6.1-1PGDG.rhel9.9.aarch64.rpm
 @ el9.aarch64 15 pg_parquet_15 pg_parquet_15-0.5.1-3PGDG.rhel9.9.aarch64.rpm pgdg 0.5.1 6.3MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_parquet_15-0.5.1-3PGDG.rhel9.9.aarch64.rpm
-@ el10.x86_64 15 pg_parquet_15 pg_parquet_15-0.5.1-4PGSTY.el10.x86_64.rpm pigsty 0.5.1 9.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_parquet_15-0.5.1-4PGSTY.el10.x86_64.rpm
+@ el10.x86_64 15 pg_parquet_15 pg_parquet_15-0.6.2-1PGSTY.el10.x86_64.rpm pigsty 0.6.2 7.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_parquet_15-0.6.2-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 15 pg_parquet_15 pg_parquet_15-0.6.2-1PGDG.rhel10.3.x86_64.rpm pgdg 0.6.2 8.1MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_parquet_15-0.6.2-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pg_parquet_15 pg_parquet_15-0.6.1-1PGDG.rhel10.3.x86_64.rpm pgdg 0.6.1 8.1MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_parquet_15-0.6.1-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 15 pg_parquet_15 pg_parquet_15-0.5.1-3PGDG.rhel10.3.x86_64.rpm pgdg 0.5.1 6.7MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_parquet_15-0.5.1-3PGDG.rhel10.3.x86_64.rpm
-@ el10.aarch64 15 pg_parquet_15 pg_parquet_15-0.5.1-4PGSTY.el10.aarch64.rpm pigsty 0.5.1 9.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_parquet_15-0.5.1-4PGSTY.el10.aarch64.rpm
+@ el10.aarch64 15 pg_parquet_15 pg_parquet_15-0.6.2-1PGSTY.el10.aarch64.rpm pigsty 0.6.2 7.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_parquet_15-0.6.2-1PGSTY.el10.aarch64.rpm
+@ el10.aarch64 15 pg_parquet_15 pg_parquet_15-0.6.2-1PGDG.rhel10.3.aarch64.rpm pgdg 0.6.2 7.4MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_parquet_15-0.6.2-1PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 15 pg_parquet_15 pg_parquet_15-0.6.1-1PGDG.rhel10.3.aarch64.rpm pgdg 0.6.1 7.4MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_parquet_15-0.6.1-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pg_parquet_15 pg_parquet_15-0.5.1-3PGDG.rhel10.3.aarch64.rpm pgdg 0.5.1 6.2MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_parquet_15-0.5.1-3PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pg_parquet_15 pg_parquet_15-0.5.1-2PGDG.rhel10.2.aarch64.rpm pgdg 0.5.1 6.4MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_parquet_15-0.5.1-2PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pg_parquet_15 pg_parquet_15-0.5.1-1PGDG.rhel10.2.aarch64.rpm pgdg 0.5.1 6.4MiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_parquet_15-0.5.1-1PGDG.rhel10.2.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pg-parquet postgresql-15-pg-parquet_0.5.1-4PGSTY~bookworm_amd64.deb pigsty 0.5.1 8.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-parquet/postgresql-15-pg-parquet_0.5.1-4PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pg-parquet postgresql-15-pg-parquet_0.5.1-4PGSTY~bookworm_arm64.deb pigsty 0.5.1 7.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-parquet/postgresql-15-pg-parquet_0.5.1-4PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pg-parquet postgresql-15-pg-parquet_0.5.1-4PGSTY~trixie_amd64.deb pigsty 0.5.1 8.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-parquet/postgresql-15-pg-parquet_0.5.1-4PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pg-parquet postgresql-15-pg-parquet_0.5.1-4PGSTY~trixie_arm64.deb pigsty 0.5.1 7.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-parquet/postgresql-15-pg-parquet_0.5.1-4PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pg-parquet postgresql-15-pg-parquet_0.5.1-4PGSTY~jammy_amd64.deb pigsty 0.5.1 9.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-parquet/postgresql-15-pg-parquet_0.5.1-4PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pg-parquet postgresql-15-pg-parquet_0.5.1-4PGSTY~jammy_arm64.deb pigsty 0.5.1 8.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-parquet/postgresql-15-pg-parquet_0.5.1-4PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pg-parquet postgresql-15-pg-parquet_0.5.1-4PGSTY~noble_amd64.deb pigsty 0.5.1 9.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-parquet/postgresql-15-pg-parquet_0.5.1-4PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pg-parquet postgresql-15-pg-parquet_0.5.1-4PGSTY~noble_arm64.deb pigsty 0.5.1 8.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-parquet/postgresql-15-pg-parquet_0.5.1-4PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pg-parquet postgresql-15-pg-parquet_0.5.1-4PGSTY~resolute_amd64.deb pigsty 0.5.1 9.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-parquet/postgresql-15-pg-parquet_0.5.1-4PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pg-parquet postgresql-15-pg-parquet_0.5.1-4PGSTY~resolute_arm64.deb pigsty 0.5.1 8.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-parquet/postgresql-15-pg-parquet_0.5.1-4PGSTY~resolute_arm64.deb
+@ d12.x86_64 15 postgresql-15-pg-parquet postgresql-15-pg-parquet_0.6.2-1PGSTY~bookworm_amd64.deb pigsty 0.6.2 7.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-parquet/postgresql-15-pg-parquet_0.6.2-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-parquet postgresql-15-pg-parquet_0.6.2-1PGSTY~bookworm_arm64.deb pigsty 0.6.2 6.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-parquet/postgresql-15-pg-parquet_0.6.2-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-parquet postgresql-15-pg-parquet_0.6.2-1PGSTY~trixie_amd64.deb pigsty 0.6.2 7.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-parquet/postgresql-15-pg-parquet_0.6.2-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-parquet postgresql-15-pg-parquet_0.6.2-1PGSTY~trixie_arm64.deb pigsty 0.6.2 6.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-parquet/postgresql-15-pg-parquet_0.6.2-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-parquet postgresql-15-pg-parquet_0.6.2-1PGSTY~jammy_amd64.deb pigsty 0.6.2 7.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-parquet/postgresql-15-pg-parquet_0.6.2-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-parquet postgresql-15-pg-parquet_0.6.2-1PGSTY~jammy_arm64.deb pigsty 0.6.2 7.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-parquet/postgresql-15-pg-parquet_0.6.2-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-parquet postgresql-15-pg-parquet_0.6.2-1PGSTY~noble_amd64.deb pigsty 0.6.2 7.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-parquet/postgresql-15-pg-parquet_0.6.2-1PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-parquet postgresql-15-pg-parquet_0.6.2-1PGSTY~noble_arm64.deb pigsty 0.6.2 7.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-parquet/postgresql-15-pg-parquet_0.6.2-1PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-parquet postgresql-15-pg-parquet_0.6.2-1PGSTY~resolute_amd64.deb pigsty 0.6.2 7.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-parquet/postgresql-15-pg-parquet_0.6.2-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-parquet postgresql-15-pg-parquet_0.6.2-1PGSTY~resolute_arm64.deb pigsty 0.6.2 7.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-parquet/postgresql-15-pg-parquet_0.6.2-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -195,7 +249,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_parquet;          # 当前活跃 PG 版本安装
+pig install pg_parquet
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -225,7 +279,7 @@ apt install -y postgresql-15-pg-parquet   # PG 15
 
 **预加载配置**：
 
-```bash
+```ini
 shared_preload_libraries = 'pg_parquet';
 ```
 
@@ -240,12 +294,13 @@ CREATE EXTENSION pg_parquet;
 
 来源：
 
-- [Official source](https://github.com/CrunchyData/pg_parquet/blob/v0.6.0/README.md)
-- [Official source](https://github.com/CrunchyData/pg_parquet/blob/v0.6.0/pg_parquet.control)
-- [Official source](https://github.com/CrunchyData/pg_parquet/blob/v0.6.0/Cargo.toml)
-- [Official source](https://github.com/CrunchyData/pg_parquet/releases/tag/v0.6.0)
+- [Official source](https://github.com/CrunchyData/pg_parquet/blob/v0.6.2/README.md)
+- [Official source](https://github.com/CrunchyData/pg_parquet/blob/v0.6.2/pg_parquet.control)
+- [Official source](https://github.com/CrunchyData/pg_parquet/blob/v0.6.2/Cargo.toml)
+- [Official source](https://github.com/CrunchyData/pg_parquet/blob/v0.6.2/sql/pg_parquet--0.6.0--0.6.1.sql)
+- [0.6.2 upgrade SQL](https://github.com/CrunchyData/pg_parquet/blob/v0.6.2/sql/pg_parquet--0.6.1--0.6.2.sql)
 
-`pg_parquet` 0.6.0 通过 PostgreSQL COPY 读写 Parquet，并检查文件元数据。源码目标为 PostgreSQL 14–19，可访问服务器本地文件以及 S3、Azure、GCS 和 HTTP(S) 端点；这些位置及凭据不包含在普通 PostgreSQL 备份中。
+`pg_parquet` 0.6.2 通过 PostgreSQL COPY 读写 Parquet，并检查文件元数据。源码目标为 PostgreSQL 14–19，可访问服务器本地文件以及 S3、Azure、GCS 和 HTTP(S) 端点；这些位置及凭据不包含在普通 PostgreSQL 备份中。
 
 ### 启用与复制
 
@@ -293,3 +348,7 @@ SELECT * FROM pg_stat_progress_copy;
 ### 升级
 
 部署匹配服务器主版本的文件，按预加载维护流程操作，并采用发行版提供的 SQL 更新路径。迁移到 0.6.0 前应检查目录导出任务、推断复合类型的依赖、凭据映射及类型转换行为。
+
+0.6.1 明确了空间转换边界：只有 PostGIS 3.7 或更高版本的 `ST_Multi` 才会将 `TIN` 或 `POLYHEDRALSURFACE` 转成 `MULTIPOLYGON`；旧版本原样返回这些输入。没有合适转换时，可用显式二进制列保留不受支持的原始几何对象。
+
+0.6.2 调整了下游 PostgreSQL 14–18 包所用 PostGIS 3.6 的回归测试预期。扩展运行时代码与 0.6.1 相同，提供的 SQL 升级脚本为空；这没有增加新的空间类型转换能力。

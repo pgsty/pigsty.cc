@@ -11,10 +11,10 @@ weight: 1601
     <div class="ext-card__title">pghydro/pghydro</div>
     <div class="ext-card__desc">https://github.com/pghydro/pghydro</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pghydro-6.6.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pghydro-v.7.1.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">pghydro-6.6.tar.gz</div>
-    <div class="ext-card__desc">pghydro-6.6.tar.gz</div>
+    <div class="ext-card__title">pghydro-v.7.1.tar.gz</div>
+    <div class="ext-card__desc">pghydro-v.7.1.tar.gz</div>
   </a>
 </div>
 
@@ -95,7 +95,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pghydro;          # 当前活跃 PG 版本安装
+pig install pghydro
 ```
 
 ```bash {tab="pig" value="pig"}

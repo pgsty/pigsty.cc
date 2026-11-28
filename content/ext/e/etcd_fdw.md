@@ -43,8 +43,8 @@ weight: 8660
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#fdw) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.0.1` | {{< pgvers "19,18,17,16,15" >}} | `etcd_fdw` | - |
-| [**RPM**](/ext/rpm#fdw) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.0.1` | {{< pgvers "18,17,16,15" >}} | `etcd_fdw_$v` | - |
-| [**DEB**](/ext/deb#fdw) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.0.1` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-etcd-fdw` | - |
+| [**RPM**](/ext/rpm#fdw) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.0.1` | {{< pgvers "19,18,17,16,15" >}} | `etcd_fdw_$v` | - |
+| [**DEB**](/ext/deb#fdw) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.0.1` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-etcd-fdw` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -52,84 +52,98 @@ weight: 8660
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+@ el9.x86_64 19 etcd_fdw_19 etcd_fdw_19-0.0.1-4PGSTY.el9.x86_64.rpm pigsty 0.0.1 3.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/etcd_fdw_19-0.0.1-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 etcd_fdw_19 etcd_fdw_19-0.0.1-4PGSTY.el9.aarch64.rpm pigsty 0.0.1 3.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/etcd_fdw_19-0.0.1-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 etcd_fdw_19 etcd_fdw_19-0.0.1-4PGSTY.el10.x86_64.rpm pigsty 0.0.1 3.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/etcd_fdw_19-0.0.1-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 etcd_fdw_19 etcd_fdw_19-0.0.1-4PGSTY.el10.aarch64.rpm pigsty 0.0.1 3.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/etcd_fdw_19-0.0.1-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-etcd-fdw postgresql-19-etcd-fdw_0.0.1-3PGSTY~bookworm_amd64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/e/etcd-fdw/postgresql-19-etcd-fdw_0.0.1-3PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-etcd-fdw postgresql-19-etcd-fdw_0.0.1-3PGSTY~bookworm_arm64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/e/etcd-fdw/postgresql-19-etcd-fdw_0.0.1-3PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-etcd-fdw postgresql-19-etcd-fdw_0.0.1-3PGSTY~trixie_amd64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/e/etcd-fdw/postgresql-19-etcd-fdw_0.0.1-3PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-etcd-fdw postgresql-19-etcd-fdw_0.0.1-3PGSTY~trixie_arm64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/e/etcd-fdw/postgresql-19-etcd-fdw_0.0.1-3PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-etcd-fdw postgresql-19-etcd-fdw_0.0.1-3PGSTY~jammy_amd64.deb pigsty 0.0.1 2.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/e/etcd-fdw/postgresql-19-etcd-fdw_0.0.1-3PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-etcd-fdw postgresql-19-etcd-fdw_0.0.1-3PGSTY~jammy_arm64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/e/etcd-fdw/postgresql-19-etcd-fdw_0.0.1-3PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-etcd-fdw postgresql-19-etcd-fdw_0.0.1-3PGSTY~noble_amd64.deb pigsty 0.0.1 2.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/e/etcd-fdw/postgresql-19-etcd-fdw_0.0.1-3PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-etcd-fdw postgresql-19-etcd-fdw_0.0.1-3PGSTY~noble_arm64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/e/etcd-fdw/postgresql-19-etcd-fdw_0.0.1-3PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-etcd-fdw postgresql-19-etcd-fdw_0.0.1-3PGSTY~resolute_amd64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/e/etcd-fdw/postgresql-19-etcd-fdw_0.0.1-3PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-etcd-fdw postgresql-19-etcd-fdw_0.0.1-3PGSTY~resolute_arm64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/e/etcd-fdw/postgresql-19-etcd-fdw_0.0.1-3PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 etcd_fdw_18 etcd_fdw_18-0.0.1-3PIGSTY.el8.x86_64.rpm pigsty 0.0.1 2.8MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/etcd_fdw_18-0.0.1-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 etcd_fdw_18 etcd_fdw_18-0.0.1-3PIGSTY.el8.aarch64.rpm pigsty 0.0.1 2.6MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/etcd_fdw_18-0.0.1-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 etcd_fdw_18 etcd_fdw_18-0.0.1-3PIGSTY.el9.x86_64.rpm pigsty 0.0.1 2.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/etcd_fdw_18-0.0.1-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 etcd_fdw_18 etcd_fdw_18-0.0.1-3PIGSTY.el9.aarch64.rpm pigsty 0.0.1 2.7MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/etcd_fdw_18-0.0.1-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 etcd_fdw_18 etcd_fdw_18-0.0.1-3PIGSTY.el10.x86_64.rpm pigsty 0.0.1 2.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/etcd_fdw_18-0.0.1-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 etcd_fdw_18 etcd_fdw_18-0.0.1-3PIGSTY.el10.aarch64.rpm pigsty 0.0.1 2.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/etcd_fdw_18-0.0.1-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-etcd-fdw postgresql-18-etcd-fdw_0.0.1-2PIGSTY~bookworm_amd64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/e/etcd-fdw/postgresql-18-etcd-fdw_0.0.1-2PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-etcd-fdw postgresql-18-etcd-fdw_0.0.1-2PIGSTY~bookworm_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/e/etcd-fdw/postgresql-18-etcd-fdw_0.0.1-2PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-etcd-fdw postgresql-18-etcd-fdw_0.0.1-2PIGSTY~trixie_amd64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/e/etcd-fdw/postgresql-18-etcd-fdw_0.0.1-2PIGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-etcd-fdw postgresql-18-etcd-fdw_0.0.1-2PIGSTY~trixie_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/e/etcd-fdw/postgresql-18-etcd-fdw_0.0.1-2PIGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-etcd-fdw postgresql-18-etcd-fdw_0.0.1-2PIGSTY~jammy_amd64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/e/etcd-fdw/postgresql-18-etcd-fdw_0.0.1-2PIGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-etcd-fdw postgresql-18-etcd-fdw_0.0.1-2PIGSTY~jammy_arm64.deb pigsty 0.0.1 2.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/e/etcd-fdw/postgresql-18-etcd-fdw_0.0.1-2PIGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-etcd-fdw postgresql-18-etcd-fdw_0.0.1-2PIGSTY~noble_amd64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/e/etcd-fdw/postgresql-18-etcd-fdw_0.0.1-2PIGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-etcd-fdw postgresql-18-etcd-fdw_0.0.1-2PIGSTY~noble_arm64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/e/etcd-fdw/postgresql-18-etcd-fdw_0.0.1-2PIGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-etcd-fdw postgresql-18-etcd-fdw_0.0.1-2PIGSTY~resolute_amd64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/e/etcd-fdw/postgresql-18-etcd-fdw_0.0.1-2PIGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-etcd-fdw postgresql-18-etcd-fdw_0.0.1-2PIGSTY~resolute_arm64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/e/etcd-fdw/postgresql-18-etcd-fdw_0.0.1-2PIGSTY~resolute_arm64.deb
+@ el9.x86_64 18 etcd_fdw_18 etcd_fdw_18-0.0.1-4PGSTY.el9.x86_64.rpm pigsty 0.0.1 3.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/etcd_fdw_18-0.0.1-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 etcd_fdw_18 etcd_fdw_18-0.0.1-4PGSTY.el9.aarch64.rpm pigsty 0.0.1 3.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/etcd_fdw_18-0.0.1-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 etcd_fdw_18 etcd_fdw_18-0.0.1-4PGSTY.el10.x86_64.rpm pigsty 0.0.1 3.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/etcd_fdw_18-0.0.1-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 etcd_fdw_18 etcd_fdw_18-0.0.1-4PGSTY.el10.aarch64.rpm pigsty 0.0.1 3.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/etcd_fdw_18-0.0.1-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-etcd-fdw postgresql-18-etcd-fdw_0.0.1-3PGSTY~bookworm_amd64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/e/etcd-fdw/postgresql-18-etcd-fdw_0.0.1-3PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-etcd-fdw postgresql-18-etcd-fdw_0.0.1-3PGSTY~bookworm_arm64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/e/etcd-fdw/postgresql-18-etcd-fdw_0.0.1-3PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-etcd-fdw postgresql-18-etcd-fdw_0.0.1-3PGSTY~trixie_amd64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/e/etcd-fdw/postgresql-18-etcd-fdw_0.0.1-3PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-etcd-fdw postgresql-18-etcd-fdw_0.0.1-3PGSTY~trixie_arm64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/e/etcd-fdw/postgresql-18-etcd-fdw_0.0.1-3PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-etcd-fdw postgresql-18-etcd-fdw_0.0.1-3PGSTY~jammy_amd64.deb pigsty 0.0.1 2.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/e/etcd-fdw/postgresql-18-etcd-fdw_0.0.1-3PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-etcd-fdw postgresql-18-etcd-fdw_0.0.1-3PGSTY~jammy_arm64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/e/etcd-fdw/postgresql-18-etcd-fdw_0.0.1-3PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-etcd-fdw postgresql-18-etcd-fdw_0.0.1-3PGSTY~noble_amd64.deb pigsty 0.0.1 2.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/e/etcd-fdw/postgresql-18-etcd-fdw_0.0.1-3PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-etcd-fdw postgresql-18-etcd-fdw_0.0.1-3PGSTY~noble_arm64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/e/etcd-fdw/postgresql-18-etcd-fdw_0.0.1-3PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-etcd-fdw postgresql-18-etcd-fdw_0.0.1-3PGSTY~resolute_amd64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/e/etcd-fdw/postgresql-18-etcd-fdw_0.0.1-3PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-etcd-fdw postgresql-18-etcd-fdw_0.0.1-3PGSTY~resolute_arm64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/e/etcd-fdw/postgresql-18-etcd-fdw_0.0.1-3PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 etcd_fdw_17 etcd_fdw_17-0.0.1-3PIGSTY.el8.x86_64.rpm pigsty 0.0.1 2.8MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/etcd_fdw_17-0.0.1-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 etcd_fdw_17 etcd_fdw_17-0.0.1-3PIGSTY.el8.aarch64.rpm pigsty 0.0.1 2.6MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/etcd_fdw_17-0.0.1-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 etcd_fdw_17 etcd_fdw_17-0.0.1-3PIGSTY.el9.x86_64.rpm pigsty 0.0.1 2.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/etcd_fdw_17-0.0.1-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 etcd_fdw_17 etcd_fdw_17-0.0.1-3PIGSTY.el9.aarch64.rpm pigsty 0.0.1 2.7MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/etcd_fdw_17-0.0.1-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 etcd_fdw_17 etcd_fdw_17-0.0.1-3PIGSTY.el10.x86_64.rpm pigsty 0.0.1 2.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/etcd_fdw_17-0.0.1-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 etcd_fdw_17 etcd_fdw_17-0.0.1-3PIGSTY.el10.aarch64.rpm pigsty 0.0.1 2.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/etcd_fdw_17-0.0.1-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-etcd-fdw postgresql-17-etcd-fdw_0.0.1-2PIGSTY~bookworm_amd64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/e/etcd-fdw/postgresql-17-etcd-fdw_0.0.1-2PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-etcd-fdw postgresql-17-etcd-fdw_0.0.1-2PIGSTY~bookworm_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/e/etcd-fdw/postgresql-17-etcd-fdw_0.0.1-2PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-etcd-fdw postgresql-17-etcd-fdw_0.0.1-2PIGSTY~trixie_amd64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/e/etcd-fdw/postgresql-17-etcd-fdw_0.0.1-2PIGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-etcd-fdw postgresql-17-etcd-fdw_0.0.1-2PIGSTY~trixie_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/e/etcd-fdw/postgresql-17-etcd-fdw_0.0.1-2PIGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-etcd-fdw postgresql-17-etcd-fdw_0.0.1-2PIGSTY~jammy_amd64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/e/etcd-fdw/postgresql-17-etcd-fdw_0.0.1-2PIGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-etcd-fdw postgresql-17-etcd-fdw_0.0.1-2PIGSTY~jammy_arm64.deb pigsty 0.0.1 2.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/e/etcd-fdw/postgresql-17-etcd-fdw_0.0.1-2PIGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-etcd-fdw postgresql-17-etcd-fdw_0.0.1-2PIGSTY~noble_amd64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/e/etcd-fdw/postgresql-17-etcd-fdw_0.0.1-2PIGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-etcd-fdw postgresql-17-etcd-fdw_0.0.1-2PIGSTY~noble_arm64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/e/etcd-fdw/postgresql-17-etcd-fdw_0.0.1-2PIGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-etcd-fdw postgresql-17-etcd-fdw_0.0.1-2PIGSTY~resolute_amd64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/e/etcd-fdw/postgresql-17-etcd-fdw_0.0.1-2PIGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-etcd-fdw postgresql-17-etcd-fdw_0.0.1-2PIGSTY~resolute_arm64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/e/etcd-fdw/postgresql-17-etcd-fdw_0.0.1-2PIGSTY~resolute_arm64.deb
+@ el9.x86_64 17 etcd_fdw_17 etcd_fdw_17-0.0.1-4PGSTY.el9.x86_64.rpm pigsty 0.0.1 3.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/etcd_fdw_17-0.0.1-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 etcd_fdw_17 etcd_fdw_17-0.0.1-4PGSTY.el9.aarch64.rpm pigsty 0.0.1 3.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/etcd_fdw_17-0.0.1-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 etcd_fdw_17 etcd_fdw_17-0.0.1-4PGSTY.el10.x86_64.rpm pigsty 0.0.1 3.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/etcd_fdw_17-0.0.1-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 etcd_fdw_17 etcd_fdw_17-0.0.1-4PGSTY.el10.aarch64.rpm pigsty 0.0.1 3.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/etcd_fdw_17-0.0.1-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-etcd-fdw postgresql-17-etcd-fdw_0.0.1-3PGSTY~bookworm_amd64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/e/etcd-fdw/postgresql-17-etcd-fdw_0.0.1-3PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-etcd-fdw postgresql-17-etcd-fdw_0.0.1-3PGSTY~bookworm_arm64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/e/etcd-fdw/postgresql-17-etcd-fdw_0.0.1-3PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-etcd-fdw postgresql-17-etcd-fdw_0.0.1-3PGSTY~trixie_amd64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/e/etcd-fdw/postgresql-17-etcd-fdw_0.0.1-3PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-etcd-fdw postgresql-17-etcd-fdw_0.0.1-3PGSTY~trixie_arm64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/e/etcd-fdw/postgresql-17-etcd-fdw_0.0.1-3PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-etcd-fdw postgresql-17-etcd-fdw_0.0.1-3PGSTY~jammy_amd64.deb pigsty 0.0.1 2.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/e/etcd-fdw/postgresql-17-etcd-fdw_0.0.1-3PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-etcd-fdw postgresql-17-etcd-fdw_0.0.1-3PGSTY~jammy_arm64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/e/etcd-fdw/postgresql-17-etcd-fdw_0.0.1-3PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-etcd-fdw postgresql-17-etcd-fdw_0.0.1-3PGSTY~noble_amd64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/e/etcd-fdw/postgresql-17-etcd-fdw_0.0.1-3PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-etcd-fdw postgresql-17-etcd-fdw_0.0.1-3PGSTY~noble_arm64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/e/etcd-fdw/postgresql-17-etcd-fdw_0.0.1-3PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-etcd-fdw postgresql-17-etcd-fdw_0.0.1-3PGSTY~resolute_amd64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/e/etcd-fdw/postgresql-17-etcd-fdw_0.0.1-3PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-etcd-fdw postgresql-17-etcd-fdw_0.0.1-3PGSTY~resolute_arm64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/e/etcd-fdw/postgresql-17-etcd-fdw_0.0.1-3PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 etcd_fdw_16 etcd_fdw_16-0.0.1-3PIGSTY.el8.x86_64.rpm pigsty 0.0.1 2.8MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/etcd_fdw_16-0.0.1-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 etcd_fdw_16 etcd_fdw_16-0.0.1-3PIGSTY.el8.aarch64.rpm pigsty 0.0.1 2.5MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/etcd_fdw_16-0.0.1-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 etcd_fdw_16 etcd_fdw_16-0.0.1-3PIGSTY.el9.x86_64.rpm pigsty 0.0.1 2.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/etcd_fdw_16-0.0.1-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 etcd_fdw_16 etcd_fdw_16-0.0.1-3PIGSTY.el9.aarch64.rpm pigsty 0.0.1 2.7MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/etcd_fdw_16-0.0.1-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 etcd_fdw_16 etcd_fdw_16-0.0.1-3PIGSTY.el10.x86_64.rpm pigsty 0.0.1 2.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/etcd_fdw_16-0.0.1-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 etcd_fdw_16 etcd_fdw_16-0.0.1-3PIGSTY.el10.aarch64.rpm pigsty 0.0.1 2.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/etcd_fdw_16-0.0.1-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-etcd-fdw postgresql-16-etcd-fdw_0.0.1-2PIGSTY~bookworm_amd64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/e/etcd-fdw/postgresql-16-etcd-fdw_0.0.1-2PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-etcd-fdw postgresql-16-etcd-fdw_0.0.1-2PIGSTY~bookworm_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/e/etcd-fdw/postgresql-16-etcd-fdw_0.0.1-2PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-etcd-fdw postgresql-16-etcd-fdw_0.0.1-2PIGSTY~trixie_amd64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/e/etcd-fdw/postgresql-16-etcd-fdw_0.0.1-2PIGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-etcd-fdw postgresql-16-etcd-fdw_0.0.1-2PIGSTY~trixie_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/e/etcd-fdw/postgresql-16-etcd-fdw_0.0.1-2PIGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-etcd-fdw postgresql-16-etcd-fdw_0.0.1-2PIGSTY~jammy_amd64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/e/etcd-fdw/postgresql-16-etcd-fdw_0.0.1-2PIGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-etcd-fdw postgresql-16-etcd-fdw_0.0.1-2PIGSTY~jammy_arm64.deb pigsty 0.0.1 2.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/e/etcd-fdw/postgresql-16-etcd-fdw_0.0.1-2PIGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-etcd-fdw postgresql-16-etcd-fdw_0.0.1-2PIGSTY~noble_amd64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/e/etcd-fdw/postgresql-16-etcd-fdw_0.0.1-2PIGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-etcd-fdw postgresql-16-etcd-fdw_0.0.1-2PIGSTY~noble_arm64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/e/etcd-fdw/postgresql-16-etcd-fdw_0.0.1-2PIGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-etcd-fdw postgresql-16-etcd-fdw_0.0.1-2PIGSTY~resolute_amd64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/e/etcd-fdw/postgresql-16-etcd-fdw_0.0.1-2PIGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-etcd-fdw postgresql-16-etcd-fdw_0.0.1-2PIGSTY~resolute_arm64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/e/etcd-fdw/postgresql-16-etcd-fdw_0.0.1-2PIGSTY~resolute_arm64.deb
+@ el9.x86_64 16 etcd_fdw_16 etcd_fdw_16-0.0.1-4PGSTY.el9.x86_64.rpm pigsty 0.0.1 3.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/etcd_fdw_16-0.0.1-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 etcd_fdw_16 etcd_fdw_16-0.0.1-4PGSTY.el9.aarch64.rpm pigsty 0.0.1 3.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/etcd_fdw_16-0.0.1-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 etcd_fdw_16 etcd_fdw_16-0.0.1-4PGSTY.el10.x86_64.rpm pigsty 0.0.1 3.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/etcd_fdw_16-0.0.1-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 etcd_fdw_16 etcd_fdw_16-0.0.1-4PGSTY.el10.aarch64.rpm pigsty 0.0.1 3.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/etcd_fdw_16-0.0.1-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-etcd-fdw postgresql-16-etcd-fdw_0.0.1-3PGSTY~bookworm_amd64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/e/etcd-fdw/postgresql-16-etcd-fdw_0.0.1-3PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-etcd-fdw postgresql-16-etcd-fdw_0.0.1-3PGSTY~bookworm_arm64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/e/etcd-fdw/postgresql-16-etcd-fdw_0.0.1-3PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-etcd-fdw postgresql-16-etcd-fdw_0.0.1-3PGSTY~trixie_amd64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/e/etcd-fdw/postgresql-16-etcd-fdw_0.0.1-3PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-etcd-fdw postgresql-16-etcd-fdw_0.0.1-3PGSTY~trixie_arm64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/e/etcd-fdw/postgresql-16-etcd-fdw_0.0.1-3PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-etcd-fdw postgresql-16-etcd-fdw_0.0.1-3PGSTY~jammy_amd64.deb pigsty 0.0.1 2.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/e/etcd-fdw/postgresql-16-etcd-fdw_0.0.1-3PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-etcd-fdw postgresql-16-etcd-fdw_0.0.1-3PGSTY~jammy_arm64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/e/etcd-fdw/postgresql-16-etcd-fdw_0.0.1-3PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-etcd-fdw postgresql-16-etcd-fdw_0.0.1-3PGSTY~noble_amd64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/e/etcd-fdw/postgresql-16-etcd-fdw_0.0.1-3PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-etcd-fdw postgresql-16-etcd-fdw_0.0.1-3PGSTY~noble_arm64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/e/etcd-fdw/postgresql-16-etcd-fdw_0.0.1-3PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-etcd-fdw postgresql-16-etcd-fdw_0.0.1-3PGSTY~resolute_amd64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/e/etcd-fdw/postgresql-16-etcd-fdw_0.0.1-3PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-etcd-fdw postgresql-16-etcd-fdw_0.0.1-3PGSTY~resolute_arm64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/e/etcd-fdw/postgresql-16-etcd-fdw_0.0.1-3PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 etcd_fdw_15 etcd_fdw_15-0.0.1-3PIGSTY.el8.x86_64.rpm pigsty 0.0.1 2.8MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/etcd_fdw_15-0.0.1-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 etcd_fdw_15 etcd_fdw_15-0.0.1-3PIGSTY.el8.aarch64.rpm pigsty 0.0.1 2.5MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/etcd_fdw_15-0.0.1-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 etcd_fdw_15 etcd_fdw_15-0.0.1-3PIGSTY.el9.x86_64.rpm pigsty 0.0.1 2.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/etcd_fdw_15-0.0.1-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 etcd_fdw_15 etcd_fdw_15-0.0.1-3PIGSTY.el9.aarch64.rpm pigsty 0.0.1 2.7MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/etcd_fdw_15-0.0.1-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 etcd_fdw_15 etcd_fdw_15-0.0.1-3PIGSTY.el10.x86_64.rpm pigsty 0.0.1 2.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/etcd_fdw_15-0.0.1-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 etcd_fdw_15 etcd_fdw_15-0.0.1-3PIGSTY.el10.aarch64.rpm pigsty 0.0.1 2.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/etcd_fdw_15-0.0.1-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-etcd-fdw postgresql-15-etcd-fdw_0.0.1-2PIGSTY~bookworm_amd64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/e/etcd-fdw/postgresql-15-etcd-fdw_0.0.1-2PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-etcd-fdw postgresql-15-etcd-fdw_0.0.1-2PIGSTY~bookworm_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/e/etcd-fdw/postgresql-15-etcd-fdw_0.0.1-2PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-etcd-fdw postgresql-15-etcd-fdw_0.0.1-2PIGSTY~trixie_amd64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/e/etcd-fdw/postgresql-15-etcd-fdw_0.0.1-2PIGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-etcd-fdw postgresql-15-etcd-fdw_0.0.1-2PIGSTY~trixie_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/e/etcd-fdw/postgresql-15-etcd-fdw_0.0.1-2PIGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-etcd-fdw postgresql-15-etcd-fdw_0.0.1-2PIGSTY~jammy_amd64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/e/etcd-fdw/postgresql-15-etcd-fdw_0.0.1-2PIGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-etcd-fdw postgresql-15-etcd-fdw_0.0.1-2PIGSTY~jammy_arm64.deb pigsty 0.0.1 2.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/e/etcd-fdw/postgresql-15-etcd-fdw_0.0.1-2PIGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-etcd-fdw postgresql-15-etcd-fdw_0.0.1-2PIGSTY~noble_amd64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/e/etcd-fdw/postgresql-15-etcd-fdw_0.0.1-2PIGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-etcd-fdw postgresql-15-etcd-fdw_0.0.1-2PIGSTY~noble_arm64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/e/etcd-fdw/postgresql-15-etcd-fdw_0.0.1-2PIGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-etcd-fdw postgresql-15-etcd-fdw_0.0.1-2PIGSTY~resolute_amd64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/e/etcd-fdw/postgresql-15-etcd-fdw_0.0.1-2PIGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-etcd-fdw postgresql-15-etcd-fdw_0.0.1-2PIGSTY~resolute_arm64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/e/etcd-fdw/postgresql-15-etcd-fdw_0.0.1-2PIGSTY~resolute_arm64.deb
+@ el9.x86_64 15 etcd_fdw_15 etcd_fdw_15-0.0.1-4PGSTY.el9.x86_64.rpm pigsty 0.0.1 3.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/etcd_fdw_15-0.0.1-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 etcd_fdw_15 etcd_fdw_15-0.0.1-4PGSTY.el9.aarch64.rpm pigsty 0.0.1 3.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/etcd_fdw_15-0.0.1-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 etcd_fdw_15 etcd_fdw_15-0.0.1-4PGSTY.el10.x86_64.rpm pigsty 0.0.1 3.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/etcd_fdw_15-0.0.1-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 etcd_fdw_15 etcd_fdw_15-0.0.1-4PGSTY.el10.aarch64.rpm pigsty 0.0.1 3.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/etcd_fdw_15-0.0.1-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-etcd-fdw postgresql-15-etcd-fdw_0.0.1-3PGSTY~bookworm_amd64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/e/etcd-fdw/postgresql-15-etcd-fdw_0.0.1-3PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-etcd-fdw postgresql-15-etcd-fdw_0.0.1-3PGSTY~bookworm_arm64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/e/etcd-fdw/postgresql-15-etcd-fdw_0.0.1-3PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-etcd-fdw postgresql-15-etcd-fdw_0.0.1-3PGSTY~trixie_amd64.deb pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/e/etcd-fdw/postgresql-15-etcd-fdw_0.0.1-3PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-etcd-fdw postgresql-15-etcd-fdw_0.0.1-3PGSTY~trixie_arm64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/e/etcd-fdw/postgresql-15-etcd-fdw_0.0.1-3PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-etcd-fdw postgresql-15-etcd-fdw_0.0.1-3PGSTY~jammy_amd64.deb pigsty 0.0.1 2.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/e/etcd-fdw/postgresql-15-etcd-fdw_0.0.1-3PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-etcd-fdw postgresql-15-etcd-fdw_0.0.1-3PGSTY~jammy_arm64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/e/etcd-fdw/postgresql-15-etcd-fdw_0.0.1-3PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-etcd-fdw postgresql-15-etcd-fdw_0.0.1-3PGSTY~noble_amd64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/e/etcd-fdw/postgresql-15-etcd-fdw_0.0.1-3PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-etcd-fdw postgresql-15-etcd-fdw_0.0.1-3PGSTY~noble_arm64.deb pigsty 0.0.1 2.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/e/etcd-fdw/postgresql-15-etcd-fdw_0.0.1-3PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-etcd-fdw postgresql-15-etcd-fdw_0.0.1-3PGSTY~resolute_amd64.deb pigsty 0.0.1 2.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/e/etcd-fdw/postgresql-15-etcd-fdw_0.0.1-3PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-etcd-fdw postgresql-15-etcd-fdw_0.0.1-3PGSTY~resolute_arm64.deb pigsty 0.0.1 2.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/e/etcd-fdw/postgresql-15-etcd-fdw_0.0.1-3PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -152,7 +166,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install etcd_fdw;          # 当前活跃 PG 版本安装
+pig install etcd_fdw
 ```
 
 ```bash {tab="pig" value="pig"}

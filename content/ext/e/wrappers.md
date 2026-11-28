@@ -46,8 +46,8 @@ weight: 8500
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#fdw) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.6.4` | {{< pgvers "19,18,17,16,15" >}} | `wrappers` | - |
-| [**RPM**](/ext/rpm#fdw) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.6.4` | {{< pgvers "18,17,16,15" >}} | `wrappers_$v` | - |
-| [**DEB**](/ext/deb#fdw) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.6.4` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-wrappers` | - |
+| [**RPM**](/ext/rpm#fdw) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.6.4` | {{< pgvers "19,18,17,16,15" >}} | `wrappers_$v` | - |
+| [**DEB**](/ext/deb#fdw) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.6.4` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-wrappers` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,84 +55,98 @@ weight: 8500
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
+@ el9.x86_64 19 wrappers_19 wrappers_19-0.6.4-2PGSTY.el9.x86_64.rpm pigsty 0.6.4 44.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/wrappers_19-0.6.4-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 wrappers_19 wrappers_19-0.6.4-2PGSTY.el9.aarch64.rpm pigsty 0.6.4 40.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/wrappers_19-0.6.4-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 wrappers_19 wrappers_19-0.6.4-2PGSTY.el10.x86_64.rpm pigsty 0.6.4 45.4MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/wrappers_19-0.6.4-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 wrappers_19 wrappers_19-0.6.4-2PGSTY.el10.aarch64.rpm pigsty 0.6.4 40.8MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/wrappers_19-0.6.4-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-wrappers postgresql-19-wrappers_0.6.4-2PGSTY~bookworm_amd64.deb pigsty 0.6.4 29.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-19-wrappers_0.6.4-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-wrappers postgresql-19-wrappers_0.6.4-2PGSTY~bookworm_arm64.deb pigsty 0.6.4 25.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-19-wrappers_0.6.4-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-wrappers postgresql-19-wrappers_0.6.4-2PGSTY~trixie_amd64.deb pigsty 0.6.4 30.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-19-wrappers_0.6.4-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-wrappers postgresql-19-wrappers_0.6.4-2PGSTY~trixie_arm64.deb pigsty 0.6.4 26.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-19-wrappers_0.6.4-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-wrappers postgresql-19-wrappers_0.6.4-2PGSTY~jammy_amd64.deb pigsty 0.6.4 31.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-19-wrappers_0.6.4-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-wrappers postgresql-19-wrappers_0.6.4-2PGSTY~jammy_arm64.deb pigsty 0.6.4 28.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-19-wrappers_0.6.4-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-wrappers postgresql-19-wrappers_0.6.4-2PGSTY~noble_amd64.deb pigsty 0.6.4 32.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/w/wrappers/postgresql-19-wrappers_0.6.4-2PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-wrappers postgresql-19-wrappers_0.6.4-2PGSTY~noble_arm64.deb pigsty 0.6.4 28.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/w/wrappers/postgresql-19-wrappers_0.6.4-2PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-wrappers postgresql-19-wrappers_0.6.4-2PGSTY~resolute_amd64.deb pigsty 0.6.4 32.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-19-wrappers_0.6.4-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-wrappers postgresql-19-wrappers_0.6.4-2PGSTY~resolute_arm64.deb pigsty 0.6.4 28.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-19-wrappers_0.6.4-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 wrappers_18 wrappers_18-0.6.4-1PGSTY.el8.x86_64.rpm pigsty 0.6.4 36.1MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/wrappers_18-0.6.4-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 wrappers_18 wrappers_18-0.6.4-1PGSTY.el8.aarch64.rpm pigsty 0.6.4 32.7MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/wrappers_18-0.6.4-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 wrappers_18 wrappers_18-0.6.4-1PGSTY.el9.x86_64.rpm pigsty 0.6.4 35.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/wrappers_18-0.6.4-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 wrappers_18 wrappers_18-0.6.4-1PGSTY.el9.aarch64.rpm pigsty 0.6.4 32.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/wrappers_18-0.6.4-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 wrappers_18 wrappers_18-0.6.4-1PGSTY.el10.x86_64.rpm pigsty 0.6.4 36.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/wrappers_18-0.6.4-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 wrappers_18 wrappers_18-0.6.4-1PGSTY.el10.aarch64.rpm pigsty 0.6.4 32.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/wrappers_18-0.6.4-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-wrappers postgresql-18-wrappers_0.6.4-1PGSTY~bookworm_amd64.deb pigsty 0.6.4 29.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-wrappers postgresql-18-wrappers_0.6.4-1PGSTY~bookworm_arm64.deb pigsty 0.6.4 26.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-wrappers postgresql-18-wrappers_0.6.4-1PGSTY~trixie_amd64.deb pigsty 0.6.4 30.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-wrappers postgresql-18-wrappers_0.6.4-1PGSTY~trixie_arm64.deb pigsty 0.6.4 26.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-wrappers postgresql-18-wrappers_0.6.4-1PGSTY~jammy_amd64.deb pigsty 0.6.4 32.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-wrappers postgresql-18-wrappers_0.6.4-1PGSTY~jammy_arm64.deb pigsty 0.6.4 28.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-wrappers postgresql-18-wrappers_0.6.4-1PGSTY~noble_amd64.deb pigsty 0.6.4 32.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-wrappers postgresql-18-wrappers_0.6.4-1PGSTY~noble_arm64.deb pigsty 0.6.4 28.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-wrappers postgresql-18-wrappers_0.6.4-1PGSTY~resolute_amd64.deb pigsty 0.6.4 33.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-wrappers postgresql-18-wrappers_0.6.4-1PGSTY~resolute_arm64.deb pigsty 0.6.4 28.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 wrappers_18 wrappers_18-0.6.4-2PGSTY.el9.x86_64.rpm pigsty 0.6.4 44.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/wrappers_18-0.6.4-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 wrappers_18 wrappers_18-0.6.4-2PGSTY.el9.aarch64.rpm pigsty 0.6.4 40.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/wrappers_18-0.6.4-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 wrappers_18 wrappers_18-0.6.4-2PGSTY.el10.x86_64.rpm pigsty 0.6.4 45.4MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/wrappers_18-0.6.4-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 wrappers_18 wrappers_18-0.6.4-2PGSTY.el10.aarch64.rpm pigsty 0.6.4 40.9MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/wrappers_18-0.6.4-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-wrappers postgresql-18-wrappers_0.6.4-2PGSTY~bookworm_amd64.deb pigsty 0.6.4 29.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-wrappers postgresql-18-wrappers_0.6.4-2PGSTY~bookworm_arm64.deb pigsty 0.6.4 25.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-wrappers postgresql-18-wrappers_0.6.4-2PGSTY~trixie_amd64.deb pigsty 0.6.4 30.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-wrappers postgresql-18-wrappers_0.6.4-2PGSTY~trixie_arm64.deb pigsty 0.6.4 26.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-wrappers postgresql-18-wrappers_0.6.4-2PGSTY~jammy_amd64.deb pigsty 0.6.4 31.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-wrappers postgresql-18-wrappers_0.6.4-2PGSTY~jammy_arm64.deb pigsty 0.6.4 28.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-wrappers postgresql-18-wrappers_0.6.4-2PGSTY~noble_amd64.deb pigsty 0.6.4 32.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-2PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-wrappers postgresql-18-wrappers_0.6.4-2PGSTY~noble_arm64.deb pigsty 0.6.4 28.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-2PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-wrappers postgresql-18-wrappers_0.6.4-2PGSTY~resolute_amd64.deb pigsty 0.6.4 32.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-wrappers postgresql-18-wrappers_0.6.4-2PGSTY~resolute_arm64.deb pigsty 0.6.4 28.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 wrappers_17 wrappers_17-0.6.4-1PGSTY.el8.x86_64.rpm pigsty 0.6.4 36.1MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/wrappers_17-0.6.4-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 wrappers_17 wrappers_17-0.6.4-1PGSTY.el8.aarch64.rpm pigsty 0.6.4 32.7MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/wrappers_17-0.6.4-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 wrappers_17 wrappers_17-0.6.4-1PGSTY.el9.x86_64.rpm pigsty 0.6.4 35.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/wrappers_17-0.6.4-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 wrappers_17 wrappers_17-0.6.4-1PGSTY.el9.aarch64.rpm pigsty 0.6.4 32.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/wrappers_17-0.6.4-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 wrappers_17 wrappers_17-0.6.4-1PGSTY.el10.x86_64.rpm pigsty 0.6.4 36.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/wrappers_17-0.6.4-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 wrappers_17 wrappers_17-0.6.4-1PGSTY.el10.aarch64.rpm pigsty 0.6.4 32.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/wrappers_17-0.6.4-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-wrappers postgresql-17-wrappers_0.6.4-1PGSTY~bookworm_amd64.deb pigsty 0.6.4 29.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-wrappers postgresql-17-wrappers_0.6.4-1PGSTY~bookworm_arm64.deb pigsty 0.6.4 26.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-wrappers postgresql-17-wrappers_0.6.4-1PGSTY~trixie_amd64.deb pigsty 0.6.4 30.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-wrappers postgresql-17-wrappers_0.6.4-1PGSTY~trixie_arm64.deb pigsty 0.6.4 26.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-wrappers postgresql-17-wrappers_0.6.4-1PGSTY~jammy_amd64.deb pigsty 0.6.4 32.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-wrappers postgresql-17-wrappers_0.6.4-1PGSTY~jammy_arm64.deb pigsty 0.6.4 28.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-wrappers postgresql-17-wrappers_0.6.4-1PGSTY~noble_amd64.deb pigsty 0.6.4 32.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-wrappers postgresql-17-wrappers_0.6.4-1PGSTY~noble_arm64.deb pigsty 0.6.4 28.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-wrappers postgresql-17-wrappers_0.6.4-1PGSTY~resolute_amd64.deb pigsty 0.6.4 33.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-wrappers postgresql-17-wrappers_0.6.4-1PGSTY~resolute_arm64.deb pigsty 0.6.4 28.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 wrappers_17 wrappers_17-0.6.4-2PGSTY.el9.x86_64.rpm pigsty 0.6.4 44.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/wrappers_17-0.6.4-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 wrappers_17 wrappers_17-0.6.4-2PGSTY.el9.aarch64.rpm pigsty 0.6.4 40.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/wrappers_17-0.6.4-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 wrappers_17 wrappers_17-0.6.4-2PGSTY.el10.x86_64.rpm pigsty 0.6.4 45.4MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/wrappers_17-0.6.4-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 wrappers_17 wrappers_17-0.6.4-2PGSTY.el10.aarch64.rpm pigsty 0.6.4 41.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/wrappers_17-0.6.4-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-wrappers postgresql-17-wrappers_0.6.4-2PGSTY~bookworm_amd64.deb pigsty 0.6.4 29.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-wrappers postgresql-17-wrappers_0.6.4-2PGSTY~bookworm_arm64.deb pigsty 0.6.4 25.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-wrappers postgresql-17-wrappers_0.6.4-2PGSTY~trixie_amd64.deb pigsty 0.6.4 30.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-wrappers postgresql-17-wrappers_0.6.4-2PGSTY~trixie_arm64.deb pigsty 0.6.4 26.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-wrappers postgresql-17-wrappers_0.6.4-2PGSTY~jammy_amd64.deb pigsty 0.6.4 32.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-wrappers postgresql-17-wrappers_0.6.4-2PGSTY~jammy_arm64.deb pigsty 0.6.4 28.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-wrappers postgresql-17-wrappers_0.6.4-2PGSTY~noble_amd64.deb pigsty 0.6.4 32.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-2PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-wrappers postgresql-17-wrappers_0.6.4-2PGSTY~noble_arm64.deb pigsty 0.6.4 28.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-2PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-wrappers postgresql-17-wrappers_0.6.4-2PGSTY~resolute_amd64.deb pigsty 0.6.4 32.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-wrappers postgresql-17-wrappers_0.6.4-2PGSTY~resolute_arm64.deb pigsty 0.6.4 28.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 wrappers_16 wrappers_16-0.6.4-1PGSTY.el8.x86_64.rpm pigsty 0.6.4 36.1MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/wrappers_16-0.6.4-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 wrappers_16 wrappers_16-0.6.4-1PGSTY.el8.aarch64.rpm pigsty 0.6.4 32.7MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/wrappers_16-0.6.4-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 wrappers_16 wrappers_16-0.6.4-1PGSTY.el9.x86_64.rpm pigsty 0.6.4 35.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/wrappers_16-0.6.4-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 wrappers_16 wrappers_16-0.6.4-1PGSTY.el9.aarch64.rpm pigsty 0.6.4 32.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/wrappers_16-0.6.4-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 wrappers_16 wrappers_16-0.6.4-1PGSTY.el10.x86_64.rpm pigsty 0.6.4 36.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/wrappers_16-0.6.4-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 wrappers_16 wrappers_16-0.6.4-1PGSTY.el10.aarch64.rpm pigsty 0.6.4 32.7MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/wrappers_16-0.6.4-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-wrappers postgresql-16-wrappers_0.6.4-1PGSTY~bookworm_amd64.deb pigsty 0.6.4 29.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-wrappers postgresql-16-wrappers_0.6.4-1PGSTY~bookworm_arm64.deb pigsty 0.6.4 26.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-wrappers postgresql-16-wrappers_0.6.4-1PGSTY~trixie_amd64.deb pigsty 0.6.4 30.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-wrappers postgresql-16-wrappers_0.6.4-1PGSTY~trixie_arm64.deb pigsty 0.6.4 26.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-wrappers postgresql-16-wrappers_0.6.4-1PGSTY~jammy_amd64.deb pigsty 0.6.4 32.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-wrappers postgresql-16-wrappers_0.6.4-1PGSTY~jammy_arm64.deb pigsty 0.6.4 28.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-wrappers postgresql-16-wrappers_0.6.4-1PGSTY~noble_amd64.deb pigsty 0.6.4 32.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-wrappers postgresql-16-wrappers_0.6.4-1PGSTY~noble_arm64.deb pigsty 0.6.4 28.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-wrappers postgresql-16-wrappers_0.6.4-1PGSTY~resolute_amd64.deb pigsty 0.6.4 33.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-wrappers postgresql-16-wrappers_0.6.4-1PGSTY~resolute_arm64.deb pigsty 0.6.4 28.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 16 wrappers_16 wrappers_16-0.6.4-2PGSTY.el9.x86_64.rpm pigsty 0.6.4 44.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/wrappers_16-0.6.4-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 wrappers_16 wrappers_16-0.6.4-2PGSTY.el9.aarch64.rpm pigsty 0.6.4 40.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/wrappers_16-0.6.4-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 wrappers_16 wrappers_16-0.6.4-2PGSTY.el10.x86_64.rpm pigsty 0.6.4 45.4MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/wrappers_16-0.6.4-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 wrappers_16 wrappers_16-0.6.4-2PGSTY.el10.aarch64.rpm pigsty 0.6.4 41.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/wrappers_16-0.6.4-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-wrappers postgresql-16-wrappers_0.6.4-2PGSTY~bookworm_amd64.deb pigsty 0.6.4 29.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-wrappers postgresql-16-wrappers_0.6.4-2PGSTY~bookworm_arm64.deb pigsty 0.6.4 25.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-wrappers postgresql-16-wrappers_0.6.4-2PGSTY~trixie_amd64.deb pigsty 0.6.4 30.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-wrappers postgresql-16-wrappers_0.6.4-2PGSTY~trixie_arm64.deb pigsty 0.6.4 26.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-wrappers postgresql-16-wrappers_0.6.4-2PGSTY~jammy_amd64.deb pigsty 0.6.4 32.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-wrappers postgresql-16-wrappers_0.6.4-2PGSTY~jammy_arm64.deb pigsty 0.6.4 28.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-wrappers postgresql-16-wrappers_0.6.4-2PGSTY~noble_amd64.deb pigsty 0.6.4 32.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-2PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-wrappers postgresql-16-wrappers_0.6.4-2PGSTY~noble_arm64.deb pigsty 0.6.4 28.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-2PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-wrappers postgresql-16-wrappers_0.6.4-2PGSTY~resolute_amd64.deb pigsty 0.6.4 32.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-wrappers postgresql-16-wrappers_0.6.4-2PGSTY~resolute_arm64.deb pigsty 0.6.4 28.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 wrappers_15 wrappers_15-0.6.4-1PGSTY.el8.x86_64.rpm pigsty 0.6.4 36.1MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/wrappers_15-0.6.4-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 wrappers_15 wrappers_15-0.6.4-1PGSTY.el8.aarch64.rpm pigsty 0.6.4 32.7MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/wrappers_15-0.6.4-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 wrappers_15 wrappers_15-0.6.4-1PGSTY.el9.x86_64.rpm pigsty 0.6.4 35.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/wrappers_15-0.6.4-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 wrappers_15 wrappers_15-0.6.4-1PGSTY.el9.aarch64.rpm pigsty 0.6.4 32.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/wrappers_15-0.6.4-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 wrappers_15 wrappers_15-0.6.4-1PGSTY.el10.x86_64.rpm pigsty 0.6.4 36.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/wrappers_15-0.6.4-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 wrappers_15 wrappers_15-0.6.4-1PGSTY.el10.aarch64.rpm pigsty 0.6.4 32.7MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/wrappers_15-0.6.4-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-wrappers postgresql-15-wrappers_0.6.4-1PGSTY~bookworm_amd64.deb pigsty 0.6.4 29.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-wrappers postgresql-15-wrappers_0.6.4-1PGSTY~bookworm_arm64.deb pigsty 0.6.4 26.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-wrappers postgresql-15-wrappers_0.6.4-1PGSTY~trixie_amd64.deb pigsty 0.6.4 30.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-wrappers postgresql-15-wrappers_0.6.4-1PGSTY~trixie_arm64.deb pigsty 0.6.4 26.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-wrappers postgresql-15-wrappers_0.6.4-1PGSTY~jammy_amd64.deb pigsty 0.6.4 32.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-wrappers postgresql-15-wrappers_0.6.4-1PGSTY~jammy_arm64.deb pigsty 0.6.4 28.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-wrappers postgresql-15-wrappers_0.6.4-1PGSTY~noble_amd64.deb pigsty 0.6.4 32.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-wrappers postgresql-15-wrappers_0.6.4-1PGSTY~noble_arm64.deb pigsty 0.6.4 28.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-wrappers postgresql-15-wrappers_0.6.4-1PGSTY~resolute_amd64.deb pigsty 0.6.4 33.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-wrappers postgresql-15-wrappers_0.6.4-1PGSTY~resolute_arm64.deb pigsty 0.6.4 28.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 15 wrappers_15 wrappers_15-0.6.4-2PGSTY.el9.x86_64.rpm pigsty 0.6.4 44.4MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/wrappers_15-0.6.4-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 wrappers_15 wrappers_15-0.6.4-2PGSTY.el9.aarch64.rpm pigsty 0.6.4 40.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/wrappers_15-0.6.4-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 wrappers_15 wrappers_15-0.6.4-2PGSTY.el10.x86_64.rpm pigsty 0.6.4 45.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/wrappers_15-0.6.4-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 wrappers_15 wrappers_15-0.6.4-2PGSTY.el10.aarch64.rpm pigsty 0.6.4 40.9MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/wrappers_15-0.6.4-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-wrappers postgresql-15-wrappers_0.6.4-2PGSTY~bookworm_amd64.deb pigsty 0.6.4 29.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-wrappers postgresql-15-wrappers_0.6.4-2PGSTY~bookworm_arm64.deb pigsty 0.6.4 25.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-wrappers postgresql-15-wrappers_0.6.4-2PGSTY~trixie_amd64.deb pigsty 0.6.4 30.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-wrappers postgresql-15-wrappers_0.6.4-2PGSTY~trixie_arm64.deb pigsty 0.6.4 26.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-wrappers postgresql-15-wrappers_0.6.4-2PGSTY~jammy_amd64.deb pigsty 0.6.4 32.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-wrappers postgresql-15-wrappers_0.6.4-2PGSTY~jammy_arm64.deb pigsty 0.6.4 28.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-wrappers postgresql-15-wrappers_0.6.4-2PGSTY~noble_amd64.deb pigsty 0.6.4 32.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-2PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-wrappers postgresql-15-wrappers_0.6.4-2PGSTY~noble_arm64.deb pigsty 0.6.4 28.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-2PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-wrappers postgresql-15-wrappers_0.6.4-2PGSTY~resolute_amd64.deb pigsty 0.6.4 32.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-wrappers postgresql-15-wrappers_0.6.4-2PGSTY~resolute_arm64.deb pigsty 0.6.4 28.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-2PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -155,7 +169,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install wrappers;          # 当前活跃 PG 版本安装
+pig install wrappers
 ```
 
 ```bash {tab="pig" value="pig"}

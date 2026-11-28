@@ -38,7 +38,7 @@ weight: 2540
 {.ext-table .ext-table--rel}
 
 
-> PG18 only; use session_preload_libraries=pg_orca for automatic planner hook loading.
+> Set session_preload_libraries=pg_orca for automatic planner hooks.
 
 
 ## 版本
@@ -121,7 +121,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_orca;          # 当前活跃 PG 版本安装
+pig install pg_orca
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -142,7 +142,7 @@ apt install -y postgresql-18-pg-orca   # PG 18
 
 **预加载配置**：
 
-```bash
+```ini
 shared_preload_libraries = 'pg_orca';
 ```
 

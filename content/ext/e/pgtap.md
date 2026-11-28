@@ -52,38 +52,48 @@ weight: 3200
 | el9.aarch64 | AVAIL PGDG 1.3.4 1 | AVAIL PGDG 1.3.4 1 | AVAIL PGDG 1.3.4 1 | AVAIL PGDG 1.3.4 1 | AVAIL PGDG 1.3.4 1 |
 | el10.x86_64 | AVAIL PGDG 1.3.4 1 | AVAIL PGDG 1.3.4 1 | AVAIL PGDG 1.3.4 1 | AVAIL PGDG 1.3.4 1 | AVAIL PGDG 1.3.4 1 |
 | el10.aarch64 | AVAIL PGDG 1.3.4 1 | AVAIL PGDG 1.3.4 5 | AVAIL PGDG 1.3.4 5 | AVAIL PGDG 1.3.4 5 | AVAIL PGDG 1.3.4 5 |
-| d12.x86_64 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 |
-| d12.aarch64 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 |
-| d13.x86_64 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 |
-| d13.aarch64 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 |
-| u22.x86_64 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 |
-| u22.aarch64 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 |
-| u24.x86_64 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 |
-| u24.aarch64 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 |
-| u26.x86_64 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 |
-| u26.aarch64 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 |
+| d12.x86_64 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 |
+| d12.aarch64 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 |
+| d13.x86_64 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 |
+| d13.aarch64 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 |
+| u22.x86_64 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 |
+| u22.aarch64 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 |
+| u24.x86_64 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 |
+| u24.aarch64 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 |
+| u26.x86_64 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 |
+| u26.aarch64 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 |
 @ el9.x86_64 19 pgtap_19 pgtap_19-1.3.4-4PGDG.rhel9.9.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgtap_19-1.3.4-4PGDG.rhel9.9.noarch.rpm
 @ el9.aarch64 19 pgtap_19 pgtap_19-1.3.4-4PGDG.rhel9.9.noarch.rpm pgdg 1.3.4 106.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgtap_19-1.3.4-4PGDG.rhel9.9.noarch.rpm
 @ el10.x86_64 19 pgtap_19 pgtap_19-1.3.4-4PGDG.rhel10.3.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgtap_19-1.3.4-4PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 19 pgtap_19 pgtap_19-1.3.4-4PGDG.rhel10.3.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgtap_19-1.3.4-4PGDG.rhel10.3.noarch.rpm
+@ d12.x86_64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-2.pgdg12+1_all.deb pgdg 1.3.4 62.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-2.pgdg12+1_all.deb
 @ d12.x86_64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-1.pgdg12+2_all.deb pgdg 1.3.4 62.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-1.pgdg12+2_all.deb
 @ d12.x86_64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-1.pgdg12+1_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-1.pgdg12+1_all.deb
+@ d12.aarch64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-2.pgdg12+1_all.deb pgdg 1.3.4 62.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-2.pgdg12+1_all.deb
 @ d12.aarch64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-1.pgdg12+2_all.deb pgdg 1.3.4 62.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-1.pgdg12+2_all.deb
 @ d12.aarch64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-1.pgdg12+1_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-1.pgdg12+1_all.deb
+@ d13.x86_64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-2.pgdg13+1_all.deb pgdg 1.3.4 62.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-2.pgdg13+1_all.deb
 @ d13.x86_64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-1.pgdg13+2_all.deb pgdg 1.3.4 62.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-1.pgdg13+2_all.deb
 @ d13.x86_64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-1.pgdg13+1_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-1.pgdg13+1_all.deb
+@ d13.aarch64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-2.pgdg13+1_all.deb pgdg 1.3.4 62.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-2.pgdg13+1_all.deb
 @ d13.aarch64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-1.pgdg13+2_all.deb pgdg 1.3.4 62.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-1.pgdg13+2_all.deb
 @ d13.aarch64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-1.pgdg13+1_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-1.pgdg13+1_all.deb
+@ u22.x86_64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-2.pgdg22.04+1_all.deb pgdg 1.3.4 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-2.pgdg22.04+1_all.deb
 @ u22.x86_64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-1.pgdg22.04+2_all.deb pgdg 1.3.4 47.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-1.pgdg22.04+2_all.deb
 @ u22.x86_64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-1.pgdg22.04+1_all.deb pgdg 1.3.4 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-1.pgdg22.04+1_all.deb
+@ u22.aarch64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-2.pgdg22.04+1_all.deb pgdg 1.3.4 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-2.pgdg22.04+1_all.deb
 @ u22.aarch64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-1.pgdg22.04+2_all.deb pgdg 1.3.4 47.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-1.pgdg22.04+2_all.deb
 @ u22.aarch64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-1.pgdg22.04+1_all.deb pgdg 1.3.4 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-1.pgdg22.04+1_all.deb
+@ u24.x86_64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-2.pgdg24.04+1_all.deb pgdg 1.3.4 44.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-2.pgdg24.04+1_all.deb
 @ u24.x86_64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-1.pgdg24.04+2_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-1.pgdg24.04+2_all.deb
 @ u24.x86_64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-1.pgdg24.04+1_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-1.pgdg24.04+1_all.deb
+@ u24.aarch64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-2.pgdg24.04+1_all.deb pgdg 1.3.4 44.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-2.pgdg24.04+1_all.deb
 @ u24.aarch64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-1.pgdg24.04+2_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-1.pgdg24.04+2_all.deb
 @ u24.aarch64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-1.pgdg24.04+1_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-1.pgdg24.04+1_all.deb
+@ u26.x86_64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-2.pgdg26.04+1_all.deb pgdg 1.3.4 44.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-2.pgdg26.04+1_all.deb
 @ u26.x86_64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-1.pgdg26.04+2_all.deb pgdg 1.3.4 44.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-1.pgdg26.04+2_all.deb
 @ u26.x86_64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-1.pgdg26.04+1_all.deb pgdg 1.3.4 44.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-1.pgdg26.04+1_all.deb
+@ u26.aarch64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-2.pgdg26.04+1_all.deb pgdg 1.3.4 44.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-2.pgdg26.04+1_all.deb
 @ u26.aarch64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-1.pgdg26.04+2_all.deb pgdg 1.3.4 44.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-1.pgdg26.04+2_all.deb
 @ u26.aarch64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-1.pgdg26.04+1_all.deb pgdg 1.3.4 44.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-1.pgdg26.04+1_all.deb
 @ el8.x86_64 18 pgtap_18 pgtap_18-1.3.4-4PGDG.rhel8.10.noarch.rpm pgdg 1.3.4 118.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pgtap_18-1.3.4-4PGDG.rhel8.10.noarch.rpm
@@ -100,24 +110,34 @@ weight: 3200
 @ el10.aarch64 18 pgtap_18 pgtap_18-1.3.4-1PGDG.rhel10.2.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgtap_18-1.3.4-1PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 18 pgtap_18 pgtap_18-1.3.4-1PGDG.rhel10.noarch.rpm pgdg 1.3.4 107.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgtap_18-1.3.4-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 18 pgtap_18 pgtap_18-1.3.3-1PGDG.rhel10.noarch.rpm pgdg 1.3.3 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgtap_18-1.3.3-1PGDG.rhel10.noarch.rpm
+@ d12.x86_64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-2.pgdg12+1_all.deb pgdg 1.3.4 62.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-2.pgdg12+1_all.deb
 @ d12.x86_64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-1.pgdg12+2_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-1.pgdg12+2_all.deb
 @ d12.x86_64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-1.pgdg12+1_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-1.pgdg12+1_all.deb
+@ d12.aarch64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-2.pgdg12+1_all.deb pgdg 1.3.4 62.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-2.pgdg12+1_all.deb
 @ d12.aarch64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-1.pgdg12+2_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-1.pgdg12+2_all.deb
 @ d12.aarch64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-1.pgdg12+1_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-1.pgdg12+1_all.deb
+@ d13.x86_64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-2.pgdg13+1_all.deb pgdg 1.3.4 62.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-2.pgdg13+1_all.deb
 @ d13.x86_64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-1.pgdg13+2_all.deb pgdg 1.3.4 62.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-1.pgdg13+2_all.deb
 @ d13.x86_64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-1.pgdg13+1_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-1.pgdg13+1_all.deb
+@ d13.aarch64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-2.pgdg13+1_all.deb pgdg 1.3.4 62.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-2.pgdg13+1_all.deb
 @ d13.aarch64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-1.pgdg13+2_all.deb pgdg 1.3.4 62.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-1.pgdg13+2_all.deb
 @ d13.aarch64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-1.pgdg13+1_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-1.pgdg13+1_all.deb
+@ u22.x86_64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-2.pgdg22.04+1_all.deb pgdg 1.3.4 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-2.pgdg22.04+1_all.deb
 @ u22.x86_64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-1.pgdg22.04+2_all.deb pgdg 1.3.4 47.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-1.pgdg22.04+2_all.deb
 @ u22.x86_64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-1.pgdg22.04+1_all.deb pgdg 1.3.4 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-1.pgdg22.04+1_all.deb
+@ u22.aarch64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-2.pgdg22.04+1_all.deb pgdg 1.3.4 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-2.pgdg22.04+1_all.deb
 @ u22.aarch64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-1.pgdg22.04+2_all.deb pgdg 1.3.4 47.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-1.pgdg22.04+2_all.deb
 @ u22.aarch64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-1.pgdg22.04+1_all.deb pgdg 1.3.4 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-1.pgdg22.04+1_all.deb
+@ u24.x86_64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-2.pgdg24.04+1_all.deb pgdg 1.3.4 44.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-2.pgdg24.04+1_all.deb
 @ u24.x86_64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-1.pgdg24.04+2_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-1.pgdg24.04+2_all.deb
 @ u24.x86_64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-1.pgdg24.04+1_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-1.pgdg24.04+1_all.deb
+@ u24.aarch64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-2.pgdg24.04+1_all.deb pgdg 1.3.4 44.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-2.pgdg24.04+1_all.deb
 @ u24.aarch64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-1.pgdg24.04+2_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-1.pgdg24.04+2_all.deb
 @ u24.aarch64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-1.pgdg24.04+1_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-1.pgdg24.04+1_all.deb
+@ u26.x86_64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-2.pgdg26.04+1_all.deb pgdg 1.3.4 44.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-2.pgdg26.04+1_all.deb
 @ u26.x86_64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-1.pgdg26.04+2_all.deb pgdg 1.3.4 44.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-1.pgdg26.04+2_all.deb
 @ u26.x86_64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-1.pgdg26.04+1_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-1.pgdg26.04+1_all.deb
+@ u26.aarch64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-2.pgdg26.04+1_all.deb pgdg 1.3.4 44.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-2.pgdg26.04+1_all.deb
 @ u26.aarch64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-1.pgdg26.04+2_all.deb pgdg 1.3.4 44.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-1.pgdg26.04+2_all.deb
 @ u26.aarch64 18 postgresql-18-pgtap postgresql-18-pgtap_1.3.4-1.pgdg26.04+1_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-18-pgtap_1.3.4-1.pgdg26.04+1_all.deb
 @ el8.x86_64 17 pgtap_17 pgtap_17-1.3.4-4PGDG.rhel8.10.noarch.rpm pgdg 1.3.4 118.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pgtap_17-1.3.4-4PGDG.rhel8.10.noarch.rpm
@@ -133,24 +153,34 @@ weight: 3200
 @ el10.aarch64 17 pgtap_17 pgtap_17-1.3.4-1PGDG.rhel10.2.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgtap_17-1.3.4-1PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 17 pgtap_17 pgtap_17-1.3.4-1PGDG.rhel10.noarch.rpm pgdg 1.3.4 107.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgtap_17-1.3.4-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 17 pgtap_17 pgtap_17-1.3.3-1PGDG.rhel10.noarch.rpm pgdg 1.3.3 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgtap_17-1.3.3-1PGDG.rhel10.noarch.rpm
+@ d12.x86_64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-2.pgdg12+1_all.deb pgdg 1.3.4 62.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-2.pgdg12+1_all.deb
 @ d12.x86_64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-1.pgdg12+2_all.deb pgdg 1.3.4 62.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-1.pgdg12+2_all.deb
 @ d12.x86_64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-1.pgdg12+1_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-1.pgdg12+1_all.deb
+@ d12.aarch64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-2.pgdg12+1_all.deb pgdg 1.3.4 62.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-2.pgdg12+1_all.deb
 @ d12.aarch64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-1.pgdg12+2_all.deb pgdg 1.3.4 62.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-1.pgdg12+2_all.deb
 @ d12.aarch64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-1.pgdg12+1_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-1.pgdg12+1_all.deb
+@ d13.x86_64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-2.pgdg13+1_all.deb pgdg 1.3.4 62.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-2.pgdg13+1_all.deb
 @ d13.x86_64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-1.pgdg13+2_all.deb pgdg 1.3.4 62.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-1.pgdg13+2_all.deb
 @ d13.x86_64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-1.pgdg13+1_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-1.pgdg13+1_all.deb
+@ d13.aarch64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-2.pgdg13+1_all.deb pgdg 1.3.4 62.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-2.pgdg13+1_all.deb
 @ d13.aarch64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-1.pgdg13+2_all.deb pgdg 1.3.4 62.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-1.pgdg13+2_all.deb
 @ d13.aarch64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-1.pgdg13+1_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-1.pgdg13+1_all.deb
+@ u22.x86_64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-2.pgdg22.04+1_all.deb pgdg 1.3.4 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-2.pgdg22.04+1_all.deb
 @ u22.x86_64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-1.pgdg22.04+2_all.deb pgdg 1.3.4 47.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-1.pgdg22.04+2_all.deb
 @ u22.x86_64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-1.pgdg22.04+1_all.deb pgdg 1.3.4 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-1.pgdg22.04+1_all.deb
+@ u22.aarch64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-2.pgdg22.04+1_all.deb pgdg 1.3.4 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-2.pgdg22.04+1_all.deb
 @ u22.aarch64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-1.pgdg22.04+2_all.deb pgdg 1.3.4 47.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-1.pgdg22.04+2_all.deb
 @ u22.aarch64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-1.pgdg22.04+1_all.deb pgdg 1.3.4 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-1.pgdg22.04+1_all.deb
+@ u24.x86_64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-2.pgdg24.04+1_all.deb pgdg 1.3.4 44.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-2.pgdg24.04+1_all.deb
 @ u24.x86_64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-1.pgdg24.04+2_all.deb pgdg 1.3.4 45.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-1.pgdg24.04+2_all.deb
 @ u24.x86_64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-1.pgdg24.04+1_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-1.pgdg24.04+1_all.deb
+@ u24.aarch64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-2.pgdg24.04+1_all.deb pgdg 1.3.4 44.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-2.pgdg24.04+1_all.deb
 @ u24.aarch64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-1.pgdg24.04+2_all.deb pgdg 1.3.4 45.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-1.pgdg24.04+2_all.deb
 @ u24.aarch64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-1.pgdg24.04+1_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-1.pgdg24.04+1_all.deb
+@ u26.x86_64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-2.pgdg26.04+1_all.deb pgdg 1.3.4 44.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-2.pgdg26.04+1_all.deb
 @ u26.x86_64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-1.pgdg26.04+2_all.deb pgdg 1.3.4 44.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-1.pgdg26.04+2_all.deb
 @ u26.x86_64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-1.pgdg26.04+1_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-1.pgdg26.04+1_all.deb
+@ u26.aarch64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-2.pgdg26.04+1_all.deb pgdg 1.3.4 44.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-2.pgdg26.04+1_all.deb
 @ u26.aarch64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-1.pgdg26.04+2_all.deb pgdg 1.3.4 44.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-1.pgdg26.04+2_all.deb
 @ u26.aarch64 17 postgresql-17-pgtap postgresql-17-pgtap_1.3.4-1.pgdg26.04+1_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-17-pgtap_1.3.4-1.pgdg26.04+1_all.deb
 @ el8.x86_64 16 pgtap_16 pgtap_16-1.3.4-4PGDG.rhel8.10.noarch.rpm pgdg 1.3.4 118.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/pgtap_16-1.3.4-4PGDG.rhel8.10.noarch.rpm
@@ -166,24 +196,34 @@ weight: 3200
 @ el10.aarch64 16 pgtap_16 pgtap_16-1.3.4-1PGDG.rhel10.2.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgtap_16-1.3.4-1PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 16 pgtap_16 pgtap_16-1.3.4-1PGDG.rhel10.noarch.rpm pgdg 1.3.4 107.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgtap_16-1.3.4-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 16 pgtap_16 pgtap_16-1.3.3-1PGDG.rhel10.noarch.rpm pgdg 1.3.3 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgtap_16-1.3.3-1PGDG.rhel10.noarch.rpm
+@ d12.x86_64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-2.pgdg12+1_all.deb pgdg 1.3.4 62.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-2.pgdg12+1_all.deb
 @ d12.x86_64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-1.pgdg12+2_all.deb pgdg 1.3.4 62.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-1.pgdg12+2_all.deb
 @ d12.x86_64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-1.pgdg12+1_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-1.pgdg12+1_all.deb
+@ d12.aarch64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-2.pgdg12+1_all.deb pgdg 1.3.4 62.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-2.pgdg12+1_all.deb
 @ d12.aarch64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-1.pgdg12+2_all.deb pgdg 1.3.4 62.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-1.pgdg12+2_all.deb
 @ d12.aarch64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-1.pgdg12+1_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-1.pgdg12+1_all.deb
+@ d13.x86_64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-2.pgdg13+1_all.deb pgdg 1.3.4 62.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-2.pgdg13+1_all.deb
 @ d13.x86_64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-1.pgdg13+2_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-1.pgdg13+2_all.deb
 @ d13.x86_64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-1.pgdg13+1_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-1.pgdg13+1_all.deb
+@ d13.aarch64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-2.pgdg13+1_all.deb pgdg 1.3.4 62.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-2.pgdg13+1_all.deb
 @ d13.aarch64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-1.pgdg13+2_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-1.pgdg13+2_all.deb
 @ d13.aarch64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-1.pgdg13+1_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-1.pgdg13+1_all.deb
+@ u22.x86_64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-2.pgdg22.04+1_all.deb pgdg 1.3.4 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-2.pgdg22.04+1_all.deb
 @ u22.x86_64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-1.pgdg22.04+2_all.deb pgdg 1.3.4 47.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-1.pgdg22.04+2_all.deb
 @ u22.x86_64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-1.pgdg22.04+1_all.deb pgdg 1.3.4 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-1.pgdg22.04+1_all.deb
+@ u22.aarch64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-2.pgdg22.04+1_all.deb pgdg 1.3.4 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-2.pgdg22.04+1_all.deb
 @ u22.aarch64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-1.pgdg22.04+2_all.deb pgdg 1.3.4 47.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-1.pgdg22.04+2_all.deb
 @ u22.aarch64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-1.pgdg22.04+1_all.deb pgdg 1.3.4 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-1.pgdg22.04+1_all.deb
+@ u24.x86_64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-2.pgdg24.04+1_all.deb pgdg 1.3.4 44.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-2.pgdg24.04+1_all.deb
 @ u24.x86_64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-1.pgdg24.04+2_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-1.pgdg24.04+2_all.deb
 @ u24.x86_64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-1.pgdg24.04+1_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-1.pgdg24.04+1_all.deb
+@ u24.aarch64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-2.pgdg24.04+1_all.deb pgdg 1.3.4 44.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-2.pgdg24.04+1_all.deb
 @ u24.aarch64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-1.pgdg24.04+2_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-1.pgdg24.04+2_all.deb
 @ u24.aarch64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-1.pgdg24.04+1_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-1.pgdg24.04+1_all.deb
+@ u26.x86_64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-2.pgdg26.04+1_all.deb pgdg 1.3.4 44.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-2.pgdg26.04+1_all.deb
 @ u26.x86_64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-1.pgdg26.04+2_all.deb pgdg 1.3.4 44.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-1.pgdg26.04+2_all.deb
 @ u26.x86_64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-1.pgdg26.04+1_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-1.pgdg26.04+1_all.deb
+@ u26.aarch64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-2.pgdg26.04+1_all.deb pgdg 1.3.4 44.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-2.pgdg26.04+1_all.deb
 @ u26.aarch64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-1.pgdg26.04+2_all.deb pgdg 1.3.4 44.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-1.pgdg26.04+2_all.deb
 @ u26.aarch64 16 postgresql-16-pgtap postgresql-16-pgtap_1.3.4-1.pgdg26.04+1_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-16-pgtap_1.3.4-1.pgdg26.04+1_all.deb
 @ el8.x86_64 15 pgtap_15 pgtap_15-1.3.4-4PGDG.rhel8.10.noarch.rpm pgdg 1.3.4 118.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/pgtap_15-1.3.4-4PGDG.rhel8.10.noarch.rpm
@@ -200,24 +240,34 @@ weight: 3200
 @ el10.aarch64 15 pgtap_15 pgtap_15-1.3.4-1PGDG.rhel10.2.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgtap_15-1.3.4-1PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 15 pgtap_15 pgtap_15-1.3.4-1PGDG.rhel10.noarch.rpm pgdg 1.3.4 107.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgtap_15-1.3.4-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 15 pgtap_15 pgtap_15-1.3.3-1PGDG.rhel10.noarch.rpm pgdg 1.3.3 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgtap_15-1.3.3-1PGDG.rhel10.noarch.rpm
+@ d12.x86_64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-2.pgdg12+1_all.deb pgdg 1.3.4 62.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-2.pgdg12+1_all.deb
 @ d12.x86_64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-1.pgdg12+2_all.deb pgdg 1.3.4 62.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-1.pgdg12+2_all.deb
 @ d12.x86_64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-1.pgdg12+1_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-1.pgdg12+1_all.deb
+@ d12.aarch64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-2.pgdg12+1_all.deb pgdg 1.3.4 62.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-2.pgdg12+1_all.deb
 @ d12.aarch64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-1.pgdg12+2_all.deb pgdg 1.3.4 62.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-1.pgdg12+2_all.deb
 @ d12.aarch64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-1.pgdg12+1_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-1.pgdg12+1_all.deb
+@ d13.x86_64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-2.pgdg13+1_all.deb pgdg 1.3.4 62.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-2.pgdg13+1_all.deb
 @ d13.x86_64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-1.pgdg13+2_all.deb pgdg 1.3.4 62.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-1.pgdg13+2_all.deb
 @ d13.x86_64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-1.pgdg13+1_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-1.pgdg13+1_all.deb
+@ d13.aarch64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-2.pgdg13+1_all.deb pgdg 1.3.4 62.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-2.pgdg13+1_all.deb
 @ d13.aarch64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-1.pgdg13+2_all.deb pgdg 1.3.4 62.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-1.pgdg13+2_all.deb
 @ d13.aarch64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-1.pgdg13+1_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-1.pgdg13+1_all.deb
+@ u22.x86_64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-2.pgdg22.04+1_all.deb pgdg 1.3.4 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-2.pgdg22.04+1_all.deb
 @ u22.x86_64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-1.pgdg22.04+2_all.deb pgdg 1.3.4 47.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-1.pgdg22.04+2_all.deb
 @ u22.x86_64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-1.pgdg22.04+1_all.deb pgdg 1.3.4 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-1.pgdg22.04+1_all.deb
+@ u22.aarch64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-2.pgdg22.04+1_all.deb pgdg 1.3.4 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-2.pgdg22.04+1_all.deb
 @ u22.aarch64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-1.pgdg22.04+2_all.deb pgdg 1.3.4 47.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-1.pgdg22.04+2_all.deb
 @ u22.aarch64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-1.pgdg22.04+1_all.deb pgdg 1.3.4 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-1.pgdg22.04+1_all.deb
+@ u24.x86_64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-2.pgdg24.04+1_all.deb pgdg 1.3.4 44.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-2.pgdg24.04+1_all.deb
 @ u24.x86_64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-1.pgdg24.04+2_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-1.pgdg24.04+2_all.deb
 @ u24.x86_64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-1.pgdg24.04+1_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-1.pgdg24.04+1_all.deb
+@ u24.aarch64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-2.pgdg24.04+1_all.deb pgdg 1.3.4 44.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-2.pgdg24.04+1_all.deb
 @ u24.aarch64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-1.pgdg24.04+2_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-1.pgdg24.04+2_all.deb
 @ u24.aarch64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-1.pgdg24.04+1_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-1.pgdg24.04+1_all.deb
+@ u26.x86_64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-2.pgdg26.04+1_all.deb pgdg 1.3.4 44.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-2.pgdg26.04+1_all.deb
 @ u26.x86_64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-1.pgdg26.04+2_all.deb pgdg 1.3.4 44.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-1.pgdg26.04+2_all.deb
 @ u26.x86_64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-1.pgdg26.04+1_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-1.pgdg26.04+1_all.deb
+@ u26.aarch64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-2.pgdg26.04+1_all.deb pgdg 1.3.4 44.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-2.pgdg26.04+1_all.deb
 @ u26.aarch64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-1.pgdg26.04+2_all.deb pgdg 1.3.4 44.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-1.pgdg26.04+2_all.deb
 @ u26.aarch64 15 postgresql-15-pgtap postgresql-15-pgtap_1.3.4-1.pgdg26.04+1_all.deb pgdg 1.3.4 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-15-pgtap_1.3.4-1.pgdg26.04+1_all.deb
 {{< /pgext_matrix >}}
@@ -234,7 +284,7 @@ pig repo add pgdg -u          # 添加 PGDG 仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pgtap;          # 当前活跃 PG 版本安装
+pig install pgtap
 ```
 
 ```bash {tab="pig" value="pig"}

@@ -43,8 +43,8 @@ weight: 7060
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_session_jwt` | - |
-| [**RPM**](/ext/rpm#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.0` | {{< pgvers "18,17,16,15" >}} | `pg_session_jwt_$v` | - |
-| [**DEB**](/ext/deb#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.0` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pg-session-jwt` | - |
+| [**RPM**](/ext/rpm#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_session_jwt_$v` | - |
+| [**DEB**](/ext/deb#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-session-jwt` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -52,84 +52,98 @@ weight: 7060
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+@ el9.x86_64 19 pg_session_jwt_19 pg_session_jwt_19-0.5.0-3PGSTY.el9.x86_64.rpm pigsty 0.5.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_session_jwt_19-0.5.0-3PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_session_jwt_19 pg_session_jwt_19-0.5.0-3PGSTY.el9.aarch64.rpm pigsty 0.5.0 1006.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_session_jwt_19-0.5.0-3PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_session_jwt_19 pg_session_jwt_19-0.5.0-3PGSTY.el10.x86_64.rpm pigsty 0.5.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_session_jwt_19-0.5.0-3PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_session_jwt_19 pg_session_jwt_19-0.5.0-3PGSTY.el10.aarch64.rpm pigsty 0.5.0 1009.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_session_jwt_19-0.5.0-3PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-session-jwt postgresql-19-pg-session-jwt_0.5.0-3PGSTY~bookworm_amd64.deb pigsty 0.5.0 692.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-session-jwt/postgresql-19-pg-session-jwt_0.5.0-3PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-session-jwt postgresql-19-pg-session-jwt_0.5.0-3PGSTY~bookworm_arm64.deb pigsty 0.5.0 604.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-session-jwt/postgresql-19-pg-session-jwt_0.5.0-3PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-session-jwt postgresql-19-pg-session-jwt_0.5.0-3PGSTY~trixie_amd64.deb pigsty 0.5.0 692.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-session-jwt/postgresql-19-pg-session-jwt_0.5.0-3PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-session-jwt postgresql-19-pg-session-jwt_0.5.0-3PGSTY~trixie_arm64.deb pigsty 0.5.0 605.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-session-jwt/postgresql-19-pg-session-jwt_0.5.0-3PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-session-jwt postgresql-19-pg-session-jwt_0.5.0-3PGSTY~jammy_amd64.deb pigsty 0.5.0 770.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-session-jwt/postgresql-19-pg-session-jwt_0.5.0-3PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-session-jwt postgresql-19-pg-session-jwt_0.5.0-3PGSTY~jammy_arm64.deb pigsty 0.5.0 716.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-session-jwt/postgresql-19-pg-session-jwt_0.5.0-3PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-session-jwt postgresql-19-pg-session-jwt_0.5.0-3PGSTY~noble_amd64.deb pigsty 0.5.0 766.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-session-jwt/postgresql-19-pg-session-jwt_0.5.0-3PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-session-jwt postgresql-19-pg-session-jwt_0.5.0-3PGSTY~noble_arm64.deb pigsty 0.5.0 708.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-session-jwt/postgresql-19-pg-session-jwt_0.5.0-3PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-session-jwt postgresql-19-pg-session-jwt_0.5.0-3PGSTY~resolute_amd64.deb pigsty 0.5.0 758.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-session-jwt/postgresql-19-pg-session-jwt_0.5.0-3PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-session-jwt postgresql-19-pg-session-jwt_0.5.0-3PGSTY~resolute_arm64.deb pigsty 0.5.0 706.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-session-jwt/postgresql-19-pg-session-jwt_0.5.0-3PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_session_jwt_18 pg_session_jwt_18-0.5.0-2PIGSTY.el8.x86_64.rpm pigsty 0.5.0 1007.5KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_session_jwt_18-0.5.0-2PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_session_jwt_18 pg_session_jwt_18-0.5.0-2PIGSTY.el8.aarch64.rpm pigsty 0.5.0 929.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_session_jwt_18-0.5.0-2PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_session_jwt_18 pg_session_jwt_18-0.5.0-2PIGSTY.el9.x86_64.rpm pigsty 0.5.0 1023.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_session_jwt_18-0.5.0-2PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_session_jwt_18 pg_session_jwt_18-0.5.0-2PIGSTY.el9.aarch64.rpm pigsty 0.5.0 985.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_session_jwt_18-0.5.0-2PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_session_jwt_18 pg_session_jwt_18-0.5.0-2PIGSTY.el10.x86_64.rpm pigsty 0.5.0 1023.4KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_session_jwt_18-0.5.0-2PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_session_jwt_18 pg_session_jwt_18-0.5.0-2PIGSTY.el10.aarch64.rpm pigsty 0.5.0 964.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_session_jwt_18-0.5.0-2PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-session-jwt postgresql-18-pg-session-jwt_0.5.0-2PIGSTY~bookworm_amd64.deb pigsty 0.5.0 803.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-session-jwt/postgresql-18-pg-session-jwt_0.5.0-2PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-session-jwt postgresql-18-pg-session-jwt_0.5.0-2PIGSTY~bookworm_arm64.deb pigsty 0.5.0 688.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-session-jwt/postgresql-18-pg-session-jwt_0.5.0-2PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-session-jwt postgresql-18-pg-session-jwt_0.5.0-2PIGSTY~trixie_amd64.deb pigsty 0.5.0 803.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-session-jwt/postgresql-18-pg-session-jwt_0.5.0-2PIGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-session-jwt postgresql-18-pg-session-jwt_0.5.0-2PIGSTY~trixie_arm64.deb pigsty 0.5.0 688.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-session-jwt/postgresql-18-pg-session-jwt_0.5.0-2PIGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-session-jwt postgresql-18-pg-session-jwt_0.5.0-2PIGSTY~jammy_amd64.deb pigsty 0.5.0 900.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-session-jwt/postgresql-18-pg-session-jwt_0.5.0-2PIGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-session-jwt postgresql-18-pg-session-jwt_0.5.0-2PIGSTY~jammy_arm64.deb pigsty 0.5.0 817.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-session-jwt/postgresql-18-pg-session-jwt_0.5.0-2PIGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-session-jwt postgresql-18-pg-session-jwt_0.5.0-2PIGSTY~noble_amd64.deb pigsty 0.5.0 892.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-session-jwt/postgresql-18-pg-session-jwt_0.5.0-2PIGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-session-jwt postgresql-18-pg-session-jwt_0.5.0-2PIGSTY~noble_arm64.deb pigsty 0.5.0 807.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-session-jwt/postgresql-18-pg-session-jwt_0.5.0-2PIGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-session-jwt postgresql-18-pg-session-jwt_0.5.0-2PIGSTY~resolute_amd64.deb pigsty 0.5.0 885.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-session-jwt/postgresql-18-pg-session-jwt_0.5.0-2PIGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-session-jwt postgresql-18-pg-session-jwt_0.5.0-2PIGSTY~resolute_arm64.deb pigsty 0.5.0 806.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-session-jwt/postgresql-18-pg-session-jwt_0.5.0-2PIGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_session_jwt_18 pg_session_jwt_18-0.5.0-3PGSTY.el9.x86_64.rpm pigsty 0.5.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_session_jwt_18-0.5.0-3PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_session_jwt_18 pg_session_jwt_18-0.5.0-3PGSTY.el9.aarch64.rpm pigsty 0.5.0 998.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_session_jwt_18-0.5.0-3PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_session_jwt_18 pg_session_jwt_18-0.5.0-3PGSTY.el10.x86_64.rpm pigsty 0.5.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_session_jwt_18-0.5.0-3PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_session_jwt_18 pg_session_jwt_18-0.5.0-3PGSTY.el10.aarch64.rpm pigsty 0.5.0 999.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_session_jwt_18-0.5.0-3PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-session-jwt postgresql-18-pg-session-jwt_0.5.0-3PGSTY~bookworm_amd64.deb pigsty 0.5.0 690.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-session-jwt/postgresql-18-pg-session-jwt_0.5.0-3PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-session-jwt postgresql-18-pg-session-jwt_0.5.0-3PGSTY~bookworm_arm64.deb pigsty 0.5.0 603.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-session-jwt/postgresql-18-pg-session-jwt_0.5.0-3PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-session-jwt postgresql-18-pg-session-jwt_0.5.0-3PGSTY~trixie_amd64.deb pigsty 0.5.0 690.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-session-jwt/postgresql-18-pg-session-jwt_0.5.0-3PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-session-jwt postgresql-18-pg-session-jwt_0.5.0-3PGSTY~trixie_arm64.deb pigsty 0.5.0 603.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-session-jwt/postgresql-18-pg-session-jwt_0.5.0-3PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-session-jwt postgresql-18-pg-session-jwt_0.5.0-3PGSTY~jammy_amd64.deb pigsty 0.5.0 770.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-session-jwt/postgresql-18-pg-session-jwt_0.5.0-3PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-session-jwt postgresql-18-pg-session-jwt_0.5.0-3PGSTY~jammy_arm64.deb pigsty 0.5.0 715.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-session-jwt/postgresql-18-pg-session-jwt_0.5.0-3PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-session-jwt postgresql-18-pg-session-jwt_0.5.0-3PGSTY~noble_amd64.deb pigsty 0.5.0 765.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-session-jwt/postgresql-18-pg-session-jwt_0.5.0-3PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-session-jwt postgresql-18-pg-session-jwt_0.5.0-3PGSTY~noble_arm64.deb pigsty 0.5.0 706.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-session-jwt/postgresql-18-pg-session-jwt_0.5.0-3PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-session-jwt postgresql-18-pg-session-jwt_0.5.0-3PGSTY~resolute_amd64.deb pigsty 0.5.0 756.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-session-jwt/postgresql-18-pg-session-jwt_0.5.0-3PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-session-jwt postgresql-18-pg-session-jwt_0.5.0-3PGSTY~resolute_arm64.deb pigsty 0.5.0 704.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-session-jwt/postgresql-18-pg-session-jwt_0.5.0-3PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_session_jwt_17 pg_session_jwt_17-0.5.0-2PIGSTY.el8.x86_64.rpm pigsty 0.5.0 1003.4KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_session_jwt_17-0.5.0-2PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_session_jwt_17 pg_session_jwt_17-0.5.0-2PIGSTY.el8.aarch64.rpm pigsty 0.5.0 926.0KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_session_jwt_17-0.5.0-2PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_session_jwt_17 pg_session_jwt_17-0.5.0-2PIGSTY.el9.x86_64.rpm pigsty 0.5.0 1022.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_session_jwt_17-0.5.0-2PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_session_jwt_17 pg_session_jwt_17-0.5.0-2PIGSTY.el9.aarch64.rpm pigsty 0.5.0 982.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_session_jwt_17-0.5.0-2PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_session_jwt_17 pg_session_jwt_17-0.5.0-2PIGSTY.el10.x86_64.rpm pigsty 0.5.0 1016.9KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_session_jwt_17-0.5.0-2PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_session_jwt_17 pg_session_jwt_17-0.5.0-2PIGSTY.el10.aarch64.rpm pigsty 0.5.0 964.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_session_jwt_17-0.5.0-2PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-session-jwt postgresql-17-pg-session-jwt_0.5.0-2PIGSTY~bookworm_amd64.deb pigsty 0.5.0 800.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-session-jwt/postgresql-17-pg-session-jwt_0.5.0-2PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-session-jwt postgresql-17-pg-session-jwt_0.5.0-2PIGSTY~bookworm_arm64.deb pigsty 0.5.0 687.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-session-jwt/postgresql-17-pg-session-jwt_0.5.0-2PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-session-jwt postgresql-17-pg-session-jwt_0.5.0-2PIGSTY~trixie_amd64.deb pigsty 0.5.0 800.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-session-jwt/postgresql-17-pg-session-jwt_0.5.0-2PIGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-session-jwt postgresql-17-pg-session-jwt_0.5.0-2PIGSTY~trixie_arm64.deb pigsty 0.5.0 687.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-session-jwt/postgresql-17-pg-session-jwt_0.5.0-2PIGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-session-jwt postgresql-17-pg-session-jwt_0.5.0-2PIGSTY~jammy_amd64.deb pigsty 0.5.0 895.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-session-jwt/postgresql-17-pg-session-jwt_0.5.0-2PIGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-session-jwt postgresql-17-pg-session-jwt_0.5.0-2PIGSTY~jammy_arm64.deb pigsty 0.5.0 813.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-session-jwt/postgresql-17-pg-session-jwt_0.5.0-2PIGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-session-jwt postgresql-17-pg-session-jwt_0.5.0-2PIGSTY~noble_amd64.deb pigsty 0.5.0 887.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-session-jwt/postgresql-17-pg-session-jwt_0.5.0-2PIGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-session-jwt postgresql-17-pg-session-jwt_0.5.0-2PIGSTY~noble_arm64.deb pigsty 0.5.0 804.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-session-jwt/postgresql-17-pg-session-jwt_0.5.0-2PIGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-session-jwt postgresql-17-pg-session-jwt_0.5.0-2PIGSTY~resolute_amd64.deb pigsty 0.5.0 882.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-session-jwt/postgresql-17-pg-session-jwt_0.5.0-2PIGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-session-jwt postgresql-17-pg-session-jwt_0.5.0-2PIGSTY~resolute_arm64.deb pigsty 0.5.0 803.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-session-jwt/postgresql-17-pg-session-jwt_0.5.0-2PIGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_session_jwt_17 pg_session_jwt_17-0.5.0-3PGSTY.el9.x86_64.rpm pigsty 0.5.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_session_jwt_17-0.5.0-3PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_session_jwt_17 pg_session_jwt_17-0.5.0-3PGSTY.el9.aarch64.rpm pigsty 0.5.0 994.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_session_jwt_17-0.5.0-3PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_session_jwt_17 pg_session_jwt_17-0.5.0-3PGSTY.el10.x86_64.rpm pigsty 0.5.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_session_jwt_17-0.5.0-3PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_session_jwt_17 pg_session_jwt_17-0.5.0-3PGSTY.el10.aarch64.rpm pigsty 0.5.0 996.0KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_session_jwt_17-0.5.0-3PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-session-jwt postgresql-17-pg-session-jwt_0.5.0-3PGSTY~bookworm_amd64.deb pigsty 0.5.0 687.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-session-jwt/postgresql-17-pg-session-jwt_0.5.0-3PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-session-jwt postgresql-17-pg-session-jwt_0.5.0-3PGSTY~bookworm_arm64.deb pigsty 0.5.0 600.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-session-jwt/postgresql-17-pg-session-jwt_0.5.0-3PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-session-jwt postgresql-17-pg-session-jwt_0.5.0-3PGSTY~trixie_amd64.deb pigsty 0.5.0 687.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-session-jwt/postgresql-17-pg-session-jwt_0.5.0-3PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-session-jwt postgresql-17-pg-session-jwt_0.5.0-3PGSTY~trixie_arm64.deb pigsty 0.5.0 600.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-session-jwt/postgresql-17-pg-session-jwt_0.5.0-3PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-session-jwt postgresql-17-pg-session-jwt_0.5.0-3PGSTY~jammy_amd64.deb pigsty 0.5.0 766.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-session-jwt/postgresql-17-pg-session-jwt_0.5.0-3PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-session-jwt postgresql-17-pg-session-jwt_0.5.0-3PGSTY~jammy_arm64.deb pigsty 0.5.0 711.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-session-jwt/postgresql-17-pg-session-jwt_0.5.0-3PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-session-jwt postgresql-17-pg-session-jwt_0.5.0-3PGSTY~noble_amd64.deb pigsty 0.5.0 759.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-session-jwt/postgresql-17-pg-session-jwt_0.5.0-3PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-session-jwt postgresql-17-pg-session-jwt_0.5.0-3PGSTY~noble_arm64.deb pigsty 0.5.0 703.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-session-jwt/postgresql-17-pg-session-jwt_0.5.0-3PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-session-jwt postgresql-17-pg-session-jwt_0.5.0-3PGSTY~resolute_amd64.deb pigsty 0.5.0 753.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-session-jwt/postgresql-17-pg-session-jwt_0.5.0-3PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-session-jwt postgresql-17-pg-session-jwt_0.5.0-3PGSTY~resolute_arm64.deb pigsty 0.5.0 700.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-session-jwt/postgresql-17-pg-session-jwt_0.5.0-3PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_session_jwt_16 pg_session_jwt_16-0.5.0-2PIGSTY.el8.x86_64.rpm pigsty 0.5.0 1005.5KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_session_jwt_16-0.5.0-2PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_session_jwt_16 pg_session_jwt_16-0.5.0-2PIGSTY.el8.aarch64.rpm pigsty 0.5.0 925.3KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_session_jwt_16-0.5.0-2PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_session_jwt_16 pg_session_jwt_16-0.5.0-2PIGSTY.el9.x86_64.rpm pigsty 0.5.0 1020.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_session_jwt_16-0.5.0-2PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_session_jwt_16 pg_session_jwt_16-0.5.0-2PIGSTY.el9.aarch64.rpm pigsty 0.5.0 981.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_session_jwt_16-0.5.0-2PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_session_jwt_16 pg_session_jwt_16-0.5.0-2PIGSTY.el10.x86_64.rpm pigsty 0.5.0 1020.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_session_jwt_16-0.5.0-2PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_session_jwt_16 pg_session_jwt_16-0.5.0-2PIGSTY.el10.aarch64.rpm pigsty 0.5.0 964.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_session_jwt_16-0.5.0-2PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-session-jwt postgresql-16-pg-session-jwt_0.5.0-2PIGSTY~bookworm_amd64.deb pigsty 0.5.0 800.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-session-jwt/postgresql-16-pg-session-jwt_0.5.0-2PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-session-jwt postgresql-16-pg-session-jwt_0.5.0-2PIGSTY~bookworm_arm64.deb pigsty 0.5.0 686.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-session-jwt/postgresql-16-pg-session-jwt_0.5.0-2PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-session-jwt postgresql-16-pg-session-jwt_0.5.0-2PIGSTY~trixie_amd64.deb pigsty 0.5.0 801.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-session-jwt/postgresql-16-pg-session-jwt_0.5.0-2PIGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-session-jwt postgresql-16-pg-session-jwt_0.5.0-2PIGSTY~trixie_arm64.deb pigsty 0.5.0 687.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-session-jwt/postgresql-16-pg-session-jwt_0.5.0-2PIGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-session-jwt postgresql-16-pg-session-jwt_0.5.0-2PIGSTY~jammy_amd64.deb pigsty 0.5.0 896.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-session-jwt/postgresql-16-pg-session-jwt_0.5.0-2PIGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-session-jwt postgresql-16-pg-session-jwt_0.5.0-2PIGSTY~jammy_arm64.deb pigsty 0.5.0 814.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-session-jwt/postgresql-16-pg-session-jwt_0.5.0-2PIGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-session-jwt postgresql-16-pg-session-jwt_0.5.0-2PIGSTY~noble_amd64.deb pigsty 0.5.0 888.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-session-jwt/postgresql-16-pg-session-jwt_0.5.0-2PIGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-session-jwt postgresql-16-pg-session-jwt_0.5.0-2PIGSTY~noble_arm64.deb pigsty 0.5.0 803.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-session-jwt/postgresql-16-pg-session-jwt_0.5.0-2PIGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-session-jwt postgresql-16-pg-session-jwt_0.5.0-2PIGSTY~resolute_amd64.deb pigsty 0.5.0 883.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-session-jwt/postgresql-16-pg-session-jwt_0.5.0-2PIGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-session-jwt postgresql-16-pg-session-jwt_0.5.0-2PIGSTY~resolute_arm64.deb pigsty 0.5.0 802.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-session-jwt/postgresql-16-pg-session-jwt_0.5.0-2PIGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_session_jwt_16 pg_session_jwt_16-0.5.0-3PGSTY.el9.x86_64.rpm pigsty 0.5.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_session_jwt_16-0.5.0-3PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_session_jwt_16 pg_session_jwt_16-0.5.0-3PGSTY.el9.aarch64.rpm pigsty 0.5.0 992.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_session_jwt_16-0.5.0-3PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_session_jwt_16 pg_session_jwt_16-0.5.0-3PGSTY.el10.x86_64.rpm pigsty 0.5.0 1023.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_session_jwt_16-0.5.0-3PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_session_jwt_16 pg_session_jwt_16-0.5.0-3PGSTY.el10.aarch64.rpm pigsty 0.5.0 992.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_session_jwt_16-0.5.0-3PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-session-jwt postgresql-16-pg-session-jwt_0.5.0-3PGSTY~bookworm_amd64.deb pigsty 0.5.0 686.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-session-jwt/postgresql-16-pg-session-jwt_0.5.0-3PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-session-jwt postgresql-16-pg-session-jwt_0.5.0-3PGSTY~bookworm_arm64.deb pigsty 0.5.0 599.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-session-jwt/postgresql-16-pg-session-jwt_0.5.0-3PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-session-jwt postgresql-16-pg-session-jwt_0.5.0-3PGSTY~trixie_amd64.deb pigsty 0.5.0 686.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-session-jwt/postgresql-16-pg-session-jwt_0.5.0-3PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-session-jwt postgresql-16-pg-session-jwt_0.5.0-3PGSTY~trixie_arm64.deb pigsty 0.5.0 601.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-session-jwt/postgresql-16-pg-session-jwt_0.5.0-3PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-session-jwt postgresql-16-pg-session-jwt_0.5.0-3PGSTY~jammy_amd64.deb pigsty 0.5.0 764.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-session-jwt/postgresql-16-pg-session-jwt_0.5.0-3PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-session-jwt postgresql-16-pg-session-jwt_0.5.0-3PGSTY~jammy_arm64.deb pigsty 0.5.0 709.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-session-jwt/postgresql-16-pg-session-jwt_0.5.0-3PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-session-jwt postgresql-16-pg-session-jwt_0.5.0-3PGSTY~noble_amd64.deb pigsty 0.5.0 761.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-session-jwt/postgresql-16-pg-session-jwt_0.5.0-3PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-session-jwt postgresql-16-pg-session-jwt_0.5.0-3PGSTY~noble_arm64.deb pigsty 0.5.0 702.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-session-jwt/postgresql-16-pg-session-jwt_0.5.0-3PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-session-jwt postgresql-16-pg-session-jwt_0.5.0-3PGSTY~resolute_amd64.deb pigsty 0.5.0 752.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-session-jwt/postgresql-16-pg-session-jwt_0.5.0-3PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-session-jwt postgresql-16-pg-session-jwt_0.5.0-3PGSTY~resolute_arm64.deb pigsty 0.5.0 700.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-session-jwt/postgresql-16-pg-session-jwt_0.5.0-3PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_session_jwt_15 pg_session_jwt_15-0.5.0-2PIGSTY.el8.x86_64.rpm pigsty 0.5.0 996.3KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_session_jwt_15-0.5.0-2PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pg_session_jwt_15 pg_session_jwt_15-0.5.0-2PIGSTY.el8.aarch64.rpm pigsty 0.5.0 917.0KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_session_jwt_15-0.5.0-2PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_session_jwt_15 pg_session_jwt_15-0.5.0-2PIGSTY.el9.x86_64.rpm pigsty 0.5.0 1006.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_session_jwt_15-0.5.0-2PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_session_jwt_15 pg_session_jwt_15-0.5.0-2PIGSTY.el9.aarch64.rpm pigsty 0.5.0 971.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_session_jwt_15-0.5.0-2PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_session_jwt_15 pg_session_jwt_15-0.5.0-2PIGSTY.el10.x86_64.rpm pigsty 0.5.0 1006.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_session_jwt_15-0.5.0-2PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_session_jwt_15 pg_session_jwt_15-0.5.0-2PIGSTY.el10.aarch64.rpm pigsty 0.5.0 959.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_session_jwt_15-0.5.0-2PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pg-session-jwt postgresql-15-pg-session-jwt_0.5.0-2PIGSTY~bookworm_amd64.deb pigsty 0.5.0 796.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-session-jwt/postgresql-15-pg-session-jwt_0.5.0-2PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pg-session-jwt postgresql-15-pg-session-jwt_0.5.0-2PIGSTY~bookworm_arm64.deb pigsty 0.5.0 681.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-session-jwt/postgresql-15-pg-session-jwt_0.5.0-2PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pg-session-jwt postgresql-15-pg-session-jwt_0.5.0-2PIGSTY~trixie_amd64.deb pigsty 0.5.0 794.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-session-jwt/postgresql-15-pg-session-jwt_0.5.0-2PIGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pg-session-jwt postgresql-15-pg-session-jwt_0.5.0-2PIGSTY~trixie_arm64.deb pigsty 0.5.0 682.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-session-jwt/postgresql-15-pg-session-jwt_0.5.0-2PIGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pg-session-jwt postgresql-15-pg-session-jwt_0.5.0-2PIGSTY~jammy_amd64.deb pigsty 0.5.0 887.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-session-jwt/postgresql-15-pg-session-jwt_0.5.0-2PIGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pg-session-jwt postgresql-15-pg-session-jwt_0.5.0-2PIGSTY~jammy_arm64.deb pigsty 0.5.0 808.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-session-jwt/postgresql-15-pg-session-jwt_0.5.0-2PIGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pg-session-jwt postgresql-15-pg-session-jwt_0.5.0-2PIGSTY~noble_amd64.deb pigsty 0.5.0 880.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-session-jwt/postgresql-15-pg-session-jwt_0.5.0-2PIGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pg-session-jwt postgresql-15-pg-session-jwt_0.5.0-2PIGSTY~noble_arm64.deb pigsty 0.5.0 798.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-session-jwt/postgresql-15-pg-session-jwt_0.5.0-2PIGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pg-session-jwt postgresql-15-pg-session-jwt_0.5.0-2PIGSTY~resolute_amd64.deb pigsty 0.5.0 877.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-session-jwt/postgresql-15-pg-session-jwt_0.5.0-2PIGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pg-session-jwt postgresql-15-pg-session-jwt_0.5.0-2PIGSTY~resolute_arm64.deb pigsty 0.5.0 796.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-session-jwt/postgresql-15-pg-session-jwt_0.5.0-2PIGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pg_session_jwt_15 pg_session_jwt_15-0.5.0-3PGSTY.el9.x86_64.rpm pigsty 0.5.0 1015.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_session_jwt_15-0.5.0-3PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_session_jwt_15 pg_session_jwt_15-0.5.0-3PGSTY.el9.aarch64.rpm pigsty 0.5.0 980.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_session_jwt_15-0.5.0-3PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_session_jwt_15 pg_session_jwt_15-0.5.0-3PGSTY.el10.x86_64.rpm pigsty 0.5.0 1014.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_session_jwt_15-0.5.0-3PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_session_jwt_15 pg_session_jwt_15-0.5.0-3PGSTY.el10.aarch64.rpm pigsty 0.5.0 981.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_session_jwt_15-0.5.0-3PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pg-session-jwt postgresql-15-pg-session-jwt_0.5.0-3PGSTY~bookworm_amd64.deb pigsty 0.5.0 680.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-session-jwt/postgresql-15-pg-session-jwt_0.5.0-3PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-session-jwt postgresql-15-pg-session-jwt_0.5.0-3PGSTY~bookworm_arm64.deb pigsty 0.5.0 596.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-session-jwt/postgresql-15-pg-session-jwt_0.5.0-3PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-session-jwt postgresql-15-pg-session-jwt_0.5.0-3PGSTY~trixie_amd64.deb pigsty 0.5.0 681.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-session-jwt/postgresql-15-pg-session-jwt_0.5.0-3PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-session-jwt postgresql-15-pg-session-jwt_0.5.0-3PGSTY~trixie_arm64.deb pigsty 0.5.0 595.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-session-jwt/postgresql-15-pg-session-jwt_0.5.0-3PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-session-jwt postgresql-15-pg-session-jwt_0.5.0-3PGSTY~jammy_amd64.deb pigsty 0.5.0 757.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-session-jwt/postgresql-15-pg-session-jwt_0.5.0-3PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-session-jwt postgresql-15-pg-session-jwt_0.5.0-3PGSTY~jammy_arm64.deb pigsty 0.5.0 703.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-session-jwt/postgresql-15-pg-session-jwt_0.5.0-3PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-session-jwt postgresql-15-pg-session-jwt_0.5.0-3PGSTY~noble_amd64.deb pigsty 0.5.0 753.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-session-jwt/postgresql-15-pg-session-jwt_0.5.0-3PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-session-jwt postgresql-15-pg-session-jwt_0.5.0-3PGSTY~noble_arm64.deb pigsty 0.5.0 696.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-session-jwt/postgresql-15-pg-session-jwt_0.5.0-3PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-session-jwt postgresql-15-pg-session-jwt_0.5.0-3PGSTY~resolute_amd64.deb pigsty 0.5.0 745.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-session-jwt/postgresql-15-pg-session-jwt_0.5.0-3PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-session-jwt postgresql-15-pg-session-jwt_0.5.0-3PGSTY~resolute_arm64.deb pigsty 0.5.0 694.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-session-jwt/postgresql-15-pg-session-jwt_0.5.0-3PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -152,7 +166,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_session_jwt;          # 当前活跃 PG 版本安装
+pig install pg_session_jwt
 ```
 
 ```bash {tab="pig" value="pig"}

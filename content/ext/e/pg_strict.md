@@ -43,8 +43,8 @@ weight: 5830
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#admin) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.0.5` | {{< pgvers "19,18,17,16,15" >}} | `pg_strict` | - |
-| [**RPM**](/ext/rpm#admin) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.0.5` | {{< pgvers "18,17,16,15" >}} | `pg_strict_$v` | - |
-| [**DEB**](/ext/deb#admin) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.0.5` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pg-strict` | - |
+| [**RPM**](/ext/rpm#admin) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.0.5` | {{< pgvers "19,18,17,16,15" >}} | `pg_strict_$v` | - |
+| [**DEB**](/ext/deb#admin) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.0.5` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-strict` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -52,84 +52,98 @@ weight: 5830
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
+| el9.x86_64 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
+| el9.aarch64 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
+| el10.x86_64 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
+| el10.aarch64 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
+| d12.x86_64 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
+| d12.aarch64 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
+| d13.x86_64 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
+| d13.aarch64 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
+| u22.x86_64 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
+| u22.aarch64 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
+| u24.x86_64 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
+| u24.aarch64 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
+| u26.x86_64 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
+| u26.aarch64 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 | AVAIL PIGSTY 1.0.5 1 |
+@ el9.x86_64 19 pg_strict_19 pg_strict_19-1.0.5-4PGSTY.el9.x86_64.rpm pigsty 1.0.5 887.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_strict_19-1.0.5-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_strict_19 pg_strict_19-1.0.5-4PGSTY.el9.aarch64.rpm pigsty 1.0.5 857.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_strict_19-1.0.5-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_strict_19 pg_strict_19-1.0.5-4PGSTY.el10.x86_64.rpm pigsty 1.0.5 888.4KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_strict_19-1.0.5-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_strict_19 pg_strict_19-1.0.5-4PGSTY.el10.aarch64.rpm pigsty 1.0.5 857.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_strict_19-1.0.5-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-strict postgresql-19-pg-strict_1.0.5-4PGSTY~bookworm_amd64.deb pigsty 1.0.5 602.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-19-pg-strict_1.0.5-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-strict postgresql-19-pg-strict_1.0.5-4PGSTY~bookworm_arm64.deb pigsty 1.0.5 525.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-19-pg-strict_1.0.5-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-strict postgresql-19-pg-strict_1.0.5-4PGSTY~trixie_amd64.deb pigsty 1.0.5 602.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-19-pg-strict_1.0.5-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-strict postgresql-19-pg-strict_1.0.5-4PGSTY~trixie_arm64.deb pigsty 1.0.5 524.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-19-pg-strict_1.0.5-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-strict postgresql-19-pg-strict_1.0.5-4PGSTY~jammy_amd64.deb pigsty 1.0.5 670.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-19-pg-strict_1.0.5-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-strict postgresql-19-pg-strict_1.0.5-4PGSTY~jammy_arm64.deb pigsty 1.0.5 620.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-19-pg-strict_1.0.5-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-strict postgresql-19-pg-strict_1.0.5-4PGSTY~noble_amd64.deb pigsty 1.0.5 661.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-19-pg-strict_1.0.5-4PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-strict postgresql-19-pg-strict_1.0.5-4PGSTY~noble_arm64.deb pigsty 1.0.5 614.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-19-pg-strict_1.0.5-4PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-strict postgresql-19-pg-strict_1.0.5-4PGSTY~resolute_amd64.deb pigsty 1.0.5 658.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-19-pg-strict_1.0.5-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-strict postgresql-19-pg-strict_1.0.5-4PGSTY~resolute_arm64.deb pigsty 1.0.5 613.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-19-pg-strict_1.0.5-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_strict_18 pg_strict_18-1.0.5-3PIGSTY.el8.x86_64.rpm pigsty 1.0.5 863.8KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_strict_18-1.0.5-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_strict_18 pg_strict_18-1.0.5-3PIGSTY.el8.aarch64.rpm pigsty 1.0.5 776.2KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_strict_18-1.0.5-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_strict_18 pg_strict_18-1.0.5-3PIGSTY.el9.x86_64.rpm pigsty 1.0.5 872.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_strict_18-1.0.5-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_strict_18 pg_strict_18-1.0.5-3PIGSTY.el9.aarch64.rpm pigsty 1.0.5 822.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_strict_18-1.0.5-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_strict_18 pg_strict_18-1.0.5-3PIGSTY.el10.x86_64.rpm pigsty 1.0.5 872.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_strict_18-1.0.5-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_strict_18 pg_strict_18-1.0.5-3PIGSTY.el10.aarch64.rpm pigsty 1.0.5 801.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_strict_18-1.0.5-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-strict postgresql-18-pg-strict_1.0.5-3PIGSTY~bookworm_amd64.deb pigsty 1.0.5 689.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-strict postgresql-18-pg-strict_1.0.5-3PIGSTY~bookworm_arm64.deb pigsty 1.0.5 575.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-strict postgresql-18-pg-strict_1.0.5-3PIGSTY~trixie_amd64.deb pigsty 1.0.5 689.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-strict postgresql-18-pg-strict_1.0.5-3PIGSTY~trixie_arm64.deb pigsty 1.0.5 576.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-strict postgresql-18-pg-strict_1.0.5-3PIGSTY~jammy_amd64.deb pigsty 1.0.5 769.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-strict postgresql-18-pg-strict_1.0.5-3PIGSTY~jammy_arm64.deb pigsty 1.0.5 678.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-strict postgresql-18-pg-strict_1.0.5-3PIGSTY~noble_amd64.deb pigsty 1.0.5 760.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-strict postgresql-18-pg-strict_1.0.5-3PIGSTY~noble_arm64.deb pigsty 1.0.5 671.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-strict postgresql-18-pg-strict_1.0.5-3PIGSTY~resolute_amd64.deb pigsty 1.0.5 754.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-strict postgresql-18-pg-strict_1.0.5-3PIGSTY~resolute_arm64.deb pigsty 1.0.5 670.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_strict_18 pg_strict_18-1.0.5-4PGSTY.el9.x86_64.rpm pigsty 1.0.5 882.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_strict_18-1.0.5-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_strict_18 pg_strict_18-1.0.5-4PGSTY.el9.aarch64.rpm pigsty 1.0.5 851.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_strict_18-1.0.5-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_strict_18 pg_strict_18-1.0.5-4PGSTY.el10.x86_64.rpm pigsty 1.0.5 883.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_strict_18-1.0.5-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_strict_18 pg_strict_18-1.0.5-4PGSTY.el10.aarch64.rpm pigsty 1.0.5 853.0KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_strict_18-1.0.5-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-strict postgresql-18-pg-strict_1.0.5-4PGSTY~bookworm_amd64.deb pigsty 1.0.5 600.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-strict postgresql-18-pg-strict_1.0.5-4PGSTY~bookworm_arm64.deb pigsty 1.0.5 523.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-strict postgresql-18-pg-strict_1.0.5-4PGSTY~trixie_amd64.deb pigsty 1.0.5 600.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-strict postgresql-18-pg-strict_1.0.5-4PGSTY~trixie_arm64.deb pigsty 1.0.5 524.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-strict postgresql-18-pg-strict_1.0.5-4PGSTY~jammy_amd64.deb pigsty 1.0.5 666.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-strict postgresql-18-pg-strict_1.0.5-4PGSTY~jammy_arm64.deb pigsty 1.0.5 618.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-strict postgresql-18-pg-strict_1.0.5-4PGSTY~noble_amd64.deb pigsty 1.0.5 659.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-4PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-strict postgresql-18-pg-strict_1.0.5-4PGSTY~noble_arm64.deb pigsty 1.0.5 612.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-4PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-strict postgresql-18-pg-strict_1.0.5-4PGSTY~resolute_amd64.deb pigsty 1.0.5 656.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-strict postgresql-18-pg-strict_1.0.5-4PGSTY~resolute_arm64.deb pigsty 1.0.5 610.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_strict_17 pg_strict_17-1.0.5-3PIGSTY.el8.x86_64.rpm pigsty 1.0.5 860.9KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_strict_17-1.0.5-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_strict_17 pg_strict_17-1.0.5-3PIGSTY.el8.aarch64.rpm pigsty 1.0.5 773.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_strict_17-1.0.5-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_strict_17 pg_strict_17-1.0.5-3PIGSTY.el9.x86_64.rpm pigsty 1.0.5 869.9KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_strict_17-1.0.5-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_strict_17 pg_strict_17-1.0.5-3PIGSTY.el9.aarch64.rpm pigsty 1.0.5 819.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_strict_17-1.0.5-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_strict_17 pg_strict_17-1.0.5-3PIGSTY.el10.x86_64.rpm pigsty 1.0.5 871.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_strict_17-1.0.5-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_strict_17 pg_strict_17-1.0.5-3PIGSTY.el10.aarch64.rpm pigsty 1.0.5 800.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_strict_17-1.0.5-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-strict postgresql-17-pg-strict_1.0.5-3PIGSTY~bookworm_amd64.deb pigsty 1.0.5 687.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-strict postgresql-17-pg-strict_1.0.5-3PIGSTY~bookworm_arm64.deb pigsty 1.0.5 574.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-strict postgresql-17-pg-strict_1.0.5-3PIGSTY~trixie_amd64.deb pigsty 1.0.5 687.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-strict postgresql-17-pg-strict_1.0.5-3PIGSTY~trixie_arm64.deb pigsty 1.0.5 574.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-strict postgresql-17-pg-strict_1.0.5-3PIGSTY~jammy_amd64.deb pigsty 1.0.5 768.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-strict postgresql-17-pg-strict_1.0.5-3PIGSTY~jammy_arm64.deb pigsty 1.0.5 678.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-strict postgresql-17-pg-strict_1.0.5-3PIGSTY~noble_amd64.deb pigsty 1.0.5 758.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-strict postgresql-17-pg-strict_1.0.5-3PIGSTY~noble_arm64.deb pigsty 1.0.5 670.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-strict postgresql-17-pg-strict_1.0.5-3PIGSTY~resolute_amd64.deb pigsty 1.0.5 753.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-strict postgresql-17-pg-strict_1.0.5-3PIGSTY~resolute_arm64.deb pigsty 1.0.5 668.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_strict_17 pg_strict_17-1.0.5-4PGSTY.el9.x86_64.rpm pigsty 1.0.5 877.9KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_strict_17-1.0.5-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_strict_17 pg_strict_17-1.0.5-4PGSTY.el9.aarch64.rpm pigsty 1.0.5 845.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_strict_17-1.0.5-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_strict_17 pg_strict_17-1.0.5-4PGSTY.el10.x86_64.rpm pigsty 1.0.5 878.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_strict_17-1.0.5-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_strict_17 pg_strict_17-1.0.5-4PGSTY.el10.aarch64.rpm pigsty 1.0.5 846.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_strict_17-1.0.5-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-strict postgresql-17-pg-strict_1.0.5-4PGSTY~bookworm_amd64.deb pigsty 1.0.5 598.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-strict postgresql-17-pg-strict_1.0.5-4PGSTY~bookworm_arm64.deb pigsty 1.0.5 521.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-strict postgresql-17-pg-strict_1.0.5-4PGSTY~trixie_amd64.deb pigsty 1.0.5 597.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-strict postgresql-17-pg-strict_1.0.5-4PGSTY~trixie_arm64.deb pigsty 1.0.5 521.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-strict postgresql-17-pg-strict_1.0.5-4PGSTY~jammy_amd64.deb pigsty 1.0.5 664.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-strict postgresql-17-pg-strict_1.0.5-4PGSTY~jammy_arm64.deb pigsty 1.0.5 615.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-strict postgresql-17-pg-strict_1.0.5-4PGSTY~noble_amd64.deb pigsty 1.0.5 657.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-4PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-strict postgresql-17-pg-strict_1.0.5-4PGSTY~noble_arm64.deb pigsty 1.0.5 608.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-4PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-strict postgresql-17-pg-strict_1.0.5-4PGSTY~resolute_amd64.deb pigsty 1.0.5 653.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-strict postgresql-17-pg-strict_1.0.5-4PGSTY~resolute_arm64.deb pigsty 1.0.5 607.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_strict_16 pg_strict_16-1.0.5-3PIGSTY.el8.x86_64.rpm pigsty 1.0.5 859.5KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_strict_16-1.0.5-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_strict_16 pg_strict_16-1.0.5-3PIGSTY.el8.aarch64.rpm pigsty 1.0.5 771.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_strict_16-1.0.5-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_strict_16 pg_strict_16-1.0.5-3PIGSTY.el9.x86_64.rpm pigsty 1.0.5 864.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_strict_16-1.0.5-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_strict_16 pg_strict_16-1.0.5-3PIGSTY.el9.aarch64.rpm pigsty 1.0.5 817.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_strict_16-1.0.5-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_strict_16 pg_strict_16-1.0.5-3PIGSTY.el10.x86_64.rpm pigsty 1.0.5 869.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_strict_16-1.0.5-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_strict_16 pg_strict_16-1.0.5-3PIGSTY.el10.aarch64.rpm pigsty 1.0.5 800.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_strict_16-1.0.5-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-strict postgresql-16-pg-strict_1.0.5-3PIGSTY~bookworm_amd64.deb pigsty 1.0.5 686.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-strict postgresql-16-pg-strict_1.0.5-3PIGSTY~bookworm_arm64.deb pigsty 1.0.5 573.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-strict postgresql-16-pg-strict_1.0.5-3PIGSTY~trixie_amd64.deb pigsty 1.0.5 687.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-strict postgresql-16-pg-strict_1.0.5-3PIGSTY~trixie_arm64.deb pigsty 1.0.5 573.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-strict postgresql-16-pg-strict_1.0.5-3PIGSTY~jammy_amd64.deb pigsty 1.0.5 765.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-strict postgresql-16-pg-strict_1.0.5-3PIGSTY~jammy_arm64.deb pigsty 1.0.5 676.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-strict postgresql-16-pg-strict_1.0.5-3PIGSTY~noble_amd64.deb pigsty 1.0.5 757.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-strict postgresql-16-pg-strict_1.0.5-3PIGSTY~noble_arm64.deb pigsty 1.0.5 668.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-strict postgresql-16-pg-strict_1.0.5-3PIGSTY~resolute_amd64.deb pigsty 1.0.5 752.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-strict postgresql-16-pg-strict_1.0.5-3PIGSTY~resolute_arm64.deb pigsty 1.0.5 667.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_strict_16 pg_strict_16-1.0.5-4PGSTY.el9.x86_64.rpm pigsty 1.0.5 876.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_strict_16-1.0.5-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_strict_16 pg_strict_16-1.0.5-4PGSTY.el9.aarch64.rpm pigsty 1.0.5 847.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_strict_16-1.0.5-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_strict_16 pg_strict_16-1.0.5-4PGSTY.el10.x86_64.rpm pigsty 1.0.5 876.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_strict_16-1.0.5-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_strict_16 pg_strict_16-1.0.5-4PGSTY.el10.aarch64.rpm pigsty 1.0.5 845.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_strict_16-1.0.5-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-strict postgresql-16-pg-strict_1.0.5-4PGSTY~bookworm_amd64.deb pigsty 1.0.5 596.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-strict postgresql-16-pg-strict_1.0.5-4PGSTY~bookworm_arm64.deb pigsty 1.0.5 521.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-strict postgresql-16-pg-strict_1.0.5-4PGSTY~trixie_amd64.deb pigsty 1.0.5 596.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-strict postgresql-16-pg-strict_1.0.5-4PGSTY~trixie_arm64.deb pigsty 1.0.5 521.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-strict postgresql-16-pg-strict_1.0.5-4PGSTY~jammy_amd64.deb pigsty 1.0.5 664.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-strict postgresql-16-pg-strict_1.0.5-4PGSTY~jammy_arm64.deb pigsty 1.0.5 614.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-strict postgresql-16-pg-strict_1.0.5-4PGSTY~noble_amd64.deb pigsty 1.0.5 655.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-4PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-strict postgresql-16-pg-strict_1.0.5-4PGSTY~noble_arm64.deb pigsty 1.0.5 607.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-4PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-strict postgresql-16-pg-strict_1.0.5-4PGSTY~resolute_amd64.deb pigsty 1.0.5 652.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-strict postgresql-16-pg-strict_1.0.5-4PGSTY~resolute_arm64.deb pigsty 1.0.5 606.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_strict_15 pg_strict_15-1.0.5-3PIGSTY.el8.x86_64.rpm pigsty 1.0.5 850.0KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_strict_15-1.0.5-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pg_strict_15 pg_strict_15-1.0.5-3PIGSTY.el8.aarch64.rpm pigsty 1.0.5 762.0KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_strict_15-1.0.5-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_strict_15 pg_strict_15-1.0.5-3PIGSTY.el9.x86_64.rpm pigsty 1.0.5 858.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_strict_15-1.0.5-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_strict_15 pg_strict_15-1.0.5-3PIGSTY.el9.aarch64.rpm pigsty 1.0.5 807.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_strict_15-1.0.5-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_strict_15 pg_strict_15-1.0.5-3PIGSTY.el10.x86_64.rpm pigsty 1.0.5 858.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_strict_15-1.0.5-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_strict_15 pg_strict_15-1.0.5-3PIGSTY.el10.aarch64.rpm pigsty 1.0.5 796.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_strict_15-1.0.5-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pg-strict postgresql-15-pg-strict_1.0.5-3PIGSTY~bookworm_amd64.deb pigsty 1.0.5 680.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pg-strict postgresql-15-pg-strict_1.0.5-3PIGSTY~bookworm_arm64.deb pigsty 1.0.5 569.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pg-strict postgresql-15-pg-strict_1.0.5-3PIGSTY~trixie_amd64.deb pigsty 1.0.5 680.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pg-strict postgresql-15-pg-strict_1.0.5-3PIGSTY~trixie_arm64.deb pigsty 1.0.5 569.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pg-strict postgresql-15-pg-strict_1.0.5-3PIGSTY~jammy_amd64.deb pigsty 1.0.5 757.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pg-strict postgresql-15-pg-strict_1.0.5-3PIGSTY~jammy_arm64.deb pigsty 1.0.5 669.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pg-strict postgresql-15-pg-strict_1.0.5-3PIGSTY~noble_amd64.deb pigsty 1.0.5 749.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pg-strict postgresql-15-pg-strict_1.0.5-3PIGSTY~noble_arm64.deb pigsty 1.0.5 663.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pg-strict postgresql-15-pg-strict_1.0.5-3PIGSTY~resolute_amd64.deb pigsty 1.0.5 745.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pg-strict postgresql-15-pg-strict_1.0.5-3PIGSTY~resolute_arm64.deb pigsty 1.0.5 661.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pg_strict_15 pg_strict_15-1.0.5-4PGSTY.el9.x86_64.rpm pigsty 1.0.5 869.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_strict_15-1.0.5-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_strict_15 pg_strict_15-1.0.5-4PGSTY.el9.aarch64.rpm pigsty 1.0.5 835.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_strict_15-1.0.5-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_strict_15 pg_strict_15-1.0.5-4PGSTY.el10.x86_64.rpm pigsty 1.0.5 870.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_strict_15-1.0.5-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_strict_15 pg_strict_15-1.0.5-4PGSTY.el10.aarch64.rpm pigsty 1.0.5 835.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_strict_15-1.0.5-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pg-strict postgresql-15-pg-strict_1.0.5-4PGSTY~bookworm_amd64.deb pigsty 1.0.5 593.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-strict postgresql-15-pg-strict_1.0.5-4PGSTY~bookworm_arm64.deb pigsty 1.0.5 517.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-strict postgresql-15-pg-strict_1.0.5-4PGSTY~trixie_amd64.deb pigsty 1.0.5 593.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-strict postgresql-15-pg-strict_1.0.5-4PGSTY~trixie_arm64.deb pigsty 1.0.5 517.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-strict postgresql-15-pg-strict_1.0.5-4PGSTY~jammy_amd64.deb pigsty 1.0.5 661.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-strict postgresql-15-pg-strict_1.0.5-4PGSTY~jammy_arm64.deb pigsty 1.0.5 611.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-strict postgresql-15-pg-strict_1.0.5-4PGSTY~noble_amd64.deb pigsty 1.0.5 653.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-4PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-strict postgresql-15-pg-strict_1.0.5-4PGSTY~noble_arm64.deb pigsty 1.0.5 604.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-4PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-strict postgresql-15-pg-strict_1.0.5-4PGSTY~resolute_amd64.deb pigsty 1.0.5 649.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-strict postgresql-15-pg-strict_1.0.5-4PGSTY~resolute_arm64.deb pigsty 1.0.5 602.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-4PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -152,7 +166,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_strict;          # 当前活跃 PG 版本安装
+pig install pg_strict
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -182,7 +196,7 @@ apt install -y postgresql-15-pg-strict   # PG 15
 
 **预加载配置**：
 
-```bash
+```ini
 shared_preload_libraries = 'pg_strict';
 ```
 

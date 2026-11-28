@@ -43,8 +43,8 @@ weight: 4580
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#func) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.4.1` | {{< pgvers "19,18,17,16,15" >}} | `pg_typeid` | - |
-| [**RPM**](/ext/rpm#func) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.4.1` | {{< pgvers "18,17,16,15" >}} | `pg_typeid_$v` | - |
-| [**DEB**](/ext/deb#func) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.4.1` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-typeid` | - |
+| [**RPM**](/ext/rpm#func) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.4.1` | {{< pgvers "19,18,17,16,15" >}} | `pg_typeid_$v` | - |
+| [**DEB**](/ext/deb#func) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.4.1` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-typeid` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -52,84 +52,98 @@ weight: 4580
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 | AVAIL PIGSTY 0.4.1 1 |
+@ el9.x86_64 19 pg_typeid_19 pg_typeid_19-0.4.1-2PGSTY.el9.x86_64.rpm pigsty 0.4.1 952.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_typeid_19-0.4.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_typeid_19 pg_typeid_19-0.4.1-2PGSTY.el9.aarch64.rpm pigsty 0.4.1 916.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_typeid_19-0.4.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_typeid_19 pg_typeid_19-0.4.1-2PGSTY.el10.x86_64.rpm pigsty 0.4.1 953.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_typeid_19-0.4.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_typeid_19 pg_typeid_19-0.4.1-2PGSTY.el10.aarch64.rpm pigsty 0.4.1 916.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_typeid_19-0.4.1-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-typeid postgresql-19-typeid_0.4.1-2PGSTY~bookworm_amd64.deb pigsty 0.4.1 642.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-typeid/postgresql-19-typeid_0.4.1-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-typeid postgresql-19-typeid_0.4.1-2PGSTY~bookworm_arm64.deb pigsty 0.4.1 560.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-typeid/postgresql-19-typeid_0.4.1-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-typeid postgresql-19-typeid_0.4.1-2PGSTY~trixie_amd64.deb pigsty 0.4.1 642.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-typeid/postgresql-19-typeid_0.4.1-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-typeid postgresql-19-typeid_0.4.1-2PGSTY~trixie_arm64.deb pigsty 0.4.1 560.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-typeid/postgresql-19-typeid_0.4.1-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-typeid postgresql-19-typeid_0.4.1-2PGSTY~jammy_amd64.deb pigsty 0.4.1 713.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-typeid/postgresql-19-typeid_0.4.1-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-typeid postgresql-19-typeid_0.4.1-2PGSTY~jammy_arm64.deb pigsty 0.4.1 663.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-typeid/postgresql-19-typeid_0.4.1-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-typeid postgresql-19-typeid_0.4.1-2PGSTY~noble_amd64.deb pigsty 0.4.1 709.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-typeid/postgresql-19-typeid_0.4.1-2PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-typeid postgresql-19-typeid_0.4.1-2PGSTY~noble_arm64.deb pigsty 0.4.1 655.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-typeid/postgresql-19-typeid_0.4.1-2PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-typeid postgresql-19-typeid_0.4.1-2PGSTY~resolute_amd64.deb pigsty 0.4.1 702.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-typeid/postgresql-19-typeid_0.4.1-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-typeid postgresql-19-typeid_0.4.1-2PGSTY~resolute_arm64.deb pigsty 0.4.1 653.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-typeid/postgresql-19-typeid_0.4.1-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_typeid_18 pg_typeid_18-0.4.1-1PGSTY.el8.x86_64.rpm pigsty 0.4.1 892.3KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_typeid_18-0.4.1-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_typeid_18 pg_typeid_18-0.4.1-1PGSTY.el8.aarch64.rpm pigsty 0.4.1 775.5KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_typeid_18-0.4.1-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_typeid_18 pg_typeid_18-0.4.1-1PGSTY.el9.x86_64.rpm pigsty 0.4.1 913.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_typeid_18-0.4.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_typeid_18 pg_typeid_18-0.4.1-1PGSTY.el9.aarch64.rpm pigsty 0.4.1 827.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_typeid_18-0.4.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_typeid_18 pg_typeid_18-0.4.1-1PGSTY.el10.x86_64.rpm pigsty 0.4.1 907.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_typeid_18-0.4.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_typeid_18 pg_typeid_18-0.4.1-1PGSTY.el10.aarch64.rpm pigsty 0.4.1 807.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_typeid_18-0.4.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-typeid postgresql-18-typeid_0.4.1-1PGSTY~bookworm_amd64.deb pigsty 0.4.1 741.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-typeid/postgresql-18-typeid_0.4.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-typeid postgresql-18-typeid_0.4.1-1PGSTY~bookworm_arm64.deb pigsty 0.4.1 621.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-typeid/postgresql-18-typeid_0.4.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-typeid postgresql-18-typeid_0.4.1-1PGSTY~trixie_amd64.deb pigsty 0.4.1 742.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-typeid/postgresql-18-typeid_0.4.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-typeid postgresql-18-typeid_0.4.1-1PGSTY~trixie_arm64.deb pigsty 0.4.1 621.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-typeid/postgresql-18-typeid_0.4.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-typeid postgresql-18-typeid_0.4.1-1PGSTY~jammy_amd64.deb pigsty 0.4.1 826.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-typeid/postgresql-18-typeid_0.4.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-typeid postgresql-18-typeid_0.4.1-1PGSTY~jammy_arm64.deb pigsty 0.4.1 736.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-typeid/postgresql-18-typeid_0.4.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-typeid postgresql-18-typeid_0.4.1-1PGSTY~noble_amd64.deb pigsty 0.4.1 824.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-typeid/postgresql-18-typeid_0.4.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-typeid postgresql-18-typeid_0.4.1-1PGSTY~noble_arm64.deb pigsty 0.4.1 726.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-typeid/postgresql-18-typeid_0.4.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-typeid postgresql-18-typeid_0.4.1-1PGSTY~resolute_amd64.deb pigsty 0.4.1 815.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-typeid/postgresql-18-typeid_0.4.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-typeid postgresql-18-typeid_0.4.1-1PGSTY~resolute_arm64.deb pigsty 0.4.1 725.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-typeid/postgresql-18-typeid_0.4.1-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_typeid_18 pg_typeid_18-0.4.1-2PGSTY.el9.x86_64.rpm pigsty 0.4.1 947.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_typeid_18-0.4.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_typeid_18 pg_typeid_18-0.4.1-2PGSTY.el9.aarch64.rpm pigsty 0.4.1 910.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_typeid_18-0.4.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_typeid_18 pg_typeid_18-0.4.1-2PGSTY.el10.x86_64.rpm pigsty 0.4.1 946.9KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_typeid_18-0.4.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_typeid_18 pg_typeid_18-0.4.1-2PGSTY.el10.aarch64.rpm pigsty 0.4.1 912.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_typeid_18-0.4.1-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-typeid postgresql-18-typeid_0.4.1-2PGSTY~bookworm_amd64.deb pigsty 0.4.1 640.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-typeid/postgresql-18-typeid_0.4.1-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-typeid postgresql-18-typeid_0.4.1-2PGSTY~bookworm_arm64.deb pigsty 0.4.1 558.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-typeid/postgresql-18-typeid_0.4.1-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-typeid postgresql-18-typeid_0.4.1-2PGSTY~trixie_amd64.deb pigsty 0.4.1 640.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-typeid/postgresql-18-typeid_0.4.1-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-typeid postgresql-18-typeid_0.4.1-2PGSTY~trixie_arm64.deb pigsty 0.4.1 558.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-typeid/postgresql-18-typeid_0.4.1-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-typeid postgresql-18-typeid_0.4.1-2PGSTY~jammy_amd64.deb pigsty 0.4.1 710.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-typeid/postgresql-18-typeid_0.4.1-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-typeid postgresql-18-typeid_0.4.1-2PGSTY~jammy_arm64.deb pigsty 0.4.1 661.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-typeid/postgresql-18-typeid_0.4.1-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-typeid postgresql-18-typeid_0.4.1-2PGSTY~noble_amd64.deb pigsty 0.4.1 706.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-typeid/postgresql-18-typeid_0.4.1-2PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-typeid postgresql-18-typeid_0.4.1-2PGSTY~noble_arm64.deb pigsty 0.4.1 653.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-typeid/postgresql-18-typeid_0.4.1-2PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-typeid postgresql-18-typeid_0.4.1-2PGSTY~resolute_amd64.deb pigsty 0.4.1 699.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-typeid/postgresql-18-typeid_0.4.1-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-typeid postgresql-18-typeid_0.4.1-2PGSTY~resolute_arm64.deb pigsty 0.4.1 651.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-typeid/postgresql-18-typeid_0.4.1-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_typeid_17 pg_typeid_17-0.4.1-1PGSTY.el8.x86_64.rpm pigsty 0.4.1 889.3KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_typeid_17-0.4.1-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_typeid_17 pg_typeid_17-0.4.1-1PGSTY.el8.aarch64.rpm pigsty 0.4.1 771.0KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_typeid_17-0.4.1-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_typeid_17 pg_typeid_17-0.4.1-1PGSTY.el9.x86_64.rpm pigsty 0.4.1 906.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_typeid_17-0.4.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_typeid_17 pg_typeid_17-0.4.1-1PGSTY.el9.aarch64.rpm pigsty 0.4.1 825.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_typeid_17-0.4.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_typeid_17 pg_typeid_17-0.4.1-1PGSTY.el10.x86_64.rpm pigsty 0.4.1 910.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_typeid_17-0.4.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_typeid_17 pg_typeid_17-0.4.1-1PGSTY.el10.aarch64.rpm pigsty 0.4.1 806.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_typeid_17-0.4.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-typeid postgresql-17-typeid_0.4.1-1PGSTY~bookworm_amd64.deb pigsty 0.4.1 739.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-typeid/postgresql-17-typeid_0.4.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-typeid postgresql-17-typeid_0.4.1-1PGSTY~bookworm_arm64.deb pigsty 0.4.1 620.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-typeid/postgresql-17-typeid_0.4.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-typeid postgresql-17-typeid_0.4.1-1PGSTY~trixie_amd64.deb pigsty 0.4.1 740.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-typeid/postgresql-17-typeid_0.4.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-typeid postgresql-17-typeid_0.4.1-1PGSTY~trixie_arm64.deb pigsty 0.4.1 620.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-typeid/postgresql-17-typeid_0.4.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-typeid postgresql-17-typeid_0.4.1-1PGSTY~jammy_amd64.deb pigsty 0.4.1 823.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-typeid/postgresql-17-typeid_0.4.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-typeid postgresql-17-typeid_0.4.1-1PGSTY~jammy_arm64.deb pigsty 0.4.1 734.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-typeid/postgresql-17-typeid_0.4.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-typeid postgresql-17-typeid_0.4.1-1PGSTY~noble_amd64.deb pigsty 0.4.1 820.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-typeid/postgresql-17-typeid_0.4.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-typeid postgresql-17-typeid_0.4.1-1PGSTY~noble_arm64.deb pigsty 0.4.1 723.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-typeid/postgresql-17-typeid_0.4.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-typeid postgresql-17-typeid_0.4.1-1PGSTY~resolute_amd64.deb pigsty 0.4.1 812.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-typeid/postgresql-17-typeid_0.4.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-typeid postgresql-17-typeid_0.4.1-1PGSTY~resolute_arm64.deb pigsty 0.4.1 723.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-typeid/postgresql-17-typeid_0.4.1-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_typeid_17 pg_typeid_17-0.4.1-2PGSTY.el9.x86_64.rpm pigsty 0.4.1 942.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_typeid_17-0.4.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_typeid_17 pg_typeid_17-0.4.1-2PGSTY.el9.aarch64.rpm pigsty 0.4.1 909.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_typeid_17-0.4.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_typeid_17 pg_typeid_17-0.4.1-2PGSTY.el10.x86_64.rpm pigsty 0.4.1 942.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_typeid_17-0.4.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_typeid_17 pg_typeid_17-0.4.1-2PGSTY.el10.aarch64.rpm pigsty 0.4.1 910.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_typeid_17-0.4.1-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-typeid postgresql-17-typeid_0.4.1-2PGSTY~bookworm_amd64.deb pigsty 0.4.1 637.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-typeid/postgresql-17-typeid_0.4.1-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-typeid postgresql-17-typeid_0.4.1-2PGSTY~bookworm_arm64.deb pigsty 0.4.1 558.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-typeid/postgresql-17-typeid_0.4.1-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-typeid postgresql-17-typeid_0.4.1-2PGSTY~trixie_amd64.deb pigsty 0.4.1 637.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-typeid/postgresql-17-typeid_0.4.1-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-typeid postgresql-17-typeid_0.4.1-2PGSTY~trixie_arm64.deb pigsty 0.4.1 557.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-typeid/postgresql-17-typeid_0.4.1-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-typeid postgresql-17-typeid_0.4.1-2PGSTY~jammy_amd64.deb pigsty 0.4.1 708.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-typeid/postgresql-17-typeid_0.4.1-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-typeid postgresql-17-typeid_0.4.1-2PGSTY~jammy_arm64.deb pigsty 0.4.1 658.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-typeid/postgresql-17-typeid_0.4.1-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-typeid postgresql-17-typeid_0.4.1-2PGSTY~noble_amd64.deb pigsty 0.4.1 706.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-typeid/postgresql-17-typeid_0.4.1-2PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-typeid postgresql-17-typeid_0.4.1-2PGSTY~noble_arm64.deb pigsty 0.4.1 650.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-typeid/postgresql-17-typeid_0.4.1-2PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-typeid postgresql-17-typeid_0.4.1-2PGSTY~resolute_amd64.deb pigsty 0.4.1 697.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-typeid/postgresql-17-typeid_0.4.1-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-typeid postgresql-17-typeid_0.4.1-2PGSTY~resolute_arm64.deb pigsty 0.4.1 649.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-typeid/postgresql-17-typeid_0.4.1-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_typeid_16 pg_typeid_16-0.4.1-1PGSTY.el8.x86_64.rpm pigsty 0.4.1 888.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_typeid_16-0.4.1-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_typeid_16 pg_typeid_16-0.4.1-1PGSTY.el8.aarch64.rpm pigsty 0.4.1 768.2KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_typeid_16-0.4.1-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_typeid_16 pg_typeid_16-0.4.1-1PGSTY.el9.x86_64.rpm pigsty 0.4.1 902.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_typeid_16-0.4.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_typeid_16 pg_typeid_16-0.4.1-1PGSTY.el9.aarch64.rpm pigsty 0.4.1 823.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_typeid_16-0.4.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_typeid_16 pg_typeid_16-0.4.1-1PGSTY.el10.x86_64.rpm pigsty 0.4.1 902.9KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_typeid_16-0.4.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_typeid_16 pg_typeid_16-0.4.1-1PGSTY.el10.aarch64.rpm pigsty 0.4.1 806.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_typeid_16-0.4.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-typeid postgresql-16-typeid_0.4.1-1PGSTY~bookworm_amd64.deb pigsty 0.4.1 737.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-typeid/postgresql-16-typeid_0.4.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-typeid postgresql-16-typeid_0.4.1-1PGSTY~bookworm_arm64.deb pigsty 0.4.1 618.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-typeid/postgresql-16-typeid_0.4.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-typeid postgresql-16-typeid_0.4.1-1PGSTY~trixie_amd64.deb pigsty 0.4.1 739.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-typeid/postgresql-16-typeid_0.4.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-typeid postgresql-16-typeid_0.4.1-1PGSTY~trixie_arm64.deb pigsty 0.4.1 618.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-typeid/postgresql-16-typeid_0.4.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-typeid postgresql-16-typeid_0.4.1-1PGSTY~jammy_amd64.deb pigsty 0.4.1 824.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-typeid/postgresql-16-typeid_0.4.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-typeid postgresql-16-typeid_0.4.1-1PGSTY~jammy_arm64.deb pigsty 0.4.1 733.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-typeid/postgresql-16-typeid_0.4.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-typeid postgresql-16-typeid_0.4.1-1PGSTY~noble_amd64.deb pigsty 0.4.1 812.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-typeid/postgresql-16-typeid_0.4.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-typeid postgresql-16-typeid_0.4.1-1PGSTY~noble_arm64.deb pigsty 0.4.1 722.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-typeid/postgresql-16-typeid_0.4.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-typeid postgresql-16-typeid_0.4.1-1PGSTY~resolute_amd64.deb pigsty 0.4.1 809.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-typeid/postgresql-16-typeid_0.4.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-typeid postgresql-16-typeid_0.4.1-1PGSTY~resolute_arm64.deb pigsty 0.4.1 721.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-typeid/postgresql-16-typeid_0.4.1-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_typeid_16 pg_typeid_16-0.4.1-2PGSTY.el9.x86_64.rpm pigsty 0.4.1 939.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_typeid_16-0.4.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_typeid_16 pg_typeid_16-0.4.1-2PGSTY.el9.aarch64.rpm pigsty 0.4.1 903.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_typeid_16-0.4.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_typeid_16 pg_typeid_16-0.4.1-2PGSTY.el10.x86_64.rpm pigsty 0.4.1 940.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_typeid_16-0.4.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_typeid_16 pg_typeid_16-0.4.1-2PGSTY.el10.aarch64.rpm pigsty 0.4.1 904.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_typeid_16-0.4.1-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-typeid postgresql-16-typeid_0.4.1-2PGSTY~bookworm_amd64.deb pigsty 0.4.1 635.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-typeid/postgresql-16-typeid_0.4.1-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-typeid postgresql-16-typeid_0.4.1-2PGSTY~bookworm_arm64.deb pigsty 0.4.1 555.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-typeid/postgresql-16-typeid_0.4.1-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-typeid postgresql-16-typeid_0.4.1-2PGSTY~trixie_amd64.deb pigsty 0.4.1 636.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-typeid/postgresql-16-typeid_0.4.1-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-typeid postgresql-16-typeid_0.4.1-2PGSTY~trixie_arm64.deb pigsty 0.4.1 555.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-typeid/postgresql-16-typeid_0.4.1-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-typeid postgresql-16-typeid_0.4.1-2PGSTY~jammy_amd64.deb pigsty 0.4.1 709.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-typeid/postgresql-16-typeid_0.4.1-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-typeid postgresql-16-typeid_0.4.1-2PGSTY~jammy_arm64.deb pigsty 0.4.1 657.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-typeid/postgresql-16-typeid_0.4.1-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-typeid postgresql-16-typeid_0.4.1-2PGSTY~noble_amd64.deb pigsty 0.4.1 702.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-typeid/postgresql-16-typeid_0.4.1-2PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-typeid postgresql-16-typeid_0.4.1-2PGSTY~noble_arm64.deb pigsty 0.4.1 649.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-typeid/postgresql-16-typeid_0.4.1-2PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-typeid postgresql-16-typeid_0.4.1-2PGSTY~resolute_amd64.deb pigsty 0.4.1 695.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-typeid/postgresql-16-typeid_0.4.1-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-typeid postgresql-16-typeid_0.4.1-2PGSTY~resolute_arm64.deb pigsty 0.4.1 647.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-typeid/postgresql-16-typeid_0.4.1-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_typeid_15 pg_typeid_15-0.4.1-1PGSTY.el8.x86_64.rpm pigsty 0.4.1 879.8KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_typeid_15-0.4.1-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pg_typeid_15 pg_typeid_15-0.4.1-1PGSTY.el8.aarch64.rpm pigsty 0.4.1 760.6KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_typeid_15-0.4.1-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_typeid_15 pg_typeid_15-0.4.1-1PGSTY.el9.x86_64.rpm pigsty 0.4.1 896.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_typeid_15-0.4.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_typeid_15 pg_typeid_15-0.4.1-1PGSTY.el9.aarch64.rpm pigsty 0.4.1 814.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_typeid_15-0.4.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_typeid_15 pg_typeid_15-0.4.1-1PGSTY.el10.x86_64.rpm pigsty 0.4.1 897.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_typeid_15-0.4.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_typeid_15 pg_typeid_15-0.4.1-1PGSTY.el10.aarch64.rpm pigsty 0.4.1 804.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_typeid_15-0.4.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-typeid postgresql-15-typeid_0.4.1-1PGSTY~bookworm_amd64.deb pigsty 0.4.1 734.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-typeid/postgresql-15-typeid_0.4.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-typeid postgresql-15-typeid_0.4.1-1PGSTY~bookworm_arm64.deb pigsty 0.4.1 613.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-typeid/postgresql-15-typeid_0.4.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-typeid postgresql-15-typeid_0.4.1-1PGSTY~trixie_amd64.deb pigsty 0.4.1 733.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-typeid/postgresql-15-typeid_0.4.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-typeid postgresql-15-typeid_0.4.1-1PGSTY~trixie_arm64.deb pigsty 0.4.1 615.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-typeid/postgresql-15-typeid_0.4.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-typeid postgresql-15-typeid_0.4.1-1PGSTY~jammy_amd64.deb pigsty 0.4.1 817.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-typeid/postgresql-15-typeid_0.4.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-typeid postgresql-15-typeid_0.4.1-1PGSTY~jammy_arm64.deb pigsty 0.4.1 726.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-typeid/postgresql-15-typeid_0.4.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-typeid postgresql-15-typeid_0.4.1-1PGSTY~noble_amd64.deb pigsty 0.4.1 808.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-typeid/postgresql-15-typeid_0.4.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-typeid postgresql-15-typeid_0.4.1-1PGSTY~noble_arm64.deb pigsty 0.4.1 717.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-typeid/postgresql-15-typeid_0.4.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-typeid postgresql-15-typeid_0.4.1-1PGSTY~resolute_amd64.deb pigsty 0.4.1 804.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-typeid/postgresql-15-typeid_0.4.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-typeid postgresql-15-typeid_0.4.1-1PGSTY~resolute_arm64.deb pigsty 0.4.1 715.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-typeid/postgresql-15-typeid_0.4.1-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pg_typeid_15 pg_typeid_15-0.4.1-2PGSTY.el9.x86_64.rpm pigsty 0.4.1 933.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_typeid_15-0.4.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_typeid_15 pg_typeid_15-0.4.1-2PGSTY.el9.aarch64.rpm pigsty 0.4.1 896.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_typeid_15-0.4.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_typeid_15 pg_typeid_15-0.4.1-2PGSTY.el10.x86_64.rpm pigsty 0.4.1 933.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_typeid_15-0.4.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_typeid_15 pg_typeid_15-0.4.1-2PGSTY.el10.aarch64.rpm pigsty 0.4.1 897.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_typeid_15-0.4.1-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-typeid postgresql-15-typeid_0.4.1-2PGSTY~bookworm_amd64.deb pigsty 0.4.1 633.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-typeid/postgresql-15-typeid_0.4.1-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-typeid postgresql-15-typeid_0.4.1-2PGSTY~bookworm_arm64.deb pigsty 0.4.1 554.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-typeid/postgresql-15-typeid_0.4.1-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-typeid postgresql-15-typeid_0.4.1-2PGSTY~trixie_amd64.deb pigsty 0.4.1 634.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-typeid/postgresql-15-typeid_0.4.1-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-typeid postgresql-15-typeid_0.4.1-2PGSTY~trixie_arm64.deb pigsty 0.4.1 553.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-typeid/postgresql-15-typeid_0.4.1-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-typeid postgresql-15-typeid_0.4.1-2PGSTY~jammy_amd64.deb pigsty 0.4.1 705.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-typeid/postgresql-15-typeid_0.4.1-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-typeid postgresql-15-typeid_0.4.1-2PGSTY~jammy_arm64.deb pigsty 0.4.1 654.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-typeid/postgresql-15-typeid_0.4.1-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-typeid postgresql-15-typeid_0.4.1-2PGSTY~noble_amd64.deb pigsty 0.4.1 699.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-typeid/postgresql-15-typeid_0.4.1-2PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-typeid postgresql-15-typeid_0.4.1-2PGSTY~noble_arm64.deb pigsty 0.4.1 646.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-typeid/postgresql-15-typeid_0.4.1-2PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-typeid postgresql-15-typeid_0.4.1-2PGSTY~resolute_amd64.deb pigsty 0.4.1 692.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-typeid/postgresql-15-typeid_0.4.1-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-typeid postgresql-15-typeid_0.4.1-2PGSTY~resolute_arm64.deb pigsty 0.4.1 643.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-typeid/postgresql-15-typeid_0.4.1-2PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -152,7 +166,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_typeid;          # 当前活跃 PG 版本安装
+pig install pg_typeid
 ```
 
 ```bash {tab="pig" value="pig"}

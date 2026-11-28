@@ -46,8 +46,8 @@ weight: 2740
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.6.3` | {{< pgvers "19,18,17,16,15" >}} | `pg_graphql` | - |
-| [**RPM**](/ext/rpm#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.6.3` | {{< pgvers "18,17,16,15" >}} | `pg_graphql_$v` | - |
-| [**DEB**](/ext/deb#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.6.3` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pg-graphql` | - |
+| [**RPM**](/ext/rpm#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.6.3` | {{< pgvers "19,18,17,16,15" >}} | `pg_graphql_$v` | - |
+| [**DEB**](/ext/deb#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.6.3` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-graphql` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,84 +55,98 @@ weight: 2740
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
+| el9.x86_64 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
+| el9.aarch64 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
+| el10.x86_64 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
+| el10.aarch64 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
+| d12.x86_64 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
+| d12.aarch64 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
+| d13.x86_64 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
+| d13.aarch64 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
+| u22.x86_64 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
+| u22.aarch64 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
+| u24.x86_64 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
+| u24.aarch64 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
+| u26.x86_64 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
+| u26.aarch64 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 | AVAIL PIGSTY 1.6.3 1 |
+@ el9.x86_64 19 pg_graphql_19 pg_graphql_19-1.6.3-2PGSTY.el9.x86_64.rpm pigsty 1.6.3 894.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_graphql_19-1.6.3-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_graphql_19 pg_graphql_19-1.6.3-2PGSTY.el9.aarch64.rpm pigsty 1.6.3 853.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_graphql_19-1.6.3-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_graphql_19 pg_graphql_19-1.6.3-2PGSTY.el10.x86_64.rpm pigsty 1.6.3 895.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_graphql_19-1.6.3-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_graphql_19 pg_graphql_19-1.6.3-2PGSTY.el10.aarch64.rpm pigsty 1.6.3 854.0KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_graphql_19-1.6.3-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-graphql postgresql-19-pg-graphql_1.6.3-2PGSTY~bookworm_amd64.deb pigsty 1.6.3 659.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-graphql/postgresql-19-pg-graphql_1.6.3-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-graphql postgresql-19-pg-graphql_1.6.3-2PGSTY~bookworm_arm64.deb pigsty 1.6.3 566.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-graphql/postgresql-19-pg-graphql_1.6.3-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-graphql postgresql-19-pg-graphql_1.6.3-2PGSTY~trixie_amd64.deb pigsty 1.6.3 660.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-graphql/postgresql-19-pg-graphql_1.6.3-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-graphql postgresql-19-pg-graphql_1.6.3-2PGSTY~trixie_arm64.deb pigsty 1.6.3 567.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-graphql/postgresql-19-pg-graphql_1.6.3-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-graphql postgresql-19-pg-graphql_1.6.3-2PGSTY~jammy_amd64.deb pigsty 1.6.3 715.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-graphql/postgresql-19-pg-graphql_1.6.3-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-graphql postgresql-19-pg-graphql_1.6.3-2PGSTY~jammy_arm64.deb pigsty 1.6.3 662.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-graphql/postgresql-19-pg-graphql_1.6.3-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-graphql postgresql-19-pg-graphql_1.6.3-2PGSTY~noble_amd64.deb pigsty 1.6.3 710.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-graphql/postgresql-19-pg-graphql_1.6.3-2PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-graphql postgresql-19-pg-graphql_1.6.3-2PGSTY~noble_arm64.deb pigsty 1.6.3 656.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-graphql/postgresql-19-pg-graphql_1.6.3-2PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-graphql postgresql-19-pg-graphql_1.6.3-2PGSTY~resolute_amd64.deb pigsty 1.6.3 709.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-graphql/postgresql-19-pg-graphql_1.6.3-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-graphql postgresql-19-pg-graphql_1.6.3-2PGSTY~resolute_arm64.deb pigsty 1.6.3 655.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-graphql/postgresql-19-pg-graphql_1.6.3-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_graphql_18 pg_graphql_18-1.6.3-1PGSTY.el8.x86_64.rpm pigsty 1.6.3 752.9KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_graphql_18-1.6.3-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_graphql_18 pg_graphql_18-1.6.3-1PGSTY.el8.aarch64.rpm pigsty 1.6.3 644.4KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_graphql_18-1.6.3-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_graphql_18 pg_graphql_18-1.6.3-1PGSTY.el9.x86_64.rpm pigsty 1.6.3 752.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_graphql_18-1.6.3-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_graphql_18 pg_graphql_18-1.6.3-1PGSTY.el9.aarch64.rpm pigsty 1.6.3 692.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_graphql_18-1.6.3-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_graphql_18 pg_graphql_18-1.6.3-1PGSTY.el10.x86_64.rpm pigsty 1.6.3 752.4KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_graphql_18-1.6.3-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_graphql_18 pg_graphql_18-1.6.3-1PGSTY.el10.aarch64.rpm pigsty 1.6.3 692.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_graphql_18-1.6.3-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-graphql postgresql-18-pg-graphql_1.6.3-1PGSTY~bookworm_amd64.deb pigsty 1.6.3 660.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-graphql/postgresql-18-pg-graphql_1.6.3-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-graphql postgresql-18-pg-graphql_1.6.3-1PGSTY~bookworm_arm64.deb pigsty 1.6.3 560.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-graphql/postgresql-18-pg-graphql_1.6.3-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-graphql postgresql-18-pg-graphql_1.6.3-1PGSTY~trixie_amd64.deb pigsty 1.6.3 660.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-graphql/postgresql-18-pg-graphql_1.6.3-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-graphql postgresql-18-pg-graphql_1.6.3-1PGSTY~trixie_arm64.deb pigsty 1.6.3 560.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-graphql/postgresql-18-pg-graphql_1.6.3-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-graphql postgresql-18-pg-graphql_1.6.3-1PGSTY~jammy_amd64.deb pigsty 1.6.3 714.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-graphql/postgresql-18-pg-graphql_1.6.3-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-graphql postgresql-18-pg-graphql_1.6.3-1PGSTY~jammy_arm64.deb pigsty 1.6.3 656.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-graphql/postgresql-18-pg-graphql_1.6.3-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-graphql postgresql-18-pg-graphql_1.6.3-1PGSTY~noble_amd64.deb pigsty 1.6.3 710.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-graphql/postgresql-18-pg-graphql_1.6.3-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-graphql postgresql-18-pg-graphql_1.6.3-1PGSTY~noble_arm64.deb pigsty 1.6.3 650.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-graphql/postgresql-18-pg-graphql_1.6.3-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-graphql postgresql-18-pg-graphql_1.6.3-1PGSTY~resolute_amd64.deb pigsty 1.6.3 709.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-graphql/postgresql-18-pg-graphql_1.6.3-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-graphql postgresql-18-pg-graphql_1.6.3-1PGSTY~resolute_arm64.deb pigsty 1.6.3 648.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-graphql/postgresql-18-pg-graphql_1.6.3-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_graphql_18 pg_graphql_18-1.6.3-2PGSTY.el9.x86_64.rpm pigsty 1.6.3 889.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_graphql_18-1.6.3-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_graphql_18 pg_graphql_18-1.6.3-2PGSTY.el9.aarch64.rpm pigsty 1.6.3 847.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_graphql_18-1.6.3-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_graphql_18 pg_graphql_18-1.6.3-2PGSTY.el10.x86_64.rpm pigsty 1.6.3 890.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_graphql_18-1.6.3-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_graphql_18 pg_graphql_18-1.6.3-2PGSTY.el10.aarch64.rpm pigsty 1.6.3 847.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_graphql_18-1.6.3-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-graphql postgresql-18-pg-graphql_1.6.3-2PGSTY~bookworm_amd64.deb pigsty 1.6.3 657.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-graphql/postgresql-18-pg-graphql_1.6.3-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-graphql postgresql-18-pg-graphql_1.6.3-2PGSTY~bookworm_arm64.deb pigsty 1.6.3 563.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-graphql/postgresql-18-pg-graphql_1.6.3-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-graphql postgresql-18-pg-graphql_1.6.3-2PGSTY~trixie_amd64.deb pigsty 1.6.3 657.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-graphql/postgresql-18-pg-graphql_1.6.3-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-graphql postgresql-18-pg-graphql_1.6.3-2PGSTY~trixie_arm64.deb pigsty 1.6.3 563.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-graphql/postgresql-18-pg-graphql_1.6.3-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-graphql postgresql-18-pg-graphql_1.6.3-2PGSTY~jammy_amd64.deb pigsty 1.6.3 712.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-graphql/postgresql-18-pg-graphql_1.6.3-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-graphql postgresql-18-pg-graphql_1.6.3-2PGSTY~jammy_arm64.deb pigsty 1.6.3 660.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-graphql/postgresql-18-pg-graphql_1.6.3-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-graphql postgresql-18-pg-graphql_1.6.3-2PGSTY~noble_amd64.deb pigsty 1.6.3 707.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-graphql/postgresql-18-pg-graphql_1.6.3-2PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-graphql postgresql-18-pg-graphql_1.6.3-2PGSTY~noble_arm64.deb pigsty 1.6.3 654.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-graphql/postgresql-18-pg-graphql_1.6.3-2PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-graphql postgresql-18-pg-graphql_1.6.3-2PGSTY~resolute_amd64.deb pigsty 1.6.3 706.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-graphql/postgresql-18-pg-graphql_1.6.3-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-graphql postgresql-18-pg-graphql_1.6.3-2PGSTY~resolute_arm64.deb pigsty 1.6.3 653.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-graphql/postgresql-18-pg-graphql_1.6.3-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_graphql_17 pg_graphql_17-1.6.3-1PGSTY.el8.x86_64.rpm pigsty 1.6.3 752.9KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_graphql_17-1.6.3-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_graphql_17 pg_graphql_17-1.6.3-1PGSTY.el8.aarch64.rpm pigsty 1.6.3 644.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_graphql_17-1.6.3-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_graphql_17 pg_graphql_17-1.6.3-1PGSTY.el9.x86_64.rpm pigsty 1.6.3 752.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_graphql_17-1.6.3-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_graphql_17 pg_graphql_17-1.6.3-1PGSTY.el9.aarch64.rpm pigsty 1.6.3 692.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_graphql_17-1.6.3-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_graphql_17 pg_graphql_17-1.6.3-1PGSTY.el10.x86_64.rpm pigsty 1.6.3 752.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_graphql_17-1.6.3-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_graphql_17 pg_graphql_17-1.6.3-1PGSTY.el10.aarch64.rpm pigsty 1.6.3 692.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_graphql_17-1.6.3-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-graphql postgresql-17-pg-graphql_1.6.3-1PGSTY~bookworm_amd64.deb pigsty 1.6.3 660.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-graphql/postgresql-17-pg-graphql_1.6.3-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-graphql postgresql-17-pg-graphql_1.6.3-1PGSTY~bookworm_arm64.deb pigsty 1.6.3 560.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-graphql/postgresql-17-pg-graphql_1.6.3-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-graphql postgresql-17-pg-graphql_1.6.3-1PGSTY~trixie_amd64.deb pigsty 1.6.3 660.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-graphql/postgresql-17-pg-graphql_1.6.3-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-graphql postgresql-17-pg-graphql_1.6.3-1PGSTY~trixie_arm64.deb pigsty 1.6.3 560.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-graphql/postgresql-17-pg-graphql_1.6.3-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-graphql postgresql-17-pg-graphql_1.6.3-1PGSTY~jammy_amd64.deb pigsty 1.6.3 714.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-graphql/postgresql-17-pg-graphql_1.6.3-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-graphql postgresql-17-pg-graphql_1.6.3-1PGSTY~jammy_arm64.deb pigsty 1.6.3 656.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-graphql/postgresql-17-pg-graphql_1.6.3-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-graphql postgresql-17-pg-graphql_1.6.3-1PGSTY~noble_amd64.deb pigsty 1.6.3 710.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-graphql/postgresql-17-pg-graphql_1.6.3-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-graphql postgresql-17-pg-graphql_1.6.3-1PGSTY~noble_arm64.deb pigsty 1.6.3 649.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-graphql/postgresql-17-pg-graphql_1.6.3-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-graphql postgresql-17-pg-graphql_1.6.3-1PGSTY~resolute_amd64.deb pigsty 1.6.3 709.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-graphql/postgresql-17-pg-graphql_1.6.3-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-graphql postgresql-17-pg-graphql_1.6.3-1PGSTY~resolute_arm64.deb pigsty 1.6.3 648.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-graphql/postgresql-17-pg-graphql_1.6.3-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_graphql_17 pg_graphql_17-1.6.3-2PGSTY.el9.x86_64.rpm pigsty 1.6.3 886.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_graphql_17-1.6.3-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_graphql_17 pg_graphql_17-1.6.3-2PGSTY.el9.aarch64.rpm pigsty 1.6.3 843.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_graphql_17-1.6.3-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_graphql_17 pg_graphql_17-1.6.3-2PGSTY.el10.x86_64.rpm pigsty 1.6.3 886.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_graphql_17-1.6.3-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_graphql_17 pg_graphql_17-1.6.3-2PGSTY.el10.aarch64.rpm pigsty 1.6.3 843.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_graphql_17-1.6.3-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-graphql postgresql-17-pg-graphql_1.6.3-2PGSTY~bookworm_amd64.deb pigsty 1.6.3 654.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-graphql/postgresql-17-pg-graphql_1.6.3-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-graphql postgresql-17-pg-graphql_1.6.3-2PGSTY~bookworm_arm64.deb pigsty 1.6.3 561.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-graphql/postgresql-17-pg-graphql_1.6.3-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-graphql postgresql-17-pg-graphql_1.6.3-2PGSTY~trixie_amd64.deb pigsty 1.6.3 655.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-graphql/postgresql-17-pg-graphql_1.6.3-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-graphql postgresql-17-pg-graphql_1.6.3-2PGSTY~trixie_arm64.deb pigsty 1.6.3 561.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-graphql/postgresql-17-pg-graphql_1.6.3-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-graphql postgresql-17-pg-graphql_1.6.3-2PGSTY~jammy_amd64.deb pigsty 1.6.3 709.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-graphql/postgresql-17-pg-graphql_1.6.3-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-graphql postgresql-17-pg-graphql_1.6.3-2PGSTY~jammy_arm64.deb pigsty 1.6.3 658.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-graphql/postgresql-17-pg-graphql_1.6.3-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-graphql postgresql-17-pg-graphql_1.6.3-2PGSTY~noble_amd64.deb pigsty 1.6.3 704.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-graphql/postgresql-17-pg-graphql_1.6.3-2PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-graphql postgresql-17-pg-graphql_1.6.3-2PGSTY~noble_arm64.deb pigsty 1.6.3 651.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-graphql/postgresql-17-pg-graphql_1.6.3-2PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-graphql postgresql-17-pg-graphql_1.6.3-2PGSTY~resolute_amd64.deb pigsty 1.6.3 703.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-graphql/postgresql-17-pg-graphql_1.6.3-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-graphql postgresql-17-pg-graphql_1.6.3-2PGSTY~resolute_arm64.deb pigsty 1.6.3 650.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-graphql/postgresql-17-pg-graphql_1.6.3-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_graphql_16 pg_graphql_16-1.6.3-1PGSTY.el8.x86_64.rpm pigsty 1.6.3 752.9KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_graphql_16-1.6.3-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_graphql_16 pg_graphql_16-1.6.3-1PGSTY.el8.aarch64.rpm pigsty 1.6.3 644.2KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_graphql_16-1.6.3-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_graphql_16 pg_graphql_16-1.6.3-1PGSTY.el9.x86_64.rpm pigsty 1.6.3 752.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_graphql_16-1.6.3-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_graphql_16 pg_graphql_16-1.6.3-1PGSTY.el9.aarch64.rpm pigsty 1.6.3 692.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_graphql_16-1.6.3-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_graphql_16 pg_graphql_16-1.6.3-1PGSTY.el10.x86_64.rpm pigsty 1.6.3 752.4KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_graphql_16-1.6.3-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_graphql_16 pg_graphql_16-1.6.3-1PGSTY.el10.aarch64.rpm pigsty 1.6.3 692.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_graphql_16-1.6.3-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-graphql postgresql-16-pg-graphql_1.6.3-1PGSTY~bookworm_amd64.deb pigsty 1.6.3 660.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-graphql/postgresql-16-pg-graphql_1.6.3-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-graphql postgresql-16-pg-graphql_1.6.3-1PGSTY~bookworm_arm64.deb pigsty 1.6.3 560.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-graphql/postgresql-16-pg-graphql_1.6.3-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-graphql postgresql-16-pg-graphql_1.6.3-1PGSTY~trixie_amd64.deb pigsty 1.6.3 660.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-graphql/postgresql-16-pg-graphql_1.6.3-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-graphql postgresql-16-pg-graphql_1.6.3-1PGSTY~trixie_arm64.deb pigsty 1.6.3 560.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-graphql/postgresql-16-pg-graphql_1.6.3-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-graphql postgresql-16-pg-graphql_1.6.3-1PGSTY~jammy_amd64.deb pigsty 1.6.3 714.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-graphql/postgresql-16-pg-graphql_1.6.3-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-graphql postgresql-16-pg-graphql_1.6.3-1PGSTY~jammy_arm64.deb pigsty 1.6.3 656.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-graphql/postgresql-16-pg-graphql_1.6.3-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-graphql postgresql-16-pg-graphql_1.6.3-1PGSTY~noble_amd64.deb pigsty 1.6.3 710.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-graphql/postgresql-16-pg-graphql_1.6.3-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-graphql postgresql-16-pg-graphql_1.6.3-1PGSTY~noble_arm64.deb pigsty 1.6.3 649.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-graphql/postgresql-16-pg-graphql_1.6.3-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-graphql postgresql-16-pg-graphql_1.6.3-1PGSTY~resolute_amd64.deb pigsty 1.6.3 708.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-graphql/postgresql-16-pg-graphql_1.6.3-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-graphql postgresql-16-pg-graphql_1.6.3-1PGSTY~resolute_arm64.deb pigsty 1.6.3 648.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-graphql/postgresql-16-pg-graphql_1.6.3-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_graphql_16 pg_graphql_16-1.6.3-2PGSTY.el9.x86_64.rpm pigsty 1.6.3 883.9KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_graphql_16-1.6.3-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_graphql_16 pg_graphql_16-1.6.3-2PGSTY.el9.aarch64.rpm pigsty 1.6.3 841.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_graphql_16-1.6.3-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_graphql_16 pg_graphql_16-1.6.3-2PGSTY.el10.x86_64.rpm pigsty 1.6.3 883.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_graphql_16-1.6.3-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_graphql_16 pg_graphql_16-1.6.3-2PGSTY.el10.aarch64.rpm pigsty 1.6.3 842.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_graphql_16-1.6.3-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-graphql postgresql-16-pg-graphql_1.6.3-2PGSTY~bookworm_amd64.deb pigsty 1.6.3 653.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-graphql/postgresql-16-pg-graphql_1.6.3-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-graphql postgresql-16-pg-graphql_1.6.3-2PGSTY~bookworm_arm64.deb pigsty 1.6.3 560.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-graphql/postgresql-16-pg-graphql_1.6.3-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-graphql postgresql-16-pg-graphql_1.6.3-2PGSTY~trixie_amd64.deb pigsty 1.6.3 654.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-graphql/postgresql-16-pg-graphql_1.6.3-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-graphql postgresql-16-pg-graphql_1.6.3-2PGSTY~trixie_arm64.deb pigsty 1.6.3 560.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-graphql/postgresql-16-pg-graphql_1.6.3-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-graphql postgresql-16-pg-graphql_1.6.3-2PGSTY~jammy_amd64.deb pigsty 1.6.3 708.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-graphql/postgresql-16-pg-graphql_1.6.3-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-graphql postgresql-16-pg-graphql_1.6.3-2PGSTY~jammy_arm64.deb pigsty 1.6.3 656.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-graphql/postgresql-16-pg-graphql_1.6.3-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-graphql postgresql-16-pg-graphql_1.6.3-2PGSTY~noble_amd64.deb pigsty 1.6.3 703.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-graphql/postgresql-16-pg-graphql_1.6.3-2PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-graphql postgresql-16-pg-graphql_1.6.3-2PGSTY~noble_arm64.deb pigsty 1.6.3 650.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-graphql/postgresql-16-pg-graphql_1.6.3-2PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-graphql postgresql-16-pg-graphql_1.6.3-2PGSTY~resolute_amd64.deb pigsty 1.6.3 702.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-graphql/postgresql-16-pg-graphql_1.6.3-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-graphql postgresql-16-pg-graphql_1.6.3-2PGSTY~resolute_arm64.deb pigsty 1.6.3 649.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-graphql/postgresql-16-pg-graphql_1.6.3-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_graphql_15 pg_graphql_15-1.6.3-1PGSTY.el8.x86_64.rpm pigsty 1.6.3 752.9KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_graphql_15-1.6.3-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pg_graphql_15 pg_graphql_15-1.6.3-1PGSTY.el8.aarch64.rpm pigsty 1.6.3 644.2KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_graphql_15-1.6.3-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_graphql_15 pg_graphql_15-1.6.3-1PGSTY.el9.x86_64.rpm pigsty 1.6.3 752.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_graphql_15-1.6.3-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_graphql_15 pg_graphql_15-1.6.3-1PGSTY.el9.aarch64.rpm pigsty 1.6.3 692.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_graphql_15-1.6.3-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_graphql_15 pg_graphql_15-1.6.3-1PGSTY.el10.x86_64.rpm pigsty 1.6.3 752.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_graphql_15-1.6.3-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_graphql_15 pg_graphql_15-1.6.3-1PGSTY.el10.aarch64.rpm pigsty 1.6.3 692.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_graphql_15-1.6.3-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pg-graphql postgresql-15-pg-graphql_1.6.3-1PGSTY~bookworm_amd64.deb pigsty 1.6.3 660.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-graphql/postgresql-15-pg-graphql_1.6.3-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pg-graphql postgresql-15-pg-graphql_1.6.3-1PGSTY~bookworm_arm64.deb pigsty 1.6.3 560.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-graphql/postgresql-15-pg-graphql_1.6.3-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pg-graphql postgresql-15-pg-graphql_1.6.3-1PGSTY~trixie_amd64.deb pigsty 1.6.3 660.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-graphql/postgresql-15-pg-graphql_1.6.3-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pg-graphql postgresql-15-pg-graphql_1.6.3-1PGSTY~trixie_arm64.deb pigsty 1.6.3 560.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-graphql/postgresql-15-pg-graphql_1.6.3-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pg-graphql postgresql-15-pg-graphql_1.6.3-1PGSTY~jammy_amd64.deb pigsty 1.6.3 714.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-graphql/postgresql-15-pg-graphql_1.6.3-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pg-graphql postgresql-15-pg-graphql_1.6.3-1PGSTY~jammy_arm64.deb pigsty 1.6.3 656.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-graphql/postgresql-15-pg-graphql_1.6.3-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pg-graphql postgresql-15-pg-graphql_1.6.3-1PGSTY~noble_amd64.deb pigsty 1.6.3 710.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-graphql/postgresql-15-pg-graphql_1.6.3-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pg-graphql postgresql-15-pg-graphql_1.6.3-1PGSTY~noble_arm64.deb pigsty 1.6.3 649.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-graphql/postgresql-15-pg-graphql_1.6.3-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pg-graphql postgresql-15-pg-graphql_1.6.3-1PGSTY~resolute_amd64.deb pigsty 1.6.3 709.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-graphql/postgresql-15-pg-graphql_1.6.3-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pg-graphql postgresql-15-pg-graphql_1.6.3-1PGSTY~resolute_arm64.deb pigsty 1.6.3 648.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-graphql/postgresql-15-pg-graphql_1.6.3-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pg_graphql_15 pg_graphql_15-1.6.3-2PGSTY.el9.x86_64.rpm pigsty 1.6.3 878.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_graphql_15-1.6.3-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_graphql_15 pg_graphql_15-1.6.3-2PGSTY.el9.aarch64.rpm pigsty 1.6.3 830.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_graphql_15-1.6.3-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_graphql_15 pg_graphql_15-1.6.3-2PGSTY.el10.x86_64.rpm pigsty 1.6.3 878.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_graphql_15-1.6.3-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_graphql_15 pg_graphql_15-1.6.3-2PGSTY.el10.aarch64.rpm pigsty 1.6.3 831.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_graphql_15-1.6.3-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pg-graphql postgresql-15-pg-graphql_1.6.3-2PGSTY~bookworm_amd64.deb pigsty 1.6.3 650.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-graphql/postgresql-15-pg-graphql_1.6.3-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-graphql postgresql-15-pg-graphql_1.6.3-2PGSTY~bookworm_arm64.deb pigsty 1.6.3 557.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-graphql/postgresql-15-pg-graphql_1.6.3-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-graphql postgresql-15-pg-graphql_1.6.3-2PGSTY~trixie_amd64.deb pigsty 1.6.3 650.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-graphql/postgresql-15-pg-graphql_1.6.3-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-graphql postgresql-15-pg-graphql_1.6.3-2PGSTY~trixie_arm64.deb pigsty 1.6.3 558.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-graphql/postgresql-15-pg-graphql_1.6.3-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-graphql postgresql-15-pg-graphql_1.6.3-2PGSTY~jammy_amd64.deb pigsty 1.6.3 704.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-graphql/postgresql-15-pg-graphql_1.6.3-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-graphql postgresql-15-pg-graphql_1.6.3-2PGSTY~jammy_arm64.deb pigsty 1.6.3 653.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-graphql/postgresql-15-pg-graphql_1.6.3-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-graphql postgresql-15-pg-graphql_1.6.3-2PGSTY~noble_amd64.deb pigsty 1.6.3 699.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-graphql/postgresql-15-pg-graphql_1.6.3-2PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-graphql postgresql-15-pg-graphql_1.6.3-2PGSTY~noble_arm64.deb pigsty 1.6.3 647.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-graphql/postgresql-15-pg-graphql_1.6.3-2PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-graphql postgresql-15-pg-graphql_1.6.3-2PGSTY~resolute_amd64.deb pigsty 1.6.3 698.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-graphql/postgresql-15-pg-graphql_1.6.3-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-graphql postgresql-15-pg-graphql_1.6.3-2PGSTY~resolute_arm64.deb pigsty 1.6.3 646.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-graphql/postgresql-15-pg-graphql_1.6.3-2PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -155,7 +169,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_graphql;          # 当前活跃 PG 版本安装
+pig install pg_graphql
 ```
 
 ```bash {tab="pig" value="pig"}

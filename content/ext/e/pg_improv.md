@@ -11,10 +11,10 @@ weight: 2580
     <div class="ext-card__title">https://codeberg.org/gregburd/improv</div>
     <div class="ext-card__desc">https://codeberg.org/gregburd/improv</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/improv-0.14.0.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/improv-0.15.0.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">improv-0.14.0.tar.gz</div>
-    <div class="ext-card__desc">improv-0.14.0.tar.gz</div>
+    <div class="ext-card__title">improv-0.15.0.tar.gz</div>
+    <div class="ext-card__desc">improv-0.15.0.tar.gz</div>
   </a>
 </div>
 
@@ -25,7 +25,7 @@ weight: 2580
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`pg_improv`**](/ext/e/pg_improv) | `0.14.0` | <a class="ext-badge ext-badge--cate olap" href="/ext/cate/olap">OLAP</a> | <a class="ext-badge ext-badge--license apache20 or mit" href="/ext/license#apache20ormit">Apache-2.0 OR MIT</a> | <a class="ext-badge ext-badge--lang rust" href="/ext/language#rust">Rust</a> |
+| [**`pg_improv`**](/ext/e/pg_improv) | `0.15.0` | <a class="ext-badge ext-badge--cate olap" href="/ext/cate/olap">OLAP</a> | <a class="ext-badge ext-badge--license mit" href="/ext/license#mit">MIT</a> | <a class="ext-badge ext-badge--lang rust" href="/ext/language#rust">Rust</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -41,9 +41,9 @@ weight: 2580
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.14.0` | {{< pgvers "15,16,17,18,19" >}} | `pg_improv` | - |
-| [**RPM**](/ext/rpm#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.14.0` | {{< pgvers "15,16,17,18" >}} | `pg_improv_$v` | - |
-| [**DEB**](/ext/deb#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.14.0` | {{< pgvers "15,16,17,18" >}} | `postgresql-$v-pg-improv` | - |
+| [**EXT**](/ext/list#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.15.0` | {{< pgvers "15,16,17,18,19" >}} | `pg_improv` | - |
+| [**RPM**](/ext/rpm#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.15.0` | {{< pgvers "15,16,17,18,19" >}} | `pg_improv_$v` | - |
+| [**DEB**](/ext/deb#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.15.0` | {{< pgvers "15,16,17,18,19" >}} | `postgresql-$v-pg-improv` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -51,84 +51,98 @@ weight: 2580
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 | AVAIL PIGSTY 0.14.0 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 | AVAIL PIGSTY 0.15.0 1 |
+@ el9.x86_64 19 pg_improv_19 pg_improv_19-0.15.0-1PGSTY.el9.x86_64.rpm pigsty 0.15.0 4.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_improv_19-0.15.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_improv_19 pg_improv_19-0.15.0-1PGSTY.el9.aarch64.rpm pigsty 0.15.0 4.4MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_improv_19-0.15.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_improv_19 pg_improv_19-0.15.0-1PGSTY.el10.x86_64.rpm pigsty 0.15.0 4.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_improv_19-0.15.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_improv_19 pg_improv_19-0.15.0-1PGSTY.el10.aarch64.rpm pigsty 0.15.0 4.4MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_improv_19-0.15.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-improv postgresql-19-pg-improv_0.15.0-1PGSTY~bookworm_amd64.deb pigsty 0.15.0 4.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-improv/postgresql-19-pg-improv_0.15.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-improv postgresql-19-pg-improv_0.15.0-1PGSTY~bookworm_arm64.deb pigsty 0.15.0 3.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-improv/postgresql-19-pg-improv_0.15.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-improv postgresql-19-pg-improv_0.15.0-1PGSTY~trixie_amd64.deb pigsty 0.15.0 4.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-improv/postgresql-19-pg-improv_0.15.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-improv postgresql-19-pg-improv_0.15.0-1PGSTY~trixie_arm64.deb pigsty 0.15.0 3.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-improv/postgresql-19-pg-improv_0.15.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-improv postgresql-19-pg-improv_0.15.0-1PGSTY~jammy_amd64.deb pigsty 0.15.0 4.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-improv/postgresql-19-pg-improv_0.15.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-improv postgresql-19-pg-improv_0.15.0-1PGSTY~jammy_arm64.deb pigsty 0.15.0 4.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-improv/postgresql-19-pg-improv_0.15.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-improv postgresql-19-pg-improv_0.15.0-1PGSTY~noble_amd64.deb pigsty 0.15.0 4.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-improv/postgresql-19-pg-improv_0.15.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-improv postgresql-19-pg-improv_0.15.0-1PGSTY~noble_arm64.deb pigsty 0.15.0 4.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-improv/postgresql-19-pg-improv_0.15.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-improv postgresql-19-pg-improv_0.15.0-1PGSTY~resolute_amd64.deb pigsty 0.15.0 4.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-improv/postgresql-19-pg-improv_0.15.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-improv postgresql-19-pg-improv_0.15.0-1PGSTY~resolute_arm64.deb pigsty 0.15.0 4.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-improv/postgresql-19-pg-improv_0.15.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_improv_18 pg_improv_18-0.14.0-1PGSTY.el8.x86_64.rpm pigsty 0.14.0 5.3MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_improv_18-0.14.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_improv_18 pg_improv_18-0.14.0-1PGSTY.el8.aarch64.rpm pigsty 0.14.0 4.4MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_improv_18-0.14.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_improv_18 pg_improv_18-0.14.0-1PGSTY.el9.x86_64.rpm pigsty 0.14.0 5.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_improv_18-0.14.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_improv_18 pg_improv_18-0.14.0-1PGSTY.el9.aarch64.rpm pigsty 0.14.0 4.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_improv_18-0.14.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_improv_18 pg_improv_18-0.14.0-1PGSTY.el10.x86_64.rpm pigsty 0.14.0 5.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_improv_18-0.14.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_improv_18 pg_improv_18-0.14.0-1PGSTY.el10.aarch64.rpm pigsty 0.14.0 4.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_improv_18-0.14.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-improv postgresql-18-pg-improv_0.14.0-1PGSTY~bookworm_amd64.deb pigsty 0.14.0 4.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-improv/postgresql-18-pg-improv_0.14.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-improv postgresql-18-pg-improv_0.14.0-1PGSTY~bookworm_arm64.deb pigsty 0.14.0 3.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-improv/postgresql-18-pg-improv_0.14.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-improv postgresql-18-pg-improv_0.14.0-1PGSTY~trixie_amd64.deb pigsty 0.14.0 4.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-improv/postgresql-18-pg-improv_0.14.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-improv postgresql-18-pg-improv_0.14.0-1PGSTY~trixie_arm64.deb pigsty 0.14.0 3.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-improv/postgresql-18-pg-improv_0.14.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-improv postgresql-18-pg-improv_0.14.0-1PGSTY~jammy_amd64.deb pigsty 0.14.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-improv/postgresql-18-pg-improv_0.14.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-improv postgresql-18-pg-improv_0.14.0-1PGSTY~jammy_arm64.deb pigsty 0.14.0 4.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-improv/postgresql-18-pg-improv_0.14.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-improv postgresql-18-pg-improv_0.14.0-1PGSTY~noble_amd64.deb pigsty 0.14.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-improv/postgresql-18-pg-improv_0.14.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-improv postgresql-18-pg-improv_0.14.0-1PGSTY~noble_arm64.deb pigsty 0.14.0 4.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-improv/postgresql-18-pg-improv_0.14.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-improv postgresql-18-pg-improv_0.14.0-1PGSTY~resolute_amd64.deb pigsty 0.14.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-improv/postgresql-18-pg-improv_0.14.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-improv postgresql-18-pg-improv_0.14.0-1PGSTY~resolute_arm64.deb pigsty 0.14.0 4.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-improv/postgresql-18-pg-improv_0.14.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_improv_18 pg_improv_18-0.15.0-1PGSTY.el9.x86_64.rpm pigsty 0.15.0 4.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_improv_18-0.15.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_improv_18 pg_improv_18-0.15.0-1PGSTY.el9.aarch64.rpm pigsty 0.15.0 4.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_improv_18-0.15.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_improv_18 pg_improv_18-0.15.0-1PGSTY.el10.x86_64.rpm pigsty 0.15.0 4.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_improv_18-0.15.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_improv_18 pg_improv_18-0.15.0-1PGSTY.el10.aarch64.rpm pigsty 0.15.0 4.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_improv_18-0.15.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-improv postgresql-18-pg-improv_0.15.0-1PGSTY~bookworm_amd64.deb pigsty 0.15.0 4.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-improv/postgresql-18-pg-improv_0.15.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-improv postgresql-18-pg-improv_0.15.0-1PGSTY~bookworm_arm64.deb pigsty 0.15.0 3.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-improv/postgresql-18-pg-improv_0.15.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-improv postgresql-18-pg-improv_0.15.0-1PGSTY~trixie_amd64.deb pigsty 0.15.0 4.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-improv/postgresql-18-pg-improv_0.15.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-improv postgresql-18-pg-improv_0.15.0-1PGSTY~trixie_arm64.deb pigsty 0.15.0 3.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-improv/postgresql-18-pg-improv_0.15.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-improv postgresql-18-pg-improv_0.15.0-1PGSTY~jammy_amd64.deb pigsty 0.15.0 4.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-improv/postgresql-18-pg-improv_0.15.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-improv postgresql-18-pg-improv_0.15.0-1PGSTY~jammy_arm64.deb pigsty 0.15.0 4.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-improv/postgresql-18-pg-improv_0.15.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-improv postgresql-18-pg-improv_0.15.0-1PGSTY~noble_amd64.deb pigsty 0.15.0 4.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-improv/postgresql-18-pg-improv_0.15.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-improv postgresql-18-pg-improv_0.15.0-1PGSTY~noble_arm64.deb pigsty 0.15.0 4.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-improv/postgresql-18-pg-improv_0.15.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-improv postgresql-18-pg-improv_0.15.0-1PGSTY~resolute_amd64.deb pigsty 0.15.0 4.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-improv/postgresql-18-pg-improv_0.15.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-improv postgresql-18-pg-improv_0.15.0-1PGSTY~resolute_arm64.deb pigsty 0.15.0 4.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-improv/postgresql-18-pg-improv_0.15.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_improv_17 pg_improv_17-0.14.0-1PGSTY.el8.x86_64.rpm pigsty 0.14.0 5.3MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_improv_17-0.14.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_improv_17 pg_improv_17-0.14.0-1PGSTY.el8.aarch64.rpm pigsty 0.14.0 4.4MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_improv_17-0.14.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_improv_17 pg_improv_17-0.14.0-1PGSTY.el9.x86_64.rpm pigsty 0.14.0 5.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_improv_17-0.14.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_improv_17 pg_improv_17-0.14.0-1PGSTY.el9.aarch64.rpm pigsty 0.14.0 4.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_improv_17-0.14.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_improv_17 pg_improv_17-0.14.0-1PGSTY.el10.x86_64.rpm pigsty 0.14.0 5.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_improv_17-0.14.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_improv_17 pg_improv_17-0.14.0-1PGSTY.el10.aarch64.rpm pigsty 0.14.0 4.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_improv_17-0.14.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-improv postgresql-17-pg-improv_0.14.0-1PGSTY~bookworm_amd64.deb pigsty 0.14.0 4.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-improv/postgresql-17-pg-improv_0.14.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-improv postgresql-17-pg-improv_0.14.0-1PGSTY~bookworm_arm64.deb pigsty 0.14.0 3.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-improv/postgresql-17-pg-improv_0.14.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-improv postgresql-17-pg-improv_0.14.0-1PGSTY~trixie_amd64.deb pigsty 0.14.0 4.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-improv/postgresql-17-pg-improv_0.14.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-improv postgresql-17-pg-improv_0.14.0-1PGSTY~trixie_arm64.deb pigsty 0.14.0 3.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-improv/postgresql-17-pg-improv_0.14.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-improv postgresql-17-pg-improv_0.14.0-1PGSTY~jammy_amd64.deb pigsty 0.14.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-improv/postgresql-17-pg-improv_0.14.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-improv postgresql-17-pg-improv_0.14.0-1PGSTY~jammy_arm64.deb pigsty 0.14.0 4.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-improv/postgresql-17-pg-improv_0.14.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-improv postgresql-17-pg-improv_0.14.0-1PGSTY~noble_amd64.deb pigsty 0.14.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-improv/postgresql-17-pg-improv_0.14.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-improv postgresql-17-pg-improv_0.14.0-1PGSTY~noble_arm64.deb pigsty 0.14.0 4.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-improv/postgresql-17-pg-improv_0.14.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-improv postgresql-17-pg-improv_0.14.0-1PGSTY~resolute_amd64.deb pigsty 0.14.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-improv/postgresql-17-pg-improv_0.14.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-improv postgresql-17-pg-improv_0.14.0-1PGSTY~resolute_arm64.deb pigsty 0.14.0 4.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-improv/postgresql-17-pg-improv_0.14.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_improv_17 pg_improv_17-0.15.0-1PGSTY.el9.x86_64.rpm pigsty 0.15.0 4.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_improv_17-0.15.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_improv_17 pg_improv_17-0.15.0-1PGSTY.el9.aarch64.rpm pigsty 0.15.0 4.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_improv_17-0.15.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_improv_17 pg_improv_17-0.15.0-1PGSTY.el10.x86_64.rpm pigsty 0.15.0 4.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_improv_17-0.15.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_improv_17 pg_improv_17-0.15.0-1PGSTY.el10.aarch64.rpm pigsty 0.15.0 4.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_improv_17-0.15.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-improv postgresql-17-pg-improv_0.15.0-1PGSTY~bookworm_amd64.deb pigsty 0.15.0 4.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-improv/postgresql-17-pg-improv_0.15.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-improv postgresql-17-pg-improv_0.15.0-1PGSTY~bookworm_arm64.deb pigsty 0.15.0 3.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-improv/postgresql-17-pg-improv_0.15.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-improv postgresql-17-pg-improv_0.15.0-1PGSTY~trixie_amd64.deb pigsty 0.15.0 4.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-improv/postgresql-17-pg-improv_0.15.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-improv postgresql-17-pg-improv_0.15.0-1PGSTY~trixie_arm64.deb pigsty 0.15.0 3.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-improv/postgresql-17-pg-improv_0.15.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-improv postgresql-17-pg-improv_0.15.0-1PGSTY~jammy_amd64.deb pigsty 0.15.0 4.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-improv/postgresql-17-pg-improv_0.15.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-improv postgresql-17-pg-improv_0.15.0-1PGSTY~jammy_arm64.deb pigsty 0.15.0 4.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-improv/postgresql-17-pg-improv_0.15.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-improv postgresql-17-pg-improv_0.15.0-1PGSTY~noble_amd64.deb pigsty 0.15.0 4.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-improv/postgresql-17-pg-improv_0.15.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-improv postgresql-17-pg-improv_0.15.0-1PGSTY~noble_arm64.deb pigsty 0.15.0 4.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-improv/postgresql-17-pg-improv_0.15.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-improv postgresql-17-pg-improv_0.15.0-1PGSTY~resolute_amd64.deb pigsty 0.15.0 4.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-improv/postgresql-17-pg-improv_0.15.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-improv postgresql-17-pg-improv_0.15.0-1PGSTY~resolute_arm64.deb pigsty 0.15.0 4.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-improv/postgresql-17-pg-improv_0.15.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_improv_16 pg_improv_16-0.14.0-1PGSTY.el8.x86_64.rpm pigsty 0.14.0 5.3MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_improv_16-0.14.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_improv_16 pg_improv_16-0.14.0-1PGSTY.el8.aarch64.rpm pigsty 0.14.0 4.4MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_improv_16-0.14.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_improv_16 pg_improv_16-0.14.0-1PGSTY.el9.x86_64.rpm pigsty 0.14.0 5.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_improv_16-0.14.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_improv_16 pg_improv_16-0.14.0-1PGSTY.el9.aarch64.rpm pigsty 0.14.0 4.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_improv_16-0.14.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_improv_16 pg_improv_16-0.14.0-1PGSTY.el10.x86_64.rpm pigsty 0.14.0 5.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_improv_16-0.14.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_improv_16 pg_improv_16-0.14.0-1PGSTY.el10.aarch64.rpm pigsty 0.14.0 4.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_improv_16-0.14.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-improv postgresql-16-pg-improv_0.14.0-1PGSTY~bookworm_amd64.deb pigsty 0.14.0 4.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-improv/postgresql-16-pg-improv_0.14.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-improv postgresql-16-pg-improv_0.14.0-1PGSTY~bookworm_arm64.deb pigsty 0.14.0 3.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-improv/postgresql-16-pg-improv_0.14.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-improv postgresql-16-pg-improv_0.14.0-1PGSTY~trixie_amd64.deb pigsty 0.14.0 4.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-improv/postgresql-16-pg-improv_0.14.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-improv postgresql-16-pg-improv_0.14.0-1PGSTY~trixie_arm64.deb pigsty 0.14.0 3.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-improv/postgresql-16-pg-improv_0.14.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-improv postgresql-16-pg-improv_0.14.0-1PGSTY~jammy_amd64.deb pigsty 0.14.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-improv/postgresql-16-pg-improv_0.14.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-improv postgresql-16-pg-improv_0.14.0-1PGSTY~jammy_arm64.deb pigsty 0.14.0 4.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-improv/postgresql-16-pg-improv_0.14.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-improv postgresql-16-pg-improv_0.14.0-1PGSTY~noble_amd64.deb pigsty 0.14.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-improv/postgresql-16-pg-improv_0.14.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-improv postgresql-16-pg-improv_0.14.0-1PGSTY~noble_arm64.deb pigsty 0.14.0 4.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-improv/postgresql-16-pg-improv_0.14.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-improv postgresql-16-pg-improv_0.14.0-1PGSTY~resolute_amd64.deb pigsty 0.14.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-improv/postgresql-16-pg-improv_0.14.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-improv postgresql-16-pg-improv_0.14.0-1PGSTY~resolute_arm64.deb pigsty 0.14.0 4.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-improv/postgresql-16-pg-improv_0.14.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_improv_16 pg_improv_16-0.15.0-1PGSTY.el9.x86_64.rpm pigsty 0.15.0 4.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_improv_16-0.15.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_improv_16 pg_improv_16-0.15.0-1PGSTY.el9.aarch64.rpm pigsty 0.15.0 4.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_improv_16-0.15.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_improv_16 pg_improv_16-0.15.0-1PGSTY.el10.x86_64.rpm pigsty 0.15.0 4.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_improv_16-0.15.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_improv_16 pg_improv_16-0.15.0-1PGSTY.el10.aarch64.rpm pigsty 0.15.0 4.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_improv_16-0.15.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-improv postgresql-16-pg-improv_0.15.0-1PGSTY~bookworm_amd64.deb pigsty 0.15.0 4.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-improv/postgresql-16-pg-improv_0.15.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-improv postgresql-16-pg-improv_0.15.0-1PGSTY~bookworm_arm64.deb pigsty 0.15.0 3.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-improv/postgresql-16-pg-improv_0.15.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-improv postgresql-16-pg-improv_0.15.0-1PGSTY~trixie_amd64.deb pigsty 0.15.0 4.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-improv/postgresql-16-pg-improv_0.15.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-improv postgresql-16-pg-improv_0.15.0-1PGSTY~trixie_arm64.deb pigsty 0.15.0 3.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-improv/postgresql-16-pg-improv_0.15.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-improv postgresql-16-pg-improv_0.15.0-1PGSTY~jammy_amd64.deb pigsty 0.15.0 4.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-improv/postgresql-16-pg-improv_0.15.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-improv postgresql-16-pg-improv_0.15.0-1PGSTY~jammy_arm64.deb pigsty 0.15.0 4.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-improv/postgresql-16-pg-improv_0.15.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-improv postgresql-16-pg-improv_0.15.0-1PGSTY~noble_amd64.deb pigsty 0.15.0 4.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-improv/postgresql-16-pg-improv_0.15.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-improv postgresql-16-pg-improv_0.15.0-1PGSTY~noble_arm64.deb pigsty 0.15.0 4.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-improv/postgresql-16-pg-improv_0.15.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-improv postgresql-16-pg-improv_0.15.0-1PGSTY~resolute_amd64.deb pigsty 0.15.0 4.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-improv/postgresql-16-pg-improv_0.15.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-improv postgresql-16-pg-improv_0.15.0-1PGSTY~resolute_arm64.deb pigsty 0.15.0 4.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-improv/postgresql-16-pg-improv_0.15.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_improv_15 pg_improv_15-0.14.0-1PGSTY.el8.x86_64.rpm pigsty 0.14.0 5.2MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_improv_15-0.14.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pg_improv_15 pg_improv_15-0.14.0-1PGSTY.el8.aarch64.rpm pigsty 0.14.0 4.3MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_improv_15-0.14.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_improv_15 pg_improv_15-0.14.0-1PGSTY.el9.x86_64.rpm pigsty 0.14.0 5.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_improv_15-0.14.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_improv_15 pg_improv_15-0.14.0-1PGSTY.el9.aarch64.rpm pigsty 0.14.0 4.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_improv_15-0.14.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_improv_15 pg_improv_15-0.14.0-1PGSTY.el10.x86_64.rpm pigsty 0.14.0 5.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_improv_15-0.14.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_improv_15 pg_improv_15-0.14.0-1PGSTY.el10.aarch64.rpm pigsty 0.14.0 4.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_improv_15-0.14.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pg-improv postgresql-15-pg-improv_0.14.0-1PGSTY~bookworm_amd64.deb pigsty 0.14.0 4.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-improv/postgresql-15-pg-improv_0.14.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pg-improv postgresql-15-pg-improv_0.14.0-1PGSTY~bookworm_arm64.deb pigsty 0.14.0 3.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-improv/postgresql-15-pg-improv_0.14.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pg-improv postgresql-15-pg-improv_0.14.0-1PGSTY~trixie_amd64.deb pigsty 0.14.0 4.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-improv/postgresql-15-pg-improv_0.14.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pg-improv postgresql-15-pg-improv_0.14.0-1PGSTY~trixie_arm64.deb pigsty 0.14.0 3.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-improv/postgresql-15-pg-improv_0.14.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pg-improv postgresql-15-pg-improv_0.14.0-1PGSTY~jammy_amd64.deb pigsty 0.14.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-improv/postgresql-15-pg-improv_0.14.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pg-improv postgresql-15-pg-improv_0.14.0-1PGSTY~jammy_arm64.deb pigsty 0.14.0 4.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-improv/postgresql-15-pg-improv_0.14.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pg-improv postgresql-15-pg-improv_0.14.0-1PGSTY~noble_amd64.deb pigsty 0.14.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-improv/postgresql-15-pg-improv_0.14.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pg-improv postgresql-15-pg-improv_0.14.0-1PGSTY~noble_arm64.deb pigsty 0.14.0 4.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-improv/postgresql-15-pg-improv_0.14.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pg-improv postgresql-15-pg-improv_0.14.0-1PGSTY~resolute_amd64.deb pigsty 0.14.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-improv/postgresql-15-pg-improv_0.14.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pg-improv postgresql-15-pg-improv_0.14.0-1PGSTY~resolute_arm64.deb pigsty 0.14.0 4.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-improv/postgresql-15-pg-improv_0.14.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pg_improv_15 pg_improv_15-0.15.0-1PGSTY.el9.x86_64.rpm pigsty 0.15.0 4.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_improv_15-0.15.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_improv_15 pg_improv_15-0.15.0-1PGSTY.el9.aarch64.rpm pigsty 0.15.0 4.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_improv_15-0.15.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_improv_15 pg_improv_15-0.15.0-1PGSTY.el10.x86_64.rpm pigsty 0.15.0 4.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_improv_15-0.15.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_improv_15 pg_improv_15-0.15.0-1PGSTY.el10.aarch64.rpm pigsty 0.15.0 4.4MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_improv_15-0.15.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pg-improv postgresql-15-pg-improv_0.15.0-1PGSTY~bookworm_amd64.deb pigsty 0.15.0 4.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-improv/postgresql-15-pg-improv_0.15.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-improv postgresql-15-pg-improv_0.15.0-1PGSTY~bookworm_arm64.deb pigsty 0.15.0 3.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-improv/postgresql-15-pg-improv_0.15.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-improv postgresql-15-pg-improv_0.15.0-1PGSTY~trixie_amd64.deb pigsty 0.15.0 4.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-improv/postgresql-15-pg-improv_0.15.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-improv postgresql-15-pg-improv_0.15.0-1PGSTY~trixie_arm64.deb pigsty 0.15.0 3.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-improv/postgresql-15-pg-improv_0.15.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-improv postgresql-15-pg-improv_0.15.0-1PGSTY~jammy_amd64.deb pigsty 0.15.0 4.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-improv/postgresql-15-pg-improv_0.15.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-improv postgresql-15-pg-improv_0.15.0-1PGSTY~jammy_arm64.deb pigsty 0.15.0 4.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-improv/postgresql-15-pg-improv_0.15.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-improv postgresql-15-pg-improv_0.15.0-1PGSTY~noble_amd64.deb pigsty 0.15.0 4.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-improv/postgresql-15-pg-improv_0.15.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-improv postgresql-15-pg-improv_0.15.0-1PGSTY~noble_arm64.deb pigsty 0.15.0 4.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-improv/postgresql-15-pg-improv_0.15.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-improv postgresql-15-pg-improv_0.15.0-1PGSTY~resolute_amd64.deb pigsty 0.15.0 4.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-improv/postgresql-15-pg-improv_0.15.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-improv postgresql-15-pg-improv_0.15.0-1PGSTY~resolute_arm64.deb pigsty 0.15.0 4.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-improv/postgresql-15-pg-improv_0.15.0-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -151,7 +165,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_improv;          # 当前活跃 PG 版本安装
+pig install pg_improv
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -189,14 +203,14 @@ CREATE EXTENSION pg_improv;
 
 来源：
 
-- [发行日志](https://api.pgxn.org/src/pg_improv/pg_improv-0.14.0/CHANGELOG.md)
+- [发行日志](https://api.pgxn.org/src/pg_improv/pg_improv-0.15.0/CHANGELOG.md)
 
-- [官方资料](https://api.pgxn.org/src/pg_improv/pg_improv-0.14.0/crates/pg_improv/README.md)
-- [官方资料](https://api.pgxn.org/src/pg_improv/pg_improv-0.14.0/crates/pg_improv/pg_improv.control)
-- [官方资料](https://api.pgxn.org/src/pg_improv/pg_improv-0.14.0/crates/pg_improv/Cargo.toml)
-- [SQL 升级脚本](https://api.pgxn.org/src/pg_improv/pg_improv-0.14.0/crates/pg_improv/sql/pg_improv--0.13.0--0.14.0.sql)
+- [官方资料](https://api.pgxn.org/src/pg_improv/pg_improv-0.15.0/crates/pg_improv/README.md)
+- [官方资料](https://api.pgxn.org/src/pg_improv/pg_improv-0.15.0/crates/pg_improv/pg_improv.control)
+- [官方资料](https://api.pgxn.org/src/pg_improv/pg_improv-0.15.0/crates/pg_improv/Cargo.toml)
+- [SQL 升级脚本](https://api.pgxn.org/src/pg_improv/pg_improv-0.15.0/crates/pg_improv/sql/pg_improv--0.13.0--0.14.0.sql)
 
-`pg_improv` 0.14.0 将 PostgreSQL 表绑定到多维模型，计算公式并物化结果。它支持 PostgreSQL 15–18，安装需要超级用户。以下示例使用手工同步模式，无需预加载库。
+`pg_improv` 0.15.0 将 PostgreSQL 表绑定到多维模型，计算公式并物化结果。它支持 PostgreSQL 15–19，安装需要超级用户。以下示例使用手工同步模式，无需预加载库。
 
 ### 核心流程
 
@@ -250,4 +264,8 @@ SELECT * FROM improv.explain_access('plan', 'Read');
 ALTER EXTENSION pg_improv UPDATE TO '0.14.0';
 ```
 
-0.13.0 到 0.14.0 的 SQL 更新只记录扩展版本。库级修复使逻辑同步工作进程在模型所有者权限被 REVOKE 后，能够稳定报告所有者和受影响列，而不是稍后仅抛出裸权限错误。安装匹配文件、重启已预加载进程并逐库更新；应结合模型备份演练。0.14 的其他变化属于 Improv 客户端、服务器、TLS 和 GUI，不改变 pg_improv SQL API。当前已知软件包坐标仍为 RPM 0.13.0、DEB 0.12.2。
+0.13.0 到 0.14.0 的 SQL 更新只记录扩展版本。库级修复使逻辑同步工作进程在模型所有者权限被 REVOKE 后，能够稳定报告所有者和受影响列，而不是稍后仅抛出裸权限错误。安装匹配文件、重启已预加载进程并逐库更新；应结合模型备份演练。0.14 的其他变化属于 Improv 客户端、服务器、TLS 和 GUI，不改变 pg_improv SQL API。
+
+### PostgreSQL 19
+
+0.15.0 增加 PostgreSQL 19 构建与测试，并验证从 PostgreSQL 18 升级到 19。同一发行版中的桌面、Android 和 DuckDB 功能属于独立组件，不改变 PostgreSQL 扩展的 SQL 使用流程。

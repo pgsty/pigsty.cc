@@ -46,8 +46,8 @@ weight: 7400
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_command_fw` | - |
-| [**RPM**](/ext/rpm#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.0` | {{< pgvers "18,17,16,15" >}} | `pg_command_fw_$v` | - |
-| [**DEB**](/ext/deb#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.0` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pg-command-fw` | - |
+| [**RPM**](/ext/rpm#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_command_fw_$v` | - |
+| [**DEB**](/ext/deb#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-command-fw` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,84 +55,98 @@ weight: 7400
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+@ el9.x86_64 19 pg_command_fw_19 pg_command_fw_19-0.1.0-4PGSTY.el9.x86_64.rpm pigsty 0.1.0 890.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_command_fw_19-0.1.0-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_command_fw_19 pg_command_fw_19-0.1.0-4PGSTY.el9.aarch64.rpm pigsty 0.1.0 859.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_command_fw_19-0.1.0-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_command_fw_19 pg_command_fw_19-0.1.0-4PGSTY.el10.x86_64.rpm pigsty 0.1.0 890.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_command_fw_19-0.1.0-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_command_fw_19 pg_command_fw_19-0.1.0-4PGSTY.el10.aarch64.rpm pigsty 0.1.0 859.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_command_fw_19-0.1.0-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-command-fw postgresql-19-pg-command-fw_0.1.0-4PGSTY~bookworm_amd64.deb pigsty 0.1.0 599.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-command-fw/postgresql-19-pg-command-fw_0.1.0-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-command-fw postgresql-19-pg-command-fw_0.1.0-4PGSTY~bookworm_arm64.deb pigsty 0.1.0 522.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-command-fw/postgresql-19-pg-command-fw_0.1.0-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-command-fw postgresql-19-pg-command-fw_0.1.0-4PGSTY~trixie_amd64.deb pigsty 0.1.0 599.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-command-fw/postgresql-19-pg-command-fw_0.1.0-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-command-fw postgresql-19-pg-command-fw_0.1.0-4PGSTY~trixie_arm64.deb pigsty 0.1.0 523.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-command-fw/postgresql-19-pg-command-fw_0.1.0-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-command-fw postgresql-19-pg-command-fw_0.1.0-4PGSTY~jammy_amd64.deb pigsty 0.1.0 666.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-command-fw/postgresql-19-pg-command-fw_0.1.0-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-command-fw postgresql-19-pg-command-fw_0.1.0-4PGSTY~jammy_arm64.deb pigsty 0.1.0 618.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-command-fw/postgresql-19-pg-command-fw_0.1.0-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-command-fw postgresql-19-pg-command-fw_0.1.0-4PGSTY~noble_amd64.deb pigsty 0.1.0 658.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-command-fw/postgresql-19-pg-command-fw_0.1.0-4PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-command-fw postgresql-19-pg-command-fw_0.1.0-4PGSTY~noble_arm64.deb pigsty 0.1.0 611.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-command-fw/postgresql-19-pg-command-fw_0.1.0-4PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-command-fw postgresql-19-pg-command-fw_0.1.0-4PGSTY~resolute_amd64.deb pigsty 0.1.0 655.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-command-fw/postgresql-19-pg-command-fw_0.1.0-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-command-fw postgresql-19-pg-command-fw_0.1.0-4PGSTY~resolute_arm64.deb pigsty 0.1.0 610.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-command-fw/postgresql-19-pg-command-fw_0.1.0-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_command_fw_18 pg_command_fw_18-0.1.0-3PIGSTY.el8.x86_64.rpm pigsty 0.1.0 864.7KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_command_fw_18-0.1.0-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_command_fw_18 pg_command_fw_18-0.1.0-3PIGSTY.el8.aarch64.rpm pigsty 0.1.0 775.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_command_fw_18-0.1.0-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_command_fw_18 pg_command_fw_18-0.1.0-3PIGSTY.el9.x86_64.rpm pigsty 0.1.0 872.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_command_fw_18-0.1.0-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_command_fw_18 pg_command_fw_18-0.1.0-3PIGSTY.el9.aarch64.rpm pigsty 0.1.0 822.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_command_fw_18-0.1.0-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_command_fw_18 pg_command_fw_18-0.1.0-3PIGSTY.el10.x86_64.rpm pigsty 0.1.0 873.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_command_fw_18-0.1.0-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_command_fw_18 pg_command_fw_18-0.1.0-3PIGSTY.el10.aarch64.rpm pigsty 0.1.0 800.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_command_fw_18-0.1.0-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-command-fw postgresql-18-pg-command-fw_0.1.0-3PIGSTY~bookworm_amd64.deb pigsty 0.1.0 687.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-command-fw/postgresql-18-pg-command-fw_0.1.0-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-command-fw postgresql-18-pg-command-fw_0.1.0-3PIGSTY~bookworm_arm64.deb pigsty 0.1.0 573.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-command-fw/postgresql-18-pg-command-fw_0.1.0-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-command-fw postgresql-18-pg-command-fw_0.1.0-3PIGSTY~trixie_amd64.deb pigsty 0.1.0 687.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-command-fw/postgresql-18-pg-command-fw_0.1.0-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-command-fw postgresql-18-pg-command-fw_0.1.0-3PIGSTY~trixie_arm64.deb pigsty 0.1.0 574.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-command-fw/postgresql-18-pg-command-fw_0.1.0-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-command-fw postgresql-18-pg-command-fw_0.1.0-3PIGSTY~jammy_amd64.deb pigsty 0.1.0 766.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-command-fw/postgresql-18-pg-command-fw_0.1.0-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-command-fw postgresql-18-pg-command-fw_0.1.0-3PIGSTY~jammy_arm64.deb pigsty 0.1.0 678.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-command-fw/postgresql-18-pg-command-fw_0.1.0-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-command-fw postgresql-18-pg-command-fw_0.1.0-3PIGSTY~noble_amd64.deb pigsty 0.1.0 757.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-command-fw/postgresql-18-pg-command-fw_0.1.0-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-command-fw postgresql-18-pg-command-fw_0.1.0-3PIGSTY~noble_arm64.deb pigsty 0.1.0 668.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-command-fw/postgresql-18-pg-command-fw_0.1.0-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-command-fw postgresql-18-pg-command-fw_0.1.0-3PIGSTY~resolute_amd64.deb pigsty 0.1.0 752.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-command-fw/postgresql-18-pg-command-fw_0.1.0-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-command-fw postgresql-18-pg-command-fw_0.1.0-3PIGSTY~resolute_arm64.deb pigsty 0.1.0 666.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-command-fw/postgresql-18-pg-command-fw_0.1.0-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_command_fw_18 pg_command_fw_18-0.1.0-4PGSTY.el9.x86_64.rpm pigsty 0.1.0 885.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_command_fw_18-0.1.0-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_command_fw_18 pg_command_fw_18-0.1.0-4PGSTY.el9.aarch64.rpm pigsty 0.1.0 853.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_command_fw_18-0.1.0-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_command_fw_18 pg_command_fw_18-0.1.0-4PGSTY.el10.x86_64.rpm pigsty 0.1.0 885.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_command_fw_18-0.1.0-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_command_fw_18 pg_command_fw_18-0.1.0-4PGSTY.el10.aarch64.rpm pigsty 0.1.0 856.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_command_fw_18-0.1.0-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-command-fw postgresql-18-pg-command-fw_0.1.0-4PGSTY~bookworm_amd64.deb pigsty 0.1.0 597.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-command-fw/postgresql-18-pg-command-fw_0.1.0-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-command-fw postgresql-18-pg-command-fw_0.1.0-4PGSTY~bookworm_arm64.deb pigsty 0.1.0 521.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-command-fw/postgresql-18-pg-command-fw_0.1.0-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-command-fw postgresql-18-pg-command-fw_0.1.0-4PGSTY~trixie_amd64.deb pigsty 0.1.0 596.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-command-fw/postgresql-18-pg-command-fw_0.1.0-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-command-fw postgresql-18-pg-command-fw_0.1.0-4PGSTY~trixie_arm64.deb pigsty 0.1.0 521.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-command-fw/postgresql-18-pg-command-fw_0.1.0-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-command-fw postgresql-18-pg-command-fw_0.1.0-4PGSTY~jammy_amd64.deb pigsty 0.1.0 664.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-command-fw/postgresql-18-pg-command-fw_0.1.0-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-command-fw postgresql-18-pg-command-fw_0.1.0-4PGSTY~jammy_arm64.deb pigsty 0.1.0 617.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-command-fw/postgresql-18-pg-command-fw_0.1.0-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-command-fw postgresql-18-pg-command-fw_0.1.0-4PGSTY~noble_amd64.deb pigsty 0.1.0 655.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-command-fw/postgresql-18-pg-command-fw_0.1.0-4PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-command-fw postgresql-18-pg-command-fw_0.1.0-4PGSTY~noble_arm64.deb pigsty 0.1.0 609.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-command-fw/postgresql-18-pg-command-fw_0.1.0-4PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-command-fw postgresql-18-pg-command-fw_0.1.0-4PGSTY~resolute_amd64.deb pigsty 0.1.0 653.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-command-fw/postgresql-18-pg-command-fw_0.1.0-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-command-fw postgresql-18-pg-command-fw_0.1.0-4PGSTY~resolute_arm64.deb pigsty 0.1.0 607.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-command-fw/postgresql-18-pg-command-fw_0.1.0-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_command_fw_17 pg_command_fw_17-0.1.0-3PIGSTY.el8.x86_64.rpm pigsty 0.1.0 861.5KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_command_fw_17-0.1.0-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_command_fw_17 pg_command_fw_17-0.1.0-3PIGSTY.el8.aarch64.rpm pigsty 0.1.0 772.7KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_command_fw_17-0.1.0-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_command_fw_17 pg_command_fw_17-0.1.0-3PIGSTY.el9.x86_64.rpm pigsty 0.1.0 869.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_command_fw_17-0.1.0-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_command_fw_17 pg_command_fw_17-0.1.0-3PIGSTY.el9.aarch64.rpm pigsty 0.1.0 819.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_command_fw_17-0.1.0-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_command_fw_17 pg_command_fw_17-0.1.0-3PIGSTY.el10.x86_64.rpm pigsty 0.1.0 869.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_command_fw_17-0.1.0-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_command_fw_17 pg_command_fw_17-0.1.0-3PIGSTY.el10.aarch64.rpm pigsty 0.1.0 800.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_command_fw_17-0.1.0-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-command-fw postgresql-17-pg-command-fw_0.1.0-3PIGSTY~bookworm_amd64.deb pigsty 0.1.0 685.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-command-fw/postgresql-17-pg-command-fw_0.1.0-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-command-fw postgresql-17-pg-command-fw_0.1.0-3PIGSTY~bookworm_arm64.deb pigsty 0.1.0 571.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-command-fw/postgresql-17-pg-command-fw_0.1.0-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-command-fw postgresql-17-pg-command-fw_0.1.0-3PIGSTY~trixie_amd64.deb pigsty 0.1.0 685.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-command-fw/postgresql-17-pg-command-fw_0.1.0-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-command-fw postgresql-17-pg-command-fw_0.1.0-3PIGSTY~trixie_arm64.deb pigsty 0.1.0 572.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-command-fw/postgresql-17-pg-command-fw_0.1.0-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-command-fw postgresql-17-pg-command-fw_0.1.0-3PIGSTY~jammy_amd64.deb pigsty 0.1.0 763.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-command-fw/postgresql-17-pg-command-fw_0.1.0-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-command-fw postgresql-17-pg-command-fw_0.1.0-3PIGSTY~jammy_arm64.deb pigsty 0.1.0 675.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-command-fw/postgresql-17-pg-command-fw_0.1.0-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-command-fw postgresql-17-pg-command-fw_0.1.0-3PIGSTY~noble_amd64.deb pigsty 0.1.0 754.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-command-fw/postgresql-17-pg-command-fw_0.1.0-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-command-fw postgresql-17-pg-command-fw_0.1.0-3PIGSTY~noble_arm64.deb pigsty 0.1.0 666.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-command-fw/postgresql-17-pg-command-fw_0.1.0-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-command-fw postgresql-17-pg-command-fw_0.1.0-3PIGSTY~resolute_amd64.deb pigsty 0.1.0 749.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-command-fw/postgresql-17-pg-command-fw_0.1.0-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-command-fw postgresql-17-pg-command-fw_0.1.0-3PIGSTY~resolute_arm64.deb pigsty 0.1.0 665.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-command-fw/postgresql-17-pg-command-fw_0.1.0-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_command_fw_17 pg_command_fw_17-0.1.0-4PGSTY.el9.x86_64.rpm pigsty 0.1.0 880.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_command_fw_17-0.1.0-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_command_fw_17 pg_command_fw_17-0.1.0-4PGSTY.el9.aarch64.rpm pigsty 0.1.0 848.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_command_fw_17-0.1.0-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_command_fw_17 pg_command_fw_17-0.1.0-4PGSTY.el10.x86_64.rpm pigsty 0.1.0 881.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_command_fw_17-0.1.0-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_command_fw_17 pg_command_fw_17-0.1.0-4PGSTY.el10.aarch64.rpm pigsty 0.1.0 851.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_command_fw_17-0.1.0-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-command-fw postgresql-17-pg-command-fw_0.1.0-4PGSTY~bookworm_amd64.deb pigsty 0.1.0 594.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-command-fw/postgresql-17-pg-command-fw_0.1.0-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-command-fw postgresql-17-pg-command-fw_0.1.0-4PGSTY~bookworm_arm64.deb pigsty 0.1.0 520.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-command-fw/postgresql-17-pg-command-fw_0.1.0-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-command-fw postgresql-17-pg-command-fw_0.1.0-4PGSTY~trixie_amd64.deb pigsty 0.1.0 594.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-command-fw/postgresql-17-pg-command-fw_0.1.0-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-command-fw postgresql-17-pg-command-fw_0.1.0-4PGSTY~trixie_arm64.deb pigsty 0.1.0 520.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-command-fw/postgresql-17-pg-command-fw_0.1.0-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-command-fw postgresql-17-pg-command-fw_0.1.0-4PGSTY~jammy_amd64.deb pigsty 0.1.0 661.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-command-fw/postgresql-17-pg-command-fw_0.1.0-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-command-fw postgresql-17-pg-command-fw_0.1.0-4PGSTY~jammy_arm64.deb pigsty 0.1.0 614.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-command-fw/postgresql-17-pg-command-fw_0.1.0-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-command-fw postgresql-17-pg-command-fw_0.1.0-4PGSTY~noble_amd64.deb pigsty 0.1.0 653.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-command-fw/postgresql-17-pg-command-fw_0.1.0-4PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-command-fw postgresql-17-pg-command-fw_0.1.0-4PGSTY~noble_arm64.deb pigsty 0.1.0 606.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-command-fw/postgresql-17-pg-command-fw_0.1.0-4PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-command-fw postgresql-17-pg-command-fw_0.1.0-4PGSTY~resolute_amd64.deb pigsty 0.1.0 650.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-command-fw/postgresql-17-pg-command-fw_0.1.0-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-command-fw postgresql-17-pg-command-fw_0.1.0-4PGSTY~resolute_arm64.deb pigsty 0.1.0 604.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-command-fw/postgresql-17-pg-command-fw_0.1.0-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_command_fw_16 pg_command_fw_16-0.1.0-3PIGSTY.el8.x86_64.rpm pigsty 0.1.0 861.0KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_command_fw_16-0.1.0-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_command_fw_16 pg_command_fw_16-0.1.0-3PIGSTY.el8.aarch64.rpm pigsty 0.1.0 770.9KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_command_fw_16-0.1.0-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_command_fw_16 pg_command_fw_16-0.1.0-3PIGSTY.el9.x86_64.rpm pigsty 0.1.0 869.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_command_fw_16-0.1.0-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_command_fw_16 pg_command_fw_16-0.1.0-3PIGSTY.el9.aarch64.rpm pigsty 0.1.0 818.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_command_fw_16-0.1.0-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_command_fw_16 pg_command_fw_16-0.1.0-3PIGSTY.el10.x86_64.rpm pigsty 0.1.0 869.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_command_fw_16-0.1.0-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_command_fw_16 pg_command_fw_16-0.1.0-3PIGSTY.el10.aarch64.rpm pigsty 0.1.0 800.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_command_fw_16-0.1.0-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-command-fw postgresql-16-pg-command-fw_0.1.0-3PIGSTY~bookworm_amd64.deb pigsty 0.1.0 685.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-command-fw/postgresql-16-pg-command-fw_0.1.0-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-command-fw postgresql-16-pg-command-fw_0.1.0-3PIGSTY~bookworm_arm64.deb pigsty 0.1.0 571.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-command-fw/postgresql-16-pg-command-fw_0.1.0-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-command-fw postgresql-16-pg-command-fw_0.1.0-3PIGSTY~trixie_amd64.deb pigsty 0.1.0 685.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-command-fw/postgresql-16-pg-command-fw_0.1.0-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-command-fw postgresql-16-pg-command-fw_0.1.0-3PIGSTY~trixie_arm64.deb pigsty 0.1.0 571.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-command-fw/postgresql-16-pg-command-fw_0.1.0-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-command-fw postgresql-16-pg-command-fw_0.1.0-3PIGSTY~jammy_amd64.deb pigsty 0.1.0 763.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-command-fw/postgresql-16-pg-command-fw_0.1.0-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-command-fw postgresql-16-pg-command-fw_0.1.0-3PIGSTY~jammy_arm64.deb pigsty 0.1.0 674.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-command-fw/postgresql-16-pg-command-fw_0.1.0-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-command-fw postgresql-16-pg-command-fw_0.1.0-3PIGSTY~noble_amd64.deb pigsty 0.1.0 755.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-command-fw/postgresql-16-pg-command-fw_0.1.0-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-command-fw postgresql-16-pg-command-fw_0.1.0-3PIGSTY~noble_arm64.deb pigsty 0.1.0 665.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-command-fw/postgresql-16-pg-command-fw_0.1.0-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-command-fw postgresql-16-pg-command-fw_0.1.0-3PIGSTY~resolute_amd64.deb pigsty 0.1.0 750.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-command-fw/postgresql-16-pg-command-fw_0.1.0-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-command-fw postgresql-16-pg-command-fw_0.1.0-3PIGSTY~resolute_arm64.deb pigsty 0.1.0 664.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-command-fw/postgresql-16-pg-command-fw_0.1.0-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_command_fw_16 pg_command_fw_16-0.1.0-4PGSTY.el9.x86_64.rpm pigsty 0.1.0 879.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_command_fw_16-0.1.0-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_command_fw_16 pg_command_fw_16-0.1.0-4PGSTY.el9.aarch64.rpm pigsty 0.1.0 846.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_command_fw_16-0.1.0-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_command_fw_16 pg_command_fw_16-0.1.0-4PGSTY.el10.x86_64.rpm pigsty 0.1.0 879.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_command_fw_16-0.1.0-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_command_fw_16 pg_command_fw_16-0.1.0-4PGSTY.el10.aarch64.rpm pigsty 0.1.0 847.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_command_fw_16-0.1.0-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-command-fw postgresql-16-pg-command-fw_0.1.0-4PGSTY~bookworm_amd64.deb pigsty 0.1.0 593.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-command-fw/postgresql-16-pg-command-fw_0.1.0-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-command-fw postgresql-16-pg-command-fw_0.1.0-4PGSTY~bookworm_arm64.deb pigsty 0.1.0 519.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-command-fw/postgresql-16-pg-command-fw_0.1.0-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-command-fw postgresql-16-pg-command-fw_0.1.0-4PGSTY~trixie_amd64.deb pigsty 0.1.0 593.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-command-fw/postgresql-16-pg-command-fw_0.1.0-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-command-fw postgresql-16-pg-command-fw_0.1.0-4PGSTY~trixie_arm64.deb pigsty 0.1.0 519.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-command-fw/postgresql-16-pg-command-fw_0.1.0-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-command-fw postgresql-16-pg-command-fw_0.1.0-4PGSTY~jammy_amd64.deb pigsty 0.1.0 661.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-command-fw/postgresql-16-pg-command-fw_0.1.0-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-command-fw postgresql-16-pg-command-fw_0.1.0-4PGSTY~jammy_arm64.deb pigsty 0.1.0 613.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-command-fw/postgresql-16-pg-command-fw_0.1.0-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-command-fw postgresql-16-pg-command-fw_0.1.0-4PGSTY~noble_amd64.deb pigsty 0.1.0 655.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-command-fw/postgresql-16-pg-command-fw_0.1.0-4PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-command-fw postgresql-16-pg-command-fw_0.1.0-4PGSTY~noble_arm64.deb pigsty 0.1.0 605.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-command-fw/postgresql-16-pg-command-fw_0.1.0-4PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-command-fw postgresql-16-pg-command-fw_0.1.0-4PGSTY~resolute_amd64.deb pigsty 0.1.0 649.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-command-fw/postgresql-16-pg-command-fw_0.1.0-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-command-fw postgresql-16-pg-command-fw_0.1.0-4PGSTY~resolute_arm64.deb pigsty 0.1.0 603.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-command-fw/postgresql-16-pg-command-fw_0.1.0-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_command_fw_15 pg_command_fw_15-0.1.0-3PIGSTY.el8.x86_64.rpm pigsty 0.1.0 849.0KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_command_fw_15-0.1.0-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pg_command_fw_15 pg_command_fw_15-0.1.0-3PIGSTY.el8.aarch64.rpm pigsty 0.1.0 760.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_command_fw_15-0.1.0-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_command_fw_15 pg_command_fw_15-0.1.0-3PIGSTY.el9.x86_64.rpm pigsty 0.1.0 857.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_command_fw_15-0.1.0-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_command_fw_15 pg_command_fw_15-0.1.0-3PIGSTY.el9.aarch64.rpm pigsty 0.1.0 806.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_command_fw_15-0.1.0-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_command_fw_15 pg_command_fw_15-0.1.0-3PIGSTY.el10.x86_64.rpm pigsty 0.1.0 856.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_command_fw_15-0.1.0-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_command_fw_15 pg_command_fw_15-0.1.0-3PIGSTY.el10.aarch64.rpm pigsty 0.1.0 794.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_command_fw_15-0.1.0-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pg-command-fw postgresql-15-pg-command-fw_0.1.0-3PIGSTY~bookworm_amd64.deb pigsty 0.1.0 677.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-command-fw/postgresql-15-pg-command-fw_0.1.0-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pg-command-fw postgresql-15-pg-command-fw_0.1.0-3PIGSTY~bookworm_arm64.deb pigsty 0.1.0 565.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-command-fw/postgresql-15-pg-command-fw_0.1.0-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pg-command-fw postgresql-15-pg-command-fw_0.1.0-3PIGSTY~trixie_amd64.deb pigsty 0.1.0 677.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-command-fw/postgresql-15-pg-command-fw_0.1.0-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pg-command-fw postgresql-15-pg-command-fw_0.1.0-3PIGSTY~trixie_arm64.deb pigsty 0.1.0 565.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-command-fw/postgresql-15-pg-command-fw_0.1.0-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pg-command-fw postgresql-15-pg-command-fw_0.1.0-3PIGSTY~jammy_amd64.deb pigsty 0.1.0 754.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-command-fw/postgresql-15-pg-command-fw_0.1.0-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pg-command-fw postgresql-15-pg-command-fw_0.1.0-3PIGSTY~jammy_arm64.deb pigsty 0.1.0 667.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-command-fw/postgresql-15-pg-command-fw_0.1.0-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pg-command-fw postgresql-15-pg-command-fw_0.1.0-3PIGSTY~noble_amd64.deb pigsty 0.1.0 745.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-command-fw/postgresql-15-pg-command-fw_0.1.0-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pg-command-fw postgresql-15-pg-command-fw_0.1.0-3PIGSTY~noble_arm64.deb pigsty 0.1.0 658.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-command-fw/postgresql-15-pg-command-fw_0.1.0-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pg-command-fw postgresql-15-pg-command-fw_0.1.0-3PIGSTY~resolute_amd64.deb pigsty 0.1.0 741.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-command-fw/postgresql-15-pg-command-fw_0.1.0-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pg-command-fw postgresql-15-pg-command-fw_0.1.0-3PIGSTY~resolute_arm64.deb pigsty 0.1.0 656.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-command-fw/postgresql-15-pg-command-fw_0.1.0-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pg_command_fw_15 pg_command_fw_15-0.1.0-4PGSTY.el9.x86_64.rpm pigsty 0.1.0 871.9KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_command_fw_15-0.1.0-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_command_fw_15 pg_command_fw_15-0.1.0-4PGSTY.el9.aarch64.rpm pigsty 0.1.0 840.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_command_fw_15-0.1.0-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_command_fw_15 pg_command_fw_15-0.1.0-4PGSTY.el10.x86_64.rpm pigsty 0.1.0 871.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_command_fw_15-0.1.0-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_command_fw_15 pg_command_fw_15-0.1.0-4PGSTY.el10.aarch64.rpm pigsty 0.1.0 840.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_command_fw_15-0.1.0-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pg-command-fw postgresql-15-pg-command-fw_0.1.0-4PGSTY~bookworm_amd64.deb pigsty 0.1.0 590.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-command-fw/postgresql-15-pg-command-fw_0.1.0-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-command-fw postgresql-15-pg-command-fw_0.1.0-4PGSTY~bookworm_arm64.deb pigsty 0.1.0 516.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-command-fw/postgresql-15-pg-command-fw_0.1.0-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-command-fw postgresql-15-pg-command-fw_0.1.0-4PGSTY~trixie_amd64.deb pigsty 0.1.0 590.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-command-fw/postgresql-15-pg-command-fw_0.1.0-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-command-fw postgresql-15-pg-command-fw_0.1.0-4PGSTY~trixie_arm64.deb pigsty 0.1.0 516.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-command-fw/postgresql-15-pg-command-fw_0.1.0-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-command-fw postgresql-15-pg-command-fw_0.1.0-4PGSTY~jammy_amd64.deb pigsty 0.1.0 657.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-command-fw/postgresql-15-pg-command-fw_0.1.0-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-command-fw postgresql-15-pg-command-fw_0.1.0-4PGSTY~jammy_arm64.deb pigsty 0.1.0 610.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-command-fw/postgresql-15-pg-command-fw_0.1.0-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-command-fw postgresql-15-pg-command-fw_0.1.0-4PGSTY~noble_amd64.deb pigsty 0.1.0 647.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-command-fw/postgresql-15-pg-command-fw_0.1.0-4PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-command-fw postgresql-15-pg-command-fw_0.1.0-4PGSTY~noble_arm64.deb pigsty 0.1.0 602.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-command-fw/postgresql-15-pg-command-fw_0.1.0-4PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-command-fw postgresql-15-pg-command-fw_0.1.0-4PGSTY~resolute_amd64.deb pigsty 0.1.0 645.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-command-fw/postgresql-15-pg-command-fw_0.1.0-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-command-fw postgresql-15-pg-command-fw_0.1.0-4PGSTY~resolute_arm64.deb pigsty 0.1.0 600.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-command-fw/postgresql-15-pg-command-fw_0.1.0-4PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -155,7 +169,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_command_fw;          # 当前活跃 PG 版本安装
+pig install pg_command_fw
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -185,7 +199,7 @@ apt install -y postgresql-15-pg-command-fw   # PG 15
 
 **预加载配置**：
 
-```bash
+```ini
 shared_preload_libraries = 'pg_command_fw';
 ```
 

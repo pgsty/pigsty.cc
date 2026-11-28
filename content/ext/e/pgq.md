@@ -56,29 +56,39 @@ weight: 2650
 | el9.aarch64 | AVAIL PGDG 3.5.2 1 | AVAIL PGDG 3.5.2 1 | AVAIL PGDG 3.5.2 1 | AVAIL PGDG 3.5.2 1 | AVAIL PGDG 3.5.2 1 |
 | el10.x86_64 | AVAIL PGDG 3.5.2 1 | AVAIL PGDG 3.5.2 1 | AVAIL PGDG 3.5.2 1 | AVAIL PGDG 3.5.2 1 | AVAIL PGDG 3.5.2 1 |
 | el10.aarch64 | AVAIL PGDG 3.5.2 1 | AVAIL PGDG 3.5.2 4 | AVAIL PGDG 3.5.2 4 | AVAIL PGDG 3.5.2 4 | AVAIL PGDG 3.5.2 4 |
-| d12.x86_64 | AVAIL PIGSTY 3.5.2 1 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 |
-| d12.aarch64 | AVAIL PIGSTY 3.5.2 1 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 |
-| d13.x86_64 | AVAIL PIGSTY 3.5.2 1 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 |
-| d13.aarch64 | AVAIL PIGSTY 3.5.2 1 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 |
-| u22.x86_64 | AVAIL PIGSTY 3.5.2 1 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 |
-| u22.aarch64 | AVAIL PIGSTY 3.5.2 1 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 |
-| u24.x86_64 | AVAIL PIGSTY 3.5.2 1 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 |
-| u24.aarch64 | AVAIL PIGSTY 3.5.2 1 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 |
-| u26.x86_64 | AVAIL PIGSTY 3.5.2 1 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 |
-| u26.aarch64 | AVAIL PIGSTY 3.5.2 1 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 | AVAIL PGDG 3.5.1 2 |
+| d12.x86_64 | AVAIL PGDG 3.5.2 2 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 |
+| d12.aarch64 | AVAIL PGDG 3.5.2 2 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 |
+| d13.x86_64 | AVAIL PGDG 3.5.2 2 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 |
+| d13.aarch64 | AVAIL PGDG 3.5.2 2 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 |
+| u22.x86_64 | AVAIL PGDG 3.5.2 2 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 |
+| u22.aarch64 | AVAIL PGDG 3.5.2 2 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 |
+| u24.x86_64 | AVAIL PGDG 3.5.2 2 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 |
+| u24.aarch64 | AVAIL PGDG 3.5.2 2 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 |
+| u26.x86_64 | AVAIL PGDG 3.5.2 2 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 |
+| u26.aarch64 | AVAIL PGDG 3.5.2 2 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 | AVAIL PGDG 3.5.2 3 |
 @ el9.x86_64 19 pgq_19 pgq_19-3.5.2-4PGDG.rhel9.9.x86_64.rpm pgdg 3.5.2 52.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgq_19-3.5.2-4PGDG.rhel9.9.x86_64.rpm
 @ el9.aarch64 19 pgq_19 pgq_19-3.5.2-4PGDG.rhel9.9.aarch64.rpm pgdg 3.5.2 52.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgq_19-3.5.2-4PGDG.rhel9.9.aarch64.rpm
 @ el10.x86_64 19 pgq_19 pgq_19-3.5.2-4PGDG.rhel10.3.x86_64.rpm pgdg 3.5.2 52.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgq_19-3.5.2-4PGDG.rhel10.3.x86_64.rpm
 @ el10.aarch64 19 pgq_19 pgq_19-3.5.2-4PGDG.rhel10.3.aarch64.rpm pgdg 3.5.2 52.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgq_19-3.5.2-4PGDG.rhel10.3.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pgq3 postgresql-19-pgq3_3.5.2-1.pgdg12+1_amd64.deb pgdg 3.5.2 124.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-19-pgq3_3.5.2-1.pgdg12+1_amd64.deb
 @ d12.x86_64 19 postgresql-19-pgq3 postgresql-19-pgq3_3.5.2-1PGSTY~bookworm_amd64.deb pigsty 3.5.2 82.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgq/postgresql-19-pgq3_3.5.2-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pgq3 postgresql-19-pgq3_3.5.2-1.pgdg12+1_arm64.deb pgdg 3.5.2 123.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-19-pgq3_3.5.2-1.pgdg12+1_arm64.deb
 @ d12.aarch64 19 postgresql-19-pgq3 postgresql-19-pgq3_3.5.2-1PGSTY~bookworm_arm64.deb pigsty 3.5.2 81.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgq/postgresql-19-pgq3_3.5.2-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pgq3 postgresql-19-pgq3_3.5.2-1.pgdg13+1_amd64.deb pgdg 3.5.2 123.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-19-pgq3_3.5.2-1.pgdg13+1_amd64.deb
 @ d13.x86_64 19 postgresql-19-pgq3 postgresql-19-pgq3_3.5.2-1PGSTY~trixie_amd64.deb pigsty 3.5.2 82.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgq/postgresql-19-pgq3_3.5.2-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pgq3 postgresql-19-pgq3_3.5.2-1.pgdg13+1_arm64.deb pgdg 3.5.2 123.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-19-pgq3_3.5.2-1.pgdg13+1_arm64.deb
 @ d13.aarch64 19 postgresql-19-pgq3 postgresql-19-pgq3_3.5.2-1PGSTY~trixie_arm64.deb pigsty 3.5.2 81.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgq/postgresql-19-pgq3_3.5.2-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pgq3 postgresql-19-pgq3_3.5.2-1.pgdg22.04+1_amd64.deb pgdg 3.5.2 125.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-19-pgq3_3.5.2-1.pgdg22.04+1_amd64.deb
 @ u22.x86_64 19 postgresql-19-pgq3 postgresql-19-pgq3_3.5.2-1PGSTY~jammy_amd64.deb pigsty 3.5.2 87.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgq/postgresql-19-pgq3_3.5.2-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pgq3 postgresql-19-pgq3_3.5.2-1.pgdg22.04+1_arm64.deb pgdg 3.5.2 124.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-19-pgq3_3.5.2-1.pgdg22.04+1_arm64.deb
 @ u22.aarch64 19 postgresql-19-pgq3 postgresql-19-pgq3_3.5.2-1PGSTY~jammy_arm64.deb pigsty 3.5.2 87.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgq/postgresql-19-pgq3_3.5.2-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pgq3 postgresql-19-pgq3_3.5.2-1.pgdg24.04+1_amd64.deb pgdg 3.5.2 124.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-19-pgq3_3.5.2-1.pgdg24.04+1_amd64.deb
 @ u24.x86_64 19 postgresql-19-pgq3 postgresql-19-pgq3_3.5.2-1PGSTY~noble_amd64.deb pigsty 3.5.2 85.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgq/postgresql-19-pgq3_3.5.2-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pgq3 postgresql-19-pgq3_3.5.2-1.pgdg24.04+1_arm64.deb pgdg 3.5.2 122.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-19-pgq3_3.5.2-1.pgdg24.04+1_arm64.deb
 @ u24.aarch64 19 postgresql-19-pgq3 postgresql-19-pgq3_3.5.2-1PGSTY~noble_arm64.deb pigsty 3.5.2 84.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgq/postgresql-19-pgq3_3.5.2-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pgq3 postgresql-19-pgq3_3.5.2-1.pgdg26.04+1_amd64.deb pgdg 3.5.2 122.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-19-pgq3_3.5.2-1.pgdg26.04+1_amd64.deb
 @ u26.x86_64 19 postgresql-19-pgq3 postgresql-19-pgq3_3.5.2-1PGSTY~resolute_amd64.deb pigsty 3.5.2 84.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgq/postgresql-19-pgq3_3.5.2-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pgq3 postgresql-19-pgq3_3.5.2-1.pgdg26.04+1_arm64.deb pgdg 3.5.2 121.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-19-pgq3_3.5.2-1.pgdg26.04+1_arm64.deb
 @ u26.aarch64 19 postgresql-19-pgq3 postgresql-19-pgq3_3.5.2-1PGSTY~resolute_arm64.deb pigsty 3.5.2 84.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgq/postgresql-19-pgq3_3.5.2-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pgq_18 pgq_18-3.5.2-4PGDG.rhel8.10.x86_64.rpm pgdg 3.5.2 55.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pgq_18-3.5.2-4PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 pgq_18 pgq_18-3.5.1-4PGDG.rhel8.x86_64.rpm pgdg 3.5.1 54.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pgq_18-3.5.1-4PGDG.rhel8.x86_64.rpm
@@ -91,24 +101,34 @@ weight: 2650
 @ el10.aarch64 18 pgq_18 pgq_18-3.5.2-4PGDG.rhel10.2.aarch64.rpm pgdg 3.5.2 52.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgq_18-3.5.2-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pgq_18 pgq_18-3.5.1-6PGDG.rhel10.2.aarch64.rpm pgdg 3.5.1 51.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgq_18-3.5.1-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pgq_18 pgq_18-3.5.1-4PGDG.rhel10.aarch64.rpm pgdg 3.5.1 52.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgq_18-3.5.1-4PGDG.rhel10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.2-1.pgdg12+1_amd64.deb pgdg 3.5.2 124.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.2-1.pgdg12+1_amd64.deb
 @ d12.x86_64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.1-2.pgdg12+2_amd64.deb pgdg 3.5.1 123.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.1-2.pgdg12+2_amd64.deb
 @ d12.x86_64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.1-2.pgdg12+1_amd64.deb pgdg 3.5.1 123.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.1-2.pgdg12+1_amd64.deb
+@ d12.aarch64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.2-1.pgdg12+1_arm64.deb pgdg 3.5.2 123.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.2-1.pgdg12+1_arm64.deb
 @ d12.aarch64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.1-2.pgdg12+2_arm64.deb pgdg 3.5.1 122.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.1-2.pgdg12+2_arm64.deb
 @ d12.aarch64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.1-2.pgdg12+1_arm64.deb pgdg 3.5.1 122.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.1-2.pgdg12+1_arm64.deb
+@ d13.x86_64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.2-1.pgdg13+1_amd64.deb pgdg 3.5.2 124.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.2-1.pgdg13+1_amd64.deb
 @ d13.x86_64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.1-2.pgdg13+2_amd64.deb pgdg 3.5.1 123.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.1-2.pgdg13+2_amd64.deb
 @ d13.x86_64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.1-2.pgdg13+1_amd64.deb pgdg 3.5.1 123.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.1-2.pgdg13+1_amd64.deb
+@ d13.aarch64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.2-1.pgdg13+1_arm64.deb pgdg 3.5.2 123.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.2-1.pgdg13+1_arm64.deb
 @ d13.aarch64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.1-2.pgdg13+2_arm64.deb pgdg 3.5.1 122.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.1-2.pgdg13+2_arm64.deb
 @ d13.aarch64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.1-2.pgdg13+1_arm64.deb pgdg 3.5.1 122.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.1-2.pgdg13+1_arm64.deb
+@ u22.x86_64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.2-1.pgdg22.04+1_amd64.deb pgdg 3.5.2 125.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.2-1.pgdg22.04+1_amd64.deb
 @ u22.x86_64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.1-2.pgdg22.04+2_amd64.deb pgdg 3.5.1 125.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.1-2.pgdg22.04+2_amd64.deb
 @ u22.x86_64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.1-2.pgdg22.04+1_amd64.deb pgdg 3.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.1-2.pgdg22.04+1_amd64.deb
+@ u22.aarch64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.2-1.pgdg22.04+1_arm64.deb pgdg 3.5.2 124.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.2-1.pgdg22.04+1_arm64.deb
 @ u22.aarch64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.1-2.pgdg22.04+2_arm64.deb pgdg 3.5.1 124.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.1-2.pgdg22.04+2_arm64.deb
 @ u22.aarch64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.1-2.pgdg22.04+1_arm64.deb pgdg 3.5.1 124.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.1-2.pgdg22.04+1_arm64.deb
+@ u24.x86_64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.2-1.pgdg24.04+1_amd64.deb pgdg 3.5.2 124.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.2-1.pgdg24.04+1_amd64.deb
 @ u24.x86_64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.1-2.pgdg24.04+2_amd64.deb pgdg 3.5.1 123.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.1-2.pgdg24.04+2_amd64.deb
 @ u24.x86_64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.1-2.pgdg24.04+1_amd64.deb pgdg 3.5.1 123.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.1-2.pgdg24.04+1_amd64.deb
+@ u24.aarch64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.2-1.pgdg24.04+1_arm64.deb pgdg 3.5.2 122.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.2-1.pgdg24.04+1_arm64.deb
 @ u24.aarch64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.1-2.pgdg24.04+2_arm64.deb pgdg 3.5.1 122.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.1-2.pgdg24.04+2_arm64.deb
 @ u24.aarch64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.1-2.pgdg24.04+1_arm64.deb pgdg 3.5.1 122.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.1-2.pgdg24.04+1_arm64.deb
+@ u26.x86_64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.2-1.pgdg26.04+1_amd64.deb pgdg 3.5.2 122.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.2-1.pgdg26.04+1_amd64.deb
 @ u26.x86_64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.1-2.pgdg26.04+2_amd64.deb pgdg 3.5.1 122.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.1-2.pgdg26.04+2_amd64.deb
 @ u26.x86_64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.1-2.pgdg26.04+1_amd64.deb pgdg 3.5.1 122.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.1-2.pgdg26.04+1_amd64.deb
+@ u26.aarch64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.2-1.pgdg26.04+1_arm64.deb pgdg 3.5.2 122.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.2-1.pgdg26.04+1_arm64.deb
 @ u26.aarch64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.1-2.pgdg26.04+2_arm64.deb pgdg 3.5.1 121.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.1-2.pgdg26.04+2_arm64.deb
 @ u26.aarch64 18 postgresql-18-pgq3 postgresql-18-pgq3_3.5.1-2.pgdg26.04+1_arm64.deb pgdg 3.5.1 122.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-18-pgq3_3.5.1-2.pgdg26.04+1_arm64.deb
 @ el8.x86_64 17 pgq_17 pgq_17-3.5.2-4PGDG.rhel8.10.x86_64.rpm pgdg 3.5.2 55.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pgq_17-3.5.2-4PGDG.rhel8.10.x86_64.rpm
@@ -122,24 +142,34 @@ weight: 2650
 @ el10.aarch64 17 pgq_17 pgq_17-3.5.2-4PGDG.rhel10.2.aarch64.rpm pgdg 3.5.2 52.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgq_17-3.5.2-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pgq_17 pgq_17-3.5.1-6PGDG.rhel10.2.aarch64.rpm pgdg 3.5.1 51.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgq_17-3.5.1-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pgq_17 pgq_17-3.5.1-4PGDG.rhel10.aarch64.rpm pgdg 3.5.1 52.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgq_17-3.5.1-4PGDG.rhel10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.2-1.pgdg12+1_amd64.deb pgdg 3.5.2 123.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.2-1.pgdg12+1_amd64.deb
 @ d12.x86_64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.1-2.pgdg12+2_amd64.deb pgdg 3.5.1 123.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.1-2.pgdg12+2_amd64.deb
 @ d12.x86_64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.1-2.pgdg12+1_amd64.deb pgdg 3.5.1 123.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.1-2.pgdg12+1_amd64.deb
+@ d12.aarch64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.2-1.pgdg12+1_arm64.deb pgdg 3.5.2 122.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.2-1.pgdg12+1_arm64.deb
 @ d12.aarch64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.1-2.pgdg12+2_arm64.deb pgdg 3.5.1 122.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.1-2.pgdg12+2_arm64.deb
 @ d12.aarch64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.1-2.pgdg12+1_arm64.deb pgdg 3.5.1 122.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.1-2.pgdg12+1_arm64.deb
+@ d13.x86_64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.2-1.pgdg13+1_amd64.deb pgdg 3.5.2 123.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.2-1.pgdg13+1_amd64.deb
 @ d13.x86_64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.1-2.pgdg13+2_amd64.deb pgdg 3.5.1 123.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.1-2.pgdg13+2_amd64.deb
 @ d13.x86_64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.1-2.pgdg13+1_amd64.deb pgdg 3.5.1 123.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.1-2.pgdg13+1_amd64.deb
+@ d13.aarch64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.2-1.pgdg13+1_arm64.deb pgdg 3.5.2 122.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.2-1.pgdg13+1_arm64.deb
 @ d13.aarch64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.1-2.pgdg13+2_arm64.deb pgdg 3.5.1 122.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.1-2.pgdg13+2_arm64.deb
 @ d13.aarch64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.1-2.pgdg13+1_arm64.deb pgdg 3.5.1 122.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.1-2.pgdg13+1_arm64.deb
+@ u22.x86_64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.2-1.pgdg22.04+1_amd64.deb pgdg 3.5.2 145.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.2-1.pgdg22.04+1_amd64.deb
 @ u22.x86_64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.1-2.pgdg22.04+2_amd64.deb pgdg 3.5.1 145.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.1-2.pgdg22.04+2_amd64.deb
 @ u22.x86_64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.1-2.pgdg22.04+1_amd64.deb pgdg 3.5.1 145.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.1-2.pgdg22.04+1_amd64.deb
+@ u22.aarch64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.2-1.pgdg22.04+1_arm64.deb pgdg 3.5.2 144.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.2-1.pgdg22.04+1_arm64.deb
 @ u22.aarch64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.1-2.pgdg22.04+2_arm64.deb pgdg 3.5.1 143.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.1-2.pgdg22.04+2_arm64.deb
 @ u22.aarch64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.1-2.pgdg22.04+1_arm64.deb pgdg 3.5.1 143.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.1-2.pgdg22.04+1_arm64.deb
+@ u24.x86_64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.2-1.pgdg24.04+1_amd64.deb pgdg 3.5.2 123.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.2-1.pgdg24.04+1_amd64.deb
 @ u24.x86_64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.1-2.pgdg24.04+2_amd64.deb pgdg 3.5.1 123.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.1-2.pgdg24.04+2_amd64.deb
 @ u24.x86_64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.1-2.pgdg24.04+1_amd64.deb pgdg 3.5.1 123.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.1-2.pgdg24.04+1_amd64.deb
+@ u24.aarch64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.2-1.pgdg24.04+1_arm64.deb pgdg 3.5.2 122.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.2-1.pgdg24.04+1_arm64.deb
 @ u24.aarch64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.1-2.pgdg24.04+2_arm64.deb pgdg 3.5.1 122.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.1-2.pgdg24.04+2_arm64.deb
 @ u24.aarch64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.1-2.pgdg24.04+1_arm64.deb pgdg 3.5.1 122.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.1-2.pgdg24.04+1_arm64.deb
+@ u26.x86_64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.2-1.pgdg26.04+1_amd64.deb pgdg 3.5.2 122.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.2-1.pgdg26.04+1_amd64.deb
 @ u26.x86_64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.1-2.pgdg26.04+2_amd64.deb pgdg 3.5.1 122.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.1-2.pgdg26.04+2_amd64.deb
 @ u26.x86_64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.1-2.pgdg26.04+1_amd64.deb pgdg 3.5.1 122.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.1-2.pgdg26.04+1_amd64.deb
+@ u26.aarch64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.2-1.pgdg26.04+1_arm64.deb pgdg 3.5.2 121.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.2-1.pgdg26.04+1_arm64.deb
 @ u26.aarch64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.1-2.pgdg26.04+2_arm64.deb pgdg 3.5.1 121.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.1-2.pgdg26.04+2_arm64.deb
 @ u26.aarch64 17 postgresql-17-pgq3 postgresql-17-pgq3_3.5.1-2.pgdg26.04+1_arm64.deb pgdg 3.5.1 122.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-17-pgq3_3.5.1-2.pgdg26.04+1_arm64.deb
 @ el8.x86_64 16 pgq_16 pgq_16-3.5.2-4PGDG.rhel8.10.x86_64.rpm pgdg 3.5.2 55.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/pgq_16-3.5.2-4PGDG.rhel8.10.x86_64.rpm
@@ -153,24 +183,34 @@ weight: 2650
 @ el10.aarch64 16 pgq_16 pgq_16-3.5.2-4PGDG.rhel10.2.aarch64.rpm pgdg 3.5.2 52.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgq_16-3.5.2-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pgq_16 pgq_16-3.5.1-6PGDG.rhel10.2.aarch64.rpm pgdg 3.5.1 51.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgq_16-3.5.1-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pgq_16 pgq_16-3.5.1-4PGDG.rhel10.aarch64.rpm pgdg 3.5.1 52.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgq_16-3.5.1-4PGDG.rhel10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.2-1.pgdg12+1_amd64.deb pgdg 3.5.2 123.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.2-1.pgdg12+1_amd64.deb
 @ d12.x86_64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.1-2.pgdg12+2_amd64.deb pgdg 3.5.1 123.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.1-2.pgdg12+2_amd64.deb
 @ d12.x86_64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.1-2.pgdg12+1_amd64.deb pgdg 3.5.1 123.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.1-2.pgdg12+1_amd64.deb
+@ d12.aarch64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.2-1.pgdg12+1_arm64.deb pgdg 3.5.2 122.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.2-1.pgdg12+1_arm64.deb
 @ d12.aarch64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.1-2.pgdg12+2_arm64.deb pgdg 3.5.1 122.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.1-2.pgdg12+2_arm64.deb
 @ d12.aarch64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.1-2.pgdg12+1_arm64.deb pgdg 3.5.1 122.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.1-2.pgdg12+1_arm64.deb
+@ d13.x86_64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.2-1.pgdg13+1_amd64.deb pgdg 3.5.2 123.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.2-1.pgdg13+1_amd64.deb
 @ d13.x86_64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.1-2.pgdg13+2_amd64.deb pgdg 3.5.1 123.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.1-2.pgdg13+2_amd64.deb
 @ d13.x86_64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.1-2.pgdg13+1_amd64.deb pgdg 3.5.1 123.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.1-2.pgdg13+1_amd64.deb
+@ d13.aarch64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.2-1.pgdg13+1_arm64.deb pgdg 3.5.2 122.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.2-1.pgdg13+1_arm64.deb
 @ d13.aarch64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.1-2.pgdg13+2_arm64.deb pgdg 3.5.1 122.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.1-2.pgdg13+2_arm64.deb
 @ d13.aarch64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.1-2.pgdg13+1_arm64.deb pgdg 3.5.1 122.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.1-2.pgdg13+1_arm64.deb
+@ u22.x86_64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.2-1.pgdg22.04+1_amd64.deb pgdg 3.5.2 144.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.2-1.pgdg22.04+1_amd64.deb
 @ u22.x86_64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.1-2.pgdg22.04+2_amd64.deb pgdg 3.5.1 143.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.1-2.pgdg22.04+2_amd64.deb
 @ u22.x86_64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.1-2.pgdg22.04+1_amd64.deb pgdg 3.5.1 143.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.1-2.pgdg22.04+1_amd64.deb
+@ u22.aarch64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.2-1.pgdg22.04+1_arm64.deb pgdg 3.5.2 142.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.2-1.pgdg22.04+1_arm64.deb
 @ u22.aarch64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.1-2.pgdg22.04+2_arm64.deb pgdg 3.5.1 142.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.1-2.pgdg22.04+2_arm64.deb
 @ u22.aarch64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.1-2.pgdg22.04+1_arm64.deb pgdg 3.5.1 142.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.1-2.pgdg22.04+1_arm64.deb
+@ u24.x86_64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.2-1.pgdg24.04+1_amd64.deb pgdg 3.5.2 123.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.2-1.pgdg24.04+1_amd64.deb
 @ u24.x86_64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.1-2.pgdg24.04+2_amd64.deb pgdg 3.5.1 123.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.1-2.pgdg24.04+2_amd64.deb
 @ u24.x86_64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.1-2.pgdg24.04+1_amd64.deb pgdg 3.5.1 123.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.1-2.pgdg24.04+1_amd64.deb
+@ u24.aarch64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.2-1.pgdg24.04+1_arm64.deb pgdg 3.5.2 122.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.2-1.pgdg24.04+1_arm64.deb
 @ u24.aarch64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.1-2.pgdg24.04+2_arm64.deb pgdg 3.5.1 122.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.1-2.pgdg24.04+2_arm64.deb
 @ u24.aarch64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.1-2.pgdg24.04+1_arm64.deb pgdg 3.5.1 122.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.1-2.pgdg24.04+1_arm64.deb
+@ u26.x86_64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.2-1.pgdg26.04+1_amd64.deb pgdg 3.5.2 122.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.2-1.pgdg26.04+1_amd64.deb
 @ u26.x86_64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.1-2.pgdg26.04+2_amd64.deb pgdg 3.5.1 122.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.1-2.pgdg26.04+2_amd64.deb
 @ u26.x86_64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.1-2.pgdg26.04+1_amd64.deb pgdg 3.5.1 122.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.1-2.pgdg26.04+1_amd64.deb
+@ u26.aarch64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.2-1.pgdg26.04+1_arm64.deb pgdg 3.5.2 121.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.2-1.pgdg26.04+1_arm64.deb
 @ u26.aarch64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.1-2.pgdg26.04+2_arm64.deb pgdg 3.5.1 121.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.1-2.pgdg26.04+2_arm64.deb
 @ u26.aarch64 16 postgresql-16-pgq3 postgresql-16-pgq3_3.5.1-2.pgdg26.04+1_arm64.deb pgdg 3.5.1 122.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-16-pgq3_3.5.1-2.pgdg26.04+1_arm64.deb
 @ el8.x86_64 15 pgq_15 pgq_15-3.5.2-4PGDG.rhel8.10.x86_64.rpm pgdg 3.5.2 55.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/pgq_15-3.5.2-4PGDG.rhel8.10.x86_64.rpm
@@ -186,24 +226,34 @@ weight: 2650
 @ el10.aarch64 15 pgq_15 pgq_15-3.5.2-4PGDG.rhel10.2.aarch64.rpm pgdg 3.5.2 53.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgq_15-3.5.2-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pgq_15 pgq_15-3.5.1-6PGDG.rhel10.2.aarch64.rpm pgdg 3.5.1 52.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgq_15-3.5.1-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pgq_15 pgq_15-3.5.1-4PGDG.rhel10.aarch64.rpm pgdg 3.5.1 53.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgq_15-3.5.1-4PGDG.rhel10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.2-1.pgdg12+1_amd64.deb pgdg 3.5.2 124.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.2-1.pgdg12+1_amd64.deb
 @ d12.x86_64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.1-2.pgdg12+2_amd64.deb pgdg 3.5.1 124.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.1-2.pgdg12+2_amd64.deb
 @ d12.x86_64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.1-2.pgdg12+1_amd64.deb pgdg 3.5.1 124.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.1-2.pgdg12+1_amd64.deb
+@ d12.aarch64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.2-1.pgdg12+1_arm64.deb pgdg 3.5.2 123.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.2-1.pgdg12+1_arm64.deb
 @ d12.aarch64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.1-2.pgdg12+2_arm64.deb pgdg 3.5.1 123.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.1-2.pgdg12+2_arm64.deb
 @ d12.aarch64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.1-2.pgdg12+1_arm64.deb pgdg 3.5.1 123.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.1-2.pgdg12+1_arm64.deb
+@ d13.x86_64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.2-1.pgdg13+1_amd64.deb pgdg 3.5.2 124.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.2-1.pgdg13+1_amd64.deb
 @ d13.x86_64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.1-2.pgdg13+2_amd64.deb pgdg 3.5.1 124.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.1-2.pgdg13+2_amd64.deb
 @ d13.x86_64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.1-2.pgdg13+1_amd64.deb pgdg 3.5.1 124.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.1-2.pgdg13+1_amd64.deb
+@ d13.aarch64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.2-1.pgdg13+1_arm64.deb pgdg 3.5.2 123.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.2-1.pgdg13+1_arm64.deb
 @ d13.aarch64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.1-2.pgdg13+2_arm64.deb pgdg 3.5.1 123.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.1-2.pgdg13+2_arm64.deb
 @ d13.aarch64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.1-2.pgdg13+1_arm64.deb pgdg 3.5.1 123.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.1-2.pgdg13+1_arm64.deb
+@ u22.x86_64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.2-1.pgdg22.04+1_amd64.deb pgdg 3.5.2 144.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.2-1.pgdg22.04+1_amd64.deb
 @ u22.x86_64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.1-2.pgdg22.04+2_amd64.deb pgdg 3.5.1 144.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.1-2.pgdg22.04+2_amd64.deb
 @ u22.x86_64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.1-2.pgdg22.04+1_amd64.deb pgdg 3.5.1 144.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.1-2.pgdg22.04+1_amd64.deb
+@ u22.aarch64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.2-1.pgdg22.04+1_arm64.deb pgdg 3.5.2 143.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.2-1.pgdg22.04+1_arm64.deb
 @ u22.aarch64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.1-2.pgdg22.04+2_arm64.deb pgdg 3.5.1 143.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.1-2.pgdg22.04+2_arm64.deb
 @ u22.aarch64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.1-2.pgdg22.04+1_arm64.deb pgdg 3.5.1 142.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.1-2.pgdg22.04+1_arm64.deb
+@ u24.x86_64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.2-1.pgdg24.04+1_amd64.deb pgdg 3.5.2 124.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.2-1.pgdg24.04+1_amd64.deb
 @ u24.x86_64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.1-2.pgdg24.04+2_amd64.deb pgdg 3.5.1 124.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.1-2.pgdg24.04+2_amd64.deb
 @ u24.x86_64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.1-2.pgdg24.04+1_amd64.deb pgdg 3.5.1 124.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.1-2.pgdg24.04+1_amd64.deb
+@ u24.aarch64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.2-1.pgdg24.04+1_arm64.deb pgdg 3.5.2 123.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.2-1.pgdg24.04+1_arm64.deb
 @ u24.aarch64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.1-2.pgdg24.04+2_arm64.deb pgdg 3.5.1 123.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.1-2.pgdg24.04+2_arm64.deb
 @ u24.aarch64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.1-2.pgdg24.04+1_arm64.deb pgdg 3.5.1 123.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.1-2.pgdg24.04+1_arm64.deb
+@ u26.x86_64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.2-1.pgdg26.04+1_amd64.deb pgdg 3.5.2 123.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.2-1.pgdg26.04+1_amd64.deb
 @ u26.x86_64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.1-2.pgdg26.04+2_amd64.deb pgdg 3.5.1 123.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.1-2.pgdg26.04+2_amd64.deb
 @ u26.x86_64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.1-2.pgdg26.04+1_amd64.deb pgdg 3.5.1 123.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.1-2.pgdg26.04+1_amd64.deb
+@ u26.aarch64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.2-1.pgdg26.04+1_arm64.deb pgdg 3.5.2 122.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.2-1.pgdg26.04+1_arm64.deb
 @ u26.aarch64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.1-2.pgdg26.04+2_arm64.deb pgdg 3.5.1 122.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.1-2.pgdg26.04+2_arm64.deb
 @ u26.aarch64 15 postgresql-15-pgq3 postgresql-15-pgq3_3.5.1-2.pgdg26.04+1_arm64.deb pgdg 3.5.1 122.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq/postgresql-15-pgq3_3.5.1-2.pgdg26.04+1_arm64.deb
 {{< /pgext_matrix >}}
@@ -228,7 +278,7 @@ pig repo add pgdg -u          # 添加 PGDG 仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pgq;          # 当前活跃 PG 版本安装
+pig install pgq
 ```
 
 ```bash {tab="pig" value="pig"}

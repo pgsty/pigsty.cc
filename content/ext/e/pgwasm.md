@@ -46,8 +46,8 @@ weight: 3150
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#lang) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.0` | {{< pgvers "19,18,17,16,15" >}} | `pgwasm` | - |
-| [**RPM**](/ext/rpm#lang) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.0` | {{< pgvers "18,17,16,15" >}} | `pgwasm_$v` | - |
-| [**DEB**](/ext/deb#lang) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.0` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pgwasm` | - |
+| [**RPM**](/ext/rpm#lang) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.0` | {{< pgvers "19,18,17,16,15" >}} | `pgwasm_$v` | - |
+| [**DEB**](/ext/deb#lang) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pgwasm` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,84 +55,98 @@ weight: 3150
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+@ el9.x86_64 19 pgwasm_19 pgwasm_19-0.1.0-2PGSTY.el9.x86_64.rpm pigsty 0.1.0 8.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgwasm_19-0.1.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pgwasm_19 pgwasm_19-0.1.0-2PGSTY.el9.aarch64.rpm pigsty 0.1.0 7.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgwasm_19-0.1.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pgwasm_19 pgwasm_19-0.1.0-2PGSTY.el10.x86_64.rpm pigsty 0.1.0 8.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgwasm_19-0.1.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pgwasm_19 pgwasm_19-0.1.0-2PGSTY.el10.aarch64.rpm pigsty 0.1.0 7.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgwasm_19-0.1.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pgwasm postgresql-19-pgwasm_0.1.0-2PGSTY~bookworm_amd64.deb pigsty 0.1.0 5.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgwasm/postgresql-19-pgwasm_0.1.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pgwasm postgresql-19-pgwasm_0.1.0-2PGSTY~bookworm_arm64.deb pigsty 0.1.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgwasm/postgresql-19-pgwasm_0.1.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pgwasm postgresql-19-pgwasm_0.1.0-2PGSTY~trixie_amd64.deb pigsty 0.1.0 5.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgwasm/postgresql-19-pgwasm_0.1.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pgwasm postgresql-19-pgwasm_0.1.0-2PGSTY~trixie_arm64.deb pigsty 0.1.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgwasm/postgresql-19-pgwasm_0.1.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pgwasm postgresql-19-pgwasm_0.1.0-2PGSTY~jammy_amd64.deb pigsty 0.1.0 6.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgwasm/postgresql-19-pgwasm_0.1.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pgwasm postgresql-19-pgwasm_0.1.0-2PGSTY~jammy_arm64.deb pigsty 0.1.0 5.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgwasm/postgresql-19-pgwasm_0.1.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pgwasm postgresql-19-pgwasm_0.1.0-2PGSTY~noble_amd64.deb pigsty 0.1.0 6.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgwasm/postgresql-19-pgwasm_0.1.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pgwasm postgresql-19-pgwasm_0.1.0-2PGSTY~noble_arm64.deb pigsty 0.1.0 5.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgwasm/postgresql-19-pgwasm_0.1.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pgwasm postgresql-19-pgwasm_0.1.0-2PGSTY~resolute_amd64.deb pigsty 0.1.0 6.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgwasm/postgresql-19-pgwasm_0.1.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pgwasm postgresql-19-pgwasm_0.1.0-2PGSTY~resolute_arm64.deb pigsty 0.1.0 5.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgwasm/postgresql-19-pgwasm_0.1.0-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pgwasm_18 pgwasm_18-0.1.0-1PIGSTY.el8.x86_64.rpm pigsty 0.1.0 7.3MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgwasm_18-0.1.0-1PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pgwasm_18 pgwasm_18-0.1.0-1PIGSTY.el8.aarch64.rpm pigsty 0.1.0 6.0MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgwasm_18-0.1.0-1PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pgwasm_18 pgwasm_18-0.1.0-1PIGSTY.el9.x86_64.rpm pigsty 0.1.0 7.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgwasm_18-0.1.0-1PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pgwasm_18 pgwasm_18-0.1.0-1PIGSTY.el9.aarch64.rpm pigsty 0.1.0 6.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgwasm_18-0.1.0-1PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pgwasm_18 pgwasm_18-0.1.0-1PIGSTY.el10.x86_64.rpm pigsty 0.1.0 7.0MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgwasm_18-0.1.0-1PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pgwasm_18 pgwasm_18-0.1.0-1PIGSTY.el10.aarch64.rpm pigsty 0.1.0 6.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgwasm_18-0.1.0-1PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pgwasm postgresql-18-pgwasm_0.1.0-1PIGSTY~bookworm_amd64.deb pigsty 0.1.0 6.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgwasm/postgresql-18-pgwasm_0.1.0-1PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pgwasm postgresql-18-pgwasm_0.1.0-1PIGSTY~bookworm_arm64.deb pigsty 0.1.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgwasm/postgresql-18-pgwasm_0.1.0-1PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pgwasm postgresql-18-pgwasm_0.1.0-1PIGSTY~trixie_amd64.deb pigsty 0.1.0 6.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgwasm/postgresql-18-pgwasm_0.1.0-1PIGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pgwasm postgresql-18-pgwasm_0.1.0-1PIGSTY~trixie_arm64.deb pigsty 0.1.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgwasm/postgresql-18-pgwasm_0.1.0-1PIGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pgwasm postgresql-18-pgwasm_0.1.0-1PIGSTY~jammy_amd64.deb pigsty 0.1.0 6.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgwasm/postgresql-18-pgwasm_0.1.0-1PIGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pgwasm postgresql-18-pgwasm_0.1.0-1PIGSTY~jammy_arm64.deb pigsty 0.1.0 5.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgwasm/postgresql-18-pgwasm_0.1.0-1PIGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pgwasm postgresql-18-pgwasm_0.1.0-1PIGSTY~noble_amd64.deb pigsty 0.1.0 6.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgwasm/postgresql-18-pgwasm_0.1.0-1PIGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pgwasm postgresql-18-pgwasm_0.1.0-1PIGSTY~noble_arm64.deb pigsty 0.1.0 5.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgwasm/postgresql-18-pgwasm_0.1.0-1PIGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pgwasm postgresql-18-pgwasm_0.1.0-1PIGSTY~resolute_amd64.deb pigsty 0.1.0 6.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgwasm/postgresql-18-pgwasm_0.1.0-1PIGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pgwasm postgresql-18-pgwasm_0.1.0-1PIGSTY~resolute_arm64.deb pigsty 0.1.0 5.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgwasm/postgresql-18-pgwasm_0.1.0-1PIGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pgwasm_18 pgwasm_18-0.1.0-2PGSTY.el9.x86_64.rpm pigsty 0.1.0 8.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgwasm_18-0.1.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pgwasm_18 pgwasm_18-0.1.0-2PGSTY.el9.aarch64.rpm pigsty 0.1.0 7.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgwasm_18-0.1.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pgwasm_18 pgwasm_18-0.1.0-2PGSTY.el10.x86_64.rpm pigsty 0.1.0 8.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgwasm_18-0.1.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pgwasm_18 pgwasm_18-0.1.0-2PGSTY.el10.aarch64.rpm pigsty 0.1.0 7.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgwasm_18-0.1.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pgwasm postgresql-18-pgwasm_0.1.0-2PGSTY~bookworm_amd64.deb pigsty 0.1.0 5.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgwasm/postgresql-18-pgwasm_0.1.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pgwasm postgresql-18-pgwasm_0.1.0-2PGSTY~bookworm_arm64.deb pigsty 0.1.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgwasm/postgresql-18-pgwasm_0.1.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pgwasm postgresql-18-pgwasm_0.1.0-2PGSTY~trixie_amd64.deb pigsty 0.1.0 5.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgwasm/postgresql-18-pgwasm_0.1.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pgwasm postgresql-18-pgwasm_0.1.0-2PGSTY~trixie_arm64.deb pigsty 0.1.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgwasm/postgresql-18-pgwasm_0.1.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pgwasm postgresql-18-pgwasm_0.1.0-2PGSTY~jammy_amd64.deb pigsty 0.1.0 6.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgwasm/postgresql-18-pgwasm_0.1.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pgwasm postgresql-18-pgwasm_0.1.0-2PGSTY~jammy_arm64.deb pigsty 0.1.0 5.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgwasm/postgresql-18-pgwasm_0.1.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pgwasm postgresql-18-pgwasm_0.1.0-2PGSTY~noble_amd64.deb pigsty 0.1.0 6.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgwasm/postgresql-18-pgwasm_0.1.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pgwasm postgresql-18-pgwasm_0.1.0-2PGSTY~noble_arm64.deb pigsty 0.1.0 5.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgwasm/postgresql-18-pgwasm_0.1.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pgwasm postgresql-18-pgwasm_0.1.0-2PGSTY~resolute_amd64.deb pigsty 0.1.0 6.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgwasm/postgresql-18-pgwasm_0.1.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pgwasm postgresql-18-pgwasm_0.1.0-2PGSTY~resolute_arm64.deb pigsty 0.1.0 5.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgwasm/postgresql-18-pgwasm_0.1.0-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pgwasm_17 pgwasm_17-0.1.0-1PIGSTY.el8.x86_64.rpm pigsty 0.1.0 7.3MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgwasm_17-0.1.0-1PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pgwasm_17 pgwasm_17-0.1.0-1PIGSTY.el8.aarch64.rpm pigsty 0.1.0 6.0MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgwasm_17-0.1.0-1PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pgwasm_17 pgwasm_17-0.1.0-1PIGSTY.el9.x86_64.rpm pigsty 0.1.0 7.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgwasm_17-0.1.0-1PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pgwasm_17 pgwasm_17-0.1.0-1PIGSTY.el9.aarch64.rpm pigsty 0.1.0 6.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgwasm_17-0.1.0-1PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pgwasm_17 pgwasm_17-0.1.0-1PIGSTY.el10.x86_64.rpm pigsty 0.1.0 7.0MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgwasm_17-0.1.0-1PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pgwasm_17 pgwasm_17-0.1.0-1PIGSTY.el10.aarch64.rpm pigsty 0.1.0 6.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgwasm_17-0.1.0-1PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pgwasm postgresql-17-pgwasm_0.1.0-1PIGSTY~bookworm_amd64.deb pigsty 0.1.0 6.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgwasm/postgresql-17-pgwasm_0.1.0-1PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pgwasm postgresql-17-pgwasm_0.1.0-1PIGSTY~bookworm_arm64.deb pigsty 0.1.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgwasm/postgresql-17-pgwasm_0.1.0-1PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pgwasm postgresql-17-pgwasm_0.1.0-1PIGSTY~trixie_amd64.deb pigsty 0.1.0 6.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgwasm/postgresql-17-pgwasm_0.1.0-1PIGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pgwasm postgresql-17-pgwasm_0.1.0-1PIGSTY~trixie_arm64.deb pigsty 0.1.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgwasm/postgresql-17-pgwasm_0.1.0-1PIGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pgwasm postgresql-17-pgwasm_0.1.0-1PIGSTY~jammy_amd64.deb pigsty 0.1.0 6.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgwasm/postgresql-17-pgwasm_0.1.0-1PIGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pgwasm postgresql-17-pgwasm_0.1.0-1PIGSTY~jammy_arm64.deb pigsty 0.1.0 5.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgwasm/postgresql-17-pgwasm_0.1.0-1PIGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pgwasm postgresql-17-pgwasm_0.1.0-1PIGSTY~noble_amd64.deb pigsty 0.1.0 6.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgwasm/postgresql-17-pgwasm_0.1.0-1PIGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pgwasm postgresql-17-pgwasm_0.1.0-1PIGSTY~noble_arm64.deb pigsty 0.1.0 5.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgwasm/postgresql-17-pgwasm_0.1.0-1PIGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pgwasm postgresql-17-pgwasm_0.1.0-1PIGSTY~resolute_amd64.deb pigsty 0.1.0 6.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgwasm/postgresql-17-pgwasm_0.1.0-1PIGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pgwasm postgresql-17-pgwasm_0.1.0-1PIGSTY~resolute_arm64.deb pigsty 0.1.0 5.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgwasm/postgresql-17-pgwasm_0.1.0-1PIGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pgwasm_17 pgwasm_17-0.1.0-2PGSTY.el9.x86_64.rpm pigsty 0.1.0 8.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgwasm_17-0.1.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pgwasm_17 pgwasm_17-0.1.0-2PGSTY.el9.aarch64.rpm pigsty 0.1.0 7.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgwasm_17-0.1.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pgwasm_17 pgwasm_17-0.1.0-2PGSTY.el10.x86_64.rpm pigsty 0.1.0 8.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgwasm_17-0.1.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pgwasm_17 pgwasm_17-0.1.0-2PGSTY.el10.aarch64.rpm pigsty 0.1.0 7.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgwasm_17-0.1.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pgwasm postgresql-17-pgwasm_0.1.0-2PGSTY~bookworm_amd64.deb pigsty 0.1.0 5.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgwasm/postgresql-17-pgwasm_0.1.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pgwasm postgresql-17-pgwasm_0.1.0-2PGSTY~bookworm_arm64.deb pigsty 0.1.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgwasm/postgresql-17-pgwasm_0.1.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pgwasm postgresql-17-pgwasm_0.1.0-2PGSTY~trixie_amd64.deb pigsty 0.1.0 5.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgwasm/postgresql-17-pgwasm_0.1.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pgwasm postgresql-17-pgwasm_0.1.0-2PGSTY~trixie_arm64.deb pigsty 0.1.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgwasm/postgresql-17-pgwasm_0.1.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pgwasm postgresql-17-pgwasm_0.1.0-2PGSTY~jammy_amd64.deb pigsty 0.1.0 6.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgwasm/postgresql-17-pgwasm_0.1.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pgwasm postgresql-17-pgwasm_0.1.0-2PGSTY~jammy_arm64.deb pigsty 0.1.0 5.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgwasm/postgresql-17-pgwasm_0.1.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pgwasm postgresql-17-pgwasm_0.1.0-2PGSTY~noble_amd64.deb pigsty 0.1.0 6.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgwasm/postgresql-17-pgwasm_0.1.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pgwasm postgresql-17-pgwasm_0.1.0-2PGSTY~noble_arm64.deb pigsty 0.1.0 5.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgwasm/postgresql-17-pgwasm_0.1.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pgwasm postgresql-17-pgwasm_0.1.0-2PGSTY~resolute_amd64.deb pigsty 0.1.0 6.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgwasm/postgresql-17-pgwasm_0.1.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pgwasm postgresql-17-pgwasm_0.1.0-2PGSTY~resolute_arm64.deb pigsty 0.1.0 5.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgwasm/postgresql-17-pgwasm_0.1.0-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pgwasm_16 pgwasm_16-0.1.0-1PIGSTY.el8.x86_64.rpm pigsty 0.1.0 7.3MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgwasm_16-0.1.0-1PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pgwasm_16 pgwasm_16-0.1.0-1PIGSTY.el8.aarch64.rpm pigsty 0.1.0 6.0MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgwasm_16-0.1.0-1PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pgwasm_16 pgwasm_16-0.1.0-1PIGSTY.el9.x86_64.rpm pigsty 0.1.0 7.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgwasm_16-0.1.0-1PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pgwasm_16 pgwasm_16-0.1.0-1PIGSTY.el9.aarch64.rpm pigsty 0.1.0 6.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgwasm_16-0.1.0-1PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pgwasm_16 pgwasm_16-0.1.0-1PIGSTY.el10.x86_64.rpm pigsty 0.1.0 7.0MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgwasm_16-0.1.0-1PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pgwasm_16 pgwasm_16-0.1.0-1PIGSTY.el10.aarch64.rpm pigsty 0.1.0 6.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgwasm_16-0.1.0-1PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pgwasm postgresql-16-pgwasm_0.1.0-1PIGSTY~bookworm_amd64.deb pigsty 0.1.0 6.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgwasm/postgresql-16-pgwasm_0.1.0-1PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pgwasm postgresql-16-pgwasm_0.1.0-1PIGSTY~bookworm_arm64.deb pigsty 0.1.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgwasm/postgresql-16-pgwasm_0.1.0-1PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pgwasm postgresql-16-pgwasm_0.1.0-1PIGSTY~trixie_amd64.deb pigsty 0.1.0 6.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgwasm/postgresql-16-pgwasm_0.1.0-1PIGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pgwasm postgresql-16-pgwasm_0.1.0-1PIGSTY~trixie_arm64.deb pigsty 0.1.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgwasm/postgresql-16-pgwasm_0.1.0-1PIGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pgwasm postgresql-16-pgwasm_0.1.0-1PIGSTY~jammy_amd64.deb pigsty 0.1.0 6.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgwasm/postgresql-16-pgwasm_0.1.0-1PIGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pgwasm postgresql-16-pgwasm_0.1.0-1PIGSTY~jammy_arm64.deb pigsty 0.1.0 5.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgwasm/postgresql-16-pgwasm_0.1.0-1PIGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pgwasm postgresql-16-pgwasm_0.1.0-1PIGSTY~noble_amd64.deb pigsty 0.1.0 6.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgwasm/postgresql-16-pgwasm_0.1.0-1PIGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pgwasm postgresql-16-pgwasm_0.1.0-1PIGSTY~noble_arm64.deb pigsty 0.1.0 5.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgwasm/postgresql-16-pgwasm_0.1.0-1PIGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pgwasm postgresql-16-pgwasm_0.1.0-1PIGSTY~resolute_amd64.deb pigsty 0.1.0 6.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgwasm/postgresql-16-pgwasm_0.1.0-1PIGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pgwasm postgresql-16-pgwasm_0.1.0-1PIGSTY~resolute_arm64.deb pigsty 0.1.0 5.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgwasm/postgresql-16-pgwasm_0.1.0-1PIGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pgwasm_16 pgwasm_16-0.1.0-2PGSTY.el9.x86_64.rpm pigsty 0.1.0 8.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgwasm_16-0.1.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pgwasm_16 pgwasm_16-0.1.0-2PGSTY.el9.aarch64.rpm pigsty 0.1.0 7.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgwasm_16-0.1.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pgwasm_16 pgwasm_16-0.1.0-2PGSTY.el10.x86_64.rpm pigsty 0.1.0 8.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgwasm_16-0.1.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pgwasm_16 pgwasm_16-0.1.0-2PGSTY.el10.aarch64.rpm pigsty 0.1.0 7.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgwasm_16-0.1.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pgwasm postgresql-16-pgwasm_0.1.0-2PGSTY~bookworm_amd64.deb pigsty 0.1.0 5.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgwasm/postgresql-16-pgwasm_0.1.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pgwasm postgresql-16-pgwasm_0.1.0-2PGSTY~bookworm_arm64.deb pigsty 0.1.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgwasm/postgresql-16-pgwasm_0.1.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pgwasm postgresql-16-pgwasm_0.1.0-2PGSTY~trixie_amd64.deb pigsty 0.1.0 5.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgwasm/postgresql-16-pgwasm_0.1.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pgwasm postgresql-16-pgwasm_0.1.0-2PGSTY~trixie_arm64.deb pigsty 0.1.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgwasm/postgresql-16-pgwasm_0.1.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pgwasm postgresql-16-pgwasm_0.1.0-2PGSTY~jammy_amd64.deb pigsty 0.1.0 6.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgwasm/postgresql-16-pgwasm_0.1.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pgwasm postgresql-16-pgwasm_0.1.0-2PGSTY~jammy_arm64.deb pigsty 0.1.0 5.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgwasm/postgresql-16-pgwasm_0.1.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pgwasm postgresql-16-pgwasm_0.1.0-2PGSTY~noble_amd64.deb pigsty 0.1.0 6.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgwasm/postgresql-16-pgwasm_0.1.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pgwasm postgresql-16-pgwasm_0.1.0-2PGSTY~noble_arm64.deb pigsty 0.1.0 5.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgwasm/postgresql-16-pgwasm_0.1.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pgwasm postgresql-16-pgwasm_0.1.0-2PGSTY~resolute_amd64.deb pigsty 0.1.0 6.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgwasm/postgresql-16-pgwasm_0.1.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pgwasm postgresql-16-pgwasm_0.1.0-2PGSTY~resolute_arm64.deb pigsty 0.1.0 5.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgwasm/postgresql-16-pgwasm_0.1.0-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pgwasm_15 pgwasm_15-0.1.0-1PIGSTY.el8.x86_64.rpm pigsty 0.1.0 7.3MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgwasm_15-0.1.0-1PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pgwasm_15 pgwasm_15-0.1.0-1PIGSTY.el8.aarch64.rpm pigsty 0.1.0 6.0MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgwasm_15-0.1.0-1PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pgwasm_15 pgwasm_15-0.1.0-1PIGSTY.el9.x86_64.rpm pigsty 0.1.0 7.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgwasm_15-0.1.0-1PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pgwasm_15 pgwasm_15-0.1.0-1PIGSTY.el9.aarch64.rpm pigsty 0.1.0 6.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgwasm_15-0.1.0-1PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pgwasm_15 pgwasm_15-0.1.0-1PIGSTY.el10.x86_64.rpm pigsty 0.1.0 7.0MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgwasm_15-0.1.0-1PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pgwasm_15 pgwasm_15-0.1.0-1PIGSTY.el10.aarch64.rpm pigsty 0.1.0 6.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgwasm_15-0.1.0-1PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pgwasm postgresql-15-pgwasm_0.1.0-1PIGSTY~bookworm_amd64.deb pigsty 0.1.0 6.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgwasm/postgresql-15-pgwasm_0.1.0-1PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pgwasm postgresql-15-pgwasm_0.1.0-1PIGSTY~bookworm_arm64.deb pigsty 0.1.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgwasm/postgresql-15-pgwasm_0.1.0-1PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pgwasm postgresql-15-pgwasm_0.1.0-1PIGSTY~trixie_amd64.deb pigsty 0.1.0 6.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgwasm/postgresql-15-pgwasm_0.1.0-1PIGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pgwasm postgresql-15-pgwasm_0.1.0-1PIGSTY~trixie_arm64.deb pigsty 0.1.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgwasm/postgresql-15-pgwasm_0.1.0-1PIGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pgwasm postgresql-15-pgwasm_0.1.0-1PIGSTY~jammy_amd64.deb pigsty 0.1.0 6.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgwasm/postgresql-15-pgwasm_0.1.0-1PIGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pgwasm postgresql-15-pgwasm_0.1.0-1PIGSTY~jammy_arm64.deb pigsty 0.1.0 5.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgwasm/postgresql-15-pgwasm_0.1.0-1PIGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pgwasm postgresql-15-pgwasm_0.1.0-1PIGSTY~noble_amd64.deb pigsty 0.1.0 6.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgwasm/postgresql-15-pgwasm_0.1.0-1PIGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pgwasm postgresql-15-pgwasm_0.1.0-1PIGSTY~noble_arm64.deb pigsty 0.1.0 5.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgwasm/postgresql-15-pgwasm_0.1.0-1PIGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pgwasm postgresql-15-pgwasm_0.1.0-1PIGSTY~resolute_amd64.deb pigsty 0.1.0 6.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgwasm/postgresql-15-pgwasm_0.1.0-1PIGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pgwasm postgresql-15-pgwasm_0.1.0-1PIGSTY~resolute_arm64.deb pigsty 0.1.0 5.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgwasm/postgresql-15-pgwasm_0.1.0-1PIGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pgwasm_15 pgwasm_15-0.1.0-2PGSTY.el9.x86_64.rpm pigsty 0.1.0 8.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgwasm_15-0.1.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pgwasm_15 pgwasm_15-0.1.0-2PGSTY.el9.aarch64.rpm pigsty 0.1.0 7.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgwasm_15-0.1.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pgwasm_15 pgwasm_15-0.1.0-2PGSTY.el10.x86_64.rpm pigsty 0.1.0 8.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgwasm_15-0.1.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pgwasm_15 pgwasm_15-0.1.0-2PGSTY.el10.aarch64.rpm pigsty 0.1.0 7.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgwasm_15-0.1.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pgwasm postgresql-15-pgwasm_0.1.0-2PGSTY~bookworm_amd64.deb pigsty 0.1.0 5.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgwasm/postgresql-15-pgwasm_0.1.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pgwasm postgresql-15-pgwasm_0.1.0-2PGSTY~bookworm_arm64.deb pigsty 0.1.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgwasm/postgresql-15-pgwasm_0.1.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pgwasm postgresql-15-pgwasm_0.1.0-2PGSTY~trixie_amd64.deb pigsty 0.1.0 5.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgwasm/postgresql-15-pgwasm_0.1.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pgwasm postgresql-15-pgwasm_0.1.0-2PGSTY~trixie_arm64.deb pigsty 0.1.0 4.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgwasm/postgresql-15-pgwasm_0.1.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pgwasm postgresql-15-pgwasm_0.1.0-2PGSTY~jammy_amd64.deb pigsty 0.1.0 6.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgwasm/postgresql-15-pgwasm_0.1.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pgwasm postgresql-15-pgwasm_0.1.0-2PGSTY~jammy_arm64.deb pigsty 0.1.0 5.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgwasm/postgresql-15-pgwasm_0.1.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pgwasm postgresql-15-pgwasm_0.1.0-2PGSTY~noble_amd64.deb pigsty 0.1.0 6.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgwasm/postgresql-15-pgwasm_0.1.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pgwasm postgresql-15-pgwasm_0.1.0-2PGSTY~noble_arm64.deb pigsty 0.1.0 5.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgwasm/postgresql-15-pgwasm_0.1.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pgwasm postgresql-15-pgwasm_0.1.0-2PGSTY~resolute_amd64.deb pigsty 0.1.0 6.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgwasm/postgresql-15-pgwasm_0.1.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pgwasm postgresql-15-pgwasm_0.1.0-2PGSTY~resolute_arm64.deb pigsty 0.1.0 5.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgwasm/postgresql-15-pgwasm_0.1.0-2PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -155,7 +169,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pgwasm;          # 当前活跃 PG 版本安装
+pig install pgwasm
 ```
 
 ```bash {tab="pig" value="pig"}

@@ -43,8 +43,8 @@ weight: 7080
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.1` | {{< pgvers "19,18,17,16,15" >}} | `pgsmcrypto` | - |
-| [**RPM**](/ext/rpm#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.1` | {{< pgvers "18,17,16,15" >}} | `pgsmcrypto_$v` | - |
-| [**DEB**](/ext/deb#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.1` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pgsmcrypto` | - |
+| [**RPM**](/ext/rpm#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.1` | {{< pgvers "19,18,17,16,15" >}} | `pgsmcrypto_$v` | - |
+| [**DEB**](/ext/deb#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.1` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pgsmcrypto` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -52,84 +52,98 @@ weight: 7080
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
+@ el9.x86_64 19 pgsmcrypto_19 pgsmcrypto_19-0.1.1-4PGSTY.el9.x86_64.rpm pigsty 0.1.1 1.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgsmcrypto_19-0.1.1-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pgsmcrypto_19 pgsmcrypto_19-0.1.1-4PGSTY.el9.aarch64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgsmcrypto_19-0.1.1-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pgsmcrypto_19 pgsmcrypto_19-0.1.1-4PGSTY.el10.x86_64.rpm pigsty 0.1.1 1.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgsmcrypto_19-0.1.1-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pgsmcrypto_19 pgsmcrypto_19-0.1.1-4PGSTY.el10.aarch64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgsmcrypto_19-0.1.1-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pgsmcrypto postgresql-19-pgsmcrypto_0.1.1-4PGSTY~bookworm_amd64.deb pigsty 0.1.1 1.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-19-pgsmcrypto_0.1.1-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pgsmcrypto postgresql-19-pgsmcrypto_0.1.1-4PGSTY~bookworm_arm64.deb pigsty 0.1.1 986.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-19-pgsmcrypto_0.1.1-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pgsmcrypto postgresql-19-pgsmcrypto_0.1.1-4PGSTY~trixie_amd64.deb pigsty 0.1.1 1.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-19-pgsmcrypto_0.1.1-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pgsmcrypto postgresql-19-pgsmcrypto_0.1.1-4PGSTY~trixie_arm64.deb pigsty 0.1.1 988.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-19-pgsmcrypto_0.1.1-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pgsmcrypto postgresql-19-pgsmcrypto_0.1.1-4PGSTY~jammy_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-19-pgsmcrypto_0.1.1-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pgsmcrypto postgresql-19-pgsmcrypto_0.1.1-4PGSTY~jammy_arm64.deb pigsty 0.1.1 1.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-19-pgsmcrypto_0.1.1-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pgsmcrypto postgresql-19-pgsmcrypto_0.1.1-4PGSTY~noble_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-19-pgsmcrypto_0.1.1-4PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pgsmcrypto postgresql-19-pgsmcrypto_0.1.1-4PGSTY~noble_arm64.deb pigsty 0.1.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-19-pgsmcrypto_0.1.1-4PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pgsmcrypto postgresql-19-pgsmcrypto_0.1.1-4PGSTY~resolute_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-19-pgsmcrypto_0.1.1-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pgsmcrypto postgresql-19-pgsmcrypto_0.1.1-4PGSTY~resolute_arm64.deb pigsty 0.1.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-19-pgsmcrypto_0.1.1-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pgsmcrypto_18 pgsmcrypto_18-0.1.1-3PIGSTY.el8.x86_64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgsmcrypto_18-0.1.1-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pgsmcrypto_18 pgsmcrypto_18-0.1.1-3PIGSTY.el8.aarch64.rpm pigsty 0.1.1 1.4MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgsmcrypto_18-0.1.1-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pgsmcrypto_18 pgsmcrypto_18-0.1.1-3PIGSTY.el9.x86_64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgsmcrypto_18-0.1.1-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pgsmcrypto_18 pgsmcrypto_18-0.1.1-3PIGSTY.el9.aarch64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgsmcrypto_18-0.1.1-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pgsmcrypto_18 pgsmcrypto_18-0.1.1-3PIGSTY.el10.x86_64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgsmcrypto_18-0.1.1-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pgsmcrypto_18 pgsmcrypto_18-0.1.1-3PIGSTY.el10.aarch64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgsmcrypto_18-0.1.1-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pgsmcrypto postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~bookworm_amd64.deb pigsty 0.1.1 1.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pgsmcrypto postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~bookworm_arm64.deb pigsty 0.1.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pgsmcrypto postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~trixie_amd64.deb pigsty 0.1.1 1.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pgsmcrypto postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~trixie_arm64.deb pigsty 0.1.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pgsmcrypto postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~jammy_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pgsmcrypto postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~jammy_arm64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pgsmcrypto postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~noble_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pgsmcrypto postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~noble_arm64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pgsmcrypto postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~resolute_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pgsmcrypto postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~resolute_arm64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pgsmcrypto_18 pgsmcrypto_18-0.1.1-4PGSTY.el9.x86_64.rpm pigsty 0.1.1 1.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgsmcrypto_18-0.1.1-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pgsmcrypto_18 pgsmcrypto_18-0.1.1-4PGSTY.el9.aarch64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgsmcrypto_18-0.1.1-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pgsmcrypto_18 pgsmcrypto_18-0.1.1-4PGSTY.el10.x86_64.rpm pigsty 0.1.1 1.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgsmcrypto_18-0.1.1-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pgsmcrypto_18 pgsmcrypto_18-0.1.1-4PGSTY.el10.aarch64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgsmcrypto_18-0.1.1-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pgsmcrypto postgresql-18-pgsmcrypto_0.1.1-4PGSTY~bookworm_amd64.deb pigsty 0.1.1 1.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pgsmcrypto postgresql-18-pgsmcrypto_0.1.1-4PGSTY~bookworm_arm64.deb pigsty 0.1.1 984.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pgsmcrypto postgresql-18-pgsmcrypto_0.1.1-4PGSTY~trixie_amd64.deb pigsty 0.1.1 1.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pgsmcrypto postgresql-18-pgsmcrypto_0.1.1-4PGSTY~trixie_arm64.deb pigsty 0.1.1 986.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pgsmcrypto postgresql-18-pgsmcrypto_0.1.1-4PGSTY~jammy_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pgsmcrypto postgresql-18-pgsmcrypto_0.1.1-4PGSTY~jammy_arm64.deb pigsty 0.1.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pgsmcrypto postgresql-18-pgsmcrypto_0.1.1-4PGSTY~noble_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-4PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pgsmcrypto postgresql-18-pgsmcrypto_0.1.1-4PGSTY~noble_arm64.deb pigsty 0.1.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-4PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pgsmcrypto postgresql-18-pgsmcrypto_0.1.1-4PGSTY~resolute_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pgsmcrypto postgresql-18-pgsmcrypto_0.1.1-4PGSTY~resolute_arm64.deb pigsty 0.1.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pgsmcrypto_17 pgsmcrypto_17-0.1.1-3PIGSTY.el8.x86_64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgsmcrypto_17-0.1.1-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pgsmcrypto_17 pgsmcrypto_17-0.1.1-3PIGSTY.el8.aarch64.rpm pigsty 0.1.1 1.4MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgsmcrypto_17-0.1.1-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pgsmcrypto_17 pgsmcrypto_17-0.1.1-3PIGSTY.el9.x86_64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgsmcrypto_17-0.1.1-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pgsmcrypto_17 pgsmcrypto_17-0.1.1-3PIGSTY.el9.aarch64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgsmcrypto_17-0.1.1-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pgsmcrypto_17 pgsmcrypto_17-0.1.1-3PIGSTY.el10.x86_64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgsmcrypto_17-0.1.1-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pgsmcrypto_17 pgsmcrypto_17-0.1.1-3PIGSTY.el10.aarch64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgsmcrypto_17-0.1.1-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pgsmcrypto postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~bookworm_amd64.deb pigsty 0.1.1 1.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pgsmcrypto postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~bookworm_arm64.deb pigsty 0.1.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pgsmcrypto postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~trixie_amd64.deb pigsty 0.1.1 1.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pgsmcrypto postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~trixie_arm64.deb pigsty 0.1.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pgsmcrypto postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~jammy_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pgsmcrypto postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~jammy_arm64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pgsmcrypto postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~noble_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pgsmcrypto postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~noble_arm64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pgsmcrypto postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~resolute_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pgsmcrypto postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~resolute_arm64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pgsmcrypto_17 pgsmcrypto_17-0.1.1-4PGSTY.el9.x86_64.rpm pigsty 0.1.1 1.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgsmcrypto_17-0.1.1-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pgsmcrypto_17 pgsmcrypto_17-0.1.1-4PGSTY.el9.aarch64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgsmcrypto_17-0.1.1-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pgsmcrypto_17 pgsmcrypto_17-0.1.1-4PGSTY.el10.x86_64.rpm pigsty 0.1.1 1.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgsmcrypto_17-0.1.1-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pgsmcrypto_17 pgsmcrypto_17-0.1.1-4PGSTY.el10.aarch64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgsmcrypto_17-0.1.1-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pgsmcrypto postgresql-17-pgsmcrypto_0.1.1-4PGSTY~bookworm_amd64.deb pigsty 0.1.1 1.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pgsmcrypto postgresql-17-pgsmcrypto_0.1.1-4PGSTY~bookworm_arm64.deb pigsty 0.1.1 982.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pgsmcrypto postgresql-17-pgsmcrypto_0.1.1-4PGSTY~trixie_amd64.deb pigsty 0.1.1 1.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pgsmcrypto postgresql-17-pgsmcrypto_0.1.1-4PGSTY~trixie_arm64.deb pigsty 0.1.1 984.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pgsmcrypto postgresql-17-pgsmcrypto_0.1.1-4PGSTY~jammy_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pgsmcrypto postgresql-17-pgsmcrypto_0.1.1-4PGSTY~jammy_arm64.deb pigsty 0.1.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pgsmcrypto postgresql-17-pgsmcrypto_0.1.1-4PGSTY~noble_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-4PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pgsmcrypto postgresql-17-pgsmcrypto_0.1.1-4PGSTY~noble_arm64.deb pigsty 0.1.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-4PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pgsmcrypto postgresql-17-pgsmcrypto_0.1.1-4PGSTY~resolute_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pgsmcrypto postgresql-17-pgsmcrypto_0.1.1-4PGSTY~resolute_arm64.deb pigsty 0.1.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pgsmcrypto_16 pgsmcrypto_16-0.1.1-3PIGSTY.el8.x86_64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgsmcrypto_16-0.1.1-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pgsmcrypto_16 pgsmcrypto_16-0.1.1-3PIGSTY.el8.aarch64.rpm pigsty 0.1.1 1.4MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgsmcrypto_16-0.1.1-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pgsmcrypto_16 pgsmcrypto_16-0.1.1-3PIGSTY.el9.x86_64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgsmcrypto_16-0.1.1-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pgsmcrypto_16 pgsmcrypto_16-0.1.1-3PIGSTY.el9.aarch64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgsmcrypto_16-0.1.1-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pgsmcrypto_16 pgsmcrypto_16-0.1.1-3PIGSTY.el10.x86_64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgsmcrypto_16-0.1.1-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pgsmcrypto_16 pgsmcrypto_16-0.1.1-3PIGSTY.el10.aarch64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgsmcrypto_16-0.1.1-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pgsmcrypto postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~bookworm_amd64.deb pigsty 0.1.1 1.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pgsmcrypto postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~bookworm_arm64.deb pigsty 0.1.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pgsmcrypto postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~trixie_amd64.deb pigsty 0.1.1 1.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pgsmcrypto postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~trixie_arm64.deb pigsty 0.1.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pgsmcrypto postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~jammy_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pgsmcrypto postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~jammy_arm64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pgsmcrypto postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~noble_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pgsmcrypto postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~noble_arm64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pgsmcrypto postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~resolute_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pgsmcrypto postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~resolute_arm64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pgsmcrypto_16 pgsmcrypto_16-0.1.1-4PGSTY.el9.x86_64.rpm pigsty 0.1.1 1.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgsmcrypto_16-0.1.1-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pgsmcrypto_16 pgsmcrypto_16-0.1.1-4PGSTY.el9.aarch64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgsmcrypto_16-0.1.1-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pgsmcrypto_16 pgsmcrypto_16-0.1.1-4PGSTY.el10.x86_64.rpm pigsty 0.1.1 1.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgsmcrypto_16-0.1.1-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pgsmcrypto_16 pgsmcrypto_16-0.1.1-4PGSTY.el10.aarch64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgsmcrypto_16-0.1.1-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pgsmcrypto postgresql-16-pgsmcrypto_0.1.1-4PGSTY~bookworm_amd64.deb pigsty 0.1.1 1.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pgsmcrypto postgresql-16-pgsmcrypto_0.1.1-4PGSTY~bookworm_arm64.deb pigsty 0.1.1 983.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pgsmcrypto postgresql-16-pgsmcrypto_0.1.1-4PGSTY~trixie_amd64.deb pigsty 0.1.1 1.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pgsmcrypto postgresql-16-pgsmcrypto_0.1.1-4PGSTY~trixie_arm64.deb pigsty 0.1.1 982.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pgsmcrypto postgresql-16-pgsmcrypto_0.1.1-4PGSTY~jammy_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pgsmcrypto postgresql-16-pgsmcrypto_0.1.1-4PGSTY~jammy_arm64.deb pigsty 0.1.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pgsmcrypto postgresql-16-pgsmcrypto_0.1.1-4PGSTY~noble_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-4PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pgsmcrypto postgresql-16-pgsmcrypto_0.1.1-4PGSTY~noble_arm64.deb pigsty 0.1.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-4PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pgsmcrypto postgresql-16-pgsmcrypto_0.1.1-4PGSTY~resolute_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pgsmcrypto postgresql-16-pgsmcrypto_0.1.1-4PGSTY~resolute_arm64.deb pigsty 0.1.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pgsmcrypto_15 pgsmcrypto_15-0.1.1-3PIGSTY.el8.x86_64.rpm pigsty 0.1.1 1.4MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgsmcrypto_15-0.1.1-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pgsmcrypto_15 pgsmcrypto_15-0.1.1-3PIGSTY.el8.aarch64.rpm pigsty 0.1.1 1.4MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgsmcrypto_15-0.1.1-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pgsmcrypto_15 pgsmcrypto_15-0.1.1-3PIGSTY.el9.x86_64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgsmcrypto_15-0.1.1-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pgsmcrypto_15 pgsmcrypto_15-0.1.1-3PIGSTY.el9.aarch64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgsmcrypto_15-0.1.1-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pgsmcrypto_15 pgsmcrypto_15-0.1.1-3PIGSTY.el10.x86_64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgsmcrypto_15-0.1.1-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pgsmcrypto_15 pgsmcrypto_15-0.1.1-3PIGSTY.el10.aarch64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgsmcrypto_15-0.1.1-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pgsmcrypto postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~bookworm_amd64.deb pigsty 0.1.1 1.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pgsmcrypto postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~bookworm_arm64.deb pigsty 0.1.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pgsmcrypto postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~trixie_amd64.deb pigsty 0.1.1 1.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pgsmcrypto postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~trixie_arm64.deb pigsty 0.1.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pgsmcrypto postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~jammy_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pgsmcrypto postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~jammy_arm64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pgsmcrypto postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~noble_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pgsmcrypto postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~noble_arm64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pgsmcrypto postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~resolute_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pgsmcrypto postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~resolute_arm64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pgsmcrypto_15 pgsmcrypto_15-0.1.1-4PGSTY.el9.x86_64.rpm pigsty 0.1.1 1.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgsmcrypto_15-0.1.1-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pgsmcrypto_15 pgsmcrypto_15-0.1.1-4PGSTY.el9.aarch64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgsmcrypto_15-0.1.1-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pgsmcrypto_15 pgsmcrypto_15-0.1.1-4PGSTY.el10.x86_64.rpm pigsty 0.1.1 1.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgsmcrypto_15-0.1.1-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pgsmcrypto_15 pgsmcrypto_15-0.1.1-4PGSTY.el10.aarch64.rpm pigsty 0.1.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgsmcrypto_15-0.1.1-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pgsmcrypto postgresql-15-pgsmcrypto_0.1.1-4PGSTY~bookworm_amd64.deb pigsty 0.1.1 1.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pgsmcrypto postgresql-15-pgsmcrypto_0.1.1-4PGSTY~bookworm_arm64.deb pigsty 0.1.1 979.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pgsmcrypto postgresql-15-pgsmcrypto_0.1.1-4PGSTY~trixie_amd64.deb pigsty 0.1.1 1.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pgsmcrypto postgresql-15-pgsmcrypto_0.1.1-4PGSTY~trixie_arm64.deb pigsty 0.1.1 979.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pgsmcrypto postgresql-15-pgsmcrypto_0.1.1-4PGSTY~jammy_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pgsmcrypto postgresql-15-pgsmcrypto_0.1.1-4PGSTY~jammy_arm64.deb pigsty 0.1.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pgsmcrypto postgresql-15-pgsmcrypto_0.1.1-4PGSTY~noble_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-4PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pgsmcrypto postgresql-15-pgsmcrypto_0.1.1-4PGSTY~noble_arm64.deb pigsty 0.1.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-4PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pgsmcrypto postgresql-15-pgsmcrypto_0.1.1-4PGSTY~resolute_amd64.deb pigsty 0.1.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pgsmcrypto postgresql-15-pgsmcrypto_0.1.1-4PGSTY~resolute_arm64.deb pigsty 0.1.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-4PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -152,7 +166,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pgsmcrypto;          # 当前活跃 PG 版本安装
+pig install pgsmcrypto
 ```
 
 ```bash {tab="pig" value="pig"}

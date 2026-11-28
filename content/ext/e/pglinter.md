@@ -43,8 +43,8 @@ weight: 5090
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#admin) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.0.0` | {{< pgvers "19,18,17,16,15" >}} | `pglinter` | - |
-| [**RPM**](/ext/rpm#admin) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.0.0` | {{< pgvers "18,17,16,15" >}} | `pglinter_$v` | - |
-| [**DEB**](/ext/deb#admin) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.0.0` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pglinter` | - |
+| [**RPM**](/ext/rpm#admin) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.0.0` | {{< pgvers "19,18,17,16,15" >}} | `pglinter_$v` | - |
+| [**DEB**](/ext/deb#admin) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.0.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pglinter` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -52,84 +52,98 @@ weight: 5090
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
+| el9.x86_64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
+| el9.aarch64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
+| el10.x86_64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
+| el10.aarch64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
+| d12.x86_64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
+| d12.aarch64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
+| d13.x86_64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
+| d13.aarch64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
+| u22.x86_64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
+| u22.aarch64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
+| u24.x86_64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
+| u24.aarch64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
+| u26.x86_64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
+| u26.aarch64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
+@ el9.x86_64 19 pglinter_19 pglinter_19-2.0.0-3PGSTY.el9.x86_64.rpm pigsty 2.0.0 503.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pglinter_19-2.0.0-3PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pglinter_19 pglinter_19-2.0.0-3PGSTY.el9.aarch64.rpm pigsty 2.0.0 486.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pglinter_19-2.0.0-3PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pglinter_19 pglinter_19-2.0.0-3PGSTY.el10.x86_64.rpm pigsty 2.0.0 505.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pglinter_19-2.0.0-3PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pglinter_19 pglinter_19-2.0.0-3PGSTY.el10.aarch64.rpm pigsty 2.0.0 488.0KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pglinter_19-2.0.0-3PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pglinter postgresql-19-pglinter_2.0.0-3PGSTY~bookworm_amd64.deb pigsty 2.0.0 368.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pglinter/postgresql-19-pglinter_2.0.0-3PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pglinter postgresql-19-pglinter_2.0.0-3PGSTY~bookworm_arm64.deb pigsty 2.0.0 322.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pglinter/postgresql-19-pglinter_2.0.0-3PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pglinter postgresql-19-pglinter_2.0.0-3PGSTY~trixie_amd64.deb pigsty 2.0.0 368.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pglinter/postgresql-19-pglinter_2.0.0-3PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pglinter postgresql-19-pglinter_2.0.0-3PGSTY~trixie_arm64.deb pigsty 2.0.0 323.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pglinter/postgresql-19-pglinter_2.0.0-3PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pglinter postgresql-19-pglinter_2.0.0-3PGSTY~jammy_amd64.deb pigsty 2.0.0 399.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pglinter/postgresql-19-pglinter_2.0.0-3PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pglinter postgresql-19-pglinter_2.0.0-3PGSTY~jammy_arm64.deb pigsty 2.0.0 374.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pglinter/postgresql-19-pglinter_2.0.0-3PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pglinter postgresql-19-pglinter_2.0.0-3PGSTY~noble_amd64.deb pigsty 2.0.0 395.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pglinter/postgresql-19-pglinter_2.0.0-3PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pglinter postgresql-19-pglinter_2.0.0-3PGSTY~noble_arm64.deb pigsty 2.0.0 372.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pglinter/postgresql-19-pglinter_2.0.0-3PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pglinter postgresql-19-pglinter_2.0.0-3PGSTY~resolute_amd64.deb pigsty 2.0.0 394.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pglinter/postgresql-19-pglinter_2.0.0-3PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pglinter postgresql-19-pglinter_2.0.0-3PGSTY~resolute_arm64.deb pigsty 2.0.0 370.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pglinter/postgresql-19-pglinter_2.0.0-3PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pglinter_18 pglinter_18-2.0.0-2PIGSTY.el8.x86_64.rpm pigsty 2.0.0 467.3KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pglinter_18-2.0.0-2PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pglinter_18 pglinter_18-2.0.0-2PIGSTY.el8.aarch64.rpm pigsty 2.0.0 409.0KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pglinter_18-2.0.0-2PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pglinter_18 pglinter_18-2.0.0-2PIGSTY.el9.x86_64.rpm pigsty 2.0.0 470.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pglinter_18-2.0.0-2PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pglinter_18 pglinter_18-2.0.0-2PIGSTY.el9.aarch64.rpm pigsty 2.0.0 438.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pglinter_18-2.0.0-2PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pglinter_18 pglinter_18-2.0.0-2PIGSTY.el10.x86_64.rpm pigsty 2.0.0 470.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pglinter_18-2.0.0-2PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pglinter_18 pglinter_18-2.0.0-2PIGSTY.el10.aarch64.rpm pigsty 2.0.0 439.0KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pglinter_18-2.0.0-2PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pglinter postgresql-18-pglinter_2.0.0-2PIGSTY~bookworm_amd64.deb pigsty 2.0.0 402.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pglinter/postgresql-18-pglinter_2.0.0-2PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pglinter postgresql-18-pglinter_2.0.0-2PIGSTY~bookworm_arm64.deb pigsty 2.0.0 342.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pglinter/postgresql-18-pglinter_2.0.0-2PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pglinter postgresql-18-pglinter_2.0.0-2PIGSTY~trixie_amd64.deb pigsty 2.0.0 402.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pglinter/postgresql-18-pglinter_2.0.0-2PIGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pglinter postgresql-18-pglinter_2.0.0-2PIGSTY~trixie_arm64.deb pigsty 2.0.0 342.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pglinter/postgresql-18-pglinter_2.0.0-2PIGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pglinter postgresql-18-pglinter_2.0.0-2PIGSTY~jammy_amd64.deb pigsty 2.0.0 437.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pglinter/postgresql-18-pglinter_2.0.0-2PIGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pglinter postgresql-18-pglinter_2.0.0-2PIGSTY~jammy_arm64.deb pigsty 2.0.0 399.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pglinter/postgresql-18-pglinter_2.0.0-2PIGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pglinter postgresql-18-pglinter_2.0.0-2PIGSTY~noble_amd64.deb pigsty 2.0.0 432.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pglinter/postgresql-18-pglinter_2.0.0-2PIGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pglinter postgresql-18-pglinter_2.0.0-2PIGSTY~noble_arm64.deb pigsty 2.0.0 394.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pglinter/postgresql-18-pglinter_2.0.0-2PIGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pglinter postgresql-18-pglinter_2.0.0-2PIGSTY~resolute_amd64.deb pigsty 2.0.0 432.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pglinter/postgresql-18-pglinter_2.0.0-2PIGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pglinter postgresql-18-pglinter_2.0.0-2PIGSTY~resolute_arm64.deb pigsty 2.0.0 392.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pglinter/postgresql-18-pglinter_2.0.0-2PIGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pglinter_18 pglinter_18-2.0.0-3PGSTY.el9.x86_64.rpm pigsty 2.0.0 500.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pglinter_18-2.0.0-3PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pglinter_18 pglinter_18-2.0.0-3PGSTY.el9.aarch64.rpm pigsty 2.0.0 482.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pglinter_18-2.0.0-3PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pglinter_18 pglinter_18-2.0.0-3PGSTY.el10.x86_64.rpm pigsty 2.0.0 499.9KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pglinter_18-2.0.0-3PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pglinter_18 pglinter_18-2.0.0-3PGSTY.el10.aarch64.rpm pigsty 2.0.0 483.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pglinter_18-2.0.0-3PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pglinter postgresql-18-pglinter_2.0.0-3PGSTY~bookworm_amd64.deb pigsty 2.0.0 365.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pglinter/postgresql-18-pglinter_2.0.0-3PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pglinter postgresql-18-pglinter_2.0.0-3PGSTY~bookworm_arm64.deb pigsty 2.0.0 320.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pglinter/postgresql-18-pglinter_2.0.0-3PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pglinter postgresql-18-pglinter_2.0.0-3PGSTY~trixie_amd64.deb pigsty 2.0.0 366.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pglinter/postgresql-18-pglinter_2.0.0-3PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pglinter postgresql-18-pglinter_2.0.0-3PGSTY~trixie_arm64.deb pigsty 2.0.0 322.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pglinter/postgresql-18-pglinter_2.0.0-3PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pglinter postgresql-18-pglinter_2.0.0-3PGSTY~jammy_amd64.deb pigsty 2.0.0 397.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pglinter/postgresql-18-pglinter_2.0.0-3PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pglinter postgresql-18-pglinter_2.0.0-3PGSTY~jammy_arm64.deb pigsty 2.0.0 372.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pglinter/postgresql-18-pglinter_2.0.0-3PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pglinter postgresql-18-pglinter_2.0.0-3PGSTY~noble_amd64.deb pigsty 2.0.0 392.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pglinter/postgresql-18-pglinter_2.0.0-3PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pglinter postgresql-18-pglinter_2.0.0-3PGSTY~noble_arm64.deb pigsty 2.0.0 369.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pglinter/postgresql-18-pglinter_2.0.0-3PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pglinter postgresql-18-pglinter_2.0.0-3PGSTY~resolute_amd64.deb pigsty 2.0.0 392.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pglinter/postgresql-18-pglinter_2.0.0-3PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pglinter postgresql-18-pglinter_2.0.0-3PGSTY~resolute_arm64.deb pigsty 2.0.0 368.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pglinter/postgresql-18-pglinter_2.0.0-3PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pglinter_17 pglinter_17-2.0.0-2PIGSTY.el8.x86_64.rpm pigsty 2.0.0 467.3KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pglinter_17-2.0.0-2PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pglinter_17 pglinter_17-2.0.0-2PIGSTY.el8.aarch64.rpm pigsty 2.0.0 409.0KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pglinter_17-2.0.0-2PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pglinter_17 pglinter_17-2.0.0-2PIGSTY.el9.x86_64.rpm pigsty 2.0.0 470.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pglinter_17-2.0.0-2PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pglinter_17 pglinter_17-2.0.0-2PIGSTY.el9.aarch64.rpm pigsty 2.0.0 438.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pglinter_17-2.0.0-2PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pglinter_17 pglinter_17-2.0.0-2PIGSTY.el10.x86_64.rpm pigsty 2.0.0 470.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pglinter_17-2.0.0-2PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pglinter_17 pglinter_17-2.0.0-2PIGSTY.el10.aarch64.rpm pigsty 2.0.0 438.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pglinter_17-2.0.0-2PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pglinter postgresql-17-pglinter_2.0.0-2PIGSTY~bookworm_amd64.deb pigsty 2.0.0 403.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pglinter/postgresql-17-pglinter_2.0.0-2PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pglinter postgresql-17-pglinter_2.0.0-2PIGSTY~bookworm_arm64.deb pigsty 2.0.0 342.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pglinter/postgresql-17-pglinter_2.0.0-2PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pglinter postgresql-17-pglinter_2.0.0-2PIGSTY~trixie_amd64.deb pigsty 2.0.0 403.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pglinter/postgresql-17-pglinter_2.0.0-2PIGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pglinter postgresql-17-pglinter_2.0.0-2PIGSTY~trixie_arm64.deb pigsty 2.0.0 342.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pglinter/postgresql-17-pglinter_2.0.0-2PIGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pglinter postgresql-17-pglinter_2.0.0-2PIGSTY~jammy_amd64.deb pigsty 2.0.0 437.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pglinter/postgresql-17-pglinter_2.0.0-2PIGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pglinter postgresql-17-pglinter_2.0.0-2PIGSTY~jammy_arm64.deb pigsty 2.0.0 398.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pglinter/postgresql-17-pglinter_2.0.0-2PIGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pglinter postgresql-17-pglinter_2.0.0-2PIGSTY~noble_amd64.deb pigsty 2.0.0 433.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pglinter/postgresql-17-pglinter_2.0.0-2PIGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pglinter postgresql-17-pglinter_2.0.0-2PIGSTY~noble_arm64.deb pigsty 2.0.0 394.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pglinter/postgresql-17-pglinter_2.0.0-2PIGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pglinter postgresql-17-pglinter_2.0.0-2PIGSTY~resolute_amd64.deb pigsty 2.0.0 432.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pglinter/postgresql-17-pglinter_2.0.0-2PIGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pglinter postgresql-17-pglinter_2.0.0-2PIGSTY~resolute_arm64.deb pigsty 2.0.0 392.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pglinter/postgresql-17-pglinter_2.0.0-2PIGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pglinter_17 pglinter_17-2.0.0-3PGSTY.el9.x86_64.rpm pigsty 2.0.0 494.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pglinter_17-2.0.0-3PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pglinter_17 pglinter_17-2.0.0-3PGSTY.el9.aarch64.rpm pigsty 2.0.0 478.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pglinter_17-2.0.0-3PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pglinter_17 pglinter_17-2.0.0-3PGSTY.el10.x86_64.rpm pigsty 2.0.0 495.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pglinter_17-2.0.0-3PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pglinter_17 pglinter_17-2.0.0-3PGSTY.el10.aarch64.rpm pigsty 2.0.0 478.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pglinter_17-2.0.0-3PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pglinter postgresql-17-pglinter_2.0.0-3PGSTY~bookworm_amd64.deb pigsty 2.0.0 363.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pglinter/postgresql-17-pglinter_2.0.0-3PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pglinter postgresql-17-pglinter_2.0.0-3PGSTY~bookworm_arm64.deb pigsty 2.0.0 318.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pglinter/postgresql-17-pglinter_2.0.0-3PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pglinter postgresql-17-pglinter_2.0.0-3PGSTY~trixie_amd64.deb pigsty 2.0.0 363.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pglinter/postgresql-17-pglinter_2.0.0-3PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pglinter postgresql-17-pglinter_2.0.0-3PGSTY~trixie_arm64.deb pigsty 2.0.0 320.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pglinter/postgresql-17-pglinter_2.0.0-3PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pglinter postgresql-17-pglinter_2.0.0-3PGSTY~jammy_amd64.deb pigsty 2.0.0 394.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pglinter/postgresql-17-pglinter_2.0.0-3PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pglinter postgresql-17-pglinter_2.0.0-3PGSTY~jammy_arm64.deb pigsty 2.0.0 370.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pglinter/postgresql-17-pglinter_2.0.0-3PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pglinter postgresql-17-pglinter_2.0.0-3PGSTY~noble_amd64.deb pigsty 2.0.0 390.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pglinter/postgresql-17-pglinter_2.0.0-3PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pglinter postgresql-17-pglinter_2.0.0-3PGSTY~noble_arm64.deb pigsty 2.0.0 367.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pglinter/postgresql-17-pglinter_2.0.0-3PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pglinter postgresql-17-pglinter_2.0.0-3PGSTY~resolute_amd64.deb pigsty 2.0.0 389.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pglinter/postgresql-17-pglinter_2.0.0-3PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pglinter postgresql-17-pglinter_2.0.0-3PGSTY~resolute_arm64.deb pigsty 2.0.0 366.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pglinter/postgresql-17-pglinter_2.0.0-3PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pglinter_16 pglinter_16-2.0.0-2PIGSTY.el8.x86_64.rpm pigsty 2.0.0 467.5KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pglinter_16-2.0.0-2PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pglinter_16 pglinter_16-2.0.0-2PIGSTY.el8.aarch64.rpm pigsty 2.0.0 409.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pglinter_16-2.0.0-2PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pglinter_16 pglinter_16-2.0.0-2PIGSTY.el9.x86_64.rpm pigsty 2.0.0 470.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pglinter_16-2.0.0-2PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pglinter_16 pglinter_16-2.0.0-2PIGSTY.el9.aarch64.rpm pigsty 2.0.0 438.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pglinter_16-2.0.0-2PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pglinter_16 pglinter_16-2.0.0-2PIGSTY.el10.x86_64.rpm pigsty 2.0.0 470.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pglinter_16-2.0.0-2PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pglinter_16 pglinter_16-2.0.0-2PIGSTY.el10.aarch64.rpm pigsty 2.0.0 438.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pglinter_16-2.0.0-2PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pglinter postgresql-16-pglinter_2.0.0-2PIGSTY~bookworm_amd64.deb pigsty 2.0.0 403.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pglinter/postgresql-16-pglinter_2.0.0-2PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pglinter postgresql-16-pglinter_2.0.0-2PIGSTY~bookworm_arm64.deb pigsty 2.0.0 341.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pglinter/postgresql-16-pglinter_2.0.0-2PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pglinter postgresql-16-pglinter_2.0.0-2PIGSTY~trixie_amd64.deb pigsty 2.0.0 403.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pglinter/postgresql-16-pglinter_2.0.0-2PIGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pglinter postgresql-16-pglinter_2.0.0-2PIGSTY~trixie_arm64.deb pigsty 2.0.0 342.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pglinter/postgresql-16-pglinter_2.0.0-2PIGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pglinter postgresql-16-pglinter_2.0.0-2PIGSTY~jammy_amd64.deb pigsty 2.0.0 437.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pglinter/postgresql-16-pglinter_2.0.0-2PIGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pglinter postgresql-16-pglinter_2.0.0-2PIGSTY~jammy_arm64.deb pigsty 2.0.0 398.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pglinter/postgresql-16-pglinter_2.0.0-2PIGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pglinter postgresql-16-pglinter_2.0.0-2PIGSTY~noble_amd64.deb pigsty 2.0.0 433.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pglinter/postgresql-16-pglinter_2.0.0-2PIGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pglinter postgresql-16-pglinter_2.0.0-2PIGSTY~noble_arm64.deb pigsty 2.0.0 394.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pglinter/postgresql-16-pglinter_2.0.0-2PIGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pglinter postgresql-16-pglinter_2.0.0-2PIGSTY~resolute_amd64.deb pigsty 2.0.0 432.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pglinter/postgresql-16-pglinter_2.0.0-2PIGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pglinter postgresql-16-pglinter_2.0.0-2PIGSTY~resolute_arm64.deb pigsty 2.0.0 392.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pglinter/postgresql-16-pglinter_2.0.0-2PIGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pglinter_16 pglinter_16-2.0.0-3PGSTY.el9.x86_64.rpm pigsty 2.0.0 493.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pglinter_16-2.0.0-3PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pglinter_16 pglinter_16-2.0.0-3PGSTY.el9.aarch64.rpm pigsty 2.0.0 476.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pglinter_16-2.0.0-3PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pglinter_16 pglinter_16-2.0.0-3PGSTY.el10.x86_64.rpm pigsty 2.0.0 493.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pglinter_16-2.0.0-3PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pglinter_16 pglinter_16-2.0.0-3PGSTY.el10.aarch64.rpm pigsty 2.0.0 476.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pglinter_16-2.0.0-3PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pglinter postgresql-16-pglinter_2.0.0-3PGSTY~bookworm_amd64.deb pigsty 2.0.0 362.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pglinter/postgresql-16-pglinter_2.0.0-3PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pglinter postgresql-16-pglinter_2.0.0-3PGSTY~bookworm_arm64.deb pigsty 2.0.0 317.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pglinter/postgresql-16-pglinter_2.0.0-3PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pglinter postgresql-16-pglinter_2.0.0-3PGSTY~trixie_amd64.deb pigsty 2.0.0 362.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pglinter/postgresql-16-pglinter_2.0.0-3PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pglinter postgresql-16-pglinter_2.0.0-3PGSTY~trixie_arm64.deb pigsty 2.0.0 318.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pglinter/postgresql-16-pglinter_2.0.0-3PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pglinter postgresql-16-pglinter_2.0.0-3PGSTY~jammy_amd64.deb pigsty 2.0.0 392.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pglinter/postgresql-16-pglinter_2.0.0-3PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pglinter postgresql-16-pglinter_2.0.0-3PGSTY~jammy_arm64.deb pigsty 2.0.0 369.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pglinter/postgresql-16-pglinter_2.0.0-3PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pglinter postgresql-16-pglinter_2.0.0-3PGSTY~noble_amd64.deb pigsty 2.0.0 388.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pglinter/postgresql-16-pglinter_2.0.0-3PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pglinter postgresql-16-pglinter_2.0.0-3PGSTY~noble_arm64.deb pigsty 2.0.0 365.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pglinter/postgresql-16-pglinter_2.0.0-3PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pglinter postgresql-16-pglinter_2.0.0-3PGSTY~resolute_amd64.deb pigsty 2.0.0 388.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pglinter/postgresql-16-pglinter_2.0.0-3PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pglinter postgresql-16-pglinter_2.0.0-3PGSTY~resolute_arm64.deb pigsty 2.0.0 364.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pglinter/postgresql-16-pglinter_2.0.0-3PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pglinter_15 pglinter_15-2.0.0-2PIGSTY.el8.x86_64.rpm pigsty 2.0.0 467.3KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pglinter_15-2.0.0-2PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pglinter_15 pglinter_15-2.0.0-2PIGSTY.el8.aarch64.rpm pigsty 2.0.0 409.2KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pglinter_15-2.0.0-2PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pglinter_15 pglinter_15-2.0.0-2PIGSTY.el9.x86_64.rpm pigsty 2.0.0 470.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pglinter_15-2.0.0-2PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pglinter_15 pglinter_15-2.0.0-2PIGSTY.el9.aarch64.rpm pigsty 2.0.0 439.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pglinter_15-2.0.0-2PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pglinter_15 pglinter_15-2.0.0-2PIGSTY.el10.x86_64.rpm pigsty 2.0.0 470.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pglinter_15-2.0.0-2PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pglinter_15 pglinter_15-2.0.0-2PIGSTY.el10.aarch64.rpm pigsty 2.0.0 439.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pglinter_15-2.0.0-2PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pglinter postgresql-15-pglinter_2.0.0-2PIGSTY~bookworm_amd64.deb pigsty 2.0.0 403.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pglinter/postgresql-15-pglinter_2.0.0-2PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pglinter postgresql-15-pglinter_2.0.0-2PIGSTY~bookworm_arm64.deb pigsty 2.0.0 342.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pglinter/postgresql-15-pglinter_2.0.0-2PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pglinter postgresql-15-pglinter_2.0.0-2PIGSTY~trixie_amd64.deb pigsty 2.0.0 403.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pglinter/postgresql-15-pglinter_2.0.0-2PIGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pglinter postgresql-15-pglinter_2.0.0-2PIGSTY~trixie_arm64.deb pigsty 2.0.0 342.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pglinter/postgresql-15-pglinter_2.0.0-2PIGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pglinter postgresql-15-pglinter_2.0.0-2PIGSTY~jammy_amd64.deb pigsty 2.0.0 437.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pglinter/postgresql-15-pglinter_2.0.0-2PIGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pglinter postgresql-15-pglinter_2.0.0-2PIGSTY~jammy_arm64.deb pigsty 2.0.0 398.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pglinter/postgresql-15-pglinter_2.0.0-2PIGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pglinter postgresql-15-pglinter_2.0.0-2PIGSTY~noble_amd64.deb pigsty 2.0.0 433.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pglinter/postgresql-15-pglinter_2.0.0-2PIGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pglinter postgresql-15-pglinter_2.0.0-2PIGSTY~noble_arm64.deb pigsty 2.0.0 394.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pglinter/postgresql-15-pglinter_2.0.0-2PIGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pglinter postgresql-15-pglinter_2.0.0-2PIGSTY~resolute_amd64.deb pigsty 2.0.0 432.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pglinter/postgresql-15-pglinter_2.0.0-2PIGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pglinter postgresql-15-pglinter_2.0.0-2PIGSTY~resolute_arm64.deb pigsty 2.0.0 392.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pglinter/postgresql-15-pglinter_2.0.0-2PIGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pglinter_15 pglinter_15-2.0.0-3PGSTY.el9.x86_64.rpm pigsty 2.0.0 486.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pglinter_15-2.0.0-3PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pglinter_15 pglinter_15-2.0.0-3PGSTY.el9.aarch64.rpm pigsty 2.0.0 470.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pglinter_15-2.0.0-3PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pglinter_15 pglinter_15-2.0.0-3PGSTY.el10.x86_64.rpm pigsty 2.0.0 486.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pglinter_15-2.0.0-3PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pglinter_15 pglinter_15-2.0.0-3PGSTY.el10.aarch64.rpm pigsty 2.0.0 470.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pglinter_15-2.0.0-3PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pglinter postgresql-15-pglinter_2.0.0-3PGSTY~bookworm_amd64.deb pigsty 2.0.0 359.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pglinter/postgresql-15-pglinter_2.0.0-3PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pglinter postgresql-15-pglinter_2.0.0-3PGSTY~bookworm_arm64.deb pigsty 2.0.0 315.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pglinter/postgresql-15-pglinter_2.0.0-3PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pglinter postgresql-15-pglinter_2.0.0-3PGSTY~trixie_amd64.deb pigsty 2.0.0 359.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pglinter/postgresql-15-pglinter_2.0.0-3PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pglinter postgresql-15-pglinter_2.0.0-3PGSTY~trixie_arm64.deb pigsty 2.0.0 315.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pglinter/postgresql-15-pglinter_2.0.0-3PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pglinter postgresql-15-pglinter_2.0.0-3PGSTY~jammy_amd64.deb pigsty 2.0.0 389.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pglinter/postgresql-15-pglinter_2.0.0-3PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pglinter postgresql-15-pglinter_2.0.0-3PGSTY~jammy_arm64.deb pigsty 2.0.0 366.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pglinter/postgresql-15-pglinter_2.0.0-3PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pglinter postgresql-15-pglinter_2.0.0-3PGSTY~noble_amd64.deb pigsty 2.0.0 385.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pglinter/postgresql-15-pglinter_2.0.0-3PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pglinter postgresql-15-pglinter_2.0.0-3PGSTY~noble_arm64.deb pigsty 2.0.0 362.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pglinter/postgresql-15-pglinter_2.0.0-3PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pglinter postgresql-15-pglinter_2.0.0-3PGSTY~resolute_amd64.deb pigsty 2.0.0 384.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pglinter/postgresql-15-pglinter_2.0.0-3PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pglinter postgresql-15-pglinter_2.0.0-3PGSTY~resolute_arm64.deb pigsty 2.0.0 361.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pglinter/postgresql-15-pglinter_2.0.0-3PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -152,7 +166,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pglinter;          # 当前活跃 PG 版本安装
+pig install pglinter
 ```
 
 ```bash {tab="pig" value="pig"}

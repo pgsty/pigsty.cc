@@ -54,29 +54,39 @@ weight: 5880
 | el9.aarch64 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 |
 | el10.x86_64 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 |
 | el10.aarch64 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 4 | AVAIL PGDG 4.2.3 4 | AVAIL PGDG 4.2.3 4 | AVAIL PGDG 4.2.3 4 |
-| d12.x86_64 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 |
-| d12.aarch64 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 |
-| d13.x86_64 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 |
-| d13.aarch64 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 |
-| u22.x86_64 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 |
-| u22.aarch64 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 |
-| u24.x86_64 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 |
-| u24.aarch64 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 |
-| u26.x86_64 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 |
-| u26.aarch64 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 | AVAIL PGDG 4.2.3 1 |
+| d12.x86_64 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 |
+| d12.aarch64 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 |
+| d13.x86_64 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 |
+| d13.aarch64 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 |
+| u22.x86_64 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 |
+| u22.aarch64 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 |
+| u24.x86_64 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 |
+| u24.aarch64 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 |
+| u26.x86_64 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 |
+| u26.aarch64 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 | AVAIL PGDG 4.2.3 2 |
 @ el9.x86_64 19 pgagent_19 pgagent_19-4.2.3-14PGDG.rhel9.9.x86_64.rpm pgdg 4.2.3 123.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgagent_19-4.2.3-14PGDG.rhel9.9.x86_64.rpm
 @ el9.aarch64 19 pgagent_19 pgagent_19-4.2.3-14PGDG.rhel9.9.aarch64.rpm pgdg 4.2.3 120.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgagent_19-4.2.3-14PGDG.rhel9.9.aarch64.rpm
 @ el10.x86_64 19 pgagent_19 pgagent_19-4.2.3-14PGDG.rhel10.3.x86_64.rpm pgdg 4.2.3 127.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgagent_19-4.2.3-14PGDG.rhel10.3.x86_64.rpm
 @ el10.aarch64 19 pgagent_19 pgagent_19-4.2.3-14PGDG.rhel10.3.aarch64.rpm pgdg 4.2.3 117.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgagent_19-4.2.3-14PGDG.rhel10.3.aarch64.rpm
+@ d12.x86_64 19 pgagent pgagent_4.2.3-6.pgdg12+1_amd64.deb pgdg 4.2.3 95.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg12+1_amd64.deb
 @ d12.x86_64 19 pgagent pgagent_4.2.3-5.pgdg12+1_amd64.deb pgdg 4.2.3 95.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg12+1_amd64.deb
+@ d12.aarch64 19 pgagent pgagent_4.2.3-6.pgdg12+1_arm64.deb pgdg 4.2.3 86.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg12+1_arm64.deb
 @ d12.aarch64 19 pgagent pgagent_4.2.3-5.pgdg12+1_arm64.deb pgdg 4.2.3 85.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg12+1_arm64.deb
+@ d13.x86_64 19 pgagent pgagent_4.2.3-6.pgdg13+1_amd64.deb pgdg 4.2.3 102.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg13+1_amd64.deb
 @ d13.x86_64 19 pgagent pgagent_4.2.3-5.pgdg13+1_amd64.deb pgdg 4.2.3 102.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg13+1_amd64.deb
+@ d13.aarch64 19 pgagent pgagent_4.2.3-6.pgdg13+1_arm64.deb pgdg 4.2.3 90.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg13+1_arm64.deb
 @ d13.aarch64 19 pgagent pgagent_4.2.3-5.pgdg13+1_arm64.deb pgdg 4.2.3 90.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg13+1_arm64.deb
+@ u22.x86_64 19 pgagent pgagent_4.2.3-6.pgdg22.04+1_amd64.deb pgdg 4.2.3 87.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg22.04+1_amd64.deb
 @ u22.x86_64 19 pgagent pgagent_4.2.3-5.pgdg22.04+1_amd64.deb pgdg 4.2.3 87.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg22.04+1_amd64.deb
+@ u22.aarch64 19 pgagent pgagent_4.2.3-6.pgdg22.04+1_arm64.deb pgdg 4.2.3 79.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg22.04+1_arm64.deb
 @ u22.aarch64 19 pgagent pgagent_4.2.3-5.pgdg22.04+1_arm64.deb pgdg 4.2.3 79.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg22.04+1_arm64.deb
+@ u24.x86_64 19 pgagent pgagent_4.2.3-6.pgdg24.04+1_amd64.deb pgdg 4.2.3 88.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg24.04+1_amd64.deb
 @ u24.x86_64 19 pgagent pgagent_4.2.3-5.pgdg24.04+1_amd64.deb pgdg 4.2.3 87.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg24.04+1_amd64.deb
+@ u24.aarch64 19 pgagent pgagent_4.2.3-6.pgdg24.04+1_arm64.deb pgdg 4.2.3 79.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg24.04+1_arm64.deb
 @ u24.aarch64 19 pgagent pgagent_4.2.3-5.pgdg24.04+1_arm64.deb pgdg 4.2.3 78.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg24.04+1_arm64.deb
+@ u26.x86_64 19 pgagent pgagent_4.2.3-6.pgdg26.04+1_amd64.deb pgdg 4.2.3 91.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg26.04+1_amd64.deb
 @ u26.x86_64 19 pgagent pgagent_4.2.3-5.pgdg26.04+1_amd64.deb pgdg 4.2.3 92.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg26.04+1_amd64.deb
+@ u26.aarch64 19 pgagent pgagent_4.2.3-6.pgdg26.04+1_arm64.deb pgdg 4.2.3 78.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg26.04+1_arm64.deb
 @ u26.aarch64 19 pgagent pgagent_4.2.3-5.pgdg26.04+1_arm64.deb pgdg 4.2.3 79.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg26.04+1_arm64.deb
 @ el8.x86_64 18 pgagent_18 pgagent_18-4.2.3-14PGDG.rhel8.10.x86_64.rpm pgdg 4.2.3 137.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pgagent_18-4.2.3-14PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 pgagent_18 pgagent_18-4.2.3-13PGDG.rhel8.10.x86_64.rpm pgdg 4.2.3 137.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pgagent_18-4.2.3-13PGDG.rhel8.10.x86_64.rpm
@@ -91,15 +101,25 @@ weight: 5880
 @ el10.aarch64 18 pgagent_18 pgagent_18-4.2.3-13PGDG.rhel10.2.aarch64.rpm pgdg 4.2.3 118.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgagent_18-4.2.3-13PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pgagent_18 pgagent_18-4.2.3-9PGDG.rhel10.2.aarch64.rpm pgdg 4.2.3 117.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgagent_18-4.2.3-9PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pgagent_18 pgagent_18-4.2.3-1PGDG.rhel10.aarch64.rpm pgdg 4.2.3 116.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgagent_18-4.2.3-1PGDG.rhel10.aarch64.rpm
+@ d12.x86_64 18 pgagent pgagent_4.2.3-6.pgdg12+1_amd64.deb pgdg 4.2.3 95.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg12+1_amd64.deb
 @ d12.x86_64 18 pgagent pgagent_4.2.3-5.pgdg12+1_amd64.deb pgdg 4.2.3 95.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg12+1_amd64.deb
+@ d12.aarch64 18 pgagent pgagent_4.2.3-6.pgdg12+1_arm64.deb pgdg 4.2.3 86.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg12+1_arm64.deb
 @ d12.aarch64 18 pgagent pgagent_4.2.3-5.pgdg12+1_arm64.deb pgdg 4.2.3 85.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg12+1_arm64.deb
+@ d13.x86_64 18 pgagent pgagent_4.2.3-6.pgdg13+1_amd64.deb pgdg 4.2.3 102.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg13+1_amd64.deb
 @ d13.x86_64 18 pgagent pgagent_4.2.3-5.pgdg13+1_amd64.deb pgdg 4.2.3 102.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg13+1_amd64.deb
+@ d13.aarch64 18 pgagent pgagent_4.2.3-6.pgdg13+1_arm64.deb pgdg 4.2.3 90.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg13+1_arm64.deb
 @ d13.aarch64 18 pgagent pgagent_4.2.3-5.pgdg13+1_arm64.deb pgdg 4.2.3 90.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg13+1_arm64.deb
+@ u22.x86_64 18 pgagent pgagent_4.2.3-6.pgdg22.04+1_amd64.deb pgdg 4.2.3 87.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg22.04+1_amd64.deb
 @ u22.x86_64 18 pgagent pgagent_4.2.3-5.pgdg22.04+1_amd64.deb pgdg 4.2.3 87.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg22.04+1_amd64.deb
+@ u22.aarch64 18 pgagent pgagent_4.2.3-6.pgdg22.04+1_arm64.deb pgdg 4.2.3 79.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg22.04+1_arm64.deb
 @ u22.aarch64 18 pgagent pgagent_4.2.3-5.pgdg22.04+1_arm64.deb pgdg 4.2.3 79.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg22.04+1_arm64.deb
+@ u24.x86_64 18 pgagent pgagent_4.2.3-6.pgdg24.04+1_amd64.deb pgdg 4.2.3 88.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg24.04+1_amd64.deb
 @ u24.x86_64 18 pgagent pgagent_4.2.3-5.pgdg24.04+1_amd64.deb pgdg 4.2.3 87.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg24.04+1_amd64.deb
+@ u24.aarch64 18 pgagent pgagent_4.2.3-6.pgdg24.04+1_arm64.deb pgdg 4.2.3 79.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg24.04+1_arm64.deb
 @ u24.aarch64 18 pgagent pgagent_4.2.3-5.pgdg24.04+1_arm64.deb pgdg 4.2.3 78.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg24.04+1_arm64.deb
+@ u26.x86_64 18 pgagent pgagent_4.2.3-6.pgdg26.04+1_amd64.deb pgdg 4.2.3 91.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg26.04+1_amd64.deb
 @ u26.x86_64 18 pgagent pgagent_4.2.3-5.pgdg26.04+1_amd64.deb pgdg 4.2.3 92.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg26.04+1_amd64.deb
+@ u26.aarch64 18 pgagent pgagent_4.2.3-6.pgdg26.04+1_arm64.deb pgdg 4.2.3 78.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg26.04+1_arm64.deb
 @ u26.aarch64 18 pgagent pgagent_4.2.3-5.pgdg26.04+1_arm64.deb pgdg 4.2.3 79.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg26.04+1_arm64.deb
 @ el8.x86_64 17 pgagent_17 pgagent_17-4.2.3-14PGDG.rhel8.10.x86_64.rpm pgdg 4.2.3 137.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pgagent_17-4.2.3-14PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 17 pgagent_17 pgagent_17-4.2.3-13PGDG.rhel8.10.x86_64.rpm pgdg 4.2.3 137.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pgagent_17-4.2.3-13PGDG.rhel8.10.x86_64.rpm
@@ -116,15 +136,25 @@ weight: 5880
 @ el10.aarch64 17 pgagent_17 pgagent_17-4.2.3-13PGDG.rhel10.2.aarch64.rpm pgdg 4.2.3 118.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgagent_17-4.2.3-13PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pgagent_17 pgagent_17-4.2.3-9PGDG.rhel10.2.aarch64.rpm pgdg 4.2.3 117.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgagent_17-4.2.3-9PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pgagent_17 pgagent_17-4.2.3-1PGDG.rhel10.aarch64.rpm pgdg 4.2.3 116.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgagent_17-4.2.3-1PGDG.rhel10.aarch64.rpm
+@ d12.x86_64 17 pgagent pgagent_4.2.3-6.pgdg12+1_amd64.deb pgdg 4.2.3 95.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg12+1_amd64.deb
 @ d12.x86_64 17 pgagent pgagent_4.2.3-5.pgdg12+1_amd64.deb pgdg 4.2.3 95.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg12+1_amd64.deb
+@ d12.aarch64 17 pgagent pgagent_4.2.3-6.pgdg12+1_arm64.deb pgdg 4.2.3 86.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg12+1_arm64.deb
 @ d12.aarch64 17 pgagent pgagent_4.2.3-5.pgdg12+1_arm64.deb pgdg 4.2.3 85.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg12+1_arm64.deb
+@ d13.x86_64 17 pgagent pgagent_4.2.3-6.pgdg13+1_amd64.deb pgdg 4.2.3 102.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg13+1_amd64.deb
 @ d13.x86_64 17 pgagent pgagent_4.2.3-5.pgdg13+1_amd64.deb pgdg 4.2.3 102.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg13+1_amd64.deb
+@ d13.aarch64 17 pgagent pgagent_4.2.3-6.pgdg13+1_arm64.deb pgdg 4.2.3 90.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg13+1_arm64.deb
 @ d13.aarch64 17 pgagent pgagent_4.2.3-5.pgdg13+1_arm64.deb pgdg 4.2.3 90.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg13+1_arm64.deb
+@ u22.x86_64 17 pgagent pgagent_4.2.3-6.pgdg22.04+1_amd64.deb pgdg 4.2.3 87.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg22.04+1_amd64.deb
 @ u22.x86_64 17 pgagent pgagent_4.2.3-5.pgdg22.04+1_amd64.deb pgdg 4.2.3 87.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg22.04+1_amd64.deb
+@ u22.aarch64 17 pgagent pgagent_4.2.3-6.pgdg22.04+1_arm64.deb pgdg 4.2.3 79.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg22.04+1_arm64.deb
 @ u22.aarch64 17 pgagent pgagent_4.2.3-5.pgdg22.04+1_arm64.deb pgdg 4.2.3 79.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg22.04+1_arm64.deb
+@ u24.x86_64 17 pgagent pgagent_4.2.3-6.pgdg24.04+1_amd64.deb pgdg 4.2.3 88.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg24.04+1_amd64.deb
 @ u24.x86_64 17 pgagent pgagent_4.2.3-5.pgdg24.04+1_amd64.deb pgdg 4.2.3 87.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg24.04+1_amd64.deb
+@ u24.aarch64 17 pgagent pgagent_4.2.3-6.pgdg24.04+1_arm64.deb pgdg 4.2.3 79.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg24.04+1_arm64.deb
 @ u24.aarch64 17 pgagent pgagent_4.2.3-5.pgdg24.04+1_arm64.deb pgdg 4.2.3 78.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg24.04+1_arm64.deb
+@ u26.x86_64 17 pgagent pgagent_4.2.3-6.pgdg26.04+1_amd64.deb pgdg 4.2.3 91.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg26.04+1_amd64.deb
 @ u26.x86_64 17 pgagent pgagent_4.2.3-5.pgdg26.04+1_amd64.deb pgdg 4.2.3 92.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg26.04+1_amd64.deb
+@ u26.aarch64 17 pgagent pgagent_4.2.3-6.pgdg26.04+1_arm64.deb pgdg 4.2.3 78.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg26.04+1_arm64.deb
 @ u26.aarch64 17 pgagent pgagent_4.2.3-5.pgdg26.04+1_arm64.deb pgdg 4.2.3 79.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg26.04+1_arm64.deb
 @ el8.x86_64 16 pgagent_16 pgagent_16-4.2.3-14PGDG.rhel8.10.x86_64.rpm pgdg 4.2.3 138.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/pgagent_16-4.2.3-14PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 16 pgagent_16 pgagent_16-4.2.3-13PGDG.rhel8.10.x86_64.rpm pgdg 4.2.3 137.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/pgagent_16-4.2.3-13PGDG.rhel8.10.x86_64.rpm
@@ -141,15 +171,25 @@ weight: 5880
 @ el10.aarch64 16 pgagent_16 pgagent_16-4.2.3-13PGDG.rhel10.2.aarch64.rpm pgdg 4.2.3 118.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgagent_16-4.2.3-13PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pgagent_16 pgagent_16-4.2.3-9PGDG.rhel10.2.aarch64.rpm pgdg 4.2.3 117.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgagent_16-4.2.3-9PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pgagent_16 pgagent_16-4.2.3-1PGDG.rhel10.aarch64.rpm pgdg 4.2.3 116.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgagent_16-4.2.3-1PGDG.rhel10.aarch64.rpm
+@ d12.x86_64 16 pgagent pgagent_4.2.3-6.pgdg12+1_amd64.deb pgdg 4.2.3 95.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg12+1_amd64.deb
 @ d12.x86_64 16 pgagent pgagent_4.2.3-5.pgdg12+1_amd64.deb pgdg 4.2.3 95.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg12+1_amd64.deb
+@ d12.aarch64 16 pgagent pgagent_4.2.3-6.pgdg12+1_arm64.deb pgdg 4.2.3 86.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg12+1_arm64.deb
 @ d12.aarch64 16 pgagent pgagent_4.2.3-5.pgdg12+1_arm64.deb pgdg 4.2.3 85.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg12+1_arm64.deb
+@ d13.x86_64 16 pgagent pgagent_4.2.3-6.pgdg13+1_amd64.deb pgdg 4.2.3 102.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg13+1_amd64.deb
 @ d13.x86_64 16 pgagent pgagent_4.2.3-5.pgdg13+1_amd64.deb pgdg 4.2.3 102.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg13+1_amd64.deb
+@ d13.aarch64 16 pgagent pgagent_4.2.3-6.pgdg13+1_arm64.deb pgdg 4.2.3 90.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg13+1_arm64.deb
 @ d13.aarch64 16 pgagent pgagent_4.2.3-5.pgdg13+1_arm64.deb pgdg 4.2.3 90.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg13+1_arm64.deb
+@ u22.x86_64 16 pgagent pgagent_4.2.3-6.pgdg22.04+1_amd64.deb pgdg 4.2.3 87.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg22.04+1_amd64.deb
 @ u22.x86_64 16 pgagent pgagent_4.2.3-5.pgdg22.04+1_amd64.deb pgdg 4.2.3 87.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg22.04+1_amd64.deb
+@ u22.aarch64 16 pgagent pgagent_4.2.3-6.pgdg22.04+1_arm64.deb pgdg 4.2.3 79.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg22.04+1_arm64.deb
 @ u22.aarch64 16 pgagent pgagent_4.2.3-5.pgdg22.04+1_arm64.deb pgdg 4.2.3 79.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg22.04+1_arm64.deb
+@ u24.x86_64 16 pgagent pgagent_4.2.3-6.pgdg24.04+1_amd64.deb pgdg 4.2.3 88.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg24.04+1_amd64.deb
 @ u24.x86_64 16 pgagent pgagent_4.2.3-5.pgdg24.04+1_amd64.deb pgdg 4.2.3 87.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg24.04+1_amd64.deb
+@ u24.aarch64 16 pgagent pgagent_4.2.3-6.pgdg24.04+1_arm64.deb pgdg 4.2.3 79.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg24.04+1_arm64.deb
 @ u24.aarch64 16 pgagent pgagent_4.2.3-5.pgdg24.04+1_arm64.deb pgdg 4.2.3 78.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg24.04+1_arm64.deb
+@ u26.x86_64 16 pgagent pgagent_4.2.3-6.pgdg26.04+1_amd64.deb pgdg 4.2.3 91.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg26.04+1_amd64.deb
 @ u26.x86_64 16 pgagent pgagent_4.2.3-5.pgdg26.04+1_amd64.deb pgdg 4.2.3 92.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg26.04+1_amd64.deb
+@ u26.aarch64 16 pgagent pgagent_4.2.3-6.pgdg26.04+1_arm64.deb pgdg 4.2.3 78.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg26.04+1_arm64.deb
 @ u26.aarch64 16 pgagent pgagent_4.2.3-5.pgdg26.04+1_arm64.deb pgdg 4.2.3 79.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg26.04+1_arm64.deb
 @ el8.x86_64 15 pgagent_15 pgagent_15-4.2.3-14PGDG.rhel8.10.x86_64.rpm pgdg 4.2.3 138.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/pgagent_15-4.2.3-14PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 15 pgagent_15 pgagent_15-4.2.3-13PGDG.rhel8.10.x86_64.rpm pgdg 4.2.3 137.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/pgagent_15-4.2.3-13PGDG.rhel8.10.x86_64.rpm
@@ -166,15 +206,25 @@ weight: 5880
 @ el10.aarch64 15 pgagent_15 pgagent_15-4.2.3-13PGDG.rhel10.2.aarch64.rpm pgdg 4.2.3 118.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgagent_15-4.2.3-13PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pgagent_15 pgagent_15-4.2.3-9PGDG.rhel10.2.aarch64.rpm pgdg 4.2.3 117.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgagent_15-4.2.3-9PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pgagent_15 pgagent_15-4.2.3-1PGDG.rhel10.aarch64.rpm pgdg 4.2.3 116.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgagent_15-4.2.3-1PGDG.rhel10.aarch64.rpm
+@ d12.x86_64 15 pgagent pgagent_4.2.3-6.pgdg12+1_amd64.deb pgdg 4.2.3 95.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg12+1_amd64.deb
 @ d12.x86_64 15 pgagent pgagent_4.2.3-5.pgdg12+1_amd64.deb pgdg 4.2.3 95.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg12+1_amd64.deb
+@ d12.aarch64 15 pgagent pgagent_4.2.3-6.pgdg12+1_arm64.deb pgdg 4.2.3 86.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg12+1_arm64.deb
 @ d12.aarch64 15 pgagent pgagent_4.2.3-5.pgdg12+1_arm64.deb pgdg 4.2.3 85.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg12+1_arm64.deb
+@ d13.x86_64 15 pgagent pgagent_4.2.3-6.pgdg13+1_amd64.deb pgdg 4.2.3 102.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg13+1_amd64.deb
 @ d13.x86_64 15 pgagent pgagent_4.2.3-5.pgdg13+1_amd64.deb pgdg 4.2.3 102.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg13+1_amd64.deb
+@ d13.aarch64 15 pgagent pgagent_4.2.3-6.pgdg13+1_arm64.deb pgdg 4.2.3 90.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg13+1_arm64.deb
 @ d13.aarch64 15 pgagent pgagent_4.2.3-5.pgdg13+1_arm64.deb pgdg 4.2.3 90.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg13+1_arm64.deb
+@ u22.x86_64 15 pgagent pgagent_4.2.3-6.pgdg22.04+1_amd64.deb pgdg 4.2.3 87.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg22.04+1_amd64.deb
 @ u22.x86_64 15 pgagent pgagent_4.2.3-5.pgdg22.04+1_amd64.deb pgdg 4.2.3 87.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg22.04+1_amd64.deb
+@ u22.aarch64 15 pgagent pgagent_4.2.3-6.pgdg22.04+1_arm64.deb pgdg 4.2.3 79.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg22.04+1_arm64.deb
 @ u22.aarch64 15 pgagent pgagent_4.2.3-5.pgdg22.04+1_arm64.deb pgdg 4.2.3 79.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg22.04+1_arm64.deb
+@ u24.x86_64 15 pgagent pgagent_4.2.3-6.pgdg24.04+1_amd64.deb pgdg 4.2.3 88.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg24.04+1_amd64.deb
 @ u24.x86_64 15 pgagent pgagent_4.2.3-5.pgdg24.04+1_amd64.deb pgdg 4.2.3 87.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg24.04+1_amd64.deb
+@ u24.aarch64 15 pgagent pgagent_4.2.3-6.pgdg24.04+1_arm64.deb pgdg 4.2.3 79.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg24.04+1_arm64.deb
 @ u24.aarch64 15 pgagent pgagent_4.2.3-5.pgdg24.04+1_arm64.deb pgdg 4.2.3 78.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg24.04+1_arm64.deb
+@ u26.x86_64 15 pgagent pgagent_4.2.3-6.pgdg26.04+1_amd64.deb pgdg 4.2.3 91.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg26.04+1_amd64.deb
 @ u26.x86_64 15 pgagent pgagent_4.2.3-5.pgdg26.04+1_amd64.deb pgdg 4.2.3 92.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg26.04+1_amd64.deb
+@ u26.aarch64 15 pgagent pgagent_4.2.3-6.pgdg26.04+1_arm64.deb pgdg 4.2.3 78.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-6.pgdg26.04+1_arm64.deb
 @ u26.aarch64 15 pgagent pgagent_4.2.3-5.pgdg26.04+1_arm64.deb pgdg 4.2.3 79.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgagent/pgagent_4.2.3-5.pgdg26.04+1_arm64.deb
 {{< /pgext_matrix >}}
 
@@ -190,7 +240,7 @@ pig repo add pgdg -u          # 添加 PGDG 仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pgagent;          # 当前活跃 PG 版本安装
+pig install pgagent
 ```
 
 ```bash {tab="pig" value="pig"}

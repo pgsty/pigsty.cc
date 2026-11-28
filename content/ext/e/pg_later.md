@@ -11,10 +11,10 @@ weight: 1090
     <div class="ext-card__title">ChuckHend/pg_later</div>
     <div class="ext-card__desc">https://github.com/ChuckHend/pg_later</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_later-0.4.0.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_later-0.5.0.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">pg_later-0.4.0.tar.gz</div>
-    <div class="ext-card__desc">pg_later-0.4.0.tar.gz</div>
+    <div class="ext-card__title">pg_later-0.5.0.tar.gz</div>
+    <div class="ext-card__desc">pg_later-0.5.0.tar.gz</div>
   </a>
 </div>
 
@@ -25,7 +25,7 @@ weight: 1090
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`pg_later`**](/ext/e/pg_later) | `0.4.0` | <a class="ext-badge ext-badge--cate time" href="/ext/cate/time">TIME</a> | <a class="ext-badge ext-badge--license postgresql" href="/ext/license#postgresql">PostgreSQL</a> | <a class="ext-badge ext-badge--lang rust" href="/ext/language#rust">Rust</a> |
+| [**`pg_later`**](/ext/e/pg_later) | `0.5.0` | <a class="ext-badge ext-badge--cate time" href="/ext/cate/time">TIME</a> | <a class="ext-badge ext-badge--license postgresql" href="/ext/license#postgresql">PostgreSQL</a> | <a class="ext-badge ext-badge--lang rust" href="/ext/language#rust">Rust</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -42,9 +42,9 @@ weight: 1090
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#time) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.4.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_later` | `pgmq` |
-| [**RPM**](/ext/rpm#time) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.4.0` | {{< pgvers "18,17,16,15" >}} | `pg_later_$v` | `pgmq_$v` |
-| [**DEB**](/ext/deb#time) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.4.0` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pg-later` | `postgresql-$v-pgmq` |
+| [**EXT**](/ext/list#time) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_later` | `pgmq` |
+| [**RPM**](/ext/rpm#time) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_later_$v` | `pgmq_$v` |
+| [**DEB**](/ext/deb#time) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-later` | `postgresql-$v-pgmq` |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -52,84 +52,98 @@ weight: 1090
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+@ el9.x86_64 19 pg_later_19 pg_later_19-0.5.0-1PGSTY.el9.x86_64.rpm pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_later_19-0.5.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_later_19 pg_later_19-0.5.0-1PGSTY.el9.aarch64.rpm pigsty 0.5.0 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_later_19-0.5.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_later_19 pg_later_19-0.5.0-1PGSTY.el10.x86_64.rpm pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_later_19-0.5.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_later_19 pg_later_19-0.5.0-1PGSTY.el10.aarch64.rpm pigsty 0.5.0 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_later_19-0.5.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-later postgresql-19-pg-later_0.5.0-1PGSTY~bookworm_amd64.deb pigsty 0.5.0 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-later/postgresql-19-pg-later_0.5.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-later postgresql-19-pg-later_0.5.0-1PGSTY~bookworm_arm64.deb pigsty 0.5.0 1.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-later/postgresql-19-pg-later_0.5.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-later postgresql-19-pg-later_0.5.0-1PGSTY~trixie_amd64.deb pigsty 0.5.0 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-later/postgresql-19-pg-later_0.5.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-later postgresql-19-pg-later_0.5.0-1PGSTY~trixie_arm64.deb pigsty 0.5.0 1.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-later/postgresql-19-pg-later_0.5.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-later postgresql-19-pg-later_0.5.0-1PGSTY~jammy_amd64.deb pigsty 0.5.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-later/postgresql-19-pg-later_0.5.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-later postgresql-19-pg-later_0.5.0-1PGSTY~jammy_arm64.deb pigsty 0.5.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-later/postgresql-19-pg-later_0.5.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-later postgresql-19-pg-later_0.5.0-1PGSTY~noble_amd64.deb pigsty 0.5.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-later/postgresql-19-pg-later_0.5.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-later postgresql-19-pg-later_0.5.0-1PGSTY~noble_arm64.deb pigsty 0.5.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-later/postgresql-19-pg-later_0.5.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-later postgresql-19-pg-later_0.5.0-1PGSTY~resolute_amd64.deb pigsty 0.5.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-later/postgresql-19-pg-later_0.5.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-later postgresql-19-pg-later_0.5.0-1PGSTY~resolute_arm64.deb pigsty 0.5.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-later/postgresql-19-pg-later_0.5.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_later_18 pg_later_18-0.4.0-4PIGSTY.el8.x86_64.rpm pigsty 0.4.0 3.2MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_later_18-0.4.0-4PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_later_18 pg_later_18-0.4.0-4PIGSTY.el8.aarch64.rpm pigsty 0.4.0 2.9MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_later_18-0.4.0-4PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_later_18 pg_later_18-0.4.0-4PIGSTY.el9.x86_64.rpm pigsty 0.4.0 3.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_later_18-0.4.0-4PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_later_18 pg_later_18-0.4.0-4PIGSTY.el9.aarch64.rpm pigsty 0.4.0 3.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_later_18-0.4.0-4PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_later_18 pg_later_18-0.4.0-4PIGSTY.el10.x86_64.rpm pigsty 0.4.0 3.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_later_18-0.4.0-4PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_later_18 pg_later_18-0.4.0-4PIGSTY.el10.aarch64.rpm pigsty 0.4.0 3.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_later_18-0.4.0-4PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-later postgresql-18-pg-later_0.4.0-4PIGSTY~bookworm_amd64.deb pigsty 0.4.0 2.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-later/postgresql-18-pg-later_0.4.0-4PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-later postgresql-18-pg-later_0.4.0-4PIGSTY~bookworm_arm64.deb pigsty 0.4.0 2.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-later/postgresql-18-pg-later_0.4.0-4PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-later postgresql-18-pg-later_0.4.0-4PIGSTY~trixie_amd64.deb pigsty 0.4.0 2.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-later/postgresql-18-pg-later_0.4.0-4PIGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-later postgresql-18-pg-later_0.4.0-4PIGSTY~trixie_arm64.deb pigsty 0.4.0 2.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-later/postgresql-18-pg-later_0.4.0-4PIGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-later postgresql-18-pg-later_0.4.0-4PIGSTY~jammy_amd64.deb pigsty 0.4.0 2.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-later/postgresql-18-pg-later_0.4.0-4PIGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-later postgresql-18-pg-later_0.4.0-4PIGSTY~jammy_arm64.deb pigsty 0.4.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-later/postgresql-18-pg-later_0.4.0-4PIGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-later postgresql-18-pg-later_0.4.0-4PIGSTY~noble_amd64.deb pigsty 0.4.0 2.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-later/postgresql-18-pg-later_0.4.0-4PIGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-later postgresql-18-pg-later_0.4.0-4PIGSTY~noble_arm64.deb pigsty 0.4.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-later/postgresql-18-pg-later_0.4.0-4PIGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-later postgresql-18-pg-later_0.4.0-4PIGSTY~resolute_amd64.deb pigsty 0.4.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-later/postgresql-18-pg-later_0.4.0-4PIGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-later postgresql-18-pg-later_0.4.0-4PIGSTY~resolute_arm64.deb pigsty 0.4.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-later/postgresql-18-pg-later_0.4.0-4PIGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_later_18 pg_later_18-0.5.0-1PGSTY.el9.x86_64.rpm pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_later_18-0.5.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_later_18 pg_later_18-0.5.0-1PGSTY.el9.aarch64.rpm pigsty 0.5.0 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_later_18-0.5.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_later_18 pg_later_18-0.5.0-1PGSTY.el10.x86_64.rpm pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_later_18-0.5.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_later_18 pg_later_18-0.5.0-1PGSTY.el10.aarch64.rpm pigsty 0.5.0 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_later_18-0.5.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-later postgresql-18-pg-later_0.5.0-1PGSTY~bookworm_amd64.deb pigsty 0.5.0 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-later/postgresql-18-pg-later_0.5.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-later postgresql-18-pg-later_0.5.0-1PGSTY~bookworm_arm64.deb pigsty 0.5.0 1.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-later/postgresql-18-pg-later_0.5.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-later postgresql-18-pg-later_0.5.0-1PGSTY~trixie_amd64.deb pigsty 0.5.0 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-later/postgresql-18-pg-later_0.5.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-later postgresql-18-pg-later_0.5.0-1PGSTY~trixie_arm64.deb pigsty 0.5.0 1.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-later/postgresql-18-pg-later_0.5.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-later postgresql-18-pg-later_0.5.0-1PGSTY~jammy_amd64.deb pigsty 0.5.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-later/postgresql-18-pg-later_0.5.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-later postgresql-18-pg-later_0.5.0-1PGSTY~jammy_arm64.deb pigsty 0.5.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-later/postgresql-18-pg-later_0.5.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-later postgresql-18-pg-later_0.5.0-1PGSTY~noble_amd64.deb pigsty 0.5.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-later/postgresql-18-pg-later_0.5.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-later postgresql-18-pg-later_0.5.0-1PGSTY~noble_arm64.deb pigsty 0.5.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-later/postgresql-18-pg-later_0.5.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-later postgresql-18-pg-later_0.5.0-1PGSTY~resolute_amd64.deb pigsty 0.5.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-later/postgresql-18-pg-later_0.5.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-later postgresql-18-pg-later_0.5.0-1PGSTY~resolute_arm64.deb pigsty 0.5.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-later/postgresql-18-pg-later_0.5.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_later_17 pg_later_17-0.4.0-4PIGSTY.el8.x86_64.rpm pigsty 0.4.0 3.2MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_later_17-0.4.0-4PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_later_17 pg_later_17-0.4.0-4PIGSTY.el8.aarch64.rpm pigsty 0.4.0 2.9MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_later_17-0.4.0-4PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_later_17 pg_later_17-0.4.0-4PIGSTY.el9.x86_64.rpm pigsty 0.4.0 3.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_later_17-0.4.0-4PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_later_17 pg_later_17-0.4.0-4PIGSTY.el9.aarch64.rpm pigsty 0.4.0 3.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_later_17-0.4.0-4PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_later_17 pg_later_17-0.4.0-4PIGSTY.el10.x86_64.rpm pigsty 0.4.0 3.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_later_17-0.4.0-4PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_later_17 pg_later_17-0.4.0-4PIGSTY.el10.aarch64.rpm pigsty 0.4.0 3.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_later_17-0.4.0-4PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-later postgresql-17-pg-later_0.4.0-4PIGSTY~bookworm_amd64.deb pigsty 0.4.0 2.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-later/postgresql-17-pg-later_0.4.0-4PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-later postgresql-17-pg-later_0.4.0-4PIGSTY~bookworm_arm64.deb pigsty 0.4.0 2.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-later/postgresql-17-pg-later_0.4.0-4PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-later postgresql-17-pg-later_0.4.0-4PIGSTY~trixie_amd64.deb pigsty 0.4.0 2.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-later/postgresql-17-pg-later_0.4.0-4PIGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-later postgresql-17-pg-later_0.4.0-4PIGSTY~trixie_arm64.deb pigsty 0.4.0 2.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-later/postgresql-17-pg-later_0.4.0-4PIGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-later postgresql-17-pg-later_0.4.0-4PIGSTY~jammy_amd64.deb pigsty 0.4.0 2.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-later/postgresql-17-pg-later_0.4.0-4PIGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-later postgresql-17-pg-later_0.4.0-4PIGSTY~jammy_arm64.deb pigsty 0.4.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-later/postgresql-17-pg-later_0.4.0-4PIGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-later postgresql-17-pg-later_0.4.0-4PIGSTY~noble_amd64.deb pigsty 0.4.0 2.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-later/postgresql-17-pg-later_0.4.0-4PIGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-later postgresql-17-pg-later_0.4.0-4PIGSTY~noble_arm64.deb pigsty 0.4.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-later/postgresql-17-pg-later_0.4.0-4PIGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-later postgresql-17-pg-later_0.4.0-4PIGSTY~resolute_amd64.deb pigsty 0.4.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-later/postgresql-17-pg-later_0.4.0-4PIGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-later postgresql-17-pg-later_0.4.0-4PIGSTY~resolute_arm64.deb pigsty 0.4.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-later/postgresql-17-pg-later_0.4.0-4PIGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_later_17 pg_later_17-0.5.0-1PGSTY.el9.x86_64.rpm pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_later_17-0.5.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_later_17 pg_later_17-0.5.0-1PGSTY.el9.aarch64.rpm pigsty 0.5.0 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_later_17-0.5.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_later_17 pg_later_17-0.5.0-1PGSTY.el10.x86_64.rpm pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_later_17-0.5.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_later_17 pg_later_17-0.5.0-1PGSTY.el10.aarch64.rpm pigsty 0.5.0 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_later_17-0.5.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-later postgresql-17-pg-later_0.5.0-1PGSTY~bookworm_amd64.deb pigsty 0.5.0 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-later/postgresql-17-pg-later_0.5.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-later postgresql-17-pg-later_0.5.0-1PGSTY~bookworm_arm64.deb pigsty 0.5.0 1.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-later/postgresql-17-pg-later_0.5.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-later postgresql-17-pg-later_0.5.0-1PGSTY~trixie_amd64.deb pigsty 0.5.0 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-later/postgresql-17-pg-later_0.5.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-later postgresql-17-pg-later_0.5.0-1PGSTY~trixie_arm64.deb pigsty 0.5.0 1.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-later/postgresql-17-pg-later_0.5.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-later postgresql-17-pg-later_0.5.0-1PGSTY~jammy_amd64.deb pigsty 0.5.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-later/postgresql-17-pg-later_0.5.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-later postgresql-17-pg-later_0.5.0-1PGSTY~jammy_arm64.deb pigsty 0.5.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-later/postgresql-17-pg-later_0.5.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-later postgresql-17-pg-later_0.5.0-1PGSTY~noble_amd64.deb pigsty 0.5.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-later/postgresql-17-pg-later_0.5.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-later postgresql-17-pg-later_0.5.0-1PGSTY~noble_arm64.deb pigsty 0.5.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-later/postgresql-17-pg-later_0.5.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-later postgresql-17-pg-later_0.5.0-1PGSTY~resolute_amd64.deb pigsty 0.5.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-later/postgresql-17-pg-later_0.5.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-later postgresql-17-pg-later_0.5.0-1PGSTY~resolute_arm64.deb pigsty 0.5.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-later/postgresql-17-pg-later_0.5.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_later_16 pg_later_16-0.4.0-4PIGSTY.el8.x86_64.rpm pigsty 0.4.0 3.2MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_later_16-0.4.0-4PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_later_16 pg_later_16-0.4.0-4PIGSTY.el8.aarch64.rpm pigsty 0.4.0 2.9MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_later_16-0.4.0-4PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_later_16 pg_later_16-0.4.0-4PIGSTY.el9.x86_64.rpm pigsty 0.4.0 3.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_later_16-0.4.0-4PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_later_16 pg_later_16-0.4.0-4PIGSTY.el9.aarch64.rpm pigsty 0.4.0 3.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_later_16-0.4.0-4PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_later_16 pg_later_16-0.4.0-4PIGSTY.el10.x86_64.rpm pigsty 0.4.0 3.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_later_16-0.4.0-4PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_later_16 pg_later_16-0.4.0-4PIGSTY.el10.aarch64.rpm pigsty 0.4.0 3.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_later_16-0.4.0-4PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-later postgresql-16-pg-later_0.4.0-4PIGSTY~bookworm_amd64.deb pigsty 0.4.0 2.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-later/postgresql-16-pg-later_0.4.0-4PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-later postgresql-16-pg-later_0.4.0-4PIGSTY~bookworm_arm64.deb pigsty 0.4.0 2.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-later/postgresql-16-pg-later_0.4.0-4PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-later postgresql-16-pg-later_0.4.0-4PIGSTY~trixie_amd64.deb pigsty 0.4.0 2.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-later/postgresql-16-pg-later_0.4.0-4PIGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-later postgresql-16-pg-later_0.4.0-4PIGSTY~trixie_arm64.deb pigsty 0.4.0 2.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-later/postgresql-16-pg-later_0.4.0-4PIGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-later postgresql-16-pg-later_0.4.0-4PIGSTY~jammy_amd64.deb pigsty 0.4.0 2.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-later/postgresql-16-pg-later_0.4.0-4PIGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-later postgresql-16-pg-later_0.4.0-4PIGSTY~jammy_arm64.deb pigsty 0.4.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-later/postgresql-16-pg-later_0.4.0-4PIGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-later postgresql-16-pg-later_0.4.0-4PIGSTY~noble_amd64.deb pigsty 0.4.0 2.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-later/postgresql-16-pg-later_0.4.0-4PIGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-later postgresql-16-pg-later_0.4.0-4PIGSTY~noble_arm64.deb pigsty 0.4.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-later/postgresql-16-pg-later_0.4.0-4PIGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-later postgresql-16-pg-later_0.4.0-4PIGSTY~resolute_amd64.deb pigsty 0.4.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-later/postgresql-16-pg-later_0.4.0-4PIGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-later postgresql-16-pg-later_0.4.0-4PIGSTY~resolute_arm64.deb pigsty 0.4.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-later/postgresql-16-pg-later_0.4.0-4PIGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_later_16 pg_later_16-0.5.0-1PGSTY.el9.x86_64.rpm pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_later_16-0.5.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_later_16 pg_later_16-0.5.0-1PGSTY.el9.aarch64.rpm pigsty 0.5.0 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_later_16-0.5.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_later_16 pg_later_16-0.5.0-1PGSTY.el10.x86_64.rpm pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_later_16-0.5.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_later_16 pg_later_16-0.5.0-1PGSTY.el10.aarch64.rpm pigsty 0.5.0 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_later_16-0.5.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-later postgresql-16-pg-later_0.5.0-1PGSTY~bookworm_amd64.deb pigsty 0.5.0 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-later/postgresql-16-pg-later_0.5.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-later postgresql-16-pg-later_0.5.0-1PGSTY~bookworm_arm64.deb pigsty 0.5.0 1.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-later/postgresql-16-pg-later_0.5.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-later postgresql-16-pg-later_0.5.0-1PGSTY~trixie_amd64.deb pigsty 0.5.0 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-later/postgresql-16-pg-later_0.5.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-later postgresql-16-pg-later_0.5.0-1PGSTY~trixie_arm64.deb pigsty 0.5.0 1.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-later/postgresql-16-pg-later_0.5.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-later postgresql-16-pg-later_0.5.0-1PGSTY~jammy_amd64.deb pigsty 0.5.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-later/postgresql-16-pg-later_0.5.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-later postgresql-16-pg-later_0.5.0-1PGSTY~jammy_arm64.deb pigsty 0.5.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-later/postgresql-16-pg-later_0.5.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-later postgresql-16-pg-later_0.5.0-1PGSTY~noble_amd64.deb pigsty 0.5.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-later/postgresql-16-pg-later_0.5.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-later postgresql-16-pg-later_0.5.0-1PGSTY~noble_arm64.deb pigsty 0.5.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-later/postgresql-16-pg-later_0.5.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-later postgresql-16-pg-later_0.5.0-1PGSTY~resolute_amd64.deb pigsty 0.5.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-later/postgresql-16-pg-later_0.5.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-later postgresql-16-pg-later_0.5.0-1PGSTY~resolute_arm64.deb pigsty 0.5.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-later/postgresql-16-pg-later_0.5.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_later_15 pg_later_15-0.4.0-4PIGSTY.el8.x86_64.rpm pigsty 0.4.0 3.2MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_later_15-0.4.0-4PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pg_later_15 pg_later_15-0.4.0-4PIGSTY.el8.aarch64.rpm pigsty 0.4.0 2.9MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_later_15-0.4.0-4PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_later_15 pg_later_15-0.4.0-4PIGSTY.el9.x86_64.rpm pigsty 0.4.0 3.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_later_15-0.4.0-4PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_later_15 pg_later_15-0.4.0-4PIGSTY.el9.aarch64.rpm pigsty 0.4.0 3.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_later_15-0.4.0-4PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_later_15 pg_later_15-0.4.0-4PIGSTY.el10.x86_64.rpm pigsty 0.4.0 3.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_later_15-0.4.0-4PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_later_15 pg_later_15-0.4.0-4PIGSTY.el10.aarch64.rpm pigsty 0.4.0 3.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_later_15-0.4.0-4PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pg-later postgresql-15-pg-later_0.4.0-4PIGSTY~bookworm_amd64.deb pigsty 0.4.0 2.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-later/postgresql-15-pg-later_0.4.0-4PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pg-later postgresql-15-pg-later_0.4.0-4PIGSTY~bookworm_arm64.deb pigsty 0.4.0 2.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-later/postgresql-15-pg-later_0.4.0-4PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pg-later postgresql-15-pg-later_0.4.0-4PIGSTY~trixie_amd64.deb pigsty 0.4.0 2.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-later/postgresql-15-pg-later_0.4.0-4PIGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pg-later postgresql-15-pg-later_0.4.0-4PIGSTY~trixie_arm64.deb pigsty 0.4.0 2.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-later/postgresql-15-pg-later_0.4.0-4PIGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pg-later postgresql-15-pg-later_0.4.0-4PIGSTY~jammy_amd64.deb pigsty 0.4.0 2.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-later/postgresql-15-pg-later_0.4.0-4PIGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pg-later postgresql-15-pg-later_0.4.0-4PIGSTY~jammy_arm64.deb pigsty 0.4.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-later/postgresql-15-pg-later_0.4.0-4PIGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pg-later postgresql-15-pg-later_0.4.0-4PIGSTY~noble_amd64.deb pigsty 0.4.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-later/postgresql-15-pg-later_0.4.0-4PIGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pg-later postgresql-15-pg-later_0.4.0-4PIGSTY~noble_arm64.deb pigsty 0.4.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-later/postgresql-15-pg-later_0.4.0-4PIGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pg-later postgresql-15-pg-later_0.4.0-4PIGSTY~resolute_amd64.deb pigsty 0.4.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-later/postgresql-15-pg-later_0.4.0-4PIGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pg-later postgresql-15-pg-later_0.4.0-4PIGSTY~resolute_arm64.deb pigsty 0.4.0 2.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-later/postgresql-15-pg-later_0.4.0-4PIGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pg_later_15 pg_later_15-0.5.0-1PGSTY.el9.x86_64.rpm pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_later_15-0.5.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_later_15 pg_later_15-0.5.0-1PGSTY.el9.aarch64.rpm pigsty 0.5.0 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_later_15-0.5.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_later_15 pg_later_15-0.5.0-1PGSTY.el10.x86_64.rpm pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_later_15-0.5.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_later_15 pg_later_15-0.5.0-1PGSTY.el10.aarch64.rpm pigsty 0.5.0 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_later_15-0.5.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pg-later postgresql-15-pg-later_0.5.0-1PGSTY~bookworm_amd64.deb pigsty 0.5.0 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-later/postgresql-15-pg-later_0.5.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-later postgresql-15-pg-later_0.5.0-1PGSTY~bookworm_arm64.deb pigsty 0.5.0 1.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-later/postgresql-15-pg-later_0.5.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-later postgresql-15-pg-later_0.5.0-1PGSTY~trixie_amd64.deb pigsty 0.5.0 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-later/postgresql-15-pg-later_0.5.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-later postgresql-15-pg-later_0.5.0-1PGSTY~trixie_arm64.deb pigsty 0.5.0 1.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-later/postgresql-15-pg-later_0.5.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-later postgresql-15-pg-later_0.5.0-1PGSTY~jammy_amd64.deb pigsty 0.5.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-later/postgresql-15-pg-later_0.5.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-later postgresql-15-pg-later_0.5.0-1PGSTY~jammy_arm64.deb pigsty 0.5.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-later/postgresql-15-pg-later_0.5.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-later postgresql-15-pg-later_0.5.0-1PGSTY~noble_amd64.deb pigsty 0.5.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-later/postgresql-15-pg-later_0.5.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-later postgresql-15-pg-later_0.5.0-1PGSTY~noble_arm64.deb pigsty 0.5.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-later/postgresql-15-pg-later_0.5.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-later postgresql-15-pg-later_0.5.0-1PGSTY~resolute_amd64.deb pigsty 0.5.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-later/postgresql-15-pg-later_0.5.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-later postgresql-15-pg-later_0.5.0-1PGSTY~resolute_arm64.deb pigsty 0.5.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-later/postgresql-15-pg-later_0.5.0-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -152,7 +166,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_later;          # 当前活跃 PG 版本安装
+pig install pg_later
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -182,7 +196,7 @@ apt install -y postgresql-15-pg-later   # PG 15
 
 **预加载配置**：
 
-```bash
+```ini
 shared_preload_libraries = 'pg_later';
 ```
 
@@ -193,14 +207,30 @@ shared_preload_libraries = 'pg_later';
 CREATE EXTENSION pg_later CASCADE;  -- 依赖: pgmq
 ```
 
-
-
-
 ## 用法
 
-> [pg_later: 立即执行 SQL，稍后获取结果](https://github.com/tembo-io/pg_later)
+来源：
 
-一个用于异步执行查询的 PostgreSQL 扩展。基于 [pgmq](https://github.com/pgmq/pgmq) 构建。
+- [官方源码 1](https://api.pgxn.org/src/pg_later/pg_later-0.5.0/README.md)
+- [官方源码 2](https://api.pgxn.org/src/pg_later/pg_later-0.5.0/Cargo.toml)
+- [官方源码 3](https://api.pgxn.org/src/pg_later/pg_later-0.5.0/pg_later.control)
+- [官方源码 4](https://api.pgxn.org/src/pg_later/pg_later-0.5.0/src/api.rs)
+- [官方源码 5](https://api.pgxn.org/src/pg_later/pg_later-0.5.0/src/bgw.rs)
+- [官方源码 6](https://api.pgxn.org/src/pg_later/pg_later-0.5.0/src/guc.rs)
+- [官方源码 7](https://api.pgxn.org/src/pg_later/pg_later-0.5.0/src/util.rs)
+
+`pg_later` 0.5.0 通过 `pgmq` 队列异步执行 SQL，并返回任务 ID，供稍后获取结果。0.5.0 源码提供 PostgreSQL 15–19 的构建特性，较早版本还支持过更旧的主版本。
+
+### 配置
+
+该库要求加入 `shared_preload_libraries` 并重启 PostgreSQL。已有预加载列表时追加 `pg_later`。必须明确配置后台进程的数据库连接：依次选择 `pglater.host`、`PGLATER_SOCKET_URL`、`DATABASE_URL`。套接字配置使用 URL 查询参数指定主机、端口、用户与数据库。
+
+```ini
+shared_preload_libraries = 'pg_later'
+pglater.host = 'postgresql:///?host=/tmp&port=5432&user=pglater_worker&dbname=app'
+```
+
+应单独创建后台角色并配置认证，仅授予队列及待执行语句所需的权限。任务使用该连接的身份执行，而非提交会话的角色。创建扩展需要超级用户，且必须能够安装 `pgmq`。请在后台连接指定的数据库中初始化队列。
 
 ### 快速开始
 
@@ -252,3 +282,11 @@ SELECT pglater.fetch_results(1);
   "status": "success"
 }
 ```
+
+
+### API 与运行边界
+
+- `pglater.exec(query, delay, validate)` 返回队列消息 ID。延迟默认为零秒，验证默认开启；验证只检查语法解析，不检查授权或语句安全性。
+- `pglater.fetch_results(job_id)` 在结果存在时返回 JSON，尚无结果时返回 NULL；应检查结果状态以区分成功与失败的任务。
+- `pglater.init` 创建任务与结果队列。后台进程会归档已处理任务，包括报告查询失败的任务；这不等于自动重试 SQL。
+- 任务 SQL 会写入日志，结果行会整体转换为 JSON。应限制队列访问，避免在提交语句中放入密钥。该后台 API 不保留调用者的事务或会话状态。

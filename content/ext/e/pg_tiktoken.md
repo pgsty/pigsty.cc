@@ -43,8 +43,8 @@ weight: 1870
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#rag) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.0.1` | {{< pgvers "19,18,17,16,15" >}} | `pg_tiktoken` | - |
-| [**RPM**](/ext/rpm#rag) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.0.1` | {{< pgvers "18,17,16,15" >}} | `pg_tiktoken_$v` | - |
-| [**DEB**](/ext/deb#rag) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.0.1` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pg-tiktoken` | - |
+| [**RPM**](/ext/rpm#rag) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.0.1` | {{< pgvers "19,18,17,16,15" >}} | `pg_tiktoken_$v` | - |
+| [**DEB**](/ext/deb#rag) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.0.1` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-tiktoken` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -52,84 +52,98 @@ weight: 1870
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 | AVAIL PIGSTY 0.0.1 1 |
+@ el9.x86_64 19 pg_tiktoken_19 pg_tiktoken_19-0.0.1-6PGSTY.el9.x86_64.rpm pigsty 0.0.1 2.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_tiktoken_19-0.0.1-6PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_tiktoken_19 pg_tiktoken_19-0.0.1-6PGSTY.el9.aarch64.rpm pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_tiktoken_19-0.0.1-6PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_tiktoken_19 pg_tiktoken_19-0.0.1-6PGSTY.el10.x86_64.rpm pigsty 0.0.1 2.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_tiktoken_19-0.0.1-6PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_tiktoken_19 pg_tiktoken_19-0.0.1-6PGSTY.el10.aarch64.rpm pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_tiktoken_19-0.0.1-6PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-tiktoken postgresql-19-pg-tiktoken_0.0.1-5PGSTY~bookworm_amd64.deb pigsty 0.0.1 1.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tiktoken/postgresql-19-pg-tiktoken_0.0.1-5PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-tiktoken postgresql-19-pg-tiktoken_0.0.1-5PGSTY~bookworm_arm64.deb pigsty 0.0.1 1.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tiktoken/postgresql-19-pg-tiktoken_0.0.1-5PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-tiktoken postgresql-19-pg-tiktoken_0.0.1-5PGSTY~trixie_amd64.deb pigsty 0.0.1 1.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tiktoken/postgresql-19-pg-tiktoken_0.0.1-5PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-tiktoken postgresql-19-pg-tiktoken_0.0.1-5PGSTY~trixie_arm64.deb pigsty 0.0.1 1.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tiktoken/postgresql-19-pg-tiktoken_0.0.1-5PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-tiktoken postgresql-19-pg-tiktoken_0.0.1-5PGSTY~jammy_amd64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tiktoken/postgresql-19-pg-tiktoken_0.0.1-5PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-tiktoken postgresql-19-pg-tiktoken_0.0.1-5PGSTY~jammy_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tiktoken/postgresql-19-pg-tiktoken_0.0.1-5PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-tiktoken postgresql-19-pg-tiktoken_0.0.1-5PGSTY~noble_amd64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tiktoken/postgresql-19-pg-tiktoken_0.0.1-5PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-tiktoken postgresql-19-pg-tiktoken_0.0.1-5PGSTY~noble_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tiktoken/postgresql-19-pg-tiktoken_0.0.1-5PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-tiktoken postgresql-19-pg-tiktoken_0.0.1-5PGSTY~resolute_amd64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tiktoken/postgresql-19-pg-tiktoken_0.0.1-5PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-tiktoken postgresql-19-pg-tiktoken_0.0.1-5PGSTY~resolute_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tiktoken/postgresql-19-pg-tiktoken_0.0.1-5PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_tiktoken_18 pg_tiktoken_18-0.0.1-4PIGSTY.el8.x86_64.rpm pigsty 0.0.1 2.3MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_tiktoken_18-0.0.1-4PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_tiktoken_18 pg_tiktoken_18-0.0.1-4PIGSTY.el8.aarch64.rpm pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_tiktoken_18-0.0.1-4PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_tiktoken_18 pg_tiktoken_18-0.0.1-4PIGSTY.el9.x86_64.rpm pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_tiktoken_18-0.0.1-4PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_tiktoken_18 pg_tiktoken_18-0.0.1-4PIGSTY.el9.aarch64.rpm pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_tiktoken_18-0.0.1-4PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_tiktoken_18 pg_tiktoken_18-0.0.1-4PIGSTY.el10.x86_64.rpm pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_tiktoken_18-0.0.1-4PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_tiktoken_18 pg_tiktoken_18-0.0.1-4PIGSTY.el10.aarch64.rpm pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_tiktoken_18-0.0.1-4PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-tiktoken postgresql-18-pg-tiktoken_0.0.1-3PIGSTY~bookworm_amd64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tiktoken/postgresql-18-pg-tiktoken_0.0.1-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-tiktoken postgresql-18-pg-tiktoken_0.0.1-3PIGSTY~bookworm_arm64.deb pigsty 0.0.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tiktoken/postgresql-18-pg-tiktoken_0.0.1-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-tiktoken postgresql-18-pg-tiktoken_0.0.1-3PIGSTY~trixie_amd64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tiktoken/postgresql-18-pg-tiktoken_0.0.1-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-tiktoken postgresql-18-pg-tiktoken_0.0.1-3PIGSTY~trixie_arm64.deb pigsty 0.0.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tiktoken/postgresql-18-pg-tiktoken_0.0.1-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-tiktoken postgresql-18-pg-tiktoken_0.0.1-3PIGSTY~jammy_amd64.deb pigsty 0.0.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tiktoken/postgresql-18-pg-tiktoken_0.0.1-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-tiktoken postgresql-18-pg-tiktoken_0.0.1-3PIGSTY~jammy_arm64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tiktoken/postgresql-18-pg-tiktoken_0.0.1-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-tiktoken postgresql-18-pg-tiktoken_0.0.1-3PIGSTY~noble_amd64.deb pigsty 0.0.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tiktoken/postgresql-18-pg-tiktoken_0.0.1-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-tiktoken postgresql-18-pg-tiktoken_0.0.1-3PIGSTY~noble_arm64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tiktoken/postgresql-18-pg-tiktoken_0.0.1-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-tiktoken postgresql-18-pg-tiktoken_0.0.1-3PIGSTY~resolute_amd64.deb pigsty 0.0.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tiktoken/postgresql-18-pg-tiktoken_0.0.1-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-tiktoken postgresql-18-pg-tiktoken_0.0.1-3PIGSTY~resolute_arm64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tiktoken/postgresql-18-pg-tiktoken_0.0.1-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_tiktoken_18 pg_tiktoken_18-0.0.1-6PGSTY.el9.x86_64.rpm pigsty 0.0.1 2.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_tiktoken_18-0.0.1-6PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_tiktoken_18 pg_tiktoken_18-0.0.1-6PGSTY.el9.aarch64.rpm pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_tiktoken_18-0.0.1-6PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_tiktoken_18 pg_tiktoken_18-0.0.1-6PGSTY.el10.x86_64.rpm pigsty 0.0.1 2.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_tiktoken_18-0.0.1-6PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_tiktoken_18 pg_tiktoken_18-0.0.1-6PGSTY.el10.aarch64.rpm pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_tiktoken_18-0.0.1-6PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-tiktoken postgresql-18-pg-tiktoken_0.0.1-5PGSTY~bookworm_amd64.deb pigsty 0.0.1 1.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tiktoken/postgresql-18-pg-tiktoken_0.0.1-5PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-tiktoken postgresql-18-pg-tiktoken_0.0.1-5PGSTY~bookworm_arm64.deb pigsty 0.0.1 1.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tiktoken/postgresql-18-pg-tiktoken_0.0.1-5PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-tiktoken postgresql-18-pg-tiktoken_0.0.1-5PGSTY~trixie_amd64.deb pigsty 0.0.1 1.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tiktoken/postgresql-18-pg-tiktoken_0.0.1-5PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-tiktoken postgresql-18-pg-tiktoken_0.0.1-5PGSTY~trixie_arm64.deb pigsty 0.0.1 1.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tiktoken/postgresql-18-pg-tiktoken_0.0.1-5PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-tiktoken postgresql-18-pg-tiktoken_0.0.1-5PGSTY~jammy_amd64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tiktoken/postgresql-18-pg-tiktoken_0.0.1-5PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-tiktoken postgresql-18-pg-tiktoken_0.0.1-5PGSTY~jammy_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tiktoken/postgresql-18-pg-tiktoken_0.0.1-5PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-tiktoken postgresql-18-pg-tiktoken_0.0.1-5PGSTY~noble_amd64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tiktoken/postgresql-18-pg-tiktoken_0.0.1-5PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-tiktoken postgresql-18-pg-tiktoken_0.0.1-5PGSTY~noble_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tiktoken/postgresql-18-pg-tiktoken_0.0.1-5PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-tiktoken postgresql-18-pg-tiktoken_0.0.1-5PGSTY~resolute_amd64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tiktoken/postgresql-18-pg-tiktoken_0.0.1-5PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-tiktoken postgresql-18-pg-tiktoken_0.0.1-5PGSTY~resolute_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tiktoken/postgresql-18-pg-tiktoken_0.0.1-5PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_tiktoken_17 pg_tiktoken_17-0.0.1-4PIGSTY.el8.x86_64.rpm pigsty 0.0.1 2.3MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_tiktoken_17-0.0.1-4PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_tiktoken_17 pg_tiktoken_17-0.0.1-4PIGSTY.el8.aarch64.rpm pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_tiktoken_17-0.0.1-4PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_tiktoken_17 pg_tiktoken_17-0.0.1-4PIGSTY.el9.x86_64.rpm pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_tiktoken_17-0.0.1-4PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_tiktoken_17 pg_tiktoken_17-0.0.1-4PIGSTY.el9.aarch64.rpm pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_tiktoken_17-0.0.1-4PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_tiktoken_17 pg_tiktoken_17-0.0.1-4PIGSTY.el10.x86_64.rpm pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_tiktoken_17-0.0.1-4PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_tiktoken_17 pg_tiktoken_17-0.0.1-4PIGSTY.el10.aarch64.rpm pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_tiktoken_17-0.0.1-4PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-tiktoken postgresql-17-pg-tiktoken_0.0.1-3PIGSTY~bookworm_amd64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tiktoken/postgresql-17-pg-tiktoken_0.0.1-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-tiktoken postgresql-17-pg-tiktoken_0.0.1-3PIGSTY~bookworm_arm64.deb pigsty 0.0.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tiktoken/postgresql-17-pg-tiktoken_0.0.1-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-tiktoken postgresql-17-pg-tiktoken_0.0.1-3PIGSTY~trixie_amd64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tiktoken/postgresql-17-pg-tiktoken_0.0.1-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-tiktoken postgresql-17-pg-tiktoken_0.0.1-3PIGSTY~trixie_arm64.deb pigsty 0.0.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tiktoken/postgresql-17-pg-tiktoken_0.0.1-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-tiktoken postgresql-17-pg-tiktoken_0.0.1-3PIGSTY~jammy_amd64.deb pigsty 0.0.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tiktoken/postgresql-17-pg-tiktoken_0.0.1-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-tiktoken postgresql-17-pg-tiktoken_0.0.1-3PIGSTY~jammy_arm64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tiktoken/postgresql-17-pg-tiktoken_0.0.1-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-tiktoken postgresql-17-pg-tiktoken_0.0.1-3PIGSTY~noble_amd64.deb pigsty 0.0.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tiktoken/postgresql-17-pg-tiktoken_0.0.1-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-tiktoken postgresql-17-pg-tiktoken_0.0.1-3PIGSTY~noble_arm64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tiktoken/postgresql-17-pg-tiktoken_0.0.1-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-tiktoken postgresql-17-pg-tiktoken_0.0.1-3PIGSTY~resolute_amd64.deb pigsty 0.0.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tiktoken/postgresql-17-pg-tiktoken_0.0.1-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-tiktoken postgresql-17-pg-tiktoken_0.0.1-3PIGSTY~resolute_arm64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tiktoken/postgresql-17-pg-tiktoken_0.0.1-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_tiktoken_17 pg_tiktoken_17-0.0.1-6PGSTY.el9.x86_64.rpm pigsty 0.0.1 2.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_tiktoken_17-0.0.1-6PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_tiktoken_17 pg_tiktoken_17-0.0.1-6PGSTY.el9.aarch64.rpm pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_tiktoken_17-0.0.1-6PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_tiktoken_17 pg_tiktoken_17-0.0.1-6PGSTY.el10.x86_64.rpm pigsty 0.0.1 2.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_tiktoken_17-0.0.1-6PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_tiktoken_17 pg_tiktoken_17-0.0.1-6PGSTY.el10.aarch64.rpm pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_tiktoken_17-0.0.1-6PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-tiktoken postgresql-17-pg-tiktoken_0.0.1-5PGSTY~bookworm_amd64.deb pigsty 0.0.1 1.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tiktoken/postgresql-17-pg-tiktoken_0.0.1-5PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-tiktoken postgresql-17-pg-tiktoken_0.0.1-5PGSTY~bookworm_arm64.deb pigsty 0.0.1 1.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tiktoken/postgresql-17-pg-tiktoken_0.0.1-5PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-tiktoken postgresql-17-pg-tiktoken_0.0.1-5PGSTY~trixie_amd64.deb pigsty 0.0.1 1.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tiktoken/postgresql-17-pg-tiktoken_0.0.1-5PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-tiktoken postgresql-17-pg-tiktoken_0.0.1-5PGSTY~trixie_arm64.deb pigsty 0.0.1 1.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tiktoken/postgresql-17-pg-tiktoken_0.0.1-5PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-tiktoken postgresql-17-pg-tiktoken_0.0.1-5PGSTY~jammy_amd64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tiktoken/postgresql-17-pg-tiktoken_0.0.1-5PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-tiktoken postgresql-17-pg-tiktoken_0.0.1-5PGSTY~jammy_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tiktoken/postgresql-17-pg-tiktoken_0.0.1-5PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-tiktoken postgresql-17-pg-tiktoken_0.0.1-5PGSTY~noble_amd64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tiktoken/postgresql-17-pg-tiktoken_0.0.1-5PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-tiktoken postgresql-17-pg-tiktoken_0.0.1-5PGSTY~noble_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tiktoken/postgresql-17-pg-tiktoken_0.0.1-5PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-tiktoken postgresql-17-pg-tiktoken_0.0.1-5PGSTY~resolute_amd64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tiktoken/postgresql-17-pg-tiktoken_0.0.1-5PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-tiktoken postgresql-17-pg-tiktoken_0.0.1-5PGSTY~resolute_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tiktoken/postgresql-17-pg-tiktoken_0.0.1-5PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_tiktoken_16 pg_tiktoken_16-0.0.1-4PIGSTY.el8.x86_64.rpm pigsty 0.0.1 2.3MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_tiktoken_16-0.0.1-4PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_tiktoken_16 pg_tiktoken_16-0.0.1-4PIGSTY.el8.aarch64.rpm pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_tiktoken_16-0.0.1-4PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_tiktoken_16 pg_tiktoken_16-0.0.1-4PIGSTY.el9.x86_64.rpm pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_tiktoken_16-0.0.1-4PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_tiktoken_16 pg_tiktoken_16-0.0.1-4PIGSTY.el9.aarch64.rpm pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_tiktoken_16-0.0.1-4PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_tiktoken_16 pg_tiktoken_16-0.0.1-4PIGSTY.el10.x86_64.rpm pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_tiktoken_16-0.0.1-4PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_tiktoken_16 pg_tiktoken_16-0.0.1-4PIGSTY.el10.aarch64.rpm pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_tiktoken_16-0.0.1-4PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-tiktoken postgresql-16-pg-tiktoken_0.0.1-3PIGSTY~bookworm_amd64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tiktoken/postgresql-16-pg-tiktoken_0.0.1-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-tiktoken postgresql-16-pg-tiktoken_0.0.1-3PIGSTY~bookworm_arm64.deb pigsty 0.0.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tiktoken/postgresql-16-pg-tiktoken_0.0.1-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-tiktoken postgresql-16-pg-tiktoken_0.0.1-3PIGSTY~trixie_amd64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tiktoken/postgresql-16-pg-tiktoken_0.0.1-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-tiktoken postgresql-16-pg-tiktoken_0.0.1-3PIGSTY~trixie_arm64.deb pigsty 0.0.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tiktoken/postgresql-16-pg-tiktoken_0.0.1-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-tiktoken postgresql-16-pg-tiktoken_0.0.1-3PIGSTY~jammy_amd64.deb pigsty 0.0.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tiktoken/postgresql-16-pg-tiktoken_0.0.1-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-tiktoken postgresql-16-pg-tiktoken_0.0.1-3PIGSTY~jammy_arm64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tiktoken/postgresql-16-pg-tiktoken_0.0.1-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-tiktoken postgresql-16-pg-tiktoken_0.0.1-3PIGSTY~noble_amd64.deb pigsty 0.0.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tiktoken/postgresql-16-pg-tiktoken_0.0.1-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-tiktoken postgresql-16-pg-tiktoken_0.0.1-3PIGSTY~noble_arm64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tiktoken/postgresql-16-pg-tiktoken_0.0.1-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-tiktoken postgresql-16-pg-tiktoken_0.0.1-3PIGSTY~resolute_amd64.deb pigsty 0.0.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tiktoken/postgresql-16-pg-tiktoken_0.0.1-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-tiktoken postgresql-16-pg-tiktoken_0.0.1-3PIGSTY~resolute_arm64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tiktoken/postgresql-16-pg-tiktoken_0.0.1-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_tiktoken_16 pg_tiktoken_16-0.0.1-6PGSTY.el9.x86_64.rpm pigsty 0.0.1 2.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_tiktoken_16-0.0.1-6PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_tiktoken_16 pg_tiktoken_16-0.0.1-6PGSTY.el9.aarch64.rpm pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_tiktoken_16-0.0.1-6PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_tiktoken_16 pg_tiktoken_16-0.0.1-6PGSTY.el10.x86_64.rpm pigsty 0.0.1 2.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_tiktoken_16-0.0.1-6PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_tiktoken_16 pg_tiktoken_16-0.0.1-6PGSTY.el10.aarch64.rpm pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_tiktoken_16-0.0.1-6PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-tiktoken postgresql-16-pg-tiktoken_0.0.1-5PGSTY~bookworm_amd64.deb pigsty 0.0.1 1.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tiktoken/postgresql-16-pg-tiktoken_0.0.1-5PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-tiktoken postgresql-16-pg-tiktoken_0.0.1-5PGSTY~bookworm_arm64.deb pigsty 0.0.1 1.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tiktoken/postgresql-16-pg-tiktoken_0.0.1-5PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-tiktoken postgresql-16-pg-tiktoken_0.0.1-5PGSTY~trixie_amd64.deb pigsty 0.0.1 1.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tiktoken/postgresql-16-pg-tiktoken_0.0.1-5PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-tiktoken postgresql-16-pg-tiktoken_0.0.1-5PGSTY~trixie_arm64.deb pigsty 0.0.1 1.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tiktoken/postgresql-16-pg-tiktoken_0.0.1-5PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-tiktoken postgresql-16-pg-tiktoken_0.0.1-5PGSTY~jammy_amd64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tiktoken/postgresql-16-pg-tiktoken_0.0.1-5PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-tiktoken postgresql-16-pg-tiktoken_0.0.1-5PGSTY~jammy_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tiktoken/postgresql-16-pg-tiktoken_0.0.1-5PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-tiktoken postgresql-16-pg-tiktoken_0.0.1-5PGSTY~noble_amd64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tiktoken/postgresql-16-pg-tiktoken_0.0.1-5PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-tiktoken postgresql-16-pg-tiktoken_0.0.1-5PGSTY~noble_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tiktoken/postgresql-16-pg-tiktoken_0.0.1-5PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-tiktoken postgresql-16-pg-tiktoken_0.0.1-5PGSTY~resolute_amd64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tiktoken/postgresql-16-pg-tiktoken_0.0.1-5PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-tiktoken postgresql-16-pg-tiktoken_0.0.1-5PGSTY~resolute_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tiktoken/postgresql-16-pg-tiktoken_0.0.1-5PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_tiktoken_15 pg_tiktoken_15-0.0.1-4PIGSTY.el8.x86_64.rpm pigsty 0.0.1 2.3MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_tiktoken_15-0.0.1-4PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pg_tiktoken_15 pg_tiktoken_15-0.0.1-4PIGSTY.el8.aarch64.rpm pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_tiktoken_15-0.0.1-4PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_tiktoken_15 pg_tiktoken_15-0.0.1-4PIGSTY.el9.x86_64.rpm pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_tiktoken_15-0.0.1-4PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_tiktoken_15 pg_tiktoken_15-0.0.1-4PIGSTY.el9.aarch64.rpm pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_tiktoken_15-0.0.1-4PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_tiktoken_15 pg_tiktoken_15-0.0.1-4PIGSTY.el10.x86_64.rpm pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_tiktoken_15-0.0.1-4PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_tiktoken_15 pg_tiktoken_15-0.0.1-4PIGSTY.el10.aarch64.rpm pigsty 0.0.1 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_tiktoken_15-0.0.1-4PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pg-tiktoken postgresql-15-pg-tiktoken_0.0.1-3PIGSTY~bookworm_amd64.deb pigsty 0.0.1 1.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tiktoken/postgresql-15-pg-tiktoken_0.0.1-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pg-tiktoken postgresql-15-pg-tiktoken_0.0.1-3PIGSTY~bookworm_arm64.deb pigsty 0.0.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tiktoken/postgresql-15-pg-tiktoken_0.0.1-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pg-tiktoken postgresql-15-pg-tiktoken_0.0.1-3PIGSTY~trixie_amd64.deb pigsty 0.0.1 1.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tiktoken/postgresql-15-pg-tiktoken_0.0.1-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pg-tiktoken postgresql-15-pg-tiktoken_0.0.1-3PIGSTY~trixie_arm64.deb pigsty 0.0.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tiktoken/postgresql-15-pg-tiktoken_0.0.1-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pg-tiktoken postgresql-15-pg-tiktoken_0.0.1-3PIGSTY~jammy_amd64.deb pigsty 0.0.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tiktoken/postgresql-15-pg-tiktoken_0.0.1-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pg-tiktoken postgresql-15-pg-tiktoken_0.0.1-3PIGSTY~jammy_arm64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tiktoken/postgresql-15-pg-tiktoken_0.0.1-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pg-tiktoken postgresql-15-pg-tiktoken_0.0.1-3PIGSTY~noble_amd64.deb pigsty 0.0.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tiktoken/postgresql-15-pg-tiktoken_0.0.1-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pg-tiktoken postgresql-15-pg-tiktoken_0.0.1-3PIGSTY~noble_arm64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tiktoken/postgresql-15-pg-tiktoken_0.0.1-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pg-tiktoken postgresql-15-pg-tiktoken_0.0.1-3PIGSTY~resolute_amd64.deb pigsty 0.0.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tiktoken/postgresql-15-pg-tiktoken_0.0.1-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pg-tiktoken postgresql-15-pg-tiktoken_0.0.1-3PIGSTY~resolute_arm64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tiktoken/postgresql-15-pg-tiktoken_0.0.1-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pg_tiktoken_15 pg_tiktoken_15-0.0.1-6PGSTY.el9.x86_64.rpm pigsty 0.0.1 2.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_tiktoken_15-0.0.1-6PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_tiktoken_15 pg_tiktoken_15-0.0.1-6PGSTY.el9.aarch64.rpm pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_tiktoken_15-0.0.1-6PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_tiktoken_15 pg_tiktoken_15-0.0.1-6PGSTY.el10.x86_64.rpm pigsty 0.0.1 2.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_tiktoken_15-0.0.1-6PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_tiktoken_15 pg_tiktoken_15-0.0.1-6PGSTY.el10.aarch64.rpm pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_tiktoken_15-0.0.1-6PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pg-tiktoken postgresql-15-pg-tiktoken_0.0.1-5PGSTY~bookworm_amd64.deb pigsty 0.0.1 1.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tiktoken/postgresql-15-pg-tiktoken_0.0.1-5PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-tiktoken postgresql-15-pg-tiktoken_0.0.1-5PGSTY~bookworm_arm64.deb pigsty 0.0.1 1.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tiktoken/postgresql-15-pg-tiktoken_0.0.1-5PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-tiktoken postgresql-15-pg-tiktoken_0.0.1-5PGSTY~trixie_amd64.deb pigsty 0.0.1 1.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tiktoken/postgresql-15-pg-tiktoken_0.0.1-5PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-tiktoken postgresql-15-pg-tiktoken_0.0.1-5PGSTY~trixie_arm64.deb pigsty 0.0.1 1.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tiktoken/postgresql-15-pg-tiktoken_0.0.1-5PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-tiktoken postgresql-15-pg-tiktoken_0.0.1-5PGSTY~jammy_amd64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tiktoken/postgresql-15-pg-tiktoken_0.0.1-5PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-tiktoken postgresql-15-pg-tiktoken_0.0.1-5PGSTY~jammy_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tiktoken/postgresql-15-pg-tiktoken_0.0.1-5PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-tiktoken postgresql-15-pg-tiktoken_0.0.1-5PGSTY~noble_amd64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tiktoken/postgresql-15-pg-tiktoken_0.0.1-5PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-tiktoken postgresql-15-pg-tiktoken_0.0.1-5PGSTY~noble_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tiktoken/postgresql-15-pg-tiktoken_0.0.1-5PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-tiktoken postgresql-15-pg-tiktoken_0.0.1-5PGSTY~resolute_amd64.deb pigsty 0.0.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tiktoken/postgresql-15-pg-tiktoken_0.0.1-5PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-tiktoken postgresql-15-pg-tiktoken_0.0.1-5PGSTY~resolute_arm64.deb pigsty 0.0.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tiktoken/postgresql-15-pg-tiktoken_0.0.1-5PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -152,7 +166,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_tiktoken;          # 当前活跃 PG 版本安装
+pig install pg_tiktoken
 ```
 
 ```bash {tab="pig" value="pig"}

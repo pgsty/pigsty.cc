@@ -43,8 +43,8 @@ weight: 4500
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#func) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.4.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_idkit` | - |
-| [**RPM**](/ext/rpm#func) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.4.0` | {{< pgvers "18,17,16,15" >}} | `pg_idkit_$v` | - |
-| [**DEB**](/ext/deb#func) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.4.0` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pg-idkit` | - |
+| [**RPM**](/ext/rpm#func) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.4.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_idkit_$v` | - |
+| [**DEB**](/ext/deb#func) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.4.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-idkit` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -52,84 +52,98 @@ weight: 4500
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
+@ el9.x86_64 19 pg_idkit_19 pg_idkit_19-0.4.0-4PGSTY.el9.x86_64.rpm pigsty 0.4.0 1.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_idkit_19-0.4.0-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_idkit_19 pg_idkit_19-0.4.0-4PGSTY.el9.aarch64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_idkit_19-0.4.0-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_idkit_19 pg_idkit_19-0.4.0-4PGSTY.el10.x86_64.rpm pigsty 0.4.0 1.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_idkit_19-0.4.0-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_idkit_19 pg_idkit_19-0.4.0-4PGSTY.el10.aarch64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_idkit_19-0.4.0-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-idkit postgresql-19-pg-idkit_0.4.0-4PGSTY~bookworm_amd64.deb pigsty 0.4.0 821.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-idkit/postgresql-19-pg-idkit_0.4.0-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-idkit postgresql-19-pg-idkit_0.4.0-4PGSTY~bookworm_arm64.deb pigsty 0.4.0 737.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-idkit/postgresql-19-pg-idkit_0.4.0-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-idkit postgresql-19-pg-idkit_0.4.0-4PGSTY~trixie_amd64.deb pigsty 0.4.0 822.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-idkit/postgresql-19-pg-idkit_0.4.0-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-idkit postgresql-19-pg-idkit_0.4.0-4PGSTY~trixie_arm64.deb pigsty 0.4.0 737.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-idkit/postgresql-19-pg-idkit_0.4.0-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-idkit postgresql-19-pg-idkit_0.4.0-4PGSTY~jammy_amd64.deb pigsty 0.4.0 907.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-idkit/postgresql-19-pg-idkit_0.4.0-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-idkit postgresql-19-pg-idkit_0.4.0-4PGSTY~jammy_arm64.deb pigsty 0.4.0 860.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-idkit/postgresql-19-pg-idkit_0.4.0-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-idkit postgresql-19-pg-idkit_0.4.0-4PGSTY~noble_amd64.deb pigsty 0.4.0 898.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-idkit/postgresql-19-pg-idkit_0.4.0-4PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-idkit postgresql-19-pg-idkit_0.4.0-4PGSTY~noble_arm64.deb pigsty 0.4.0 852.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-idkit/postgresql-19-pg-idkit_0.4.0-4PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-idkit postgresql-19-pg-idkit_0.4.0-4PGSTY~resolute_amd64.deb pigsty 0.4.0 891.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-idkit/postgresql-19-pg-idkit_0.4.0-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-idkit postgresql-19-pg-idkit_0.4.0-4PGSTY~resolute_arm64.deb pigsty 0.4.0 851.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-idkit/postgresql-19-pg-idkit_0.4.0-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_idkit_18 pg_idkit_18-0.4.0-3PIGSTY.el8.x86_64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_idkit_18-0.4.0-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_idkit_18 pg_idkit_18-0.4.0-3PIGSTY.el8.aarch64.rpm pigsty 0.4.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_idkit_18-0.4.0-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_idkit_18 pg_idkit_18-0.4.0-3PIGSTY.el9.x86_64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_idkit_18-0.4.0-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_idkit_18 pg_idkit_18-0.4.0-3PIGSTY.el9.aarch64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_idkit_18-0.4.0-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_idkit_18 pg_idkit_18-0.4.0-3PIGSTY.el10.x86_64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_idkit_18-0.4.0-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_idkit_18 pg_idkit_18-0.4.0-3PIGSTY.el10.aarch64.rpm pigsty 0.4.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_idkit_18-0.4.0-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-idkit postgresql-18-pg-idkit_0.4.0-3PIGSTY~bookworm_amd64.deb pigsty 0.4.0 910.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-idkit/postgresql-18-pg-idkit_0.4.0-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-idkit postgresql-18-pg-idkit_0.4.0-3PIGSTY~bookworm_arm64.deb pigsty 0.4.0 788.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-idkit/postgresql-18-pg-idkit_0.4.0-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-idkit postgresql-18-pg-idkit_0.4.0-3PIGSTY~trixie_amd64.deb pigsty 0.4.0 909.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-idkit/postgresql-18-pg-idkit_0.4.0-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-idkit postgresql-18-pg-idkit_0.4.0-3PIGSTY~trixie_arm64.deb pigsty 0.4.0 788.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-idkit/postgresql-18-pg-idkit_0.4.0-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-idkit postgresql-18-pg-idkit_0.4.0-3PIGSTY~jammy_amd64.deb pigsty 0.4.0 1004.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-idkit/postgresql-18-pg-idkit_0.4.0-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-idkit postgresql-18-pg-idkit_0.4.0-3PIGSTY~jammy_arm64.deb pigsty 0.4.0 919.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-idkit/postgresql-18-pg-idkit_0.4.0-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-idkit postgresql-18-pg-idkit_0.4.0-3PIGSTY~noble_amd64.deb pigsty 0.4.0 993.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-idkit/postgresql-18-pg-idkit_0.4.0-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-idkit postgresql-18-pg-idkit_0.4.0-3PIGSTY~noble_arm64.deb pigsty 0.4.0 910.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-idkit/postgresql-18-pg-idkit_0.4.0-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-idkit postgresql-18-pg-idkit_0.4.0-3PIGSTY~resolute_amd64.deb pigsty 0.4.0 990.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-idkit/postgresql-18-pg-idkit_0.4.0-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-idkit postgresql-18-pg-idkit_0.4.0-3PIGSTY~resolute_arm64.deb pigsty 0.4.0 908.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-idkit/postgresql-18-pg-idkit_0.4.0-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_idkit_18 pg_idkit_18-0.4.0-4PGSTY.el9.x86_64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_idkit_18-0.4.0-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_idkit_18 pg_idkit_18-0.4.0-4PGSTY.el9.aarch64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_idkit_18-0.4.0-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_idkit_18 pg_idkit_18-0.4.0-4PGSTY.el10.x86_64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_idkit_18-0.4.0-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_idkit_18 pg_idkit_18-0.4.0-4PGSTY.el10.aarch64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_idkit_18-0.4.0-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-idkit postgresql-18-pg-idkit_0.4.0-4PGSTY~bookworm_amd64.deb pigsty 0.4.0 819.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-idkit/postgresql-18-pg-idkit_0.4.0-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-idkit postgresql-18-pg-idkit_0.4.0-4PGSTY~bookworm_arm64.deb pigsty 0.4.0 735.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-idkit/postgresql-18-pg-idkit_0.4.0-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-idkit postgresql-18-pg-idkit_0.4.0-4PGSTY~trixie_amd64.deb pigsty 0.4.0 819.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-idkit/postgresql-18-pg-idkit_0.4.0-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-idkit postgresql-18-pg-idkit_0.4.0-4PGSTY~trixie_arm64.deb pigsty 0.4.0 736.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-idkit/postgresql-18-pg-idkit_0.4.0-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-idkit postgresql-18-pg-idkit_0.4.0-4PGSTY~jammy_amd64.deb pigsty 0.4.0 903.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-idkit/postgresql-18-pg-idkit_0.4.0-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-idkit postgresql-18-pg-idkit_0.4.0-4PGSTY~jammy_arm64.deb pigsty 0.4.0 858.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-idkit/postgresql-18-pg-idkit_0.4.0-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-idkit postgresql-18-pg-idkit_0.4.0-4PGSTY~noble_amd64.deb pigsty 0.4.0 897.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-idkit/postgresql-18-pg-idkit_0.4.0-4PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-idkit postgresql-18-pg-idkit_0.4.0-4PGSTY~noble_arm64.deb pigsty 0.4.0 850.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-idkit/postgresql-18-pg-idkit_0.4.0-4PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-idkit postgresql-18-pg-idkit_0.4.0-4PGSTY~resolute_amd64.deb pigsty 0.4.0 888.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-idkit/postgresql-18-pg-idkit_0.4.0-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-idkit postgresql-18-pg-idkit_0.4.0-4PGSTY~resolute_arm64.deb pigsty 0.4.0 847.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-idkit/postgresql-18-pg-idkit_0.4.0-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_idkit_17 pg_idkit_17-0.4.0-3PIGSTY.el8.x86_64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_idkit_17-0.4.0-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_idkit_17 pg_idkit_17-0.4.0-3PIGSTY.el8.aarch64.rpm pigsty 0.4.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_idkit_17-0.4.0-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_idkit_17 pg_idkit_17-0.4.0-3PIGSTY.el9.x86_64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_idkit_17-0.4.0-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_idkit_17 pg_idkit_17-0.4.0-3PIGSTY.el9.aarch64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_idkit_17-0.4.0-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_idkit_17 pg_idkit_17-0.4.0-3PIGSTY.el10.x86_64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_idkit_17-0.4.0-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_idkit_17 pg_idkit_17-0.4.0-3PIGSTY.el10.aarch64.rpm pigsty 0.4.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_idkit_17-0.4.0-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-idkit postgresql-17-pg-idkit_0.4.0-3PIGSTY~bookworm_amd64.deb pigsty 0.4.0 908.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-idkit/postgresql-17-pg-idkit_0.4.0-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-idkit postgresql-17-pg-idkit_0.4.0-3PIGSTY~bookworm_arm64.deb pigsty 0.4.0 787.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-idkit/postgresql-17-pg-idkit_0.4.0-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-idkit postgresql-17-pg-idkit_0.4.0-3PIGSTY~trixie_amd64.deb pigsty 0.4.0 908.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-idkit/postgresql-17-pg-idkit_0.4.0-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-idkit postgresql-17-pg-idkit_0.4.0-3PIGSTY~trixie_arm64.deb pigsty 0.4.0 787.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-idkit/postgresql-17-pg-idkit_0.4.0-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-idkit postgresql-17-pg-idkit_0.4.0-3PIGSTY~jammy_amd64.deb pigsty 0.4.0 1001.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-idkit/postgresql-17-pg-idkit_0.4.0-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-idkit postgresql-17-pg-idkit_0.4.0-3PIGSTY~jammy_arm64.deb pigsty 0.4.0 917.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-idkit/postgresql-17-pg-idkit_0.4.0-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-idkit postgresql-17-pg-idkit_0.4.0-3PIGSTY~noble_amd64.deb pigsty 0.4.0 991.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-idkit/postgresql-17-pg-idkit_0.4.0-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-idkit postgresql-17-pg-idkit_0.4.0-3PIGSTY~noble_arm64.deb pigsty 0.4.0 909.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-idkit/postgresql-17-pg-idkit_0.4.0-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-idkit postgresql-17-pg-idkit_0.4.0-3PIGSTY~resolute_amd64.deb pigsty 0.4.0 988.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-idkit/postgresql-17-pg-idkit_0.4.0-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-idkit postgresql-17-pg-idkit_0.4.0-3PIGSTY~resolute_arm64.deb pigsty 0.4.0 905.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-idkit/postgresql-17-pg-idkit_0.4.0-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_idkit_17 pg_idkit_17-0.4.0-4PGSTY.el9.x86_64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_idkit_17-0.4.0-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_idkit_17 pg_idkit_17-0.4.0-4PGSTY.el9.aarch64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_idkit_17-0.4.0-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_idkit_17 pg_idkit_17-0.4.0-4PGSTY.el10.x86_64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_idkit_17-0.4.0-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_idkit_17 pg_idkit_17-0.4.0-4PGSTY.el10.aarch64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_idkit_17-0.4.0-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-idkit postgresql-17-pg-idkit_0.4.0-4PGSTY~bookworm_amd64.deb pigsty 0.4.0 817.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-idkit/postgresql-17-pg-idkit_0.4.0-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-idkit postgresql-17-pg-idkit_0.4.0-4PGSTY~bookworm_arm64.deb pigsty 0.4.0 733.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-idkit/postgresql-17-pg-idkit_0.4.0-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-idkit postgresql-17-pg-idkit_0.4.0-4PGSTY~trixie_amd64.deb pigsty 0.4.0 818.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-idkit/postgresql-17-pg-idkit_0.4.0-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-idkit postgresql-17-pg-idkit_0.4.0-4PGSTY~trixie_arm64.deb pigsty 0.4.0 734.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-idkit/postgresql-17-pg-idkit_0.4.0-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-idkit postgresql-17-pg-idkit_0.4.0-4PGSTY~jammy_amd64.deb pigsty 0.4.0 900.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-idkit/postgresql-17-pg-idkit_0.4.0-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-idkit postgresql-17-pg-idkit_0.4.0-4PGSTY~jammy_arm64.deb pigsty 0.4.0 855.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-idkit/postgresql-17-pg-idkit_0.4.0-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-idkit postgresql-17-pg-idkit_0.4.0-4PGSTY~noble_amd64.deb pigsty 0.4.0 892.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-idkit/postgresql-17-pg-idkit_0.4.0-4PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-idkit postgresql-17-pg-idkit_0.4.0-4PGSTY~noble_arm64.deb pigsty 0.4.0 847.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-idkit/postgresql-17-pg-idkit_0.4.0-4PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-idkit postgresql-17-pg-idkit_0.4.0-4PGSTY~resolute_amd64.deb pigsty 0.4.0 886.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-idkit/postgresql-17-pg-idkit_0.4.0-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-idkit postgresql-17-pg-idkit_0.4.0-4PGSTY~resolute_arm64.deb pigsty 0.4.0 845.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-idkit/postgresql-17-pg-idkit_0.4.0-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_idkit_16 pg_idkit_16-0.4.0-3PIGSTY.el8.x86_64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_idkit_16-0.4.0-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_idkit_16 pg_idkit_16-0.4.0-3PIGSTY.el8.aarch64.rpm pigsty 0.4.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_idkit_16-0.4.0-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_idkit_16 pg_idkit_16-0.4.0-3PIGSTY.el9.x86_64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_idkit_16-0.4.0-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_idkit_16 pg_idkit_16-0.4.0-3PIGSTY.el9.aarch64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_idkit_16-0.4.0-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_idkit_16 pg_idkit_16-0.4.0-3PIGSTY.el10.x86_64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_idkit_16-0.4.0-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_idkit_16 pg_idkit_16-0.4.0-3PIGSTY.el10.aarch64.rpm pigsty 0.4.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_idkit_16-0.4.0-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-idkit postgresql-16-pg-idkit_0.4.0-3PIGSTY~bookworm_amd64.deb pigsty 0.4.0 907.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-idkit/postgresql-16-pg-idkit_0.4.0-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-idkit postgresql-16-pg-idkit_0.4.0-3PIGSTY~bookworm_arm64.deb pigsty 0.4.0 786.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-idkit/postgresql-16-pg-idkit_0.4.0-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-idkit postgresql-16-pg-idkit_0.4.0-3PIGSTY~trixie_amd64.deb pigsty 0.4.0 907.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-idkit/postgresql-16-pg-idkit_0.4.0-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-idkit postgresql-16-pg-idkit_0.4.0-3PIGSTY~trixie_arm64.deb pigsty 0.4.0 788.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-idkit/postgresql-16-pg-idkit_0.4.0-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-idkit postgresql-16-pg-idkit_0.4.0-3PIGSTY~jammy_amd64.deb pigsty 0.4.0 1002.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-idkit/postgresql-16-pg-idkit_0.4.0-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-idkit postgresql-16-pg-idkit_0.4.0-3PIGSTY~jammy_arm64.deb pigsty 0.4.0 917.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-idkit/postgresql-16-pg-idkit_0.4.0-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-idkit postgresql-16-pg-idkit_0.4.0-3PIGSTY~noble_amd64.deb pigsty 0.4.0 990.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-idkit/postgresql-16-pg-idkit_0.4.0-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-idkit postgresql-16-pg-idkit_0.4.0-3PIGSTY~noble_arm64.deb pigsty 0.4.0 907.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-idkit/postgresql-16-pg-idkit_0.4.0-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-idkit postgresql-16-pg-idkit_0.4.0-3PIGSTY~resolute_amd64.deb pigsty 0.4.0 988.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-idkit/postgresql-16-pg-idkit_0.4.0-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-idkit postgresql-16-pg-idkit_0.4.0-3PIGSTY~resolute_arm64.deb pigsty 0.4.0 906.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-idkit/postgresql-16-pg-idkit_0.4.0-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_idkit_16 pg_idkit_16-0.4.0-4PGSTY.el9.x86_64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_idkit_16-0.4.0-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_idkit_16 pg_idkit_16-0.4.0-4PGSTY.el9.aarch64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_idkit_16-0.4.0-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_idkit_16 pg_idkit_16-0.4.0-4PGSTY.el10.x86_64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_idkit_16-0.4.0-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_idkit_16 pg_idkit_16-0.4.0-4PGSTY.el10.aarch64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_idkit_16-0.4.0-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-idkit postgresql-16-pg-idkit_0.4.0-4PGSTY~bookworm_amd64.deb pigsty 0.4.0 817.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-idkit/postgresql-16-pg-idkit_0.4.0-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-idkit postgresql-16-pg-idkit_0.4.0-4PGSTY~bookworm_arm64.deb pigsty 0.4.0 732.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-idkit/postgresql-16-pg-idkit_0.4.0-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-idkit postgresql-16-pg-idkit_0.4.0-4PGSTY~trixie_amd64.deb pigsty 0.4.0 816.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-idkit/postgresql-16-pg-idkit_0.4.0-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-idkit postgresql-16-pg-idkit_0.4.0-4PGSTY~trixie_arm64.deb pigsty 0.4.0 733.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-idkit/postgresql-16-pg-idkit_0.4.0-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-idkit postgresql-16-pg-idkit_0.4.0-4PGSTY~jammy_amd64.deb pigsty 0.4.0 899.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-idkit/postgresql-16-pg-idkit_0.4.0-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-idkit postgresql-16-pg-idkit_0.4.0-4PGSTY~jammy_arm64.deb pigsty 0.4.0 854.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-idkit/postgresql-16-pg-idkit_0.4.0-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-idkit postgresql-16-pg-idkit_0.4.0-4PGSTY~noble_amd64.deb pigsty 0.4.0 890.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-idkit/postgresql-16-pg-idkit_0.4.0-4PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-idkit postgresql-16-pg-idkit_0.4.0-4PGSTY~noble_arm64.deb pigsty 0.4.0 846.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-idkit/postgresql-16-pg-idkit_0.4.0-4PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-idkit postgresql-16-pg-idkit_0.4.0-4PGSTY~resolute_amd64.deb pigsty 0.4.0 885.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-idkit/postgresql-16-pg-idkit_0.4.0-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-idkit postgresql-16-pg-idkit_0.4.0-4PGSTY~resolute_arm64.deb pigsty 0.4.0 844.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-idkit/postgresql-16-pg-idkit_0.4.0-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_idkit_15 pg_idkit_15-0.4.0-3PIGSTY.el8.x86_64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_idkit_15-0.4.0-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pg_idkit_15 pg_idkit_15-0.4.0-3PIGSTY.el8.aarch64.rpm pigsty 0.4.0 1021.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_idkit_15-0.4.0-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_idkit_15 pg_idkit_15-0.4.0-3PIGSTY.el9.x86_64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_idkit_15-0.4.0-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_idkit_15 pg_idkit_15-0.4.0-3PIGSTY.el9.aarch64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_idkit_15-0.4.0-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_idkit_15 pg_idkit_15-0.4.0-3PIGSTY.el10.x86_64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_idkit_15-0.4.0-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_idkit_15 pg_idkit_15-0.4.0-3PIGSTY.el10.aarch64.rpm pigsty 0.4.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_idkit_15-0.4.0-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pg-idkit postgresql-15-pg-idkit_0.4.0-3PIGSTY~bookworm_amd64.deb pigsty 0.4.0 902.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-idkit/postgresql-15-pg-idkit_0.4.0-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pg-idkit postgresql-15-pg-idkit_0.4.0-3PIGSTY~bookworm_arm64.deb pigsty 0.4.0 781.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-idkit/postgresql-15-pg-idkit_0.4.0-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pg-idkit postgresql-15-pg-idkit_0.4.0-3PIGSTY~trixie_amd64.deb pigsty 0.4.0 901.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-idkit/postgresql-15-pg-idkit_0.4.0-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pg-idkit postgresql-15-pg-idkit_0.4.0-3PIGSTY~trixie_arm64.deb pigsty 0.4.0 782.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-idkit/postgresql-15-pg-idkit_0.4.0-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pg-idkit postgresql-15-pg-idkit_0.4.0-3PIGSTY~jammy_amd64.deb pigsty 0.4.0 993.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-idkit/postgresql-15-pg-idkit_0.4.0-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pg-idkit postgresql-15-pg-idkit_0.4.0-3PIGSTY~jammy_arm64.deb pigsty 0.4.0 910.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-idkit/postgresql-15-pg-idkit_0.4.0-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pg-idkit postgresql-15-pg-idkit_0.4.0-3PIGSTY~noble_amd64.deb pigsty 0.4.0 983.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-idkit/postgresql-15-pg-idkit_0.4.0-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pg-idkit postgresql-15-pg-idkit_0.4.0-3PIGSTY~noble_arm64.deb pigsty 0.4.0 901.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-idkit/postgresql-15-pg-idkit_0.4.0-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pg-idkit postgresql-15-pg-idkit_0.4.0-3PIGSTY~resolute_amd64.deb pigsty 0.4.0 979.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-idkit/postgresql-15-pg-idkit_0.4.0-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pg-idkit postgresql-15-pg-idkit_0.4.0-3PIGSTY~resolute_arm64.deb pigsty 0.4.0 899.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-idkit/postgresql-15-pg-idkit_0.4.0-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pg_idkit_15 pg_idkit_15-0.4.0-4PGSTY.el9.x86_64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_idkit_15-0.4.0-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_idkit_15 pg_idkit_15-0.4.0-4PGSTY.el9.aarch64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_idkit_15-0.4.0-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_idkit_15 pg_idkit_15-0.4.0-4PGSTY.el10.x86_64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_idkit_15-0.4.0-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_idkit_15 pg_idkit_15-0.4.0-4PGSTY.el10.aarch64.rpm pigsty 0.4.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_idkit_15-0.4.0-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pg-idkit postgresql-15-pg-idkit_0.4.0-4PGSTY~bookworm_amd64.deb pigsty 0.4.0 813.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-idkit/postgresql-15-pg-idkit_0.4.0-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-idkit postgresql-15-pg-idkit_0.4.0-4PGSTY~bookworm_arm64.deb pigsty 0.4.0 730.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-idkit/postgresql-15-pg-idkit_0.4.0-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-idkit postgresql-15-pg-idkit_0.4.0-4PGSTY~trixie_amd64.deb pigsty 0.4.0 814.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-idkit/postgresql-15-pg-idkit_0.4.0-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-idkit postgresql-15-pg-idkit_0.4.0-4PGSTY~trixie_arm64.deb pigsty 0.4.0 730.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-idkit/postgresql-15-pg-idkit_0.4.0-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-idkit postgresql-15-pg-idkit_0.4.0-4PGSTY~jammy_amd64.deb pigsty 0.4.0 897.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-idkit/postgresql-15-pg-idkit_0.4.0-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-idkit postgresql-15-pg-idkit_0.4.0-4PGSTY~jammy_arm64.deb pigsty 0.4.0 851.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-idkit/postgresql-15-pg-idkit_0.4.0-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-idkit postgresql-15-pg-idkit_0.4.0-4PGSTY~noble_amd64.deb pigsty 0.4.0 887.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-idkit/postgresql-15-pg-idkit_0.4.0-4PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-idkit postgresql-15-pg-idkit_0.4.0-4PGSTY~noble_arm64.deb pigsty 0.4.0 843.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-idkit/postgresql-15-pg-idkit_0.4.0-4PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-idkit postgresql-15-pg-idkit_0.4.0-4PGSTY~resolute_amd64.deb pigsty 0.4.0 882.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-idkit/postgresql-15-pg-idkit_0.4.0-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-idkit postgresql-15-pg-idkit_0.4.0-4PGSTY~resolute_arm64.deb pigsty 0.4.0 841.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-idkit/postgresql-15-pg-idkit_0.4.0-4PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -152,7 +166,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_idkit;          # 当前活跃 PG 版本安装
+pig install pg_idkit
 ```
 
 ```bash {tab="pig" value="pig"}

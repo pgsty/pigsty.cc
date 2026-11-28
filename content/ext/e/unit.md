@@ -25,7 +25,7 @@ weight: 3550
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`pgunit`**](/ext/e/unit) | `7.10` | <a class="ext-badge ext-badge--cate type" href="/ext/cate/type">TYPE</a> | <a class="ext-badge ext-badge--license gpl30orlater" href="/ext/license#gpl30orlater">GPL-3.0-or-later</a> | <a class="ext-badge ext-badge--lang c" href="/ext/language#c">C</a> |
+| [**`pgunit`**](/ext/e/unit) | `7.11` | <a class="ext-badge ext-badge--cate type" href="/ext/cate/type">TYPE</a> | <a class="ext-badge ext-badge--license gpl30orlater" href="/ext/license#gpl30orlater">GPL-3.0-or-later</a> | <a class="ext-badge ext-badge--lang c" href="/ext/language#c">C</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -42,7 +42,7 @@ weight: 3550
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#type) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `7.10` | {{< pgvers "19,18,17,16,15" >}} | `pgunit` | `plpgsql` |
+| [**EXT**](/ext/list#type) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `7.11` | {{< pgvers "19,18,17,16,15" >}} | `pgunit` | `plpgsql` |
 | [**RPM**](/ext/rpm#type) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `7.10` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-unit_$v` | - |
 | [**DEB**](/ext/deb#type) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `7.10` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-unit` | - |
 {.ext-table .wide .expand}
@@ -50,176 +50,254 @@ weight: 3550
 {{< pgext_matrix >}}
 | **OS / PG** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 3 | AVAIL PGDG 7.10 3 | AVAIL PGDG 7.10 4 |
-| el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 3 | AVAIL PGDG 7.10 3 | AVAIL PGDG 7.10 4 |
-| el9.x86_64 | AVAIL PGDG 7.10 1 | AVAIL PGDG 7.10 1 | AVAIL PGDG 7.10 1 | AVAIL PGDG 7.10 1 | AVAIL PGDG 7.10 1 |
-| el9.aarch64 | AVAIL PGDG 7.10 1 | AVAIL PGDG 7.10 1 | AVAIL PGDG 7.10 1 | AVAIL PGDG 7.10 1 | AVAIL PGDG 7.10 1 |
-| el10.x86_64 | AVAIL PGDG 7.10 1 | AVAIL PGDG 7.10 1 | AVAIL PGDG 7.10 1 | AVAIL PGDG 7.10 1 | AVAIL PGDG 7.10 1 |
-| el10.aarch64 | AVAIL PGDG 7.10 1 | AVAIL PGDG 7.10 4 | AVAIL PGDG 7.10 4 | AVAIL PGDG 7.10 4 | AVAIL PGDG 7.10 4 |
-| d12.x86_64 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 |
-| d12.aarch64 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 |
-| d13.x86_64 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 |
-| d13.aarch64 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 |
-| u22.x86_64 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 |
-| u22.aarch64 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 |
-| u24.x86_64 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 |
-| u24.aarch64 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 |
-| u26.x86_64 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 |
-| u26.aarch64 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 | AVAIL PGDG 7.10 2 |
+| el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 4 | AVAIL PGDG 7.11 4 | AVAIL PGDG 7.11 5 |
+| el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 4 | AVAIL PGDG 7.11 4 | AVAIL PGDG 7.11 5 |
+| el9.x86_64 | AVAIL PGDG 7.11 2 | AVAIL PGDG 7.11 2 | AVAIL PGDG 7.11 2 | AVAIL PGDG 7.11 2 | AVAIL PGDG 7.11 2 |
+| el9.aarch64 | AVAIL PGDG 7.11 2 | AVAIL PGDG 7.11 2 | AVAIL PGDG 7.11 2 | AVAIL PGDG 7.11 2 | AVAIL PGDG 7.11 2 |
+| el10.x86_64 | AVAIL PGDG 7.11 2 | AVAIL PGDG 7.11 2 | AVAIL PGDG 7.11 2 | AVAIL PGDG 7.11 2 | AVAIL PGDG 7.11 2 |
+| el10.aarch64 | AVAIL PGDG 7.11 2 | AVAIL PGDG 7.11 5 | AVAIL PGDG 7.11 5 | AVAIL PGDG 7.11 5 | AVAIL PGDG 7.11 5 |
+| d12.x86_64 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 |
+| d12.aarch64 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 |
+| d13.x86_64 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 |
+| d13.aarch64 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 |
+| u22.x86_64 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 |
+| u22.aarch64 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 |
+| u24.x86_64 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 |
+| u24.aarch64 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 |
+| u26.x86_64 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 |
+| u26.aarch64 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 | AVAIL PGDG 7.11 3 |
+@ el9.x86_64 19 postgresql-unit_19 postgresql-unit_19-7.11-1PGDG.rhel9.9.x86_64.rpm pgdg 7.11 124.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/postgresql-unit_19-7.11-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 19 postgresql-unit_19 postgresql-unit_19-7.10-10PGDG.rhel9.9.x86_64.rpm pgdg 7.10 124.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/postgresql-unit_19-7.10-10PGDG.rhel9.9.x86_64.rpm
+@ el9.aarch64 19 postgresql-unit_19 postgresql-unit_19-7.11-1PGDG.rhel9.9.aarch64.rpm pgdg 7.11 123.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/postgresql-unit_19-7.11-1PGDG.rhel9.9.aarch64.rpm
 @ el9.aarch64 19 postgresql-unit_19 postgresql-unit_19-7.10-10PGDG.rhel9.9.aarch64.rpm pgdg 7.10 123.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/postgresql-unit_19-7.10-10PGDG.rhel9.9.aarch64.rpm
+@ el10.x86_64 19 postgresql-unit_19 postgresql-unit_19-7.11-1PGDG.rhel10.3.x86_64.rpm pgdg 7.11 124.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/postgresql-unit_19-7.11-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 19 postgresql-unit_19 postgresql-unit_19-7.10-10PGDG.rhel10.3.x86_64.rpm pgdg 7.10 124.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/postgresql-unit_19-7.10-10PGDG.rhel10.3.x86_64.rpm
+@ el10.aarch64 19 postgresql-unit_19 postgresql-unit_19-7.11-1PGDG.rhel10.3.aarch64.rpm pgdg 7.11 124.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/postgresql-unit_19-7.11-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 19 postgresql-unit_19 postgresql-unit_19-7.10-10PGDG.rhel10.3.aarch64.rpm pgdg 7.10 123.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/postgresql-unit_19-7.10-10PGDG.rhel10.3.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-unit postgresql-19-unit_7.11-1.pgdg12+1_amd64.deb pgdg 7.11 159.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.11-1.pgdg12+1_amd64.deb
 @ d12.x86_64 19 postgresql-19-unit postgresql-19-unit_7.10-2.pgdg12+2_amd64.deb pgdg 7.10 158.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.10-2.pgdg12+2_amd64.deb
 @ d12.x86_64 19 postgresql-19-unit postgresql-19-unit_7.10-2.pgdg12+1_amd64.deb pgdg 7.10 158.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.10-2.pgdg12+1_amd64.deb
+@ d12.aarch64 19 postgresql-19-unit postgresql-19-unit_7.11-1.pgdg12+1_arm64.deb pgdg 7.11 158.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.11-1.pgdg12+1_arm64.deb
 @ d12.aarch64 19 postgresql-19-unit postgresql-19-unit_7.10-2.pgdg12+2_arm64.deb pgdg 7.10 157.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.10-2.pgdg12+2_arm64.deb
 @ d12.aarch64 19 postgresql-19-unit postgresql-19-unit_7.10-2.pgdg12+1_arm64.deb pgdg 7.10 157.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.10-2.pgdg12+1_arm64.deb
+@ d13.x86_64 19 postgresql-19-unit postgresql-19-unit_7.11-1.pgdg13+1_amd64.deb pgdg 7.11 159.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.11-1.pgdg13+1_amd64.deb
 @ d13.x86_64 19 postgresql-19-unit postgresql-19-unit_7.10-2.pgdg13+2_amd64.deb pgdg 7.10 158.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.10-2.pgdg13+2_amd64.deb
 @ d13.x86_64 19 postgresql-19-unit postgresql-19-unit_7.10-2.pgdg13+1_amd64.deb pgdg 7.10 158.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.10-2.pgdg13+1_amd64.deb
+@ d13.aarch64 19 postgresql-19-unit postgresql-19-unit_7.11-1.pgdg13+1_arm64.deb pgdg 7.11 158.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.11-1.pgdg13+1_arm64.deb
 @ d13.aarch64 19 postgresql-19-unit postgresql-19-unit_7.10-2.pgdg13+2_arm64.deb pgdg 7.10 157.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.10-2.pgdg13+2_arm64.deb
 @ d13.aarch64 19 postgresql-19-unit postgresql-19-unit_7.10-2.pgdg13+1_arm64.deb pgdg 7.10 157.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.10-2.pgdg13+1_arm64.deb
+@ u22.x86_64 19 postgresql-19-unit postgresql-19-unit_7.11-1.pgdg22.04+1_amd64.deb pgdg 7.11 161.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.11-1.pgdg22.04+1_amd64.deb
 @ u22.x86_64 19 postgresql-19-unit postgresql-19-unit_7.10-2.pgdg22.04+2_amd64.deb pgdg 7.10 160.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.10-2.pgdg22.04+2_amd64.deb
 @ u22.x86_64 19 postgresql-19-unit postgresql-19-unit_7.10-2.pgdg22.04+1_amd64.deb pgdg 7.10 160.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.10-2.pgdg22.04+1_amd64.deb
+@ u22.aarch64 19 postgresql-19-unit postgresql-19-unit_7.11-1.pgdg22.04+1_arm64.deb pgdg 7.11 159.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.11-1.pgdg22.04+1_arm64.deb
 @ u22.aarch64 19 postgresql-19-unit postgresql-19-unit_7.10-2.pgdg22.04+2_arm64.deb pgdg 7.10 158.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.10-2.pgdg22.04+2_arm64.deb
 @ u22.aarch64 19 postgresql-19-unit postgresql-19-unit_7.10-2.pgdg22.04+1_arm64.deb pgdg 7.10 158.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.10-2.pgdg22.04+1_arm64.deb
+@ u24.x86_64 19 postgresql-19-unit postgresql-19-unit_7.11-1.pgdg24.04+1_amd64.deb pgdg 7.11 159.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.11-1.pgdg24.04+1_amd64.deb
 @ u24.x86_64 19 postgresql-19-unit postgresql-19-unit_7.10-2.pgdg24.04+2_amd64.deb pgdg 7.10 158.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.10-2.pgdg24.04+2_amd64.deb
 @ u24.x86_64 19 postgresql-19-unit postgresql-19-unit_7.10-2.pgdg24.04+1_amd64.deb pgdg 7.10 158.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.10-2.pgdg24.04+1_amd64.deb
+@ u24.aarch64 19 postgresql-19-unit postgresql-19-unit_7.11-1.pgdg24.04+1_arm64.deb pgdg 7.11 158.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.11-1.pgdg24.04+1_arm64.deb
 @ u24.aarch64 19 postgresql-19-unit postgresql-19-unit_7.10-2.pgdg24.04+2_arm64.deb pgdg 7.10 157.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.10-2.pgdg24.04+2_arm64.deb
 @ u24.aarch64 19 postgresql-19-unit postgresql-19-unit_7.10-2.pgdg24.04+1_arm64.deb pgdg 7.10 157.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.10-2.pgdg24.04+1_arm64.deb
+@ u26.x86_64 19 postgresql-19-unit postgresql-19-unit_7.11-1.pgdg26.04+1_amd64.deb pgdg 7.11 157.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.11-1.pgdg26.04+1_amd64.deb
 @ u26.x86_64 19 postgresql-19-unit postgresql-19-unit_7.10-2.pgdg26.04+2_amd64.deb pgdg 7.10 156.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.10-2.pgdg26.04+2_amd64.deb
 @ u26.x86_64 19 postgresql-19-unit postgresql-19-unit_7.10-2.pgdg26.04+1_amd64.deb pgdg 7.10 156.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.10-2.pgdg26.04+1_amd64.deb
+@ u26.aarch64 19 postgresql-19-unit postgresql-19-unit_7.11-1.pgdg26.04+1_arm64.deb pgdg 7.11 156.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.11-1.pgdg26.04+1_arm64.deb
 @ u26.aarch64 19 postgresql-19-unit postgresql-19-unit_7.10-2.pgdg26.04+2_arm64.deb pgdg 7.10 155.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.10-2.pgdg26.04+2_arm64.deb
 @ u26.aarch64 19 postgresql-19-unit postgresql-19-unit_7.10-2.pgdg26.04+1_arm64.deb pgdg 7.10 155.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-19-unit_7.10-2.pgdg26.04+1_arm64.deb
+@ el8.x86_64 18 postgresql-unit_18 postgresql-unit_18-7.11-1PGDG.rhel8.10.x86_64.rpm pgdg 7.11 129.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/postgresql-unit_18-7.11-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 postgresql-unit_18 postgresql-unit_18-7.10-10PGDG.rhel8.10.x86_64.rpm pgdg 7.10 129.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/postgresql-unit_18-7.10-10PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 postgresql-unit_18 postgresql-unit_18-7.10-4PGDG.rhel8.x86_64.rpm pgdg 7.10 128.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/postgresql-unit_18-7.10-4PGDG.rhel8.x86_64.rpm
+@ el8.aarch64 18 postgresql-unit_18 postgresql-unit_18-7.11-1PGDG.rhel8.10.aarch64.rpm pgdg 7.11 128.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/postgresql-unit_18-7.11-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 postgresql-unit_18 postgresql-unit_18-7.10-10PGDG.rhel8.10.aarch64.rpm pgdg 7.10 128.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/postgresql-unit_18-7.10-10PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 postgresql-unit_18 postgresql-unit_18-7.10-4PGDG.rhel8.aarch64.rpm pgdg 7.10 127.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/postgresql-unit_18-7.10-4PGDG.rhel8.aarch64.rpm
+@ el9.x86_64 18 postgresql-unit_18 postgresql-unit_18-7.11-1PGDG.rhel9.9.x86_64.rpm pgdg 7.11 124.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/postgresql-unit_18-7.11-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 18 postgresql-unit_18 postgresql-unit_18-7.10-10PGDG.rhel9.9.x86_64.rpm pgdg 7.10 124.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/postgresql-unit_18-7.10-10PGDG.rhel9.9.x86_64.rpm
+@ el9.aarch64 18 postgresql-unit_18 postgresql-unit_18-7.11-1PGDG.rhel9.9.aarch64.rpm pgdg 7.11 123.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/postgresql-unit_18-7.11-1PGDG.rhel9.9.aarch64.rpm
 @ el9.aarch64 18 postgresql-unit_18 postgresql-unit_18-7.10-10PGDG.rhel9.9.aarch64.rpm pgdg 7.10 123.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/postgresql-unit_18-7.10-10PGDG.rhel9.9.aarch64.rpm
+@ el10.x86_64 18 postgresql-unit_18 postgresql-unit_18-7.11-1PGDG.rhel10.3.x86_64.rpm pgdg 7.11 124.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/postgresql-unit_18-7.11-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 18 postgresql-unit_18 postgresql-unit_18-7.10-10PGDG.rhel10.3.x86_64.rpm pgdg 7.10 124.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/postgresql-unit_18-7.10-10PGDG.rhel10.3.x86_64.rpm
+@ el10.aarch64 18 postgresql-unit_18 postgresql-unit_18-7.11-1PGDG.rhel10.3.aarch64.rpm pgdg 7.11 124.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/postgresql-unit_18-7.11-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 postgresql-unit_18 postgresql-unit_18-7.10-10PGDG.rhel10.3.aarch64.rpm pgdg 7.10 123.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/postgresql-unit_18-7.10-10PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 postgresql-unit_18 postgresql-unit_18-7.10-10PGDG.rhel10.2.aarch64.rpm pgdg 7.10 123.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/postgresql-unit_18-7.10-10PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 postgresql-unit_18 postgresql-unit_18-7.10-6PGDG.rhel10.2.aarch64.rpm pgdg 7.10 123.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/postgresql-unit_18-7.10-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 postgresql-unit_18 postgresql-unit_18-7.10-4PGDG.rhel10.aarch64.rpm pgdg 7.10 123.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/postgresql-unit_18-7.10-4PGDG.rhel10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-unit postgresql-18-unit_7.11-1.pgdg12+1_amd64.deb pgdg 7.11 159.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.11-1.pgdg12+1_amd64.deb
 @ d12.x86_64 18 postgresql-18-unit postgresql-18-unit_7.10-2.pgdg12+2_amd64.deb pgdg 7.10 158.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.10-2.pgdg12+2_amd64.deb
 @ d12.x86_64 18 postgresql-18-unit postgresql-18-unit_7.10-2.pgdg12+1_amd64.deb pgdg 7.10 158.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.10-2.pgdg12+1_amd64.deb
+@ d12.aarch64 18 postgresql-18-unit postgresql-18-unit_7.11-1.pgdg12+1_arm64.deb pgdg 7.11 157.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.11-1.pgdg12+1_arm64.deb
 @ d12.aarch64 18 postgresql-18-unit postgresql-18-unit_7.10-2.pgdg12+2_arm64.deb pgdg 7.10 157.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.10-2.pgdg12+2_arm64.deb
 @ d12.aarch64 18 postgresql-18-unit postgresql-18-unit_7.10-2.pgdg12+1_arm64.deb pgdg 7.10 157.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.10-2.pgdg12+1_arm64.deb
+@ d13.x86_64 18 postgresql-18-unit postgresql-18-unit_7.11-1.pgdg13+1_amd64.deb pgdg 7.11 159.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.11-1.pgdg13+1_amd64.deb
 @ d13.x86_64 18 postgresql-18-unit postgresql-18-unit_7.10-2.pgdg13+2_amd64.deb pgdg 7.10 158.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.10-2.pgdg13+2_amd64.deb
 @ d13.x86_64 18 postgresql-18-unit postgresql-18-unit_7.10-2.pgdg13+1_amd64.deb pgdg 7.10 158.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.10-2.pgdg13+1_amd64.deb
+@ d13.aarch64 18 postgresql-18-unit postgresql-18-unit_7.11-1.pgdg13+1_arm64.deb pgdg 7.11 158.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.11-1.pgdg13+1_arm64.deb
 @ d13.aarch64 18 postgresql-18-unit postgresql-18-unit_7.10-2.pgdg13+2_arm64.deb pgdg 7.10 157.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.10-2.pgdg13+2_arm64.deb
 @ d13.aarch64 18 postgresql-18-unit postgresql-18-unit_7.10-2.pgdg13+1_arm64.deb pgdg 7.10 157.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.10-2.pgdg13+1_arm64.deb
+@ u22.x86_64 18 postgresql-18-unit postgresql-18-unit_7.11-1.pgdg22.04+1_amd64.deb pgdg 7.11 161.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.11-1.pgdg22.04+1_amd64.deb
 @ u22.x86_64 18 postgresql-18-unit postgresql-18-unit_7.10-2.pgdg22.04+2_amd64.deb pgdg 7.10 160.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.10-2.pgdg22.04+2_amd64.deb
 @ u22.x86_64 18 postgresql-18-unit postgresql-18-unit_7.10-2.pgdg22.04+1_amd64.deb pgdg 7.10 160.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.10-2.pgdg22.04+1_amd64.deb
+@ u22.aarch64 18 postgresql-18-unit postgresql-18-unit_7.11-1.pgdg22.04+1_arm64.deb pgdg 7.11 159.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.11-1.pgdg22.04+1_arm64.deb
 @ u22.aarch64 18 postgresql-18-unit postgresql-18-unit_7.10-2.pgdg22.04+2_arm64.deb pgdg 7.10 158.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.10-2.pgdg22.04+2_arm64.deb
 @ u22.aarch64 18 postgresql-18-unit postgresql-18-unit_7.10-2.pgdg22.04+1_arm64.deb pgdg 7.10 158.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.10-2.pgdg22.04+1_arm64.deb
+@ u24.x86_64 18 postgresql-18-unit postgresql-18-unit_7.11-1.pgdg24.04+1_amd64.deb pgdg 7.11 159.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.11-1.pgdg24.04+1_amd64.deb
 @ u24.x86_64 18 postgresql-18-unit postgresql-18-unit_7.10-2.pgdg24.04+2_amd64.deb pgdg 7.10 159.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.10-2.pgdg24.04+2_amd64.deb
 @ u24.x86_64 18 postgresql-18-unit postgresql-18-unit_7.10-2.pgdg24.04+1_amd64.deb pgdg 7.10 158.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.10-2.pgdg24.04+1_amd64.deb
+@ u24.aarch64 18 postgresql-18-unit postgresql-18-unit_7.11-1.pgdg24.04+1_arm64.deb pgdg 7.11 158.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.11-1.pgdg24.04+1_arm64.deb
 @ u24.aarch64 18 postgresql-18-unit postgresql-18-unit_7.10-2.pgdg24.04+2_arm64.deb pgdg 7.10 157.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.10-2.pgdg24.04+2_arm64.deb
 @ u24.aarch64 18 postgresql-18-unit postgresql-18-unit_7.10-2.pgdg24.04+1_arm64.deb pgdg 7.10 157.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.10-2.pgdg24.04+1_arm64.deb
+@ u26.x86_64 18 postgresql-18-unit postgresql-18-unit_7.11-1.pgdg26.04+1_amd64.deb pgdg 7.11 157.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.11-1.pgdg26.04+1_amd64.deb
 @ u26.x86_64 18 postgresql-18-unit postgresql-18-unit_7.10-2.pgdg26.04+2_amd64.deb pgdg 7.10 156.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.10-2.pgdg26.04+2_amd64.deb
 @ u26.x86_64 18 postgresql-18-unit postgresql-18-unit_7.10-2.pgdg26.04+1_amd64.deb pgdg 7.10 157.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.10-2.pgdg26.04+1_amd64.deb
+@ u26.aarch64 18 postgresql-18-unit postgresql-18-unit_7.11-1.pgdg26.04+1_arm64.deb pgdg 7.11 156.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.11-1.pgdg26.04+1_arm64.deb
 @ u26.aarch64 18 postgresql-18-unit postgresql-18-unit_7.10-2.pgdg26.04+2_arm64.deb pgdg 7.10 155.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.10-2.pgdg26.04+2_arm64.deb
 @ u26.aarch64 18 postgresql-18-unit postgresql-18-unit_7.10-2.pgdg26.04+1_arm64.deb pgdg 7.10 156.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-18-unit_7.10-2.pgdg26.04+1_arm64.deb
+@ el8.x86_64 17 postgresql-unit_17 postgresql-unit_17-7.11-1PGDG.rhel8.10.x86_64.rpm pgdg 7.11 129.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/postgresql-unit_17-7.11-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 17 postgresql-unit_17 postgresql-unit_17-7.10-10PGDG.rhel8.10.x86_64.rpm pgdg 7.10 129.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/postgresql-unit_17-7.10-10PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 17 postgresql-unit_17 postgresql-unit_17-7.10-1PGDG.rhel8.x86_64.rpm pgdg 7.10 128.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/postgresql-unit_17-7.10-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 17 postgresql-unit_17 postgresql-unit_17-7.9-1PGDG.rhel8.x86_64.rpm pgdg 7.9 90.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/postgresql-unit_17-7.9-1PGDG.rhel8.x86_64.rpm
+@ el8.aarch64 17 postgresql-unit_17 postgresql-unit_17-7.11-1PGDG.rhel8.10.aarch64.rpm pgdg 7.11 128.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/postgresql-unit_17-7.11-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 postgresql-unit_17 postgresql-unit_17-7.10-10PGDG.rhel8.10.aarch64.rpm pgdg 7.10 128.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/postgresql-unit_17-7.10-10PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 postgresql-unit_17 postgresql-unit_17-7.10-1PGDG.rhel8.aarch64.rpm pgdg 7.10 127.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/postgresql-unit_17-7.10-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 17 postgresql-unit_17 postgresql-unit_17-7.9-1PGDG.rhel8.aarch64.rpm pgdg 7.9 89.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/postgresql-unit_17-7.9-1PGDG.rhel8.aarch64.rpm
+@ el9.x86_64 17 postgresql-unit_17 postgresql-unit_17-7.11-1PGDG.rhel9.9.x86_64.rpm pgdg 7.11 124.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/postgresql-unit_17-7.11-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 17 postgresql-unit_17 postgresql-unit_17-7.10-10PGDG.rhel9.9.x86_64.rpm pgdg 7.10 124.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/postgresql-unit_17-7.10-10PGDG.rhel9.9.x86_64.rpm
+@ el9.aarch64 17 postgresql-unit_17 postgresql-unit_17-7.11-1PGDG.rhel9.9.aarch64.rpm pgdg 7.11 123.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/postgresql-unit_17-7.11-1PGDG.rhel9.9.aarch64.rpm
 @ el9.aarch64 17 postgresql-unit_17 postgresql-unit_17-7.10-10PGDG.rhel9.9.aarch64.rpm pgdg 7.10 123.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/postgresql-unit_17-7.10-10PGDG.rhel9.9.aarch64.rpm
+@ el10.x86_64 17 postgresql-unit_17 postgresql-unit_17-7.11-1PGDG.rhel10.3.x86_64.rpm pgdg 7.11 124.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/postgresql-unit_17-7.11-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 17 postgresql-unit_17 postgresql-unit_17-7.10-10PGDG.rhel10.3.x86_64.rpm pgdg 7.10 124.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/postgresql-unit_17-7.10-10PGDG.rhel10.3.x86_64.rpm
+@ el10.aarch64 17 postgresql-unit_17 postgresql-unit_17-7.11-1PGDG.rhel10.3.aarch64.rpm pgdg 7.11 124.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/postgresql-unit_17-7.11-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 postgresql-unit_17 postgresql-unit_17-7.10-10PGDG.rhel10.3.aarch64.rpm pgdg 7.10 123.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/postgresql-unit_17-7.10-10PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 postgresql-unit_17 postgresql-unit_17-7.10-10PGDG.rhel10.2.aarch64.rpm pgdg 7.10 123.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/postgresql-unit_17-7.10-10PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 postgresql-unit_17 postgresql-unit_17-7.10-6PGDG.rhel10.2.aarch64.rpm pgdg 7.10 123.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/postgresql-unit_17-7.10-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 postgresql-unit_17 postgresql-unit_17-7.10-3PGDG.rhel10.aarch64.rpm pgdg 7.10 123.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/postgresql-unit_17-7.10-3PGDG.rhel10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-unit postgresql-17-unit_7.11-1.pgdg12+1_amd64.deb pgdg 7.11 159.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.11-1.pgdg12+1_amd64.deb
 @ d12.x86_64 17 postgresql-17-unit postgresql-17-unit_7.10-2.pgdg12+2_amd64.deb pgdg 7.10 158.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.10-2.pgdg12+2_amd64.deb
 @ d12.x86_64 17 postgresql-17-unit postgresql-17-unit_7.10-2.pgdg12+1_amd64.deb pgdg 7.10 158.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.10-2.pgdg12+1_amd64.deb
+@ d12.aarch64 17 postgresql-17-unit postgresql-17-unit_7.11-1.pgdg12+1_arm64.deb pgdg 7.11 157.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.11-1.pgdg12+1_arm64.deb
 @ d12.aarch64 17 postgresql-17-unit postgresql-17-unit_7.10-2.pgdg12+2_arm64.deb pgdg 7.10 157.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.10-2.pgdg12+2_arm64.deb
 @ d12.aarch64 17 postgresql-17-unit postgresql-17-unit_7.10-2.pgdg12+1_arm64.deb pgdg 7.10 157.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.10-2.pgdg12+1_arm64.deb
+@ d13.x86_64 17 postgresql-17-unit postgresql-17-unit_7.11-1.pgdg13+1_amd64.deb pgdg 7.11 159.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.11-1.pgdg13+1_amd64.deb
 @ d13.x86_64 17 postgresql-17-unit postgresql-17-unit_7.10-2.pgdg13+2_amd64.deb pgdg 7.10 158.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.10-2.pgdg13+2_amd64.deb
 @ d13.x86_64 17 postgresql-17-unit postgresql-17-unit_7.10-2.pgdg13+1_amd64.deb pgdg 7.10 158.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.10-2.pgdg13+1_amd64.deb
+@ d13.aarch64 17 postgresql-17-unit postgresql-17-unit_7.11-1.pgdg13+1_arm64.deb pgdg 7.11 158.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.11-1.pgdg13+1_arm64.deb
 @ d13.aarch64 17 postgresql-17-unit postgresql-17-unit_7.10-2.pgdg13+2_arm64.deb pgdg 7.10 157.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.10-2.pgdg13+2_arm64.deb
 @ d13.aarch64 17 postgresql-17-unit postgresql-17-unit_7.10-2.pgdg13+1_arm64.deb pgdg 7.10 157.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.10-2.pgdg13+1_arm64.deb
+@ u22.x86_64 17 postgresql-17-unit postgresql-17-unit_7.11-1.pgdg22.04+1_amd64.deb pgdg 7.11 165.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.11-1.pgdg22.04+1_amd64.deb
 @ u22.x86_64 17 postgresql-17-unit postgresql-17-unit_7.10-2.pgdg22.04+2_amd64.deb pgdg 7.10 164.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.10-2.pgdg22.04+2_amd64.deb
 @ u22.x86_64 17 postgresql-17-unit postgresql-17-unit_7.10-2.pgdg22.04+1_amd64.deb pgdg 7.10 164.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.10-2.pgdg22.04+1_amd64.deb
+@ u22.aarch64 17 postgresql-17-unit postgresql-17-unit_7.11-1.pgdg22.04+1_arm64.deb pgdg 7.11 163.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.11-1.pgdg22.04+1_arm64.deb
 @ u22.aarch64 17 postgresql-17-unit postgresql-17-unit_7.10-2.pgdg22.04+2_arm64.deb pgdg 7.10 162.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.10-2.pgdg22.04+2_arm64.deb
 @ u22.aarch64 17 postgresql-17-unit postgresql-17-unit_7.10-2.pgdg22.04+1_arm64.deb pgdg 7.10 162.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.10-2.pgdg22.04+1_arm64.deb
+@ u24.x86_64 17 postgresql-17-unit postgresql-17-unit_7.11-1.pgdg24.04+1_amd64.deb pgdg 7.11 159.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.11-1.pgdg24.04+1_amd64.deb
 @ u24.x86_64 17 postgresql-17-unit postgresql-17-unit_7.10-2.pgdg24.04+2_amd64.deb pgdg 7.10 158.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.10-2.pgdg24.04+2_amd64.deb
 @ u24.x86_64 17 postgresql-17-unit postgresql-17-unit_7.10-2.pgdg24.04+1_amd64.deb pgdg 7.10 158.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.10-2.pgdg24.04+1_amd64.deb
+@ u24.aarch64 17 postgresql-17-unit postgresql-17-unit_7.11-1.pgdg24.04+1_arm64.deb pgdg 7.11 158.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.11-1.pgdg24.04+1_arm64.deb
 @ u24.aarch64 17 postgresql-17-unit postgresql-17-unit_7.10-2.pgdg24.04+2_arm64.deb pgdg 7.10 157.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.10-2.pgdg24.04+2_arm64.deb
 @ u24.aarch64 17 postgresql-17-unit postgresql-17-unit_7.10-2.pgdg24.04+1_arm64.deb pgdg 7.10 157.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.10-2.pgdg24.04+1_arm64.deb
+@ u26.x86_64 17 postgresql-17-unit postgresql-17-unit_7.11-1.pgdg26.04+1_amd64.deb pgdg 7.11 157.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.11-1.pgdg26.04+1_amd64.deb
 @ u26.x86_64 17 postgresql-17-unit postgresql-17-unit_7.10-2.pgdg26.04+2_amd64.deb pgdg 7.10 156.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.10-2.pgdg26.04+2_amd64.deb
 @ u26.x86_64 17 postgresql-17-unit postgresql-17-unit_7.10-2.pgdg26.04+1_amd64.deb pgdg 7.10 158.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.10-2.pgdg26.04+1_amd64.deb
+@ u26.aarch64 17 postgresql-17-unit postgresql-17-unit_7.11-1.pgdg26.04+1_arm64.deb pgdg 7.11 156.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.11-1.pgdg26.04+1_arm64.deb
 @ u26.aarch64 17 postgresql-17-unit postgresql-17-unit_7.10-2.pgdg26.04+2_arm64.deb pgdg 7.10 155.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.10-2.pgdg26.04+2_arm64.deb
 @ u26.aarch64 17 postgresql-17-unit postgresql-17-unit_7.10-2.pgdg26.04+1_arm64.deb pgdg 7.10 156.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-17-unit_7.10-2.pgdg26.04+1_arm64.deb
+@ el8.x86_64 16 postgresql-unit_16 postgresql-unit_16-7.11-1PGDG.rhel8.10.x86_64.rpm pgdg 7.11 129.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/postgresql-unit_16-7.11-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 16 postgresql-unit_16 postgresql-unit_16-7.10-10PGDG.rhel8.10.x86_64.rpm pgdg 7.10 129.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/postgresql-unit_16-7.10-10PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 16 postgresql-unit_16 postgresql-unit_16-7.10-1PGDG.rhel8.x86_64.rpm pgdg 7.10 128.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/postgresql-unit_16-7.10-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 16 postgresql-unit_16 postgresql-unit_16-7.9-1PGDG.rhel8.x86_64.rpm pgdg 7.9 90.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/postgresql-unit_16-7.9-1PGDG.rhel8.x86_64.rpm
+@ el8.aarch64 16 postgresql-unit_16 postgresql-unit_16-7.11-1PGDG.rhel8.10.aarch64.rpm pgdg 7.11 128.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/postgresql-unit_16-7.11-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 postgresql-unit_16 postgresql-unit_16-7.10-10PGDG.rhel8.10.aarch64.rpm pgdg 7.10 128.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/postgresql-unit_16-7.10-10PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 postgresql-unit_16 postgresql-unit_16-7.10-1PGDG.rhel8.aarch64.rpm pgdg 7.10 127.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/postgresql-unit_16-7.10-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 16 postgresql-unit_16 postgresql-unit_16-7.9-1PGDG.rhel8.aarch64.rpm pgdg 7.9 89.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/postgresql-unit_16-7.9-1PGDG.rhel8.aarch64.rpm
+@ el9.x86_64 16 postgresql-unit_16 postgresql-unit_16-7.11-1PGDG.rhel9.9.x86_64.rpm pgdg 7.11 124.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/postgresql-unit_16-7.11-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 16 postgresql-unit_16 postgresql-unit_16-7.10-10PGDG.rhel9.9.x86_64.rpm pgdg 7.10 124.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/postgresql-unit_16-7.10-10PGDG.rhel9.9.x86_64.rpm
+@ el9.aarch64 16 postgresql-unit_16 postgresql-unit_16-7.11-1PGDG.rhel9.9.aarch64.rpm pgdg 7.11 123.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/postgresql-unit_16-7.11-1PGDG.rhel9.9.aarch64.rpm
 @ el9.aarch64 16 postgresql-unit_16 postgresql-unit_16-7.10-10PGDG.rhel9.9.aarch64.rpm pgdg 7.10 123.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/postgresql-unit_16-7.10-10PGDG.rhel9.9.aarch64.rpm
+@ el10.x86_64 16 postgresql-unit_16 postgresql-unit_16-7.11-1PGDG.rhel10.3.x86_64.rpm pgdg 7.11 124.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/postgresql-unit_16-7.11-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 16 postgresql-unit_16 postgresql-unit_16-7.10-10PGDG.rhel10.3.x86_64.rpm pgdg 7.10 124.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/postgresql-unit_16-7.10-10PGDG.rhel10.3.x86_64.rpm
+@ el10.aarch64 16 postgresql-unit_16 postgresql-unit_16-7.11-1PGDG.rhel10.3.aarch64.rpm pgdg 7.11 124.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/postgresql-unit_16-7.11-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 postgresql-unit_16 postgresql-unit_16-7.10-10PGDG.rhel10.3.aarch64.rpm pgdg 7.10 123.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/postgresql-unit_16-7.10-10PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 postgresql-unit_16 postgresql-unit_16-7.10-10PGDG.rhel10.2.aarch64.rpm pgdg 7.10 123.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/postgresql-unit_16-7.10-10PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 postgresql-unit_16 postgresql-unit_16-7.10-6PGDG.rhel10.2.aarch64.rpm pgdg 7.10 123.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/postgresql-unit_16-7.10-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 postgresql-unit_16 postgresql-unit_16-7.10-3PGDG.rhel10.aarch64.rpm pgdg 7.10 123.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/postgresql-unit_16-7.10-3PGDG.rhel10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-unit postgresql-16-unit_7.11-1.pgdg12+1_amd64.deb pgdg 7.11 159.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.11-1.pgdg12+1_amd64.deb
 @ d12.x86_64 16 postgresql-16-unit postgresql-16-unit_7.10-2.pgdg12+2_amd64.deb pgdg 7.10 158.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.10-2.pgdg12+2_amd64.deb
 @ d12.x86_64 16 postgresql-16-unit postgresql-16-unit_7.10-2.pgdg12+1_amd64.deb pgdg 7.10 158.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.10-2.pgdg12+1_amd64.deb
+@ d12.aarch64 16 postgresql-16-unit postgresql-16-unit_7.11-1.pgdg12+1_arm64.deb pgdg 7.11 157.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.11-1.pgdg12+1_arm64.deb
 @ d12.aarch64 16 postgresql-16-unit postgresql-16-unit_7.10-2.pgdg12+2_arm64.deb pgdg 7.10 157.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.10-2.pgdg12+2_arm64.deb
 @ d12.aarch64 16 postgresql-16-unit postgresql-16-unit_7.10-2.pgdg12+1_arm64.deb pgdg 7.10 157.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.10-2.pgdg12+1_arm64.deb
+@ d13.x86_64 16 postgresql-16-unit postgresql-16-unit_7.11-1.pgdg13+1_amd64.deb pgdg 7.11 159.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.11-1.pgdg13+1_amd64.deb
 @ d13.x86_64 16 postgresql-16-unit postgresql-16-unit_7.10-2.pgdg13+2_amd64.deb pgdg 7.10 158.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.10-2.pgdg13+2_amd64.deb
 @ d13.x86_64 16 postgresql-16-unit postgresql-16-unit_7.10-2.pgdg13+1_amd64.deb pgdg 7.10 158.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.10-2.pgdg13+1_amd64.deb
+@ d13.aarch64 16 postgresql-16-unit postgresql-16-unit_7.11-1.pgdg13+1_arm64.deb pgdg 7.11 158.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.11-1.pgdg13+1_arm64.deb
 @ d13.aarch64 16 postgresql-16-unit postgresql-16-unit_7.10-2.pgdg13+2_arm64.deb pgdg 7.10 157.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.10-2.pgdg13+2_arm64.deb
 @ d13.aarch64 16 postgresql-16-unit postgresql-16-unit_7.10-2.pgdg13+1_arm64.deb pgdg 7.10 157.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.10-2.pgdg13+1_arm64.deb
+@ u22.x86_64 16 postgresql-16-unit postgresql-16-unit_7.11-1.pgdg22.04+1_amd64.deb pgdg 7.11 165.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.11-1.pgdg22.04+1_amd64.deb
 @ u22.x86_64 16 postgresql-16-unit postgresql-16-unit_7.10-2.pgdg22.04+2_amd64.deb pgdg 7.10 164.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.10-2.pgdg22.04+2_amd64.deb
 @ u22.x86_64 16 postgresql-16-unit postgresql-16-unit_7.10-2.pgdg22.04+1_amd64.deb pgdg 7.10 164.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.10-2.pgdg22.04+1_amd64.deb
+@ u22.aarch64 16 postgresql-16-unit postgresql-16-unit_7.11-1.pgdg22.04+1_arm64.deb pgdg 7.11 163.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.11-1.pgdg22.04+1_arm64.deb
 @ u22.aarch64 16 postgresql-16-unit postgresql-16-unit_7.10-2.pgdg22.04+2_arm64.deb pgdg 7.10 162.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.10-2.pgdg22.04+2_arm64.deb
 @ u22.aarch64 16 postgresql-16-unit postgresql-16-unit_7.10-2.pgdg22.04+1_arm64.deb pgdg 7.10 162.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.10-2.pgdg22.04+1_arm64.deb
+@ u24.x86_64 16 postgresql-16-unit postgresql-16-unit_7.11-1.pgdg24.04+1_amd64.deb pgdg 7.11 159.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.11-1.pgdg24.04+1_amd64.deb
 @ u24.x86_64 16 postgresql-16-unit postgresql-16-unit_7.10-2.pgdg24.04+2_amd64.deb pgdg 7.10 158.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.10-2.pgdg24.04+2_amd64.deb
 @ u24.x86_64 16 postgresql-16-unit postgresql-16-unit_7.10-2.pgdg24.04+1_amd64.deb pgdg 7.10 158.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.10-2.pgdg24.04+1_amd64.deb
+@ u24.aarch64 16 postgresql-16-unit postgresql-16-unit_7.11-1.pgdg24.04+1_arm64.deb pgdg 7.11 158.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.11-1.pgdg24.04+1_arm64.deb
 @ u24.aarch64 16 postgresql-16-unit postgresql-16-unit_7.10-2.pgdg24.04+2_arm64.deb pgdg 7.10 157.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.10-2.pgdg24.04+2_arm64.deb
 @ u24.aarch64 16 postgresql-16-unit postgresql-16-unit_7.10-2.pgdg24.04+1_arm64.deb pgdg 7.10 157.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.10-2.pgdg24.04+1_arm64.deb
+@ u26.x86_64 16 postgresql-16-unit postgresql-16-unit_7.11-1.pgdg26.04+1_amd64.deb pgdg 7.11 157.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.11-1.pgdg26.04+1_amd64.deb
 @ u26.x86_64 16 postgresql-16-unit postgresql-16-unit_7.10-2.pgdg26.04+2_amd64.deb pgdg 7.10 156.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.10-2.pgdg26.04+2_amd64.deb
 @ u26.x86_64 16 postgresql-16-unit postgresql-16-unit_7.10-2.pgdg26.04+1_amd64.deb pgdg 7.10 157.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.10-2.pgdg26.04+1_amd64.deb
+@ u26.aarch64 16 postgresql-16-unit postgresql-16-unit_7.11-1.pgdg26.04+1_arm64.deb pgdg 7.11 156.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.11-1.pgdg26.04+1_arm64.deb
 @ u26.aarch64 16 postgresql-16-unit postgresql-16-unit_7.10-2.pgdg26.04+2_arm64.deb pgdg 7.10 155.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.10-2.pgdg26.04+2_arm64.deb
 @ u26.aarch64 16 postgresql-16-unit postgresql-16-unit_7.10-2.pgdg26.04+1_arm64.deb pgdg 7.10 156.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-16-unit_7.10-2.pgdg26.04+1_arm64.deb
+@ el8.x86_64 15 postgresql-unit_15 postgresql-unit_15-7.11-1PGDG.rhel8.10.x86_64.rpm pgdg 7.11 130.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/postgresql-unit_15-7.11-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 15 postgresql-unit_15 postgresql-unit_15-7.10-10PGDG.rhel8.10.x86_64.rpm pgdg 7.10 130.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/postgresql-unit_15-7.10-10PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 15 postgresql-unit_15 postgresql-unit_15-7.10-1PGDG.rhel8.x86_64.rpm pgdg 7.10 129.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/postgresql-unit_15-7.10-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 15 postgresql-unit_15 postgresql-unit_15-7.9-1PGDG.rhel8.x86_64.rpm pgdg 7.9 91.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/postgresql-unit_15-7.9-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 15 postgresql-unit_15 postgresql-unit_15-7.4-1.rhel8.x86_64.rpm pgdg 7.4 134.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/postgresql-unit_15-7.4-1.rhel8.x86_64.rpm
+@ el8.aarch64 15 postgresql-unit_15 postgresql-unit_15-7.11-1PGDG.rhel8.10.aarch64.rpm pgdg 7.11 129.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/postgresql-unit_15-7.11-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 postgresql-unit_15 postgresql-unit_15-7.10-10PGDG.rhel8.10.aarch64.rpm pgdg 7.10 128.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/postgresql-unit_15-7.10-10PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 postgresql-unit_15 postgresql-unit_15-7.10-1PGDG.rhel8.aarch64.rpm pgdg 7.10 127.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/postgresql-unit_15-7.10-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 15 postgresql-unit_15 postgresql-unit_15-7.9-1PGDG.rhel8.aarch64.rpm pgdg 7.9 89.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/postgresql-unit_15-7.9-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 15 postgresql-unit_15 postgresql-unit_15-7.4-1.rhel8.aarch64.rpm pgdg 7.4 133.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/postgresql-unit_15-7.4-1.rhel8.aarch64.rpm
+@ el9.x86_64 15 postgresql-unit_15 postgresql-unit_15-7.11-1PGDG.rhel9.9.x86_64.rpm pgdg 7.11 126.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/postgresql-unit_15-7.11-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 15 postgresql-unit_15 postgresql-unit_15-7.10-10PGDG.rhel9.9.x86_64.rpm pgdg 7.10 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/postgresql-unit_15-7.10-10PGDG.rhel9.9.x86_64.rpm
+@ el9.aarch64 15 postgresql-unit_15 postgresql-unit_15-7.11-1PGDG.rhel9.9.aarch64.rpm pgdg 7.11 125.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/postgresql-unit_15-7.11-1PGDG.rhel9.9.aarch64.rpm
 @ el9.aarch64 15 postgresql-unit_15 postgresql-unit_15-7.10-10PGDG.rhel9.9.aarch64.rpm pgdg 7.10 124.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/postgresql-unit_15-7.10-10PGDG.rhel9.9.aarch64.rpm
+@ el10.x86_64 15 postgresql-unit_15 postgresql-unit_15-7.11-1PGDG.rhel10.3.x86_64.rpm pgdg 7.11 126.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/postgresql-unit_15-7.11-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 15 postgresql-unit_15 postgresql-unit_15-7.10-10PGDG.rhel10.3.x86_64.rpm pgdg 7.10 126.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/postgresql-unit_15-7.10-10PGDG.rhel10.3.x86_64.rpm
+@ el10.aarch64 15 postgresql-unit_15 postgresql-unit_15-7.11-1PGDG.rhel10.3.aarch64.rpm pgdg 7.11 125.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/postgresql-unit_15-7.11-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 postgresql-unit_15 postgresql-unit_15-7.10-10PGDG.rhel10.3.aarch64.rpm pgdg 7.10 125.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/postgresql-unit_15-7.10-10PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 postgresql-unit_15 postgresql-unit_15-7.10-10PGDG.rhel10.2.aarch64.rpm pgdg 7.10 125.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/postgresql-unit_15-7.10-10PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 postgresql-unit_15 postgresql-unit_15-7.10-6PGDG.rhel10.2.aarch64.rpm pgdg 7.10 124.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/postgresql-unit_15-7.10-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 postgresql-unit_15 postgresql-unit_15-7.10-3PGDG.rhel10.aarch64.rpm pgdg 7.10 124.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/postgresql-unit_15-7.10-3PGDG.rhel10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-unit postgresql-15-unit_7.11-1.pgdg12+1_amd64.deb pgdg 7.11 160.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.11-1.pgdg12+1_amd64.deb
 @ d12.x86_64 15 postgresql-15-unit postgresql-15-unit_7.10-2.pgdg12+2_amd64.deb pgdg 7.10 159.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.10-2.pgdg12+2_amd64.deb
 @ d12.x86_64 15 postgresql-15-unit postgresql-15-unit_7.10-2.pgdg12+1_amd64.deb pgdg 7.10 159.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.10-2.pgdg12+1_amd64.deb
+@ d12.aarch64 15 postgresql-15-unit postgresql-15-unit_7.11-1.pgdg12+1_arm64.deb pgdg 7.11 158.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.11-1.pgdg12+1_arm64.deb
 @ d12.aarch64 15 postgresql-15-unit postgresql-15-unit_7.10-2.pgdg12+2_arm64.deb pgdg 7.10 157.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.10-2.pgdg12+2_arm64.deb
 @ d12.aarch64 15 postgresql-15-unit postgresql-15-unit_7.10-2.pgdg12+1_arm64.deb pgdg 7.10 157.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.10-2.pgdg12+1_arm64.deb
+@ d13.x86_64 15 postgresql-15-unit postgresql-15-unit_7.11-1.pgdg13+1_amd64.deb pgdg 7.11 160.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.11-1.pgdg13+1_amd64.deb
 @ d13.x86_64 15 postgresql-15-unit postgresql-15-unit_7.10-2.pgdg13+2_amd64.deb pgdg 7.10 159.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.10-2.pgdg13+2_amd64.deb
 @ d13.x86_64 15 postgresql-15-unit postgresql-15-unit_7.10-2.pgdg13+1_amd64.deb pgdg 7.10 159.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.10-2.pgdg13+1_amd64.deb
+@ d13.aarch64 15 postgresql-15-unit postgresql-15-unit_7.11-1.pgdg13+1_arm64.deb pgdg 7.11 158.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.11-1.pgdg13+1_arm64.deb
 @ d13.aarch64 15 postgresql-15-unit postgresql-15-unit_7.10-2.pgdg13+2_arm64.deb pgdg 7.10 158.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.10-2.pgdg13+2_arm64.deb
 @ d13.aarch64 15 postgresql-15-unit postgresql-15-unit_7.10-2.pgdg13+1_arm64.deb pgdg 7.10 157.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.10-2.pgdg13+1_arm64.deb
+@ u22.x86_64 15 postgresql-15-unit postgresql-15-unit_7.11-1.pgdg22.04+1_amd64.deb pgdg 7.11 166.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.11-1.pgdg22.04+1_amd64.deb
 @ u22.x86_64 15 postgresql-15-unit postgresql-15-unit_7.10-2.pgdg22.04+2_amd64.deb pgdg 7.10 165.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.10-2.pgdg22.04+2_amd64.deb
 @ u22.x86_64 15 postgresql-15-unit postgresql-15-unit_7.10-2.pgdg22.04+1_amd64.deb pgdg 7.10 165.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.10-2.pgdg22.04+1_amd64.deb
+@ u22.aarch64 15 postgresql-15-unit postgresql-15-unit_7.11-1.pgdg22.04+1_arm64.deb pgdg 7.11 164.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.11-1.pgdg22.04+1_arm64.deb
 @ u22.aarch64 15 postgresql-15-unit postgresql-15-unit_7.10-2.pgdg22.04+2_arm64.deb pgdg 7.10 163.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.10-2.pgdg22.04+2_arm64.deb
 @ u22.aarch64 15 postgresql-15-unit postgresql-15-unit_7.10-2.pgdg22.04+1_arm64.deb pgdg 7.10 163.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.10-2.pgdg22.04+1_arm64.deb
+@ u24.x86_64 15 postgresql-15-unit postgresql-15-unit_7.11-1.pgdg24.04+1_amd64.deb pgdg 7.11 160.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.11-1.pgdg24.04+1_amd64.deb
 @ u24.x86_64 15 postgresql-15-unit postgresql-15-unit_7.10-2.pgdg24.04+2_amd64.deb pgdg 7.10 160.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.10-2.pgdg24.04+2_amd64.deb
 @ u24.x86_64 15 postgresql-15-unit postgresql-15-unit_7.10-2.pgdg24.04+1_amd64.deb pgdg 7.10 159.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.10-2.pgdg24.04+1_amd64.deb
+@ u24.aarch64 15 postgresql-15-unit postgresql-15-unit_7.11-1.pgdg24.04+1_arm64.deb pgdg 7.11 159.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.11-1.pgdg24.04+1_arm64.deb
 @ u24.aarch64 15 postgresql-15-unit postgresql-15-unit_7.10-2.pgdg24.04+2_arm64.deb pgdg 7.10 158.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.10-2.pgdg24.04+2_arm64.deb
 @ u24.aarch64 15 postgresql-15-unit postgresql-15-unit_7.10-2.pgdg24.04+1_arm64.deb pgdg 7.10 158.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.10-2.pgdg24.04+1_arm64.deb
+@ u26.x86_64 15 postgresql-15-unit postgresql-15-unit_7.11-1.pgdg26.04+1_amd64.deb pgdg 7.11 159.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.11-1.pgdg26.04+1_amd64.deb
 @ u26.x86_64 15 postgresql-15-unit postgresql-15-unit_7.10-2.pgdg26.04+2_amd64.deb pgdg 7.10 158.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.10-2.pgdg26.04+2_amd64.deb
 @ u26.x86_64 15 postgresql-15-unit postgresql-15-unit_7.10-2.pgdg26.04+1_amd64.deb pgdg 7.10 159.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.10-2.pgdg26.04+1_amd64.deb
+@ u26.aarch64 15 postgresql-15-unit postgresql-15-unit_7.11-1.pgdg26.04+1_arm64.deb pgdg 7.11 157.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.11-1.pgdg26.04+1_arm64.deb
 @ u26.aarch64 15 postgresql-15-unit postgresql-15-unit_7.10-2.pgdg26.04+2_arm64.deb pgdg 7.10 156.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.10-2.pgdg26.04+2_arm64.deb
 @ u26.aarch64 15 postgresql-15-unit postgresql-15-unit_7.10-2.pgdg26.04+1_arm64.deb pgdg 7.10 157.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-unit/postgresql-15-unit_7.10-2.pgdg26.04+1_arm64.deb
 {{< /pgext_matrix >}}
@@ -244,7 +322,7 @@ pig repo add pgdg -u          # 添加 PGDG 仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pgunit;          # 当前活跃 PG 版本安装
+pig install pgunit
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -278,67 +356,35 @@ apt install -y postgresql-15-unit   # PG 15
 CREATE EXTENSION unit CASCADE;  -- 依赖: plpgsql
 ```
 
-
-
-
 ## 用法
 
-> [unit: PostgreSQL 的 SI 单位数据类型](https://github.com/df7cb/postgresql-unit)
+来源：
 
-`unit` 扩展提供了 SI 单位数据类型，可在 SQL 中直接进行量纲分析和单位换算。
+- [Official source](https://github.com/df7cb/postgresql-unit/blob/7.11/README.md)
+- [Official source](https://github.com/df7cb/postgresql-unit/blob/7.11/unit.control)
+- [Official source](https://github.com/df7cb/postgresql-unit/blob/7.11/Makefile)
+- [Official source](https://github.com/df7cb/postgresql-unit/releases/tag/7.11)
+
+`unit` 7.11 提供具有量纲运算和转换能力的物理量类型。软件包发行版保留 SQL/control 版本 7，依赖 `plpgsql`。它包含编译代码并安装单位定义表，需要管理权限安装，无需共享预加载。
+
+### 物理量与转换
 
 ```sql
 CREATE EXTENSION unit;
-
 SELECT '9.81 m/s^2'::unit;
-SELECT '120 km/h'::unit @ 'm/s' AS velocity;  -- 33.3333333333333 m/s
+SELECT '120 km/h'::unit @ 'm/s';
+SELECT '1 km'::unit @@ 'm';
+SELECT '5 kg'::unit * '9.81 m/s^2'::unit;
 ```
 
-### 基本单位
+`@` 返回以目标单位表示的文本，`@@` 返回双精度数值。加减要求量纲兼容，乘除及整数幂会组合量纲。八个基本维度包含七个 SI 维度及字节。物理量以浮点数保存，并非任意精度十进制运算。
 
-米 (m)、千克 (kg)、秒 (s)、安培 (A)、开尔文 (K)、摩尔 (mol)、坎德拉 (cd)、字节 (B)。
+### 解析与输出
 
-### 运算符
+输入支持分数、时间记法、前缀及 Unicode 指数。7.11 新增数值字面量中的下划线支持，并将内置 GNU 单位定义更新到 3.26。对精确常量或温度偏移有要求时，应验证转换结果。
 
-| 运算符 | 说明 | 示例 |
-|----------|-------------|---------|
-| `+`, `-` | 加/减（需相同量纲） | `'1 m'::unit + '50 cm'::unit` |
-| `*`, `/` | 乘/除 | `'5 kg'::unit * '9.81 m/s^2'::unit` |
-| `^` | 整数次幂 | `'2 m'::unit ^ 3` |
-| `@` | 转换单位（返回 unit） | `'2 MB/min'::unit @ 'GB/d'` |
-| `@@` | 转换单位（返回 double precision） | `'1 km'::unit @@ 'm'` |
+`unit.byte_output_iec` 选择二进制字节前缀，`unit.output_base_units`、`unit.time_output_custom`、`unit.output_superscript` 控制显示。扩展提供数学函数、聚合和 `unitrange`，使用时需保证量纲兼容。
 
-### 函数
+### 维护
 
-数学函数：`sqrt()`、`exp()`、`ln()`、`log2()`、`cbrt()`、`asin()`、`tan()` 等。
-
-聚合函数：`sum(unit)`、`avg(unit)`、`min(unit)`、`max(unit)`、`stddev()`、`variance()`。
-
-### 输入格式
-
-```sql
-SELECT '3|4 m'::unit;            -- 分数：0.75 m
-SELECT '10:05:30 s'::unit;       -- 时间格式：36330 s
-SELECT 'm⁻²'::unit;              -- Unicode 上标
-```
-
-### 单位换算
-
-```sql
-SELECT '2 MB/min'::unit @ 'GB/d';       -- 2.88 GB/d
-SELECT '1 hl'::unit @ '0.5 l';          -- 200 * 0.5 l
-SELECT '100 degC'::unit @ 'degF';        -- 华氏温度转换
-```
-
-### 范围类型
-
-```sql
-SELECT unitrange('earthradius_polar', 'earthradius_equatorial');
-```
-
-### 配置
-
-- `unit.byte_output_iec`：二进制前缀（Ki, Mi, Gi）
-- `unit.output_base_units`：仅显示基本单位
-- `unit.time_output_custom`：使用分/时/日格式化时间
-- `unit.output_superscript`：Unicode 上标指数
+`unit_prefixes` 和 `unit_units` 表可以安装到选定模式，但安装后扩展不可重定位。升级时保留本地自定义单位。安装匹配的库和数据文件，并重连使用旧库的会话；选择可用升级路径前检查当前 SQL 版本。7.11 发行版本身仍使用 SQL 版本 7。

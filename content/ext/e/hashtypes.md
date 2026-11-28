@@ -166,7 +166,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install hashtypes;          # 当前活跃 PG 版本安装
+pig install hashtypes
 ```
 
 ```bash {tab="pig" value="pig"}

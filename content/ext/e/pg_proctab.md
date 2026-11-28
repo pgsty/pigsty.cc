@@ -39,7 +39,7 @@ weight: 6460
 {.ext-table .ext-table--rel}
 
 
-> Compatibility stub; PGDG RPM incomplete.
+> pgnodemx compatibility module. PGXN lists legacy pg_proctab. Partial PGDG RPM coverage.
 
 
 ## 版本
@@ -92,7 +92,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pgnodemx;          # 当前活跃 PG 版本安装
+pig install pgnodemx
 ```
 
 ```bash {tab="pig" value="pig"}

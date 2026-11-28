@@ -38,7 +38,7 @@ weight: 9580
 {.ext-table .ext-table--rel}
 
 
-> Bundled with pgEdge 15.19/16.15/17.11/18.6 release 3PGSTY; requires lolor.node.
+> Set lolor.node on each pgEdge node.
 
 
 ## 版本
@@ -46,8 +46,8 @@ weight: 9580
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#etl) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.2.3` | {{< pgvers "18,17,16,15" >}} | `lolor` | - |
-| [**RPM**](/ext/rpm#etl) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `18.6` | {{< pgvers "18,17,16,15" >}} | `pgedge-$v` | - |
-| [**DEB**](/ext/deb#etl) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `18.6` | {{< pgvers "18,17,16,15" >}} | `pgedge-$v` | - |
+| [**RPM**](/ext/rpm#etl) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `18.7` | {{< pgvers "18,17,16,15" >}} | `pgedge-$v` | - |
+| [**DEB**](/ext/deb#etl) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `18.7` | {{< pgvers "18,17,16,15" >}} | `pgedge-$v` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,84 +55,84 @@ weight: 9580
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | AVAIL PIGSTY 17.11 1 | AVAIL PIGSTY 16.15 1 | AVAIL PIGSTY 15.19 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | AVAIL PIGSTY 17.11 1 | AVAIL PIGSTY 16.15 1 | AVAIL PIGSTY 15.19 1 |
-| el9.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | AVAIL PIGSTY 17.11 1 | AVAIL PIGSTY 16.15 1 | AVAIL PIGSTY 15.19 1 |
-| el9.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | AVAIL PIGSTY 17.11 1 | AVAIL PIGSTY 16.15 1 | AVAIL PIGSTY 15.19 1 |
-| el10.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | AVAIL PIGSTY 17.11 1 | AVAIL PIGSTY 16.15 1 | AVAIL PIGSTY 15.19 1 |
-| el10.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | AVAIL PIGSTY 17.11 1 | AVAIL PIGSTY 16.15 1 | AVAIL PIGSTY 15.19 1 |
-| d12.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | AVAIL PIGSTY 17.11 1 | AVAIL PIGSTY 16.15 1 | AVAIL PIGSTY 15.19 1 |
-| d12.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | AVAIL PIGSTY 17.11 1 | AVAIL PIGSTY 16.15 1 | AVAIL PIGSTY 15.19 1 |
-| d13.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | AVAIL PIGSTY 17.11 1 | AVAIL PIGSTY 16.15 1 | AVAIL PIGSTY 15.19 1 |
-| d13.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | AVAIL PIGSTY 17.11 1 | AVAIL PIGSTY 16.15 1 | AVAIL PIGSTY 15.19 1 |
-| u22.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | AVAIL PIGSTY 17.11 1 | AVAIL PIGSTY 16.15 1 | AVAIL PIGSTY 15.19 1 |
-| u22.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | AVAIL PIGSTY 17.11 1 | AVAIL PIGSTY 16.15 1 | AVAIL PIGSTY 15.19 1 |
-| u24.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | AVAIL PIGSTY 17.11 1 | AVAIL PIGSTY 16.15 1 | AVAIL PIGSTY 15.19 1 |
-| u24.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | AVAIL PIGSTY 17.11 1 | AVAIL PIGSTY 16.15 1 | AVAIL PIGSTY 15.19 1 |
-| u26.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | AVAIL PIGSTY 17.11 1 | AVAIL PIGSTY 16.15 1 | AVAIL PIGSTY 15.19 1 |
-| u26.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | AVAIL PIGSTY 17.11 1 | AVAIL PIGSTY 16.15 1 | AVAIL PIGSTY 15.19 1 |
+| el9.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| el9.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| el10.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| el10.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| d12.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| d12.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| d13.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| d13.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| u22.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| u22.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| u24.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| u24.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| u26.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| u26.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
 @ el8.x86_64 18 pgedge-18 pgedge-18-18.6-3PGSTY.el8.x86_64.rpm pigsty 18.6 12.6MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgedge-18-18.6-3PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pgedge-18 pgedge-18-18.6-3PGSTY.el8.aarch64.rpm pigsty 18.6 12.2MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgedge-18-18.6-3PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pgedge-18 pgedge-18-18.6-3PGSTY.el9.x86_64.rpm pigsty 18.6 12.0MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgedge-18-18.6-3PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pgedge-18 pgedge-18-18.6-3PGSTY.el9.aarch64.rpm pigsty 18.6 11.8MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgedge-18-18.6-3PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pgedge-18 pgedge-18-18.6-3PGSTY.el10.x86_64.rpm pigsty 18.6 12.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgedge-18-18.6-3PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pgedge-18 pgedge-18-18.6-3PGSTY.el10.aarch64.rpm pigsty 18.6 11.9MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgedge-18-18.6-3PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 pgedge-18 pgedge-18_18.6-3PGSTY~bookworm_amd64.deb pigsty 18.6 10.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgedge-18/pgedge-18_18.6-3PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 pgedge-18 pgedge-18_18.6-3PGSTY~bookworm_arm64.deb pigsty 18.6 9.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgedge-18/pgedge-18_18.6-3PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 pgedge-18 pgedge-18_18.6-3PGSTY~trixie_amd64.deb pigsty 18.6 10.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgedge-18/pgedge-18_18.6-3PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 pgedge-18 pgedge-18_18.6-3PGSTY~trixie_arm64.deb pigsty 18.6 9.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgedge-18/pgedge-18_18.6-3PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 pgedge-18 pgedge-18_18.6-3PGSTY~jammy_amd64.deb pigsty 18.6 11.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgedge-18/pgedge-18_18.6-3PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 pgedge-18 pgedge-18_18.6-3PGSTY~jammy_arm64.deb pigsty 18.6 11.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgedge-18/pgedge-18_18.6-3PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 pgedge-18 pgedge-18_18.6-3PGSTY~noble_amd64.deb pigsty 18.6 11.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgedge-18/pgedge-18_18.6-3PGSTY~noble_amd64.deb
-@ u24.aarch64 18 pgedge-18 pgedge-18_18.6-3PGSTY~noble_arm64.deb pigsty 18.6 11.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgedge-18/pgedge-18_18.6-3PGSTY~noble_arm64.deb
-@ u26.x86_64 18 pgedge-18 pgedge-18_18.6-3PGSTY~resolute_amd64.deb pigsty 18.6 11.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgedge-18/pgedge-18_18.6-3PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 pgedge-18 pgedge-18_18.6-3PGSTY~resolute_arm64.deb pigsty 18.6 11.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgedge-18/pgedge-18_18.6-3PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pgedge-18 pgedge-18-18.7-2PGSTY.el9.x86_64.rpm pigsty 18.7 22.4MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgedge-18-18.7-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pgedge-18 pgedge-18-18.7-2PGSTY.el9.aarch64.rpm pigsty 18.7 22.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgedge-18-18.7-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pgedge-18 pgedge-18-18.7-2PGSTY.el10.x86_64.rpm pigsty 18.7 22.6MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgedge-18-18.7-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pgedge-18 pgedge-18-18.7-2PGSTY.el10.aarch64.rpm pigsty 18.7 22.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgedge-18-18.7-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 pgedge-18 pgedge-18_18.7-2PGSTY~bookworm_amd64.deb pigsty 18.7 22.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgedge-18/pgedge-18_18.7-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 pgedge-18 pgedge-18_18.7-2PGSTY~bookworm_arm64.deb pigsty 18.7 21.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgedge-18/pgedge-18_18.7-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 pgedge-18 pgedge-18_18.7-2PGSTY~trixie_amd64.deb pigsty 18.7 20.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgedge-18/pgedge-18_18.7-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 pgedge-18 pgedge-18_18.7-2PGSTY~trixie_arm64.deb pigsty 18.7 19.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgedge-18/pgedge-18_18.7-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 pgedge-18 pgedge-18_18.7-2PGSTY~jammy_amd64.deb pigsty 18.7 22.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgedge-18/pgedge-18_18.7-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 pgedge-18 pgedge-18_18.7-2PGSTY~jammy_arm64.deb pigsty 18.7 24.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgedge-18/pgedge-18_18.7-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 pgedge-18 pgedge-18_18.7-2PGSTY~noble_amd64.deb pigsty 18.7 22.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgedge-18/pgedge-18_18.7-2PGSTY~noble_amd64.deb
+@ u24.aarch64 18 pgedge-18 pgedge-18_18.7-2PGSTY~noble_arm64.deb pigsty 18.7 22.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgedge-18/pgedge-18_18.7-2PGSTY~noble_arm64.deb
+@ u26.x86_64 18 pgedge-18 pgedge-18_18.7-2PGSTY~resolute_amd64.deb pigsty 18.7 21.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgedge-18/pgedge-18_18.7-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 pgedge-18 pgedge-18_18.7-2PGSTY~resolute_arm64.deb pigsty 18.7 21.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgedge-18/pgedge-18_18.7-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pgedge-17 pgedge-17-17.11-3PGSTY.el8.x86_64.rpm pigsty 17.11 12.2MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgedge-17-17.11-3PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pgedge-17 pgedge-17-17.11-3PGSTY.el8.aarch64.rpm pigsty 17.11 11.7MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgedge-17-17.11-3PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pgedge-17 pgedge-17-17.11-3PGSTY.el9.x86_64.rpm pigsty 17.11 11.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgedge-17-17.11-3PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pgedge-17 pgedge-17-17.11-3PGSTY.el9.aarch64.rpm pigsty 17.11 11.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgedge-17-17.11-3PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pgedge-17 pgedge-17-17.11-3PGSTY.el10.x86_64.rpm pigsty 17.11 11.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgedge-17-17.11-3PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pgedge-17 pgedge-17-17.11-3PGSTY.el10.aarch64.rpm pigsty 17.11 11.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgedge-17-17.11-3PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 pgedge-17 pgedge-17_17.11-3PGSTY~bookworm_amd64.deb pigsty 17.11 10.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgedge-17/pgedge-17_17.11-3PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 pgedge-17 pgedge-17_17.11-3PGSTY~bookworm_arm64.deb pigsty 17.11 9.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgedge-17/pgedge-17_17.11-3PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 pgedge-17 pgedge-17_17.11-3PGSTY~trixie_amd64.deb pigsty 17.11 10.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgedge-17/pgedge-17_17.11-3PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 pgedge-17 pgedge-17_17.11-3PGSTY~trixie_arm64.deb pigsty 17.11 9.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgedge-17/pgedge-17_17.11-3PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 pgedge-17 pgedge-17_17.11-3PGSTY~jammy_amd64.deb pigsty 17.11 11.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgedge-17/pgedge-17_17.11-3PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 pgedge-17 pgedge-17_17.11-3PGSTY~jammy_arm64.deb pigsty 17.11 11.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgedge-17/pgedge-17_17.11-3PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 pgedge-17 pgedge-17_17.11-3PGSTY~noble_amd64.deb pigsty 17.11 11.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgedge-17/pgedge-17_17.11-3PGSTY~noble_amd64.deb
-@ u24.aarch64 17 pgedge-17 pgedge-17_17.11-3PGSTY~noble_arm64.deb pigsty 17.11 11.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgedge-17/pgedge-17_17.11-3PGSTY~noble_arm64.deb
-@ u26.x86_64 17 pgedge-17 pgedge-17_17.11-3PGSTY~resolute_amd64.deb pigsty 17.11 11.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgedge-17/pgedge-17_17.11-3PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 pgedge-17 pgedge-17_17.11-3PGSTY~resolute_arm64.deb pigsty 17.11 10.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgedge-17/pgedge-17_17.11-3PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pgedge-17 pgedge-17-17.12-2PGSTY.el9.x86_64.rpm pigsty 17.12 21.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgedge-17-17.12-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pgedge-17 pgedge-17-17.12-2PGSTY.el9.aarch64.rpm pigsty 17.12 21.4MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgedge-17-17.12-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pgedge-17 pgedge-17-17.12-2PGSTY.el10.x86_64.rpm pigsty 17.12 21.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgedge-17-17.12-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pgedge-17 pgedge-17-17.12-2PGSTY.el10.aarch64.rpm pigsty 17.12 21.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgedge-17-17.12-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 pgedge-17 pgedge-17_17.12-2PGSTY~bookworm_amd64.deb pigsty 17.12 21.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgedge-17/pgedge-17_17.12-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 pgedge-17 pgedge-17_17.12-2PGSTY~bookworm_arm64.deb pigsty 17.12 21.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgedge-17/pgedge-17_17.12-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 pgedge-17 pgedge-17_17.12-2PGSTY~trixie_amd64.deb pigsty 17.12 19.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgedge-17/pgedge-17_17.12-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 pgedge-17 pgedge-17_17.12-2PGSTY~trixie_arm64.deb pigsty 17.12 19.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgedge-17/pgedge-17_17.12-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 pgedge-17 pgedge-17_17.12-2PGSTY~jammy_amd64.deb pigsty 17.12 23.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgedge-17/pgedge-17_17.12-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 pgedge-17 pgedge-17_17.12-2PGSTY~jammy_arm64.deb pigsty 17.12 23.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgedge-17/pgedge-17_17.12-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 pgedge-17 pgedge-17_17.12-2PGSTY~noble_amd64.deb pigsty 17.12 21.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgedge-17/pgedge-17_17.12-2PGSTY~noble_amd64.deb
+@ u24.aarch64 17 pgedge-17 pgedge-17_17.12-2PGSTY~noble_arm64.deb pigsty 17.12 21.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgedge-17/pgedge-17_17.12-2PGSTY~noble_arm64.deb
+@ u26.x86_64 17 pgedge-17 pgedge-17_17.12-2PGSTY~resolute_amd64.deb pigsty 17.12 21.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgedge-17/pgedge-17_17.12-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 pgedge-17 pgedge-17_17.12-2PGSTY~resolute_arm64.deb pigsty 17.12 20.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgedge-17/pgedge-17_17.12-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pgedge-16 pgedge-16-16.15-3PGSTY.el8.x86_64.rpm pigsty 16.15 11.5MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgedge-16-16.15-3PGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pgedge-16 pgedge-16-16.15-3PGSTY.el8.aarch64.rpm pigsty 16.15 11.1MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgedge-16-16.15-3PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pgedge-16 pgedge-16-16.15-3PGSTY.el9.x86_64.rpm pigsty 16.15 11.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgedge-16-16.15-3PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pgedge-16 pgedge-16-16.15-3PGSTY.el9.aarch64.rpm pigsty 16.15 11.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgedge-16-16.15-3PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pgedge-16 pgedge-16-16.15-3PGSTY.el10.x86_64.rpm pigsty 16.15 11.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgedge-16-16.15-3PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pgedge-16 pgedge-16-16.15-3PGSTY.el10.aarch64.rpm pigsty 16.15 11.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgedge-16-16.15-3PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 pgedge-16 pgedge-16_16.15-3PGSTY~bookworm_amd64.deb pigsty 16.15 9.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgedge-16/pgedge-16_16.15-3PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 pgedge-16 pgedge-16_16.15-3PGSTY~bookworm_arm64.deb pigsty 16.15 9.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgedge-16/pgedge-16_16.15-3PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 pgedge-16 pgedge-16_16.15-3PGSTY~trixie_amd64.deb pigsty 16.15 9.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgedge-16/pgedge-16_16.15-3PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 pgedge-16 pgedge-16_16.15-3PGSTY~trixie_arm64.deb pigsty 16.15 9.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgedge-16/pgedge-16_16.15-3PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 pgedge-16 pgedge-16_16.15-3PGSTY~jammy_amd64.deb pigsty 16.15 10.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgedge-16/pgedge-16_16.15-3PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 pgedge-16 pgedge-16_16.15-3PGSTY~jammy_arm64.deb pigsty 16.15 10.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgedge-16/pgedge-16_16.15-3PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 pgedge-16 pgedge-16_16.15-3PGSTY~noble_amd64.deb pigsty 16.15 10.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgedge-16/pgedge-16_16.15-3PGSTY~noble_amd64.deb
-@ u24.aarch64 16 pgedge-16 pgedge-16_16.15-3PGSTY~noble_arm64.deb pigsty 16.15 10.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgedge-16/pgedge-16_16.15-3PGSTY~noble_arm64.deb
-@ u26.x86_64 16 pgedge-16 pgedge-16_16.15-3PGSTY~resolute_amd64.deb pigsty 16.15 10.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgedge-16/pgedge-16_16.15-3PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 pgedge-16 pgedge-16_16.15-3PGSTY~resolute_arm64.deb pigsty 16.15 10.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgedge-16/pgedge-16_16.15-3PGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pgedge-16 pgedge-16-16.16-2PGSTY.el9.x86_64.rpm pigsty 16.16 20.9MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgedge-16-16.16-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pgedge-16 pgedge-16-16.16-2PGSTY.el9.aarch64.rpm pigsty 16.16 20.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgedge-16-16.16-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pgedge-16 pgedge-16-16.16-2PGSTY.el10.x86_64.rpm pigsty 16.16 20.9MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgedge-16-16.16-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pgedge-16 pgedge-16-16.16-2PGSTY.el10.aarch64.rpm pigsty 16.16 20.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgedge-16-16.16-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 pgedge-16 pgedge-16_16.16-2PGSTY~bookworm_amd64.deb pigsty 16.16 20.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgedge-16/pgedge-16_16.16-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 pgedge-16 pgedge-16_16.16-2PGSTY~bookworm_arm64.deb pigsty 16.16 20.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgedge-16/pgedge-16_16.16-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 pgedge-16 pgedge-16_16.16-2PGSTY~trixie_amd64.deb pigsty 16.16 18.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgedge-16/pgedge-16_16.16-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 pgedge-16 pgedge-16_16.16-2PGSTY~trixie_arm64.deb pigsty 16.16 18.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgedge-16/pgedge-16_16.16-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 pgedge-16 pgedge-16_16.16-2PGSTY~jammy_amd64.deb pigsty 16.16 22.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgedge-16/pgedge-16_16.16-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 pgedge-16 pgedge-16_16.16-2PGSTY~jammy_arm64.deb pigsty 16.16 22.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgedge-16/pgedge-16_16.16-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 pgedge-16 pgedge-16_16.16-2PGSTY~noble_amd64.deb pigsty 16.16 20.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgedge-16/pgedge-16_16.16-2PGSTY~noble_amd64.deb
+@ u24.aarch64 16 pgedge-16 pgedge-16_16.16-2PGSTY~noble_arm64.deb pigsty 16.16 20.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgedge-16/pgedge-16_16.16-2PGSTY~noble_arm64.deb
+@ u26.x86_64 16 pgedge-16 pgedge-16_16.16-2PGSTY~resolute_amd64.deb pigsty 16.16 20.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgedge-16/pgedge-16_16.16-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 pgedge-16 pgedge-16_16.16-2PGSTY~resolute_arm64.deb pigsty 16.16 20.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgedge-16/pgedge-16_16.16-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pgedge-15 pgedge-15-15.19-3PGSTY.el8.x86_64.rpm pigsty 15.19 10.3MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgedge-15-15.19-3PGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pgedge-15 pgedge-15-15.19-3PGSTY.el8.aarch64.rpm pigsty 15.19 9.9MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgedge-15-15.19-3PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pgedge-15 pgedge-15-15.19-3PGSTY.el9.x86_64.rpm pigsty 15.19 10.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgedge-15-15.19-3PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pgedge-15 pgedge-15-15.19-3PGSTY.el9.aarch64.rpm pigsty 15.19 10.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgedge-15-15.19-3PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pgedge-15 pgedge-15-15.19-3PGSTY.el10.x86_64.rpm pigsty 15.19 10.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgedge-15-15.19-3PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pgedge-15 pgedge-15-15.19-3PGSTY.el10.aarch64.rpm pigsty 15.19 10.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgedge-15-15.19-3PGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 pgedge-15 pgedge-15_15.19-3PGSTY~bookworm_amd64.deb pigsty 15.19 8.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgedge-15/pgedge-15_15.19-3PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 pgedge-15 pgedge-15_15.19-3PGSTY~bookworm_arm64.deb pigsty 15.19 8.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgedge-15/pgedge-15_15.19-3PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 pgedge-15 pgedge-15_15.19-3PGSTY~trixie_amd64.deb pigsty 15.19 8.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgedge-15/pgedge-15_15.19-3PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 pgedge-15 pgedge-15_15.19-3PGSTY~trixie_arm64.deb pigsty 15.19 8.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgedge-15/pgedge-15_15.19-3PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 pgedge-15 pgedge-15_15.19-3PGSTY~jammy_amd64.deb pigsty 15.19 9.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgedge-15/pgedge-15_15.19-3PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 pgedge-15 pgedge-15_15.19-3PGSTY~jammy_arm64.deb pigsty 15.19 9.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgedge-15/pgedge-15_15.19-3PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 pgedge-15 pgedge-15_15.19-3PGSTY~noble_amd64.deb pigsty 15.19 9.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgedge-15/pgedge-15_15.19-3PGSTY~noble_amd64.deb
-@ u24.aarch64 15 pgedge-15 pgedge-15_15.19-3PGSTY~noble_arm64.deb pigsty 15.19 9.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgedge-15/pgedge-15_15.19-3PGSTY~noble_arm64.deb
-@ u26.x86_64 15 pgedge-15 pgedge-15_15.19-3PGSTY~resolute_amd64.deb pigsty 15.19 9.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgedge-15/pgedge-15_15.19-3PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 pgedge-15 pgedge-15_15.19-3PGSTY~resolute_arm64.deb pigsty 15.19 9.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgedge-15/pgedge-15_15.19-3PGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pgedge-15 pgedge-15-15.20-2PGSTY.el9.x86_64.rpm pigsty 15.20 19.6MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgedge-15-15.20-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pgedge-15 pgedge-15-15.20-2PGSTY.el9.aarch64.rpm pigsty 15.20 19.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgedge-15-15.20-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pgedge-15 pgedge-15-15.20-2PGSTY.el10.x86_64.rpm pigsty 15.20 19.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgedge-15-15.20-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pgedge-15 pgedge-15-15.20-2PGSTY.el10.aarch64.rpm pigsty 15.20 19.4MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgedge-15-15.20-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 pgedge-15 pgedge-15_15.20-2PGSTY~bookworm_amd64.deb pigsty 15.20 19.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgedge-15/pgedge-15_15.20-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 pgedge-15 pgedge-15_15.20-2PGSTY~bookworm_arm64.deb pigsty 15.20 18.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgedge-15/pgedge-15_15.20-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 pgedge-15 pgedge-15_15.20-2PGSTY~trixie_amd64.deb pigsty 15.20 17.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgedge-15/pgedge-15_15.20-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 pgedge-15 pgedge-15_15.20-2PGSTY~trixie_arm64.deb pigsty 15.20 17.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgedge-15/pgedge-15_15.20-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 pgedge-15 pgedge-15_15.20-2PGSTY~jammy_amd64.deb pigsty 15.20 21.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgedge-15/pgedge-15_15.20-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 pgedge-15 pgedge-15_15.20-2PGSTY~jammy_arm64.deb pigsty 15.20 20.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgedge-15/pgedge-15_15.20-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 pgedge-15 pgedge-15_15.20-2PGSTY~noble_amd64.deb pigsty 15.20 19.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgedge-15/pgedge-15_15.20-2PGSTY~noble_amd64.deb
+@ u24.aarch64 15 pgedge-15 pgedge-15_15.20-2PGSTY~noble_arm64.deb pigsty 15.20 19.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgedge-15/pgedge-15_15.20-2PGSTY~noble_arm64.deb
+@ u26.x86_64 15 pgedge-15 pgedge-15_15.20-2PGSTY~resolute_amd64.deb pigsty 15.20 19.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgedge-15/pgedge-15_15.20-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 pgedge-15 pgedge-15_15.20-2PGSTY~resolute_arm64.deb pigsty 15.20 18.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgedge-15/pgedge-15_15.20-2PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -155,7 +155,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install lolor;          # 当前活跃 PG 版本安装
+pig install lolor
 ```
 
 ```bash {tab="pig" value="pig"}

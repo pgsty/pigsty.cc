@@ -46,8 +46,8 @@ weight: 7440
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.5` | {{< pgvers "19,18,17,16,15" >}} | `block_copy_command` | - |
-| [**RPM**](/ext/rpm#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.5` | {{< pgvers "18,17,16,15" >}} | `block_copy_command_$v` | - |
-| [**DEB**](/ext/deb#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.5` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-block-copy-command` | - |
+| [**RPM**](/ext/rpm#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.5` | {{< pgvers "19,18,17,16,15" >}} | `block_copy_command_$v` | - |
+| [**DEB**](/ext/deb#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.5` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-block-copy-command` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,84 +55,98 @@ weight: 7440
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
+@ el9.x86_64 19 block_copy_command_19 block_copy_command_19-0.1.5-4PGSTY.el9.x86_64.rpm pigsty 0.1.5 885.9KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/block_copy_command_19-0.1.5-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 block_copy_command_19 block_copy_command_19-0.1.5-4PGSTY.el9.aarch64.rpm pigsty 0.1.5 857.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/block_copy_command_19-0.1.5-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 block_copy_command_19 block_copy_command_19-0.1.5-4PGSTY.el10.x86_64.rpm pigsty 0.1.5 886.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/block_copy_command_19-0.1.5-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 block_copy_command_19 block_copy_command_19-0.1.5-4PGSTY.el10.aarch64.rpm pigsty 0.1.5 856.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/block_copy_command_19-0.1.5-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-block-copy-command postgresql-19-block-copy-command_0.1.5-4PGSTY~bookworm_amd64.deb pigsty 0.1.5 595.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/b/block-copy-command/postgresql-19-block-copy-command_0.1.5-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-block-copy-command postgresql-19-block-copy-command_0.1.5-4PGSTY~bookworm_arm64.deb pigsty 0.1.5 520.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/b/block-copy-command/postgresql-19-block-copy-command_0.1.5-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-block-copy-command postgresql-19-block-copy-command_0.1.5-4PGSTY~trixie_amd64.deb pigsty 0.1.5 595.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/b/block-copy-command/postgresql-19-block-copy-command_0.1.5-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-block-copy-command postgresql-19-block-copy-command_0.1.5-4PGSTY~trixie_arm64.deb pigsty 0.1.5 520.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/b/block-copy-command/postgresql-19-block-copy-command_0.1.5-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-block-copy-command postgresql-19-block-copy-command_0.1.5-4PGSTY~jammy_amd64.deb pigsty 0.1.5 663.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/b/block-copy-command/postgresql-19-block-copy-command_0.1.5-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-block-copy-command postgresql-19-block-copy-command_0.1.5-4PGSTY~jammy_arm64.deb pigsty 0.1.5 615.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/b/block-copy-command/postgresql-19-block-copy-command_0.1.5-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-block-copy-command postgresql-19-block-copy-command_0.1.5-4PGSTY~noble_amd64.deb pigsty 0.1.5 653.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/b/block-copy-command/postgresql-19-block-copy-command_0.1.5-4PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-block-copy-command postgresql-19-block-copy-command_0.1.5-4PGSTY~noble_arm64.deb pigsty 0.1.5 607.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/b/block-copy-command/postgresql-19-block-copy-command_0.1.5-4PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-block-copy-command postgresql-19-block-copy-command_0.1.5-4PGSTY~resolute_amd64.deb pigsty 0.1.5 651.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/b/block-copy-command/postgresql-19-block-copy-command_0.1.5-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-block-copy-command postgresql-19-block-copy-command_0.1.5-4PGSTY~resolute_arm64.deb pigsty 0.1.5 606.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/b/block-copy-command/postgresql-19-block-copy-command_0.1.5-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 block_copy_command_18 block_copy_command_18-0.1.5-3PIGSTY.el8.x86_64.rpm pigsty 0.1.5 857.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/block_copy_command_18-0.1.5-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 block_copy_command_18 block_copy_command_18-0.1.5-3PIGSTY.el8.aarch64.rpm pigsty 0.1.5 771.0KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/block_copy_command_18-0.1.5-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 block_copy_command_18 block_copy_command_18-0.1.5-3PIGSTY.el9.x86_64.rpm pigsty 0.1.5 865.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/block_copy_command_18-0.1.5-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 block_copy_command_18 block_copy_command_18-0.1.5-3PIGSTY.el9.aarch64.rpm pigsty 0.1.5 817.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/block_copy_command_18-0.1.5-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 block_copy_command_18 block_copy_command_18-0.1.5-3PIGSTY.el10.x86_64.rpm pigsty 0.1.5 865.4KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/block_copy_command_18-0.1.5-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 block_copy_command_18 block_copy_command_18-0.1.5-3PIGSTY.el10.aarch64.rpm pigsty 0.1.5 796.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/block_copy_command_18-0.1.5-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-block-copy-command postgresql-18-block-copy-command_0.1.5-3PIGSTY~bookworm_amd64.deb pigsty 0.1.5 679.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/b/block-copy-command/postgresql-18-block-copy-command_0.1.5-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-block-copy-command postgresql-18-block-copy-command_0.1.5-3PIGSTY~bookworm_arm64.deb pigsty 0.1.5 569.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/b/block-copy-command/postgresql-18-block-copy-command_0.1.5-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-block-copy-command postgresql-18-block-copy-command_0.1.5-3PIGSTY~trixie_amd64.deb pigsty 0.1.5 679.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/b/block-copy-command/postgresql-18-block-copy-command_0.1.5-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-block-copy-command postgresql-18-block-copy-command_0.1.5-3PIGSTY~trixie_arm64.deb pigsty 0.1.5 569.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/b/block-copy-command/postgresql-18-block-copy-command_0.1.5-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-block-copy-command postgresql-18-block-copy-command_0.1.5-3PIGSTY~jammy_amd64.deb pigsty 0.1.5 759.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/b/block-copy-command/postgresql-18-block-copy-command_0.1.5-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-block-copy-command postgresql-18-block-copy-command_0.1.5-3PIGSTY~jammy_arm64.deb pigsty 0.1.5 671.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/b/block-copy-command/postgresql-18-block-copy-command_0.1.5-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-block-copy-command postgresql-18-block-copy-command_0.1.5-3PIGSTY~noble_amd64.deb pigsty 0.1.5 749.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/b/block-copy-command/postgresql-18-block-copy-command_0.1.5-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-block-copy-command postgresql-18-block-copy-command_0.1.5-3PIGSTY~noble_arm64.deb pigsty 0.1.5 662.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/b/block-copy-command/postgresql-18-block-copy-command_0.1.5-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-block-copy-command postgresql-18-block-copy-command_0.1.5-3PIGSTY~resolute_amd64.deb pigsty 0.1.5 747.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/b/block-copy-command/postgresql-18-block-copy-command_0.1.5-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-block-copy-command postgresql-18-block-copy-command_0.1.5-3PIGSTY~resolute_arm64.deb pigsty 0.1.5 661.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/b/block-copy-command/postgresql-18-block-copy-command_0.1.5-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 18 block_copy_command_18 block_copy_command_18-0.1.5-4PGSTY.el9.x86_64.rpm pigsty 0.1.5 880.9KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/block_copy_command_18-0.1.5-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 block_copy_command_18 block_copy_command_18-0.1.5-4PGSTY.el9.aarch64.rpm pigsty 0.1.5 850.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/block_copy_command_18-0.1.5-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 block_copy_command_18 block_copy_command_18-0.1.5-4PGSTY.el10.x86_64.rpm pigsty 0.1.5 881.4KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/block_copy_command_18-0.1.5-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 block_copy_command_18 block_copy_command_18-0.1.5-4PGSTY.el10.aarch64.rpm pigsty 0.1.5 850.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/block_copy_command_18-0.1.5-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-block-copy-command postgresql-18-block-copy-command_0.1.5-4PGSTY~bookworm_amd64.deb pigsty 0.1.5 592.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/b/block-copy-command/postgresql-18-block-copy-command_0.1.5-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-block-copy-command postgresql-18-block-copy-command_0.1.5-4PGSTY~bookworm_arm64.deb pigsty 0.1.5 517.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/b/block-copy-command/postgresql-18-block-copy-command_0.1.5-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-block-copy-command postgresql-18-block-copy-command_0.1.5-4PGSTY~trixie_amd64.deb pigsty 0.1.5 593.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/b/block-copy-command/postgresql-18-block-copy-command_0.1.5-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-block-copy-command postgresql-18-block-copy-command_0.1.5-4PGSTY~trixie_arm64.deb pigsty 0.1.5 518.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/b/block-copy-command/postgresql-18-block-copy-command_0.1.5-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-block-copy-command postgresql-18-block-copy-command_0.1.5-4PGSTY~jammy_amd64.deb pigsty 0.1.5 660.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/b/block-copy-command/postgresql-18-block-copy-command_0.1.5-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-block-copy-command postgresql-18-block-copy-command_0.1.5-4PGSTY~jammy_arm64.deb pigsty 0.1.5 613.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/b/block-copy-command/postgresql-18-block-copy-command_0.1.5-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-block-copy-command postgresql-18-block-copy-command_0.1.5-4PGSTY~noble_amd64.deb pigsty 0.1.5 652.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/b/block-copy-command/postgresql-18-block-copy-command_0.1.5-4PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-block-copy-command postgresql-18-block-copy-command_0.1.5-4PGSTY~noble_arm64.deb pigsty 0.1.5 606.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/b/block-copy-command/postgresql-18-block-copy-command_0.1.5-4PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-block-copy-command postgresql-18-block-copy-command_0.1.5-4PGSTY~resolute_amd64.deb pigsty 0.1.5 648.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/b/block-copy-command/postgresql-18-block-copy-command_0.1.5-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-block-copy-command postgresql-18-block-copy-command_0.1.5-4PGSTY~resolute_arm64.deb pigsty 0.1.5 603.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/b/block-copy-command/postgresql-18-block-copy-command_0.1.5-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 block_copy_command_17 block_copy_command_17-0.1.5-3PIGSTY.el8.x86_64.rpm pigsty 0.1.5 854.4KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/block_copy_command_17-0.1.5-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 block_copy_command_17 block_copy_command_17-0.1.5-3PIGSTY.el8.aarch64.rpm pigsty 0.1.5 767.8KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/block_copy_command_17-0.1.5-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 block_copy_command_17 block_copy_command_17-0.1.5-3PIGSTY.el9.x86_64.rpm pigsty 0.1.5 862.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/block_copy_command_17-0.1.5-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 block_copy_command_17 block_copy_command_17-0.1.5-3PIGSTY.el9.aarch64.rpm pigsty 0.1.5 814.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/block_copy_command_17-0.1.5-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 block_copy_command_17 block_copy_command_17-0.1.5-3PIGSTY.el10.x86_64.rpm pigsty 0.1.5 860.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/block_copy_command_17-0.1.5-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 block_copy_command_17 block_copy_command_17-0.1.5-3PIGSTY.el10.aarch64.rpm pigsty 0.1.5 795.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/block_copy_command_17-0.1.5-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-block-copy-command postgresql-17-block-copy-command_0.1.5-3PIGSTY~bookworm_amd64.deb pigsty 0.1.5 678.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/b/block-copy-command/postgresql-17-block-copy-command_0.1.5-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-block-copy-command postgresql-17-block-copy-command_0.1.5-3PIGSTY~bookworm_arm64.deb pigsty 0.1.5 568.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/b/block-copy-command/postgresql-17-block-copy-command_0.1.5-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-block-copy-command postgresql-17-block-copy-command_0.1.5-3PIGSTY~trixie_amd64.deb pigsty 0.1.5 678.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/b/block-copy-command/postgresql-17-block-copy-command_0.1.5-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-block-copy-command postgresql-17-block-copy-command_0.1.5-3PIGSTY~trixie_arm64.deb pigsty 0.1.5 567.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/b/block-copy-command/postgresql-17-block-copy-command_0.1.5-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-block-copy-command postgresql-17-block-copy-command_0.1.5-3PIGSTY~jammy_amd64.deb pigsty 0.1.5 757.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/b/block-copy-command/postgresql-17-block-copy-command_0.1.5-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-block-copy-command postgresql-17-block-copy-command_0.1.5-3PIGSTY~jammy_arm64.deb pigsty 0.1.5 670.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/b/block-copy-command/postgresql-17-block-copy-command_0.1.5-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-block-copy-command postgresql-17-block-copy-command_0.1.5-3PIGSTY~noble_amd64.deb pigsty 0.1.5 747.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/b/block-copy-command/postgresql-17-block-copy-command_0.1.5-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-block-copy-command postgresql-17-block-copy-command_0.1.5-3PIGSTY~noble_arm64.deb pigsty 0.1.5 663.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/b/block-copy-command/postgresql-17-block-copy-command_0.1.5-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-block-copy-command postgresql-17-block-copy-command_0.1.5-3PIGSTY~resolute_amd64.deb pigsty 0.1.5 744.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/b/block-copy-command/postgresql-17-block-copy-command_0.1.5-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-block-copy-command postgresql-17-block-copy-command_0.1.5-3PIGSTY~resolute_arm64.deb pigsty 0.1.5 660.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/b/block-copy-command/postgresql-17-block-copy-command_0.1.5-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 17 block_copy_command_17 block_copy_command_17-0.1.5-4PGSTY.el9.x86_64.rpm pigsty 0.1.5 876.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/block_copy_command_17-0.1.5-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 block_copy_command_17 block_copy_command_17-0.1.5-4PGSTY.el9.aarch64.rpm pigsty 0.1.5 846.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/block_copy_command_17-0.1.5-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 block_copy_command_17 block_copy_command_17-0.1.5-4PGSTY.el10.x86_64.rpm pigsty 0.1.5 876.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/block_copy_command_17-0.1.5-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 block_copy_command_17 block_copy_command_17-0.1.5-4PGSTY.el10.aarch64.rpm pigsty 0.1.5 848.0KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/block_copy_command_17-0.1.5-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-block-copy-command postgresql-17-block-copy-command_0.1.5-4PGSTY~bookworm_amd64.deb pigsty 0.1.5 589.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/b/block-copy-command/postgresql-17-block-copy-command_0.1.5-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-block-copy-command postgresql-17-block-copy-command_0.1.5-4PGSTY~bookworm_arm64.deb pigsty 0.1.5 517.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/b/block-copy-command/postgresql-17-block-copy-command_0.1.5-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-block-copy-command postgresql-17-block-copy-command_0.1.5-4PGSTY~trixie_amd64.deb pigsty 0.1.5 589.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/b/block-copy-command/postgresql-17-block-copy-command_0.1.5-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-block-copy-command postgresql-17-block-copy-command_0.1.5-4PGSTY~trixie_arm64.deb pigsty 0.1.5 516.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/b/block-copy-command/postgresql-17-block-copy-command_0.1.5-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-block-copy-command postgresql-17-block-copy-command_0.1.5-4PGSTY~jammy_amd64.deb pigsty 0.1.5 656.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/b/block-copy-command/postgresql-17-block-copy-command_0.1.5-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-block-copy-command postgresql-17-block-copy-command_0.1.5-4PGSTY~jammy_arm64.deb pigsty 0.1.5 611.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/b/block-copy-command/postgresql-17-block-copy-command_0.1.5-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-block-copy-command postgresql-17-block-copy-command_0.1.5-4PGSTY~noble_amd64.deb pigsty 0.1.5 649.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/b/block-copy-command/postgresql-17-block-copy-command_0.1.5-4PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-block-copy-command postgresql-17-block-copy-command_0.1.5-4PGSTY~noble_arm64.deb pigsty 0.1.5 604.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/b/block-copy-command/postgresql-17-block-copy-command_0.1.5-4PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-block-copy-command postgresql-17-block-copy-command_0.1.5-4PGSTY~resolute_amd64.deb pigsty 0.1.5 645.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/b/block-copy-command/postgresql-17-block-copy-command_0.1.5-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-block-copy-command postgresql-17-block-copy-command_0.1.5-4PGSTY~resolute_arm64.deb pigsty 0.1.5 601.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/b/block-copy-command/postgresql-17-block-copy-command_0.1.5-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 block_copy_command_16 block_copy_command_16-0.1.5-3PIGSTY.el8.x86_64.rpm pigsty 0.1.5 854.0KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/block_copy_command_16-0.1.5-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 block_copy_command_16 block_copy_command_16-0.1.5-3PIGSTY.el8.aarch64.rpm pigsty 0.1.5 766.4KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/block_copy_command_16-0.1.5-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 block_copy_command_16 block_copy_command_16-0.1.5-3PIGSTY.el9.x86_64.rpm pigsty 0.1.5 861.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/block_copy_command_16-0.1.5-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 block_copy_command_16 block_copy_command_16-0.1.5-3PIGSTY.el9.aarch64.rpm pigsty 0.1.5 813.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/block_copy_command_16-0.1.5-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 block_copy_command_16 block_copy_command_16-0.1.5-3PIGSTY.el10.x86_64.rpm pigsty 0.1.5 862.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/block_copy_command_16-0.1.5-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 block_copy_command_16 block_copy_command_16-0.1.5-3PIGSTY.el10.aarch64.rpm pigsty 0.1.5 795.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/block_copy_command_16-0.1.5-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-block-copy-command postgresql-16-block-copy-command_0.1.5-3PIGSTY~bookworm_amd64.deb pigsty 0.1.5 678.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/b/block-copy-command/postgresql-16-block-copy-command_0.1.5-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-block-copy-command postgresql-16-block-copy-command_0.1.5-3PIGSTY~bookworm_arm64.deb pigsty 0.1.5 566.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/b/block-copy-command/postgresql-16-block-copy-command_0.1.5-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-block-copy-command postgresql-16-block-copy-command_0.1.5-3PIGSTY~trixie_amd64.deb pigsty 0.1.5 678.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/b/block-copy-command/postgresql-16-block-copy-command_0.1.5-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-block-copy-command postgresql-16-block-copy-command_0.1.5-3PIGSTY~trixie_arm64.deb pigsty 0.1.5 567.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/b/block-copy-command/postgresql-16-block-copy-command_0.1.5-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-block-copy-command postgresql-16-block-copy-command_0.1.5-3PIGSTY~jammy_amd64.deb pigsty 0.1.5 755.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/b/block-copy-command/postgresql-16-block-copy-command_0.1.5-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-block-copy-command postgresql-16-block-copy-command_0.1.5-3PIGSTY~jammy_arm64.deb pigsty 0.1.5 669.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/b/block-copy-command/postgresql-16-block-copy-command_0.1.5-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-block-copy-command postgresql-16-block-copy-command_0.1.5-3PIGSTY~noble_amd64.deb pigsty 0.1.5 747.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/b/block-copy-command/postgresql-16-block-copy-command_0.1.5-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-block-copy-command postgresql-16-block-copy-command_0.1.5-3PIGSTY~noble_arm64.deb pigsty 0.1.5 661.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/b/block-copy-command/postgresql-16-block-copy-command_0.1.5-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-block-copy-command postgresql-16-block-copy-command_0.1.5-3PIGSTY~resolute_amd64.deb pigsty 0.1.5 743.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/b/block-copy-command/postgresql-16-block-copy-command_0.1.5-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-block-copy-command postgresql-16-block-copy-command_0.1.5-3PIGSTY~resolute_arm64.deb pigsty 0.1.5 659.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/b/block-copy-command/postgresql-16-block-copy-command_0.1.5-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 16 block_copy_command_16 block_copy_command_16-0.1.5-4PGSTY.el9.x86_64.rpm pigsty 0.1.5 874.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/block_copy_command_16-0.1.5-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 block_copy_command_16 block_copy_command_16-0.1.5-4PGSTY.el9.aarch64.rpm pigsty 0.1.5 844.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/block_copy_command_16-0.1.5-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 block_copy_command_16 block_copy_command_16-0.1.5-4PGSTY.el10.x86_64.rpm pigsty 0.1.5 873.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/block_copy_command_16-0.1.5-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 block_copy_command_16 block_copy_command_16-0.1.5-4PGSTY.el10.aarch64.rpm pigsty 0.1.5 844.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/block_copy_command_16-0.1.5-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-block-copy-command postgresql-16-block-copy-command_0.1.5-4PGSTY~bookworm_amd64.deb pigsty 0.1.5 589.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/b/block-copy-command/postgresql-16-block-copy-command_0.1.5-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-block-copy-command postgresql-16-block-copy-command_0.1.5-4PGSTY~bookworm_arm64.deb pigsty 0.1.5 515.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/b/block-copy-command/postgresql-16-block-copy-command_0.1.5-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-block-copy-command postgresql-16-block-copy-command_0.1.5-4PGSTY~trixie_amd64.deb pigsty 0.1.5 589.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/b/block-copy-command/postgresql-16-block-copy-command_0.1.5-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-block-copy-command postgresql-16-block-copy-command_0.1.5-4PGSTY~trixie_arm64.deb pigsty 0.1.5 515.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/b/block-copy-command/postgresql-16-block-copy-command_0.1.5-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-block-copy-command postgresql-16-block-copy-command_0.1.5-4PGSTY~jammy_amd64.deb pigsty 0.1.5 657.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/b/block-copy-command/postgresql-16-block-copy-command_0.1.5-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-block-copy-command postgresql-16-block-copy-command_0.1.5-4PGSTY~jammy_arm64.deb pigsty 0.1.5 609.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/b/block-copy-command/postgresql-16-block-copy-command_0.1.5-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-block-copy-command postgresql-16-block-copy-command_0.1.5-4PGSTY~noble_amd64.deb pigsty 0.1.5 647.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/b/block-copy-command/postgresql-16-block-copy-command_0.1.5-4PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-block-copy-command postgresql-16-block-copy-command_0.1.5-4PGSTY~noble_arm64.deb pigsty 0.1.5 602.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/b/block-copy-command/postgresql-16-block-copy-command_0.1.5-4PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-block-copy-command postgresql-16-block-copy-command_0.1.5-4PGSTY~resolute_amd64.deb pigsty 0.1.5 644.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/b/block-copy-command/postgresql-16-block-copy-command_0.1.5-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-block-copy-command postgresql-16-block-copy-command_0.1.5-4PGSTY~resolute_arm64.deb pigsty 0.1.5 599.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/b/block-copy-command/postgresql-16-block-copy-command_0.1.5-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 block_copy_command_15 block_copy_command_15-0.1.5-3PIGSTY.el8.x86_64.rpm pigsty 0.1.5 843.9KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/block_copy_command_15-0.1.5-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 block_copy_command_15 block_copy_command_15-0.1.5-3PIGSTY.el8.aarch64.rpm pigsty 0.1.5 757.3KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/block_copy_command_15-0.1.5-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 block_copy_command_15 block_copy_command_15-0.1.5-3PIGSTY.el9.x86_64.rpm pigsty 0.1.5 851.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/block_copy_command_15-0.1.5-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 block_copy_command_15 block_copy_command_15-0.1.5-3PIGSTY.el9.aarch64.rpm pigsty 0.1.5 803.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/block_copy_command_15-0.1.5-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 block_copy_command_15 block_copy_command_15-0.1.5-3PIGSTY.el10.x86_64.rpm pigsty 0.1.5 851.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/block_copy_command_15-0.1.5-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 block_copy_command_15 block_copy_command_15-0.1.5-3PIGSTY.el10.aarch64.rpm pigsty 0.1.5 789.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/block_copy_command_15-0.1.5-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-block-copy-command postgresql-15-block-copy-command_0.1.5-3PIGSTY~bookworm_amd64.deb pigsty 0.1.5 672.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/b/block-copy-command/postgresql-15-block-copy-command_0.1.5-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-block-copy-command postgresql-15-block-copy-command_0.1.5-3PIGSTY~bookworm_arm64.deb pigsty 0.1.5 562.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/b/block-copy-command/postgresql-15-block-copy-command_0.1.5-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-block-copy-command postgresql-15-block-copy-command_0.1.5-3PIGSTY~trixie_amd64.deb pigsty 0.1.5 672.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/b/block-copy-command/postgresql-15-block-copy-command_0.1.5-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-block-copy-command postgresql-15-block-copy-command_0.1.5-3PIGSTY~trixie_arm64.deb pigsty 0.1.5 562.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/b/block-copy-command/postgresql-15-block-copy-command_0.1.5-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-block-copy-command postgresql-15-block-copy-command_0.1.5-3PIGSTY~jammy_amd64.deb pigsty 0.1.5 748.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/b/block-copy-command/postgresql-15-block-copy-command_0.1.5-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-block-copy-command postgresql-15-block-copy-command_0.1.5-3PIGSTY~jammy_arm64.deb pigsty 0.1.5 664.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/b/block-copy-command/postgresql-15-block-copy-command_0.1.5-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-block-copy-command postgresql-15-block-copy-command_0.1.5-3PIGSTY~noble_amd64.deb pigsty 0.1.5 740.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/b/block-copy-command/postgresql-15-block-copy-command_0.1.5-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-block-copy-command postgresql-15-block-copy-command_0.1.5-3PIGSTY~noble_arm64.deb pigsty 0.1.5 656.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/b/block-copy-command/postgresql-15-block-copy-command_0.1.5-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-block-copy-command postgresql-15-block-copy-command_0.1.5-3PIGSTY~resolute_amd64.deb pigsty 0.1.5 736.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/b/block-copy-command/postgresql-15-block-copy-command_0.1.5-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-block-copy-command postgresql-15-block-copy-command_0.1.5-3PIGSTY~resolute_arm64.deb pigsty 0.1.5 653.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/b/block-copy-command/postgresql-15-block-copy-command_0.1.5-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 15 block_copy_command_15 block_copy_command_15-0.1.5-4PGSTY.el9.x86_64.rpm pigsty 0.1.5 866.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/block_copy_command_15-0.1.5-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 block_copy_command_15 block_copy_command_15-0.1.5-4PGSTY.el9.aarch64.rpm pigsty 0.1.5 836.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/block_copy_command_15-0.1.5-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 block_copy_command_15 block_copy_command_15-0.1.5-4PGSTY.el10.x86_64.rpm pigsty 0.1.5 867.4KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/block_copy_command_15-0.1.5-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 block_copy_command_15 block_copy_command_15-0.1.5-4PGSTY.el10.aarch64.rpm pigsty 0.1.5 836.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/block_copy_command_15-0.1.5-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-block-copy-command postgresql-15-block-copy-command_0.1.5-4PGSTY~bookworm_amd64.deb pigsty 0.1.5 586.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/b/block-copy-command/postgresql-15-block-copy-command_0.1.5-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-block-copy-command postgresql-15-block-copy-command_0.1.5-4PGSTY~bookworm_arm64.deb pigsty 0.1.5 512.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/b/block-copy-command/postgresql-15-block-copy-command_0.1.5-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-block-copy-command postgresql-15-block-copy-command_0.1.5-4PGSTY~trixie_amd64.deb pigsty 0.1.5 586.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/b/block-copy-command/postgresql-15-block-copy-command_0.1.5-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-block-copy-command postgresql-15-block-copy-command_0.1.5-4PGSTY~trixie_arm64.deb pigsty 0.1.5 512.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/b/block-copy-command/postgresql-15-block-copy-command_0.1.5-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-block-copy-command postgresql-15-block-copy-command_0.1.5-4PGSTY~jammy_amd64.deb pigsty 0.1.5 654.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/b/block-copy-command/postgresql-15-block-copy-command_0.1.5-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-block-copy-command postgresql-15-block-copy-command_0.1.5-4PGSTY~jammy_arm64.deb pigsty 0.1.5 607.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/b/block-copy-command/postgresql-15-block-copy-command_0.1.5-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-block-copy-command postgresql-15-block-copy-command_0.1.5-4PGSTY~noble_amd64.deb pigsty 0.1.5 644.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/b/block-copy-command/postgresql-15-block-copy-command_0.1.5-4PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-block-copy-command postgresql-15-block-copy-command_0.1.5-4PGSTY~noble_arm64.deb pigsty 0.1.5 598.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/b/block-copy-command/postgresql-15-block-copy-command_0.1.5-4PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-block-copy-command postgresql-15-block-copy-command_0.1.5-4PGSTY~resolute_amd64.deb pigsty 0.1.5 640.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/b/block-copy-command/postgresql-15-block-copy-command_0.1.5-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-block-copy-command postgresql-15-block-copy-command_0.1.5-4PGSTY~resolute_arm64.deb pigsty 0.1.5 596.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/b/block-copy-command/postgresql-15-block-copy-command_0.1.5-4PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -155,7 +169,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install block_copy_command;          # 当前活跃 PG 版本安装
+pig install block_copy_command
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -185,7 +199,7 @@ apt install -y postgresql-15-block-copy-command   # PG 15
 
 **预加载配置**：
 
-```bash
+```ini
 shared_preload_libraries = 'block_copy_command';
 ```
 

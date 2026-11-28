@@ -73,36 +73,36 @@ weight: 7100
 @ el9.aarch64 19 pgaudit_19 pgaudit_19-19.0-1PGDG.rhel9.9.aarch64.rpm pgdg 19.0 29.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgaudit_19-19.0-1PGDG.rhel9.9.aarch64.rpm
 @ el10.x86_64 19 pgaudit_19 pgaudit_19-19.0-1PGDG.rhel10.3.x86_64.rpm pgdg 19.0 29.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgaudit_19-19.0-1PGDG.rhel10.3.x86_64.rpm
 @ el10.aarch64 19 pgaudit_19 pgaudit_19-19.0-1PGDG.rhel10.3.aarch64.rpm pgdg 19.0 29.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgaudit_19-19.0-1PGDG.rhel10.3.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19.0-2.pgdg12+1_amd64.deb pgdg 19.0 47.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19.0-2.pgdg12+1_amd64.deb
 @ d12.x86_64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19.0-1.pgdg12+1_amd64.deb pgdg 19.0 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19.0-1.pgdg12+1_amd64.deb
 @ d12.x86_64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19~rc1-1.pgdg12+2_amd64.deb pgdg 19 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19~rc1-1.pgdg12+2_amd64.deb
-@ d12.x86_64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19~rc1-1.pgdg12+1_amd64.deb pgdg 19 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19~rc1-1.pgdg12+1_amd64.deb
+@ d12.aarch64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19.0-2.pgdg12+1_arm64.deb pgdg 19.0 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19.0-2.pgdg12+1_arm64.deb
 @ d12.aarch64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19.0-1.pgdg12+1_arm64.deb pgdg 19.0 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19.0-1.pgdg12+1_arm64.deb
 @ d12.aarch64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19~rc1-1.pgdg12+2_arm64.deb pgdg 19 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19~rc1-1.pgdg12+2_arm64.deb
-@ d12.aarch64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19~rc1-1.pgdg12+1_arm64.deb pgdg 19 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19~rc1-1.pgdg12+1_arm64.deb
+@ d13.x86_64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19.0-2.pgdg13+1_amd64.deb pgdg 19.0 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19.0-2.pgdg13+1_amd64.deb
 @ d13.x86_64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19.0-1.pgdg13+1_amd64.deb pgdg 19.0 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19.0-1.pgdg13+1_amd64.deb
 @ d13.x86_64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19~rc1-1.pgdg13+2_amd64.deb pgdg 19 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19~rc1-1.pgdg13+2_amd64.deb
-@ d13.x86_64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19~rc1-1.pgdg13+1_amd64.deb pgdg 19 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19~rc1-1.pgdg13+1_amd64.deb
+@ d13.aarch64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19.0-2.pgdg13+1_arm64.deb pgdg 19.0 47.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19.0-2.pgdg13+1_arm64.deb
 @ d13.aarch64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19.0-1.pgdg13+1_arm64.deb pgdg 19.0 47.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19.0-1.pgdg13+1_arm64.deb
 @ d13.aarch64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19~rc1-1.pgdg13+2_arm64.deb pgdg 19 47.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19~rc1-1.pgdg13+2_arm64.deb
-@ d13.aarch64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19~rc1-1.pgdg13+1_arm64.deb pgdg 19 47.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19~rc1-1.pgdg13+1_arm64.deb
+@ u22.x86_64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19.0-2.pgdg22.04+1_amd64.deb pgdg 19.0 49.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19.0-2.pgdg22.04+1_amd64.deb
 @ u22.x86_64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19.0-1.pgdg22.04+1_amd64.deb pgdg 19.0 49.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19.0-1.pgdg22.04+1_amd64.deb
 @ u22.x86_64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19~rc1-1.pgdg22.04+2_amd64.deb pgdg 19 49.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19~rc1-1.pgdg22.04+2_amd64.deb
-@ u22.x86_64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19~rc1-1.pgdg22.04+1_amd64.deb pgdg 19 49.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19~rc1-1.pgdg22.04+1_amd64.deb
+@ u22.aarch64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19.0-2.pgdg22.04+1_arm64.deb pgdg 19.0 48.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19.0-2.pgdg22.04+1_arm64.deb
 @ u22.aarch64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19.0-1.pgdg22.04+1_arm64.deb pgdg 19.0 48.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19.0-1.pgdg22.04+1_arm64.deb
 @ u22.aarch64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19~rc1-1.pgdg22.04+2_arm64.deb pgdg 19 48.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19~rc1-1.pgdg22.04+2_arm64.deb
-@ u22.aarch64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19~rc1-1.pgdg22.04+1_arm64.deb pgdg 19 48.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19~rc1-1.pgdg22.04+1_arm64.deb
+@ u24.x86_64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19.0-2.pgdg24.04+1_amd64.deb pgdg 19.0 48.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19.0-2.pgdg24.04+1_amd64.deb
 @ u24.x86_64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19.0-1.pgdg24.04+1_amd64.deb pgdg 19.0 48.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19.0-1.pgdg24.04+1_amd64.deb
 @ u24.x86_64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19~rc1-1.pgdg24.04+2_amd64.deb pgdg 19 48.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19~rc1-1.pgdg24.04+2_amd64.deb
-@ u24.x86_64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19~rc1-1.pgdg24.04+1_amd64.deb pgdg 19 47.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19~rc1-1.pgdg24.04+1_amd64.deb
+@ u24.aarch64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19.0-2.pgdg24.04+1_arm64.deb pgdg 19.0 47.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19.0-2.pgdg24.04+1_arm64.deb
 @ u24.aarch64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19.0-1.pgdg24.04+1_arm64.deb pgdg 19.0 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19.0-1.pgdg24.04+1_arm64.deb
 @ u24.aarch64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19~rc1-1.pgdg24.04+2_arm64.deb pgdg 19 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19~rc1-1.pgdg24.04+2_arm64.deb
-@ u24.aarch64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19~rc1-1.pgdg24.04+1_arm64.deb pgdg 19 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19~rc1-1.pgdg24.04+1_arm64.deb
+@ u26.x86_64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19.0-2.pgdg26.04+1_amd64.deb pgdg 19.0 47.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19.0-2.pgdg26.04+1_amd64.deb
 @ u26.x86_64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19.0-1.pgdg26.04+1_amd64.deb pgdg 19.0 47.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19.0-1.pgdg26.04+1_amd64.deb
 @ u26.x86_64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19~rc1-1.pgdg26.04+2_amd64.deb pgdg 19 47.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19~rc1-1.pgdg26.04+2_amd64.deb
-@ u26.x86_64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19~rc1-1.pgdg26.04+1_amd64.deb pgdg 19 47.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19~rc1-1.pgdg26.04+1_amd64.deb
+@ u26.aarch64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19.0-2.pgdg26.04+1_arm64.deb pgdg 19.0 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19.0-2.pgdg26.04+1_arm64.deb
 @ u26.aarch64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19.0-1.pgdg26.04+1_arm64.deb pgdg 19.0 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19.0-1.pgdg26.04+1_arm64.deb
 @ u26.aarch64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19~rc1-1.pgdg26.04+2_arm64.deb pgdg 19 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19~rc1-1.pgdg26.04+2_arm64.deb
-@ u26.aarch64 19 postgresql-19-pgaudit postgresql-19-pgaudit_19~rc1-1.pgdg26.04+1_arm64.deb pgdg 19 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgaudit-19/postgresql-19-pgaudit_19~rc1-1.pgdg26.04+1_arm64.deb
 @ el8.x86_64 18 pgaudit_18 pgaudit_18-18.1-1PGDG.rhel8.10.x86_64.rpm pgdg 18.1 29.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pgaudit_18-18.1-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 pgaudit_18 pgaudit_18-18.0-9PGDG.rhel8.10.x86_64.rpm pgdg 18.0 28.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pgaudit_18-18.0-9PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 pgaudit_18 pgaudit_18-18.0-1PGDG.rhel8.x86_64.rpm pgdg 18.0 27.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pgaudit_18-18.0-1PGDG.rhel8.x86_64.rpm
@@ -309,7 +309,7 @@ pig repo add pgdg -u          # 添加 PGDG 仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pgaudit;          # 当前活跃 PG 版本安装
+pig install pgaudit
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -339,7 +339,7 @@ apt install -y postgresql-15-pgaudit   # PG 15
 
 **预加载配置**：
 
-```bash
+```ini
 shared_preload_libraries = 'pgaudit';
 ```
 

@@ -46,8 +46,8 @@ weight: 3530
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.6.0` | {{< pgvers "19,18,17,16" >}} | `pg_lexo` | - |
-| [**RPM**](/ext/rpm#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.6.1` | {{< pgvers "18,17,16" >}} | `pg_lexo_$v` | - |
-| [**DEB**](/ext/deb#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.6.1` | {{< pgvers "18,17,16" >}} | `postgresql-$v-pg-lexo` | - |
+| [**RPM**](/ext/rpm#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.6.1` | {{< pgvers "19,18,17,16" >}} | `pg_lexo_$v` | - |
+| [**DEB**](/ext/deb#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.6.1` | {{< pgvers "19,18,17,16" >}} | `postgresql-$v-pg-lexo` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,68 +55,82 @@ weight: 3530
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
+| el9.x86_64 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
+| el9.aarch64 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
+| el10.x86_64 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
+| el10.aarch64 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
+| d12.x86_64 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
+| d12.aarch64 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
+| d13.x86_64 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
+| d13.aarch64 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
+| u22.x86_64 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
+| u22.aarch64 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
+| u24.x86_64 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
+| u24.aarch64 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
+| u26.x86_64 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
+| u26.aarch64 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | AVAIL PIGSTY 0.6.1 1 | N/A PIGSTY - 0 |
+@ el9.x86_64 19 pg_lexo_19 pg_lexo_19-0.6.1-2PGSTY.el9.x86_64.rpm pigsty 0.6.1 934.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_lexo_19-0.6.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_lexo_19 pg_lexo_19-0.6.1-2PGSTY.el9.aarch64.rpm pigsty 0.6.1 902.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_lexo_19-0.6.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_lexo_19 pg_lexo_19-0.6.1-2PGSTY.el10.x86_64.rpm pigsty 0.6.1 934.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_lexo_19-0.6.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_lexo_19 pg_lexo_19-0.6.1-2PGSTY.el10.aarch64.rpm pigsty 0.6.1 903.0KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_lexo_19-0.6.1-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-lexo postgresql-19-pg-lexo_0.6.1-2PGSTY~bookworm_amd64.deb pigsty 0.6.1 634.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-19-pg-lexo_0.6.1-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-lexo postgresql-19-pg-lexo_0.6.1-2PGSTY~bookworm_arm64.deb pigsty 0.6.1 554.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-19-pg-lexo_0.6.1-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-lexo postgresql-19-pg-lexo_0.6.1-2PGSTY~trixie_amd64.deb pigsty 0.6.1 635.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-19-pg-lexo_0.6.1-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-lexo postgresql-19-pg-lexo_0.6.1-2PGSTY~trixie_arm64.deb pigsty 0.6.1 555.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-19-pg-lexo_0.6.1-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-lexo postgresql-19-pg-lexo_0.6.1-2PGSTY~jammy_amd64.deb pigsty 0.6.1 705.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-19-pg-lexo_0.6.1-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-lexo postgresql-19-pg-lexo_0.6.1-2PGSTY~jammy_arm64.deb pigsty 0.6.1 655.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-19-pg-lexo_0.6.1-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-lexo postgresql-19-pg-lexo_0.6.1-2PGSTY~noble_amd64.deb pigsty 0.6.1 691.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-19-pg-lexo_0.6.1-2PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-lexo postgresql-19-pg-lexo_0.6.1-2PGSTY~noble_arm64.deb pigsty 0.6.1 650.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-19-pg-lexo_0.6.1-2PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-lexo postgresql-19-pg-lexo_0.6.1-2PGSTY~resolute_amd64.deb pigsty 0.6.1 688.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-19-pg-lexo_0.6.1-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-lexo postgresql-19-pg-lexo_0.6.1-2PGSTY~resolute_arm64.deb pigsty 0.6.1 648.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-19-pg-lexo_0.6.1-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_lexo_18 pg_lexo_18-0.6.1-1PGSTY.el8.x86_64.rpm pigsty 0.6.1 378.5KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_lexo_18-0.6.1-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_lexo_18 pg_lexo_18-0.6.1-1PGSTY.el8.aarch64.rpm pigsty 0.6.1 265.6KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_lexo_18-0.6.1-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_lexo_18 pg_lexo_18-0.6.1-1PGSTY.el9.x86_64.rpm pigsty 0.6.1 395.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_lexo_18-0.6.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_lexo_18 pg_lexo_18-0.6.1-1PGSTY.el9.aarch64.rpm pigsty 0.6.1 284.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_lexo_18-0.6.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_lexo_18 pg_lexo_18-0.6.1-1PGSTY.el10.x86_64.rpm pigsty 0.6.1 395.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_lexo_18-0.6.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_lexo_18 pg_lexo_18-0.6.1-1PGSTY.el10.aarch64.rpm pigsty 0.6.1 285.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_lexo_18-0.6.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-lexo postgresql-18-pg-lexo_0.6.1-1PGSTY~bookworm_amd64.deb pigsty 0.6.1 323.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-lexo postgresql-18-pg-lexo_0.6.1-1PGSTY~bookworm_arm64.deb pigsty 0.6.1 216.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-lexo postgresql-18-pg-lexo_0.6.1-1PGSTY~trixie_amd64.deb pigsty 0.6.1 323.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-lexo postgresql-18-pg-lexo_0.6.1-1PGSTY~trixie_arm64.deb pigsty 0.6.1 216.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-lexo postgresql-18-pg-lexo_0.6.1-1PGSTY~jammy_amd64.deb pigsty 0.6.1 364.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-lexo postgresql-18-pg-lexo_0.6.1-1PGSTY~jammy_arm64.deb pigsty 0.6.1 251.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-lexo postgresql-18-pg-lexo_0.6.1-1PGSTY~noble_amd64.deb pigsty 0.6.1 357.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-lexo postgresql-18-pg-lexo_0.6.1-1PGSTY~noble_arm64.deb pigsty 0.6.1 250.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-lexo postgresql-18-pg-lexo_0.6.1-1PGSTY~resolute_amd64.deb pigsty 0.6.1 356.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-lexo postgresql-18-pg-lexo_0.6.1-1PGSTY~resolute_arm64.deb pigsty 0.6.1 249.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_lexo_18 pg_lexo_18-0.6.1-2PGSTY.el9.x86_64.rpm pigsty 0.6.1 928.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_lexo_18-0.6.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_lexo_18 pg_lexo_18-0.6.1-2PGSTY.el9.aarch64.rpm pigsty 0.6.1 896.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_lexo_18-0.6.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_lexo_18 pg_lexo_18-0.6.1-2PGSTY.el10.x86_64.rpm pigsty 0.6.1 929.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_lexo_18-0.6.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_lexo_18 pg_lexo_18-0.6.1-2PGSTY.el10.aarch64.rpm pigsty 0.6.1 896.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_lexo_18-0.6.1-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-lexo postgresql-18-pg-lexo_0.6.1-2PGSTY~bookworm_amd64.deb pigsty 0.6.1 632.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-lexo postgresql-18-pg-lexo_0.6.1-2PGSTY~bookworm_arm64.deb pigsty 0.6.1 553.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-lexo postgresql-18-pg-lexo_0.6.1-2PGSTY~trixie_amd64.deb pigsty 0.6.1 632.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-lexo postgresql-18-pg-lexo_0.6.1-2PGSTY~trixie_arm64.deb pigsty 0.6.1 553.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-lexo postgresql-18-pg-lexo_0.6.1-2PGSTY~jammy_amd64.deb pigsty 0.6.1 703.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-lexo postgresql-18-pg-lexo_0.6.1-2PGSTY~jammy_arm64.deb pigsty 0.6.1 654.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-lexo postgresql-18-pg-lexo_0.6.1-2PGSTY~noble_amd64.deb pigsty 0.6.1 693.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-2PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-lexo postgresql-18-pg-lexo_0.6.1-2PGSTY~noble_arm64.deb pigsty 0.6.1 648.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-2PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-lexo postgresql-18-pg-lexo_0.6.1-2PGSTY~resolute_amd64.deb pigsty 0.6.1 685.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-lexo postgresql-18-pg-lexo_0.6.1-2PGSTY~resolute_arm64.deb pigsty 0.6.1 646.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_lexo_17 pg_lexo_17-0.6.1-1PGSTY.el8.x86_64.rpm pigsty 0.6.1 378.4KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_lexo_17-0.6.1-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_lexo_17 pg_lexo_17-0.6.1-1PGSTY.el8.aarch64.rpm pigsty 0.6.1 265.6KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_lexo_17-0.6.1-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_lexo_17 pg_lexo_17-0.6.1-1PGSTY.el9.x86_64.rpm pigsty 0.6.1 395.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_lexo_17-0.6.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_lexo_17 pg_lexo_17-0.6.1-1PGSTY.el9.aarch64.rpm pigsty 0.6.1 285.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_lexo_17-0.6.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_lexo_17 pg_lexo_17-0.6.1-1PGSTY.el10.x86_64.rpm pigsty 0.6.1 395.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_lexo_17-0.6.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_lexo_17 pg_lexo_17-0.6.1-1PGSTY.el10.aarch64.rpm pigsty 0.6.1 285.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_lexo_17-0.6.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-lexo postgresql-17-pg-lexo_0.6.1-1PGSTY~bookworm_amd64.deb pigsty 0.6.1 323.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-lexo postgresql-17-pg-lexo_0.6.1-1PGSTY~bookworm_arm64.deb pigsty 0.6.1 215.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-lexo postgresql-17-pg-lexo_0.6.1-1PGSTY~trixie_amd64.deb pigsty 0.6.1 323.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-lexo postgresql-17-pg-lexo_0.6.1-1PGSTY~trixie_arm64.deb pigsty 0.6.1 215.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-lexo postgresql-17-pg-lexo_0.6.1-1PGSTY~jammy_amd64.deb pigsty 0.6.1 364.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-lexo postgresql-17-pg-lexo_0.6.1-1PGSTY~jammy_arm64.deb pigsty 0.6.1 250.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-lexo postgresql-17-pg-lexo_0.6.1-1PGSTY~noble_amd64.deb pigsty 0.6.1 357.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-lexo postgresql-17-pg-lexo_0.6.1-1PGSTY~noble_arm64.deb pigsty 0.6.1 250.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-lexo postgresql-17-pg-lexo_0.6.1-1PGSTY~resolute_amd64.deb pigsty 0.6.1 356.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-lexo postgresql-17-pg-lexo_0.6.1-1PGSTY~resolute_arm64.deb pigsty 0.6.1 249.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_lexo_17 pg_lexo_17-0.6.1-2PGSTY.el9.x86_64.rpm pigsty 0.6.1 923.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_lexo_17-0.6.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_lexo_17 pg_lexo_17-0.6.1-2PGSTY.el9.aarch64.rpm pigsty 0.6.1 894.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_lexo_17-0.6.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_lexo_17 pg_lexo_17-0.6.1-2PGSTY.el10.x86_64.rpm pigsty 0.6.1 924.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_lexo_17-0.6.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_lexo_17 pg_lexo_17-0.6.1-2PGSTY.el10.aarch64.rpm pigsty 0.6.1 895.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_lexo_17-0.6.1-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-lexo postgresql-17-pg-lexo_0.6.1-2PGSTY~bookworm_amd64.deb pigsty 0.6.1 631.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-lexo postgresql-17-pg-lexo_0.6.1-2PGSTY~bookworm_arm64.deb pigsty 0.6.1 551.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-lexo postgresql-17-pg-lexo_0.6.1-2PGSTY~trixie_amd64.deb pigsty 0.6.1 630.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-lexo postgresql-17-pg-lexo_0.6.1-2PGSTY~trixie_arm64.deb pigsty 0.6.1 551.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-lexo postgresql-17-pg-lexo_0.6.1-2PGSTY~jammy_amd64.deb pigsty 0.6.1 700.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-lexo postgresql-17-pg-lexo_0.6.1-2PGSTY~jammy_arm64.deb pigsty 0.6.1 650.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-lexo postgresql-17-pg-lexo_0.6.1-2PGSTY~noble_amd64.deb pigsty 0.6.1 690.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-2PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-lexo postgresql-17-pg-lexo_0.6.1-2PGSTY~noble_arm64.deb pigsty 0.6.1 645.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-2PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-lexo postgresql-17-pg-lexo_0.6.1-2PGSTY~resolute_amd64.deb pigsty 0.6.1 682.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-lexo postgresql-17-pg-lexo_0.6.1-2PGSTY~resolute_arm64.deb pigsty 0.6.1 644.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_lexo_16 pg_lexo_16-0.6.1-1PGSTY.el8.x86_64.rpm pigsty 0.6.1 378.4KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_lexo_16-0.6.1-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_lexo_16 pg_lexo_16-0.6.1-1PGSTY.el8.aarch64.rpm pigsty 0.6.1 265.6KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_lexo_16-0.6.1-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_lexo_16 pg_lexo_16-0.6.1-1PGSTY.el9.x86_64.rpm pigsty 0.6.1 395.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_lexo_16-0.6.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_lexo_16 pg_lexo_16-0.6.1-1PGSTY.el9.aarch64.rpm pigsty 0.6.1 284.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_lexo_16-0.6.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_lexo_16 pg_lexo_16-0.6.1-1PGSTY.el10.x86_64.rpm pigsty 0.6.1 395.4KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_lexo_16-0.6.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_lexo_16 pg_lexo_16-0.6.1-1PGSTY.el10.aarch64.rpm pigsty 0.6.1 285.0KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_lexo_16-0.6.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-lexo postgresql-16-pg-lexo_0.6.1-1PGSTY~bookworm_amd64.deb pigsty 0.6.1 329.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-lexo postgresql-16-pg-lexo_0.6.1-1PGSTY~bookworm_arm64.deb pigsty 0.6.1 222.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-lexo postgresql-16-pg-lexo_0.6.1-1PGSTY~trixie_amd64.deb pigsty 0.6.1 329.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-lexo postgresql-16-pg-lexo_0.6.1-1PGSTY~trixie_arm64.deb pigsty 0.6.1 222.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-lexo postgresql-16-pg-lexo_0.6.1-1PGSTY~jammy_amd64.deb pigsty 0.6.1 370.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-lexo postgresql-16-pg-lexo_0.6.1-1PGSTY~jammy_arm64.deb pigsty 0.6.1 257.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-lexo postgresql-16-pg-lexo_0.6.1-1PGSTY~noble_amd64.deb pigsty 0.6.1 364.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-lexo postgresql-16-pg-lexo_0.6.1-1PGSTY~noble_arm64.deb pigsty 0.6.1 256.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-lexo postgresql-16-pg-lexo_0.6.1-1PGSTY~resolute_amd64.deb pigsty 0.6.1 362.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-lexo postgresql-16-pg-lexo_0.6.1-1PGSTY~resolute_arm64.deb pigsty 0.6.1 256.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_lexo_16 pg_lexo_16-0.6.1-2PGSTY.el9.x86_64.rpm pigsty 0.6.1 921.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_lexo_16-0.6.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_lexo_16 pg_lexo_16-0.6.1-2PGSTY.el9.aarch64.rpm pigsty 0.6.1 888.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_lexo_16-0.6.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_lexo_16 pg_lexo_16-0.6.1-2PGSTY.el10.x86_64.rpm pigsty 0.6.1 921.9KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_lexo_16-0.6.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_lexo_16 pg_lexo_16-0.6.1-2PGSTY.el10.aarch64.rpm pigsty 0.6.1 889.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_lexo_16-0.6.1-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-lexo postgresql-16-pg-lexo_0.6.1-2PGSTY~bookworm_amd64.deb pigsty 0.6.1 628.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-lexo postgresql-16-pg-lexo_0.6.1-2PGSTY~bookworm_arm64.deb pigsty 0.6.1 550.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-lexo postgresql-16-pg-lexo_0.6.1-2PGSTY~trixie_amd64.deb pigsty 0.6.1 628.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-lexo postgresql-16-pg-lexo_0.6.1-2PGSTY~trixie_arm64.deb pigsty 0.6.1 550.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-lexo postgresql-16-pg-lexo_0.6.1-2PGSTY~jammy_amd64.deb pigsty 0.6.1 698.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-lexo postgresql-16-pg-lexo_0.6.1-2PGSTY~jammy_arm64.deb pigsty 0.6.1 649.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-lexo postgresql-16-pg-lexo_0.6.1-2PGSTY~noble_amd64.deb pigsty 0.6.1 690.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-2PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-lexo postgresql-16-pg-lexo_0.6.1-2PGSTY~noble_arm64.deb pigsty 0.6.1 645.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-2PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-lexo postgresql-16-pg-lexo_0.6.1-2PGSTY~resolute_amd64.deb pigsty 0.6.1 681.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-lexo postgresql-16-pg-lexo_0.6.1-2PGSTY~resolute_arm64.deb pigsty 0.6.1 642.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-2PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -139,7 +153,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_lexo;          # 当前活跃 PG 版本安装
+pig install pg_lexo
 ```
 
 ```bash {tab="pig" value="pig"}

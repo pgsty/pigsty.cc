@@ -11,6 +11,11 @@ weight: 9100
     <div class="ext-card__title">orafce/orafce</div>
     <div class="ext-card__desc">https://github.com/orafce/orafce</div>
   </a>
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/orafce-4.17.2.tar.gz">
+    <div class="ext-card__kicker">源码</div>
+    <div class="ext-card__title">orafce-4.17.2.tar.gz</div>
+    <div class="ext-card__desc">orafce-4.17.2.tar.gz</div>
+  </a>
 </div>
 
 
@@ -33,7 +38,7 @@ weight: 9100
 {.ext-table .ext-table--rel}
 
 
-> Distribution 4.17.1 uses SQL/control version 4.17 and adds UTL_RAW; current PGDG RPM and DEB package baseline is 4.17.1.
+> SQL 4.17 includes UTL_RAW.
 
 
 ## 版本
@@ -41,63 +46,68 @@ weight: 9100
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#sim) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `4.17.2` | {{< pgvers "19,18,17,16,15" >}} | `orafce` | - |
-| [**RPM**](/ext/rpm#sim) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `4.17.1` | {{< pgvers "19,18,17,16,15" >}} | `orafce_$v` | - |
-| [**DEB**](/ext/deb#sim) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `4.17.1` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-orafce` | - |
+| [**RPM**](/ext/rpm#sim) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `4.17.2` | {{< pgvers "19,18,17,16,15" >}} | `orafce_$v` | - |
+| [**DEB**](/ext/deb#sim) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `4.17.2` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-orafce` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
 | **OS / PG** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 4.17.1 12 | AVAIL PGDG 4.17.1 20 | AVAIL PGDG 4.17.1 29 | AVAIL PGDG 4.17.1 29 |
-| el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 4.17.1 12 | AVAIL PGDG 4.17.1 20 | AVAIL PGDG 4.17.1 29 | AVAIL PGDG 4.17.1 29 |
-| el9.x86_64 | AVAIL PGDG 4.17.1 1 | AVAIL PGDG 4.17.1 1 | AVAIL PGDG 4.17.1 1 | AVAIL PGDG 4.17.1 1 | AVAIL PGDG 4.17.1 1 |
-| el9.aarch64 | AVAIL PGDG 4.17.1 1 | AVAIL PGDG 4.17.1 1 | AVAIL PGDG 4.17.1 1 | AVAIL PGDG 4.17.1 1 | AVAIL PGDG 4.17.1 1 |
-| el10.x86_64 | AVAIL PGDG 4.17.1 1 | AVAIL PGDG 4.17.1 1 | AVAIL PGDG 4.17.1 1 | AVAIL PGDG 4.17.1 1 | AVAIL PGDG 4.17.1 1 |
-| el10.aarch64 | AVAIL PGDG 4.17.1 1 | AVAIL PGDG 4.17.1 18 | AVAIL PGDG 4.17.1 19 | AVAIL PGDG 4.17.1 19 | AVAIL PGDG 4.17.1 19 |
-| d12.x86_64 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 |
-| d12.aarch64 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 |
-| d13.x86_64 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 |
-| d13.aarch64 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 |
-| u22.x86_64 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 |
-| u22.aarch64 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 |
-| u24.x86_64 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 |
-| u24.aarch64 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 |
-| u26.x86_64 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 |
-| u26.aarch64 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 | AVAIL PGDG 4.17.1 3 |
+| el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 4.17.2 13 | AVAIL PGDG 4.17.2 21 | AVAIL PGDG 4.17.2 30 | AVAIL PGDG 4.17.2 30 |
+| el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 4.17.2 13 | AVAIL PGDG 4.17.2 21 | AVAIL PGDG 4.17.2 30 | AVAIL PGDG 4.17.2 30 |
+| el9.x86_64 | AVAIL PGDG 4.17.2 2 | AVAIL PGDG 4.17.2 2 | AVAIL PGDG 4.17.2 2 | AVAIL PGDG 4.17.2 2 | AVAIL PGDG 4.17.2 2 |
+| el9.aarch64 | AVAIL PGDG 4.17.2 2 | AVAIL PGDG 4.17.2 2 | AVAIL PGDG 4.17.2 2 | AVAIL PGDG 4.17.2 2 | AVAIL PGDG 4.17.2 2 |
+| el10.x86_64 | AVAIL PGDG 4.17.2 2 | AVAIL PGDG 4.17.2 2 | AVAIL PGDG 4.17.2 2 | AVAIL PGDG 4.17.2 2 | AVAIL PGDG 4.17.2 2 |
+| el10.aarch64 | AVAIL PGDG 4.17.2 2 | AVAIL PGDG 4.17.2 19 | AVAIL PGDG 4.17.2 20 | AVAIL PGDG 4.17.2 20 | AVAIL PGDG 4.17.2 20 |
+| d12.x86_64 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 |
+| d12.aarch64 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 |
+| d13.x86_64 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 |
+| d13.aarch64 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 |
+| u22.x86_64 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 |
+| u22.aarch64 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 |
+| u24.x86_64 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 |
+| u24.aarch64 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 |
+| u26.x86_64 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 |
+| u26.aarch64 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 | AVAIL PGDG 4.17.2 3 |
+@ el9.x86_64 19 orafce_19 orafce_19-4.17.2-1PGDG.rhel9.9.x86_64.rpm pgdg 4.17.2 159.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/orafce_19-4.17.2-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 19 orafce_19 orafce_19-4.17.1-2PGDG.rhel9.9.x86_64.rpm pgdg 4.17.1 157.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/orafce_19-4.17.1-2PGDG.rhel9.9.x86_64.rpm
+@ el9.aarch64 19 orafce_19 orafce_19-4.17.2-1PGDG.rhel9.9.aarch64.rpm pgdg 4.17.2 153.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/orafce_19-4.17.2-1PGDG.rhel9.9.aarch64.rpm
 @ el9.aarch64 19 orafce_19 orafce_19-4.17.1-2PGDG.rhel9.9.aarch64.rpm pgdg 4.17.1 151.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/orafce_19-4.17.1-2PGDG.rhel9.9.aarch64.rpm
+@ el10.x86_64 19 orafce_19 orafce_19-4.17.2-1PGDG.rhel10.3.x86_64.rpm pgdg 4.17.2 160.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/orafce_19-4.17.2-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 19 orafce_19 orafce_19-4.17.1-2PGDG.rhel10.3.x86_64.rpm pgdg 4.17.1 158.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/orafce_19-4.17.1-2PGDG.rhel10.3.x86_64.rpm
+@ el10.aarch64 19 orafce_19 orafce_19-4.17.2-1PGDG.rhel10.3.aarch64.rpm pgdg 4.17.2 155.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/orafce_19-4.17.2-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 19 orafce_19 orafce_19-4.17.1-2PGDG.rhel10.3.aarch64.rpm pgdg 4.17.1 153.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/orafce_19-4.17.1-2PGDG.rhel10.3.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-orafce postgresql-19-orafce_4.17.2-1.pgdg12+1_amd64.deb pgdg 4.17.2 385.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.2-1.pgdg12+1_amd64.deb
 @ d12.x86_64 19 postgresql-19-orafce postgresql-19-orafce_4.17.1-1.pgdg12+2_amd64.deb pgdg 4.17.1 381.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.1-1.pgdg12+2_amd64.deb
 @ d12.x86_64 19 postgresql-19-orafce postgresql-19-orafce_4.17.1-1.pgdg12+1_amd64.deb pgdg 4.17.1 380.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.1-1.pgdg12+1_amd64.deb
-@ d12.x86_64 19 postgresql-19-orafce postgresql-19-orafce_4.16.13-1.pgdg12+1_amd64.deb pgdg 4.16.13 376.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.16.13-1.pgdg12+1_amd64.deb
+@ d12.aarch64 19 postgresql-19-orafce postgresql-19-orafce_4.17.2-1.pgdg12+1_arm64.deb pgdg 4.17.2 374.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.2-1.pgdg12+1_arm64.deb
 @ d12.aarch64 19 postgresql-19-orafce postgresql-19-orafce_4.17.1-1.pgdg12+2_arm64.deb pgdg 4.17.1 369.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.1-1.pgdg12+2_arm64.deb
 @ d12.aarch64 19 postgresql-19-orafce postgresql-19-orafce_4.17.1-1.pgdg12+1_arm64.deb pgdg 4.17.1 369.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.1-1.pgdg12+1_arm64.deb
-@ d12.aarch64 19 postgresql-19-orafce postgresql-19-orafce_4.16.13-1.pgdg12+1_arm64.deb pgdg 4.16.13 365.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.16.13-1.pgdg12+1_arm64.deb
+@ d13.x86_64 19 postgresql-19-orafce postgresql-19-orafce_4.17.2-1.pgdg13+1_amd64.deb pgdg 4.17.2 385.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.2-1.pgdg13+1_amd64.deb
 @ d13.x86_64 19 postgresql-19-orafce postgresql-19-orafce_4.17.1-1.pgdg13+2_amd64.deb pgdg 4.17.1 381.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.1-1.pgdg13+2_amd64.deb
 @ d13.x86_64 19 postgresql-19-orafce postgresql-19-orafce_4.17.1-1.pgdg13+1_amd64.deb pgdg 4.17.1 381.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.1-1.pgdg13+1_amd64.deb
-@ d13.x86_64 19 postgresql-19-orafce postgresql-19-orafce_4.16.13-1.pgdg13+1_amd64.deb pgdg 4.16.13 377.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.16.13-1.pgdg13+1_amd64.deb
+@ d13.aarch64 19 postgresql-19-orafce postgresql-19-orafce_4.17.2-1.pgdg13+1_arm64.deb pgdg 4.17.2 375.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.2-1.pgdg13+1_arm64.deb
 @ d13.aarch64 19 postgresql-19-orafce postgresql-19-orafce_4.17.1-1.pgdg13+2_arm64.deb pgdg 4.17.1 371.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.1-1.pgdg13+2_arm64.deb
 @ d13.aarch64 19 postgresql-19-orafce postgresql-19-orafce_4.17.1-1.pgdg13+1_arm64.deb pgdg 4.17.1 370.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.1-1.pgdg13+1_arm64.deb
-@ d13.aarch64 19 postgresql-19-orafce postgresql-19-orafce_4.16.13-1.pgdg13+1_arm64.deb pgdg 4.16.13 366.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.16.13-1.pgdg13+1_arm64.deb
+@ u22.x86_64 19 postgresql-19-orafce postgresql-19-orafce_4.17.2-1.pgdg22.04+1_amd64.deb pgdg 4.17.2 391.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.2-1.pgdg22.04+1_amd64.deb
 @ u22.x86_64 19 postgresql-19-orafce postgresql-19-orafce_4.17.1-1.pgdg22.04+2_amd64.deb pgdg 4.17.1 386.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.1-1.pgdg22.04+2_amd64.deb
 @ u22.x86_64 19 postgresql-19-orafce postgresql-19-orafce_4.17.1-1.pgdg22.04+1_amd64.deb pgdg 4.17.1 385.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.1-1.pgdg22.04+1_amd64.deb
-@ u22.x86_64 19 postgresql-19-orafce postgresql-19-orafce_4.16.13-1.pgdg22.04+1_amd64.deb pgdg 4.16.13 382.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.16.13-1.pgdg22.04+1_amd64.deb
+@ u22.aarch64 19 postgresql-19-orafce postgresql-19-orafce_4.17.2-1.pgdg22.04+1_arm64.deb pgdg 4.17.2 378.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.2-1.pgdg22.04+1_arm64.deb
 @ u22.aarch64 19 postgresql-19-orafce postgresql-19-orafce_4.17.1-1.pgdg22.04+2_arm64.deb pgdg 4.17.1 373.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.1-1.pgdg22.04+2_arm64.deb
 @ u22.aarch64 19 postgresql-19-orafce postgresql-19-orafce_4.17.1-1.pgdg22.04+1_arm64.deb pgdg 4.17.1 373.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.1-1.pgdg22.04+1_arm64.deb
-@ u22.aarch64 19 postgresql-19-orafce postgresql-19-orafce_4.16.13-1.pgdg22.04+1_arm64.deb pgdg 4.16.13 369.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.16.13-1.pgdg22.04+1_arm64.deb
+@ u24.x86_64 19 postgresql-19-orafce postgresql-19-orafce_4.17.2-1.pgdg24.04+1_amd64.deb pgdg 4.17.2 383.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.2-1.pgdg24.04+1_amd64.deb
 @ u24.x86_64 19 postgresql-19-orafce postgresql-19-orafce_4.17.1-1.pgdg24.04+2_amd64.deb pgdg 4.17.1 378.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.1-1.pgdg24.04+2_amd64.deb
 @ u24.x86_64 19 postgresql-19-orafce postgresql-19-orafce_4.17.1-1.pgdg24.04+1_amd64.deb pgdg 4.17.1 378.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.1-1.pgdg24.04+1_amd64.deb
-@ u24.x86_64 19 postgresql-19-orafce postgresql-19-orafce_4.16.13-1.pgdg24.04+1_amd64.deb pgdg 4.16.13 374.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.16.13-1.pgdg24.04+1_amd64.deb
+@ u24.aarch64 19 postgresql-19-orafce postgresql-19-orafce_4.17.2-1.pgdg24.04+1_arm64.deb pgdg 4.17.2 373.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.2-1.pgdg24.04+1_arm64.deb
 @ u24.aarch64 19 postgresql-19-orafce postgresql-19-orafce_4.17.1-1.pgdg24.04+2_arm64.deb pgdg 4.17.1 368.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.1-1.pgdg24.04+2_arm64.deb
 @ u24.aarch64 19 postgresql-19-orafce postgresql-19-orafce_4.17.1-1.pgdg24.04+1_arm64.deb pgdg 4.17.1 369.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.1-1.pgdg24.04+1_arm64.deb
-@ u24.aarch64 19 postgresql-19-orafce postgresql-19-orafce_4.16.13-1.pgdg24.04+1_arm64.deb pgdg 4.16.13 364.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.16.13-1.pgdg24.04+1_arm64.deb
+@ u26.x86_64 19 postgresql-19-orafce postgresql-19-orafce_4.17.2-1.pgdg26.04+1_amd64.deb pgdg 4.17.2 380.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.2-1.pgdg26.04+1_amd64.deb
 @ u26.x86_64 19 postgresql-19-orafce postgresql-19-orafce_4.17.1-1.pgdg26.04+2_amd64.deb pgdg 4.17.1 375.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.1-1.pgdg26.04+2_amd64.deb
 @ u26.x86_64 19 postgresql-19-orafce postgresql-19-orafce_4.17.1-1.pgdg26.04+1_amd64.deb pgdg 4.17.1 375.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.1-1.pgdg26.04+1_amd64.deb
-@ u26.x86_64 19 postgresql-19-orafce postgresql-19-orafce_4.16.13-1.pgdg26.04+1_amd64.deb pgdg 4.16.13 371.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.16.13-1.pgdg26.04+1_amd64.deb
+@ u26.aarch64 19 postgresql-19-orafce postgresql-19-orafce_4.17.2-1.pgdg26.04+1_arm64.deb pgdg 4.17.2 369.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.2-1.pgdg26.04+1_arm64.deb
 @ u26.aarch64 19 postgresql-19-orafce postgresql-19-orafce_4.17.1-1.pgdg26.04+2_arm64.deb pgdg 4.17.1 365.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.1-1.pgdg26.04+2_arm64.deb
 @ u26.aarch64 19 postgresql-19-orafce postgresql-19-orafce_4.17.1-1.pgdg26.04+1_arm64.deb pgdg 4.17.1 365.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.17.1-1.pgdg26.04+1_arm64.deb
-@ u26.aarch64 19 postgresql-19-orafce postgresql-19-orafce_4.16.13-1.pgdg26.04+1_arm64.deb pgdg 4.16.13 360.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-19-orafce_4.16.13-1.pgdg26.04+1_arm64.deb
+@ el8.x86_64 18 orafce_18 orafce_18-4.17.2-1PGDG.rhel8.10.x86_64.rpm pgdg 4.17.2 163.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/orafce_18-4.17.2-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 orafce_18 orafce_18-4.17.1-2PGDG.rhel8.10.x86_64.rpm pgdg 4.17.1 162.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/orafce_18-4.17.1-2PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 orafce_18 orafce_18-4.17.1-1PGDG.rhel8.10.x86_64.rpm pgdg 4.17.1 162.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/orafce_18-4.17.1-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 orafce_18 orafce_18-4.16.12-1PGDG.rhel8.10.x86_64.rpm pgdg 4.16.12 156.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/orafce_18-4.16.12-1PGDG.rhel8.10.x86_64.rpm
@@ -110,6 +120,7 @@ weight: 9100
 @ el8.x86_64 18 orafce_18 orafce_18-4.16.2-2PGDG.rhel8.x86_64.rpm pgdg 4.16.2 152.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/orafce_18-4.16.2-2PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 18 orafce_18 orafce_18-4.14.6-1PGDG.rhel8.x86_64.rpm pgdg 4.14.6 151.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/orafce_18-4.14.6-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 18 orafce_18 orafce_18-4.14.5-1PGDG.rhel8.x86_64.rpm pgdg 4.14.5 151.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/orafce_18-4.14.5-1PGDG.rhel8.x86_64.rpm
+@ el8.aarch64 18 orafce_18 orafce_18-4.17.2-1PGDG.rhel8.10.aarch64.rpm pgdg 4.17.2 156.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/orafce_18-4.17.2-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 orafce_18 orafce_18-4.17.1-2PGDG.rhel8.10.aarch64.rpm pgdg 4.17.1 154.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/orafce_18-4.17.1-2PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 orafce_18 orafce_18-4.17.1-1PGDG.rhel8.10.aarch64.rpm pgdg 4.17.1 154.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/orafce_18-4.17.1-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 orafce_18 orafce_18-4.16.12-1PGDG.rhel8.10.aarch64.rpm pgdg 4.16.12 149.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/orafce_18-4.16.12-1PGDG.rhel8.10.aarch64.rpm
@@ -122,9 +133,13 @@ weight: 9100
 @ el8.aarch64 18 orafce_18 orafce_18-4.16.2-2PGDG.rhel8.aarch64.rpm pgdg 4.16.2 148.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/orafce_18-4.16.2-2PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 18 orafce_18 orafce_18-4.14.6-1PGDG.rhel8.aarch64.rpm pgdg 4.14.6 146.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/orafce_18-4.14.6-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 18 orafce_18 orafce_18-4.14.5-1PGDG.rhel8.aarch64.rpm pgdg 4.14.5 147.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/orafce_18-4.14.5-1PGDG.rhel8.aarch64.rpm
+@ el9.x86_64 18 orafce_18 orafce_18-4.17.2-1PGDG.rhel9.9.x86_64.rpm pgdg 4.17.2 158.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/orafce_18-4.17.2-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 18 orafce_18 orafce_18-4.17.1-2PGDG.rhel9.9.x86_64.rpm pgdg 4.17.1 156.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/orafce_18-4.17.1-2PGDG.rhel9.9.x86_64.rpm
+@ el9.aarch64 18 orafce_18 orafce_18-4.17.2-1PGDG.rhel9.9.aarch64.rpm pgdg 4.17.2 153.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/orafce_18-4.17.2-1PGDG.rhel9.9.aarch64.rpm
 @ el9.aarch64 18 orafce_18 orafce_18-4.17.1-2PGDG.rhel9.9.aarch64.rpm pgdg 4.17.1 152.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/orafce_18-4.17.1-2PGDG.rhel9.9.aarch64.rpm
+@ el10.x86_64 18 orafce_18 orafce_18-4.17.2-1PGDG.rhel10.3.x86_64.rpm pgdg 4.17.2 159.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/orafce_18-4.17.2-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 18 orafce_18 orafce_18-4.17.1-2PGDG.rhel10.3.x86_64.rpm pgdg 4.17.1 158.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/orafce_18-4.17.1-2PGDG.rhel10.3.x86_64.rpm
+@ el10.aarch64 18 orafce_18 orafce_18-4.17.2-1PGDG.rhel10.3.aarch64.rpm pgdg 4.17.2 154.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/orafce_18-4.17.2-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 orafce_18 orafce_18-4.17.1-2PGDG.rhel10.3.aarch64.rpm pgdg 4.17.1 153.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/orafce_18-4.17.1-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 orafce_18 orafce_18-4.17.1-2PGDG.rhel10.2.aarch64.rpm pgdg 4.17.1 153.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/orafce_18-4.17.1-2PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 orafce_18 orafce_18-4.17.1-1PGDG.rhel10.2.aarch64.rpm pgdg 4.17.1 153.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/orafce_18-4.17.1-1PGDG.rhel10.2.aarch64.rpm
@@ -143,36 +158,37 @@ weight: 9100
 @ el10.aarch64 18 orafce_18 orafce_18-4.16.1-1PGDG.rhel10.aarch64.rpm pgdg 4.16.1 149.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/orafce_18-4.16.1-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 18 orafce_18 orafce_18-4.14.6-1PGDG.rhel10.aarch64.rpm pgdg 4.14.6 148.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/orafce_18-4.14.6-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 18 orafce_18 orafce_18-4.14.5-1PGDG.rhel10.aarch64.rpm pgdg 4.14.5 148.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/orafce_18-4.14.5-1PGDG.rhel10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-orafce postgresql-18-orafce_4.17.2-1.pgdg12+1_amd64.deb pgdg 4.17.2 382.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.2-1.pgdg12+1_amd64.deb
 @ d12.x86_64 18 postgresql-18-orafce postgresql-18-orafce_4.17.1-1.pgdg12+2_amd64.deb pgdg 4.17.1 378.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.1-1.pgdg12+2_amd64.deb
 @ d12.x86_64 18 postgresql-18-orafce postgresql-18-orafce_4.17.1-1.pgdg12+1_amd64.deb pgdg 4.17.1 378.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.1-1.pgdg12+1_amd64.deb
-@ d12.x86_64 18 postgresql-18-orafce postgresql-18-orafce_4.16.13-1.pgdg12+1_amd64.deb pgdg 4.16.13 374.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.16.13-1.pgdg12+1_amd64.deb
+@ d12.aarch64 18 postgresql-18-orafce postgresql-18-orafce_4.17.2-1.pgdg12+1_arm64.deb pgdg 4.17.2 372.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.2-1.pgdg12+1_arm64.deb
 @ d12.aarch64 18 postgresql-18-orafce postgresql-18-orafce_4.17.1-1.pgdg12+2_arm64.deb pgdg 4.17.1 368.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.1-1.pgdg12+2_arm64.deb
 @ d12.aarch64 18 postgresql-18-orafce postgresql-18-orafce_4.17.1-1.pgdg12+1_arm64.deb pgdg 4.17.1 368.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.1-1.pgdg12+1_arm64.deb
-@ d12.aarch64 18 postgresql-18-orafce postgresql-18-orafce_4.16.13-1.pgdg12+1_arm64.deb pgdg 4.16.13 364.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.16.13-1.pgdg12+1_arm64.deb
+@ d13.x86_64 18 postgresql-18-orafce postgresql-18-orafce_4.17.2-1.pgdg13+1_amd64.deb pgdg 4.17.2 384.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.2-1.pgdg13+1_amd64.deb
 @ d13.x86_64 18 postgresql-18-orafce postgresql-18-orafce_4.17.1-1.pgdg13+2_amd64.deb pgdg 4.17.1 379.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.1-1.pgdg13+2_amd64.deb
 @ d13.x86_64 18 postgresql-18-orafce postgresql-18-orafce_4.17.1-1.pgdg13+1_amd64.deb pgdg 4.17.1 378.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.1-1.pgdg13+1_amd64.deb
-@ d13.x86_64 18 postgresql-18-orafce postgresql-18-orafce_4.16.13-1.pgdg13+1_amd64.deb pgdg 4.16.13 375.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.16.13-1.pgdg13+1_amd64.deb
+@ d13.aarch64 18 postgresql-18-orafce postgresql-18-orafce_4.17.2-1.pgdg13+1_arm64.deb pgdg 4.17.2 374.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.2-1.pgdg13+1_arm64.deb
 @ d13.aarch64 18 postgresql-18-orafce postgresql-18-orafce_4.17.1-1.pgdg13+2_arm64.deb pgdg 4.17.1 369.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.1-1.pgdg13+2_arm64.deb
 @ d13.aarch64 18 postgresql-18-orafce postgresql-18-orafce_4.17.1-1.pgdg13+1_arm64.deb pgdg 4.17.1 369.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.1-1.pgdg13+1_arm64.deb
-@ d13.aarch64 18 postgresql-18-orafce postgresql-18-orafce_4.16.13-1.pgdg13+1_arm64.deb pgdg 4.16.13 365.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.16.13-1.pgdg13+1_arm64.deb
+@ u22.x86_64 18 postgresql-18-orafce postgresql-18-orafce_4.17.2-1.pgdg22.04+1_amd64.deb pgdg 4.17.2 388.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.2-1.pgdg22.04+1_amd64.deb
 @ u22.x86_64 18 postgresql-18-orafce postgresql-18-orafce_4.17.1-1.pgdg22.04+2_amd64.deb pgdg 4.17.1 383.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.1-1.pgdg22.04+2_amd64.deb
 @ u22.x86_64 18 postgresql-18-orafce postgresql-18-orafce_4.17.1-1.pgdg22.04+1_amd64.deb pgdg 4.17.1 383.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.1-1.pgdg22.04+1_amd64.deb
-@ u22.x86_64 18 postgresql-18-orafce postgresql-18-orafce_4.16.13-1.pgdg22.04+1_amd64.deb pgdg 4.16.13 379.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.16.13-1.pgdg22.04+1_amd64.deb
+@ u22.aarch64 18 postgresql-18-orafce postgresql-18-orafce_4.17.2-1.pgdg22.04+1_arm64.deb pgdg 4.17.2 377.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.2-1.pgdg22.04+1_arm64.deb
 @ u22.aarch64 18 postgresql-18-orafce postgresql-18-orafce_4.17.1-1.pgdg22.04+2_arm64.deb pgdg 4.17.1 372.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.1-1.pgdg22.04+2_arm64.deb
 @ u22.aarch64 18 postgresql-18-orafce postgresql-18-orafce_4.17.1-1.pgdg22.04+1_arm64.deb pgdg 4.17.1 372.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.1-1.pgdg22.04+1_arm64.deb
-@ u22.aarch64 18 postgresql-18-orafce postgresql-18-orafce_4.16.13-1.pgdg22.04+1_arm64.deb pgdg 4.16.13 368.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.16.13-1.pgdg22.04+1_arm64.deb
+@ u24.x86_64 18 postgresql-18-orafce postgresql-18-orafce_4.17.2-1.pgdg24.04+1_amd64.deb pgdg 4.17.2 380.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.2-1.pgdg24.04+1_amd64.deb
 @ u24.x86_64 18 postgresql-18-orafce postgresql-18-orafce_4.17.1-1.pgdg24.04+2_amd64.deb pgdg 4.17.1 375.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.1-1.pgdg24.04+2_amd64.deb
 @ u24.x86_64 18 postgresql-18-orafce postgresql-18-orafce_4.17.1-1.pgdg24.04+1_amd64.deb pgdg 4.17.1 375.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.1-1.pgdg24.04+1_amd64.deb
-@ u24.x86_64 18 postgresql-18-orafce postgresql-18-orafce_4.16.13-1.pgdg24.04+1_amd64.deb pgdg 4.16.13 371.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.16.13-1.pgdg24.04+1_amd64.deb
+@ u24.aarch64 18 postgresql-18-orafce postgresql-18-orafce_4.17.2-1.pgdg24.04+1_arm64.deb pgdg 4.17.2 372.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.2-1.pgdg24.04+1_arm64.deb
 @ u24.aarch64 18 postgresql-18-orafce postgresql-18-orafce_4.17.1-1.pgdg24.04+2_arm64.deb pgdg 4.17.1 368.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.1-1.pgdg24.04+2_arm64.deb
 @ u24.aarch64 18 postgresql-18-orafce postgresql-18-orafce_4.17.1-1.pgdg24.04+1_arm64.deb pgdg 4.17.1 367.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.1-1.pgdg24.04+1_arm64.deb
-@ u24.aarch64 18 postgresql-18-orafce postgresql-18-orafce_4.16.13-1.pgdg24.04+1_arm64.deb pgdg 4.16.13 363.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.16.13-1.pgdg24.04+1_arm64.deb
+@ u26.x86_64 18 postgresql-18-orafce postgresql-18-orafce_4.17.2-1.pgdg26.04+1_amd64.deb pgdg 4.17.2 378.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.2-1.pgdg26.04+1_amd64.deb
 @ u26.x86_64 18 postgresql-18-orafce postgresql-18-orafce_4.17.1-1.pgdg26.04+2_amd64.deb pgdg 4.17.1 374.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.1-1.pgdg26.04+2_amd64.deb
 @ u26.x86_64 18 postgresql-18-orafce postgresql-18-orafce_4.17.1-1.pgdg26.04+1_amd64.deb pgdg 4.17.1 373.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.1-1.pgdg26.04+1_amd64.deb
-@ u26.x86_64 18 postgresql-18-orafce postgresql-18-orafce_4.16.13-1.pgdg26.04+1_amd64.deb pgdg 4.16.13 369.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.16.13-1.pgdg26.04+1_amd64.deb
+@ u26.aarch64 18 postgresql-18-orafce postgresql-18-orafce_4.17.2-1.pgdg26.04+1_arm64.deb pgdg 4.17.2 368.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.2-1.pgdg26.04+1_arm64.deb
 @ u26.aarch64 18 postgresql-18-orafce postgresql-18-orafce_4.17.1-1.pgdg26.04+2_arm64.deb pgdg 4.17.1 363.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.1-1.pgdg26.04+2_arm64.deb
 @ u26.aarch64 18 postgresql-18-orafce postgresql-18-orafce_4.17.1-1.pgdg26.04+1_arm64.deb pgdg 4.17.1 364.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.17.1-1.pgdg26.04+1_arm64.deb
-@ u26.aarch64 18 postgresql-18-orafce postgresql-18-orafce_4.16.13-1.pgdg26.04+1_arm64.deb pgdg 4.16.13 359.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-18-orafce_4.16.13-1.pgdg26.04+1_arm64.deb
+@ el8.x86_64 17 orafce_17 orafce_17-4.17.2-1PGDG.rhel8.10.x86_64.rpm pgdg 4.17.2 163.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/orafce_17-4.17.2-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 17 orafce_17 orafce_17-4.17.1-2PGDG.rhel8.10.x86_64.rpm pgdg 4.17.1 161.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/orafce_17-4.17.1-2PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 17 orafce_17 orafce_17-4.17.1-1PGDG.rhel8.10.x86_64.rpm pgdg 4.17.1 162.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/orafce_17-4.17.1-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 17 orafce_17 orafce_17-4.16.12-1PGDG.rhel8.10.x86_64.rpm pgdg 4.16.12 156.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/orafce_17-4.16.12-1PGDG.rhel8.10.x86_64.rpm
@@ -193,6 +209,7 @@ weight: 9100
 @ el8.x86_64 17 orafce_17 orafce_17-4.13.3-1PGDG.rhel8.x86_64.rpm pgdg 4.13.3 147.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/orafce_17-4.13.3-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 17 orafce_17 orafce_17-4.13.2-1PGDG.rhel8.x86_64.rpm pgdg 4.13.2 147.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/orafce_17-4.13.2-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 17 orafce_17 orafce_17-4.13.0-1PGDG.rhel8.x86_64.rpm pgdg 4.13.0 147.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/orafce_17-4.13.0-1PGDG.rhel8.x86_64.rpm
+@ el8.aarch64 17 orafce_17 orafce_17-4.17.2-1PGDG.rhel8.10.aarch64.rpm pgdg 4.17.2 156.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/orafce_17-4.17.2-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 orafce_17 orafce_17-4.17.1-2PGDG.rhel8.10.aarch64.rpm pgdg 4.17.1 154.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/orafce_17-4.17.1-2PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 orafce_17 orafce_17-4.17.1-1PGDG.rhel8.10.aarch64.rpm pgdg 4.17.1 154.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/orafce_17-4.17.1-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 orafce_17 orafce_17-4.16.12-1PGDG.rhel8.10.aarch64.rpm pgdg 4.16.12 149.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/orafce_17-4.16.12-1PGDG.rhel8.10.aarch64.rpm
@@ -213,9 +230,13 @@ weight: 9100
 @ el8.aarch64 17 orafce_17 orafce_17-4.13.3-1PGDG.rhel8.aarch64.rpm pgdg 4.13.3 142.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/orafce_17-4.13.3-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 17 orafce_17 orafce_17-4.13.2-1PGDG.rhel8.aarch64.rpm pgdg 4.13.2 142.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/orafce_17-4.13.2-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 17 orafce_17 orafce_17-4.13.0-1PGDG.rhel8.aarch64.rpm pgdg 4.13.0 142.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/orafce_17-4.13.0-1PGDG.rhel8.aarch64.rpm
+@ el9.x86_64 17 orafce_17 orafce_17-4.17.2-1PGDG.rhel9.9.x86_64.rpm pgdg 4.17.2 158.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/orafce_17-4.17.2-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 17 orafce_17 orafce_17-4.17.1-2PGDG.rhel9.9.x86_64.rpm pgdg 4.17.1 156.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/orafce_17-4.17.1-2PGDG.rhel9.9.x86_64.rpm
+@ el9.aarch64 17 orafce_17 orafce_17-4.17.2-1PGDG.rhel9.9.aarch64.rpm pgdg 4.17.2 153.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/orafce_17-4.17.2-1PGDG.rhel9.9.aarch64.rpm
 @ el9.aarch64 17 orafce_17 orafce_17-4.17.1-2PGDG.rhel9.9.aarch64.rpm pgdg 4.17.1 151.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/orafce_17-4.17.1-2PGDG.rhel9.9.aarch64.rpm
+@ el10.x86_64 17 orafce_17 orafce_17-4.17.2-1PGDG.rhel10.3.x86_64.rpm pgdg 4.17.2 159.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/orafce_17-4.17.2-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 17 orafce_17 orafce_17-4.17.1-2PGDG.rhel10.3.x86_64.rpm pgdg 4.17.1 157.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/orafce_17-4.17.1-2PGDG.rhel10.3.x86_64.rpm
+@ el10.aarch64 17 orafce_17 orafce_17-4.17.2-1PGDG.rhel10.3.aarch64.rpm pgdg 4.17.2 154.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/orafce_17-4.17.2-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 orafce_17 orafce_17-4.17.1-2PGDG.rhel10.3.aarch64.rpm pgdg 4.17.1 153.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/orafce_17-4.17.1-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 orafce_17 orafce_17-4.17.1-2PGDG.rhel10.2.aarch64.rpm pgdg 4.17.1 153.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/orafce_17-4.17.1-2PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 orafce_17 orafce_17-4.17.1-1PGDG.rhel10.2.aarch64.rpm pgdg 4.17.1 153.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/orafce_17-4.17.1-1PGDG.rhel10.2.aarch64.rpm
@@ -235,36 +256,37 @@ weight: 9100
 @ el10.aarch64 17 orafce_17 orafce_17-4.14.6-1PGDG.rhel10.aarch64.rpm pgdg 4.14.6 148.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/orafce_17-4.14.6-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 17 orafce_17 orafce_17-4.14.4-1PGDG.rhel10.aarch64.rpm pgdg 4.14.4 148.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/orafce_17-4.14.4-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 17 orafce_17 orafce_17-4.14.3-2PGDG.rhel10.aarch64.rpm pgdg 4.14.3 148.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/orafce_17-4.14.3-2PGDG.rhel10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-orafce postgresql-17-orafce_4.17.2-1.pgdg12+1_amd64.deb pgdg 4.17.2 382.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.2-1.pgdg12+1_amd64.deb
 @ d12.x86_64 17 postgresql-17-orafce postgresql-17-orafce_4.17.1-1.pgdg12+2_amd64.deb pgdg 4.17.1 378.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.1-1.pgdg12+2_amd64.deb
 @ d12.x86_64 17 postgresql-17-orafce postgresql-17-orafce_4.17.1-1.pgdg12+1_amd64.deb pgdg 4.17.1 378.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.1-1.pgdg12+1_amd64.deb
-@ d12.x86_64 17 postgresql-17-orafce postgresql-17-orafce_4.16.13-1.pgdg12+1_amd64.deb pgdg 4.16.13 373.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.16.13-1.pgdg12+1_amd64.deb
+@ d12.aarch64 17 postgresql-17-orafce postgresql-17-orafce_4.17.2-1.pgdg12+1_arm64.deb pgdg 4.17.2 372.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.2-1.pgdg12+1_arm64.deb
 @ d12.aarch64 17 postgresql-17-orafce postgresql-17-orafce_4.17.1-1.pgdg12+2_arm64.deb pgdg 4.17.1 368.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.1-1.pgdg12+2_arm64.deb
 @ d12.aarch64 17 postgresql-17-orafce postgresql-17-orafce_4.17.1-1.pgdg12+1_arm64.deb pgdg 4.17.1 367.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.1-1.pgdg12+1_arm64.deb
-@ d12.aarch64 17 postgresql-17-orafce postgresql-17-orafce_4.16.13-1.pgdg12+1_arm64.deb pgdg 4.16.13 364.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.16.13-1.pgdg12+1_arm64.deb
+@ d13.x86_64 17 postgresql-17-orafce postgresql-17-orafce_4.17.2-1.pgdg13+1_amd64.deb pgdg 4.17.2 383.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.2-1.pgdg13+1_amd64.deb
 @ d13.x86_64 17 postgresql-17-orafce postgresql-17-orafce_4.17.1-1.pgdg13+2_amd64.deb pgdg 4.17.1 379.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.1-1.pgdg13+2_amd64.deb
 @ d13.x86_64 17 postgresql-17-orafce postgresql-17-orafce_4.17.1-1.pgdg13+1_amd64.deb pgdg 4.17.1 379.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.1-1.pgdg13+1_amd64.deb
-@ d13.x86_64 17 postgresql-17-orafce postgresql-17-orafce_4.16.13-1.pgdg13+1_amd64.deb pgdg 4.16.13 375.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.16.13-1.pgdg13+1_amd64.deb
+@ d13.aarch64 17 postgresql-17-orafce postgresql-17-orafce_4.17.2-1.pgdg13+1_arm64.deb pgdg 4.17.2 374.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.2-1.pgdg13+1_arm64.deb
 @ d13.aarch64 17 postgresql-17-orafce postgresql-17-orafce_4.17.1-1.pgdg13+2_arm64.deb pgdg 4.17.1 370.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.1-1.pgdg13+2_arm64.deb
 @ d13.aarch64 17 postgresql-17-orafce postgresql-17-orafce_4.17.1-1.pgdg13+1_arm64.deb pgdg 4.17.1 369.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.1-1.pgdg13+1_arm64.deb
-@ d13.aarch64 17 postgresql-17-orafce postgresql-17-orafce_4.16.13-1.pgdg13+1_arm64.deb pgdg 4.16.13 365.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.16.13-1.pgdg13+1_arm64.deb
+@ u22.x86_64 17 postgresql-17-orafce postgresql-17-orafce_4.17.2-1.pgdg22.04+1_amd64.deb pgdg 4.17.2 419.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.2-1.pgdg22.04+1_amd64.deb
 @ u22.x86_64 17 postgresql-17-orafce postgresql-17-orafce_4.17.1-1.pgdg22.04+2_amd64.deb pgdg 4.17.1 415.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.1-1.pgdg22.04+2_amd64.deb
 @ u22.x86_64 17 postgresql-17-orafce postgresql-17-orafce_4.17.1-1.pgdg22.04+1_amd64.deb pgdg 4.17.1 415.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.1-1.pgdg22.04+1_amd64.deb
-@ u22.x86_64 17 postgresql-17-orafce postgresql-17-orafce_4.16.13-1.pgdg22.04+1_amd64.deb pgdg 4.16.13 410.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.16.13-1.pgdg22.04+1_amd64.deb
+@ u22.aarch64 17 postgresql-17-orafce postgresql-17-orafce_4.17.2-1.pgdg22.04+1_arm64.deb pgdg 4.17.2 408.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.2-1.pgdg22.04+1_arm64.deb
 @ u22.aarch64 17 postgresql-17-orafce postgresql-17-orafce_4.17.1-1.pgdg22.04+2_arm64.deb pgdg 4.17.1 403.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.1-1.pgdg22.04+2_arm64.deb
 @ u22.aarch64 17 postgresql-17-orafce postgresql-17-orafce_4.17.1-1.pgdg22.04+1_arm64.deb pgdg 4.17.1 403.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.1-1.pgdg22.04+1_arm64.deb
-@ u22.aarch64 17 postgresql-17-orafce postgresql-17-orafce_4.16.13-1.pgdg22.04+1_arm64.deb pgdg 4.16.13 399.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.16.13-1.pgdg22.04+1_arm64.deb
+@ u24.x86_64 17 postgresql-17-orafce postgresql-17-orafce_4.17.2-1.pgdg24.04+1_amd64.deb pgdg 4.17.2 379.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.2-1.pgdg24.04+1_amd64.deb
 @ u24.x86_64 17 postgresql-17-orafce postgresql-17-orafce_4.17.1-1.pgdg24.04+2_amd64.deb pgdg 4.17.1 376.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.1-1.pgdg24.04+2_amd64.deb
 @ u24.x86_64 17 postgresql-17-orafce postgresql-17-orafce_4.17.1-1.pgdg24.04+1_amd64.deb pgdg 4.17.1 376.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.1-1.pgdg24.04+1_amd64.deb
-@ u24.x86_64 17 postgresql-17-orafce postgresql-17-orafce_4.16.13-1.pgdg24.04+1_amd64.deb pgdg 4.16.13 371.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.16.13-1.pgdg24.04+1_amd64.deb
+@ u24.aarch64 17 postgresql-17-orafce postgresql-17-orafce_4.17.2-1.pgdg24.04+1_arm64.deb pgdg 4.17.2 372.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.2-1.pgdg24.04+1_arm64.deb
 @ u24.aarch64 17 postgresql-17-orafce postgresql-17-orafce_4.17.1-1.pgdg24.04+2_arm64.deb pgdg 4.17.1 367.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.1-1.pgdg24.04+2_arm64.deb
 @ u24.aarch64 17 postgresql-17-orafce postgresql-17-orafce_4.17.1-1.pgdg24.04+1_arm64.deb pgdg 4.17.1 367.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.1-1.pgdg24.04+1_arm64.deb
-@ u24.aarch64 17 postgresql-17-orafce postgresql-17-orafce_4.16.13-1.pgdg24.04+1_arm64.deb pgdg 4.16.13 363.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.16.13-1.pgdg24.04+1_arm64.deb
+@ u26.x86_64 17 postgresql-17-orafce postgresql-17-orafce_4.17.2-1.pgdg26.04+1_amd64.deb pgdg 4.17.2 377.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.2-1.pgdg26.04+1_amd64.deb
 @ u26.x86_64 17 postgresql-17-orafce postgresql-17-orafce_4.17.1-1.pgdg26.04+2_amd64.deb pgdg 4.17.1 373.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.1-1.pgdg26.04+2_amd64.deb
 @ u26.x86_64 17 postgresql-17-orafce postgresql-17-orafce_4.17.1-1.pgdg26.04+1_amd64.deb pgdg 4.17.1 373.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.1-1.pgdg26.04+1_amd64.deb
-@ u26.x86_64 17 postgresql-17-orafce postgresql-17-orafce_4.16.13-1.pgdg26.04+1_amd64.deb pgdg 4.16.13 369.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.16.13-1.pgdg26.04+1_amd64.deb
+@ u26.aarch64 17 postgresql-17-orafce postgresql-17-orafce_4.17.2-1.pgdg26.04+1_arm64.deb pgdg 4.17.2 368.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.2-1.pgdg26.04+1_arm64.deb
 @ u26.aarch64 17 postgresql-17-orafce postgresql-17-orafce_4.17.1-1.pgdg26.04+2_arm64.deb pgdg 4.17.1 364.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.1-1.pgdg26.04+2_arm64.deb
 @ u26.aarch64 17 postgresql-17-orafce postgresql-17-orafce_4.17.1-1.pgdg26.04+1_arm64.deb pgdg 4.17.1 364.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.17.1-1.pgdg26.04+1_arm64.deb
-@ u26.aarch64 17 postgresql-17-orafce postgresql-17-orafce_4.16.13-1.pgdg26.04+1_arm64.deb pgdg 4.16.13 359.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-17-orafce_4.16.13-1.pgdg26.04+1_arm64.deb
+@ el8.x86_64 16 orafce_16 orafce_16-4.17.2-1PGDG.rhel8.10.x86_64.rpm pgdg 4.17.2 163.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/orafce_16-4.17.2-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 16 orafce_16 orafce_16-4.17.1-2PGDG.rhel8.10.x86_64.rpm pgdg 4.17.1 161.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/orafce_16-4.17.1-2PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 16 orafce_16 orafce_16-4.17.1-1PGDG.rhel8.10.x86_64.rpm pgdg 4.17.1 162.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/orafce_16-4.17.1-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 16 orafce_16 orafce_16-4.16.12-1PGDG.rhel8.10.x86_64.rpm pgdg 4.16.12 157.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/orafce_16-4.16.12-1PGDG.rhel8.10.x86_64.rpm
@@ -294,6 +316,7 @@ weight: 9100
 @ el8.x86_64 16 orafce_16 orafce_16-4.9.2-1PGDG.rhel8.x86_64.rpm pgdg 4.9.2 143.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/orafce_16-4.9.2-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 16 orafce_16 orafce_16-4.9.1-1PGDG.rhel8.x86_64.rpm pgdg 4.9.1 143.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/orafce_16-4.9.1-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 16 orafce_16 orafce_16-4.9.0-1PGDG.rhel8.x86_64.rpm pgdg 4.9.0 143.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/orafce_16-4.9.0-1PGDG.rhel8.x86_64.rpm
+@ el8.aarch64 16 orafce_16 orafce_16-4.17.2-1PGDG.rhel8.10.aarch64.rpm pgdg 4.17.2 156.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/orafce_16-4.17.2-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 orafce_16 orafce_16-4.17.1-2PGDG.rhel8.10.aarch64.rpm pgdg 4.17.1 154.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/orafce_16-4.17.1-2PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 orafce_16 orafce_16-4.17.1-1PGDG.rhel8.10.aarch64.rpm pgdg 4.17.1 154.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/orafce_16-4.17.1-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 orafce_16 orafce_16-4.16.12-1PGDG.rhel8.10.aarch64.rpm pgdg 4.16.12 149.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/orafce_16-4.16.12-1PGDG.rhel8.10.aarch64.rpm
@@ -323,9 +346,13 @@ weight: 9100
 @ el8.aarch64 16 orafce_16 orafce_16-4.9.2-1PGDG.rhel8.aarch64.rpm pgdg 4.9.2 138.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/orafce_16-4.9.2-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 16 orafce_16 orafce_16-4.9.1-1PGDG.rhel8.aarch64.rpm pgdg 4.9.1 138.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/orafce_16-4.9.1-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 16 orafce_16 orafce_16-4.9.0-1PGDG.rhel8.aarch64.rpm pgdg 4.9.0 138.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/orafce_16-4.9.0-1PGDG.rhel8.aarch64.rpm
+@ el9.x86_64 16 orafce_16 orafce_16-4.17.2-1PGDG.rhel9.9.x86_64.rpm pgdg 4.17.2 158.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/orafce_16-4.17.2-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 16 orafce_16 orafce_16-4.17.1-2PGDG.rhel9.9.x86_64.rpm pgdg 4.17.1 156.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/orafce_16-4.17.1-2PGDG.rhel9.9.x86_64.rpm
+@ el9.aarch64 16 orafce_16 orafce_16-4.17.2-1PGDG.rhel9.9.aarch64.rpm pgdg 4.17.2 153.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/orafce_16-4.17.2-1PGDG.rhel9.9.aarch64.rpm
 @ el9.aarch64 16 orafce_16 orafce_16-4.17.1-2PGDG.rhel9.9.aarch64.rpm pgdg 4.17.1 151.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/orafce_16-4.17.1-2PGDG.rhel9.9.aarch64.rpm
+@ el10.x86_64 16 orafce_16 orafce_16-4.17.2-1PGDG.rhel10.3.x86_64.rpm pgdg 4.17.2 159.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/orafce_16-4.17.2-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 16 orafce_16 orafce_16-4.17.1-2PGDG.rhel10.3.x86_64.rpm pgdg 4.17.1 157.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/orafce_16-4.17.1-2PGDG.rhel10.3.x86_64.rpm
+@ el10.aarch64 16 orafce_16 orafce_16-4.17.2-1PGDG.rhel10.3.aarch64.rpm pgdg 4.17.2 154.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/orafce_16-4.17.2-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 orafce_16 orafce_16-4.17.1-2PGDG.rhel10.3.aarch64.rpm pgdg 4.17.1 153.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/orafce_16-4.17.1-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 orafce_16 orafce_16-4.17.1-2PGDG.rhel10.2.aarch64.rpm pgdg 4.17.1 153.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/orafce_16-4.17.1-2PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 orafce_16 orafce_16-4.17.1-1PGDG.rhel10.2.aarch64.rpm pgdg 4.17.1 153.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/orafce_16-4.17.1-1PGDG.rhel10.2.aarch64.rpm
@@ -345,36 +372,37 @@ weight: 9100
 @ el10.aarch64 16 orafce_16 orafce_16-4.14.6-1PGDG.rhel10.aarch64.rpm pgdg 4.14.6 148.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/orafce_16-4.14.6-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 16 orafce_16 orafce_16-4.14.4-1PGDG.rhel10.aarch64.rpm pgdg 4.14.4 148.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/orafce_16-4.14.4-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 16 orafce_16 orafce_16-4.14.3-2PGDG.rhel10.aarch64.rpm pgdg 4.14.3 148.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/orafce_16-4.14.3-2PGDG.rhel10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-orafce postgresql-16-orafce_4.17.2-1.pgdg12+1_amd64.deb pgdg 4.17.2 382.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.2-1.pgdg12+1_amd64.deb
 @ d12.x86_64 16 postgresql-16-orafce postgresql-16-orafce_4.17.1-1.pgdg12+2_amd64.deb pgdg 4.17.1 378.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.1-1.pgdg12+2_amd64.deb
 @ d12.x86_64 16 postgresql-16-orafce postgresql-16-orafce_4.17.1-1.pgdg12+1_amd64.deb pgdg 4.17.1 378.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.1-1.pgdg12+1_amd64.deb
-@ d12.x86_64 16 postgresql-16-orafce postgresql-16-orafce_4.16.13-1.pgdg12+1_amd64.deb pgdg 4.16.13 373.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.16.13-1.pgdg12+1_amd64.deb
+@ d12.aarch64 16 postgresql-16-orafce postgresql-16-orafce_4.17.2-1.pgdg12+1_arm64.deb pgdg 4.17.2 373.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.2-1.pgdg12+1_arm64.deb
 @ d12.aarch64 16 postgresql-16-orafce postgresql-16-orafce_4.17.1-1.pgdg12+2_arm64.deb pgdg 4.17.1 368.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.1-1.pgdg12+2_arm64.deb
 @ d12.aarch64 16 postgresql-16-orafce postgresql-16-orafce_4.17.1-1.pgdg12+1_arm64.deb pgdg 4.17.1 367.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.1-1.pgdg12+1_arm64.deb
-@ d12.aarch64 16 postgresql-16-orafce postgresql-16-orafce_4.16.13-1.pgdg12+1_arm64.deb pgdg 4.16.13 363.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.16.13-1.pgdg12+1_arm64.deb
+@ d13.x86_64 16 postgresql-16-orafce postgresql-16-orafce_4.17.2-1.pgdg13+1_amd64.deb pgdg 4.17.2 383.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.2-1.pgdg13+1_amd64.deb
 @ d13.x86_64 16 postgresql-16-orafce postgresql-16-orafce_4.17.1-1.pgdg13+2_amd64.deb pgdg 4.17.1 379.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.1-1.pgdg13+2_amd64.deb
 @ d13.x86_64 16 postgresql-16-orafce postgresql-16-orafce_4.17.1-1.pgdg13+1_amd64.deb pgdg 4.17.1 379.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.1-1.pgdg13+1_amd64.deb
-@ d13.x86_64 16 postgresql-16-orafce postgresql-16-orafce_4.16.13-1.pgdg13+1_amd64.deb pgdg 4.16.13 374.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.16.13-1.pgdg13+1_amd64.deb
+@ d13.aarch64 16 postgresql-16-orafce postgresql-16-orafce_4.17.2-1.pgdg13+1_arm64.deb pgdg 4.17.2 373.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.2-1.pgdg13+1_arm64.deb
 @ d13.aarch64 16 postgresql-16-orafce postgresql-16-orafce_4.17.1-1.pgdg13+2_arm64.deb pgdg 4.17.1 369.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.1-1.pgdg13+2_arm64.deb
 @ d13.aarch64 16 postgresql-16-orafce postgresql-16-orafce_4.17.1-1.pgdg13+1_arm64.deb pgdg 4.17.1 369.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.1-1.pgdg13+1_arm64.deb
-@ d13.aarch64 16 postgresql-16-orafce postgresql-16-orafce_4.16.13-1.pgdg13+1_arm64.deb pgdg 4.16.13 365.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.16.13-1.pgdg13+1_arm64.deb
+@ u22.x86_64 16 postgresql-16-orafce postgresql-16-orafce_4.17.2-1.pgdg22.04+1_amd64.deb pgdg 4.17.2 418.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.2-1.pgdg22.04+1_amd64.deb
 @ u22.x86_64 16 postgresql-16-orafce postgresql-16-orafce_4.17.1-1.pgdg22.04+2_amd64.deb pgdg 4.17.1 414.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.1-1.pgdg22.04+2_amd64.deb
 @ u22.x86_64 16 postgresql-16-orafce postgresql-16-orafce_4.17.1-1.pgdg22.04+1_amd64.deb pgdg 4.17.1 414.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.1-1.pgdg22.04+1_amd64.deb
-@ u22.x86_64 16 postgresql-16-orafce postgresql-16-orafce_4.16.13-1.pgdg22.04+1_amd64.deb pgdg 4.16.13 410.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.16.13-1.pgdg22.04+1_amd64.deb
+@ u22.aarch64 16 postgresql-16-orafce postgresql-16-orafce_4.17.2-1.pgdg22.04+1_arm64.deb pgdg 4.17.2 406.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.2-1.pgdg22.04+1_arm64.deb
 @ u22.aarch64 16 postgresql-16-orafce postgresql-16-orafce_4.17.1-1.pgdg22.04+2_arm64.deb pgdg 4.17.1 402.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.1-1.pgdg22.04+2_arm64.deb
 @ u22.aarch64 16 postgresql-16-orafce postgresql-16-orafce_4.17.1-1.pgdg22.04+1_arm64.deb pgdg 4.17.1 402.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.1-1.pgdg22.04+1_arm64.deb
-@ u22.aarch64 16 postgresql-16-orafce postgresql-16-orafce_4.16.13-1.pgdg22.04+1_arm64.deb pgdg 4.16.13 398.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.16.13-1.pgdg22.04+1_arm64.deb
+@ u24.x86_64 16 postgresql-16-orafce postgresql-16-orafce_4.17.2-1.pgdg24.04+1_amd64.deb pgdg 4.17.2 380.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.2-1.pgdg24.04+1_amd64.deb
 @ u24.x86_64 16 postgresql-16-orafce postgresql-16-orafce_4.17.1-1.pgdg24.04+2_amd64.deb pgdg 4.17.1 375.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.1-1.pgdg24.04+2_amd64.deb
 @ u24.x86_64 16 postgresql-16-orafce postgresql-16-orafce_4.17.1-1.pgdg24.04+1_amd64.deb pgdg 4.17.1 375.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.1-1.pgdg24.04+1_amd64.deb
-@ u24.x86_64 16 postgresql-16-orafce postgresql-16-orafce_4.16.13-1.pgdg24.04+1_amd64.deb pgdg 4.16.13 371.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.16.13-1.pgdg24.04+1_amd64.deb
+@ u24.aarch64 16 postgresql-16-orafce postgresql-16-orafce_4.17.2-1.pgdg24.04+1_arm64.deb pgdg 4.17.2 372.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.2-1.pgdg24.04+1_arm64.deb
 @ u24.aarch64 16 postgresql-16-orafce postgresql-16-orafce_4.17.1-1.pgdg24.04+2_arm64.deb pgdg 4.17.1 367.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.1-1.pgdg24.04+2_arm64.deb
 @ u24.aarch64 16 postgresql-16-orafce postgresql-16-orafce_4.17.1-1.pgdg24.04+1_arm64.deb pgdg 4.17.1 367.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.1-1.pgdg24.04+1_arm64.deb
-@ u24.aarch64 16 postgresql-16-orafce postgresql-16-orafce_4.16.13-1.pgdg24.04+1_arm64.deb pgdg 4.16.13 363.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.16.13-1.pgdg24.04+1_arm64.deb
+@ u26.x86_64 16 postgresql-16-orafce postgresql-16-orafce_4.17.2-1.pgdg26.04+1_amd64.deb pgdg 4.17.2 377.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.2-1.pgdg26.04+1_amd64.deb
 @ u26.x86_64 16 postgresql-16-orafce postgresql-16-orafce_4.17.1-1.pgdg26.04+2_amd64.deb pgdg 4.17.1 372.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.1-1.pgdg26.04+2_amd64.deb
 @ u26.x86_64 16 postgresql-16-orafce postgresql-16-orafce_4.17.1-1.pgdg26.04+1_amd64.deb pgdg 4.17.1 373.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.1-1.pgdg26.04+1_amd64.deb
-@ u26.x86_64 16 postgresql-16-orafce postgresql-16-orafce_4.16.13-1.pgdg26.04+1_amd64.deb pgdg 4.16.13 368.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.16.13-1.pgdg26.04+1_amd64.deb
+@ u26.aarch64 16 postgresql-16-orafce postgresql-16-orafce_4.17.2-1.pgdg26.04+1_arm64.deb pgdg 4.17.2 368.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.2-1.pgdg26.04+1_arm64.deb
 @ u26.aarch64 16 postgresql-16-orafce postgresql-16-orafce_4.17.1-1.pgdg26.04+2_arm64.deb pgdg 4.17.1 364.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.1-1.pgdg26.04+2_arm64.deb
 @ u26.aarch64 16 postgresql-16-orafce postgresql-16-orafce_4.17.1-1.pgdg26.04+1_arm64.deb pgdg 4.17.1 364.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.17.1-1.pgdg26.04+1_arm64.deb
-@ u26.aarch64 16 postgresql-16-orafce postgresql-16-orafce_4.16.13-1.pgdg26.04+1_arm64.deb pgdg 4.16.13 359.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-16-orafce_4.16.13-1.pgdg26.04+1_arm64.deb
+@ el8.x86_64 15 orafce_15 orafce_15-4.17.2-1PGDG.rhel8.10.x86_64.rpm pgdg 4.17.2 163.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/orafce_15-4.17.2-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 15 orafce_15 orafce_15-4.17.1-2PGDG.rhel8.10.x86_64.rpm pgdg 4.17.1 162.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/orafce_15-4.17.1-2PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 15 orafce_15 orafce_15-4.17.1-1PGDG.rhel8.10.x86_64.rpm pgdg 4.17.1 162.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/orafce_15-4.17.1-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 15 orafce_15 orafce_15-4.16.12-1PGDG.rhel8.10.x86_64.rpm pgdg 4.16.12 157.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/orafce_15-4.16.12-1PGDG.rhel8.10.x86_64.rpm
@@ -404,6 +432,7 @@ weight: 9100
 @ el8.x86_64 15 orafce_15 orafce_15-4.9.2-1PGDG.rhel8.x86_64.rpm pgdg 4.9.2 145.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/orafce_15-4.9.2-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 15 orafce_15 orafce_15-4.9.1-1PGDG.rhel8.x86_64.rpm pgdg 4.9.1 145.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/orafce_15-4.9.1-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 15 orafce_15 orafce_15-4.9.0-1PGDG.rhel8.x86_64.rpm pgdg 4.9.0 144.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/orafce_15-4.9.0-1PGDG.rhel8.x86_64.rpm
+@ el8.aarch64 15 orafce_15 orafce_15-4.17.2-1PGDG.rhel8.10.aarch64.rpm pgdg 4.17.2 156.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/orafce_15-4.17.2-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 orafce_15 orafce_15-4.17.1-2PGDG.rhel8.10.aarch64.rpm pgdg 4.17.1 154.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/orafce_15-4.17.1-2PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 orafce_15 orafce_15-4.17.1-1PGDG.rhel8.10.aarch64.rpm pgdg 4.17.1 154.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/orafce_15-4.17.1-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 orafce_15 orafce_15-4.16.12-1PGDG.rhel8.10.aarch64.rpm pgdg 4.16.12 149.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/orafce_15-4.16.12-1PGDG.rhel8.10.aarch64.rpm
@@ -433,9 +462,13 @@ weight: 9100
 @ el8.aarch64 15 orafce_15 orafce_15-4.9.2-1PGDG.rhel8.aarch64.rpm pgdg 4.9.2 140.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/orafce_15-4.9.2-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 15 orafce_15 orafce_15-4.9.1-1PGDG.rhel8.aarch64.rpm pgdg 4.9.1 140.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/orafce_15-4.9.1-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 15 orafce_15 orafce_15-4.9.0-1PGDG.rhel8.aarch64.rpm pgdg 4.9.0 140.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/orafce_15-4.9.0-1PGDG.rhel8.aarch64.rpm
+@ el9.x86_64 15 orafce_15 orafce_15-4.17.2-1PGDG.rhel9.9.x86_64.rpm pgdg 4.17.2 158.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/orafce_15-4.17.2-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 15 orafce_15 orafce_15-4.17.1-2PGDG.rhel9.9.x86_64.rpm pgdg 4.17.1 157.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/orafce_15-4.17.1-2PGDG.rhel9.9.x86_64.rpm
+@ el9.aarch64 15 orafce_15 orafce_15-4.17.2-1PGDG.rhel9.9.aarch64.rpm pgdg 4.17.2 153.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/orafce_15-4.17.2-1PGDG.rhel9.9.aarch64.rpm
 @ el9.aarch64 15 orafce_15 orafce_15-4.17.1-2PGDG.rhel9.9.aarch64.rpm pgdg 4.17.1 151.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/orafce_15-4.17.1-2PGDG.rhel9.9.aarch64.rpm
+@ el10.x86_64 15 orafce_15 orafce_15-4.17.2-1PGDG.rhel10.3.x86_64.rpm pgdg 4.17.2 160.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/orafce_15-4.17.2-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 15 orafce_15 orafce_15-4.17.1-2PGDG.rhel10.3.x86_64.rpm pgdg 4.17.1 158.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/orafce_15-4.17.1-2PGDG.rhel10.3.x86_64.rpm
+@ el10.aarch64 15 orafce_15 orafce_15-4.17.2-1PGDG.rhel10.3.aarch64.rpm pgdg 4.17.2 155.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/orafce_15-4.17.2-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 orafce_15 orafce_15-4.17.1-2PGDG.rhel10.3.aarch64.rpm pgdg 4.17.1 153.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/orafce_15-4.17.1-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 orafce_15 orafce_15-4.17.1-2PGDG.rhel10.2.aarch64.rpm pgdg 4.17.1 153.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/orafce_15-4.17.1-2PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 orafce_15 orafce_15-4.17.1-1PGDG.rhel10.2.aarch64.rpm pgdg 4.17.1 153.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/orafce_15-4.17.1-1PGDG.rhel10.2.aarch64.rpm
@@ -455,37 +488,45 @@ weight: 9100
 @ el10.aarch64 15 orafce_15 orafce_15-4.14.6-1PGDG.rhel10.aarch64.rpm pgdg 4.14.6 148.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/orafce_15-4.14.6-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 15 orafce_15 orafce_15-4.14.4-1PGDG.rhel10.aarch64.rpm pgdg 4.14.4 148.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/orafce_15-4.14.4-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 15 orafce_15 orafce_15-4.14.3-2PGDG.rhel10.aarch64.rpm pgdg 4.14.3 148.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/orafce_15-4.14.3-2PGDG.rhel10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-orafce postgresql-15-orafce_4.17.2-1.pgdg12+1_amd64.deb pgdg 4.17.2 385.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.2-1.pgdg12+1_amd64.deb
 @ d12.x86_64 15 postgresql-15-orafce postgresql-15-orafce_4.17.1-1.pgdg12+2_amd64.deb pgdg 4.17.1 380.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.1-1.pgdg12+2_amd64.deb
 @ d12.x86_64 15 postgresql-15-orafce postgresql-15-orafce_4.17.1-1.pgdg12+1_amd64.deb pgdg 4.17.1 380.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.1-1.pgdg12+1_amd64.deb
-@ d12.x86_64 15 postgresql-15-orafce postgresql-15-orafce_4.16.13-1.pgdg12+1_amd64.deb pgdg 4.16.13 376.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.16.13-1.pgdg12+1_amd64.deb
+@ d12.aarch64 15 postgresql-15-orafce postgresql-15-orafce_4.17.2-1.pgdg12+1_arm64.deb pgdg 4.17.2 374.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.2-1.pgdg12+1_arm64.deb
 @ d12.aarch64 15 postgresql-15-orafce postgresql-15-orafce_4.17.1-1.pgdg12+2_arm64.deb pgdg 4.17.1 370.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.1-1.pgdg12+2_arm64.deb
 @ d12.aarch64 15 postgresql-15-orafce postgresql-15-orafce_4.17.1-1.pgdg12+1_arm64.deb pgdg 4.17.1 370.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.1-1.pgdg12+1_arm64.deb
-@ d12.aarch64 15 postgresql-15-orafce postgresql-15-orafce_4.16.13-1.pgdg12+1_arm64.deb pgdg 4.16.13 366.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.16.13-1.pgdg12+1_arm64.deb
+@ d13.x86_64 15 postgresql-15-orafce postgresql-15-orafce_4.17.2-1.pgdg13+1_amd64.deb pgdg 4.17.2 386.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.2-1.pgdg13+1_amd64.deb
 @ d13.x86_64 15 postgresql-15-orafce postgresql-15-orafce_4.17.1-1.pgdg13+2_amd64.deb pgdg 4.17.1 382.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.1-1.pgdg13+2_amd64.deb
 @ d13.x86_64 15 postgresql-15-orafce postgresql-15-orafce_4.17.1-1.pgdg13+1_amd64.deb pgdg 4.17.1 381.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.1-1.pgdg13+1_amd64.deb
-@ d13.x86_64 15 postgresql-15-orafce postgresql-15-orafce_4.16.13-1.pgdg13+1_amd64.deb pgdg 4.16.13 377.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.16.13-1.pgdg13+1_amd64.deb
+@ d13.aarch64 15 postgresql-15-orafce postgresql-15-orafce_4.17.2-1.pgdg13+1_arm64.deb pgdg 4.17.2 376.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.2-1.pgdg13+1_arm64.deb
 @ d13.aarch64 15 postgresql-15-orafce postgresql-15-orafce_4.17.1-1.pgdg13+2_arm64.deb pgdg 4.17.1 372.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.1-1.pgdg13+2_arm64.deb
 @ d13.aarch64 15 postgresql-15-orafce postgresql-15-orafce_4.17.1-1.pgdg13+1_arm64.deb pgdg 4.17.1 372.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.1-1.pgdg13+1_arm64.deb
-@ d13.aarch64 15 postgresql-15-orafce postgresql-15-orafce_4.16.13-1.pgdg13+1_arm64.deb pgdg 4.16.13 368.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.16.13-1.pgdg13+1_arm64.deb
+@ u22.x86_64 15 postgresql-15-orafce postgresql-15-orafce_4.17.2-1.pgdg22.04+1_amd64.deb pgdg 4.17.2 424.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.2-1.pgdg22.04+1_amd64.deb
 @ u22.x86_64 15 postgresql-15-orafce postgresql-15-orafce_4.17.1-1.pgdg22.04+2_amd64.deb pgdg 4.17.1 420.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.1-1.pgdg22.04+2_amd64.deb
 @ u22.x86_64 15 postgresql-15-orafce postgresql-15-orafce_4.17.1-1.pgdg22.04+1_amd64.deb pgdg 4.17.1 420.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.1-1.pgdg22.04+1_amd64.deb
-@ u22.x86_64 15 postgresql-15-orafce postgresql-15-orafce_4.16.13-1.pgdg22.04+1_amd64.deb pgdg 4.16.13 416.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.16.13-1.pgdg22.04+1_amd64.deb
+@ u22.aarch64 15 postgresql-15-orafce postgresql-15-orafce_4.17.2-1.pgdg22.04+1_arm64.deb pgdg 4.17.2 413.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.2-1.pgdg22.04+1_arm64.deb
 @ u22.aarch64 15 postgresql-15-orafce postgresql-15-orafce_4.17.1-1.pgdg22.04+2_arm64.deb pgdg 4.17.1 409.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.1-1.pgdg22.04+2_arm64.deb
 @ u22.aarch64 15 postgresql-15-orafce postgresql-15-orafce_4.17.1-1.pgdg22.04+1_arm64.deb pgdg 4.17.1 409.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.1-1.pgdg22.04+1_arm64.deb
-@ u22.aarch64 15 postgresql-15-orafce postgresql-15-orafce_4.16.13-1.pgdg22.04+1_arm64.deb pgdg 4.16.13 405.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.16.13-1.pgdg22.04+1_arm64.deb
+@ u24.x86_64 15 postgresql-15-orafce postgresql-15-orafce_4.17.2-1.pgdg24.04+1_amd64.deb pgdg 4.17.2 384.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.2-1.pgdg24.04+1_amd64.deb
 @ u24.x86_64 15 postgresql-15-orafce postgresql-15-orafce_4.17.1-1.pgdg24.04+2_amd64.deb pgdg 4.17.1 380.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.1-1.pgdg24.04+2_amd64.deb
 @ u24.x86_64 15 postgresql-15-orafce postgresql-15-orafce_4.17.1-1.pgdg24.04+1_amd64.deb pgdg 4.17.1 380.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.1-1.pgdg24.04+1_amd64.deb
-@ u24.x86_64 15 postgresql-15-orafce postgresql-15-orafce_4.16.13-1.pgdg24.04+1_amd64.deb pgdg 4.16.13 375.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.16.13-1.pgdg24.04+1_amd64.deb
+@ u24.aarch64 15 postgresql-15-orafce postgresql-15-orafce_4.17.2-1.pgdg24.04+1_arm64.deb pgdg 4.17.2 375.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.2-1.pgdg24.04+1_arm64.deb
 @ u24.aarch64 15 postgresql-15-orafce postgresql-15-orafce_4.17.1-1.pgdg24.04+2_arm64.deb pgdg 4.17.1 372.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.1-1.pgdg24.04+2_arm64.deb
 @ u24.aarch64 15 postgresql-15-orafce postgresql-15-orafce_4.17.1-1.pgdg24.04+1_arm64.deb pgdg 4.17.1 371.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.1-1.pgdg24.04+1_arm64.deb
-@ u24.aarch64 15 postgresql-15-orafce postgresql-15-orafce_4.16.13-1.pgdg24.04+1_arm64.deb pgdg 4.16.13 367.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.16.13-1.pgdg24.04+1_arm64.deb
+@ u26.x86_64 15 postgresql-15-orafce postgresql-15-orafce_4.17.2-1.pgdg26.04+1_amd64.deb pgdg 4.17.2 382.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.2-1.pgdg26.04+1_amd64.deb
 @ u26.x86_64 15 postgresql-15-orafce postgresql-15-orafce_4.17.1-1.pgdg26.04+2_amd64.deb pgdg 4.17.1 378.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.1-1.pgdg26.04+2_amd64.deb
 @ u26.x86_64 15 postgresql-15-orafce postgresql-15-orafce_4.17.1-1.pgdg26.04+1_amd64.deb pgdg 4.17.1 378.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.1-1.pgdg26.04+1_amd64.deb
-@ u26.x86_64 15 postgresql-15-orafce postgresql-15-orafce_4.16.13-1.pgdg26.04+1_amd64.deb pgdg 4.16.13 374.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.16.13-1.pgdg26.04+1_amd64.deb
+@ u26.aarch64 15 postgresql-15-orafce postgresql-15-orafce_4.17.2-1.pgdg26.04+1_arm64.deb pgdg 4.17.2 373.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.2-1.pgdg26.04+1_arm64.deb
 @ u26.aarch64 15 postgresql-15-orafce postgresql-15-orafce_4.17.1-1.pgdg26.04+2_arm64.deb pgdg 4.17.1 368.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.1-1.pgdg26.04+2_arm64.deb
 @ u26.aarch64 15 postgresql-15-orafce postgresql-15-orafce_4.17.1-1.pgdg26.04+1_arm64.deb pgdg 4.17.1 368.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.17.1-1.pgdg26.04+1_arm64.deb
-@ u26.aarch64 15 postgresql-15-orafce postgresql-15-orafce_4.16.13-1.pgdg26.04+1_arm64.deb pgdg 4.16.13 364.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/o/orafce/postgresql-15-orafce_4.16.13-1.pgdg26.04+1_arm64.deb
 {{< /pgext_matrix >}}
+
+## 构建
+
+您可以使用 `pig build` 命令构建 `orafce` 扩展的 RPM / DEB 包：
+
+```bash
+pig build pkg orafce         # 构建 RPM / DEB 包
+```
 
 
 ## 安装
@@ -499,7 +540,7 @@ pig repo add pgdg -u          # 添加 PGDG 仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install orafce;          # 当前活跃 PG 版本安装
+pig install orafce
 ```
 
 ```bash {tab="pig" value="pig"}

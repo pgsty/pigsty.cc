@@ -11,10 +11,10 @@ weight: 5300
     <div class="ext-card__title">Manuelreyesbravo/pg_living_assertions</div>
     <div class="ext-card__desc">https://github.com/Manuelreyesbravo/pg_living_assertions</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_living_assertions-0.5.10.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_living_assertions-0.5.11.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">pg_living_assertions-0.5.10.tar.gz</div>
-    <div class="ext-card__desc">pg_living_assertions-0.5.10.tar.gz</div>
+    <div class="ext-card__title">pg_living_assertions-0.5.11.tar.gz</div>
+    <div class="ext-card__desc">pg_living_assertions-0.5.11.tar.gz</div>
   </a>
 </div>
 
@@ -25,7 +25,7 @@ weight: 5300
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`pg_living_assertions`**](/ext/e/pg_living_assertions) | `0.5.10` | <a class="ext-badge ext-badge--cate admin" href="/ext/cate/admin">ADMIN</a> | <a class="ext-badge ext-badge--license apache20" href="/ext/license#apache20">Apache-2.0</a> | <a class="ext-badge ext-badge--lang sql" href="/ext/language#sql">SQL</a> |
+| [**`pg_living_assertions`**](/ext/e/pg_living_assertions) | `0.5.11` | <a class="ext-badge ext-badge--cate admin" href="/ext/cate/admin">ADMIN</a> | <a class="ext-badge ext-badge--license apache20" href="/ext/license#apache20">Apache-2.0</a> | <a class="ext-badge ext-badge--lang sql" href="/ext/language#sql">SQL</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -46,9 +46,9 @@ weight: 5300
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#admin) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.10` | {{< pgvers "19,18,17,16,15" >}} | `pg_living_assertions` | - |
-| [**RPM**](/ext/rpm#admin) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.10` | {{< pgvers "19,18,17,16,15" >}} | `pg_living_assertions_$v` | - |
-| [**DEB**](/ext/deb#admin) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.10` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-living-assertions` | - |
+| [**EXT**](/ext/list#admin) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.11` | {{< pgvers "19,18,17,16,15" >}} | `pg_living_assertions` | - |
+| [**RPM**](/ext/rpm#admin) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.11` | {{< pgvers "19,18,17,16,15" >}} | `pg_living_assertions_$v` | - |
+| [**DEB**](/ext/deb#admin) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.11` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-living-assertions` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -56,98 +56,98 @@ weight: 5300
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 |
-| el9.x86_64 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 |
-| el9.aarch64 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 |
-| el10.x86_64 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 |
-| el10.aarch64 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 |
-| d12.x86_64 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 |
-| d12.aarch64 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 |
-| d13.x86_64 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 |
-| d13.aarch64 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 |
-| u22.x86_64 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 |
-| u22.aarch64 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 |
-| u24.x86_64 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 |
-| u24.aarch64 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 |
-| u26.x86_64 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 |
-| u26.aarch64 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 | AVAIL PIGSTY 0.5.10 1 |
-@ el9.x86_64 19 pg_living_assertions_19 pg_living_assertions_19-0.5.10-1PGSTY.el9.noarch.rpm pigsty 0.5.10 44.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_living_assertions_19-0.5.10-1PGSTY.el9.noarch.rpm
-@ el9.aarch64 19 pg_living_assertions_19 pg_living_assertions_19-0.5.10-1PGSTY.el9.noarch.rpm pigsty 0.5.10 44.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_living_assertions_19-0.5.10-1PGSTY.el9.noarch.rpm
-@ el10.x86_64 19 pg_living_assertions_19 pg_living_assertions_19-0.5.10-1PGSTY.el10.noarch.rpm pigsty 0.5.10 44.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_living_assertions_19-0.5.10-1PGSTY.el10.noarch.rpm
-@ el10.aarch64 19 pg_living_assertions_19 pg_living_assertions_19-0.5.10-1PGSTY.el10.noarch.rpm pigsty 0.5.10 44.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_living_assertions_19-0.5.10-1PGSTY.el10.noarch.rpm
-@ d12.x86_64 19 postgresql-19-pg-living-assertions postgresql-19-pg-living-assertions_0.5.10-1PGSTY~bookworm_all.deb pigsty 0.5.10 39.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-living-assertions/postgresql-19-pg-living-assertions_0.5.10-1PGSTY~bookworm_all.deb
-@ d12.aarch64 19 postgresql-19-pg-living-assertions postgresql-19-pg-living-assertions_0.5.10-1PGSTY~bookworm_all.deb pigsty 0.5.10 39.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-living-assertions/postgresql-19-pg-living-assertions_0.5.10-1PGSTY~bookworm_all.deb
-@ d13.x86_64 19 postgresql-19-pg-living-assertions postgresql-19-pg-living-assertions_0.5.10-1PGSTY~trixie_all.deb pigsty 0.5.10 39.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-living-assertions/postgresql-19-pg-living-assertions_0.5.10-1PGSTY~trixie_all.deb
-@ d13.aarch64 19 postgresql-19-pg-living-assertions postgresql-19-pg-living-assertions_0.5.10-1PGSTY~trixie_all.deb pigsty 0.5.10 39.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-living-assertions/postgresql-19-pg-living-assertions_0.5.10-1PGSTY~trixie_all.deb
-@ u22.x86_64 19 postgresql-19-pg-living-assertions postgresql-19-pg-living-assertions_0.5.10-1PGSTY~jammy_all.deb pigsty 0.5.10 36.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-living-assertions/postgresql-19-pg-living-assertions_0.5.10-1PGSTY~jammy_all.deb
-@ u22.aarch64 19 postgresql-19-pg-living-assertions postgresql-19-pg-living-assertions_0.5.10-1PGSTY~jammy_all.deb pigsty 0.5.10 36.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-living-assertions/postgresql-19-pg-living-assertions_0.5.10-1PGSTY~jammy_all.deb
-@ u24.x86_64 19 postgresql-19-pg-living-assertions postgresql-19-pg-living-assertions_0.5.10-1PGSTY~noble_all.deb pigsty 0.5.10 35.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-living-assertions/postgresql-19-pg-living-assertions_0.5.10-1PGSTY~noble_all.deb
-@ u24.aarch64 19 postgresql-19-pg-living-assertions postgresql-19-pg-living-assertions_0.5.10-1PGSTY~noble_all.deb pigsty 0.5.10 35.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-living-assertions/postgresql-19-pg-living-assertions_0.5.10-1PGSTY~noble_all.deb
-@ u26.x86_64 19 postgresql-19-pg-living-assertions postgresql-19-pg-living-assertions_0.5.10-1PGSTY~resolute_all.deb pigsty 0.5.10 35.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-living-assertions/postgresql-19-pg-living-assertions_0.5.10-1PGSTY~resolute_all.deb
-@ u26.aarch64 19 postgresql-19-pg-living-assertions postgresql-19-pg-living-assertions_0.5.10-1PGSTY~resolute_all.deb pigsty 0.5.10 35.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-living-assertions/postgresql-19-pg-living-assertions_0.5.10-1PGSTY~resolute_all.deb
+| el9.x86_64 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 | AVAIL PIGSTY 0.5.11 1 |
+@ el9.x86_64 19 pg_living_assertions_19 pg_living_assertions_19-0.5.11-1PGSTY.el9.noarch.rpm pigsty 0.5.11 45.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_living_assertions_19-0.5.11-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 19 pg_living_assertions_19 pg_living_assertions_19-0.5.11-1PGSTY.el9.noarch.rpm pigsty 0.5.11 45.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_living_assertions_19-0.5.11-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 19 pg_living_assertions_19 pg_living_assertions_19-0.5.11-1PGSTY.el10.noarch.rpm pigsty 0.5.11 45.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_living_assertions_19-0.5.11-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 19 pg_living_assertions_19 pg_living_assertions_19-0.5.11-1PGSTY.el10.noarch.rpm pigsty 0.5.11 45.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_living_assertions_19-0.5.11-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 19 postgresql-19-pg-living-assertions postgresql-19-pg-living-assertions_0.5.11-1PGSTY~bookworm_all.deb pigsty 0.5.11 40.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-living-assertions/postgresql-19-pg-living-assertions_0.5.11-1PGSTY~bookworm_all.deb
+@ d12.aarch64 19 postgresql-19-pg-living-assertions postgresql-19-pg-living-assertions_0.5.11-1PGSTY~bookworm_all.deb pigsty 0.5.11 40.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-living-assertions/postgresql-19-pg-living-assertions_0.5.11-1PGSTY~bookworm_all.deb
+@ d13.x86_64 19 postgresql-19-pg-living-assertions postgresql-19-pg-living-assertions_0.5.11-1PGSTY~trixie_all.deb pigsty 0.5.11 40.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-living-assertions/postgresql-19-pg-living-assertions_0.5.11-1PGSTY~trixie_all.deb
+@ d13.aarch64 19 postgresql-19-pg-living-assertions postgresql-19-pg-living-assertions_0.5.11-1PGSTY~trixie_all.deb pigsty 0.5.11 40.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-living-assertions/postgresql-19-pg-living-assertions_0.5.11-1PGSTY~trixie_all.deb
+@ u22.x86_64 19 postgresql-19-pg-living-assertions postgresql-19-pg-living-assertions_0.5.11-1PGSTY~jammy_all.deb pigsty 0.5.11 36.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-living-assertions/postgresql-19-pg-living-assertions_0.5.11-1PGSTY~jammy_all.deb
+@ u22.aarch64 19 postgresql-19-pg-living-assertions postgresql-19-pg-living-assertions_0.5.11-1PGSTY~jammy_all.deb pigsty 0.5.11 36.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-living-assertions/postgresql-19-pg-living-assertions_0.5.11-1PGSTY~jammy_all.deb
+@ u24.x86_64 19 postgresql-19-pg-living-assertions postgresql-19-pg-living-assertions_0.5.11-1PGSTY~noble_all.deb pigsty 0.5.11 36.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-living-assertions/postgresql-19-pg-living-assertions_0.5.11-1PGSTY~noble_all.deb
+@ u24.aarch64 19 postgresql-19-pg-living-assertions postgresql-19-pg-living-assertions_0.5.11-1PGSTY~noble_all.deb pigsty 0.5.11 36.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-living-assertions/postgresql-19-pg-living-assertions_0.5.11-1PGSTY~noble_all.deb
+@ u26.x86_64 19 postgresql-19-pg-living-assertions postgresql-19-pg-living-assertions_0.5.11-1PGSTY~resolute_all.deb pigsty 0.5.11 36.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-living-assertions/postgresql-19-pg-living-assertions_0.5.11-1PGSTY~resolute_all.deb
+@ u26.aarch64 19 postgresql-19-pg-living-assertions postgresql-19-pg-living-assertions_0.5.11-1PGSTY~resolute_all.deb pigsty 0.5.11 36.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-living-assertions/postgresql-19-pg-living-assertions_0.5.11-1PGSTY~resolute_all.deb
 @ el8.x86_64 18 pg_living_assertions_18 pg_living_assertions_18-0.5.10-1PGSTY.el8.noarch.rpm pigsty 0.5.10 45.9KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_living_assertions_18-0.5.10-1PGSTY.el8.noarch.rpm
 @ el8.aarch64 18 pg_living_assertions_18 pg_living_assertions_18-0.5.10-1PGSTY.el8.noarch.rpm pigsty 0.5.10 45.9KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_living_assertions_18-0.5.10-1PGSTY.el8.noarch.rpm
-@ el9.x86_64 18 pg_living_assertions_18 pg_living_assertions_18-0.5.10-1PGSTY.el9.noarch.rpm pigsty 0.5.10 44.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_living_assertions_18-0.5.10-1PGSTY.el9.noarch.rpm
-@ el9.aarch64 18 pg_living_assertions_18 pg_living_assertions_18-0.5.10-1PGSTY.el9.noarch.rpm pigsty 0.5.10 44.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_living_assertions_18-0.5.10-1PGSTY.el9.noarch.rpm
-@ el10.x86_64 18 pg_living_assertions_18 pg_living_assertions_18-0.5.10-1PGSTY.el10.noarch.rpm pigsty 0.5.10 44.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_living_assertions_18-0.5.10-1PGSTY.el10.noarch.rpm
-@ el10.aarch64 18 pg_living_assertions_18 pg_living_assertions_18-0.5.10-1PGSTY.el10.noarch.rpm pigsty 0.5.10 44.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_living_assertions_18-0.5.10-1PGSTY.el10.noarch.rpm
-@ d12.x86_64 18 postgresql-18-pg-living-assertions postgresql-18-pg-living-assertions_0.5.10-1PGSTY~bookworm_all.deb pigsty 0.5.10 39.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-living-assertions/postgresql-18-pg-living-assertions_0.5.10-1PGSTY~bookworm_all.deb
-@ d12.aarch64 18 postgresql-18-pg-living-assertions postgresql-18-pg-living-assertions_0.5.10-1PGSTY~bookworm_all.deb pigsty 0.5.10 39.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-living-assertions/postgresql-18-pg-living-assertions_0.5.10-1PGSTY~bookworm_all.deb
-@ d13.x86_64 18 postgresql-18-pg-living-assertions postgresql-18-pg-living-assertions_0.5.10-1PGSTY~trixie_all.deb pigsty 0.5.10 39.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-living-assertions/postgresql-18-pg-living-assertions_0.5.10-1PGSTY~trixie_all.deb
-@ d13.aarch64 18 postgresql-18-pg-living-assertions postgresql-18-pg-living-assertions_0.5.10-1PGSTY~trixie_all.deb pigsty 0.5.10 39.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-living-assertions/postgresql-18-pg-living-assertions_0.5.10-1PGSTY~trixie_all.deb
-@ u22.x86_64 18 postgresql-18-pg-living-assertions postgresql-18-pg-living-assertions_0.5.10-1PGSTY~jammy_all.deb pigsty 0.5.10 36.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-living-assertions/postgresql-18-pg-living-assertions_0.5.10-1PGSTY~jammy_all.deb
-@ u22.aarch64 18 postgresql-18-pg-living-assertions postgresql-18-pg-living-assertions_0.5.10-1PGSTY~jammy_all.deb pigsty 0.5.10 36.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-living-assertions/postgresql-18-pg-living-assertions_0.5.10-1PGSTY~jammy_all.deb
-@ u24.x86_64 18 postgresql-18-pg-living-assertions postgresql-18-pg-living-assertions_0.5.10-1PGSTY~noble_all.deb pigsty 0.5.10 35.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-living-assertions/postgresql-18-pg-living-assertions_0.5.10-1PGSTY~noble_all.deb
-@ u24.aarch64 18 postgresql-18-pg-living-assertions postgresql-18-pg-living-assertions_0.5.10-1PGSTY~noble_all.deb pigsty 0.5.10 35.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-living-assertions/postgresql-18-pg-living-assertions_0.5.10-1PGSTY~noble_all.deb
-@ u26.x86_64 18 postgresql-18-pg-living-assertions postgresql-18-pg-living-assertions_0.5.10-1PGSTY~resolute_all.deb pigsty 0.5.10 35.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-living-assertions/postgresql-18-pg-living-assertions_0.5.10-1PGSTY~resolute_all.deb
-@ u26.aarch64 18 postgresql-18-pg-living-assertions postgresql-18-pg-living-assertions_0.5.10-1PGSTY~resolute_all.deb pigsty 0.5.10 35.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-living-assertions/postgresql-18-pg-living-assertions_0.5.10-1PGSTY~resolute_all.deb
+@ el9.x86_64 18 pg_living_assertions_18 pg_living_assertions_18-0.5.11-1PGSTY.el9.noarch.rpm pigsty 0.5.11 45.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_living_assertions_18-0.5.11-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 18 pg_living_assertions_18 pg_living_assertions_18-0.5.11-1PGSTY.el9.noarch.rpm pigsty 0.5.11 45.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_living_assertions_18-0.5.11-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 18 pg_living_assertions_18 pg_living_assertions_18-0.5.11-1PGSTY.el10.noarch.rpm pigsty 0.5.11 45.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_living_assertions_18-0.5.11-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 18 pg_living_assertions_18 pg_living_assertions_18-0.5.11-1PGSTY.el10.noarch.rpm pigsty 0.5.11 45.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_living_assertions_18-0.5.11-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 18 postgresql-18-pg-living-assertions postgresql-18-pg-living-assertions_0.5.11-1PGSTY~bookworm_all.deb pigsty 0.5.11 40.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-living-assertions/postgresql-18-pg-living-assertions_0.5.11-1PGSTY~bookworm_all.deb
+@ d12.aarch64 18 postgresql-18-pg-living-assertions postgresql-18-pg-living-assertions_0.5.11-1PGSTY~bookworm_all.deb pigsty 0.5.11 40.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-living-assertions/postgresql-18-pg-living-assertions_0.5.11-1PGSTY~bookworm_all.deb
+@ d13.x86_64 18 postgresql-18-pg-living-assertions postgresql-18-pg-living-assertions_0.5.11-1PGSTY~trixie_all.deb pigsty 0.5.11 40.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-living-assertions/postgresql-18-pg-living-assertions_0.5.11-1PGSTY~trixie_all.deb
+@ d13.aarch64 18 postgresql-18-pg-living-assertions postgresql-18-pg-living-assertions_0.5.11-1PGSTY~trixie_all.deb pigsty 0.5.11 40.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-living-assertions/postgresql-18-pg-living-assertions_0.5.11-1PGSTY~trixie_all.deb
+@ u22.x86_64 18 postgresql-18-pg-living-assertions postgresql-18-pg-living-assertions_0.5.11-1PGSTY~jammy_all.deb pigsty 0.5.11 36.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-living-assertions/postgresql-18-pg-living-assertions_0.5.11-1PGSTY~jammy_all.deb
+@ u22.aarch64 18 postgresql-18-pg-living-assertions postgresql-18-pg-living-assertions_0.5.11-1PGSTY~jammy_all.deb pigsty 0.5.11 36.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-living-assertions/postgresql-18-pg-living-assertions_0.5.11-1PGSTY~jammy_all.deb
+@ u24.x86_64 18 postgresql-18-pg-living-assertions postgresql-18-pg-living-assertions_0.5.11-1PGSTY~noble_all.deb pigsty 0.5.11 36.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-living-assertions/postgresql-18-pg-living-assertions_0.5.11-1PGSTY~noble_all.deb
+@ u24.aarch64 18 postgresql-18-pg-living-assertions postgresql-18-pg-living-assertions_0.5.11-1PGSTY~noble_all.deb pigsty 0.5.11 36.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-living-assertions/postgresql-18-pg-living-assertions_0.5.11-1PGSTY~noble_all.deb
+@ u26.x86_64 18 postgresql-18-pg-living-assertions postgresql-18-pg-living-assertions_0.5.11-1PGSTY~resolute_all.deb pigsty 0.5.11 36.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-living-assertions/postgresql-18-pg-living-assertions_0.5.11-1PGSTY~resolute_all.deb
+@ u26.aarch64 18 postgresql-18-pg-living-assertions postgresql-18-pg-living-assertions_0.5.11-1PGSTY~resolute_all.deb pigsty 0.5.11 36.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-living-assertions/postgresql-18-pg-living-assertions_0.5.11-1PGSTY~resolute_all.deb
 @ el8.x86_64 17 pg_living_assertions_17 pg_living_assertions_17-0.5.10-1PGSTY.el8.noarch.rpm pigsty 0.5.10 45.9KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_living_assertions_17-0.5.10-1PGSTY.el8.noarch.rpm
 @ el8.aarch64 17 pg_living_assertions_17 pg_living_assertions_17-0.5.10-1PGSTY.el8.noarch.rpm pigsty 0.5.10 45.9KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_living_assertions_17-0.5.10-1PGSTY.el8.noarch.rpm
-@ el9.x86_64 17 pg_living_assertions_17 pg_living_assertions_17-0.5.10-1PGSTY.el9.noarch.rpm pigsty 0.5.10 44.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_living_assertions_17-0.5.10-1PGSTY.el9.noarch.rpm
-@ el9.aarch64 17 pg_living_assertions_17 pg_living_assertions_17-0.5.10-1PGSTY.el9.noarch.rpm pigsty 0.5.10 44.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_living_assertions_17-0.5.10-1PGSTY.el9.noarch.rpm
-@ el10.x86_64 17 pg_living_assertions_17 pg_living_assertions_17-0.5.10-1PGSTY.el10.noarch.rpm pigsty 0.5.10 44.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_living_assertions_17-0.5.10-1PGSTY.el10.noarch.rpm
-@ el10.aarch64 17 pg_living_assertions_17 pg_living_assertions_17-0.5.10-1PGSTY.el10.noarch.rpm pigsty 0.5.10 44.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_living_assertions_17-0.5.10-1PGSTY.el10.noarch.rpm
-@ d12.x86_64 17 postgresql-17-pg-living-assertions postgresql-17-pg-living-assertions_0.5.10-1PGSTY~bookworm_all.deb pigsty 0.5.10 39.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-living-assertions/postgresql-17-pg-living-assertions_0.5.10-1PGSTY~bookworm_all.deb
-@ d12.aarch64 17 postgresql-17-pg-living-assertions postgresql-17-pg-living-assertions_0.5.10-1PGSTY~bookworm_all.deb pigsty 0.5.10 39.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-living-assertions/postgresql-17-pg-living-assertions_0.5.10-1PGSTY~bookworm_all.deb
-@ d13.x86_64 17 postgresql-17-pg-living-assertions postgresql-17-pg-living-assertions_0.5.10-1PGSTY~trixie_all.deb pigsty 0.5.10 39.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-living-assertions/postgresql-17-pg-living-assertions_0.5.10-1PGSTY~trixie_all.deb
-@ d13.aarch64 17 postgresql-17-pg-living-assertions postgresql-17-pg-living-assertions_0.5.10-1PGSTY~trixie_all.deb pigsty 0.5.10 39.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-living-assertions/postgresql-17-pg-living-assertions_0.5.10-1PGSTY~trixie_all.deb
-@ u22.x86_64 17 postgresql-17-pg-living-assertions postgresql-17-pg-living-assertions_0.5.10-1PGSTY~jammy_all.deb pigsty 0.5.10 36.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-living-assertions/postgresql-17-pg-living-assertions_0.5.10-1PGSTY~jammy_all.deb
-@ u22.aarch64 17 postgresql-17-pg-living-assertions postgresql-17-pg-living-assertions_0.5.10-1PGSTY~jammy_all.deb pigsty 0.5.10 36.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-living-assertions/postgresql-17-pg-living-assertions_0.5.10-1PGSTY~jammy_all.deb
-@ u24.x86_64 17 postgresql-17-pg-living-assertions postgresql-17-pg-living-assertions_0.5.10-1PGSTY~noble_all.deb pigsty 0.5.10 35.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-living-assertions/postgresql-17-pg-living-assertions_0.5.10-1PGSTY~noble_all.deb
-@ u24.aarch64 17 postgresql-17-pg-living-assertions postgresql-17-pg-living-assertions_0.5.10-1PGSTY~noble_all.deb pigsty 0.5.10 35.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-living-assertions/postgresql-17-pg-living-assertions_0.5.10-1PGSTY~noble_all.deb
-@ u26.x86_64 17 postgresql-17-pg-living-assertions postgresql-17-pg-living-assertions_0.5.10-1PGSTY~resolute_all.deb pigsty 0.5.10 35.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-living-assertions/postgresql-17-pg-living-assertions_0.5.10-1PGSTY~resolute_all.deb
-@ u26.aarch64 17 postgresql-17-pg-living-assertions postgresql-17-pg-living-assertions_0.5.10-1PGSTY~resolute_all.deb pigsty 0.5.10 35.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-living-assertions/postgresql-17-pg-living-assertions_0.5.10-1PGSTY~resolute_all.deb
+@ el9.x86_64 17 pg_living_assertions_17 pg_living_assertions_17-0.5.11-1PGSTY.el9.noarch.rpm pigsty 0.5.11 45.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_living_assertions_17-0.5.11-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 17 pg_living_assertions_17 pg_living_assertions_17-0.5.11-1PGSTY.el9.noarch.rpm pigsty 0.5.11 45.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_living_assertions_17-0.5.11-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 17 pg_living_assertions_17 pg_living_assertions_17-0.5.11-1PGSTY.el10.noarch.rpm pigsty 0.5.11 45.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_living_assertions_17-0.5.11-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 17 pg_living_assertions_17 pg_living_assertions_17-0.5.11-1PGSTY.el10.noarch.rpm pigsty 0.5.11 45.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_living_assertions_17-0.5.11-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 17 postgresql-17-pg-living-assertions postgresql-17-pg-living-assertions_0.5.11-1PGSTY~bookworm_all.deb pigsty 0.5.11 40.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-living-assertions/postgresql-17-pg-living-assertions_0.5.11-1PGSTY~bookworm_all.deb
+@ d12.aarch64 17 postgresql-17-pg-living-assertions postgresql-17-pg-living-assertions_0.5.11-1PGSTY~bookworm_all.deb pigsty 0.5.11 40.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-living-assertions/postgresql-17-pg-living-assertions_0.5.11-1PGSTY~bookworm_all.deb
+@ d13.x86_64 17 postgresql-17-pg-living-assertions postgresql-17-pg-living-assertions_0.5.11-1PGSTY~trixie_all.deb pigsty 0.5.11 40.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-living-assertions/postgresql-17-pg-living-assertions_0.5.11-1PGSTY~trixie_all.deb
+@ d13.aarch64 17 postgresql-17-pg-living-assertions postgresql-17-pg-living-assertions_0.5.11-1PGSTY~trixie_all.deb pigsty 0.5.11 40.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-living-assertions/postgresql-17-pg-living-assertions_0.5.11-1PGSTY~trixie_all.deb
+@ u22.x86_64 17 postgresql-17-pg-living-assertions postgresql-17-pg-living-assertions_0.5.11-1PGSTY~jammy_all.deb pigsty 0.5.11 36.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-living-assertions/postgresql-17-pg-living-assertions_0.5.11-1PGSTY~jammy_all.deb
+@ u22.aarch64 17 postgresql-17-pg-living-assertions postgresql-17-pg-living-assertions_0.5.11-1PGSTY~jammy_all.deb pigsty 0.5.11 36.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-living-assertions/postgresql-17-pg-living-assertions_0.5.11-1PGSTY~jammy_all.deb
+@ u24.x86_64 17 postgresql-17-pg-living-assertions postgresql-17-pg-living-assertions_0.5.11-1PGSTY~noble_all.deb pigsty 0.5.11 36.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-living-assertions/postgresql-17-pg-living-assertions_0.5.11-1PGSTY~noble_all.deb
+@ u24.aarch64 17 postgresql-17-pg-living-assertions postgresql-17-pg-living-assertions_0.5.11-1PGSTY~noble_all.deb pigsty 0.5.11 36.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-living-assertions/postgresql-17-pg-living-assertions_0.5.11-1PGSTY~noble_all.deb
+@ u26.x86_64 17 postgresql-17-pg-living-assertions postgresql-17-pg-living-assertions_0.5.11-1PGSTY~resolute_all.deb pigsty 0.5.11 36.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-living-assertions/postgresql-17-pg-living-assertions_0.5.11-1PGSTY~resolute_all.deb
+@ u26.aarch64 17 postgresql-17-pg-living-assertions postgresql-17-pg-living-assertions_0.5.11-1PGSTY~resolute_all.deb pigsty 0.5.11 36.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-living-assertions/postgresql-17-pg-living-assertions_0.5.11-1PGSTY~resolute_all.deb
 @ el8.x86_64 16 pg_living_assertions_16 pg_living_assertions_16-0.5.10-1PGSTY.el8.noarch.rpm pigsty 0.5.10 45.9KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_living_assertions_16-0.5.10-1PGSTY.el8.noarch.rpm
 @ el8.aarch64 16 pg_living_assertions_16 pg_living_assertions_16-0.5.10-1PGSTY.el8.noarch.rpm pigsty 0.5.10 45.9KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_living_assertions_16-0.5.10-1PGSTY.el8.noarch.rpm
-@ el9.x86_64 16 pg_living_assertions_16 pg_living_assertions_16-0.5.10-1PGSTY.el9.noarch.rpm pigsty 0.5.10 44.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_living_assertions_16-0.5.10-1PGSTY.el9.noarch.rpm
-@ el9.aarch64 16 pg_living_assertions_16 pg_living_assertions_16-0.5.10-1PGSTY.el9.noarch.rpm pigsty 0.5.10 44.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_living_assertions_16-0.5.10-1PGSTY.el9.noarch.rpm
-@ el10.x86_64 16 pg_living_assertions_16 pg_living_assertions_16-0.5.10-1PGSTY.el10.noarch.rpm pigsty 0.5.10 44.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_living_assertions_16-0.5.10-1PGSTY.el10.noarch.rpm
-@ el10.aarch64 16 pg_living_assertions_16 pg_living_assertions_16-0.5.10-1PGSTY.el10.noarch.rpm pigsty 0.5.10 44.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_living_assertions_16-0.5.10-1PGSTY.el10.noarch.rpm
-@ d12.x86_64 16 postgresql-16-pg-living-assertions postgresql-16-pg-living-assertions_0.5.10-1PGSTY~bookworm_all.deb pigsty 0.5.10 39.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-living-assertions/postgresql-16-pg-living-assertions_0.5.10-1PGSTY~bookworm_all.deb
-@ d12.aarch64 16 postgresql-16-pg-living-assertions postgresql-16-pg-living-assertions_0.5.10-1PGSTY~bookworm_all.deb pigsty 0.5.10 39.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-living-assertions/postgresql-16-pg-living-assertions_0.5.10-1PGSTY~bookworm_all.deb
-@ d13.x86_64 16 postgresql-16-pg-living-assertions postgresql-16-pg-living-assertions_0.5.10-1PGSTY~trixie_all.deb pigsty 0.5.10 39.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-living-assertions/postgresql-16-pg-living-assertions_0.5.10-1PGSTY~trixie_all.deb
-@ d13.aarch64 16 postgresql-16-pg-living-assertions postgresql-16-pg-living-assertions_0.5.10-1PGSTY~trixie_all.deb pigsty 0.5.10 39.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-living-assertions/postgresql-16-pg-living-assertions_0.5.10-1PGSTY~trixie_all.deb
-@ u22.x86_64 16 postgresql-16-pg-living-assertions postgresql-16-pg-living-assertions_0.5.10-1PGSTY~jammy_all.deb pigsty 0.5.10 36.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-living-assertions/postgresql-16-pg-living-assertions_0.5.10-1PGSTY~jammy_all.deb
-@ u22.aarch64 16 postgresql-16-pg-living-assertions postgresql-16-pg-living-assertions_0.5.10-1PGSTY~jammy_all.deb pigsty 0.5.10 36.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-living-assertions/postgresql-16-pg-living-assertions_0.5.10-1PGSTY~jammy_all.deb
-@ u24.x86_64 16 postgresql-16-pg-living-assertions postgresql-16-pg-living-assertions_0.5.10-1PGSTY~noble_all.deb pigsty 0.5.10 35.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-living-assertions/postgresql-16-pg-living-assertions_0.5.10-1PGSTY~noble_all.deb
-@ u24.aarch64 16 postgresql-16-pg-living-assertions postgresql-16-pg-living-assertions_0.5.10-1PGSTY~noble_all.deb pigsty 0.5.10 35.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-living-assertions/postgresql-16-pg-living-assertions_0.5.10-1PGSTY~noble_all.deb
-@ u26.x86_64 16 postgresql-16-pg-living-assertions postgresql-16-pg-living-assertions_0.5.10-1PGSTY~resolute_all.deb pigsty 0.5.10 35.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-living-assertions/postgresql-16-pg-living-assertions_0.5.10-1PGSTY~resolute_all.deb
-@ u26.aarch64 16 postgresql-16-pg-living-assertions postgresql-16-pg-living-assertions_0.5.10-1PGSTY~resolute_all.deb pigsty 0.5.10 35.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-living-assertions/postgresql-16-pg-living-assertions_0.5.10-1PGSTY~resolute_all.deb
+@ el9.x86_64 16 pg_living_assertions_16 pg_living_assertions_16-0.5.11-1PGSTY.el9.noarch.rpm pigsty 0.5.11 45.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_living_assertions_16-0.5.11-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 16 pg_living_assertions_16 pg_living_assertions_16-0.5.11-1PGSTY.el9.noarch.rpm pigsty 0.5.11 45.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_living_assertions_16-0.5.11-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 16 pg_living_assertions_16 pg_living_assertions_16-0.5.11-1PGSTY.el10.noarch.rpm pigsty 0.5.11 45.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_living_assertions_16-0.5.11-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 16 pg_living_assertions_16 pg_living_assertions_16-0.5.11-1PGSTY.el10.noarch.rpm pigsty 0.5.11 45.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_living_assertions_16-0.5.11-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 16 postgresql-16-pg-living-assertions postgresql-16-pg-living-assertions_0.5.11-1PGSTY~bookworm_all.deb pigsty 0.5.11 40.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-living-assertions/postgresql-16-pg-living-assertions_0.5.11-1PGSTY~bookworm_all.deb
+@ d12.aarch64 16 postgresql-16-pg-living-assertions postgresql-16-pg-living-assertions_0.5.11-1PGSTY~bookworm_all.deb pigsty 0.5.11 40.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-living-assertions/postgresql-16-pg-living-assertions_0.5.11-1PGSTY~bookworm_all.deb
+@ d13.x86_64 16 postgresql-16-pg-living-assertions postgresql-16-pg-living-assertions_0.5.11-1PGSTY~trixie_all.deb pigsty 0.5.11 40.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-living-assertions/postgresql-16-pg-living-assertions_0.5.11-1PGSTY~trixie_all.deb
+@ d13.aarch64 16 postgresql-16-pg-living-assertions postgresql-16-pg-living-assertions_0.5.11-1PGSTY~trixie_all.deb pigsty 0.5.11 40.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-living-assertions/postgresql-16-pg-living-assertions_0.5.11-1PGSTY~trixie_all.deb
+@ u22.x86_64 16 postgresql-16-pg-living-assertions postgresql-16-pg-living-assertions_0.5.11-1PGSTY~jammy_all.deb pigsty 0.5.11 36.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-living-assertions/postgresql-16-pg-living-assertions_0.5.11-1PGSTY~jammy_all.deb
+@ u22.aarch64 16 postgresql-16-pg-living-assertions postgresql-16-pg-living-assertions_0.5.11-1PGSTY~jammy_all.deb pigsty 0.5.11 36.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-living-assertions/postgresql-16-pg-living-assertions_0.5.11-1PGSTY~jammy_all.deb
+@ u24.x86_64 16 postgresql-16-pg-living-assertions postgresql-16-pg-living-assertions_0.5.11-1PGSTY~noble_all.deb pigsty 0.5.11 36.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-living-assertions/postgresql-16-pg-living-assertions_0.5.11-1PGSTY~noble_all.deb
+@ u24.aarch64 16 postgresql-16-pg-living-assertions postgresql-16-pg-living-assertions_0.5.11-1PGSTY~noble_all.deb pigsty 0.5.11 36.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-living-assertions/postgresql-16-pg-living-assertions_0.5.11-1PGSTY~noble_all.deb
+@ u26.x86_64 16 postgresql-16-pg-living-assertions postgresql-16-pg-living-assertions_0.5.11-1PGSTY~resolute_all.deb pigsty 0.5.11 36.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-living-assertions/postgresql-16-pg-living-assertions_0.5.11-1PGSTY~resolute_all.deb
+@ u26.aarch64 16 postgresql-16-pg-living-assertions postgresql-16-pg-living-assertions_0.5.11-1PGSTY~resolute_all.deb pigsty 0.5.11 36.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-living-assertions/postgresql-16-pg-living-assertions_0.5.11-1PGSTY~resolute_all.deb
 @ el8.x86_64 15 pg_living_assertions_15 pg_living_assertions_15-0.5.10-1PGSTY.el8.noarch.rpm pigsty 0.5.10 45.9KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_living_assertions_15-0.5.10-1PGSTY.el8.noarch.rpm
 @ el8.aarch64 15 pg_living_assertions_15 pg_living_assertions_15-0.5.10-1PGSTY.el8.noarch.rpm pigsty 0.5.10 45.9KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_living_assertions_15-0.5.10-1PGSTY.el8.noarch.rpm
-@ el9.x86_64 15 pg_living_assertions_15 pg_living_assertions_15-0.5.10-1PGSTY.el9.noarch.rpm pigsty 0.5.10 44.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_living_assertions_15-0.5.10-1PGSTY.el9.noarch.rpm
-@ el9.aarch64 15 pg_living_assertions_15 pg_living_assertions_15-0.5.10-1PGSTY.el9.noarch.rpm pigsty 0.5.10 44.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_living_assertions_15-0.5.10-1PGSTY.el9.noarch.rpm
-@ el10.x86_64 15 pg_living_assertions_15 pg_living_assertions_15-0.5.10-1PGSTY.el10.noarch.rpm pigsty 0.5.10 44.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_living_assertions_15-0.5.10-1PGSTY.el10.noarch.rpm
-@ el10.aarch64 15 pg_living_assertions_15 pg_living_assertions_15-0.5.10-1PGSTY.el10.noarch.rpm pigsty 0.5.10 44.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_living_assertions_15-0.5.10-1PGSTY.el10.noarch.rpm
-@ d12.x86_64 15 postgresql-15-pg-living-assertions postgresql-15-pg-living-assertions_0.5.10-1PGSTY~bookworm_all.deb pigsty 0.5.10 39.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-living-assertions/postgresql-15-pg-living-assertions_0.5.10-1PGSTY~bookworm_all.deb
-@ d12.aarch64 15 postgresql-15-pg-living-assertions postgresql-15-pg-living-assertions_0.5.10-1PGSTY~bookworm_all.deb pigsty 0.5.10 39.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-living-assertions/postgresql-15-pg-living-assertions_0.5.10-1PGSTY~bookworm_all.deb
-@ d13.x86_64 15 postgresql-15-pg-living-assertions postgresql-15-pg-living-assertions_0.5.10-1PGSTY~trixie_all.deb pigsty 0.5.10 39.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-living-assertions/postgresql-15-pg-living-assertions_0.5.10-1PGSTY~trixie_all.deb
-@ d13.aarch64 15 postgresql-15-pg-living-assertions postgresql-15-pg-living-assertions_0.5.10-1PGSTY~trixie_all.deb pigsty 0.5.10 39.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-living-assertions/postgresql-15-pg-living-assertions_0.5.10-1PGSTY~trixie_all.deb
-@ u22.x86_64 15 postgresql-15-pg-living-assertions postgresql-15-pg-living-assertions_0.5.10-1PGSTY~jammy_all.deb pigsty 0.5.10 36.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-living-assertions/postgresql-15-pg-living-assertions_0.5.10-1PGSTY~jammy_all.deb
-@ u22.aarch64 15 postgresql-15-pg-living-assertions postgresql-15-pg-living-assertions_0.5.10-1PGSTY~jammy_all.deb pigsty 0.5.10 36.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-living-assertions/postgresql-15-pg-living-assertions_0.5.10-1PGSTY~jammy_all.deb
-@ u24.x86_64 15 postgresql-15-pg-living-assertions postgresql-15-pg-living-assertions_0.5.10-1PGSTY~noble_all.deb pigsty 0.5.10 35.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-living-assertions/postgresql-15-pg-living-assertions_0.5.10-1PGSTY~noble_all.deb
-@ u24.aarch64 15 postgresql-15-pg-living-assertions postgresql-15-pg-living-assertions_0.5.10-1PGSTY~noble_all.deb pigsty 0.5.10 35.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-living-assertions/postgresql-15-pg-living-assertions_0.5.10-1PGSTY~noble_all.deb
-@ u26.x86_64 15 postgresql-15-pg-living-assertions postgresql-15-pg-living-assertions_0.5.10-1PGSTY~resolute_all.deb pigsty 0.5.10 35.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-living-assertions/postgresql-15-pg-living-assertions_0.5.10-1PGSTY~resolute_all.deb
-@ u26.aarch64 15 postgresql-15-pg-living-assertions postgresql-15-pg-living-assertions_0.5.10-1PGSTY~resolute_all.deb pigsty 0.5.10 35.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-living-assertions/postgresql-15-pg-living-assertions_0.5.10-1PGSTY~resolute_all.deb
+@ el9.x86_64 15 pg_living_assertions_15 pg_living_assertions_15-0.5.11-1PGSTY.el9.noarch.rpm pigsty 0.5.11 45.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_living_assertions_15-0.5.11-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 15 pg_living_assertions_15 pg_living_assertions_15-0.5.11-1PGSTY.el9.noarch.rpm pigsty 0.5.11 45.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_living_assertions_15-0.5.11-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 15 pg_living_assertions_15 pg_living_assertions_15-0.5.11-1PGSTY.el10.noarch.rpm pigsty 0.5.11 45.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_living_assertions_15-0.5.11-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 15 pg_living_assertions_15 pg_living_assertions_15-0.5.11-1PGSTY.el10.noarch.rpm pigsty 0.5.11 45.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_living_assertions_15-0.5.11-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 15 postgresql-15-pg-living-assertions postgresql-15-pg-living-assertions_0.5.11-1PGSTY~bookworm_all.deb pigsty 0.5.11 40.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-living-assertions/postgresql-15-pg-living-assertions_0.5.11-1PGSTY~bookworm_all.deb
+@ d12.aarch64 15 postgresql-15-pg-living-assertions postgresql-15-pg-living-assertions_0.5.11-1PGSTY~bookworm_all.deb pigsty 0.5.11 40.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-living-assertions/postgresql-15-pg-living-assertions_0.5.11-1PGSTY~bookworm_all.deb
+@ d13.x86_64 15 postgresql-15-pg-living-assertions postgresql-15-pg-living-assertions_0.5.11-1PGSTY~trixie_all.deb pigsty 0.5.11 40.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-living-assertions/postgresql-15-pg-living-assertions_0.5.11-1PGSTY~trixie_all.deb
+@ d13.aarch64 15 postgresql-15-pg-living-assertions postgresql-15-pg-living-assertions_0.5.11-1PGSTY~trixie_all.deb pigsty 0.5.11 40.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-living-assertions/postgresql-15-pg-living-assertions_0.5.11-1PGSTY~trixie_all.deb
+@ u22.x86_64 15 postgresql-15-pg-living-assertions postgresql-15-pg-living-assertions_0.5.11-1PGSTY~jammy_all.deb pigsty 0.5.11 36.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-living-assertions/postgresql-15-pg-living-assertions_0.5.11-1PGSTY~jammy_all.deb
+@ u22.aarch64 15 postgresql-15-pg-living-assertions postgresql-15-pg-living-assertions_0.5.11-1PGSTY~jammy_all.deb pigsty 0.5.11 36.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-living-assertions/postgresql-15-pg-living-assertions_0.5.11-1PGSTY~jammy_all.deb
+@ u24.x86_64 15 postgresql-15-pg-living-assertions postgresql-15-pg-living-assertions_0.5.11-1PGSTY~noble_all.deb pigsty 0.5.11 36.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-living-assertions/postgresql-15-pg-living-assertions_0.5.11-1PGSTY~noble_all.deb
+@ u24.aarch64 15 postgresql-15-pg-living-assertions postgresql-15-pg-living-assertions_0.5.11-1PGSTY~noble_all.deb pigsty 0.5.11 36.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-living-assertions/postgresql-15-pg-living-assertions_0.5.11-1PGSTY~noble_all.deb
+@ u26.x86_64 15 postgresql-15-pg-living-assertions postgresql-15-pg-living-assertions_0.5.11-1PGSTY~resolute_all.deb pigsty 0.5.11 36.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-living-assertions/postgresql-15-pg-living-assertions_0.5.11-1PGSTY~resolute_all.deb
+@ u26.aarch64 15 postgresql-15-pg-living-assertions postgresql-15-pg-living-assertions_0.5.11-1PGSTY~resolute_all.deb pigsty 0.5.11 36.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-living-assertions/postgresql-15-pg-living-assertions_0.5.11-1PGSTY~resolute_all.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -170,7 +170,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_living_assertions;          # 当前活跃 PG 版本安装
+pig install pg_living_assertions
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -208,12 +208,13 @@ CREATE EXTENSION pg_living_assertions;
 
 来源：
 
-- [README.md](https://api.pgxn.org/src/pg_living_assertions/pg_living_assertions-0.5.10/README.md)
-- [pg_living_assertions.control](https://api.pgxn.org/src/pg_living_assertions/pg_living_assertions-0.5.10/pg_living_assertions.control)
-- [CHANGELOG.md](https://api.pgxn.org/src/pg_living_assertions/pg_living_assertions-0.5.10/CHANGELOG.md)
-- [pg_living_assertions--0.5.9--0.5.10.sql](https://api.pgxn.org/src/pg_living_assertions/pg_living_assertions-0.5.10/pg_living_assertions--0.5.9--0.5.10.sql)
+- [README.md](https://api.pgxn.org/src/pg_living_assertions/pg_living_assertions-0.5.11/README.md)
+- [pg_living_assertions.control](https://api.pgxn.org/src/pg_living_assertions/pg_living_assertions-0.5.11/pg_living_assertions.control)
+- [CHANGELOG.md](https://api.pgxn.org/src/pg_living_assertions/pg_living_assertions-0.5.11/CHANGELOG.md)
+- [pg_living_assertions--0.5.9--0.5.10.sql](https://api.pgxn.org/src/pg_living_assertions/pg_living_assertions-0.5.11/pg_living_assertions--0.5.9--0.5.10.sql)
+- [pg_living_assertions--0.5.10--0.5.11.sql](https://api.pgxn.org/src/pg_living_assertions/pg_living_assertions-0.5.11/pg_living_assertions--0.5.10--0.5.11.sql)
 
-`pg_living_assertions` 0.5.10 保存具名 SQL 断言、结果与替换历史。检查按需运行，并非每次写入都执行的约束。这是无需预加载的纯 SQL 扩展。
+`pg_living_assertions` 0.5.11 保存具名 SQL 断言、结果与替换历史。检查按需运行，并非每次写入都执行的约束。这是无需预加载的纯 SQL 扩展。
 
 ### 核心用法
 
@@ -233,3 +234,7 @@ SELECT name, state, age FROM living_assertions.status;
 ### 0.5.10 的角色隔离
 
 0.5.10 在需要角色隔离时，将检查放入由记录作者拥有的临时 `SECURITY DEFINER` 函数。PostgreSQL 会拒绝在该执行环境中重置角色或会话授权；函数与只读检查在同一子事务中创建并回滚。需要该执行环境时，作者必须拥有数据库的 `TEMP` 权限，调用者仍须有权代理该作者。`SECURITY DEFINER` 调用者现可凭此权限执行其他作者的检查。这修复了 0.5.8/0.5.9 中重置角色的逃逸路径，但不会使外部副作用变得安全。
+
+### 当前兼容性
+
+0.5.11 更新文档及已测试的兼容性，不改变 SQL 对象。上游记录的范围为 PostgreSQL 11–19。提供的 0.5.10 至 0.5.11 SQL 升级只推进扩展版本，上述角色权限与依赖要求继续适用。

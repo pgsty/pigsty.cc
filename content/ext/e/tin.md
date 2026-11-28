@@ -45,9 +45,9 @@ weight: 2310
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.0.6` | {{< pgvers "18,17" >}} | `lead` | - |
-| [**RPM**](/ext/rpm#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.0.6` | {{< pgvers "17,18" >}} | `lead_$v` | - |
-| [**DEB**](/ext/deb#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.0.6` | {{< pgvers "17,18" >}} | `postgresql-$v-lead` | - |
+| [**EXT**](/ext/list#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.0.6` | {{< pgvers "19,18,17" >}} | `lead` | - |
+| [**RPM**](/ext/rpm#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.0.6` | {{< pgvers "17,18,19" >}} | `lead_$v` | - |
+| [**DEB**](/ext/deb#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.0.6` | {{< pgvers "17,18,19" >}} | `postgresql-$v-lead` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,52 +55,66 @@ weight: 2310
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| el9.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| el9.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| el10.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| el10.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d12.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d12.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d13.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d13.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u22.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u22.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u24.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u24.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u26.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u26.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el9.x86_64 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el9.aarch64 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el10.x86_64 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el10.aarch64 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d12.x86_64 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d12.aarch64 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d13.x86_64 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d13.aarch64 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u22.x86_64 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u22.aarch64 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u24.x86_64 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u24.aarch64 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u26.x86_64 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u26.aarch64 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+@ el9.x86_64 19 lead_19 lead_19-1.0.6-2PGSTY.el9.x86_64.rpm pigsty 1.0.6 2.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/lead_19-1.0.6-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 lead_19 lead_19-1.0.6-2PGSTY.el9.aarch64.rpm pigsty 1.0.6 2.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/lead_19-1.0.6-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 lead_19 lead_19-1.0.6-2PGSTY.el10.x86_64.rpm pigsty 1.0.6 2.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/lead_19-1.0.6-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 lead_19 lead_19-1.0.6-2PGSTY.el10.aarch64.rpm pigsty 1.0.6 2.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/lead_19-1.0.6-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-lead postgresql-19-lead_1.0.6-2PGSTY~bookworm_amd64.deb pigsty 1.0.6 1.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/l/lead/postgresql-19-lead_1.0.6-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-lead postgresql-19-lead_1.0.6-2PGSTY~bookworm_arm64.deb pigsty 1.0.6 1.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/l/lead/postgresql-19-lead_1.0.6-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-lead postgresql-19-lead_1.0.6-2PGSTY~trixie_amd64.deb pigsty 1.0.6 1.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/l/lead/postgresql-19-lead_1.0.6-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-lead postgresql-19-lead_1.0.6-2PGSTY~trixie_arm64.deb pigsty 1.0.6 1.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/l/lead/postgresql-19-lead_1.0.6-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-lead postgresql-19-lead_1.0.6-2PGSTY~jammy_amd64.deb pigsty 1.0.6 1.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/l/lead/postgresql-19-lead_1.0.6-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-lead postgresql-19-lead_1.0.6-2PGSTY~jammy_arm64.deb pigsty 1.0.6 1.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/l/lead/postgresql-19-lead_1.0.6-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-lead postgresql-19-lead_1.0.6-2PGSTY~noble_amd64.deb pigsty 1.0.6 1.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/l/lead/postgresql-19-lead_1.0.6-2PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-lead postgresql-19-lead_1.0.6-2PGSTY~noble_arm64.deb pigsty 1.0.6 1.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/l/lead/postgresql-19-lead_1.0.6-2PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-lead postgresql-19-lead_1.0.6-2PGSTY~resolute_amd64.deb pigsty 1.0.6 1.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/l/lead/postgresql-19-lead_1.0.6-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-lead postgresql-19-lead_1.0.6-2PGSTY~resolute_arm64.deb pigsty 1.0.6 1.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/l/lead/postgresql-19-lead_1.0.6-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 lead_18 lead_18-1.0.6-1PGSTY.el8.x86_64.rpm pigsty 1.0.6 2.3MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/lead_18-1.0.6-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 lead_18 lead_18-1.0.6-1PGSTY.el8.aarch64.rpm pigsty 1.0.6 2.0MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/lead_18-1.0.6-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 lead_18 lead_18-1.0.6-1PGSTY.el9.x86_64.rpm pigsty 1.0.6 2.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/lead_18-1.0.6-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 lead_18 lead_18-1.0.6-1PGSTY.el9.aarch64.rpm pigsty 1.0.6 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/lead_18-1.0.6-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 lead_18 lead_18-1.0.6-1PGSTY.el10.x86_64.rpm pigsty 1.0.6 2.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/lead_18-1.0.6-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 lead_18 lead_18-1.0.6-1PGSTY.el10.aarch64.rpm pigsty 1.0.6 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/lead_18-1.0.6-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-lead postgresql-18-lead_1.0.6-1PGSTY~bookworm_amd64.deb pigsty 1.0.6 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/l/lead/postgresql-18-lead_1.0.6-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-lead postgresql-18-lead_1.0.6-1PGSTY~bookworm_arm64.deb pigsty 1.0.6 1.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/l/lead/postgresql-18-lead_1.0.6-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-lead postgresql-18-lead_1.0.6-1PGSTY~trixie_amd64.deb pigsty 1.0.6 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/l/lead/postgresql-18-lead_1.0.6-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-lead postgresql-18-lead_1.0.6-1PGSTY~trixie_arm64.deb pigsty 1.0.6 1.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/l/lead/postgresql-18-lead_1.0.6-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-lead postgresql-18-lead_1.0.6-1PGSTY~jammy_amd64.deb pigsty 1.0.6 2.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/l/lead/postgresql-18-lead_1.0.6-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-lead postgresql-18-lead_1.0.6-1PGSTY~jammy_arm64.deb pigsty 1.0.6 2.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/l/lead/postgresql-18-lead_1.0.6-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-lead postgresql-18-lead_1.0.6-1PGSTY~noble_amd64.deb pigsty 1.0.6 2.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/l/lead/postgresql-18-lead_1.0.6-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-lead postgresql-18-lead_1.0.6-1PGSTY~noble_arm64.deb pigsty 1.0.6 2.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/l/lead/postgresql-18-lead_1.0.6-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-lead postgresql-18-lead_1.0.6-1PGSTY~resolute_amd64.deb pigsty 1.0.6 2.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/l/lead/postgresql-18-lead_1.0.6-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-lead postgresql-18-lead_1.0.6-1PGSTY~resolute_arm64.deb pigsty 1.0.6 2.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/l/lead/postgresql-18-lead_1.0.6-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 lead_18 lead_18-1.0.6-2PGSTY.el9.x86_64.rpm pigsty 1.0.6 2.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/lead_18-1.0.6-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 lead_18 lead_18-1.0.6-2PGSTY.el9.aarch64.rpm pigsty 1.0.6 2.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/lead_18-1.0.6-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 lead_18 lead_18-1.0.6-2PGSTY.el10.x86_64.rpm pigsty 1.0.6 2.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/lead_18-1.0.6-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 lead_18 lead_18-1.0.6-2PGSTY.el10.aarch64.rpm pigsty 1.0.6 2.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/lead_18-1.0.6-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-lead postgresql-18-lead_1.0.6-2PGSTY~bookworm_amd64.deb pigsty 1.0.6 1.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/l/lead/postgresql-18-lead_1.0.6-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-lead postgresql-18-lead_1.0.6-2PGSTY~bookworm_arm64.deb pigsty 1.0.6 1.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/l/lead/postgresql-18-lead_1.0.6-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-lead postgresql-18-lead_1.0.6-2PGSTY~trixie_amd64.deb pigsty 1.0.6 1.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/l/lead/postgresql-18-lead_1.0.6-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-lead postgresql-18-lead_1.0.6-2PGSTY~trixie_arm64.deb pigsty 1.0.6 1.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/l/lead/postgresql-18-lead_1.0.6-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-lead postgresql-18-lead_1.0.6-2PGSTY~jammy_amd64.deb pigsty 1.0.6 1.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/l/lead/postgresql-18-lead_1.0.6-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-lead postgresql-18-lead_1.0.6-2PGSTY~jammy_arm64.deb pigsty 1.0.6 1.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/l/lead/postgresql-18-lead_1.0.6-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-lead postgresql-18-lead_1.0.6-2PGSTY~noble_amd64.deb pigsty 1.0.6 1.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/l/lead/postgresql-18-lead_1.0.6-2PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-lead postgresql-18-lead_1.0.6-2PGSTY~noble_arm64.deb pigsty 1.0.6 1.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/l/lead/postgresql-18-lead_1.0.6-2PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-lead postgresql-18-lead_1.0.6-2PGSTY~resolute_amd64.deb pigsty 1.0.6 1.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/l/lead/postgresql-18-lead_1.0.6-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-lead postgresql-18-lead_1.0.6-2PGSTY~resolute_arm64.deb pigsty 1.0.6 1.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/l/lead/postgresql-18-lead_1.0.6-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 lead_17 lead_17-1.0.6-1PGSTY.el8.x86_64.rpm pigsty 1.0.6 2.3MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/lead_17-1.0.6-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 lead_17 lead_17-1.0.6-1PGSTY.el8.aarch64.rpm pigsty 1.0.6 2.0MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/lead_17-1.0.6-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 lead_17 lead_17-1.0.6-1PGSTY.el9.x86_64.rpm pigsty 1.0.6 2.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/lead_17-1.0.6-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 lead_17 lead_17-1.0.6-1PGSTY.el9.aarch64.rpm pigsty 1.0.6 2.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/lead_17-1.0.6-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 lead_17 lead_17-1.0.6-1PGSTY.el10.x86_64.rpm pigsty 1.0.6 2.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/lead_17-1.0.6-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 lead_17 lead_17-1.0.6-1PGSTY.el10.aarch64.rpm pigsty 1.0.6 2.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/lead_17-1.0.6-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-lead postgresql-17-lead_1.0.6-1PGSTY~bookworm_amd64.deb pigsty 1.0.6 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/l/lead/postgresql-17-lead_1.0.6-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-lead postgresql-17-lead_1.0.6-1PGSTY~bookworm_arm64.deb pigsty 1.0.6 1.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/l/lead/postgresql-17-lead_1.0.6-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-lead postgresql-17-lead_1.0.6-1PGSTY~trixie_amd64.deb pigsty 1.0.6 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/l/lead/postgresql-17-lead_1.0.6-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-lead postgresql-17-lead_1.0.6-1PGSTY~trixie_arm64.deb pigsty 1.0.6 1.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/l/lead/postgresql-17-lead_1.0.6-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-lead postgresql-17-lead_1.0.6-1PGSTY~jammy_amd64.deb pigsty 1.0.6 2.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/l/lead/postgresql-17-lead_1.0.6-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-lead postgresql-17-lead_1.0.6-1PGSTY~jammy_arm64.deb pigsty 1.0.6 2.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/l/lead/postgresql-17-lead_1.0.6-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-lead postgresql-17-lead_1.0.6-1PGSTY~noble_amd64.deb pigsty 1.0.6 2.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/l/lead/postgresql-17-lead_1.0.6-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-lead postgresql-17-lead_1.0.6-1PGSTY~noble_arm64.deb pigsty 1.0.6 2.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/l/lead/postgresql-17-lead_1.0.6-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-lead postgresql-17-lead_1.0.6-1PGSTY~resolute_amd64.deb pigsty 1.0.6 2.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/l/lead/postgresql-17-lead_1.0.6-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-lead postgresql-17-lead_1.0.6-1PGSTY~resolute_arm64.deb pigsty 1.0.6 2.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/l/lead/postgresql-17-lead_1.0.6-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 lead_17 lead_17-1.0.6-2PGSTY.el9.x86_64.rpm pigsty 1.0.6 2.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/lead_17-1.0.6-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 lead_17 lead_17-1.0.6-2PGSTY.el9.aarch64.rpm pigsty 1.0.6 2.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/lead_17-1.0.6-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 lead_17 lead_17-1.0.6-2PGSTY.el10.x86_64.rpm pigsty 1.0.6 2.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/lead_17-1.0.6-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 lead_17 lead_17-1.0.6-2PGSTY.el10.aarch64.rpm pigsty 1.0.6 2.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/lead_17-1.0.6-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-lead postgresql-17-lead_1.0.6-2PGSTY~bookworm_amd64.deb pigsty 1.0.6 1.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/l/lead/postgresql-17-lead_1.0.6-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-lead postgresql-17-lead_1.0.6-2PGSTY~bookworm_arm64.deb pigsty 1.0.6 1.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/l/lead/postgresql-17-lead_1.0.6-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-lead postgresql-17-lead_1.0.6-2PGSTY~trixie_amd64.deb pigsty 1.0.6 1.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/l/lead/postgresql-17-lead_1.0.6-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-lead postgresql-17-lead_1.0.6-2PGSTY~trixie_arm64.deb pigsty 1.0.6 1.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/l/lead/postgresql-17-lead_1.0.6-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-lead postgresql-17-lead_1.0.6-2PGSTY~jammy_amd64.deb pigsty 1.0.6 1.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/l/lead/postgresql-17-lead_1.0.6-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-lead postgresql-17-lead_1.0.6-2PGSTY~jammy_arm64.deb pigsty 1.0.6 1.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/l/lead/postgresql-17-lead_1.0.6-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-lead postgresql-17-lead_1.0.6-2PGSTY~noble_amd64.deb pigsty 1.0.6 1.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/l/lead/postgresql-17-lead_1.0.6-2PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-lead postgresql-17-lead_1.0.6-2PGSTY~noble_arm64.deb pigsty 1.0.6 1.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/l/lead/postgresql-17-lead_1.0.6-2PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-lead postgresql-17-lead_1.0.6-2PGSTY~resolute_amd64.deb pigsty 1.0.6 1.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/l/lead/postgresql-17-lead_1.0.6-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-lead postgresql-17-lead_1.0.6-2PGSTY~resolute_arm64.deb pigsty 1.0.6 1.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/l/lead/postgresql-17-lead_1.0.6-2PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -123,20 +137,23 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install lead;          # 当前活跃 PG 版本安装
+pig install lead
 ```
 
 ```bash {tab="pig" value="pig"}
+pig ext install -y lead -v 19  # PG 19
 pig ext install -y lead -v 18  # PG 18
 pig ext install -y lead -v 17  # PG 17
 ```
 
 ```bash {tab="dnf" value="dnf"}
+dnf install -y lead_19       # PG 19
 dnf install -y lead_18       # PG 18
 dnf install -y lead_17       # PG 17
 ```
 
 ```bash {tab="apt" value="apt"}
+apt install -y postgresql-19-lead   # PG 19
 apt install -y postgresql-18-lead   # PG 18
 apt install -y postgresql-17-lead   # PG 17
 ```

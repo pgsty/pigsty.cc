@@ -5,7 +5,7 @@ description: "需要动态加载的 PostgreSQL 扩展"
 weight: 10
 ---
 
-以下 **137** 个扩展需要在 [`shared_preload_libraries`](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES) 中动态加载，才能正常使用。
+以下 **138** 个扩展需要在 [`shared_preload_libraries`](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES) 中动态加载，才能正常使用。
 
 也就是说，您需要修改 PostgreSQL 配置文件 `postgresql.conf` 中的 [`shared_preload_libraries`](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES) 参数，将扩展的库名添加进去，然后重启数据库才能生效。
 
@@ -48,7 +48,7 @@ weight: 10
 | [`pg_hint_plan`](/ext/e/pg_hint_plan) | `pg_hint_plan` | 添加强制指定执行计划的能力 |
 | [`plan_filter`](/ext/e/plan_filter) | `plan_filter` | 基于计划估算成本的语句与事务负载保护 |
 | [`pg_ivm`](/ext/e/pg_ivm) | `pg_ivm` | 增量维护的物化视图 |
-| [`pg_trickle`](/ext/e/pg_trickle) | `pg_trickle` | 为 PostgreSQL 18 提供流式表与差分视图维护 |
+| [`pg_trickle`](/ext/e/pg_trickle) | `pg_trickle` | 为 PostgreSQL 提供流式表与差分视图维护 |
 | [`pg_durable`](/ext/e/pg_durable) | `pg_durable` | PostgreSQL 内的 SQL 原生持久化工作流编排扩展 |
 | [`pg_disorder`](/ext/e/pg_disorder) | `pg_disorder` | 扰动无 ORDER BY 查询的行序以暴露依赖隐式顺序的测试 |
 | [`pg_local_cache`](/ext/e/pg_local_cache) | `pg_local_cache` | 通过 RESP2 MGET 提供 PostgreSQL 主键整行读取的事务感知共享内存缓存 |
@@ -114,7 +114,7 @@ weight: 10
 | [`logerrors`](/ext/e/logerrors) | `logerrors` | 用于收集日志文件中消息统计信息的函数 |
 | [`pg_auth_mon`](/ext/e/pg_auth_mon) | `pg_auth_mon` | 监控每个用户的连接尝试 |
 | [`pg_oidc_validator`](/ext/e/pg_oidc_validator) | `pg_oidc_validator` | PostgreSQL 18 OAuth 与 OIDC 令牌验证模块 |
-| [`oidc_validator`](/ext/e/oidc_validator) | `oidc_validator` | 使用 Rust 与 pgrx 编写的 PostgreSQL 18 OIDC Bearer 令牌验证模块 |
+| [`oidc_validator`](/ext/e/oidc_validator) | `oidc_validator` | 用于 PostgreSQL OAuth 认证的 OIDC Bearer 令牌验证模块 |
 | [`credcheck`](/ext/e/credcheck) | `credcheck` | 明文凭证检查器 |
 | [`set_user`](/ext/e/set_user) | `set_user` | 增加了日志记录的 SET ROLE |
 | [`pg_snakeoil`](/ext/e/pg_snakeoil) | `pg_snakeoil` | 基于 ClamAV 的 PostgreSQL 反病毒扩展 |
@@ -137,6 +137,7 @@ weight: 10
 | [`pg_dbms_job`](/ext/e/pg_dbms_job) | `pg_dbms_job` | 添加 Oracle DBMS_JOB 兼容性支持的扩展 |
 | [`pg_dbms_errlog`](/ext/e/pg_dbms_errlog) | `pg_dbms_errlog` | 模仿 Oracle DBMS_ERRLOG 模块来记录特定表的DML错误 |
 | [`babelfishpg_tds`](/ext/e/babelfishpg_tds) | `babelfishpg_tds` | SQL Server TDS线缆协议兼容扩展 |
+| [`aux_mysql`](/ext/e/aux_mysql) | `aux_mysql` | MySQL兼容辅助扩展模块 |
 | [`pgs3`](/ext/e/pgs3) | `pgs3` | 在 PostgreSQL 内实现的 S3 兼容对象存储端点 |
 | [`kafgres`](/ext/e/kafgres) | `kafgres` | 在 PostgreSQL 中运行 Kafka 协议消息代理 |
 | [`pglogical`](/ext/e/pglogical) | `pglogical` | PostgreSQL逻辑复制：三方扩展实现 |

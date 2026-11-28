@@ -38,7 +38,7 @@ weight: 2870
 {.ext-table .ext-table--rel}
 
 
-> Preview; preload; superuser worker; fresh schema _duroxide, <=0.2.2 upgrades keep duroxide; upstream PG17-18, pkg PG14-18.
+> Preview. Preload starts a superuser worker. New installs use _duroxide. Upgrades from 0.2.2 or earlier keep duroxide.
 
 
 ## 版本
@@ -46,8 +46,8 @@ weight: 2870
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.2.9` | {{< pgvers "19,18,17,16,15" >}} | `pg_durable` | - |
-| [**RPM**](/ext/rpm#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.2.9` | {{< pgvers "18,17,16,15" >}} | `pg_durable_$v` | - |
-| [**DEB**](/ext/deb#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.2.9` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pg-durable` | - |
+| [**RPM**](/ext/rpm#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.2.9` | {{< pgvers "19,18,17,16,15" >}} | `pg_durable_$v` | - |
+| [**DEB**](/ext/deb#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.2.9` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-durable` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,84 +55,98 @@ weight: 2870
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |
+@ el9.x86_64 19 pg_durable_19 pg_durable_19-0.2.9-2PGSTY.el9.x86_64.rpm pigsty 0.2.9 6.9MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_durable_19-0.2.9-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_durable_19 pg_durable_19-0.2.9-2PGSTY.el9.aarch64.rpm pigsty 0.2.9 6.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_durable_19-0.2.9-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_durable_19 pg_durable_19-0.2.9-2PGSTY.el10.x86_64.rpm pigsty 0.2.9 6.9MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_durable_19-0.2.9-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_durable_19 pg_durable_19-0.2.9-2PGSTY.el10.aarch64.rpm pigsty 0.2.9 6.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_durable_19-0.2.9-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-durable postgresql-19-pg-durable_0.2.9-2PGSTY~bookworm_amd64.deb pigsty 0.2.9 4.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-19-pg-durable_0.2.9-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-durable postgresql-19-pg-durable_0.2.9-2PGSTY~bookworm_arm64.deb pigsty 0.2.9 4.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-19-pg-durable_0.2.9-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-durable postgresql-19-pg-durable_0.2.9-2PGSTY~trixie_amd64.deb pigsty 0.2.9 4.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-19-pg-durable_0.2.9-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-durable postgresql-19-pg-durable_0.2.9-2PGSTY~trixie_arm64.deb pigsty 0.2.9 4.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-19-pg-durable_0.2.9-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-durable postgresql-19-pg-durable_0.2.9-2PGSTY~jammy_amd64.deb pigsty 0.2.9 5.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-19-pg-durable_0.2.9-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-durable postgresql-19-pg-durable_0.2.9-2PGSTY~jammy_arm64.deb pigsty 0.2.9 4.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-19-pg-durable_0.2.9-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-durable postgresql-19-pg-durable_0.2.9-2PGSTY~noble_amd64.deb pigsty 0.2.9 5.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-19-pg-durable_0.2.9-2PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-durable postgresql-19-pg-durable_0.2.9-2PGSTY~noble_arm64.deb pigsty 0.2.9 4.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-19-pg-durable_0.2.9-2PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-durable postgresql-19-pg-durable_0.2.9-2PGSTY~resolute_amd64.deb pigsty 0.2.9 5.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-19-pg-durable_0.2.9-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-durable postgresql-19-pg-durable_0.2.9-2PGSTY~resolute_arm64.deb pigsty 0.2.9 4.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-19-pg-durable_0.2.9-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_durable_18 pg_durable_18-0.2.9-1PGSTY.el8.x86_64.rpm pigsty 0.2.9 5.9MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_durable_18-0.2.9-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_durable_18 pg_durable_18-0.2.9-1PGSTY.el8.aarch64.rpm pigsty 0.2.9 5.1MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_durable_18-0.2.9-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_durable_18 pg_durable_18-0.2.9-1PGSTY.el9.x86_64.rpm pigsty 0.2.9 5.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_durable_18-0.2.9-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_durable_18 pg_durable_18-0.2.9-1PGSTY.el9.aarch64.rpm pigsty 0.2.9 5.4MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_durable_18-0.2.9-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_durable_18 pg_durable_18-0.2.9-1PGSTY.el10.x86_64.rpm pigsty 0.2.9 5.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_durable_18-0.2.9-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_durable_18 pg_durable_18-0.2.9-1PGSTY.el10.aarch64.rpm pigsty 0.2.9 5.4MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_durable_18-0.2.9-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-durable postgresql-18-pg-durable_0.2.9-1PGSTY~bookworm_amd64.deb pigsty 0.2.9 4.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-durable postgresql-18-pg-durable_0.2.9-1PGSTY~bookworm_arm64.deb pigsty 0.2.9 4.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-durable postgresql-18-pg-durable_0.2.9-1PGSTY~trixie_amd64.deb pigsty 0.2.9 4.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-durable postgresql-18-pg-durable_0.2.9-1PGSTY~trixie_arm64.deb pigsty 0.2.9 4.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-durable postgresql-18-pg-durable_0.2.9-1PGSTY~jammy_amd64.deb pigsty 0.2.9 5.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-durable postgresql-18-pg-durable_0.2.9-1PGSTY~jammy_arm64.deb pigsty 0.2.9 4.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-durable postgresql-18-pg-durable_0.2.9-1PGSTY~noble_amd64.deb pigsty 0.2.9 5.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-durable postgresql-18-pg-durable_0.2.9-1PGSTY~noble_arm64.deb pigsty 0.2.9 4.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-durable postgresql-18-pg-durable_0.2.9-1PGSTY~resolute_amd64.deb pigsty 0.2.9 5.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-durable postgresql-18-pg-durable_0.2.9-1PGSTY~resolute_arm64.deb pigsty 0.2.9 4.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_durable_18 pg_durable_18-0.2.9-2PGSTY.el9.x86_64.rpm pigsty 0.2.9 6.9MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_durable_18-0.2.9-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_durable_18 pg_durable_18-0.2.9-2PGSTY.el9.aarch64.rpm pigsty 0.2.9 6.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_durable_18-0.2.9-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_durable_18 pg_durable_18-0.2.9-2PGSTY.el10.x86_64.rpm pigsty 0.2.9 6.9MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_durable_18-0.2.9-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_durable_18 pg_durable_18-0.2.9-2PGSTY.el10.aarch64.rpm pigsty 0.2.9 6.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_durable_18-0.2.9-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-durable postgresql-18-pg-durable_0.2.9-2PGSTY~bookworm_amd64.deb pigsty 0.2.9 4.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-durable postgresql-18-pg-durable_0.2.9-2PGSTY~bookworm_arm64.deb pigsty 0.2.9 4.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-durable postgresql-18-pg-durable_0.2.9-2PGSTY~trixie_amd64.deb pigsty 0.2.9 4.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-durable postgresql-18-pg-durable_0.2.9-2PGSTY~trixie_arm64.deb pigsty 0.2.9 4.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-durable postgresql-18-pg-durable_0.2.9-2PGSTY~jammy_amd64.deb pigsty 0.2.9 5.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-durable postgresql-18-pg-durable_0.2.9-2PGSTY~jammy_arm64.deb pigsty 0.2.9 4.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-durable postgresql-18-pg-durable_0.2.9-2PGSTY~noble_amd64.deb pigsty 0.2.9 5.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-2PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-durable postgresql-18-pg-durable_0.2.9-2PGSTY~noble_arm64.deb pigsty 0.2.9 4.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-2PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-durable postgresql-18-pg-durable_0.2.9-2PGSTY~resolute_amd64.deb pigsty 0.2.9 5.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-durable postgresql-18-pg-durable_0.2.9-2PGSTY~resolute_arm64.deb pigsty 0.2.9 4.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_durable_17 pg_durable_17-0.2.9-1PGSTY.el8.x86_64.rpm pigsty 0.2.9 5.9MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_durable_17-0.2.9-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_durable_17 pg_durable_17-0.2.9-1PGSTY.el8.aarch64.rpm pigsty 0.2.9 5.1MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_durable_17-0.2.9-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_durable_17 pg_durable_17-0.2.9-1PGSTY.el9.x86_64.rpm pigsty 0.2.9 5.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_durable_17-0.2.9-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_durable_17 pg_durable_17-0.2.9-1PGSTY.el9.aarch64.rpm pigsty 0.2.9 5.4MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_durable_17-0.2.9-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_durable_17 pg_durable_17-0.2.9-1PGSTY.el10.x86_64.rpm pigsty 0.2.9 5.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_durable_17-0.2.9-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_durable_17 pg_durable_17-0.2.9-1PGSTY.el10.aarch64.rpm pigsty 0.2.9 5.4MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_durable_17-0.2.9-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-durable postgresql-17-pg-durable_0.2.9-1PGSTY~bookworm_amd64.deb pigsty 0.2.9 4.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-durable postgresql-17-pg-durable_0.2.9-1PGSTY~bookworm_arm64.deb pigsty 0.2.9 4.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-durable postgresql-17-pg-durable_0.2.9-1PGSTY~trixie_amd64.deb pigsty 0.2.9 4.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-durable postgresql-17-pg-durable_0.2.9-1PGSTY~trixie_arm64.deb pigsty 0.2.9 4.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-durable postgresql-17-pg-durable_0.2.9-1PGSTY~jammy_amd64.deb pigsty 0.2.9 5.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-durable postgresql-17-pg-durable_0.2.9-1PGSTY~jammy_arm64.deb pigsty 0.2.9 4.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-durable postgresql-17-pg-durable_0.2.9-1PGSTY~noble_amd64.deb pigsty 0.2.9 5.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-durable postgresql-17-pg-durable_0.2.9-1PGSTY~noble_arm64.deb pigsty 0.2.9 4.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-durable postgresql-17-pg-durable_0.2.9-1PGSTY~resolute_amd64.deb pigsty 0.2.9 5.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-durable postgresql-17-pg-durable_0.2.9-1PGSTY~resolute_arm64.deb pigsty 0.2.9 4.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_durable_17 pg_durable_17-0.2.9-2PGSTY.el9.x86_64.rpm pigsty 0.2.9 6.9MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_durable_17-0.2.9-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_durable_17 pg_durable_17-0.2.9-2PGSTY.el9.aarch64.rpm pigsty 0.2.9 6.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_durable_17-0.2.9-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_durable_17 pg_durable_17-0.2.9-2PGSTY.el10.x86_64.rpm pigsty 0.2.9 6.9MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_durable_17-0.2.9-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_durable_17 pg_durable_17-0.2.9-2PGSTY.el10.aarch64.rpm pigsty 0.2.9 6.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_durable_17-0.2.9-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-durable postgresql-17-pg-durable_0.2.9-2PGSTY~bookworm_amd64.deb pigsty 0.2.9 4.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-durable postgresql-17-pg-durable_0.2.9-2PGSTY~bookworm_arm64.deb pigsty 0.2.9 4.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-durable postgresql-17-pg-durable_0.2.9-2PGSTY~trixie_amd64.deb pigsty 0.2.9 4.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-durable postgresql-17-pg-durable_0.2.9-2PGSTY~trixie_arm64.deb pigsty 0.2.9 4.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-durable postgresql-17-pg-durable_0.2.9-2PGSTY~jammy_amd64.deb pigsty 0.2.9 5.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-durable postgresql-17-pg-durable_0.2.9-2PGSTY~jammy_arm64.deb pigsty 0.2.9 4.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-durable postgresql-17-pg-durable_0.2.9-2PGSTY~noble_amd64.deb pigsty 0.2.9 5.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-2PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-durable postgresql-17-pg-durable_0.2.9-2PGSTY~noble_arm64.deb pigsty 0.2.9 4.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-2PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-durable postgresql-17-pg-durable_0.2.9-2PGSTY~resolute_amd64.deb pigsty 0.2.9 5.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-durable postgresql-17-pg-durable_0.2.9-2PGSTY~resolute_arm64.deb pigsty 0.2.9 4.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_durable_16 pg_durable_16-0.2.9-1PGSTY.el8.x86_64.rpm pigsty 0.2.9 5.9MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_durable_16-0.2.9-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_durable_16 pg_durable_16-0.2.9-1PGSTY.el8.aarch64.rpm pigsty 0.2.9 5.1MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_durable_16-0.2.9-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_durable_16 pg_durable_16-0.2.9-1PGSTY.el9.x86_64.rpm pigsty 0.2.9 5.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_durable_16-0.2.9-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_durable_16 pg_durable_16-0.2.9-1PGSTY.el9.aarch64.rpm pigsty 0.2.9 5.4MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_durable_16-0.2.9-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_durable_16 pg_durable_16-0.2.9-1PGSTY.el10.x86_64.rpm pigsty 0.2.9 5.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_durable_16-0.2.9-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_durable_16 pg_durable_16-0.2.9-1PGSTY.el10.aarch64.rpm pigsty 0.2.9 5.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_durable_16-0.2.9-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-durable postgresql-16-pg-durable_0.2.9-1PGSTY~bookworm_amd64.deb pigsty 0.2.9 4.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-durable postgresql-16-pg-durable_0.2.9-1PGSTY~bookworm_arm64.deb pigsty 0.2.9 4.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-durable postgresql-16-pg-durable_0.2.9-1PGSTY~trixie_amd64.deb pigsty 0.2.9 4.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-durable postgresql-16-pg-durable_0.2.9-1PGSTY~trixie_arm64.deb pigsty 0.2.9 4.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-durable postgresql-16-pg-durable_0.2.9-1PGSTY~jammy_amd64.deb pigsty 0.2.9 5.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-durable postgresql-16-pg-durable_0.2.9-1PGSTY~jammy_arm64.deb pigsty 0.2.9 4.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-durable postgresql-16-pg-durable_0.2.9-1PGSTY~noble_amd64.deb pigsty 0.2.9 5.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-durable postgresql-16-pg-durable_0.2.9-1PGSTY~noble_arm64.deb pigsty 0.2.9 4.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-durable postgresql-16-pg-durable_0.2.9-1PGSTY~resolute_amd64.deb pigsty 0.2.9 5.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-durable postgresql-16-pg-durable_0.2.9-1PGSTY~resolute_arm64.deb pigsty 0.2.9 4.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_durable_16 pg_durable_16-0.2.9-2PGSTY.el9.x86_64.rpm pigsty 0.2.9 6.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_durable_16-0.2.9-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_durable_16 pg_durable_16-0.2.9-2PGSTY.el9.aarch64.rpm pigsty 0.2.9 6.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_durable_16-0.2.9-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_durable_16 pg_durable_16-0.2.9-2PGSTY.el10.x86_64.rpm pigsty 0.2.9 6.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_durable_16-0.2.9-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_durable_16 pg_durable_16-0.2.9-2PGSTY.el10.aarch64.rpm pigsty 0.2.9 6.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_durable_16-0.2.9-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-durable postgresql-16-pg-durable_0.2.9-2PGSTY~bookworm_amd64.deb pigsty 0.2.9 4.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-durable postgresql-16-pg-durable_0.2.9-2PGSTY~bookworm_arm64.deb pigsty 0.2.9 4.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-durable postgresql-16-pg-durable_0.2.9-2PGSTY~trixie_amd64.deb pigsty 0.2.9 4.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-durable postgresql-16-pg-durable_0.2.9-2PGSTY~trixie_arm64.deb pigsty 0.2.9 4.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-durable postgresql-16-pg-durable_0.2.9-2PGSTY~jammy_amd64.deb pigsty 0.2.9 5.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-durable postgresql-16-pg-durable_0.2.9-2PGSTY~jammy_arm64.deb pigsty 0.2.9 4.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-durable postgresql-16-pg-durable_0.2.9-2PGSTY~noble_amd64.deb pigsty 0.2.9 5.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-2PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-durable postgresql-16-pg-durable_0.2.9-2PGSTY~noble_arm64.deb pigsty 0.2.9 4.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-2PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-durable postgresql-16-pg-durable_0.2.9-2PGSTY~resolute_amd64.deb pigsty 0.2.9 5.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-durable postgresql-16-pg-durable_0.2.9-2PGSTY~resolute_arm64.deb pigsty 0.2.9 4.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_durable_15 pg_durable_15-0.2.9-1PGSTY.el8.x86_64.rpm pigsty 0.2.9 5.9MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_durable_15-0.2.9-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pg_durable_15 pg_durable_15-0.2.9-1PGSTY.el8.aarch64.rpm pigsty 0.2.9 5.1MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_durable_15-0.2.9-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_durable_15 pg_durable_15-0.2.9-1PGSTY.el9.x86_64.rpm pigsty 0.2.9 5.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_durable_15-0.2.9-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_durable_15 pg_durable_15-0.2.9-1PGSTY.el9.aarch64.rpm pigsty 0.2.9 5.4MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_durable_15-0.2.9-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_durable_15 pg_durable_15-0.2.9-1PGSTY.el10.x86_64.rpm pigsty 0.2.9 5.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_durable_15-0.2.9-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_durable_15 pg_durable_15-0.2.9-1PGSTY.el10.aarch64.rpm pigsty 0.2.9 5.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_durable_15-0.2.9-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pg-durable postgresql-15-pg-durable_0.2.9-1PGSTY~bookworm_amd64.deb pigsty 0.2.9 4.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pg-durable postgresql-15-pg-durable_0.2.9-1PGSTY~bookworm_arm64.deb pigsty 0.2.9 4.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pg-durable postgresql-15-pg-durable_0.2.9-1PGSTY~trixie_amd64.deb pigsty 0.2.9 4.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pg-durable postgresql-15-pg-durable_0.2.9-1PGSTY~trixie_arm64.deb pigsty 0.2.9 4.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pg-durable postgresql-15-pg-durable_0.2.9-1PGSTY~jammy_amd64.deb pigsty 0.2.9 5.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pg-durable postgresql-15-pg-durable_0.2.9-1PGSTY~jammy_arm64.deb pigsty 0.2.9 4.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pg-durable postgresql-15-pg-durable_0.2.9-1PGSTY~noble_amd64.deb pigsty 0.2.9 5.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pg-durable postgresql-15-pg-durable_0.2.9-1PGSTY~noble_arm64.deb pigsty 0.2.9 4.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pg-durable postgresql-15-pg-durable_0.2.9-1PGSTY~resolute_amd64.deb pigsty 0.2.9 5.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pg-durable postgresql-15-pg-durable_0.2.9-1PGSTY~resolute_arm64.deb pigsty 0.2.9 4.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pg_durable_15 pg_durable_15-0.2.9-2PGSTY.el9.x86_64.rpm pigsty 0.2.9 6.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_durable_15-0.2.9-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_durable_15 pg_durable_15-0.2.9-2PGSTY.el9.aarch64.rpm pigsty 0.2.9 6.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_durable_15-0.2.9-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_durable_15 pg_durable_15-0.2.9-2PGSTY.el10.x86_64.rpm pigsty 0.2.9 6.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_durable_15-0.2.9-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_durable_15 pg_durable_15-0.2.9-2PGSTY.el10.aarch64.rpm pigsty 0.2.9 6.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_durable_15-0.2.9-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pg-durable postgresql-15-pg-durable_0.2.9-2PGSTY~bookworm_amd64.deb pigsty 0.2.9 4.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-durable postgresql-15-pg-durable_0.2.9-2PGSTY~bookworm_arm64.deb pigsty 0.2.9 4.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-durable postgresql-15-pg-durable_0.2.9-2PGSTY~trixie_amd64.deb pigsty 0.2.9 4.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-durable postgresql-15-pg-durable_0.2.9-2PGSTY~trixie_arm64.deb pigsty 0.2.9 4.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-durable postgresql-15-pg-durable_0.2.9-2PGSTY~jammy_amd64.deb pigsty 0.2.9 5.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-durable postgresql-15-pg-durable_0.2.9-2PGSTY~jammy_arm64.deb pigsty 0.2.9 4.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-durable postgresql-15-pg-durable_0.2.9-2PGSTY~noble_amd64.deb pigsty 0.2.9 5.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-2PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-durable postgresql-15-pg-durable_0.2.9-2PGSTY~noble_arm64.deb pigsty 0.2.9 4.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-2PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-durable postgresql-15-pg-durable_0.2.9-2PGSTY~resolute_amd64.deb pigsty 0.2.9 5.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-durable postgresql-15-pg-durable_0.2.9-2PGSTY~resolute_arm64.deb pigsty 0.2.9 4.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-2PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -155,7 +169,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_durable;          # 当前活跃 PG 版本安装
+pig install pg_durable
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -185,7 +199,7 @@ apt install -y postgresql-15-pg-durable   # PG 15
 
 **预加载配置**：
 
-```bash
+```ini
 shared_preload_libraries = 'pg_durable';
 ```
 

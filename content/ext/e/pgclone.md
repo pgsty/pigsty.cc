@@ -11,10 +11,10 @@ weight: 9590
     <div class="ext-card__title">valehdba/pgclone</div>
     <div class="ext-card__desc">https://github.com/valehdba/pgclone</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pgclone-4.9.0.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pgclone-4.10.0.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">pgclone-4.9.0.tar.gz</div>
-    <div class="ext-card__desc">pgclone-4.9.0.tar.gz</div>
+    <div class="ext-card__title">pgclone-4.10.0.tar.gz</div>
+    <div class="ext-card__desc">pgclone-4.10.0.tar.gz</div>
   </a>
 </div>
 
@@ -46,8 +46,8 @@ weight: 9590
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#etl) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `4.10.0` | {{< pgvers "19,18,17,16,15" >}} | `pgclone` | - |
-| [**RPM**](/ext/rpm#etl) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `4.9.0` | {{< pgvers "19,18,17,16,15" >}} | `pgclone_$v` | - |
-| [**DEB**](/ext/deb#etl) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `4.9.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pgclone` | - |
+| [**RPM**](/ext/rpm#etl) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `4.10.0` | {{< pgvers "19,18,17,16,15" >}} | `pgclone_$v` | - |
+| [**DEB**](/ext/deb#etl) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `4.10.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pgclone` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,98 +55,98 @@ weight: 9590
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 |
-| el9.x86_64 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 |
-| el9.aarch64 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 |
-| el10.x86_64 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 |
-| el10.aarch64 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 |
-| d12.x86_64 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 |
-| d12.aarch64 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 |
-| d13.x86_64 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 |
-| d13.aarch64 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 |
-| u22.x86_64 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 |
-| u22.aarch64 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 |
-| u24.x86_64 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 |
-| u24.aarch64 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 |
-| u26.x86_64 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 |
-| u26.aarch64 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 | AVAIL PIGSTY 4.9.0 1 |
-@ el9.x86_64 19 pgclone_19 pgclone_19-4.9.0-1PGSTY.el9.x86_64.rpm pigsty 4.9.0 331.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgclone_19-4.9.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 19 pgclone_19 pgclone_19-4.9.0-1PGSTY.el9.aarch64.rpm pigsty 4.9.0 330.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgclone_19-4.9.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 19 pgclone_19 pgclone_19-4.9.0-1PGSTY.el10.x86_64.rpm pigsty 4.9.0 334.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgclone_19-4.9.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 19 pgclone_19 pgclone_19-4.9.0-1PGSTY.el10.aarch64.rpm pigsty 4.9.0 331.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgclone_19-4.9.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 19 postgresql-19-pgclone postgresql-19-pgclone_4.9.0-1PGSTY~bookworm_amd64.deb pigsty 4.9.0 321.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgclone/postgresql-19-pgclone_4.9.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 19 postgresql-19-pgclone postgresql-19-pgclone_4.9.0-1PGSTY~bookworm_arm64.deb pigsty 4.9.0 314.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgclone/postgresql-19-pgclone_4.9.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 19 postgresql-19-pgclone postgresql-19-pgclone_4.9.0-1PGSTY~trixie_amd64.deb pigsty 4.9.0 322.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgclone/postgresql-19-pgclone_4.9.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 19 postgresql-19-pgclone postgresql-19-pgclone_4.9.0-1PGSTY~trixie_arm64.deb pigsty 4.9.0 313.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgclone/postgresql-19-pgclone_4.9.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 19 postgresql-19-pgclone postgresql-19-pgclone_4.9.0-1PGSTY~jammy_amd64.deb pigsty 4.9.0 312.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgclone/postgresql-19-pgclone_4.9.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 19 postgresql-19-pgclone postgresql-19-pgclone_4.9.0-1PGSTY~jammy_arm64.deb pigsty 4.9.0 311.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgclone/postgresql-19-pgclone_4.9.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 19 postgresql-19-pgclone postgresql-19-pgclone_4.9.0-1PGSTY~noble_amd64.deb pigsty 4.9.0 305.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgclone/postgresql-19-pgclone_4.9.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 19 postgresql-19-pgclone postgresql-19-pgclone_4.9.0-1PGSTY~noble_arm64.deb pigsty 4.9.0 303.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgclone/postgresql-19-pgclone_4.9.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 19 postgresql-19-pgclone postgresql-19-pgclone_4.9.0-1PGSTY~resolute_amd64.deb pigsty 4.9.0 303.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgclone/postgresql-19-pgclone_4.9.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 19 postgresql-19-pgclone postgresql-19-pgclone_4.9.0-1PGSTY~resolute_arm64.deb pigsty 4.9.0 301.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgclone/postgresql-19-pgclone_4.9.0-1PGSTY~resolute_arm64.deb
+| el9.x86_64 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 |
+| el9.aarch64 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 |
+| el10.x86_64 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 |
+| el10.aarch64 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 |
+| d12.x86_64 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 |
+| d12.aarch64 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 |
+| d13.x86_64 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 |
+| d13.aarch64 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 |
+| u22.x86_64 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 |
+| u22.aarch64 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 |
+| u24.x86_64 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 |
+| u24.aarch64 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 |
+| u26.x86_64 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 |
+| u26.aarch64 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 | AVAIL PIGSTY 4.10.0 1 |
+@ el9.x86_64 19 pgclone_19 pgclone_19-4.10.0-1PGSTY.el9.x86_64.rpm pigsty 4.10.0 332.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgclone_19-4.10.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pgclone_19 pgclone_19-4.10.0-1PGSTY.el9.aarch64.rpm pigsty 4.10.0 331.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgclone_19-4.10.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pgclone_19 pgclone_19-4.10.0-1PGSTY.el10.x86_64.rpm pigsty 4.10.0 335.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgclone_19-4.10.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pgclone_19 pgclone_19-4.10.0-1PGSTY.el10.aarch64.rpm pigsty 4.10.0 332.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgclone_19-4.10.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pgclone postgresql-19-pgclone_4.10.0-1PGSTY~bookworm_amd64.deb pigsty 4.10.0 322.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgclone/postgresql-19-pgclone_4.10.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pgclone postgresql-19-pgclone_4.10.0-1PGSTY~bookworm_arm64.deb pigsty 4.10.0 314.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgclone/postgresql-19-pgclone_4.10.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pgclone postgresql-19-pgclone_4.10.0-1PGSTY~trixie_amd64.deb pigsty 4.10.0 323.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgclone/postgresql-19-pgclone_4.10.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pgclone postgresql-19-pgclone_4.10.0-1PGSTY~trixie_arm64.deb pigsty 4.10.0 314.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgclone/postgresql-19-pgclone_4.10.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pgclone postgresql-19-pgclone_4.10.0-1PGSTY~jammy_amd64.deb pigsty 4.10.0 312.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgclone/postgresql-19-pgclone_4.10.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pgclone postgresql-19-pgclone_4.10.0-1PGSTY~jammy_arm64.deb pigsty 4.10.0 311.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgclone/postgresql-19-pgclone_4.10.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pgclone postgresql-19-pgclone_4.10.0-1PGSTY~noble_amd64.deb pigsty 4.10.0 305.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgclone/postgresql-19-pgclone_4.10.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pgclone postgresql-19-pgclone_4.10.0-1PGSTY~noble_arm64.deb pigsty 4.10.0 303.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgclone/postgresql-19-pgclone_4.10.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pgclone postgresql-19-pgclone_4.10.0-1PGSTY~resolute_amd64.deb pigsty 4.10.0 303.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgclone/postgresql-19-pgclone_4.10.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pgclone postgresql-19-pgclone_4.10.0-1PGSTY~resolute_arm64.deb pigsty 4.10.0 301.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgclone/postgresql-19-pgclone_4.10.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pgclone_18 pgclone_18-4.9.0-1PGSTY.el8.x86_64.rpm pigsty 4.9.0 341.0KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgclone_18-4.9.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pgclone_18 pgclone_18-4.9.0-1PGSTY.el8.aarch64.rpm pigsty 4.9.0 334.9KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgclone_18-4.9.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pgclone_18 pgclone_18-4.9.0-1PGSTY.el9.x86_64.rpm pigsty 4.9.0 331.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgclone_18-4.9.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pgclone_18 pgclone_18-4.9.0-1PGSTY.el9.aarch64.rpm pigsty 4.9.0 330.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgclone_18-4.9.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pgclone_18 pgclone_18-4.9.0-1PGSTY.el10.x86_64.rpm pigsty 4.9.0 334.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgclone_18-4.9.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pgclone_18 pgclone_18-4.9.0-1PGSTY.el10.aarch64.rpm pigsty 4.9.0 331.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgclone_18-4.9.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pgclone postgresql-18-pgclone_4.9.0-1PGSTY~bookworm_amd64.deb pigsty 4.9.0 322.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgclone/postgresql-18-pgclone_4.9.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pgclone postgresql-18-pgclone_4.9.0-1PGSTY~bookworm_arm64.deb pigsty 4.9.0 314.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgclone/postgresql-18-pgclone_4.9.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pgclone postgresql-18-pgclone_4.9.0-1PGSTY~trixie_amd64.deb pigsty 4.9.0 322.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgclone/postgresql-18-pgclone_4.9.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pgclone postgresql-18-pgclone_4.9.0-1PGSTY~trixie_arm64.deb pigsty 4.9.0 313.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgclone/postgresql-18-pgclone_4.9.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pgclone postgresql-18-pgclone_4.9.0-1PGSTY~jammy_amd64.deb pigsty 4.9.0 312.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgclone/postgresql-18-pgclone_4.9.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pgclone postgresql-18-pgclone_4.9.0-1PGSTY~jammy_arm64.deb pigsty 4.9.0 311.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgclone/postgresql-18-pgclone_4.9.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pgclone postgresql-18-pgclone_4.9.0-1PGSTY~noble_amd64.deb pigsty 4.9.0 305.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgclone/postgresql-18-pgclone_4.9.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pgclone postgresql-18-pgclone_4.9.0-1PGSTY~noble_arm64.deb pigsty 4.9.0 303.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgclone/postgresql-18-pgclone_4.9.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pgclone postgresql-18-pgclone_4.9.0-1PGSTY~resolute_amd64.deb pigsty 4.9.0 303.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgclone/postgresql-18-pgclone_4.9.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pgclone postgresql-18-pgclone_4.9.0-1PGSTY~resolute_arm64.deb pigsty 4.9.0 301.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgclone/postgresql-18-pgclone_4.9.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pgclone_18 pgclone_18-4.10.0-1PGSTY.el9.x86_64.rpm pigsty 4.10.0 332.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgclone_18-4.10.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pgclone_18 pgclone_18-4.10.0-1PGSTY.el9.aarch64.rpm pigsty 4.10.0 331.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgclone_18-4.10.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pgclone_18 pgclone_18-4.10.0-1PGSTY.el10.x86_64.rpm pigsty 4.10.0 335.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgclone_18-4.10.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pgclone_18 pgclone_18-4.10.0-1PGSTY.el10.aarch64.rpm pigsty 4.10.0 332.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgclone_18-4.10.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pgclone postgresql-18-pgclone_4.10.0-1PGSTY~bookworm_amd64.deb pigsty 4.10.0 322.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgclone/postgresql-18-pgclone_4.10.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pgclone postgresql-18-pgclone_4.10.0-1PGSTY~bookworm_arm64.deb pigsty 4.10.0 314.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgclone/postgresql-18-pgclone_4.10.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pgclone postgresql-18-pgclone_4.10.0-1PGSTY~trixie_amd64.deb pigsty 4.10.0 322.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgclone/postgresql-18-pgclone_4.10.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pgclone postgresql-18-pgclone_4.10.0-1PGSTY~trixie_arm64.deb pigsty 4.10.0 314.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgclone/postgresql-18-pgclone_4.10.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pgclone postgresql-18-pgclone_4.10.0-1PGSTY~jammy_amd64.deb pigsty 4.10.0 312.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgclone/postgresql-18-pgclone_4.10.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pgclone postgresql-18-pgclone_4.10.0-1PGSTY~jammy_arm64.deb pigsty 4.10.0 311.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgclone/postgresql-18-pgclone_4.10.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pgclone postgresql-18-pgclone_4.10.0-1PGSTY~noble_amd64.deb pigsty 4.10.0 305.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgclone/postgresql-18-pgclone_4.10.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pgclone postgresql-18-pgclone_4.10.0-1PGSTY~noble_arm64.deb pigsty 4.10.0 303.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgclone/postgresql-18-pgclone_4.10.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pgclone postgresql-18-pgclone_4.10.0-1PGSTY~resolute_amd64.deb pigsty 4.10.0 303.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgclone/postgresql-18-pgclone_4.10.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pgclone postgresql-18-pgclone_4.10.0-1PGSTY~resolute_arm64.deb pigsty 4.10.0 301.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgclone/postgresql-18-pgclone_4.10.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pgclone_17 pgclone_17-4.9.0-1PGSTY.el8.x86_64.rpm pigsty 4.9.0 341.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgclone_17-4.9.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pgclone_17 pgclone_17-4.9.0-1PGSTY.el8.aarch64.rpm pigsty 4.9.0 334.7KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgclone_17-4.9.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pgclone_17 pgclone_17-4.9.0-1PGSTY.el9.x86_64.rpm pigsty 4.9.0 331.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgclone_17-4.9.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pgclone_17 pgclone_17-4.9.0-1PGSTY.el9.aarch64.rpm pigsty 4.9.0 330.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgclone_17-4.9.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pgclone_17 pgclone_17-4.9.0-1PGSTY.el10.x86_64.rpm pigsty 4.9.0 334.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgclone_17-4.9.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pgclone_17 pgclone_17-4.9.0-1PGSTY.el10.aarch64.rpm pigsty 4.9.0 331.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgclone_17-4.9.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pgclone postgresql-17-pgclone_4.9.0-1PGSTY~bookworm_amd64.deb pigsty 4.9.0 322.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgclone/postgresql-17-pgclone_4.9.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pgclone postgresql-17-pgclone_4.9.0-1PGSTY~bookworm_arm64.deb pigsty 4.9.0 315.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgclone/postgresql-17-pgclone_4.9.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pgclone postgresql-17-pgclone_4.9.0-1PGSTY~trixie_amd64.deb pigsty 4.9.0 322.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgclone/postgresql-17-pgclone_4.9.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pgclone postgresql-17-pgclone_4.9.0-1PGSTY~trixie_arm64.deb pigsty 4.9.0 314.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgclone/postgresql-17-pgclone_4.9.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pgclone postgresql-17-pgclone_4.9.0-1PGSTY~jammy_amd64.deb pigsty 4.9.0 334.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgclone/postgresql-17-pgclone_4.9.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pgclone postgresql-17-pgclone_4.9.0-1PGSTY~jammy_arm64.deb pigsty 4.9.0 333.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgclone/postgresql-17-pgclone_4.9.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pgclone postgresql-17-pgclone_4.9.0-1PGSTY~noble_amd64.deb pigsty 4.9.0 305.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgclone/postgresql-17-pgclone_4.9.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pgclone postgresql-17-pgclone_4.9.0-1PGSTY~noble_arm64.deb pigsty 4.9.0 303.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgclone/postgresql-17-pgclone_4.9.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pgclone postgresql-17-pgclone_4.9.0-1PGSTY~resolute_amd64.deb pigsty 4.9.0 303.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgclone/postgresql-17-pgclone_4.9.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pgclone postgresql-17-pgclone_4.9.0-1PGSTY~resolute_arm64.deb pigsty 4.9.0 301.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgclone/postgresql-17-pgclone_4.9.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pgclone_17 pgclone_17-4.10.0-1PGSTY.el9.x86_64.rpm pigsty 4.10.0 332.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgclone_17-4.10.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pgclone_17 pgclone_17-4.10.0-1PGSTY.el9.aarch64.rpm pigsty 4.10.0 331.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgclone_17-4.10.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pgclone_17 pgclone_17-4.10.0-1PGSTY.el10.x86_64.rpm pigsty 4.10.0 335.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgclone_17-4.10.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pgclone_17 pgclone_17-4.10.0-1PGSTY.el10.aarch64.rpm pigsty 4.10.0 332.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgclone_17-4.10.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pgclone postgresql-17-pgclone_4.10.0-1PGSTY~bookworm_amd64.deb pigsty 4.10.0 322.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgclone/postgresql-17-pgclone_4.10.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pgclone postgresql-17-pgclone_4.10.0-1PGSTY~bookworm_arm64.deb pigsty 4.10.0 314.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgclone/postgresql-17-pgclone_4.10.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pgclone postgresql-17-pgclone_4.10.0-1PGSTY~trixie_amd64.deb pigsty 4.10.0 323.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgclone/postgresql-17-pgclone_4.10.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pgclone postgresql-17-pgclone_4.10.0-1PGSTY~trixie_arm64.deb pigsty 4.10.0 314.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgclone/postgresql-17-pgclone_4.10.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pgclone postgresql-17-pgclone_4.10.0-1PGSTY~jammy_amd64.deb pigsty 4.10.0 334.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgclone/postgresql-17-pgclone_4.10.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pgclone postgresql-17-pgclone_4.10.0-1PGSTY~jammy_arm64.deb pigsty 4.10.0 334.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgclone/postgresql-17-pgclone_4.10.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pgclone postgresql-17-pgclone_4.10.0-1PGSTY~noble_amd64.deb pigsty 4.10.0 305.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgclone/postgresql-17-pgclone_4.10.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pgclone postgresql-17-pgclone_4.10.0-1PGSTY~noble_arm64.deb pigsty 4.10.0 303.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgclone/postgresql-17-pgclone_4.10.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pgclone postgresql-17-pgclone_4.10.0-1PGSTY~resolute_amd64.deb pigsty 4.10.0 303.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgclone/postgresql-17-pgclone_4.10.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pgclone postgresql-17-pgclone_4.10.0-1PGSTY~resolute_arm64.deb pigsty 4.10.0 301.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgclone/postgresql-17-pgclone_4.10.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pgclone_16 pgclone_16-4.9.0-1PGSTY.el8.x86_64.rpm pigsty 4.9.0 340.3KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgclone_16-4.9.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pgclone_16 pgclone_16-4.9.0-1PGSTY.el8.aarch64.rpm pigsty 4.9.0 334.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgclone_16-4.9.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pgclone_16 pgclone_16-4.9.0-1PGSTY.el9.x86_64.rpm pigsty 4.9.0 331.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgclone_16-4.9.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pgclone_16 pgclone_16-4.9.0-1PGSTY.el9.aarch64.rpm pigsty 4.9.0 330.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgclone_16-4.9.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pgclone_16 pgclone_16-4.9.0-1PGSTY.el10.x86_64.rpm pigsty 4.9.0 333.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgclone_16-4.9.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pgclone_16 pgclone_16-4.9.0-1PGSTY.el10.aarch64.rpm pigsty 4.9.0 331.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgclone_16-4.9.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pgclone postgresql-16-pgclone_4.9.0-1PGSTY~bookworm_amd64.deb pigsty 4.9.0 321.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgclone/postgresql-16-pgclone_4.9.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pgclone postgresql-16-pgclone_4.9.0-1PGSTY~bookworm_arm64.deb pigsty 4.9.0 313.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgclone/postgresql-16-pgclone_4.9.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pgclone postgresql-16-pgclone_4.9.0-1PGSTY~trixie_amd64.deb pigsty 4.9.0 322.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgclone/postgresql-16-pgclone_4.9.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pgclone postgresql-16-pgclone_4.9.0-1PGSTY~trixie_arm64.deb pigsty 4.9.0 313.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgclone/postgresql-16-pgclone_4.9.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pgclone postgresql-16-pgclone_4.9.0-1PGSTY~jammy_amd64.deb pigsty 4.9.0 333.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgclone/postgresql-16-pgclone_4.9.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pgclone postgresql-16-pgclone_4.9.0-1PGSTY~jammy_arm64.deb pigsty 4.9.0 333.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgclone/postgresql-16-pgclone_4.9.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pgclone postgresql-16-pgclone_4.9.0-1PGSTY~noble_amd64.deb pigsty 4.9.0 304.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgclone/postgresql-16-pgclone_4.9.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pgclone postgresql-16-pgclone_4.9.0-1PGSTY~noble_arm64.deb pigsty 4.9.0 302.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgclone/postgresql-16-pgclone_4.9.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pgclone postgresql-16-pgclone_4.9.0-1PGSTY~resolute_amd64.deb pigsty 4.9.0 302.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgclone/postgresql-16-pgclone_4.9.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pgclone postgresql-16-pgclone_4.9.0-1PGSTY~resolute_arm64.deb pigsty 4.9.0 300.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgclone/postgresql-16-pgclone_4.9.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pgclone_16 pgclone_16-4.10.0-1PGSTY.el9.x86_64.rpm pigsty 4.10.0 331.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgclone_16-4.10.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pgclone_16 pgclone_16-4.10.0-1PGSTY.el9.aarch64.rpm pigsty 4.10.0 330.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgclone_16-4.10.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pgclone_16 pgclone_16-4.10.0-1PGSTY.el10.x86_64.rpm pigsty 4.10.0 334.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgclone_16-4.10.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pgclone_16 pgclone_16-4.10.0-1PGSTY.el10.aarch64.rpm pigsty 4.10.0 332.0KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgclone_16-4.10.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pgclone postgresql-16-pgclone_4.10.0-1PGSTY~bookworm_amd64.deb pigsty 4.10.0 322.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgclone/postgresql-16-pgclone_4.10.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pgclone postgresql-16-pgclone_4.10.0-1PGSTY~bookworm_arm64.deb pigsty 4.10.0 314.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgclone/postgresql-16-pgclone_4.10.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pgclone postgresql-16-pgclone_4.10.0-1PGSTY~trixie_amd64.deb pigsty 4.10.0 323.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgclone/postgresql-16-pgclone_4.10.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pgclone postgresql-16-pgclone_4.10.0-1PGSTY~trixie_arm64.deb pigsty 4.10.0 314.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgclone/postgresql-16-pgclone_4.10.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pgclone postgresql-16-pgclone_4.10.0-1PGSTY~jammy_amd64.deb pigsty 4.10.0 333.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgclone/postgresql-16-pgclone_4.10.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pgclone postgresql-16-pgclone_4.10.0-1PGSTY~jammy_arm64.deb pigsty 4.10.0 333.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgclone/postgresql-16-pgclone_4.10.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pgclone postgresql-16-pgclone_4.10.0-1PGSTY~noble_amd64.deb pigsty 4.10.0 304.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgclone/postgresql-16-pgclone_4.10.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pgclone postgresql-16-pgclone_4.10.0-1PGSTY~noble_arm64.deb pigsty 4.10.0 303.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgclone/postgresql-16-pgclone_4.10.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pgclone postgresql-16-pgclone_4.10.0-1PGSTY~resolute_amd64.deb pigsty 4.10.0 302.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgclone/postgresql-16-pgclone_4.10.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pgclone postgresql-16-pgclone_4.10.0-1PGSTY~resolute_arm64.deb pigsty 4.10.0 301.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgclone/postgresql-16-pgclone_4.10.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pgclone_15 pgclone_15-4.9.0-1PGSTY.el8.x86_64.rpm pigsty 4.9.0 341.0KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgclone_15-4.9.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pgclone_15 pgclone_15-4.9.0-1PGSTY.el8.aarch64.rpm pigsty 4.9.0 334.7KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgclone_15-4.9.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pgclone_15 pgclone_15-4.9.0-1PGSTY.el9.x86_64.rpm pigsty 4.9.0 343.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgclone_15-4.9.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pgclone_15 pgclone_15-4.9.0-1PGSTY.el9.aarch64.rpm pigsty 4.9.0 341.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgclone_15-4.9.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pgclone_15 pgclone_15-4.9.0-1PGSTY.el10.x86_64.rpm pigsty 4.9.0 346.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgclone_15-4.9.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pgclone_15 pgclone_15-4.9.0-1PGSTY.el10.aarch64.rpm pigsty 4.9.0 342.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgclone_15-4.9.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pgclone postgresql-15-pgclone_4.9.0-1PGSTY~bookworm_amd64.deb pigsty 4.9.0 322.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgclone/postgresql-15-pgclone_4.9.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pgclone postgresql-15-pgclone_4.9.0-1PGSTY~bookworm_arm64.deb pigsty 4.9.0 314.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgclone/postgresql-15-pgclone_4.9.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pgclone postgresql-15-pgclone_4.9.0-1PGSTY~trixie_amd64.deb pigsty 4.9.0 322.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgclone/postgresql-15-pgclone_4.9.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pgclone postgresql-15-pgclone_4.9.0-1PGSTY~trixie_arm64.deb pigsty 4.9.0 314.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgclone/postgresql-15-pgclone_4.9.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pgclone postgresql-15-pgclone_4.9.0-1PGSTY~jammy_amd64.deb pigsty 4.9.0 345.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgclone/postgresql-15-pgclone_4.9.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pgclone postgresql-15-pgclone_4.9.0-1PGSTY~jammy_arm64.deb pigsty 4.9.0 344.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgclone/postgresql-15-pgclone_4.9.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pgclone postgresql-15-pgclone_4.9.0-1PGSTY~noble_amd64.deb pigsty 4.9.0 316.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgclone/postgresql-15-pgclone_4.9.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pgclone postgresql-15-pgclone_4.9.0-1PGSTY~noble_arm64.deb pigsty 4.9.0 314.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgclone/postgresql-15-pgclone_4.9.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pgclone postgresql-15-pgclone_4.9.0-1PGSTY~resolute_amd64.deb pigsty 4.9.0 314.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgclone/postgresql-15-pgclone_4.9.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pgclone postgresql-15-pgclone_4.9.0-1PGSTY~resolute_arm64.deb pigsty 4.9.0 311.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgclone/postgresql-15-pgclone_4.9.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pgclone_15 pgclone_15-4.10.0-1PGSTY.el9.x86_64.rpm pigsty 4.10.0 344.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgclone_15-4.10.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pgclone_15 pgclone_15-4.10.0-1PGSTY.el9.aarch64.rpm pigsty 4.10.0 341.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgclone_15-4.10.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pgclone_15 pgclone_15-4.10.0-1PGSTY.el10.x86_64.rpm pigsty 4.10.0 347.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgclone_15-4.10.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pgclone_15 pgclone_15-4.10.0-1PGSTY.el10.aarch64.rpm pigsty 4.10.0 343.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgclone_15-4.10.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pgclone postgresql-15-pgclone_4.10.0-1PGSTY~bookworm_amd64.deb pigsty 4.10.0 323.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgclone/postgresql-15-pgclone_4.10.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pgclone postgresql-15-pgclone_4.10.0-1PGSTY~bookworm_arm64.deb pigsty 4.10.0 314.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgclone/postgresql-15-pgclone_4.10.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pgclone postgresql-15-pgclone_4.10.0-1PGSTY~trixie_amd64.deb pigsty 4.10.0 324.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgclone/postgresql-15-pgclone_4.10.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pgclone postgresql-15-pgclone_4.10.0-1PGSTY~trixie_arm64.deb pigsty 4.10.0 314.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgclone/postgresql-15-pgclone_4.10.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pgclone postgresql-15-pgclone_4.10.0-1PGSTY~jammy_amd64.deb pigsty 4.10.0 345.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgclone/postgresql-15-pgclone_4.10.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pgclone postgresql-15-pgclone_4.10.0-1PGSTY~jammy_arm64.deb pigsty 4.10.0 344.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgclone/postgresql-15-pgclone_4.10.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pgclone postgresql-15-pgclone_4.10.0-1PGSTY~noble_amd64.deb pigsty 4.10.0 317.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgclone/postgresql-15-pgclone_4.10.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pgclone postgresql-15-pgclone_4.10.0-1PGSTY~noble_arm64.deb pigsty 4.10.0 314.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgclone/postgresql-15-pgclone_4.10.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pgclone postgresql-15-pgclone_4.10.0-1PGSTY~resolute_amd64.deb pigsty 4.10.0 314.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgclone/postgresql-15-pgclone_4.10.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pgclone postgresql-15-pgclone_4.10.0-1PGSTY~resolute_arm64.deb pigsty 4.10.0 312.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgclone/postgresql-15-pgclone_4.10.0-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -169,7 +169,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pgclone;          # 当前活跃 PG 版本安装
+pig install pgclone
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -199,7 +199,7 @@ apt install -y postgresql-15-pgclone   # PG 15
 
 **预加载配置**：
 
-```bash
+```ini
 shared_preload_libraries = 'pgclone';
 ```
 

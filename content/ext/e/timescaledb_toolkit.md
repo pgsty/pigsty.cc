@@ -11,10 +11,10 @@ weight: 1010
     <div class="ext-card__title">timescale/timescaledb-toolkit</div>
     <div class="ext-card__desc">https://github.com/timescale/timescaledb-toolkit</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/timescaledb-toolkit-1.28.0.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/timescaledb-toolkit-1.29.0.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">timescaledb-toolkit-1.28.0.tar.gz</div>
-    <div class="ext-card__desc">timescaledb-toolkit-1.28.0.tar.gz</div>
+    <div class="ext-card__title">timescaledb-toolkit-1.29.0.tar.gz</div>
+    <div class="ext-card__desc">timescaledb-toolkit-1.29.0.tar.gz</div>
   </a>
 </div>
 
@@ -25,7 +25,7 @@ weight: 1010
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`timescaledb_toolkit`**](/ext/e/timescaledb_toolkit) | `1.28.0` | <a class="ext-badge ext-badge--cate time" href="/ext/cate/time">TIME</a> | <a class="ext-badge ext-badge--license timescale" href="/ext/license#timescale">Timescale</a> | <a class="ext-badge ext-badge--lang rust" href="/ext/language#rust">Rust</a> |
+| [**`timescaledb_toolkit`**](/ext/e/timescaledb_toolkit) | `1.29.0` | <a class="ext-badge ext-badge--cate time" href="/ext/cate/time">TIME</a> | <a class="ext-badge ext-badge--license timescale" href="/ext/license#timescale">Timescale</a> | <a class="ext-badge ext-badge--lang rust" href="/ext/language#rust">Rust</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -38,16 +38,16 @@ weight: 1010
 {.ext-table .ext-table--rel}
 
 
-> 1.27: PG15-18.
+> PG15 packages use 1.27.0.
 
 
 ## 版本
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#time) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.28.0` | {{< pgvers "16,17,18,19" >}} | `timescaledb_toolkit` | - |
-| [**RPM**](/ext/rpm#time) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.27.0` | {{< pgvers "18,17,16,15" >}} | `timescaledb-toolkit_$v` | - |
-| [**DEB**](/ext/deb#time) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.27.0` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-timescaledb-toolkit` | - |
+| [**EXT**](/ext/list#time) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.29.0` | {{< pgvers "19,18,17,16" >}} | `timescaledb_toolkit` | - |
+| [**RPM**](/ext/rpm#time) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.29.0` | {{< pgvers "19,18,17,16,15" >}} | `timescaledb-toolkit_$v` | - |
+| [**DEB**](/ext/deb#time) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.29.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-timescaledb-toolkit` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,68 +55,82 @@ weight: 1010
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 | AVAIL PIGSTY 1.27.0 1 |
+| el9.x86_64 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.27.0 1 |
+| el9.aarch64 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.27.0 1 |
+| el10.x86_64 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.27.0 1 |
+| el10.aarch64 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.27.0 1 |
+| d12.x86_64 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.27.0 1 |
+| d12.aarch64 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.27.0 1 |
+| d13.x86_64 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.27.0 1 |
+| d13.aarch64 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.27.0 1 |
+| u22.x86_64 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.27.0 1 |
+| u22.aarch64 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.27.0 1 |
+| u24.x86_64 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.27.0 1 |
+| u24.aarch64 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.27.0 1 |
+| u26.x86_64 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.27.0 1 |
+| u26.aarch64 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.29.0 1 | AVAIL PIGSTY 1.27.0 1 |
+@ el9.x86_64 19 timescaledb-toolkit_19 timescaledb-toolkit_19-1.29.0-1PGSTY.el9.x86_64.rpm pigsty 1.29.0 3.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/timescaledb-toolkit_19-1.29.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 timescaledb-toolkit_19 timescaledb-toolkit_19-1.29.0-1PGSTY.el9.aarch64.rpm pigsty 1.29.0 2.9MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/timescaledb-toolkit_19-1.29.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 timescaledb-toolkit_19 timescaledb-toolkit_19-1.29.0-1PGSTY.el10.x86_64.rpm pigsty 1.29.0 3.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/timescaledb-toolkit_19-1.29.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 timescaledb-toolkit_19 timescaledb-toolkit_19-1.29.0-1PGSTY.el10.aarch64.rpm pigsty 1.29.0 2.9MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/timescaledb-toolkit_19-1.29.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-timescaledb-toolkit postgresql-19-timescaledb-toolkit_1.29.0-1PGSTY~bookworm_amd64.deb pigsty 1.29.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/t/timescaledb-toolkit/postgresql-19-timescaledb-toolkit_1.29.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-timescaledb-toolkit postgresql-19-timescaledb-toolkit_1.29.0-1PGSTY~bookworm_arm64.deb pigsty 1.29.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/t/timescaledb-toolkit/postgresql-19-timescaledb-toolkit_1.29.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-timescaledb-toolkit postgresql-19-timescaledb-toolkit_1.29.0-1PGSTY~trixie_amd64.deb pigsty 1.29.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/t/timescaledb-toolkit/postgresql-19-timescaledb-toolkit_1.29.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-timescaledb-toolkit postgresql-19-timescaledb-toolkit_1.29.0-1PGSTY~trixie_arm64.deb pigsty 1.29.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/t/timescaledb-toolkit/postgresql-19-timescaledb-toolkit_1.29.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-timescaledb-toolkit postgresql-19-timescaledb-toolkit_1.29.0-1PGSTY~jammy_amd64.deb pigsty 1.29.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/t/timescaledb-toolkit/postgresql-19-timescaledb-toolkit_1.29.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-timescaledb-toolkit postgresql-19-timescaledb-toolkit_1.29.0-1PGSTY~jammy_arm64.deb pigsty 1.29.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/t/timescaledb-toolkit/postgresql-19-timescaledb-toolkit_1.29.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-timescaledb-toolkit postgresql-19-timescaledb-toolkit_1.29.0-1PGSTY~noble_amd64.deb pigsty 1.29.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/t/timescaledb-toolkit/postgresql-19-timescaledb-toolkit_1.29.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-timescaledb-toolkit postgresql-19-timescaledb-toolkit_1.29.0-1PGSTY~noble_arm64.deb pigsty 1.29.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/t/timescaledb-toolkit/postgresql-19-timescaledb-toolkit_1.29.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-timescaledb-toolkit postgresql-19-timescaledb-toolkit_1.29.0-1PGSTY~resolute_amd64.deb pigsty 1.29.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/t/timescaledb-toolkit/postgresql-19-timescaledb-toolkit_1.29.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-timescaledb-toolkit postgresql-19-timescaledb-toolkit_1.29.0-1PGSTY~resolute_arm64.deb pigsty 1.29.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/t/timescaledb-toolkit/postgresql-19-timescaledb-toolkit_1.29.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 timescaledb-toolkit_18 timescaledb-toolkit_18-1.27.0-1PGSTY.el8.x86_64.rpm pigsty 1.27.0 4.2MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/timescaledb-toolkit_18-1.27.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 timescaledb-toolkit_18 timescaledb-toolkit_18-1.27.0-1PGSTY.el8.aarch64.rpm pigsty 1.27.0 3.1MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/timescaledb-toolkit_18-1.27.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 timescaledb-toolkit_18 timescaledb-toolkit_18-1.27.0-1PGSTY.el9.x86_64.rpm pigsty 1.27.0 4.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/timescaledb-toolkit_18-1.27.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 timescaledb-toolkit_18 timescaledb-toolkit_18-1.27.0-1PGSTY.el9.aarch64.rpm pigsty 1.27.0 3.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/timescaledb-toolkit_18-1.27.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 timescaledb-toolkit_18 timescaledb-toolkit_18-1.27.0-1PGSTY.el10.x86_64.rpm pigsty 1.27.0 4.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/timescaledb-toolkit_18-1.27.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 timescaledb-toolkit_18 timescaledb-toolkit_18-1.27.0-1PGSTY.el10.aarch64.rpm pigsty 1.27.0 3.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/timescaledb-toolkit_18-1.27.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-timescaledb-toolkit postgresql-18-timescaledb-toolkit_1.27.0-1PGSTY~bookworm_amd64.deb pigsty 1.27.0 3.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/t/timescaledb-toolkit/postgresql-18-timescaledb-toolkit_1.27.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-timescaledb-toolkit postgresql-18-timescaledb-toolkit_1.27.0-1PGSTY~bookworm_arm64.deb pigsty 1.27.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/t/timescaledb-toolkit/postgresql-18-timescaledb-toolkit_1.27.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-timescaledb-toolkit postgresql-18-timescaledb-toolkit_1.27.0-1PGSTY~trixie_amd64.deb pigsty 1.27.0 3.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/t/timescaledb-toolkit/postgresql-18-timescaledb-toolkit_1.27.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-timescaledb-toolkit postgresql-18-timescaledb-toolkit_1.27.0-1PGSTY~trixie_arm64.deb pigsty 1.27.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/t/timescaledb-toolkit/postgresql-18-timescaledb-toolkit_1.27.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-timescaledb-toolkit postgresql-18-timescaledb-toolkit_1.27.0-1PGSTY~jammy_amd64.deb pigsty 1.27.0 3.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/t/timescaledb-toolkit/postgresql-18-timescaledb-toolkit_1.27.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-timescaledb-toolkit postgresql-18-timescaledb-toolkit_1.27.0-1PGSTY~jammy_arm64.deb pigsty 1.27.0 3.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/t/timescaledb-toolkit/postgresql-18-timescaledb-toolkit_1.27.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-timescaledb-toolkit postgresql-18-timescaledb-toolkit_1.27.0-1PGSTY~noble_amd64.deb pigsty 1.27.0 3.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/t/timescaledb-toolkit/postgresql-18-timescaledb-toolkit_1.27.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-timescaledb-toolkit postgresql-18-timescaledb-toolkit_1.27.0-1PGSTY~noble_arm64.deb pigsty 1.27.0 3.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/t/timescaledb-toolkit/postgresql-18-timescaledb-toolkit_1.27.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-timescaledb-toolkit postgresql-18-timescaledb-toolkit_1.27.0-1PGSTY~resolute_amd64.deb pigsty 1.27.0 3.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/t/timescaledb-toolkit/postgresql-18-timescaledb-toolkit_1.27.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-timescaledb-toolkit postgresql-18-timescaledb-toolkit_1.27.0-1PGSTY~resolute_arm64.deb pigsty 1.27.0 3.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/t/timescaledb-toolkit/postgresql-18-timescaledb-toolkit_1.27.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 timescaledb-toolkit_18 timescaledb-toolkit_18-1.29.0-1PGSTY.el9.x86_64.rpm pigsty 1.29.0 3.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/timescaledb-toolkit_18-1.29.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 timescaledb-toolkit_18 timescaledb-toolkit_18-1.29.0-1PGSTY.el9.aarch64.rpm pigsty 1.29.0 3.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/timescaledb-toolkit_18-1.29.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 timescaledb-toolkit_18 timescaledb-toolkit_18-1.29.0-1PGSTY.el10.x86_64.rpm pigsty 1.29.0 3.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/timescaledb-toolkit_18-1.29.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 timescaledb-toolkit_18 timescaledb-toolkit_18-1.29.0-1PGSTY.el10.aarch64.rpm pigsty 1.29.0 2.9MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/timescaledb-toolkit_18-1.29.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-timescaledb-toolkit postgresql-18-timescaledb-toolkit_1.29.0-1PGSTY~bookworm_amd64.deb pigsty 1.29.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/t/timescaledb-toolkit/postgresql-18-timescaledb-toolkit_1.29.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-timescaledb-toolkit postgresql-18-timescaledb-toolkit_1.29.0-1PGSTY~bookworm_arm64.deb pigsty 1.29.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/t/timescaledb-toolkit/postgresql-18-timescaledb-toolkit_1.29.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-timescaledb-toolkit postgresql-18-timescaledb-toolkit_1.29.0-1PGSTY~trixie_amd64.deb pigsty 1.29.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/t/timescaledb-toolkit/postgresql-18-timescaledb-toolkit_1.29.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-timescaledb-toolkit postgresql-18-timescaledb-toolkit_1.29.0-1PGSTY~trixie_arm64.deb pigsty 1.29.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/t/timescaledb-toolkit/postgresql-18-timescaledb-toolkit_1.29.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-timescaledb-toolkit postgresql-18-timescaledb-toolkit_1.29.0-1PGSTY~jammy_amd64.deb pigsty 1.29.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/t/timescaledb-toolkit/postgresql-18-timescaledb-toolkit_1.29.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-timescaledb-toolkit postgresql-18-timescaledb-toolkit_1.29.0-1PGSTY~jammy_arm64.deb pigsty 1.29.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/t/timescaledb-toolkit/postgresql-18-timescaledb-toolkit_1.29.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-timescaledb-toolkit postgresql-18-timescaledb-toolkit_1.29.0-1PGSTY~noble_amd64.deb pigsty 1.29.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/t/timescaledb-toolkit/postgresql-18-timescaledb-toolkit_1.29.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-timescaledb-toolkit postgresql-18-timescaledb-toolkit_1.29.0-1PGSTY~noble_arm64.deb pigsty 1.29.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/t/timescaledb-toolkit/postgresql-18-timescaledb-toolkit_1.29.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-timescaledb-toolkit postgresql-18-timescaledb-toolkit_1.29.0-1PGSTY~resolute_amd64.deb pigsty 1.29.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/t/timescaledb-toolkit/postgresql-18-timescaledb-toolkit_1.29.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-timescaledb-toolkit postgresql-18-timescaledb-toolkit_1.29.0-1PGSTY~resolute_arm64.deb pigsty 1.29.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/t/timescaledb-toolkit/postgresql-18-timescaledb-toolkit_1.29.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 timescaledb-toolkit_17 timescaledb-toolkit_17-1.27.0-1PGSTY.el8.x86_64.rpm pigsty 1.27.0 4.2MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/timescaledb-toolkit_17-1.27.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 timescaledb-toolkit_17 timescaledb-toolkit_17-1.27.0-1PGSTY.el8.aarch64.rpm pigsty 1.27.0 3.1MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/timescaledb-toolkit_17-1.27.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 timescaledb-toolkit_17 timescaledb-toolkit_17-1.27.0-1PGSTY.el9.x86_64.rpm pigsty 1.27.0 4.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/timescaledb-toolkit_17-1.27.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 timescaledb-toolkit_17 timescaledb-toolkit_17-1.27.0-1PGSTY.el9.aarch64.rpm pigsty 1.27.0 3.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/timescaledb-toolkit_17-1.27.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 timescaledb-toolkit_17 timescaledb-toolkit_17-1.27.0-1PGSTY.el10.x86_64.rpm pigsty 1.27.0 4.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/timescaledb-toolkit_17-1.27.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 timescaledb-toolkit_17 timescaledb-toolkit_17-1.27.0-1PGSTY.el10.aarch64.rpm pigsty 1.27.0 3.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/timescaledb-toolkit_17-1.27.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-timescaledb-toolkit postgresql-17-timescaledb-toolkit_1.27.0-1PGSTY~bookworm_amd64.deb pigsty 1.27.0 3.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/t/timescaledb-toolkit/postgresql-17-timescaledb-toolkit_1.27.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-timescaledb-toolkit postgresql-17-timescaledb-toolkit_1.27.0-1PGSTY~bookworm_arm64.deb pigsty 1.27.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/t/timescaledb-toolkit/postgresql-17-timescaledb-toolkit_1.27.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-timescaledb-toolkit postgresql-17-timescaledb-toolkit_1.27.0-1PGSTY~trixie_amd64.deb pigsty 1.27.0 3.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/t/timescaledb-toolkit/postgresql-17-timescaledb-toolkit_1.27.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-timescaledb-toolkit postgresql-17-timescaledb-toolkit_1.27.0-1PGSTY~trixie_arm64.deb pigsty 1.27.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/t/timescaledb-toolkit/postgresql-17-timescaledb-toolkit_1.27.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-timescaledb-toolkit postgresql-17-timescaledb-toolkit_1.27.0-1PGSTY~jammy_amd64.deb pigsty 1.27.0 3.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/t/timescaledb-toolkit/postgresql-17-timescaledb-toolkit_1.27.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-timescaledb-toolkit postgresql-17-timescaledb-toolkit_1.27.0-1PGSTY~jammy_arm64.deb pigsty 1.27.0 3.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/t/timescaledb-toolkit/postgresql-17-timescaledb-toolkit_1.27.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-timescaledb-toolkit postgresql-17-timescaledb-toolkit_1.27.0-1PGSTY~noble_amd64.deb pigsty 1.27.0 3.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/t/timescaledb-toolkit/postgresql-17-timescaledb-toolkit_1.27.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-timescaledb-toolkit postgresql-17-timescaledb-toolkit_1.27.0-1PGSTY~noble_arm64.deb pigsty 1.27.0 3.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/t/timescaledb-toolkit/postgresql-17-timescaledb-toolkit_1.27.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-timescaledb-toolkit postgresql-17-timescaledb-toolkit_1.27.0-1PGSTY~resolute_amd64.deb pigsty 1.27.0 3.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/t/timescaledb-toolkit/postgresql-17-timescaledb-toolkit_1.27.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-timescaledb-toolkit postgresql-17-timescaledb-toolkit_1.27.0-1PGSTY~resolute_arm64.deb pigsty 1.27.0 3.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/t/timescaledb-toolkit/postgresql-17-timescaledb-toolkit_1.27.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 timescaledb-toolkit_17 timescaledb-toolkit_17-1.29.0-1PGSTY.el9.x86_64.rpm pigsty 1.29.0 3.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/timescaledb-toolkit_17-1.29.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 timescaledb-toolkit_17 timescaledb-toolkit_17-1.29.0-1PGSTY.el9.aarch64.rpm pigsty 1.29.0 2.9MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/timescaledb-toolkit_17-1.29.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 timescaledb-toolkit_17 timescaledb-toolkit_17-1.29.0-1PGSTY.el10.x86_64.rpm pigsty 1.29.0 3.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/timescaledb-toolkit_17-1.29.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 timescaledb-toolkit_17 timescaledb-toolkit_17-1.29.0-1PGSTY.el10.aarch64.rpm pigsty 1.29.0 2.9MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/timescaledb-toolkit_17-1.29.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-timescaledb-toolkit postgresql-17-timescaledb-toolkit_1.29.0-1PGSTY~bookworm_amd64.deb pigsty 1.29.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/t/timescaledb-toolkit/postgresql-17-timescaledb-toolkit_1.29.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-timescaledb-toolkit postgresql-17-timescaledb-toolkit_1.29.0-1PGSTY~bookworm_arm64.deb pigsty 1.29.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/t/timescaledb-toolkit/postgresql-17-timescaledb-toolkit_1.29.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-timescaledb-toolkit postgresql-17-timescaledb-toolkit_1.29.0-1PGSTY~trixie_amd64.deb pigsty 1.29.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/t/timescaledb-toolkit/postgresql-17-timescaledb-toolkit_1.29.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-timescaledb-toolkit postgresql-17-timescaledb-toolkit_1.29.0-1PGSTY~trixie_arm64.deb pigsty 1.29.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/t/timescaledb-toolkit/postgresql-17-timescaledb-toolkit_1.29.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-timescaledb-toolkit postgresql-17-timescaledb-toolkit_1.29.0-1PGSTY~jammy_amd64.deb pigsty 1.29.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/t/timescaledb-toolkit/postgresql-17-timescaledb-toolkit_1.29.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-timescaledb-toolkit postgresql-17-timescaledb-toolkit_1.29.0-1PGSTY~jammy_arm64.deb pigsty 1.29.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/t/timescaledb-toolkit/postgresql-17-timescaledb-toolkit_1.29.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-timescaledb-toolkit postgresql-17-timescaledb-toolkit_1.29.0-1PGSTY~noble_amd64.deb pigsty 1.29.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/t/timescaledb-toolkit/postgresql-17-timescaledb-toolkit_1.29.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-timescaledb-toolkit postgresql-17-timescaledb-toolkit_1.29.0-1PGSTY~noble_arm64.deb pigsty 1.29.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/t/timescaledb-toolkit/postgresql-17-timescaledb-toolkit_1.29.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-timescaledb-toolkit postgresql-17-timescaledb-toolkit_1.29.0-1PGSTY~resolute_amd64.deb pigsty 1.29.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/t/timescaledb-toolkit/postgresql-17-timescaledb-toolkit_1.29.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-timescaledb-toolkit postgresql-17-timescaledb-toolkit_1.29.0-1PGSTY~resolute_arm64.deb pigsty 1.29.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/t/timescaledb-toolkit/postgresql-17-timescaledb-toolkit_1.29.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 timescaledb-toolkit_16 timescaledb-toolkit_16-1.27.0-1PGSTY.el8.x86_64.rpm pigsty 1.27.0 4.7MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/timescaledb-toolkit_16-1.27.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 timescaledb-toolkit_16 timescaledb-toolkit_16-1.27.0-1PGSTY.el8.aarch64.rpm pigsty 1.27.0 3.1MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/timescaledb-toolkit_16-1.27.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 timescaledb-toolkit_16 timescaledb-toolkit_16-1.27.0-1PGSTY.el9.x86_64.rpm pigsty 1.27.0 4.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/timescaledb-toolkit_16-1.27.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 timescaledb-toolkit_16 timescaledb-toolkit_16-1.27.0-1PGSTY.el9.aarch64.rpm pigsty 1.27.0 3.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/timescaledb-toolkit_16-1.27.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 timescaledb-toolkit_16 timescaledb-toolkit_16-1.27.0-1PGSTY.el10.x86_64.rpm pigsty 1.27.0 4.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/timescaledb-toolkit_16-1.27.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 timescaledb-toolkit_16 timescaledb-toolkit_16-1.27.0-1PGSTY.el10.aarch64.rpm pigsty 1.27.0 3.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/timescaledb-toolkit_16-1.27.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-timescaledb-toolkit postgresql-16-timescaledb-toolkit_1.27.0-1PGSTY~bookworm_amd64.deb pigsty 1.27.0 3.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/t/timescaledb-toolkit/postgresql-16-timescaledb-toolkit_1.27.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-timescaledb-toolkit postgresql-16-timescaledb-toolkit_1.27.0-1PGSTY~bookworm_arm64.deb pigsty 1.27.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/t/timescaledb-toolkit/postgresql-16-timescaledb-toolkit_1.27.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-timescaledb-toolkit postgresql-16-timescaledb-toolkit_1.27.0-1PGSTY~trixie_amd64.deb pigsty 1.27.0 3.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/t/timescaledb-toolkit/postgresql-16-timescaledb-toolkit_1.27.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-timescaledb-toolkit postgresql-16-timescaledb-toolkit_1.27.0-1PGSTY~trixie_arm64.deb pigsty 1.27.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/t/timescaledb-toolkit/postgresql-16-timescaledb-toolkit_1.27.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-timescaledb-toolkit postgresql-16-timescaledb-toolkit_1.27.0-1PGSTY~jammy_amd64.deb pigsty 1.27.0 3.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/t/timescaledb-toolkit/postgresql-16-timescaledb-toolkit_1.27.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-timescaledb-toolkit postgresql-16-timescaledb-toolkit_1.27.0-1PGSTY~jammy_arm64.deb pigsty 1.27.0 3.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/t/timescaledb-toolkit/postgresql-16-timescaledb-toolkit_1.27.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-timescaledb-toolkit postgresql-16-timescaledb-toolkit_1.27.0-1PGSTY~noble_amd64.deb pigsty 1.27.0 3.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/t/timescaledb-toolkit/postgresql-16-timescaledb-toolkit_1.27.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-timescaledb-toolkit postgresql-16-timescaledb-toolkit_1.27.0-1PGSTY~noble_arm64.deb pigsty 1.27.0 3.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/t/timescaledb-toolkit/postgresql-16-timescaledb-toolkit_1.27.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-timescaledb-toolkit postgresql-16-timescaledb-toolkit_1.27.0-1PGSTY~resolute_amd64.deb pigsty 1.27.0 3.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/t/timescaledb-toolkit/postgresql-16-timescaledb-toolkit_1.27.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-timescaledb-toolkit postgresql-16-timescaledb-toolkit_1.27.0-1PGSTY~resolute_arm64.deb pigsty 1.27.0 3.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/t/timescaledb-toolkit/postgresql-16-timescaledb-toolkit_1.27.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 16 timescaledb-toolkit_16 timescaledb-toolkit_16-1.29.0-1PGSTY.el9.x86_64.rpm pigsty 1.29.0 3.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/timescaledb-toolkit_16-1.29.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 timescaledb-toolkit_16 timescaledb-toolkit_16-1.29.0-1PGSTY.el9.aarch64.rpm pigsty 1.29.0 2.9MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/timescaledb-toolkit_16-1.29.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 timescaledb-toolkit_16 timescaledb-toolkit_16-1.29.0-1PGSTY.el10.x86_64.rpm pigsty 1.29.0 3.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/timescaledb-toolkit_16-1.29.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 timescaledb-toolkit_16 timescaledb-toolkit_16-1.29.0-1PGSTY.el10.aarch64.rpm pigsty 1.29.0 2.9MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/timescaledb-toolkit_16-1.29.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-timescaledb-toolkit postgresql-16-timescaledb-toolkit_1.29.0-1PGSTY~bookworm_amd64.deb pigsty 1.29.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/t/timescaledb-toolkit/postgresql-16-timescaledb-toolkit_1.29.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-timescaledb-toolkit postgresql-16-timescaledb-toolkit_1.29.0-1PGSTY~bookworm_arm64.deb pigsty 1.29.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/t/timescaledb-toolkit/postgresql-16-timescaledb-toolkit_1.29.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-timescaledb-toolkit postgresql-16-timescaledb-toolkit_1.29.0-1PGSTY~trixie_amd64.deb pigsty 1.29.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/t/timescaledb-toolkit/postgresql-16-timescaledb-toolkit_1.29.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-timescaledb-toolkit postgresql-16-timescaledb-toolkit_1.29.0-1PGSTY~trixie_arm64.deb pigsty 1.29.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/t/timescaledb-toolkit/postgresql-16-timescaledb-toolkit_1.29.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-timescaledb-toolkit postgresql-16-timescaledb-toolkit_1.29.0-1PGSTY~jammy_amd64.deb pigsty 1.29.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/t/timescaledb-toolkit/postgresql-16-timescaledb-toolkit_1.29.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-timescaledb-toolkit postgresql-16-timescaledb-toolkit_1.29.0-1PGSTY~jammy_arm64.deb pigsty 1.29.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/t/timescaledb-toolkit/postgresql-16-timescaledb-toolkit_1.29.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-timescaledb-toolkit postgresql-16-timescaledb-toolkit_1.29.0-1PGSTY~noble_amd64.deb pigsty 1.29.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/t/timescaledb-toolkit/postgresql-16-timescaledb-toolkit_1.29.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-timescaledb-toolkit postgresql-16-timescaledb-toolkit_1.29.0-1PGSTY~noble_arm64.deb pigsty 1.29.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/t/timescaledb-toolkit/postgresql-16-timescaledb-toolkit_1.29.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-timescaledb-toolkit postgresql-16-timescaledb-toolkit_1.29.0-1PGSTY~resolute_amd64.deb pigsty 1.29.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/t/timescaledb-toolkit/postgresql-16-timescaledb-toolkit_1.29.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-timescaledb-toolkit postgresql-16-timescaledb-toolkit_1.29.0-1PGSTY~resolute_arm64.deb pigsty 1.29.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/t/timescaledb-toolkit/postgresql-16-timescaledb-toolkit_1.29.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 timescaledb-toolkit_15 timescaledb-toolkit_15-1.27.0-1PGSTY.el8.x86_64.rpm pigsty 1.27.0 4.7MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/timescaledb-toolkit_15-1.27.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 timescaledb-toolkit_15 timescaledb-toolkit_15-1.27.0-1PGSTY.el8.aarch64.rpm pigsty 1.27.0 3.1MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/timescaledb-toolkit_15-1.27.0-1PGSTY.el8.aarch64.rpm
 @ el9.x86_64 15 timescaledb-toolkit_15 timescaledb-toolkit_15-1.27.0-1PGSTY.el9.x86_64.rpm pigsty 1.27.0 4.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/timescaledb-toolkit_15-1.27.0-1PGSTY.el9.x86_64.rpm
@@ -155,7 +169,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install timescaledb_toolkit;          # 当前活跃 PG 版本安装
+pig install timescaledb_toolkit
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -190,6 +204,9 @@ CREATE EXTENSION timescaledb_toolkit;
 
 来源：
 
+- [Release 1.29.0](https://github.com/timescale/timescaledb-toolkit/releases/tag/1.29.0)
+- [Cargo 1.29.0](https://github.com/timescale/timescaledb-toolkit/blob/1.29.0/extension/Cargo.toml)
+
 - [Official source](https://github.com/timescale/timescaledb-toolkit/releases/tag/1.28.0)
 
 - [Documentation index](https://github.com/timescale/timescaledb-toolkit/blob/1.28.0/docs/README.md)
@@ -208,7 +225,7 @@ TimescaleDB Toolkit 提供了一系列专用于时序数据分析的函数，采
 
 ### 启用与兼容性
 
-`timescaledb_toolkit` 1.27.0 的发布标签为 1.27.0+p2，上游 CI 覆盖 PostgreSQL 16–18。安装匹配库后，在使用它的数据库执行：
+`timescaledb_toolkit` 1.29.0 支持 PostgreSQL 16–19。安装匹配库后，在使用它的数据库执行：
 
 ```sql
 CREATE EXTENSION timescaledb_toolkit;
@@ -469,4 +486,12 @@ FROM daily_summaries;
 
 ```sql
 ALTER EXTENSION timescaledb_toolkit UPDATE TO '1.28.0';
+```
+
+### 版本 1.29.0
+
+1.29.0 支持 PostgreSQL 16–19，新增 PostgreSQL 19 发行构建，并停止 Debian 11 构建。前面的版本段落描述历史兼容性。安装与服务器主版本匹配的文件，然后使用发行版提供的升级路径：
+
+```sql
+ALTER EXTENSION timescaledb_toolkit UPDATE TO '1.29.0';
 ```

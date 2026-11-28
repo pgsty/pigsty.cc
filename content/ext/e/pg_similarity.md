@@ -11,10 +11,10 @@ weight: 1840
     <div class="ext-card__title">eulerto/pg_similarity</div>
     <div class="ext-card__desc">https://github.com/eulerto/pg_similarity</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_similarity-1.0.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_similarity-1.0.tar.gz pg-similarity_1.0.orig.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">pg_similarity-1.0.tar.gz</div>
-    <div class="ext-card__desc">pg_similarity-1.0.tar.gz</div>
+    <div class="ext-card__title">pg_similarity-1.0.tar.gz pg-similarity_1.0.orig.tar.gz</div>
+    <div class="ext-card__desc">pg_similarity-1.0.tar.gz pg-similarity_1.0.orig.tar.gz</div>
   </a>
 </div>
 
@@ -44,7 +44,7 @@ weight: 1840
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#rag) | <a class="ext-badge ext-badge--repo mixed" href="/ext/repo#mixed">MIXED</a> | `1.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_similarity` | - |
 | [**RPM**](/ext/rpm#rag) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_similarity_$v` | - |
-| [**DEB**](/ext/deb#rag) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `1.0` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-similarity` | - |
+| [**DEB**](/ext/deb#rag) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `1.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-similarity` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -56,20 +56,30 @@ weight: 1840
 | el9.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
 | el10.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
 | el10.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 5 | AVAIL PGDG 1.0 5 | AVAIL PGDG 1.0 5 | AVAIL PGDG 1.0 5 |
-| d12.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
-| d12.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
-| d13.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
-| d13.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
-| u22.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
-| u22.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
-| u24.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
-| u24.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
-| u26.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
-| u26.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
+| d12.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
+| d12.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
+| d13.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
+| d13.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
+| u22.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
+| u22.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
+| u24.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
+| u24.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
+| u26.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
+| u26.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
 @ el9.x86_64 19 pg_similarity_19 pg_similarity_19-1.0-1PGSTY.el9.x86_64.rpm pigsty 1.0 109.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_similarity_19-1.0-1PGSTY.el9.x86_64.rpm
 @ el9.aarch64 19 pg_similarity_19 pg_similarity_19-1.0-1PGSTY.el9.aarch64.rpm pigsty 1.0 107.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_similarity_19-1.0-1PGSTY.el9.aarch64.rpm
 @ el10.x86_64 19 pg_similarity_19 pg_similarity_19-1.0-1PGSTY.el10.x86_64.rpm pigsty 1.0 109.4KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_similarity_19-1.0-1PGSTY.el10.x86_64.rpm
 @ el10.aarch64 19 pg_similarity_19 pg_similarity_19-1.0-1PGSTY.el10.aarch64.rpm pigsty 1.0 108.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_similarity_19-1.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-similarity postgresql-19-similarity_1.0-1PGSTY~bookworm_amd64.deb pigsty 1.0 98.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-similarity/postgresql-19-similarity_1.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-similarity postgresql-19-similarity_1.0-1PGSTY~bookworm_arm64.deb pigsty 1.0 96.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-similarity/postgresql-19-similarity_1.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-similarity postgresql-19-similarity_1.0-1PGSTY~trixie_amd64.deb pigsty 1.0 98.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-similarity/postgresql-19-similarity_1.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-similarity postgresql-19-similarity_1.0-1PGSTY~trixie_arm64.deb pigsty 1.0 96.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-similarity/postgresql-19-similarity_1.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-similarity postgresql-19-similarity_1.0-1PGSTY~jammy_amd64.deb pigsty 1.0 103.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-similarity/postgresql-19-similarity_1.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-similarity postgresql-19-similarity_1.0-1PGSTY~jammy_arm64.deb pigsty 1.0 102.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-similarity/postgresql-19-similarity_1.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-similarity postgresql-19-similarity_1.0-1PGSTY~noble_amd64.deb pigsty 1.0 101.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-similarity/postgresql-19-similarity_1.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-similarity postgresql-19-similarity_1.0-1PGSTY~noble_arm64.deb pigsty 1.0 100.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-similarity/postgresql-19-similarity_1.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-similarity postgresql-19-similarity_1.0-1PGSTY~resolute_amd64.deb pigsty 1.0 100.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-similarity/postgresql-19-similarity_1.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-similarity postgresql-19-similarity_1.0-1PGSTY~resolute_arm64.deb pigsty 1.0 99.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-similarity/postgresql-19-similarity_1.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_similarity_18 pg_similarity_18-1.0-9PGDG.rhel8.10.x86_64.rpm pgdg 1.0 44.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pg_similarity_18-1.0-9PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 pg_similarity_18 pg_similarity_18-1.0-3PGDG.rhel8.x86_64.rpm pgdg 1.0 43.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pg_similarity_18-1.0-3PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 18 pg_similarity_18 pg_similarity_18-1.0-1PGSTY.el8.x86_64.rpm pigsty 1.0 108.9KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_similarity_18-1.0-1PGSTY.el8.x86_64.rpm
@@ -216,10 +226,10 @@ weight: 1840
 
 ## 构建
 
-您可以使用 `pig build` 命令构建 `pg_similarity` 扩展的 RPM 包：
+您可以使用 `pig build` 命令构建 `pg_similarity` 扩展的 RPM / DEB 包：
 
 ```bash
-pig build pkg pg_similarity         # 构建 RPM 包
+pig build pkg pg_similarity         # 构建 RPM / DEB 包
 ```
 
 
@@ -234,7 +244,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_similarity;          # 当前活跃 PG 版本安装
+pig install pg_similarity
 ```
 
 ```bash {tab="pig" value="pig"}

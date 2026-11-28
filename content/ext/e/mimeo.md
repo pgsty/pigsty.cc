@@ -59,38 +59,48 @@ weight: 9700
 | el9.aarch64 | AVAIL PIGSTY 1.5.1 1 | AVAIL PIGSTY 1.5.1 1 | AVAIL PIGSTY 1.5.1 1 | AVAIL PIGSTY 1.5.1 1 | AVAIL PIGSTY 1.5.1 1 |
 | el10.x86_64 | AVAIL PIGSTY 1.5.1 1 | AVAIL PIGSTY 1.5.1 1 | AVAIL PIGSTY 1.5.1 1 | AVAIL PIGSTY 1.5.1 1 | AVAIL PIGSTY 1.5.1 1 |
 | el10.aarch64 | AVAIL PIGSTY 1.5.1 1 | AVAIL PIGSTY 1.5.1 1 | AVAIL PIGSTY 1.5.1 1 | AVAIL PIGSTY 1.5.1 1 | AVAIL PIGSTY 1.5.1 1 |
-| d12.x86_64 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 |
-| d12.aarch64 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 |
-| d13.x86_64 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 |
-| d13.aarch64 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 |
-| u22.x86_64 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 |
-| u22.aarch64 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 |
-| u24.x86_64 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 |
-| u24.aarch64 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 |
-| u26.x86_64 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 |
-| u26.aarch64 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 | AVAIL PGDG 1.5.1 2 |
+| d12.x86_64 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 |
+| d12.aarch64 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 |
+| d13.x86_64 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 |
+| d13.aarch64 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 |
+| u22.x86_64 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 |
+| u22.aarch64 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 |
+| u24.x86_64 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 |
+| u24.aarch64 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 |
+| u26.x86_64 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 |
+| u26.aarch64 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 | AVAIL PGDG 1.5.1 3 |
 @ el9.x86_64 19 mimeo_19 mimeo_19-1.5.1-1PGSTY.el9.noarch.rpm pigsty 1.5.1 113.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/mimeo_19-1.5.1-1PGSTY.el9.noarch.rpm
 @ el9.aarch64 19 mimeo_19 mimeo_19-1.5.1-1PGSTY.el9.noarch.rpm pigsty 1.5.1 113.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/mimeo_19-1.5.1-1PGSTY.el9.noarch.rpm
 @ el10.x86_64 19 mimeo_19 mimeo_19-1.5.1-1PGSTY.el10.noarch.rpm pigsty 1.5.1 114.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/mimeo_19-1.5.1-1PGSTY.el10.noarch.rpm
 @ el10.aarch64 19 mimeo_19 mimeo_19-1.5.1-1PGSTY.el10.noarch.rpm pigsty 1.5.1 114.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/mimeo_19-1.5.1-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-21.pgdg12+1_all.deb pgdg 1.5.1 125.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-21.pgdg12+1_all.deb
 @ d12.x86_64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-20.pgdg12+2_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-20.pgdg12+2_all.deb
 @ d12.x86_64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-20.pgdg12+1_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-20.pgdg12+1_all.deb
+@ d12.aarch64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-21.pgdg12+1_all.deb pgdg 1.5.1 125.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-21.pgdg12+1_all.deb
 @ d12.aarch64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-20.pgdg12+2_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-20.pgdg12+2_all.deb
 @ d12.aarch64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-20.pgdg12+1_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-20.pgdg12+1_all.deb
+@ d13.x86_64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-21.pgdg13+1_all.deb pgdg 1.5.1 125.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-21.pgdg13+1_all.deb
 @ d13.x86_64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-20.pgdg13+2_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-20.pgdg13+2_all.deb
 @ d13.x86_64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-20.pgdg13+1_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-20.pgdg13+1_all.deb
+@ d13.aarch64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-21.pgdg13+1_all.deb pgdg 1.5.1 125.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-21.pgdg13+1_all.deb
 @ d13.aarch64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-20.pgdg13+2_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-20.pgdg13+2_all.deb
 @ d13.aarch64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-20.pgdg13+1_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-20.pgdg13+1_all.deb
+@ u22.x86_64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-21.pgdg22.04+1_all.deb pgdg 1.5.1 108.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-21.pgdg22.04+1_all.deb
 @ u22.x86_64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-20.pgdg22.04+2_all.deb pgdg 1.5.1 108.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-20.pgdg22.04+2_all.deb
 @ u22.x86_64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-20.pgdg22.04+1_all.deb pgdg 1.5.1 108.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-20.pgdg22.04+1_all.deb
+@ u22.aarch64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-21.pgdg22.04+1_all.deb pgdg 1.5.1 108.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-21.pgdg22.04+1_all.deb
 @ u22.aarch64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-20.pgdg22.04+2_all.deb pgdg 1.5.1 108.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-20.pgdg22.04+2_all.deb
 @ u22.aarch64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-20.pgdg22.04+1_all.deb pgdg 1.5.1 108.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-20.pgdg22.04+1_all.deb
+@ u24.x86_64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-21.pgdg24.04+1_all.deb pgdg 1.5.1 107.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-21.pgdg24.04+1_all.deb
 @ u24.x86_64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-20.pgdg24.04+2_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-20.pgdg24.04+2_all.deb
 @ u24.x86_64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-20.pgdg24.04+1_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-20.pgdg24.04+1_all.deb
+@ u24.aarch64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-21.pgdg24.04+1_all.deb pgdg 1.5.1 107.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-21.pgdg24.04+1_all.deb
 @ u24.aarch64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-20.pgdg24.04+2_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-20.pgdg24.04+2_all.deb
 @ u24.aarch64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-20.pgdg24.04+1_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-20.pgdg24.04+1_all.deb
+@ u26.x86_64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-21.pgdg26.04+1_all.deb pgdg 1.5.1 107.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-21.pgdg26.04+1_all.deb
 @ u26.x86_64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-20.pgdg26.04+2_all.deb pgdg 1.5.1 107.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-20.pgdg26.04+2_all.deb
 @ u26.x86_64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-20.pgdg26.04+1_all.deb pgdg 1.5.1 107.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-20.pgdg26.04+1_all.deb
+@ u26.aarch64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-21.pgdg26.04+1_all.deb pgdg 1.5.1 107.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-21.pgdg26.04+1_all.deb
 @ u26.aarch64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-20.pgdg26.04+2_all.deb pgdg 1.5.1 107.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-20.pgdg26.04+2_all.deb
 @ u26.aarch64 19 postgresql-19-mimeo postgresql-19-mimeo_1.5.1-20.pgdg26.04+1_all.deb pgdg 1.5.1 107.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-19-mimeo_1.5.1-20.pgdg26.04+1_all.deb
 @ el8.x86_64 18 mimeo_18 mimeo_18-1.5.1-1PGSTY.el8.noarch.rpm pigsty 1.5.1 139.8KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/mimeo_18-1.5.1-1PGSTY.el8.noarch.rpm
@@ -99,24 +109,34 @@ weight: 9700
 @ el9.aarch64 18 mimeo_18 mimeo_18-1.5.1-1PGSTY.el9.noarch.rpm pigsty 1.5.1 113.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/mimeo_18-1.5.1-1PGSTY.el9.noarch.rpm
 @ el10.x86_64 18 mimeo_18 mimeo_18-1.5.1-1PGSTY.el10.noarch.rpm pigsty 1.5.1 114.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/mimeo_18-1.5.1-1PGSTY.el10.noarch.rpm
 @ el10.aarch64 18 mimeo_18 mimeo_18-1.5.1-1PGSTY.el10.noarch.rpm pigsty 1.5.1 114.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/mimeo_18-1.5.1-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-21.pgdg12+1_all.deb pgdg 1.5.1 125.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-21.pgdg12+1_all.deb
 @ d12.x86_64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-20.pgdg12+2_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-20.pgdg12+2_all.deb
 @ d12.x86_64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-20.pgdg12+1_all.deb pgdg 1.5.1 125.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-20.pgdg12+1_all.deb
+@ d12.aarch64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-21.pgdg12+1_all.deb pgdg 1.5.1 125.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-21.pgdg12+1_all.deb
 @ d12.aarch64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-20.pgdg12+2_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-20.pgdg12+2_all.deb
 @ d12.aarch64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-20.pgdg12+1_all.deb pgdg 1.5.1 125.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-20.pgdg12+1_all.deb
+@ d13.x86_64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-21.pgdg13+1_all.deb pgdg 1.5.1 125.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-21.pgdg13+1_all.deb
 @ d13.x86_64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-20.pgdg13+2_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-20.pgdg13+2_all.deb
 @ d13.x86_64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-20.pgdg13+1_all.deb pgdg 1.5.1 125.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-20.pgdg13+1_all.deb
+@ d13.aarch64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-21.pgdg13+1_all.deb pgdg 1.5.1 125.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-21.pgdg13+1_all.deb
 @ d13.aarch64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-20.pgdg13+2_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-20.pgdg13+2_all.deb
 @ d13.aarch64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-20.pgdg13+1_all.deb pgdg 1.5.1 125.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-20.pgdg13+1_all.deb
+@ u22.x86_64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-21.pgdg22.04+1_all.deb pgdg 1.5.1 108.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-21.pgdg22.04+1_all.deb
 @ u22.x86_64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-20.pgdg22.04+2_all.deb pgdg 1.5.1 108.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-20.pgdg22.04+2_all.deb
 @ u22.x86_64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-20.pgdg22.04+1_all.deb pgdg 1.5.1 108.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-20.pgdg22.04+1_all.deb
+@ u22.aarch64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-21.pgdg22.04+1_all.deb pgdg 1.5.1 108.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-21.pgdg22.04+1_all.deb
 @ u22.aarch64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-20.pgdg22.04+2_all.deb pgdg 1.5.1 108.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-20.pgdg22.04+2_all.deb
 @ u22.aarch64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-20.pgdg22.04+1_all.deb pgdg 1.5.1 108.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-20.pgdg22.04+1_all.deb
+@ u24.x86_64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-21.pgdg24.04+1_all.deb pgdg 1.5.1 107.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-21.pgdg24.04+1_all.deb
 @ u24.x86_64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-20.pgdg24.04+2_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-20.pgdg24.04+2_all.deb
 @ u24.x86_64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-20.pgdg24.04+1_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-20.pgdg24.04+1_all.deb
+@ u24.aarch64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-21.pgdg24.04+1_all.deb pgdg 1.5.1 107.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-21.pgdg24.04+1_all.deb
 @ u24.aarch64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-20.pgdg24.04+2_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-20.pgdg24.04+2_all.deb
 @ u24.aarch64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-20.pgdg24.04+1_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-20.pgdg24.04+1_all.deb
+@ u26.x86_64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-21.pgdg26.04+1_all.deb pgdg 1.5.1 107.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-21.pgdg26.04+1_all.deb
 @ u26.x86_64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-20.pgdg26.04+2_all.deb pgdg 1.5.1 107.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-20.pgdg26.04+2_all.deb
 @ u26.x86_64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-20.pgdg26.04+1_all.deb pgdg 1.5.1 107.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-20.pgdg26.04+1_all.deb
+@ u26.aarch64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-21.pgdg26.04+1_all.deb pgdg 1.5.1 107.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-21.pgdg26.04+1_all.deb
 @ u26.aarch64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-20.pgdg26.04+2_all.deb pgdg 1.5.1 107.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-20.pgdg26.04+2_all.deb
 @ u26.aarch64 18 postgresql-18-mimeo postgresql-18-mimeo_1.5.1-20.pgdg26.04+1_all.deb pgdg 1.5.1 107.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-18-mimeo_1.5.1-20.pgdg26.04+1_all.deb
 @ el8.x86_64 17 mimeo_17 mimeo_17-1.5.1-1PGSTY.el8.noarch.rpm pigsty 1.5.1 139.8KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/mimeo_17-1.5.1-1PGSTY.el8.noarch.rpm
@@ -125,24 +145,34 @@ weight: 9700
 @ el9.aarch64 17 mimeo_17 mimeo_17-1.5.1-1PGSTY.el9.noarch.rpm pigsty 1.5.1 113.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/mimeo_17-1.5.1-1PGSTY.el9.noarch.rpm
 @ el10.x86_64 17 mimeo_17 mimeo_17-1.5.1-1PGSTY.el10.noarch.rpm pigsty 1.5.1 114.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/mimeo_17-1.5.1-1PGSTY.el10.noarch.rpm
 @ el10.aarch64 17 mimeo_17 mimeo_17-1.5.1-1PGSTY.el10.noarch.rpm pigsty 1.5.1 114.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/mimeo_17-1.5.1-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-21.pgdg12+1_all.deb pgdg 1.5.1 125.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-21.pgdg12+1_all.deb
 @ d12.x86_64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-20.pgdg12+2_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-20.pgdg12+2_all.deb
 @ d12.x86_64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-20.pgdg12+1_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-20.pgdg12+1_all.deb
+@ d12.aarch64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-21.pgdg12+1_all.deb pgdg 1.5.1 125.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-21.pgdg12+1_all.deb
 @ d12.aarch64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-20.pgdg12+2_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-20.pgdg12+2_all.deb
 @ d12.aarch64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-20.pgdg12+1_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-20.pgdg12+1_all.deb
+@ d13.x86_64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-21.pgdg13+1_all.deb pgdg 1.5.1 125.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-21.pgdg13+1_all.deb
 @ d13.x86_64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-20.pgdg13+2_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-20.pgdg13+2_all.deb
 @ d13.x86_64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-20.pgdg13+1_all.deb pgdg 1.5.1 125.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-20.pgdg13+1_all.deb
+@ d13.aarch64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-21.pgdg13+1_all.deb pgdg 1.5.1 125.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-21.pgdg13+1_all.deb
 @ d13.aarch64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-20.pgdg13+2_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-20.pgdg13+2_all.deb
 @ d13.aarch64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-20.pgdg13+1_all.deb pgdg 1.5.1 125.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-20.pgdg13+1_all.deb
+@ u22.x86_64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-21.pgdg22.04+1_all.deb pgdg 1.5.1 108.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-21.pgdg22.04+1_all.deb
 @ u22.x86_64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-20.pgdg22.04+2_all.deb pgdg 1.5.1 108.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-20.pgdg22.04+2_all.deb
 @ u22.x86_64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-20.pgdg22.04+1_all.deb pgdg 1.5.1 108.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-20.pgdg22.04+1_all.deb
+@ u22.aarch64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-21.pgdg22.04+1_all.deb pgdg 1.5.1 108.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-21.pgdg22.04+1_all.deb
 @ u22.aarch64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-20.pgdg22.04+2_all.deb pgdg 1.5.1 108.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-20.pgdg22.04+2_all.deb
 @ u22.aarch64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-20.pgdg22.04+1_all.deb pgdg 1.5.1 108.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-20.pgdg22.04+1_all.deb
+@ u24.x86_64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-21.pgdg24.04+1_all.deb pgdg 1.5.1 107.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-21.pgdg24.04+1_all.deb
 @ u24.x86_64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-20.pgdg24.04+2_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-20.pgdg24.04+2_all.deb
 @ u24.x86_64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-20.pgdg24.04+1_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-20.pgdg24.04+1_all.deb
+@ u24.aarch64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-21.pgdg24.04+1_all.deb pgdg 1.5.1 107.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-21.pgdg24.04+1_all.deb
 @ u24.aarch64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-20.pgdg24.04+2_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-20.pgdg24.04+2_all.deb
 @ u24.aarch64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-20.pgdg24.04+1_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-20.pgdg24.04+1_all.deb
+@ u26.x86_64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-21.pgdg26.04+1_all.deb pgdg 1.5.1 107.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-21.pgdg26.04+1_all.deb
 @ u26.x86_64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-20.pgdg26.04+2_all.deb pgdg 1.5.1 107.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-20.pgdg26.04+2_all.deb
 @ u26.x86_64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-20.pgdg26.04+1_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-20.pgdg26.04+1_all.deb
+@ u26.aarch64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-21.pgdg26.04+1_all.deb pgdg 1.5.1 107.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-21.pgdg26.04+1_all.deb
 @ u26.aarch64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-20.pgdg26.04+2_all.deb pgdg 1.5.1 107.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-20.pgdg26.04+2_all.deb
 @ u26.aarch64 17 postgresql-17-mimeo postgresql-17-mimeo_1.5.1-20.pgdg26.04+1_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-17-mimeo_1.5.1-20.pgdg26.04+1_all.deb
 @ el8.x86_64 16 mimeo_16 mimeo_16-1.5.1-1PGSTY.el8.noarch.rpm pigsty 1.5.1 139.8KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/mimeo_16-1.5.1-1PGSTY.el8.noarch.rpm
@@ -151,24 +181,34 @@ weight: 9700
 @ el9.aarch64 16 mimeo_16 mimeo_16-1.5.1-1PGSTY.el9.noarch.rpm pigsty 1.5.1 113.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/mimeo_16-1.5.1-1PGSTY.el9.noarch.rpm
 @ el10.x86_64 16 mimeo_16 mimeo_16-1.5.1-1PGSTY.el10.noarch.rpm pigsty 1.5.1 114.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/mimeo_16-1.5.1-1PGSTY.el10.noarch.rpm
 @ el10.aarch64 16 mimeo_16 mimeo_16-1.5.1-1PGSTY.el10.noarch.rpm pigsty 1.5.1 114.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/mimeo_16-1.5.1-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-21.pgdg12+1_all.deb pgdg 1.5.1 125.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-21.pgdg12+1_all.deb
 @ d12.x86_64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-20.pgdg12+2_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-20.pgdg12+2_all.deb
 @ d12.x86_64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-20.pgdg12+1_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-20.pgdg12+1_all.deb
+@ d12.aarch64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-21.pgdg12+1_all.deb pgdg 1.5.1 125.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-21.pgdg12+1_all.deb
 @ d12.aarch64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-20.pgdg12+2_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-20.pgdg12+2_all.deb
 @ d12.aarch64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-20.pgdg12+1_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-20.pgdg12+1_all.deb
+@ d13.x86_64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-21.pgdg13+1_all.deb pgdg 1.5.1 125.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-21.pgdg13+1_all.deb
 @ d13.x86_64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-20.pgdg13+2_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-20.pgdg13+2_all.deb
 @ d13.x86_64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-20.pgdg13+1_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-20.pgdg13+1_all.deb
+@ d13.aarch64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-21.pgdg13+1_all.deb pgdg 1.5.1 125.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-21.pgdg13+1_all.deb
 @ d13.aarch64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-20.pgdg13+2_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-20.pgdg13+2_all.deb
 @ d13.aarch64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-20.pgdg13+1_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-20.pgdg13+1_all.deb
+@ u22.x86_64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-21.pgdg22.04+1_all.deb pgdg 1.5.1 108.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-21.pgdg22.04+1_all.deb
 @ u22.x86_64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-20.pgdg22.04+2_all.deb pgdg 1.5.1 108.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-20.pgdg22.04+2_all.deb
 @ u22.x86_64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-20.pgdg22.04+1_all.deb pgdg 1.5.1 108.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-20.pgdg22.04+1_all.deb
+@ u22.aarch64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-21.pgdg22.04+1_all.deb pgdg 1.5.1 108.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-21.pgdg22.04+1_all.deb
 @ u22.aarch64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-20.pgdg22.04+2_all.deb pgdg 1.5.1 108.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-20.pgdg22.04+2_all.deb
 @ u22.aarch64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-20.pgdg22.04+1_all.deb pgdg 1.5.1 108.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-20.pgdg22.04+1_all.deb
+@ u24.x86_64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-21.pgdg24.04+1_all.deb pgdg 1.5.1 107.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-21.pgdg24.04+1_all.deb
 @ u24.x86_64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-20.pgdg24.04+2_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-20.pgdg24.04+2_all.deb
 @ u24.x86_64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-20.pgdg24.04+1_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-20.pgdg24.04+1_all.deb
+@ u24.aarch64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-21.pgdg24.04+1_all.deb pgdg 1.5.1 107.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-21.pgdg24.04+1_all.deb
 @ u24.aarch64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-20.pgdg24.04+2_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-20.pgdg24.04+2_all.deb
 @ u24.aarch64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-20.pgdg24.04+1_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-20.pgdg24.04+1_all.deb
+@ u26.x86_64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-21.pgdg26.04+1_all.deb pgdg 1.5.1 107.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-21.pgdg26.04+1_all.deb
 @ u26.x86_64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-20.pgdg26.04+2_all.deb pgdg 1.5.1 107.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-20.pgdg26.04+2_all.deb
 @ u26.x86_64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-20.pgdg26.04+1_all.deb pgdg 1.5.1 107.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-20.pgdg26.04+1_all.deb
+@ u26.aarch64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-21.pgdg26.04+1_all.deb pgdg 1.5.1 107.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-21.pgdg26.04+1_all.deb
 @ u26.aarch64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-20.pgdg26.04+2_all.deb pgdg 1.5.1 107.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-20.pgdg26.04+2_all.deb
 @ u26.aarch64 16 postgresql-16-mimeo postgresql-16-mimeo_1.5.1-20.pgdg26.04+1_all.deb pgdg 1.5.1 107.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-16-mimeo_1.5.1-20.pgdg26.04+1_all.deb
 @ el8.x86_64 15 mimeo_15 mimeo_15-1.5.1-1PGSTY.el8.noarch.rpm pigsty 1.5.1 139.8KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/mimeo_15-1.5.1-1PGSTY.el8.noarch.rpm
@@ -177,24 +217,34 @@ weight: 9700
 @ el9.aarch64 15 mimeo_15 mimeo_15-1.5.1-1PGSTY.el9.noarch.rpm pigsty 1.5.1 113.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/mimeo_15-1.5.1-1PGSTY.el9.noarch.rpm
 @ el10.x86_64 15 mimeo_15 mimeo_15-1.5.1-1PGSTY.el10.noarch.rpm pigsty 1.5.1 114.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/mimeo_15-1.5.1-1PGSTY.el10.noarch.rpm
 @ el10.aarch64 15 mimeo_15 mimeo_15-1.5.1-1PGSTY.el10.noarch.rpm pigsty 1.5.1 114.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/mimeo_15-1.5.1-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-21.pgdg12+1_all.deb pgdg 1.5.1 125.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-21.pgdg12+1_all.deb
 @ d12.x86_64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-20.pgdg12+2_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-20.pgdg12+2_all.deb
 @ d12.x86_64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-20.pgdg12+1_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-20.pgdg12+1_all.deb
+@ d12.aarch64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-21.pgdg12+1_all.deb pgdg 1.5.1 125.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-21.pgdg12+1_all.deb
 @ d12.aarch64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-20.pgdg12+2_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-20.pgdg12+2_all.deb
 @ d12.aarch64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-20.pgdg12+1_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-20.pgdg12+1_all.deb
+@ d13.x86_64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-21.pgdg13+1_all.deb pgdg 1.5.1 125.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-21.pgdg13+1_all.deb
 @ d13.x86_64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-20.pgdg13+2_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-20.pgdg13+2_all.deb
 @ d13.x86_64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-20.pgdg13+1_all.deb pgdg 1.5.1 125.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-20.pgdg13+1_all.deb
+@ d13.aarch64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-21.pgdg13+1_all.deb pgdg 1.5.1 125.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-21.pgdg13+1_all.deb
 @ d13.aarch64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-20.pgdg13+2_all.deb pgdg 1.5.1 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-20.pgdg13+2_all.deb
 @ d13.aarch64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-20.pgdg13+1_all.deb pgdg 1.5.1 125.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-20.pgdg13+1_all.deb
+@ u22.x86_64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-21.pgdg22.04+1_all.deb pgdg 1.5.1 108.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-21.pgdg22.04+1_all.deb
 @ u22.x86_64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-20.pgdg22.04+2_all.deb pgdg 1.5.1 108.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-20.pgdg22.04+2_all.deb
 @ u22.x86_64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-20.pgdg22.04+1_all.deb pgdg 1.5.1 108.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-20.pgdg22.04+1_all.deb
+@ u22.aarch64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-21.pgdg22.04+1_all.deb pgdg 1.5.1 108.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-21.pgdg22.04+1_all.deb
 @ u22.aarch64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-20.pgdg22.04+2_all.deb pgdg 1.5.1 108.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-20.pgdg22.04+2_all.deb
 @ u22.aarch64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-20.pgdg22.04+1_all.deb pgdg 1.5.1 108.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-20.pgdg22.04+1_all.deb
+@ u24.x86_64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-21.pgdg24.04+1_all.deb pgdg 1.5.1 107.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-21.pgdg24.04+1_all.deb
 @ u24.x86_64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-20.pgdg24.04+2_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-20.pgdg24.04+2_all.deb
 @ u24.x86_64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-20.pgdg24.04+1_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-20.pgdg24.04+1_all.deb
+@ u24.aarch64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-21.pgdg24.04+1_all.deb pgdg 1.5.1 107.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-21.pgdg24.04+1_all.deb
 @ u24.aarch64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-20.pgdg24.04+2_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-20.pgdg24.04+2_all.deb
 @ u24.aarch64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-20.pgdg24.04+1_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-20.pgdg24.04+1_all.deb
+@ u26.x86_64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-21.pgdg26.04+1_all.deb pgdg 1.5.1 107.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-21.pgdg26.04+1_all.deb
 @ u26.x86_64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-20.pgdg26.04+2_all.deb pgdg 1.5.1 107.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-20.pgdg26.04+2_all.deb
 @ u26.x86_64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-20.pgdg26.04+1_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-20.pgdg26.04+1_all.deb
+@ u26.aarch64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-21.pgdg26.04+1_all.deb pgdg 1.5.1 107.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-21.pgdg26.04+1_all.deb
 @ u26.aarch64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-20.pgdg26.04+2_all.deb pgdg 1.5.1 107.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-20.pgdg26.04+2_all.deb
 @ u26.aarch64 15 postgresql-15-mimeo postgresql-15-mimeo_1.5.1-20.pgdg26.04+1_all.deb pgdg 1.5.1 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mimeo/postgresql-15-mimeo_1.5.1-20.pgdg26.04+1_all.deb
 {{< /pgext_matrix >}}
@@ -219,7 +269,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install mimeo;          # 当前活跃 PG 版本安装
+pig install mimeo
 ```
 
 ```bash {tab="pig" value="pig"}

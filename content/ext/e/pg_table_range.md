@@ -46,7 +46,7 @@ weight: 2570
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.2` | {{< pgvers "16,17,18,19" >}} | `pg_table_range` | - |
-| [**RPM**](/ext/rpm#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.2` | {{< pgvers "16,17,18" >}} | `pg_table_range_$v` | - |
+| [**RPM**](/ext/rpm#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.2` | {{< pgvers "16,17,18,19" >}} | `pg_table_range_$v` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -54,10 +54,10 @@ weight: 2570
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 |
+| el9.x86_64 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 |
+| el9.aarch64 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 |
+| el10.x86_64 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 |
+| el10.aarch64 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | AVAIL PIGSTY 0.1.2 1 | N/A PIGSTY - 0 |
 | d12.x86_64 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | d12.aarch64 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | d13.x86_64 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
@@ -68,24 +68,28 @@ weight: 2570
 | u24.aarch64 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | u26.x86_64 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | u26.aarch64 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+@ el9.x86_64 19 pg_table_range_19 pg_table_range_19-0.1.2-2PGSTY.el9.x86_64.rpm pigsty 0.1.2 961.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_table_range_19-0.1.2-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_table_range_19 pg_table_range_19-0.1.2-2PGSTY.el9.aarch64.rpm pigsty 0.1.2 929.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_table_range_19-0.1.2-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_table_range_19 pg_table_range_19-0.1.2-2PGSTY.el10.x86_64.rpm pigsty 0.1.2 962.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_table_range_19-0.1.2-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_table_range_19 pg_table_range_19-0.1.2-2PGSTY.el10.aarch64.rpm pigsty 0.1.2 934.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_table_range_19-0.1.2-2PGSTY.el10.aarch64.rpm
 @ el8.x86_64 18 pg_table_range_18 pg_table_range_18-0.1.2-1PGSTY.el8.x86_64.rpm pigsty 0.1.2 984.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_table_range_18-0.1.2-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_table_range_18 pg_table_range_18-0.1.2-1PGSTY.el8.aarch64.rpm pigsty 0.1.2 851.0KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_table_range_18-0.1.2-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_table_range_18 pg_table_range_18-0.1.2-1PGSTY.el9.x86_64.rpm pigsty 0.1.2 1010.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_table_range_18-0.1.2-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_table_range_18 pg_table_range_18-0.1.2-1PGSTY.el9.aarch64.rpm pigsty 0.1.2 909.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_table_range_18-0.1.2-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_table_range_18 pg_table_range_18-0.1.2-1PGSTY.el10.x86_64.rpm pigsty 0.1.2 1009.9KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_table_range_18-0.1.2-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_table_range_18 pg_table_range_18-0.1.2-1PGSTY.el10.aarch64.rpm pigsty 0.1.2 889.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_table_range_18-0.1.2-1PGSTY.el10.aarch64.rpm
+@ el9.x86_64 18 pg_table_range_18 pg_table_range_18-0.1.2-2PGSTY.el9.x86_64.rpm pigsty 0.1.2 957.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_table_range_18-0.1.2-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_table_range_18 pg_table_range_18-0.1.2-2PGSTY.el9.aarch64.rpm pigsty 0.1.2 927.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_table_range_18-0.1.2-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_table_range_18 pg_table_range_18-0.1.2-2PGSTY.el10.x86_64.rpm pigsty 0.1.2 958.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_table_range_18-0.1.2-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_table_range_18 pg_table_range_18-0.1.2-2PGSTY.el10.aarch64.rpm pigsty 0.1.2 927.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_table_range_18-0.1.2-2PGSTY.el10.aarch64.rpm
 @ el8.x86_64 17 pg_table_range_17 pg_table_range_17-0.1.2-1PGSTY.el8.x86_64.rpm pigsty 0.1.2 983.2KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_table_range_17-0.1.2-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_table_range_17 pg_table_range_17-0.1.2-1PGSTY.el8.aarch64.rpm pigsty 0.1.2 848.2KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_table_range_17-0.1.2-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_table_range_17 pg_table_range_17-0.1.2-1PGSTY.el9.x86_64.rpm pigsty 0.1.2 1000.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_table_range_17-0.1.2-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_table_range_17 pg_table_range_17-0.1.2-1PGSTY.el9.aarch64.rpm pigsty 0.1.2 906.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_table_range_17-0.1.2-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_table_range_17 pg_table_range_17-0.1.2-1PGSTY.el10.x86_64.rpm pigsty 0.1.2 1000.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_table_range_17-0.1.2-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_table_range_17 pg_table_range_17-0.1.2-1PGSTY.el10.aarch64.rpm pigsty 0.1.2 887.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_table_range_17-0.1.2-1PGSTY.el10.aarch64.rpm
+@ el9.x86_64 17 pg_table_range_17 pg_table_range_17-0.1.2-2PGSTY.el9.x86_64.rpm pigsty 0.1.2 952.9KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_table_range_17-0.1.2-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_table_range_17 pg_table_range_17-0.1.2-2PGSTY.el9.aarch64.rpm pigsty 0.1.2 921.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_table_range_17-0.1.2-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_table_range_17 pg_table_range_17-0.1.2-2PGSTY.el10.x86_64.rpm pigsty 0.1.2 953.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_table_range_17-0.1.2-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_table_range_17 pg_table_range_17-0.1.2-2PGSTY.el10.aarch64.rpm pigsty 0.1.2 921.0KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_table_range_17-0.1.2-2PGSTY.el10.aarch64.rpm
 @ el8.x86_64 16 pg_table_range_16 pg_table_range_16-0.1.2-1PGSTY.el8.x86_64.rpm pigsty 0.1.2 980.6KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_table_range_16-0.1.2-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_table_range_16 pg_table_range_16-0.1.2-1PGSTY.el8.aarch64.rpm pigsty 0.1.2 846.0KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_table_range_16-0.1.2-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_table_range_16 pg_table_range_16-0.1.2-1PGSTY.el9.x86_64.rpm pigsty 0.1.2 1004.9KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_table_range_16-0.1.2-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_table_range_16 pg_table_range_16-0.1.2-1PGSTY.el9.aarch64.rpm pigsty 0.1.2 904.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_table_range_16-0.1.2-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_table_range_16 pg_table_range_16-0.1.2-1PGSTY.el10.x86_64.rpm pigsty 0.1.2 1004.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_table_range_16-0.1.2-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_table_range_16 pg_table_range_16-0.1.2-1PGSTY.el10.aarch64.rpm pigsty 0.1.2 887.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_table_range_16-0.1.2-1PGSTY.el10.aarch64.rpm
+@ el9.x86_64 16 pg_table_range_16 pg_table_range_16-0.1.2-2PGSTY.el9.x86_64.rpm pigsty 0.1.2 950.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_table_range_16-0.1.2-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_table_range_16 pg_table_range_16-0.1.2-2PGSTY.el9.aarch64.rpm pigsty 0.1.2 918.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_table_range_16-0.1.2-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_table_range_16 pg_table_range_16-0.1.2-2PGSTY.el10.x86_64.rpm pigsty 0.1.2 951.4KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_table_range_16-0.1.2-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_table_range_16 pg_table_range_16-0.1.2-2PGSTY.el10.aarch64.rpm pigsty 0.1.2 918.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_table_range_16-0.1.2-2PGSTY.el10.aarch64.rpm
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -108,7 +112,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_table_range;          # 当前活跃 PG 版本安装
+pig install pg_table_range
 ```
 
 ```bash {tab="pig" value="pig"}

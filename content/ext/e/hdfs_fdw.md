@@ -11,10 +11,10 @@ weight: 8740
     <div class="ext-card__title">EnterpriseDB/hdfs_fdw</div>
     <div class="ext-card__desc">https://github.com/EnterpriseDB/hdfs_fdw</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/hdfs_fdw-2.3.3.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/hdfs_fdw-2.4.0.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">hdfs_fdw-2.3.3.tar.gz</div>
-    <div class="ext-card__desc">hdfs_fdw-2.3.3.tar.gz</div>
+    <div class="ext-card__title">hdfs_fdw-2.4.0.tar.gz</div>
+    <div class="ext-card__desc">hdfs_fdw-2.4.0.tar.gz</div>
   </a>
 </div>
 
@@ -46,145 +46,177 @@ weight: 8740
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#fdw) | <a class="ext-badge ext-badge--repo mixed" href="/ext/repo#mixed">MIXED</a> | `2.0.5` | {{< pgvers "19,18,17,16,15" >}} | `hdfs_fdw` | - |
-| [**RPM**](/ext/rpm#fdw) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `2.3.3` | {{< pgvers "18,17,16,15" >}} | `hdfs_fdw_$v` | - |
-| [**DEB**](/ext/deb#fdw) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.3.3` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-hdfs-fdw` | `default-jre-headless` |
+| [**RPM**](/ext/rpm#fdw) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `2.4.0` | {{< pgvers "19,18,17,16,15" >}} | `hdfs_fdw_$v` | - |
+| [**DEB**](/ext/deb#fdw) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.4.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-hdfs-fdw` | `default-jre-headless` |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
 | **OS / PG** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 2.3.3 2 | AVAIL PGDG 2.3.3 3 | AVAIL PGDG 2.3.3 3 | AVAIL PGDG 2.3.3 6 |
-| el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 2.3.3 2 | AVAIL PGDG 2.3.3 3 | AVAIL PGDG 2.3.3 3 | AVAIL PGDG 2.3.3 5 |
-| el9.x86_64 | MISS PGDG - 0 | AVAIL PGDG 2.3.3 1 | AVAIL PGDG 2.3.3 1 | AVAIL PGDG 2.3.3 1 | AVAIL PGDG 2.3.3 1 |
-| el9.aarch64 | MISS PGDG - 0 | AVAIL PGDG 2.3.3 1 | AVAIL PGDG 2.3.3 1 | AVAIL PGDG 2.3.3 1 | AVAIL PGDG 2.3.3 1 |
-| el10.x86_64 | MISS PGDG - 0 | AVAIL PGDG 2.3.3 1 | AVAIL PGDG 2.3.3 1 | AVAIL PGDG 2.3.3 1 | AVAIL PGDG 2.3.3 1 |
-| el10.aarch64 | MISS PGDG - 0 | AVAIL PGDG 2.3.3 4 | AVAIL PGDG 2.3.3 5 | AVAIL PGDG 2.3.3 5 | AVAIL PGDG 2.3.3 5 |
-| d12.x86_64 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 |
-| d12.aarch64 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 |
-| d13.x86_64 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 |
-| d13.aarch64 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 |
-| u22.x86_64 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 |
-| u22.aarch64 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 |
-| u24.x86_64 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 |
-| u24.aarch64 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 |
-| u26.x86_64 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 |
-| u26.aarch64 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 | AVAIL PIGSTY 2.3.3 1 |
-@ d12.x86_64 19 postgresql-19-hdfs-fdw postgresql-19-hdfs-fdw_2.3.3-1PGSTY~bookworm_amd64.deb pigsty 2.3.3 100.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hdfs-fdw/postgresql-19-hdfs-fdw_2.3.3-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 19 postgresql-19-hdfs-fdw postgresql-19-hdfs-fdw_2.3.3-1PGSTY~bookworm_arm64.deb pigsty 2.3.3 97.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hdfs-fdw/postgresql-19-hdfs-fdw_2.3.3-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 19 postgresql-19-hdfs-fdw postgresql-19-hdfs-fdw_2.3.3-1PGSTY~trixie_amd64.deb pigsty 2.3.3 100.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hdfs-fdw/postgresql-19-hdfs-fdw_2.3.3-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 19 postgresql-19-hdfs-fdw postgresql-19-hdfs-fdw_2.3.3-1PGSTY~trixie_arm64.deb pigsty 2.3.3 98.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hdfs-fdw/postgresql-19-hdfs-fdw_2.3.3-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 19 postgresql-19-hdfs-fdw postgresql-19-hdfs-fdw_2.3.3-1PGSTY~jammy_amd64.deb pigsty 2.3.3 109.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hdfs-fdw/postgresql-19-hdfs-fdw_2.3.3-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 19 postgresql-19-hdfs-fdw postgresql-19-hdfs-fdw_2.3.3-1PGSTY~jammy_arm64.deb pigsty 2.3.3 108.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hdfs-fdw/postgresql-19-hdfs-fdw_2.3.3-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 19 postgresql-19-hdfs-fdw postgresql-19-hdfs-fdw_2.3.3-1PGSTY~noble_amd64.deb pigsty 2.3.3 104.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hdfs-fdw/postgresql-19-hdfs-fdw_2.3.3-1PGSTY~noble_amd64.deb
-@ u24.aarch64 19 postgresql-19-hdfs-fdw postgresql-19-hdfs-fdw_2.3.3-1PGSTY~noble_arm64.deb pigsty 2.3.3 103.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hdfs-fdw/postgresql-19-hdfs-fdw_2.3.3-1PGSTY~noble_arm64.deb
-@ u26.x86_64 19 postgresql-19-hdfs-fdw postgresql-19-hdfs-fdw_2.3.3-1PGSTY~resolute_amd64.deb pigsty 2.3.3 103.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hdfs-fdw/postgresql-19-hdfs-fdw_2.3.3-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 19 postgresql-19-hdfs-fdw postgresql-19-hdfs-fdw_2.3.3-1PGSTY~resolute_arm64.deb pigsty 2.3.3 102.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hdfs-fdw/postgresql-19-hdfs-fdw_2.3.3-1PGSTY~resolute_arm64.deb
+| el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 2.4.0 3 | AVAIL PGDG 2.4.0 4 | AVAIL PGDG 2.4.0 4 | AVAIL PGDG 2.4.0 7 |
+| el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 2.4.0 3 | AVAIL PGDG 2.4.0 4 | AVAIL PGDG 2.4.0 4 | AVAIL PGDG 2.4.0 6 |
+| el9.x86_64 | AVAIL PGDG 2.4.0 2 | AVAIL PGDG 2.4.0 2 | AVAIL PGDG 2.4.0 2 | AVAIL PGDG 2.4.0 2 | AVAIL PGDG 2.4.0 2 |
+| el9.aarch64 | AVAIL PGDG 2.4.0 2 | AVAIL PGDG 2.4.0 2 | AVAIL PGDG 2.4.0 2 | AVAIL PGDG 2.4.0 2 | AVAIL PGDG 2.4.0 2 |
+| el10.x86_64 | AVAIL PGDG 2.4.0 2 | AVAIL PGDG 2.4.0 2 | AVAIL PGDG 2.4.0 2 | AVAIL PGDG 2.4.0 2 | AVAIL PGDG 2.4.0 2 |
+| el10.aarch64 | AVAIL PGDG 2.4.0 2 | AVAIL PGDG 2.4.0 5 | AVAIL PGDG 2.4.0 6 | AVAIL PGDG 2.4.0 6 | AVAIL PGDG 2.4.0 6 |
+| d12.x86_64 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 |
+| d12.aarch64 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 |
+| d13.x86_64 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 |
+| d13.aarch64 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 |
+| u22.x86_64 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 |
+| u22.aarch64 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 |
+| u24.x86_64 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 |
+| u24.aarch64 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 |
+| u26.x86_64 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 |
+| u26.aarch64 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 | AVAIL PIGSTY 2.4.0 1 |
+@ el9.x86_64 19 hdfs_fdw_19 hdfs_fdw_19-2.4.0-1PGDG.rhel9.9.x86_64.rpm pgdg 2.4.0 118.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/hdfs_fdw_19-2.4.0-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 hdfs_fdw_19 hdfs_fdw_19-2.3.3-1PGSTY.el9.x86_64.rpm pigsty 2.3.3 114.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/hdfs_fdw_19-2.3.3-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 hdfs_fdw_19 hdfs_fdw_19-2.4.0-1PGDG.rhel9.9.aarch64.rpm pgdg 2.4.0 116.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/hdfs_fdw_19-2.4.0-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 hdfs_fdw_19 hdfs_fdw_19-2.3.3-1PGSTY.el9.aarch64.rpm pigsty 2.3.3 112.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/hdfs_fdw_19-2.3.3-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 hdfs_fdw_19 hdfs_fdw_19-2.4.0-1PGDG.rhel10.3.x86_64.rpm pgdg 2.4.0 118.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/hdfs_fdw_19-2.4.0-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 hdfs_fdw_19 hdfs_fdw_19-2.3.3-1PGSTY.el10.x86_64.rpm pigsty 2.3.3 115.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/hdfs_fdw_19-2.3.3-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 hdfs_fdw_19 hdfs_fdw_19-2.4.0-1PGDG.rhel10.3.aarch64.rpm pgdg 2.4.0 117.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/hdfs_fdw_19-2.4.0-1PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 hdfs_fdw_19 hdfs_fdw_19-2.3.3-1PGSTY.el10.aarch64.rpm pigsty 2.3.3 113.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/hdfs_fdw_19-2.3.3-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-hdfs-fdw postgresql-19-hdfs-fdw_2.4.0-1PGSTY~bookworm_amd64.deb pigsty 2.4.0 102.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hdfs-fdw/postgresql-19-hdfs-fdw_2.4.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-hdfs-fdw postgresql-19-hdfs-fdw_2.4.0-1PGSTY~bookworm_arm64.deb pigsty 2.4.0 99.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hdfs-fdw/postgresql-19-hdfs-fdw_2.4.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-hdfs-fdw postgresql-19-hdfs-fdw_2.4.0-1PGSTY~trixie_amd64.deb pigsty 2.4.0 102.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hdfs-fdw/postgresql-19-hdfs-fdw_2.4.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-hdfs-fdw postgresql-19-hdfs-fdw_2.4.0-1PGSTY~trixie_arm64.deb pigsty 2.4.0 100.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hdfs-fdw/postgresql-19-hdfs-fdw_2.4.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-hdfs-fdw postgresql-19-hdfs-fdw_2.4.0-1PGSTY~jammy_amd64.deb pigsty 2.4.0 111.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hdfs-fdw/postgresql-19-hdfs-fdw_2.4.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-hdfs-fdw postgresql-19-hdfs-fdw_2.4.0-1PGSTY~jammy_arm64.deb pigsty 2.4.0 110.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hdfs-fdw/postgresql-19-hdfs-fdw_2.4.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-hdfs-fdw postgresql-19-hdfs-fdw_2.4.0-1PGSTY~noble_amd64.deb pigsty 2.4.0 106.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hdfs-fdw/postgresql-19-hdfs-fdw_2.4.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-hdfs-fdw postgresql-19-hdfs-fdw_2.4.0-1PGSTY~noble_arm64.deb pigsty 2.4.0 105.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hdfs-fdw/postgresql-19-hdfs-fdw_2.4.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-hdfs-fdw postgresql-19-hdfs-fdw_2.4.0-1PGSTY~resolute_amd64.deb pigsty 2.4.0 105.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hdfs-fdw/postgresql-19-hdfs-fdw_2.4.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-hdfs-fdw postgresql-19-hdfs-fdw_2.4.0-1PGSTY~resolute_arm64.deb pigsty 2.4.0 104.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hdfs-fdw/postgresql-19-hdfs-fdw_2.4.0-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 18 hdfs_fdw_18 hdfs_fdw_18-2.4.0-1PGDG.rhel8.10.x86_64.rpm pgdg 2.4.0 118.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/hdfs_fdw_18-2.4.0-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 hdfs_fdw_18 hdfs_fdw_18-2.3.3-8PGDG.rhel8.10.x86_64.rpm pgdg 2.3.3 116.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/hdfs_fdw_18-2.3.3-8PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 hdfs_fdw_18 hdfs_fdw_18-2.3.3-1PGDG.rhel8.x86_64.rpm pgdg 2.3.3 116.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/hdfs_fdw_18-2.3.3-1PGDG.rhel8.x86_64.rpm
+@ el8.aarch64 18 hdfs_fdw_18 hdfs_fdw_18-2.4.0-1PGDG.rhel8.10.aarch64.rpm pgdg 2.4.0 116.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/hdfs_fdw_18-2.4.0-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 hdfs_fdw_18 hdfs_fdw_18-2.3.3-8PGDG.rhel8.10.aarch64.rpm pgdg 2.3.3 114.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/hdfs_fdw_18-2.3.3-8PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 hdfs_fdw_18 hdfs_fdw_18-2.3.3-1PGDG.rhel8.aarch64.rpm pgdg 2.3.3 113.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/hdfs_fdw_18-2.3.3-1PGDG.rhel8.aarch64.rpm
+@ el9.x86_64 18 hdfs_fdw_18 hdfs_fdw_18-2.4.0-1PGDG.rhel9.9.x86_64.rpm pgdg 2.4.0 118.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/hdfs_fdw_18-2.4.0-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 18 hdfs_fdw_18 hdfs_fdw_18-2.3.3-8PGDG.rhel9.9.x86_64.rpm pgdg 2.3.3 116.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/hdfs_fdw_18-2.3.3-8PGDG.rhel9.9.x86_64.rpm
+@ el9.aarch64 18 hdfs_fdw_18 hdfs_fdw_18-2.4.0-1PGDG.rhel9.9.aarch64.rpm pgdg 2.4.0 116.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/hdfs_fdw_18-2.4.0-1PGDG.rhel9.9.aarch64.rpm
 @ el9.aarch64 18 hdfs_fdw_18 hdfs_fdw_18-2.3.3-8PGDG.rhel9.9.aarch64.rpm pgdg 2.3.3 114.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/hdfs_fdw_18-2.3.3-8PGDG.rhel9.9.aarch64.rpm
+@ el10.x86_64 18 hdfs_fdw_18 hdfs_fdw_18-2.4.0-1PGDG.rhel10.3.x86_64.rpm pgdg 2.4.0 118.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/hdfs_fdw_18-2.4.0-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 18 hdfs_fdw_18 hdfs_fdw_18-2.3.3-8PGDG.rhel10.3.x86_64.rpm pgdg 2.3.3 116.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/hdfs_fdw_18-2.3.3-8PGDG.rhel10.3.x86_64.rpm
+@ el10.aarch64 18 hdfs_fdw_18 hdfs_fdw_18-2.4.0-1PGDG.rhel10.3.aarch64.rpm pgdg 2.4.0 117.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/hdfs_fdw_18-2.4.0-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 hdfs_fdw_18 hdfs_fdw_18-2.3.3-8PGDG.rhel10.3.aarch64.rpm pgdg 2.3.3 115.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/hdfs_fdw_18-2.3.3-8PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 hdfs_fdw_18 hdfs_fdw_18-2.3.3-8PGDG.rhel10.2.aarch64.rpm pgdg 2.3.3 115.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/hdfs_fdw_18-2.3.3-8PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 hdfs_fdw_18 hdfs_fdw_18-2.3.3-3PGDG.rhel10.2.aarch64.rpm pgdg 2.3.3 114.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/hdfs_fdw_18-2.3.3-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 hdfs_fdw_18 hdfs_fdw_18-2.3.3-1PGDG.rhel10.aarch64.rpm pgdg 2.3.3 115.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/hdfs_fdw_18-2.3.3-1PGDG.rhel10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-hdfs-fdw postgresql-18-hdfs-fdw_2.3.3-1PGSTY~bookworm_amd64.deb pigsty 2.3.3 100.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hdfs-fdw/postgresql-18-hdfs-fdw_2.3.3-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-hdfs-fdw postgresql-18-hdfs-fdw_2.3.3-1PGSTY~bookworm_arm64.deb pigsty 2.3.3 97.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hdfs-fdw/postgresql-18-hdfs-fdw_2.3.3-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-hdfs-fdw postgresql-18-hdfs-fdw_2.3.3-1PGSTY~trixie_amd64.deb pigsty 2.3.3 101.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hdfs-fdw/postgresql-18-hdfs-fdw_2.3.3-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-hdfs-fdw postgresql-18-hdfs-fdw_2.3.3-1PGSTY~trixie_arm64.deb pigsty 2.3.3 98.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hdfs-fdw/postgresql-18-hdfs-fdw_2.3.3-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-hdfs-fdw postgresql-18-hdfs-fdw_2.3.3-1PGSTY~jammy_amd64.deb pigsty 2.3.3 109.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hdfs-fdw/postgresql-18-hdfs-fdw_2.3.3-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-hdfs-fdw postgresql-18-hdfs-fdw_2.3.3-1PGSTY~jammy_arm64.deb pigsty 2.3.3 108.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hdfs-fdw/postgresql-18-hdfs-fdw_2.3.3-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-hdfs-fdw postgresql-18-hdfs-fdw_2.3.3-1PGSTY~noble_amd64.deb pigsty 2.3.3 104.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hdfs-fdw/postgresql-18-hdfs-fdw_2.3.3-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-hdfs-fdw postgresql-18-hdfs-fdw_2.3.3-1PGSTY~noble_arm64.deb pigsty 2.3.3 103.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hdfs-fdw/postgresql-18-hdfs-fdw_2.3.3-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-hdfs-fdw postgresql-18-hdfs-fdw_2.3.3-1PGSTY~resolute_amd64.deb pigsty 2.3.3 103.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hdfs-fdw/postgresql-18-hdfs-fdw_2.3.3-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-hdfs-fdw postgresql-18-hdfs-fdw_2.3.3-1PGSTY~resolute_arm64.deb pigsty 2.3.3 102.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hdfs-fdw/postgresql-18-hdfs-fdw_2.3.3-1PGSTY~resolute_arm64.deb
+@ d12.x86_64 18 postgresql-18-hdfs-fdw postgresql-18-hdfs-fdw_2.4.0-1PGSTY~bookworm_amd64.deb pigsty 2.4.0 102.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hdfs-fdw/postgresql-18-hdfs-fdw_2.4.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-hdfs-fdw postgresql-18-hdfs-fdw_2.4.0-1PGSTY~bookworm_arm64.deb pigsty 2.4.0 99.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hdfs-fdw/postgresql-18-hdfs-fdw_2.4.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-hdfs-fdw postgresql-18-hdfs-fdw_2.4.0-1PGSTY~trixie_amd64.deb pigsty 2.4.0 102.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hdfs-fdw/postgresql-18-hdfs-fdw_2.4.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-hdfs-fdw postgresql-18-hdfs-fdw_2.4.0-1PGSTY~trixie_arm64.deb pigsty 2.4.0 100.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hdfs-fdw/postgresql-18-hdfs-fdw_2.4.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-hdfs-fdw postgresql-18-hdfs-fdw_2.4.0-1PGSTY~jammy_amd64.deb pigsty 2.4.0 111.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hdfs-fdw/postgresql-18-hdfs-fdw_2.4.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-hdfs-fdw postgresql-18-hdfs-fdw_2.4.0-1PGSTY~jammy_arm64.deb pigsty 2.4.0 110.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hdfs-fdw/postgresql-18-hdfs-fdw_2.4.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-hdfs-fdw postgresql-18-hdfs-fdw_2.4.0-1PGSTY~noble_amd64.deb pigsty 2.4.0 106.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hdfs-fdw/postgresql-18-hdfs-fdw_2.4.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-hdfs-fdw postgresql-18-hdfs-fdw_2.4.0-1PGSTY~noble_arm64.deb pigsty 2.4.0 105.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hdfs-fdw/postgresql-18-hdfs-fdw_2.4.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-hdfs-fdw postgresql-18-hdfs-fdw_2.4.0-1PGSTY~resolute_amd64.deb pigsty 2.4.0 105.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hdfs-fdw/postgresql-18-hdfs-fdw_2.4.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-hdfs-fdw postgresql-18-hdfs-fdw_2.4.0-1PGSTY~resolute_arm64.deb pigsty 2.4.0 104.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hdfs-fdw/postgresql-18-hdfs-fdw_2.4.0-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 17 hdfs_fdw_17 hdfs_fdw_17-2.4.0-1PGDG.rhel8.10.x86_64.rpm pgdg 2.4.0 118.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/hdfs_fdw_17-2.4.0-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 17 hdfs_fdw_17 hdfs_fdw_17-2.3.3-8PGDG.rhel8.10.x86_64.rpm pgdg 2.3.3 116.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/hdfs_fdw_17-2.3.3-8PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 17 hdfs_fdw_17 hdfs_fdw_17-2.3.3-1PGDG.rhel8.x86_64.rpm pgdg 2.3.3 116.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/hdfs_fdw_17-2.3.3-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 17 hdfs_fdw_17 hdfs_fdw_17-2.3.2-3PGDG.rhel8.x86_64.rpm pgdg 2.3.2 117.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/hdfs_fdw_17-2.3.2-3PGDG.rhel8.x86_64.rpm
+@ el8.aarch64 17 hdfs_fdw_17 hdfs_fdw_17-2.4.0-1PGDG.rhel8.10.aarch64.rpm pgdg 2.4.0 115.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/hdfs_fdw_17-2.4.0-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 hdfs_fdw_17 hdfs_fdw_17-2.3.3-8PGDG.rhel8.10.aarch64.rpm pgdg 2.3.3 113.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/hdfs_fdw_17-2.3.3-8PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 hdfs_fdw_17 hdfs_fdw_17-2.3.3-1PGDG.rhel8.aarch64.rpm pgdg 2.3.3 113.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/hdfs_fdw_17-2.3.3-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 17 hdfs_fdw_17 hdfs_fdw_17-2.3.2-3PGDG.rhel8.aarch64.rpm pgdg 2.3.2 115.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/hdfs_fdw_17-2.3.2-3PGDG.rhel8.aarch64.rpm
+@ el9.x86_64 17 hdfs_fdw_17 hdfs_fdw_17-2.4.0-1PGDG.rhel9.9.x86_64.rpm pgdg 2.4.0 118.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/hdfs_fdw_17-2.4.0-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 17 hdfs_fdw_17 hdfs_fdw_17-2.3.3-8PGDG.rhel9.9.x86_64.rpm pgdg 2.3.3 116.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/hdfs_fdw_17-2.3.3-8PGDG.rhel9.9.x86_64.rpm
+@ el9.aarch64 17 hdfs_fdw_17 hdfs_fdw_17-2.4.0-1PGDG.rhel9.9.aarch64.rpm pgdg 2.4.0 116.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/hdfs_fdw_17-2.4.0-1PGDG.rhel9.9.aarch64.rpm
 @ el9.aarch64 17 hdfs_fdw_17 hdfs_fdw_17-2.3.3-8PGDG.rhel9.9.aarch64.rpm pgdg 2.3.3 114.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/hdfs_fdw_17-2.3.3-8PGDG.rhel9.9.aarch64.rpm
+@ el10.x86_64 17 hdfs_fdw_17 hdfs_fdw_17-2.4.0-1PGDG.rhel10.3.x86_64.rpm pgdg 2.4.0 118.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/hdfs_fdw_17-2.4.0-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 17 hdfs_fdw_17 hdfs_fdw_17-2.3.3-8PGDG.rhel10.3.x86_64.rpm pgdg 2.3.3 116.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/hdfs_fdw_17-2.3.3-8PGDG.rhel10.3.x86_64.rpm
+@ el10.aarch64 17 hdfs_fdw_17 hdfs_fdw_17-2.4.0-1PGDG.rhel10.3.aarch64.rpm pgdg 2.4.0 117.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/hdfs_fdw_17-2.4.0-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 hdfs_fdw_17 hdfs_fdw_17-2.3.3-8PGDG.rhel10.3.aarch64.rpm pgdg 2.3.3 115.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/hdfs_fdw_17-2.3.3-8PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 hdfs_fdw_17 hdfs_fdw_17-2.3.3-8PGDG.rhel10.2.aarch64.rpm pgdg 2.3.3 115.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/hdfs_fdw_17-2.3.3-8PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 hdfs_fdw_17 hdfs_fdw_17-2.3.3-3PGDG.rhel10.2.aarch64.rpm pgdg 2.3.3 114.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/hdfs_fdw_17-2.3.3-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 hdfs_fdw_17 hdfs_fdw_17-2.3.3-1PGDG.rhel10.aarch64.rpm pgdg 2.3.3 115.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/hdfs_fdw_17-2.3.3-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 17 hdfs_fdw_17 hdfs_fdw_17-2.3.2-5PGDG.rhel10.aarch64.rpm pgdg 2.3.2 114.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/hdfs_fdw_17-2.3.2-5PGDG.rhel10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-hdfs-fdw postgresql-17-hdfs-fdw_2.3.3-1PGSTY~bookworm_amd64.deb pigsty 2.3.3 100.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hdfs-fdw/postgresql-17-hdfs-fdw_2.3.3-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-hdfs-fdw postgresql-17-hdfs-fdw_2.3.3-1PGSTY~bookworm_arm64.deb pigsty 2.3.3 97.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hdfs-fdw/postgresql-17-hdfs-fdw_2.3.3-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-hdfs-fdw postgresql-17-hdfs-fdw_2.3.3-1PGSTY~trixie_amd64.deb pigsty 2.3.3 100.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hdfs-fdw/postgresql-17-hdfs-fdw_2.3.3-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-hdfs-fdw postgresql-17-hdfs-fdw_2.3.3-1PGSTY~trixie_arm64.deb pigsty 2.3.3 98.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hdfs-fdw/postgresql-17-hdfs-fdw_2.3.3-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-hdfs-fdw postgresql-17-hdfs-fdw_2.3.3-1PGSTY~jammy_amd64.deb pigsty 2.3.3 122.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hdfs-fdw/postgresql-17-hdfs-fdw_2.3.3-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-hdfs-fdw postgresql-17-hdfs-fdw_2.3.3-1PGSTY~jammy_arm64.deb pigsty 2.3.3 121.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hdfs-fdw/postgresql-17-hdfs-fdw_2.3.3-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-hdfs-fdw postgresql-17-hdfs-fdw_2.3.3-1PGSTY~noble_amd64.deb pigsty 2.3.3 104.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hdfs-fdw/postgresql-17-hdfs-fdw_2.3.3-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-hdfs-fdw postgresql-17-hdfs-fdw_2.3.3-1PGSTY~noble_arm64.deb pigsty 2.3.3 102.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hdfs-fdw/postgresql-17-hdfs-fdw_2.3.3-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-hdfs-fdw postgresql-17-hdfs-fdw_2.3.3-1PGSTY~resolute_amd64.deb pigsty 2.3.3 103.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hdfs-fdw/postgresql-17-hdfs-fdw_2.3.3-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-hdfs-fdw postgresql-17-hdfs-fdw_2.3.3-1PGSTY~resolute_arm64.deb pigsty 2.3.3 102.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hdfs-fdw/postgresql-17-hdfs-fdw_2.3.3-1PGSTY~resolute_arm64.deb
+@ d12.x86_64 17 postgresql-17-hdfs-fdw postgresql-17-hdfs-fdw_2.4.0-1PGSTY~bookworm_amd64.deb pigsty 2.4.0 102.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hdfs-fdw/postgresql-17-hdfs-fdw_2.4.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-hdfs-fdw postgresql-17-hdfs-fdw_2.4.0-1PGSTY~bookworm_arm64.deb pigsty 2.4.0 99.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hdfs-fdw/postgresql-17-hdfs-fdw_2.4.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-hdfs-fdw postgresql-17-hdfs-fdw_2.4.0-1PGSTY~trixie_amd64.deb pigsty 2.4.0 102.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hdfs-fdw/postgresql-17-hdfs-fdw_2.4.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-hdfs-fdw postgresql-17-hdfs-fdw_2.4.0-1PGSTY~trixie_arm64.deb pigsty 2.4.0 99.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hdfs-fdw/postgresql-17-hdfs-fdw_2.4.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-hdfs-fdw postgresql-17-hdfs-fdw_2.4.0-1PGSTY~jammy_amd64.deb pigsty 2.4.0 125.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hdfs-fdw/postgresql-17-hdfs-fdw_2.4.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-hdfs-fdw postgresql-17-hdfs-fdw_2.4.0-1PGSTY~jammy_arm64.deb pigsty 2.4.0 123.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hdfs-fdw/postgresql-17-hdfs-fdw_2.4.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-hdfs-fdw postgresql-17-hdfs-fdw_2.4.0-1PGSTY~noble_amd64.deb pigsty 2.4.0 106.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hdfs-fdw/postgresql-17-hdfs-fdw_2.4.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-hdfs-fdw postgresql-17-hdfs-fdw_2.4.0-1PGSTY~noble_arm64.deb pigsty 2.4.0 105.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hdfs-fdw/postgresql-17-hdfs-fdw_2.4.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-hdfs-fdw postgresql-17-hdfs-fdw_2.4.0-1PGSTY~resolute_amd64.deb pigsty 2.4.0 105.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hdfs-fdw/postgresql-17-hdfs-fdw_2.4.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-hdfs-fdw postgresql-17-hdfs-fdw_2.4.0-1PGSTY~resolute_arm64.deb pigsty 2.4.0 104.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hdfs-fdw/postgresql-17-hdfs-fdw_2.4.0-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 16 hdfs_fdw_16 hdfs_fdw_16-2.4.0-1PGDG.rhel8.10.x86_64.rpm pgdg 2.4.0 118.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/hdfs_fdw_16-2.4.0-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 16 hdfs_fdw_16 hdfs_fdw_16-2.3.3-8PGDG.rhel8.10.x86_64.rpm pgdg 2.3.3 116.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/hdfs_fdw_16-2.3.3-8PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 16 hdfs_fdw_16 hdfs_fdw_16-2.3.3-1PGDG.rhel8.x86_64.rpm pgdg 2.3.3 116.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/hdfs_fdw_16-2.3.3-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 16 hdfs_fdw_16 hdfs_fdw_16-2.3.1-1PGDG.rhel8.x86_64.rpm pgdg 2.3.1 129.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/hdfs_fdw_16-2.3.1-1PGDG.rhel8.x86_64.rpm
+@ el8.aarch64 16 hdfs_fdw_16 hdfs_fdw_16-2.4.0-1PGDG.rhel8.10.aarch64.rpm pgdg 2.4.0 115.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/hdfs_fdw_16-2.4.0-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 hdfs_fdw_16 hdfs_fdw_16-2.3.3-8PGDG.rhel8.10.aarch64.rpm pgdg 2.3.3 113.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/hdfs_fdw_16-2.3.3-8PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 hdfs_fdw_16 hdfs_fdw_16-2.3.3-1PGDG.rhel8.aarch64.rpm pgdg 2.3.3 113.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/hdfs_fdw_16-2.3.3-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 16 hdfs_fdw_16 hdfs_fdw_16-2.3.1-1PGDG.rhel8.aarch64.rpm pgdg 2.3.1 126.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/hdfs_fdw_16-2.3.1-1PGDG.rhel8.aarch64.rpm
+@ el9.x86_64 16 hdfs_fdw_16 hdfs_fdw_16-2.4.0-1PGDG.rhel9.9.x86_64.rpm pgdg 2.4.0 118.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/hdfs_fdw_16-2.4.0-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 16 hdfs_fdw_16 hdfs_fdw_16-2.3.3-8PGDG.rhel9.9.x86_64.rpm pgdg 2.3.3 116.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/hdfs_fdw_16-2.3.3-8PGDG.rhel9.9.x86_64.rpm
+@ el9.aarch64 16 hdfs_fdw_16 hdfs_fdw_16-2.4.0-1PGDG.rhel9.9.aarch64.rpm pgdg 2.4.0 116.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/hdfs_fdw_16-2.4.0-1PGDG.rhel9.9.aarch64.rpm
 @ el9.aarch64 16 hdfs_fdw_16 hdfs_fdw_16-2.3.3-8PGDG.rhel9.9.aarch64.rpm pgdg 2.3.3 114.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/hdfs_fdw_16-2.3.3-8PGDG.rhel9.9.aarch64.rpm
+@ el10.x86_64 16 hdfs_fdw_16 hdfs_fdw_16-2.4.0-1PGDG.rhel10.3.x86_64.rpm pgdg 2.4.0 119.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/hdfs_fdw_16-2.4.0-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 16 hdfs_fdw_16 hdfs_fdw_16-2.3.3-8PGDG.rhel10.3.x86_64.rpm pgdg 2.3.3 116.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/hdfs_fdw_16-2.3.3-8PGDG.rhel10.3.x86_64.rpm
+@ el10.aarch64 16 hdfs_fdw_16 hdfs_fdw_16-2.4.0-1PGDG.rhel10.3.aarch64.rpm pgdg 2.4.0 117.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/hdfs_fdw_16-2.4.0-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 hdfs_fdw_16 hdfs_fdw_16-2.3.3-8PGDG.rhel10.3.aarch64.rpm pgdg 2.3.3 115.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/hdfs_fdw_16-2.3.3-8PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 hdfs_fdw_16 hdfs_fdw_16-2.3.3-8PGDG.rhel10.2.aarch64.rpm pgdg 2.3.3 115.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/hdfs_fdw_16-2.3.3-8PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 hdfs_fdw_16 hdfs_fdw_16-2.3.3-3PGDG.rhel10.2.aarch64.rpm pgdg 2.3.3 114.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/hdfs_fdw_16-2.3.3-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 hdfs_fdw_16 hdfs_fdw_16-2.3.3-1PGDG.rhel10.aarch64.rpm pgdg 2.3.3 115.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/hdfs_fdw_16-2.3.3-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 16 hdfs_fdw_16 hdfs_fdw_16-2.3.2-5PGDG.rhel10.aarch64.rpm pgdg 2.3.2 114.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/hdfs_fdw_16-2.3.2-5PGDG.rhel10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-hdfs-fdw postgresql-16-hdfs-fdw_2.3.3-1PGSTY~bookworm_amd64.deb pigsty 2.3.3 100.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hdfs-fdw/postgresql-16-hdfs-fdw_2.3.3-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-hdfs-fdw postgresql-16-hdfs-fdw_2.3.3-1PGSTY~bookworm_arm64.deb pigsty 2.3.3 97.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hdfs-fdw/postgresql-16-hdfs-fdw_2.3.3-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-hdfs-fdw postgresql-16-hdfs-fdw_2.3.3-1PGSTY~trixie_amd64.deb pigsty 2.3.3 100.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hdfs-fdw/postgresql-16-hdfs-fdw_2.3.3-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-hdfs-fdw postgresql-16-hdfs-fdw_2.3.3-1PGSTY~trixie_arm64.deb pigsty 2.3.3 98.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hdfs-fdw/postgresql-16-hdfs-fdw_2.3.3-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-hdfs-fdw postgresql-16-hdfs-fdw_2.3.3-1PGSTY~jammy_amd64.deb pigsty 2.3.3 122.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hdfs-fdw/postgresql-16-hdfs-fdw_2.3.3-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-hdfs-fdw postgresql-16-hdfs-fdw_2.3.3-1PGSTY~jammy_arm64.deb pigsty 2.3.3 120.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hdfs-fdw/postgresql-16-hdfs-fdw_2.3.3-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-hdfs-fdw postgresql-16-hdfs-fdw_2.3.3-1PGSTY~noble_amd64.deb pigsty 2.3.3 104.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hdfs-fdw/postgresql-16-hdfs-fdw_2.3.3-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-hdfs-fdw postgresql-16-hdfs-fdw_2.3.3-1PGSTY~noble_arm64.deb pigsty 2.3.3 102.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hdfs-fdw/postgresql-16-hdfs-fdw_2.3.3-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-hdfs-fdw postgresql-16-hdfs-fdw_2.3.3-1PGSTY~resolute_amd64.deb pigsty 2.3.3 103.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hdfs-fdw/postgresql-16-hdfs-fdw_2.3.3-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-hdfs-fdw postgresql-16-hdfs-fdw_2.3.3-1PGSTY~resolute_arm64.deb pigsty 2.3.3 102.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hdfs-fdw/postgresql-16-hdfs-fdw_2.3.3-1PGSTY~resolute_arm64.deb
+@ d12.x86_64 16 postgresql-16-hdfs-fdw postgresql-16-hdfs-fdw_2.4.0-1PGSTY~bookworm_amd64.deb pigsty 2.4.0 102.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hdfs-fdw/postgresql-16-hdfs-fdw_2.4.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-hdfs-fdw postgresql-16-hdfs-fdw_2.4.0-1PGSTY~bookworm_arm64.deb pigsty 2.4.0 99.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hdfs-fdw/postgresql-16-hdfs-fdw_2.4.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-hdfs-fdw postgresql-16-hdfs-fdw_2.4.0-1PGSTY~trixie_amd64.deb pigsty 2.4.0 103.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hdfs-fdw/postgresql-16-hdfs-fdw_2.4.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-hdfs-fdw postgresql-16-hdfs-fdw_2.4.0-1PGSTY~trixie_arm64.deb pigsty 2.4.0 99.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hdfs-fdw/postgresql-16-hdfs-fdw_2.4.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-hdfs-fdw postgresql-16-hdfs-fdw_2.4.0-1PGSTY~jammy_amd64.deb pigsty 2.4.0 124.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hdfs-fdw/postgresql-16-hdfs-fdw_2.4.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-hdfs-fdw postgresql-16-hdfs-fdw_2.4.0-1PGSTY~jammy_arm64.deb pigsty 2.4.0 122.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hdfs-fdw/postgresql-16-hdfs-fdw_2.4.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-hdfs-fdw postgresql-16-hdfs-fdw_2.4.0-1PGSTY~noble_amd64.deb pigsty 2.4.0 106.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hdfs-fdw/postgresql-16-hdfs-fdw_2.4.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-hdfs-fdw postgresql-16-hdfs-fdw_2.4.0-1PGSTY~noble_arm64.deb pigsty 2.4.0 104.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hdfs-fdw/postgresql-16-hdfs-fdw_2.4.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-hdfs-fdw postgresql-16-hdfs-fdw_2.4.0-1PGSTY~resolute_amd64.deb pigsty 2.4.0 105.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hdfs-fdw/postgresql-16-hdfs-fdw_2.4.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-hdfs-fdw postgresql-16-hdfs-fdw_2.4.0-1PGSTY~resolute_arm64.deb pigsty 2.4.0 104.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hdfs-fdw/postgresql-16-hdfs-fdw_2.4.0-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 15 hdfs_fdw_15 hdfs_fdw_15-2.4.0-1PGDG.rhel8.10.x86_64.rpm pgdg 2.4.0 118.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/hdfs_fdw_15-2.4.0-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 15 hdfs_fdw_15 hdfs_fdw_15-2.3.3-8PGDG.rhel8.10.x86_64.rpm pgdg 2.3.3 116.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/hdfs_fdw_15-2.3.3-8PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 15 hdfs_fdw_15 hdfs_fdw_15-2.3.3-1PGDG.rhel8.x86_64.rpm pgdg 2.3.3 115.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/hdfs_fdw_15-2.3.3-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 15 hdfs_fdw_15 hdfs_fdw_15-2.3.2-1PGDG.rhel8.x86_64.rpm pgdg 2.3.2 117.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/hdfs_fdw_15-2.3.2-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 15 hdfs_fdw_15 hdfs_fdw_15-2.3.1-1PGDG.rhel8.x86_64.rpm pgdg 2.3.1 129.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/hdfs_fdw_15-2.3.1-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 15 hdfs_fdw_15 hdfs_fdw_15-2.3.0-1.rhel8.x86_64.rpm pgdg 2.3.0 127.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/hdfs_fdw_15-2.3.0-1.rhel8.x86_64.rpm
 @ el8.x86_64 15 hdfs_fdw_15 hdfs_fdw_15-2.2.0-1.rhel8.x86_64.rpm pgdg 2.2.0 117.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/hdfs_fdw_15-2.2.0-1.rhel8.x86_64.rpm
+@ el8.aarch64 15 hdfs_fdw_15 hdfs_fdw_15-2.4.0-1PGDG.rhel8.10.aarch64.rpm pgdg 2.4.0 115.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/hdfs_fdw_15-2.4.0-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 hdfs_fdw_15 hdfs_fdw_15-2.3.3-8PGDG.rhel8.10.aarch64.rpm pgdg 2.3.3 113.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/hdfs_fdw_15-2.3.3-8PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 hdfs_fdw_15 hdfs_fdw_15-2.3.3-1PGDG.rhel8.aarch64.rpm pgdg 2.3.3 112.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/hdfs_fdw_15-2.3.3-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 15 hdfs_fdw_15 hdfs_fdw_15-2.3.2-1PGDG.rhel8.aarch64.rpm pgdg 2.3.2 114.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/hdfs_fdw_15-2.3.2-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 15 hdfs_fdw_15 hdfs_fdw_15-2.3.1-1PGDG.rhel8.aarch64.rpm pgdg 2.3.1 113.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/hdfs_fdw_15-2.3.1-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 15 hdfs_fdw_15 hdfs_fdw_15-2.3.0-1.rhel8.aarch64.rpm pgdg 2.3.0 124.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/hdfs_fdw_15-2.3.0-1.rhel8.aarch64.rpm
+@ el9.x86_64 15 hdfs_fdw_15 hdfs_fdw_15-2.4.0-1PGDG.rhel9.9.x86_64.rpm pgdg 2.4.0 118.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/hdfs_fdw_15-2.4.0-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 15 hdfs_fdw_15 hdfs_fdw_15-2.3.3-8PGDG.rhel9.9.x86_64.rpm pgdg 2.3.3 116.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/hdfs_fdw_15-2.3.3-8PGDG.rhel9.9.x86_64.rpm
+@ el9.aarch64 15 hdfs_fdw_15 hdfs_fdw_15-2.4.0-1PGDG.rhel9.9.aarch64.rpm pgdg 2.4.0 116.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/hdfs_fdw_15-2.4.0-1PGDG.rhel9.9.aarch64.rpm
 @ el9.aarch64 15 hdfs_fdw_15 hdfs_fdw_15-2.3.3-8PGDG.rhel9.9.aarch64.rpm pgdg 2.3.3 114.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/hdfs_fdw_15-2.3.3-8PGDG.rhel9.9.aarch64.rpm
+@ el10.x86_64 15 hdfs_fdw_15 hdfs_fdw_15-2.4.0-1PGDG.rhel10.3.x86_64.rpm pgdg 2.4.0 118.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/hdfs_fdw_15-2.4.0-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 15 hdfs_fdw_15 hdfs_fdw_15-2.3.3-8PGDG.rhel10.3.x86_64.rpm pgdg 2.3.3 116.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/hdfs_fdw_15-2.3.3-8PGDG.rhel10.3.x86_64.rpm
+@ el10.aarch64 15 hdfs_fdw_15 hdfs_fdw_15-2.4.0-1PGDG.rhel10.3.aarch64.rpm pgdg 2.4.0 117.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/hdfs_fdw_15-2.4.0-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 hdfs_fdw_15 hdfs_fdw_15-2.3.3-8PGDG.rhel10.3.aarch64.rpm pgdg 2.3.3 115.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/hdfs_fdw_15-2.3.3-8PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 hdfs_fdw_15 hdfs_fdw_15-2.3.3-8PGDG.rhel10.2.aarch64.rpm pgdg 2.3.3 115.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/hdfs_fdw_15-2.3.3-8PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 hdfs_fdw_15 hdfs_fdw_15-2.3.3-3PGDG.rhel10.2.aarch64.rpm pgdg 2.3.3 114.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/hdfs_fdw_15-2.3.3-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 hdfs_fdw_15 hdfs_fdw_15-2.3.3-1PGDG.rhel10.aarch64.rpm pgdg 2.3.3 115.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/hdfs_fdw_15-2.3.3-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 15 hdfs_fdw_15 hdfs_fdw_15-2.3.2-5PGDG.rhel10.aarch64.rpm pgdg 2.3.2 114.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/hdfs_fdw_15-2.3.2-5PGDG.rhel10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-hdfs-fdw postgresql-15-hdfs-fdw_2.3.3-1PGSTY~bookworm_amd64.deb pigsty 2.3.3 100.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hdfs-fdw/postgresql-15-hdfs-fdw_2.3.3-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-hdfs-fdw postgresql-15-hdfs-fdw_2.3.3-1PGSTY~bookworm_arm64.deb pigsty 2.3.3 97.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hdfs-fdw/postgresql-15-hdfs-fdw_2.3.3-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-hdfs-fdw postgresql-15-hdfs-fdw_2.3.3-1PGSTY~trixie_amd64.deb pigsty 2.3.3 100.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hdfs-fdw/postgresql-15-hdfs-fdw_2.3.3-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-hdfs-fdw postgresql-15-hdfs-fdw_2.3.3-1PGSTY~trixie_arm64.deb pigsty 2.3.3 98.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hdfs-fdw/postgresql-15-hdfs-fdw_2.3.3-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-hdfs-fdw postgresql-15-hdfs-fdw_2.3.3-1PGSTY~jammy_amd64.deb pigsty 2.3.3 122.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hdfs-fdw/postgresql-15-hdfs-fdw_2.3.3-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-hdfs-fdw postgresql-15-hdfs-fdw_2.3.3-1PGSTY~jammy_arm64.deb pigsty 2.3.3 120.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hdfs-fdw/postgresql-15-hdfs-fdw_2.3.3-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-hdfs-fdw postgresql-15-hdfs-fdw_2.3.3-1PGSTY~noble_amd64.deb pigsty 2.3.3 104.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hdfs-fdw/postgresql-15-hdfs-fdw_2.3.3-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-hdfs-fdw postgresql-15-hdfs-fdw_2.3.3-1PGSTY~noble_arm64.deb pigsty 2.3.3 103.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hdfs-fdw/postgresql-15-hdfs-fdw_2.3.3-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-hdfs-fdw postgresql-15-hdfs-fdw_2.3.3-1PGSTY~resolute_amd64.deb pigsty 2.3.3 103.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hdfs-fdw/postgresql-15-hdfs-fdw_2.3.3-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-hdfs-fdw postgresql-15-hdfs-fdw_2.3.3-1PGSTY~resolute_arm64.deb pigsty 2.3.3 102.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hdfs-fdw/postgresql-15-hdfs-fdw_2.3.3-1PGSTY~resolute_arm64.deb
+@ d12.x86_64 15 postgresql-15-hdfs-fdw postgresql-15-hdfs-fdw_2.4.0-1PGSTY~bookworm_amd64.deb pigsty 2.4.0 102.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hdfs-fdw/postgresql-15-hdfs-fdw_2.4.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-hdfs-fdw postgresql-15-hdfs-fdw_2.4.0-1PGSTY~bookworm_arm64.deb pigsty 2.4.0 99.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hdfs-fdw/postgresql-15-hdfs-fdw_2.4.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-hdfs-fdw postgresql-15-hdfs-fdw_2.4.0-1PGSTY~trixie_amd64.deb pigsty 2.4.0 102.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hdfs-fdw/postgresql-15-hdfs-fdw_2.4.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-hdfs-fdw postgresql-15-hdfs-fdw_2.4.0-1PGSTY~trixie_arm64.deb pigsty 2.4.0 99.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hdfs-fdw/postgresql-15-hdfs-fdw_2.4.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-hdfs-fdw postgresql-15-hdfs-fdw_2.4.0-1PGSTY~jammy_amd64.deb pigsty 2.4.0 124.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hdfs-fdw/postgresql-15-hdfs-fdw_2.4.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-hdfs-fdw postgresql-15-hdfs-fdw_2.4.0-1PGSTY~jammy_arm64.deb pigsty 2.4.0 122.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hdfs-fdw/postgresql-15-hdfs-fdw_2.4.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-hdfs-fdw postgresql-15-hdfs-fdw_2.4.0-1PGSTY~noble_amd64.deb pigsty 2.4.0 106.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hdfs-fdw/postgresql-15-hdfs-fdw_2.4.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-hdfs-fdw postgresql-15-hdfs-fdw_2.4.0-1PGSTY~noble_arm64.deb pigsty 2.4.0 105.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hdfs-fdw/postgresql-15-hdfs-fdw_2.4.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-hdfs-fdw postgresql-15-hdfs-fdw_2.4.0-1PGSTY~resolute_amd64.deb pigsty 2.4.0 105.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hdfs-fdw/postgresql-15-hdfs-fdw_2.4.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-hdfs-fdw postgresql-15-hdfs-fdw_2.4.0-1PGSTY~resolute_arm64.deb pigsty 2.4.0 104.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hdfs-fdw/postgresql-15-hdfs-fdw_2.4.0-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
 
-您可以使用 `pig build` 命令构建 `hdfs_fdw` 扩展的 DEB 包：
+您可以使用 `pig build` 命令构建 `hdfs_fdw` 扩展的 RPM / DEB 包：
 
 ```bash
-pig build pkg hdfs_fdw         # 构建 DEB 包
+pig build pkg hdfs_fdw         # 构建 RPM / DEB 包
 ```
 
 
@@ -199,7 +231,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install hdfs_fdw;          # 当前活跃 PG 版本安装
+pig install hdfs_fdw
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -233,79 +265,40 @@ apt install -y postgresql-15-hdfs-fdw   # PG 15
 CREATE EXTENSION hdfs_fdw;
 ```
 
-
-
-
 ## 用法
 
-> [hdfs_fdw: 远程 HDFS 服务器的外部数据包装器](https://github.com/EnterpriseDB/hdfs_fdw)
+来源：
 
-### 创建服务器
+- [Official source](https://github.com/EnterpriseDB/hdfs_fdw/blob/v2.4.0/README.md)
+- [Official source](https://github.com/EnterpriseDB/hdfs_fdw/blob/v2.4.0/hdfs_fdw.control)
+- [Official source](https://github.com/EnterpriseDB/hdfs_fdw/blob/v2.4.0/hdfs_fdw--2.0.5.sql)
+- [Official source](https://github.com/EnterpriseDB/hdfs_fdw/releases/tag/v2.4.0)
+
+`hdfs_fdw` 将 PostgreSQL 连接到 HiveServer2 或 Spark SQL 服务。发行版 2.4.0 支持 PostgreSQL 14–19，保留 SQL/control 版本 2.0.5。它需要兼容的 JVM/JDBC 客户端和可访问的远端服务；仅安装扩展不会提供 HDFS 或 Hive。
+
+### 连接与查询
+
+使用超级用户安装，无需共享预加载。准备好远端表后，替换示例端点和映射凭据：
 
 ```sql
 CREATE EXTENSION hdfs_fdw;
-
-CREATE SERVER hdfs_server FOREIGN DATA WRAPPER hdfs_fdw
+CREATE SERVER hive_server FOREIGN DATA WRAPPER hdfs_fdw
   OPTIONS (host '127.0.0.1', port '10000', client_type 'hiveserver2');
+CREATE USER MAPPING FOR CURRENT_USER SERVER hive_server
+  OPTIONS (username 'hive_user', password 'replace_with_remote_password');
+CREATE FOREIGN TABLE hive_events (event_id bigint, event_type text)
+  SERVER hive_server OPTIONS (dbname 'default', table_name 'events');
+SELECT event_type, count(*) FROM hive_events GROUP BY event_type;
 ```
 
-**服务器选项：** `host`（默认 `localhost`）、`port`（默认 `10000`）、`client_type`（`hiveserver2` 或 `spark`，默认 `hiveserver2`）、`auth_type`（`NOSASL` 或 `LDAP`）、`connect_timeout`（默认 300）、`fetch_size`（默认 10000）、`log_remote_sql`（默认 `false`）、`use_remote_estimate`（默认 `false`）、`enable_join_pushdown`（默认 `true`）、`enable_aggregate_pushdown`（默认 `true`）、`enable_order_by_pushdown`（默认 `true`）。
+用户映射必须提供 JDBC 认证路径所需的用户名。应根据远端服务明确选择 `auth_type`，不能依赖虚拟凭据。仅向预期角色授予服务器使用权和外部表访问权。远端凭据保存在用户映射中，需要限制访问。
 
-### 创建用户映射
+### 选项与执行计划
 
-```sql
-CREATE USER MAPPING FOR postgres SERVER hdfs_server
-  OPTIONS (username 'hive_user', password 'hive_password');
-```
+`client_type` 选择 `hiveserver2` 或 `spark`。服务器设置包括 `connect_timeout`、`fetch_size`、`use_remote_estimate` 和 `log_remote_sql`。表选项 `dbname`、`table_name` 指定远端对象。2.4.0 仅允许这两个名称包含字母、数字和下划线，升级前需重命名不兼容的对象。
 
-对于 NOSASL 认证，完全省略 OPTIONS 子句。
+连接、聚合、排序和行数限制下推可以减少远端工作。通过 `EXPLAIN` 以及 `hdfs_fdw.enable_join_pushdown`、`hdfs_fdw.enable_aggregate_pushdown`、`hdfs_fdw.enable_order_by_pushdown`、`hdfs_fdw.enable_limit_pushdown` 检查计划。远端 SQL 语义、网络延迟和认证要求仍然适用。
 
-### 创建外部表
+### 升级边界
 
-```sql
-CREATE FOREIGN TABLE weblogs (
-  client_ip text,
-  http_status_code text,
-  uri text,
-  request_count bigint
-)
-SERVER hdfs_server
-OPTIONS (dbname 'default', table_name 'weblogs');
-```
-
-**表选项：** `dbname`（默认 `default`）、`table_name`（默认为外部表名）、`enable_join_pushdown`、`enable_aggregate_pushdown`、`enable_order_by_pushdown`。
-
-### 查询
-
-```sql
-SELECT client_ip, count(*) FROM weblogs GROUP BY client_ip ORDER BY count(*) DESC LIMIT 10;
-```
-
-### Spark 示例
-
-```sql
-CREATE SERVER spark_server FOREIGN DATA WRAPPER hdfs_fdw
-  OPTIONS (host '127.0.0.1', port '10000', client_type 'spark');
-
-CREATE USER MAPPING FOR postgres SERVER spark_server
-  OPTIONS (username 'spark_user', password 'spark_pass');
-
-CREATE FOREIGN TABLE spark_table (
-  id int,
-  name text,
-  value double precision
-)
-SERVER spark_server
-OPTIONS (dbname 'default', table_name 'my_table');
-```
-
-### 下推特性
-
-hdfs_fdw 将 WHERE 子句、JOIN、聚合函数、ORDER BY 和 LIMIT/OFFSET 下推到远程 Hive/Spark 服务器。在会话级别控制下推：
-
-```sql
-SET hdfs_fdw.enable_join_pushdown = on;
-SET hdfs_fdw.enable_aggregate_pushdown = on;
-SET hdfs_fdw.enable_order_by_pushdown = on;
-SET hdfs_fdw.enable_limit_pushdown = on;
-```
+该版本修复 HiveQL 字符串字面量注入及 JVM 加载错误处理。安装新的库与 JDBC 组件后，让使用旧库的进程重新连接。已有 SQL 版本 2.0.5 保持不变。`log_remote_sql` 会将字面量写入服务器日志，必须限制日志访问。此次凭据遮蔽改进不意味着 SQL 日志适合承载秘密。

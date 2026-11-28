@@ -46,8 +46,8 @@ weight: 3690
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.3.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_money` | - |
-| [**RPM**](/ext/rpm#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.3.0` | {{< pgvers "18,17,16,15" >}} | `pg_money_$v` | - |
-| [**DEB**](/ext/deb#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.3.0` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pg-money` | - |
+| [**RPM**](/ext/rpm#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.3.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_money_$v` | - |
+| [**DEB**](/ext/deb#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.3.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-money` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,84 +55,98 @@ weight: 3690
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
+@ el9.x86_64 19 pg_money_19 pg_money_19-0.3.0-2PGSTY.el9.x86_64.rpm pigsty 0.3.0 1.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_money_19-0.3.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_money_19 pg_money_19-0.3.0-2PGSTY.el9.aarch64.rpm pigsty 0.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_money_19-0.3.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_money_19 pg_money_19-0.3.0-2PGSTY.el10.x86_64.rpm pigsty 0.3.0 1.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_money_19-0.3.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_money_19 pg_money_19-0.3.0-2PGSTY.el10.aarch64.rpm pigsty 0.3.0 1.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_money_19-0.3.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-money postgresql-19-pg-money_0.3.0-2PGSTY~bookworm_amd64.deb pigsty 0.3.0 844.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-money/postgresql-19-pg-money_0.3.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-money postgresql-19-pg-money_0.3.0-2PGSTY~bookworm_arm64.deb pigsty 0.3.0 732.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-money/postgresql-19-pg-money_0.3.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-money postgresql-19-pg-money_0.3.0-2PGSTY~trixie_amd64.deb pigsty 0.3.0 845.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-money/postgresql-19-pg-money_0.3.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-money postgresql-19-pg-money_0.3.0-2PGSTY~trixie_arm64.deb pigsty 0.3.0 733.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-money/postgresql-19-pg-money_0.3.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-money postgresql-19-pg-money_0.3.0-2PGSTY~jammy_amd64.deb pigsty 0.3.0 940.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-money/postgresql-19-pg-money_0.3.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-money postgresql-19-pg-money_0.3.0-2PGSTY~jammy_arm64.deb pigsty 0.3.0 867.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-money/postgresql-19-pg-money_0.3.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-money postgresql-19-pg-money_0.3.0-2PGSTY~noble_amd64.deb pigsty 0.3.0 929.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-money/postgresql-19-pg-money_0.3.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-money postgresql-19-pg-money_0.3.0-2PGSTY~noble_arm64.deb pigsty 0.3.0 863.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-money/postgresql-19-pg-money_0.3.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-money postgresql-19-pg-money_0.3.0-2PGSTY~resolute_amd64.deb pigsty 0.3.0 918.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-money/postgresql-19-pg-money_0.3.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-money postgresql-19-pg-money_0.3.0-2PGSTY~resolute_arm64.deb pigsty 0.3.0 859.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-money/postgresql-19-pg-money_0.3.0-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_money_18 pg_money_18-0.3.0-1PGSTY.el8.x86_64.rpm pigsty 0.3.0 1017.7KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_money_18-0.3.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_money_18 pg_money_18-0.3.0-1PGSTY.el8.aarch64.rpm pigsty 0.3.0 970.7KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_money_18-0.3.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_money_18 pg_money_18-0.3.0-1PGSTY.el9.x86_64.rpm pigsty 0.3.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_money_18-0.3.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_money_18 pg_money_18-0.3.0-1PGSTY.el9.aarch64.rpm pigsty 0.3.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_money_18-0.3.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_money_18 pg_money_18-0.3.0-1PGSTY.el10.x86_64.rpm pigsty 0.3.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_money_18-0.3.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_money_18 pg_money_18-0.3.0-1PGSTY.el10.aarch64.rpm pigsty 0.3.0 1018.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_money_18-0.3.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-money postgresql-18-pg-money_0.3.0-1PGSTY~bookworm_amd64.deb pigsty 0.3.0 853.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-money/postgresql-18-pg-money_0.3.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-money postgresql-18-pg-money_0.3.0-1PGSTY~bookworm_arm64.deb pigsty 0.3.0 790.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-money/postgresql-18-pg-money_0.3.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-money postgresql-18-pg-money_0.3.0-1PGSTY~trixie_amd64.deb pigsty 0.3.0 853.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-money/postgresql-18-pg-money_0.3.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-money postgresql-18-pg-money_0.3.0-1PGSTY~trixie_arm64.deb pigsty 0.3.0 791.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-money/postgresql-18-pg-money_0.3.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-money postgresql-18-pg-money_0.3.0-1PGSTY~jammy_amd64.deb pigsty 0.3.0 951.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-money/postgresql-18-pg-money_0.3.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-money postgresql-18-pg-money_0.3.0-1PGSTY~jammy_arm64.deb pigsty 0.3.0 921.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-money/postgresql-18-pg-money_0.3.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-money postgresql-18-pg-money_0.3.0-1PGSTY~noble_amd64.deb pigsty 0.3.0 927.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-money/postgresql-18-pg-money_0.3.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-money postgresql-18-pg-money_0.3.0-1PGSTY~noble_arm64.deb pigsty 0.3.0 914.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-money/postgresql-18-pg-money_0.3.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-money postgresql-18-pg-money_0.3.0-1PGSTY~resolute_amd64.deb pigsty 0.3.0 924.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-money/postgresql-18-pg-money_0.3.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-money postgresql-18-pg-money_0.3.0-1PGSTY~resolute_arm64.deb pigsty 0.3.0 910.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-money/postgresql-18-pg-money_0.3.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_money_18 pg_money_18-0.3.0-2PGSTY.el9.x86_64.rpm pigsty 0.3.0 1.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_money_18-0.3.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_money_18 pg_money_18-0.3.0-2PGSTY.el9.aarch64.rpm pigsty 0.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_money_18-0.3.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_money_18 pg_money_18-0.3.0-2PGSTY.el10.x86_64.rpm pigsty 0.3.0 1.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_money_18-0.3.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_money_18 pg_money_18-0.3.0-2PGSTY.el10.aarch64.rpm pigsty 0.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_money_18-0.3.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-money postgresql-18-pg-money_0.3.0-2PGSTY~bookworm_amd64.deb pigsty 0.3.0 841.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-money/postgresql-18-pg-money_0.3.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-money postgresql-18-pg-money_0.3.0-2PGSTY~bookworm_arm64.deb pigsty 0.3.0 732.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-money/postgresql-18-pg-money_0.3.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-money postgresql-18-pg-money_0.3.0-2PGSTY~trixie_amd64.deb pigsty 0.3.0 843.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-money/postgresql-18-pg-money_0.3.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-money postgresql-18-pg-money_0.3.0-2PGSTY~trixie_arm64.deb pigsty 0.3.0 732.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-money/postgresql-18-pg-money_0.3.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-money postgresql-18-pg-money_0.3.0-2PGSTY~jammy_amd64.deb pigsty 0.3.0 939.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-money/postgresql-18-pg-money_0.3.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-money postgresql-18-pg-money_0.3.0-2PGSTY~jammy_arm64.deb pigsty 0.3.0 865.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-money/postgresql-18-pg-money_0.3.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-money postgresql-18-pg-money_0.3.0-2PGSTY~noble_amd64.deb pigsty 0.3.0 926.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-money/postgresql-18-pg-money_0.3.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-money postgresql-18-pg-money_0.3.0-2PGSTY~noble_arm64.deb pigsty 0.3.0 860.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-money/postgresql-18-pg-money_0.3.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-money postgresql-18-pg-money_0.3.0-2PGSTY~resolute_amd64.deb pigsty 0.3.0 914.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-money/postgresql-18-pg-money_0.3.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-money postgresql-18-pg-money_0.3.0-2PGSTY~resolute_arm64.deb pigsty 0.3.0 857.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-money/postgresql-18-pg-money_0.3.0-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_money_17 pg_money_17-0.3.0-1PGSTY.el8.x86_64.rpm pigsty 0.3.0 1014.9KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_money_17-0.3.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_money_17 pg_money_17-0.3.0-1PGSTY.el8.aarch64.rpm pigsty 0.3.0 966.9KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_money_17-0.3.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_money_17 pg_money_17-0.3.0-1PGSTY.el9.x86_64.rpm pigsty 0.3.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_money_17-0.3.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_money_17 pg_money_17-0.3.0-1PGSTY.el9.aarch64.rpm pigsty 0.3.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_money_17-0.3.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_money_17 pg_money_17-0.3.0-1PGSTY.el10.x86_64.rpm pigsty 0.3.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_money_17-0.3.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_money_17 pg_money_17-0.3.0-1PGSTY.el10.aarch64.rpm pigsty 0.3.0 1017.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_money_17-0.3.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-money postgresql-17-pg-money_0.3.0-1PGSTY~bookworm_amd64.deb pigsty 0.3.0 851.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-money/postgresql-17-pg-money_0.3.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-money postgresql-17-pg-money_0.3.0-1PGSTY~bookworm_arm64.deb pigsty 0.3.0 788.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-money/postgresql-17-pg-money_0.3.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-money postgresql-17-pg-money_0.3.0-1PGSTY~trixie_amd64.deb pigsty 0.3.0 851.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-money/postgresql-17-pg-money_0.3.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-money postgresql-17-pg-money_0.3.0-1PGSTY~trixie_arm64.deb pigsty 0.3.0 789.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-money/postgresql-17-pg-money_0.3.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-money postgresql-17-pg-money_0.3.0-1PGSTY~jammy_amd64.deb pigsty 0.3.0 947.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-money/postgresql-17-pg-money_0.3.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-money postgresql-17-pg-money_0.3.0-1PGSTY~jammy_arm64.deb pigsty 0.3.0 920.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-money/postgresql-17-pg-money_0.3.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-money postgresql-17-pg-money_0.3.0-1PGSTY~noble_amd64.deb pigsty 0.3.0 925.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-money/postgresql-17-pg-money_0.3.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-money postgresql-17-pg-money_0.3.0-1PGSTY~noble_arm64.deb pigsty 0.3.0 912.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-money/postgresql-17-pg-money_0.3.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-money postgresql-17-pg-money_0.3.0-1PGSTY~resolute_amd64.deb pigsty 0.3.0 923.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-money/postgresql-17-pg-money_0.3.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-money postgresql-17-pg-money_0.3.0-1PGSTY~resolute_arm64.deb pigsty 0.3.0 908.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-money/postgresql-17-pg-money_0.3.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_money_17 pg_money_17-0.3.0-2PGSTY.el9.x86_64.rpm pigsty 0.3.0 1.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_money_17-0.3.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_money_17 pg_money_17-0.3.0-2PGSTY.el9.aarch64.rpm pigsty 0.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_money_17-0.3.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_money_17 pg_money_17-0.3.0-2PGSTY.el10.x86_64.rpm pigsty 0.3.0 1.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_money_17-0.3.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_money_17 pg_money_17-0.3.0-2PGSTY.el10.aarch64.rpm pigsty 0.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_money_17-0.3.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-money postgresql-17-pg-money_0.3.0-2PGSTY~bookworm_amd64.deb pigsty 0.3.0 839.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-money/postgresql-17-pg-money_0.3.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-money postgresql-17-pg-money_0.3.0-2PGSTY~bookworm_arm64.deb pigsty 0.3.0 729.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-money/postgresql-17-pg-money_0.3.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-money postgresql-17-pg-money_0.3.0-2PGSTY~trixie_amd64.deb pigsty 0.3.0 839.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-money/postgresql-17-pg-money_0.3.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-money postgresql-17-pg-money_0.3.0-2PGSTY~trixie_arm64.deb pigsty 0.3.0 729.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-money/postgresql-17-pg-money_0.3.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-money postgresql-17-pg-money_0.3.0-2PGSTY~jammy_amd64.deb pigsty 0.3.0 937.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-money/postgresql-17-pg-money_0.3.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-money postgresql-17-pg-money_0.3.0-2PGSTY~jammy_arm64.deb pigsty 0.3.0 862.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-money/postgresql-17-pg-money_0.3.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-money postgresql-17-pg-money_0.3.0-2PGSTY~noble_amd64.deb pigsty 0.3.0 922.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-money/postgresql-17-pg-money_0.3.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-money postgresql-17-pg-money_0.3.0-2PGSTY~noble_arm64.deb pigsty 0.3.0 858.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-money/postgresql-17-pg-money_0.3.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-money postgresql-17-pg-money_0.3.0-2PGSTY~resolute_amd64.deb pigsty 0.3.0 911.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-money/postgresql-17-pg-money_0.3.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-money postgresql-17-pg-money_0.3.0-2PGSTY~resolute_arm64.deb pigsty 0.3.0 855.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-money/postgresql-17-pg-money_0.3.0-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_money_16 pg_money_16-0.3.0-1PGSTY.el8.x86_64.rpm pigsty 0.3.0 1013.7KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_money_16-0.3.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_money_16 pg_money_16-0.3.0-1PGSTY.el8.aarch64.rpm pigsty 0.3.0 965.8KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_money_16-0.3.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_money_16 pg_money_16-0.3.0-1PGSTY.el9.x86_64.rpm pigsty 0.3.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_money_16-0.3.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_money_16 pg_money_16-0.3.0-1PGSTY.el9.aarch64.rpm pigsty 0.3.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_money_16-0.3.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_money_16 pg_money_16-0.3.0-1PGSTY.el10.x86_64.rpm pigsty 0.3.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_money_16-0.3.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_money_16 pg_money_16-0.3.0-1PGSTY.el10.aarch64.rpm pigsty 0.3.0 1019.0KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_money_16-0.3.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-money postgresql-16-pg-money_0.3.0-1PGSTY~bookworm_amd64.deb pigsty 0.3.0 850.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-money/postgresql-16-pg-money_0.3.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-money postgresql-16-pg-money_0.3.0-1PGSTY~bookworm_arm64.deb pigsty 0.3.0 787.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-money/postgresql-16-pg-money_0.3.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-money postgresql-16-pg-money_0.3.0-1PGSTY~trixie_amd64.deb pigsty 0.3.0 850.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-money/postgresql-16-pg-money_0.3.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-money postgresql-16-pg-money_0.3.0-1PGSTY~trixie_arm64.deb pigsty 0.3.0 788.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-money/postgresql-16-pg-money_0.3.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-money postgresql-16-pg-money_0.3.0-1PGSTY~jammy_amd64.deb pigsty 0.3.0 948.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-money/postgresql-16-pg-money_0.3.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-money postgresql-16-pg-money_0.3.0-1PGSTY~jammy_arm64.deb pigsty 0.3.0 920.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-money/postgresql-16-pg-money_0.3.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-money postgresql-16-pg-money_0.3.0-1PGSTY~noble_amd64.deb pigsty 0.3.0 927.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-money/postgresql-16-pg-money_0.3.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-money postgresql-16-pg-money_0.3.0-1PGSTY~noble_arm64.deb pigsty 0.3.0 913.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-money/postgresql-16-pg-money_0.3.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-money postgresql-16-pg-money_0.3.0-1PGSTY~resolute_amd64.deb pigsty 0.3.0 923.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-money/postgresql-16-pg-money_0.3.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-money postgresql-16-pg-money_0.3.0-1PGSTY~resolute_arm64.deb pigsty 0.3.0 908.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-money/postgresql-16-pg-money_0.3.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_money_16 pg_money_16-0.3.0-2PGSTY.el9.x86_64.rpm pigsty 0.3.0 1.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_money_16-0.3.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_money_16 pg_money_16-0.3.0-2PGSTY.el9.aarch64.rpm pigsty 0.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_money_16-0.3.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_money_16 pg_money_16-0.3.0-2PGSTY.el10.x86_64.rpm pigsty 0.3.0 1.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_money_16-0.3.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_money_16 pg_money_16-0.3.0-2PGSTY.el10.aarch64.rpm pigsty 0.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_money_16-0.3.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-money postgresql-16-pg-money_0.3.0-2PGSTY~bookworm_amd64.deb pigsty 0.3.0 838.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-money/postgresql-16-pg-money_0.3.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-money postgresql-16-pg-money_0.3.0-2PGSTY~bookworm_arm64.deb pigsty 0.3.0 728.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-money/postgresql-16-pg-money_0.3.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-money postgresql-16-pg-money_0.3.0-2PGSTY~trixie_amd64.deb pigsty 0.3.0 839.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-money/postgresql-16-pg-money_0.3.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-money postgresql-16-pg-money_0.3.0-2PGSTY~trixie_arm64.deb pigsty 0.3.0 730.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-money/postgresql-16-pg-money_0.3.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-money postgresql-16-pg-money_0.3.0-2PGSTY~jammy_amd64.deb pigsty 0.3.0 935.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-money/postgresql-16-pg-money_0.3.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-money postgresql-16-pg-money_0.3.0-2PGSTY~jammy_arm64.deb pigsty 0.3.0 863.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-money/postgresql-16-pg-money_0.3.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-money postgresql-16-pg-money_0.3.0-2PGSTY~noble_amd64.deb pigsty 0.3.0 921.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-money/postgresql-16-pg-money_0.3.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-money postgresql-16-pg-money_0.3.0-2PGSTY~noble_arm64.deb pigsty 0.3.0 856.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-money/postgresql-16-pg-money_0.3.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-money postgresql-16-pg-money_0.3.0-2PGSTY~resolute_amd64.deb pigsty 0.3.0 912.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-money/postgresql-16-pg-money_0.3.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-money postgresql-16-pg-money_0.3.0-2PGSTY~resolute_arm64.deb pigsty 0.3.0 855.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-money/postgresql-16-pg-money_0.3.0-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_money_15 pg_money_15-0.3.0-1PGSTY.el8.x86_64.rpm pigsty 0.3.0 1005.9KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_money_15-0.3.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pg_money_15 pg_money_15-0.3.0-1PGSTY.el8.aarch64.rpm pigsty 0.3.0 955.8KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_money_15-0.3.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_money_15 pg_money_15-0.3.0-1PGSTY.el9.x86_64.rpm pigsty 0.3.0 1022.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_money_15-0.3.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_money_15 pg_money_15-0.3.0-1PGSTY.el9.aarch64.rpm pigsty 0.3.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_money_15-0.3.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_money_15 pg_money_15-0.3.0-1PGSTY.el10.x86_64.rpm pigsty 0.3.0 1023.4KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_money_15-0.3.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_money_15 pg_money_15-0.3.0-1PGSTY.el10.aarch64.rpm pigsty 0.3.0 1015.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_money_15-0.3.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pg-money postgresql-15-pg-money_0.3.0-1PGSTY~bookworm_amd64.deb pigsty 0.3.0 845.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-money/postgresql-15-pg-money_0.3.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pg-money postgresql-15-pg-money_0.3.0-1PGSTY~bookworm_arm64.deb pigsty 0.3.0 782.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-money/postgresql-15-pg-money_0.3.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pg-money postgresql-15-pg-money_0.3.0-1PGSTY~trixie_amd64.deb pigsty 0.3.0 845.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-money/postgresql-15-pg-money_0.3.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pg-money postgresql-15-pg-money_0.3.0-1PGSTY~trixie_arm64.deb pigsty 0.3.0 783.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-money/postgresql-15-pg-money_0.3.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pg-money postgresql-15-pg-money_0.3.0-1PGSTY~jammy_amd64.deb pigsty 0.3.0 939.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-money/postgresql-15-pg-money_0.3.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pg-money postgresql-15-pg-money_0.3.0-1PGSTY~jammy_arm64.deb pigsty 0.3.0 917.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-money/postgresql-15-pg-money_0.3.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pg-money postgresql-15-pg-money_0.3.0-1PGSTY~noble_amd64.deb pigsty 0.3.0 921.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-money/postgresql-15-pg-money_0.3.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pg-money postgresql-15-pg-money_0.3.0-1PGSTY~noble_arm64.deb pigsty 0.3.0 911.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-money/postgresql-15-pg-money_0.3.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pg-money postgresql-15-pg-money_0.3.0-1PGSTY~resolute_amd64.deb pigsty 0.3.0 918.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-money/postgresql-15-pg-money_0.3.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pg-money postgresql-15-pg-money_0.3.0-1PGSTY~resolute_arm64.deb pigsty 0.3.0 908.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-money/postgresql-15-pg-money_0.3.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pg_money_15 pg_money_15-0.3.0-2PGSTY.el9.x86_64.rpm pigsty 0.3.0 1.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_money_15-0.3.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_money_15 pg_money_15-0.3.0-2PGSTY.el9.aarch64.rpm pigsty 0.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_money_15-0.3.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_money_15 pg_money_15-0.3.0-2PGSTY.el10.x86_64.rpm pigsty 0.3.0 1.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_money_15-0.3.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_money_15 pg_money_15-0.3.0-2PGSTY.el10.aarch64.rpm pigsty 0.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_money_15-0.3.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pg-money postgresql-15-pg-money_0.3.0-2PGSTY~bookworm_amd64.deb pigsty 0.3.0 836.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-money/postgresql-15-pg-money_0.3.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-money postgresql-15-pg-money_0.3.0-2PGSTY~bookworm_arm64.deb pigsty 0.3.0 726.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-money/postgresql-15-pg-money_0.3.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-money postgresql-15-pg-money_0.3.0-2PGSTY~trixie_amd64.deb pigsty 0.3.0 836.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-money/postgresql-15-pg-money_0.3.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-money postgresql-15-pg-money_0.3.0-2PGSTY~trixie_arm64.deb pigsty 0.3.0 727.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-money/postgresql-15-pg-money_0.3.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-money postgresql-15-pg-money_0.3.0-2PGSTY~jammy_amd64.deb pigsty 0.3.0 932.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-money/postgresql-15-pg-money_0.3.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-money postgresql-15-pg-money_0.3.0-2PGSTY~jammy_arm64.deb pigsty 0.3.0 859.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-money/postgresql-15-pg-money_0.3.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-money postgresql-15-pg-money_0.3.0-2PGSTY~noble_amd64.deb pigsty 0.3.0 912.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-money/postgresql-15-pg-money_0.3.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-money postgresql-15-pg-money_0.3.0-2PGSTY~noble_arm64.deb pigsty 0.3.0 853.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-money/postgresql-15-pg-money_0.3.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-money postgresql-15-pg-money_0.3.0-2PGSTY~resolute_amd64.deb pigsty 0.3.0 908.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-money/postgresql-15-pg-money_0.3.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-money postgresql-15-pg-money_0.3.0-2PGSTY~resolute_arm64.deb pigsty 0.3.0 849.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-money/postgresql-15-pg-money_0.3.0-2PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -155,7 +169,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_money;          # 当前活跃 PG 版本安装
+pig install pg_money
 ```
 
 ```bash {tab="pig" value="pig"}

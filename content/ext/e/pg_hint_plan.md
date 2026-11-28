@@ -59,38 +59,48 @@ weight: 2780
 | el9.aarch64 | AVAIL PGDG 1.9.0 1 | AVAIL PGDG 1.8.1 1 | AVAIL PGDG 1.7.2 1 | AVAIL PGDG 1.6.3 1 | AVAIL PGDG 1.5.4 1 |
 | el10.x86_64 | AVAIL PGDG 1.9.0 1 | AVAIL PGDG 1.8.1 1 | AVAIL PGDG 1.7.2 1 | AVAIL PGDG 1.6.3 1 | AVAIL PGDG 1.5.4 1 |
 | el10.aarch64 | AVAIL PGDG 1.9.0 1 | AVAIL PGDG 1.8.1 5 | AVAIL PGDG 1.7.2 6 | AVAIL PGDG 1.6.3 6 | AVAIL PGDG 1.5.4 6 |
-| d12.x86_64 | AVAIL PGDG 1.9.0 2 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
-| d12.aarch64 | AVAIL PGDG 1.9.0 2 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
-| d13.x86_64 | AVAIL PGDG 1.9.0 2 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
-| d13.aarch64 | AVAIL PGDG 1.9.0 2 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
-| u22.x86_64 | AVAIL PGDG 1.9.0 2 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
-| u22.aarch64 | AVAIL PGDG 1.9.0 2 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
-| u24.x86_64 | AVAIL PGDG 1.9.0 2 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
-| u24.aarch64 | AVAIL PGDG 1.9.0 2 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
-| u26.x86_64 | AVAIL PGDG 1.9.0 2 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
-| u26.aarch64 | AVAIL PGDG 1.9.0 2 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
+| d12.x86_64 | AVAIL PGDG 1.9.0 3 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
+| d12.aarch64 | AVAIL PGDG 1.9.0 3 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
+| d13.x86_64 | AVAIL PGDG 1.9.0 3 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
+| d13.aarch64 | AVAIL PGDG 1.9.0 3 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
+| u22.x86_64 | AVAIL PGDG 1.9.0 3 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
+| u22.aarch64 | AVAIL PGDG 1.9.0 3 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
+| u24.x86_64 | AVAIL PGDG 1.9.0 3 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
+| u24.aarch64 | AVAIL PGDG 1.9.0 3 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
+| u26.x86_64 | AVAIL PGDG 1.9.0 3 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
+| u26.aarch64 | AVAIL PGDG 1.9.0 3 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
 @ el9.x86_64 19 pg_hint_plan_19 pg_hint_plan_19-1.9.0-2PGDG.rhel9.9.x86_64.rpm pgdg 1.9.0 50.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_hint_plan_19-1.9.0-2PGDG.rhel9.9.x86_64.rpm
 @ el9.aarch64 19 pg_hint_plan_19 pg_hint_plan_19-1.9.0-2PGDG.rhel9.9.aarch64.rpm pgdg 1.9.0 49.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_hint_plan_19-1.9.0-2PGDG.rhel9.9.aarch64.rpm
 @ el10.x86_64 19 pg_hint_plan_19 pg_hint_plan_19-1.9.0-2PGDG.rhel10.3.x86_64.rpm pgdg 1.9.0 51.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_hint_plan_19-1.9.0-2PGDG.rhel10.3.x86_64.rpm
 @ el10.aarch64 19 pg_hint_plan_19 pg_hint_plan_19-1.9.0-2PGDG.rhel10.3.aarch64.rpm pgdg 1.9.0 50.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_hint_plan_19-1.9.0-2PGDG.rhel10.3.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-2.pgdg12+1_amd64.deb pgdg 1.9.0 115.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-2.pgdg12+1_amd64.deb
 @ d12.x86_64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-1.pgdg12+2_amd64.deb pgdg 1.9.0 115.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-1.pgdg12+2_amd64.deb
 @ d12.x86_64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-1.pgdg12+1_amd64.deb pgdg 1.9.0 115.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-1.pgdg12+1_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-2.pgdg12+1_arm64.deb pgdg 1.9.0 112.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-2.pgdg12+1_arm64.deb
 @ d12.aarch64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-1.pgdg12+2_arm64.deb pgdg 1.9.0 112.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-1.pgdg12+2_arm64.deb
 @ d12.aarch64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-1.pgdg12+1_arm64.deb pgdg 1.9.0 112.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-1.pgdg12+1_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-2.pgdg13+1_amd64.deb pgdg 1.9.0 115.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-2.pgdg13+1_amd64.deb
 @ d13.x86_64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-1.pgdg13+2_amd64.deb pgdg 1.9.0 116.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-1.pgdg13+2_amd64.deb
 @ d13.x86_64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-1.pgdg13+1_amd64.deb pgdg 1.9.0 115.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-1.pgdg13+1_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-2.pgdg13+1_arm64.deb pgdg 1.9.0 112.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-2.pgdg13+1_arm64.deb
 @ d13.aarch64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-1.pgdg13+2_arm64.deb pgdg 1.9.0 112.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-1.pgdg13+2_arm64.deb
 @ d13.aarch64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-1.pgdg13+1_arm64.deb pgdg 1.9.0 112.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-1.pgdg13+1_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-2.pgdg22.04+1_amd64.deb pgdg 1.9.0 116.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-2.pgdg22.04+1_amd64.deb
 @ u22.x86_64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-1.pgdg22.04+2_amd64.deb pgdg 1.9.0 116.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-1.pgdg22.04+2_amd64.deb
 @ u22.x86_64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-1.pgdg22.04+1_amd64.deb pgdg 1.9.0 115.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-1.pgdg22.04+1_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-2.pgdg22.04+1_arm64.deb pgdg 1.9.0 113.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-2.pgdg22.04+1_arm64.deb
 @ u22.aarch64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-1.pgdg22.04+2_arm64.deb pgdg 1.9.0 112.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-1.pgdg22.04+2_arm64.deb
 @ u22.aarch64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-1.pgdg22.04+1_arm64.deb pgdg 1.9.0 113.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-1.pgdg22.04+1_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-2.pgdg24.04+1_amd64.deb pgdg 1.9.0 114.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-2.pgdg24.04+1_amd64.deb
 @ u24.x86_64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-1.pgdg24.04+2_amd64.deb pgdg 1.9.0 114.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-1.pgdg24.04+2_amd64.deb
 @ u24.x86_64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-1.pgdg24.04+1_amd64.deb pgdg 1.9.0 114.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-1.pgdg24.04+1_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-2.pgdg24.04+1_arm64.deb pgdg 1.9.0 111.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-2.pgdg24.04+1_arm64.deb
 @ u24.aarch64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-1.pgdg24.04+2_arm64.deb pgdg 1.9.0 111.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-1.pgdg24.04+2_arm64.deb
 @ u24.aarch64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-1.pgdg24.04+1_arm64.deb pgdg 1.9.0 111.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-1.pgdg24.04+1_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-2.pgdg26.04+1_amd64.deb pgdg 1.9.0 113.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-2.pgdg26.04+1_amd64.deb
 @ u26.x86_64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-1.pgdg26.04+2_amd64.deb pgdg 1.9.0 113.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-1.pgdg26.04+2_amd64.deb
 @ u26.x86_64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-1.pgdg26.04+1_amd64.deb pgdg 1.9.0 112.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-1.pgdg26.04+1_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-2.pgdg26.04+1_arm64.deb pgdg 1.9.0 110.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-2.pgdg26.04+1_arm64.deb
 @ u26.aarch64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-1.pgdg26.04+2_arm64.deb pgdg 1.9.0 110.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-1.pgdg26.04+2_arm64.deb
 @ u26.aarch64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-1.pgdg26.04+1_arm64.deb pgdg 1.9.0 110.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-1.pgdg26.04+1_arm64.deb
 @ el8.x86_64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.1-2PGDG.rhel8.10.x86_64.rpm pgdg 1.8.1 58.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pg_hint_plan_18-1.8.1-2PGDG.rhel8.10.x86_64.rpm
@@ -296,7 +306,7 @@ pig repo add pgdg -u          # 添加 PGDG 仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_hint_plan;          # 当前活跃 PG 版本安装
+pig install pg_hint_plan
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -326,7 +336,7 @@ apt install -y postgresql-15-pg-hint-plan   # PG 15
 
 **预加载配置**：
 
-```bash
+```ini
 shared_preload_libraries = 'pg_hint_plan';
 ```
 

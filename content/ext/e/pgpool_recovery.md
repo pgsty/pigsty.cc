@@ -50,12 +50,12 @@ weight: 5910
 {{< pgext_matrix >}}
 | **OS / PG** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 4.7.3 8 | AVAIL PGDG 4.7.3 13 | AVAIL PGDG 4.7.3 16 | AVAIL PGDG 4.7.3 19 |
-| el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 4.7.3 8 | AVAIL PGDG 4.7.3 13 | AVAIL PGDG 4.7.3 16 | AVAIL PGDG 4.7.3 18 |
-| el9.x86_64 | N/A PGDG - 0 | AVAIL PGDG 4.7.3 1 | AVAIL PGDG 4.7.3 1 | AVAIL PGDG 4.7.3 1 | AVAIL PGDG 4.7.3 1 |
-| el9.aarch64 | N/A PGDG - 0 | AVAIL PGDG 4.7.3 1 | AVAIL PGDG 4.7.3 1 | AVAIL PGDG 4.7.3 1 | AVAIL PGDG 4.7.3 1 |
-| el10.x86_64 | N/A PGDG - 0 | AVAIL PGDG 4.7.3 1 | AVAIL PGDG 4.7.3 1 | AVAIL PGDG 4.7.3 1 | AVAIL PGDG 4.7.3 1 |
-| el10.aarch64 | N/A PGDG - 0 | AVAIL PGDG 4.7.3 17 | AVAIL PGDG 4.7.3 20 | AVAIL PGDG 4.7.3 20 | AVAIL PGDG 4.7.3 20 |
+| el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 4.7.3 9 | AVAIL PGDG 4.7.3 14 | AVAIL PGDG 4.7.3 17 | AVAIL PGDG 4.7.3 20 |
+| el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 4.7.3 9 | AVAIL PGDG 4.7.3 14 | AVAIL PGDG 4.7.3 17 | AVAIL PGDG 4.7.3 19 |
+| el9.x86_64 | AVAIL PGDG 4.7.3 1 | AVAIL PGDG 4.7.3 2 | AVAIL PGDG 4.7.3 2 | AVAIL PGDG 4.7.3 2 | AVAIL PGDG 4.7.3 2 |
+| el9.aarch64 | AVAIL PGDG 4.7.3 1 | AVAIL PGDG 4.7.3 2 | AVAIL PGDG 4.7.3 2 | AVAIL PGDG 4.7.3 2 | AVAIL PGDG 4.7.3 2 |
+| el10.x86_64 | AVAIL PGDG 4.7.3 1 | AVAIL PGDG 4.7.3 2 | AVAIL PGDG 4.7.3 2 | AVAIL PGDG 4.7.3 2 | AVAIL PGDG 4.7.3 2 |
+| el10.aarch64 | AVAIL PGDG 4.7.3 1 | AVAIL PGDG 4.7.3 18 | AVAIL PGDG 4.7.3 21 | AVAIL PGDG 4.7.3 21 | AVAIL PGDG 4.7.3 21 |
 | d12.x86_64 | N/A PGDG - 0 | AVAIL PGDG 4.7.3 3 | AVAIL PGDG 4.7.3 3 | AVAIL PGDG 4.7.3 3 | AVAIL PGDG 4.7.3 3 |
 | d12.aarch64 | N/A PGDG - 0 | AVAIL PGDG 4.7.3 3 | AVAIL PGDG 4.7.3 3 | AVAIL PGDG 4.7.3 3 | AVAIL PGDG 4.7.3 3 |
 | d13.x86_64 | N/A PGDG - 0 | AVAIL PGDG 4.7.3 3 | AVAIL PGDG 4.7.3 3 | AVAIL PGDG 4.7.3 3 | AVAIL PGDG 4.7.3 3 |
@@ -80,7 +80,7 @@ pig repo add pgdg -u          # 添加 PGDG 仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pgpool;          # 当前活跃 PG 版本安装
+pig install pgpool
 ```
 
 ```bash {tab="pig" value="pig"}

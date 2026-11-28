@@ -11,10 +11,10 @@ weight: 3230
     <div class="ext-card__title">boringsql/regresql</div>
     <div class="ext-card__desc">https://github.com/boringsql/regresql</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_regresql-2.2.0.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_regresql-2.2.1.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">pg_regresql-2.2.0.tar.gz</div>
-    <div class="ext-card__desc">pg_regresql-2.2.0.tar.gz</div>
+    <div class="ext-card__title">pg_regresql-2.2.1.tar.gz</div>
+    <div class="ext-card__desc">pg_regresql-2.2.1.tar.gz</div>
   </a>
 </div>
 
@@ -30,7 +30,7 @@ weight: 3230
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
 |:-----:|:-------------------------------------------------------------------------|:--------------------------------------------:|:---------------------------------------------:|:--------------------------------------------:|:---------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:----------|
-| 3230  | [**`pg_regresql`**](/ext/e/pg_regresql) | <span class="ext-flag ext-flag--no">否</span> | <span class="ext-flag ext-flag--yes">是</span> | <span class="ext-flag ext-flag--yes">是</span> | <span class="ext-flag ext-flag--yes">是</span> | <span class="ext-flag ext-flag--no">否</span> | <span class="ext-flag ext-flag--yes">是</span> | - |
+| 3230  | [**`pg_regresql`**](/ext/e/pg_regresql) | <span class="ext-flag ext-flag--no">否</span> | <span class="ext-flag ext-flag--yes">是</span> | <span class="ext-flag ext-flag--yes">是</span> | <span class="ext-flag ext-flag--yes">是</span> | <span class="ext-flag ext-flag--no">否</span> | <span class="ext-flag ext-flag--no">否</span> | `pg_catalog` |
 {.ext-table .wide .expand}
 
 | **相关扩展** | [`hypopg`](/ext/e/hypopg) [`pg_qualstats`](/ext/e/pg_qualstats) [`pg_hint_plan`](/ext/e/pg_hint_plan) [`online_advisor`](/ext/e/online_advisor) [`index_advisor`](/ext/e/index_advisor) [`pg_stat_plans`](/ext/e/pg_stat_plans) [`plan_filter`](/ext/e/plan_filter) [`pg_track_optimizer`](/ext/e/pg_track_optimizer) [`pg_strom`](/ext/e/pg_strom) [`pg_orca`](/ext/e/pg_orca) |
@@ -46,8 +46,8 @@ weight: 3230
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#lang) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.2.1` | {{< pgvers "19,18,17,16,15" >}} | `pg_regresql` | - |
-| [**RPM**](/ext/rpm#lang) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.2.0` | {{< pgvers "18,17,16,15" >}} | `pg_regresql_$v` | - |
-| [**DEB**](/ext/deb#lang) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.2.0` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pg-regresql` | - |
+| [**RPM**](/ext/rpm#lang) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.2.1` | {{< pgvers "19,18,17,16,15" >}} | `pg_regresql_$v` | - |
+| [**DEB**](/ext/deb#lang) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.2.1` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-regresql` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,20 +55,34 @@ weight: 3230
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
+| el9.x86_64 | AVAIL PIGSTY 2.2.1 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
+| el9.aarch64 | AVAIL PIGSTY 2.2.1 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
+| el10.x86_64 | AVAIL PIGSTY 2.2.1 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
+| el10.aarch64 | AVAIL PIGSTY 2.2.1 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
+| d12.x86_64 | AVAIL PIGSTY 2.2.1 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
+| d12.aarch64 | AVAIL PIGSTY 2.2.1 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
+| d13.x86_64 | AVAIL PIGSTY 2.2.1 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
+| d13.aarch64 | AVAIL PIGSTY 2.2.1 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
+| u22.x86_64 | AVAIL PIGSTY 2.2.1 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
+| u22.aarch64 | AVAIL PIGSTY 2.2.1 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
+| u24.x86_64 | AVAIL PIGSTY 2.2.1 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
+| u24.aarch64 | AVAIL PIGSTY 2.2.1 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
+| u26.x86_64 | AVAIL PIGSTY 2.2.1 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
+| u26.aarch64 | AVAIL PIGSTY 2.2.1 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
+@ el9.x86_64 19 pg_regresql_19 pg_regresql_19-2.2.1-1PGSTY.el9.x86_64.rpm pigsty 2.2.1 26.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_regresql_19-2.2.1-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_regresql_19 pg_regresql_19-2.2.1-1PGSTY.el9.aarch64.rpm pigsty 2.2.1 26.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_regresql_19-2.2.1-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_regresql_19 pg_regresql_19-2.2.1-1PGSTY.el10.x86_64.rpm pigsty 2.2.1 26.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_regresql_19-2.2.1-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_regresql_19 pg_regresql_19-2.2.1-1PGSTY.el10.aarch64.rpm pigsty 2.2.1 26.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_regresql_19-2.2.1-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-regresql postgresql-19-pg-regresql_2.2.1-1PGSTY~bookworm_amd64.deb pigsty 2.2.1 12.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-regresql/postgresql-19-pg-regresql_2.2.1-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-regresql postgresql-19-pg-regresql_2.2.1-1PGSTY~bookworm_arm64.deb pigsty 2.2.1 12.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-regresql/postgresql-19-pg-regresql_2.2.1-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-regresql postgresql-19-pg-regresql_2.2.1-1PGSTY~trixie_amd64.deb pigsty 2.2.1 12.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-regresql/postgresql-19-pg-regresql_2.2.1-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-regresql postgresql-19-pg-regresql_2.2.1-1PGSTY~trixie_arm64.deb pigsty 2.2.1 12.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-regresql/postgresql-19-pg-regresql_2.2.1-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-regresql postgresql-19-pg-regresql_2.2.1-1PGSTY~jammy_amd64.deb pigsty 2.2.1 13.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-regresql/postgresql-19-pg-regresql_2.2.1-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-regresql postgresql-19-pg-regresql_2.2.1-1PGSTY~jammy_arm64.deb pigsty 2.2.1 13.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-regresql/postgresql-19-pg-regresql_2.2.1-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-regresql postgresql-19-pg-regresql_2.2.1-1PGSTY~noble_amd64.deb pigsty 2.2.1 13.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-regresql/postgresql-19-pg-regresql_2.2.1-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-regresql postgresql-19-pg-regresql_2.2.1-1PGSTY~noble_arm64.deb pigsty 2.2.1 13.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-regresql/postgresql-19-pg-regresql_2.2.1-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-regresql postgresql-19-pg-regresql_2.2.1-1PGSTY~resolute_amd64.deb pigsty 2.2.1 13.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-regresql/postgresql-19-pg-regresql_2.2.1-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-regresql postgresql-19-pg-regresql_2.2.1-1PGSTY~resolute_arm64.deb pigsty 2.2.1 13.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-regresql/postgresql-19-pg-regresql_2.2.1-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_regresql_18 pg_regresql_18-2.2.0-1PGSTY.el8.x86_64.rpm pigsty 2.2.0 90.5KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_regresql_18-2.2.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_regresql_18 pg_regresql_18-2.2.0-1PGSTY.el8.aarch64.rpm pigsty 2.2.0 88.3KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_regresql_18-2.2.0-1PGSTY.el8.aarch64.rpm
 @ el9.x86_64 18 pg_regresql_18 pg_regresql_18-2.2.0-1PGSTY.el9.x86_64.rpm pigsty 2.2.0 91.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_regresql_18-2.2.0-1PGSTY.el9.x86_64.rpm
@@ -155,7 +169,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_regresql;          # 当前活跃 PG 版本安装
+pig install pg_regresql
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -185,7 +199,7 @@ apt install -y postgresql-15-pg-regresql   # PG 15
 
 **预加载配置**：
 
-```bash
+```ini
 shared_preload_libraries = 'pg_regresql';
 ```
 

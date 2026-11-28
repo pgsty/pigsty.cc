@@ -48,9 +48,9 @@ pig install pg_duckdb -v 18                   # 例：针对 PG 18 安装 pg_duc
 
 | **分类** | **All** | **PGDG** | **PIGSTY** | **CONTRIB** | | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:------:|:------:|:------:|:------:|:------:|:---:|:------:|:------:|:------:|:------:|:------:|
-| **ALL** | 627 | 147 | 448 | 73 | | 515 | 619 | 604 | 586 | 553 |
-| **EL** | 626 | 144 | 409 | 73 | | 449 | 615 | 602 | 586 | 556 |
-| **Debian** | 620 | 114 | 433 | 73 | | 441 | 610 | 596 | 581 | 552 |
+| **ALL** | 627 | 147 | 448 | 73 | | 522 | 620 | 604 | 587 | 554 |
+| **EL** | 626 | 144 | 409 | 73 | | 521 | 619 | 603 | 587 | 558 |
+| **Debian** | 620 | 114 | 433 | 73 | | 517 | 613 | 597 | 581 | 553 |
 {.ext-table .wide .expand}
 
 > **627** 是已打包扩展总目录口径；EL、Debian/Ubuntu 及各 PostgreSQL 大版本行展示对应平台的实际覆盖数，因此可能少于 627。
@@ -82,7 +82,7 @@ pig install pg_duckdb -v 18                   # 例：针对 PG 18 安装 pg_duc
 | <a class="ext-badge ext-badge--cate etl" href="/ext/cate/etl">ETL</a> | [`pglogical`](/ext/e/pglogical)  [`pglogical_ticker`](/ext/e/pglogical_ticker)  [`pgl_ddl_deploy`](/ext/e/pgl_ddl_deploy)  [`logical_ddl`](/ext/e/logical_ddl)  [`pg_failover_slots`](/ext/e/pg_failover_slots)  [`db_migrator`](/ext/e/db_migrator)  [`pgactive`](/ext/e/pgactive)  [`spock`](/ext/e/spock)  [`lolor`](/ext/e/lolor)  [`pgclone`](/ext/e/pgclone)  [`pgmqtt`](/ext/e/pgmqtt)  [`wal2json`](/ext/e/wal2json)  [`wal2mongo`](/ext/e/wal2mongo)  [`decoderbufs`](/ext/e/decoderbufs)  [`decoder_raw`](/ext/e/decoder_raw)  [`mimeo`](/ext/e/mimeo)  [`repmgr`](/ext/e/repmgr)  [`pg_fact_loader`](/ext/e/pg_fact_loader)  [`pg_bulkload`](/ext/e/pg_bulkload) |
 {.ext-table .wide .expand}
 
-| <a class="ext-badge ext-badge--license mit" href="/ext/license#mit">MIT</a> | <a class="ext-badge ext-badge--license isc" href="/ext/license#isc">ISC</a> | <a class="ext-badge ext-badge--license postgresql" href="/ext/license#postgresql">PostgreSQL</a> | <a class="ext-badge ext-badge--license 0bsd" href="/ext/license#0bsd">0BSD</a> | <a class="ext-badge ext-badge--license bsd 2clause" href="/ext/license#bsd2clause">BSD 2-Clause</a> | <a class="ext-badge ext-badge--license bsd 3clause" href="/ext/license#bsd3clause">BSD 3-Clause</a> | <a class="ext-badge ext-badge--license artistic10" href="/ext/license#artistic10">Artistic-1.0</a> <a class="ext-badge ext-badge--license artistic20" href="/ext/license#artistic20">Artistic-2.0</a> |
+| <a class="ext-badge ext-badge--license mit" href="/ext/license#mit">MIT</a> | <a class="ext-badge ext-badge--license isc" href="/ext/license#isc">ISC</a> | <a class="ext-badge ext-badge--license postgresql" href="/ext/license#postgresql">PostgreSQL</a> | <a class="ext-badge ext-badge--license 0bsd" href="/ext/license#0bsd">0BSD</a> | <a class="ext-badge ext-badge--license bsd2clause" href="/ext/license#bsd2clause">BSD-2-Clause</a> | <a class="ext-badge ext-badge--license bsd3clause" href="/ext/license#bsd3clause">BSD-3-Clause</a> | <a class="ext-badge ext-badge--license artistic10" href="/ext/license#artistic10">Artistic-1.0</a> <a class="ext-badge ext-badge--license artistic20" href="/ext/license#artistic20">Artistic-2.0</a> |
 |:------:|:------:|:------:|:------:|:------:|:------:|:------:|
 {.full-width .wide .expand}
 
@@ -137,7 +137,7 @@ Pigsty 向用户提供无可比拟的 PostgreSQL 扩展交付体验，已有多�
 | **仓库** | **说明** |
 |:------|:------|
 | [pgsty](https://github.com/pgsty) | PGSTY 组织主页 |
-| [pgsty/pgext](https://github.com/pgsty/pgext) | 本网站，扩展元数据，以及管理工具 |
+| [pgsty/pgext](https://github.com/pgsty/pgext) | 扩展元数据、用法源稿与管理工具 |
 | [pgsty/pigsty](https://github.com/pgsty/pigsty) | PostgreSQL 数据库发行版 |
 | [pgsty/pig](https://github.com/pgsty/pig) | PostgreSQL 包管理器 |
 | [pgsty/rpm](https://github.com/pgsty/rpm) | RPM 构建源代码 |

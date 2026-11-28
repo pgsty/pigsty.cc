@@ -34,7 +34,7 @@ weight: 7035
 {.ext-table .wide .expand}
 
 
-> Early release 0.1.1 changes PGXN status to stable without code changes from 0.1.0; PG17 tested, other Cargo PG14-18 targets untested. Session preload must precede key settings; blind indexes leak equality and token frequency.
+> Load before setting keys. Blind indexes reveal equality and token frequency.
 
 
 ## 版本
@@ -42,18 +42,18 @@ weight: 7035
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.1` | {{< pgvers "19,18,17,16,15" >}} | `encsearch` | - |
-| [**RPM**](/ext/rpm#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.1` | {{< pgvers "17" >}} | `encsearch_$v` | - |
+| [**RPM**](/ext/rpm#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.1` | {{< pgvers "19,18,17,16,15" >}} | `encsearch_$v` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
 | **OS / PG** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| el8.x86_64 | N/A PIGSTY - 0 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | MISS PIGSTY - 0 | MISS PIGSTY - 0 |
-| el8.aarch64 | N/A PIGSTY - 0 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | MISS PIGSTY - 0 | MISS PIGSTY - 0 |
-| el9.x86_64 | MISS PIGSTY - 0 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | MISS PIGSTY - 0 | MISS PIGSTY - 0 |
-| el9.aarch64 | MISS PIGSTY - 0 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | MISS PIGSTY - 0 | MISS PIGSTY - 0 |
-| el10.x86_64 | MISS PIGSTY - 0 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | MISS PIGSTY - 0 | MISS PIGSTY - 0 |
-| el10.aarch64 | MISS PIGSTY - 0 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | MISS PIGSTY - 0 | MISS PIGSTY - 0 |
+| el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
+| el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
 | d12.x86_64 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | d12.aarch64 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | d13.x86_64 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
@@ -64,12 +64,34 @@ weight: 7035
 | u24.aarch64 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | u26.x86_64 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | u26.aarch64 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+@ el9.x86_64 19 encsearch_19 encsearch_19-0.1.1-2PGSTY.el9.x86_64.rpm pigsty 0.1.1 617.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/encsearch_19-0.1.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 encsearch_19 encsearch_19-0.1.1-2PGSTY.el9.aarch64.rpm pigsty 0.1.1 530.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/encsearch_19-0.1.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 encsearch_19 encsearch_19-0.1.1-2PGSTY.el10.x86_64.rpm pigsty 0.1.1 561.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/encsearch_19-0.1.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 encsearch_19 encsearch_19-0.1.1-2PGSTY.el10.aarch64.rpm pigsty 0.1.1 513.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/encsearch_19-0.1.1-2PGSTY.el10.aarch64.rpm
+@ el8.x86_64 18 encsearch_18 encsearch_18-0.1.1-2PGSTY.el8.x86_64.rpm pigsty 0.1.1 517.3KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/encsearch_18-0.1.1-2PGSTY.el8.x86_64.rpm
+@ el8.aarch64 18 encsearch_18 encsearch_18-0.1.1-2PGSTY.el8.aarch64.rpm pigsty 0.1.1 419.3KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/encsearch_18-0.1.1-2PGSTY.el8.aarch64.rpm
+@ el9.x86_64 18 encsearch_18 encsearch_18-0.1.1-2PGSTY.el9.x86_64.rpm pigsty 0.1.1 612.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/encsearch_18-0.1.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 encsearch_18 encsearch_18-0.1.1-2PGSTY.el9.aarch64.rpm pigsty 0.1.1 525.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/encsearch_18-0.1.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 encsearch_18 encsearch_18-0.1.1-2PGSTY.el10.x86_64.rpm pigsty 0.1.1 556.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/encsearch_18-0.1.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 encsearch_18 encsearch_18-0.1.1-2PGSTY.el10.aarch64.rpm pigsty 0.1.1 509.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/encsearch_18-0.1.1-2PGSTY.el10.aarch64.rpm
 @ el8.x86_64 17 encsearch_17 encsearch_17-0.1.1-1PGSTY.el8.x86_64.rpm pigsty 0.1.1 517.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/encsearch_17-0.1.1-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 encsearch_17 encsearch_17-0.1.1-1PGSTY.el8.aarch64.rpm pigsty 0.1.1 414.3KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/encsearch_17-0.1.1-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 encsearch_17 encsearch_17-0.1.1-1PGSTY.el9.x86_64.rpm pigsty 0.1.1 519.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/encsearch_17-0.1.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 encsearch_17 encsearch_17-0.1.1-1PGSTY.el9.aarch64.rpm pigsty 0.1.1 445.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/encsearch_17-0.1.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 encsearch_17 encsearch_17-0.1.1-1PGSTY.el10.x86_64.rpm pigsty 0.1.1 473.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/encsearch_17-0.1.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 encsearch_17 encsearch_17-0.1.1-1PGSTY.el10.aarch64.rpm pigsty 0.1.1 430.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/encsearch_17-0.1.1-1PGSTY.el10.aarch64.rpm
+@ el9.x86_64 17 encsearch_17 encsearch_17-0.1.1-2PGSTY.el9.x86_64.rpm pigsty 0.1.1 608.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/encsearch_17-0.1.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 encsearch_17 encsearch_17-0.1.1-2PGSTY.el9.aarch64.rpm pigsty 0.1.1 521.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/encsearch_17-0.1.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 encsearch_17 encsearch_17-0.1.1-2PGSTY.el10.x86_64.rpm pigsty 0.1.1 552.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/encsearch_17-0.1.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 encsearch_17 encsearch_17-0.1.1-2PGSTY.el10.aarch64.rpm pigsty 0.1.1 504.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/encsearch_17-0.1.1-2PGSTY.el10.aarch64.rpm
+@ el8.x86_64 16 encsearch_16 encsearch_16-0.1.1-2PGSTY.el8.x86_64.rpm pigsty 0.1.1 512.5KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/encsearch_16-0.1.1-2PGSTY.el8.x86_64.rpm
+@ el8.aarch64 16 encsearch_16 encsearch_16-0.1.1-2PGSTY.el8.aarch64.rpm pigsty 0.1.1 414.6KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/encsearch_16-0.1.1-2PGSTY.el8.aarch64.rpm
+@ el9.x86_64 16 encsearch_16 encsearch_16-0.1.1-2PGSTY.el9.x86_64.rpm pigsty 0.1.1 606.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/encsearch_16-0.1.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 encsearch_16 encsearch_16-0.1.1-2PGSTY.el9.aarch64.rpm pigsty 0.1.1 518.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/encsearch_16-0.1.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 encsearch_16 encsearch_16-0.1.1-2PGSTY.el10.x86_64.rpm pigsty 0.1.1 549.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/encsearch_16-0.1.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 encsearch_16 encsearch_16-0.1.1-2PGSTY.el10.aarch64.rpm pigsty 0.1.1 501.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/encsearch_16-0.1.1-2PGSTY.el10.aarch64.rpm
+@ el8.x86_64 15 encsearch_15 encsearch_15-0.1.1-2PGSTY.el8.x86_64.rpm pigsty 0.1.1 507.9KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/encsearch_15-0.1.1-2PGSTY.el8.x86_64.rpm
+@ el8.aarch64 15 encsearch_15 encsearch_15-0.1.1-2PGSTY.el8.aarch64.rpm pigsty 0.1.1 409.5KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/encsearch_15-0.1.1-2PGSTY.el8.aarch64.rpm
+@ el9.x86_64 15 encsearch_15 encsearch_15-0.1.1-2PGSTY.el9.x86_64.rpm pigsty 0.1.1 598.9KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/encsearch_15-0.1.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 encsearch_15 encsearch_15-0.1.1-2PGSTY.el9.aarch64.rpm pigsty 0.1.1 511.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/encsearch_15-0.1.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 encsearch_15 encsearch_15-0.1.1-2PGSTY.el10.x86_64.rpm pigsty 0.1.1 543.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/encsearch_15-0.1.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 encsearch_15 encsearch_15-0.1.1-2PGSTY.el10.aarch64.rpm pigsty 0.1.1 494.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/encsearch_15-0.1.1-2PGSTY.el10.aarch64.rpm
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -92,7 +114,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install encsearch;          # 当前活跃 PG 版本安装
+pig install encsearch
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -114,7 +136,7 @@ dnf install -y encsearch_15       # PG 15
 
 **预加载配置**：
 
-```bash
+```ini
 shared_preload_libraries = 'encsearch';
 ```
 

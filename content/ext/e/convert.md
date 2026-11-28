@@ -43,8 +43,8 @@ weight: 4850
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#func) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_convert` | - |
-| [**RPM**](/ext/rpm#func) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.0` | {{< pgvers "18,17,16,15" >}} | `pg_convert_$v` | - |
-| [**DEB**](/ext/deb#func) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.0` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-convert` | - |
+| [**RPM**](/ext/rpm#func) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_convert_$v` | - |
+| [**DEB**](/ext/deb#func) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-convert` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -52,84 +52,98 @@ weight: 4850
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+@ el9.x86_64 19 pg_convert_19 pg_convert_19-0.1.0-4PGSTY.el9.x86_64.rpm pigsty 0.1.0 879.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_convert_19-0.1.0-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_convert_19 pg_convert_19-0.1.0-4PGSTY.el9.aarch64.rpm pigsty 0.1.0 849.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_convert_19-0.1.0-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_convert_19 pg_convert_19-0.1.0-4PGSTY.el10.x86_64.rpm pigsty 0.1.0 879.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_convert_19-0.1.0-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_convert_19 pg_convert_19-0.1.0-4PGSTY.el10.aarch64.rpm pigsty 0.1.0 850.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_convert_19-0.1.0-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-convert postgresql-19-convert_0.1.0-4PGSTY~bookworm_amd64.deb pigsty 0.1.0 596.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/c/convert/postgresql-19-convert_0.1.0-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-convert postgresql-19-convert_0.1.0-4PGSTY~bookworm_arm64.deb pigsty 0.1.0 521.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/c/convert/postgresql-19-convert_0.1.0-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-convert postgresql-19-convert_0.1.0-4PGSTY~trixie_amd64.deb pigsty 0.1.0 596.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/c/convert/postgresql-19-convert_0.1.0-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-convert postgresql-19-convert_0.1.0-4PGSTY~trixie_arm64.deb pigsty 0.1.0 521.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/c/convert/postgresql-19-convert_0.1.0-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-convert postgresql-19-convert_0.1.0-4PGSTY~jammy_amd64.deb pigsty 0.1.0 664.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/c/convert/postgresql-19-convert_0.1.0-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-convert postgresql-19-convert_0.1.0-4PGSTY~jammy_arm64.deb pigsty 0.1.0 616.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/c/convert/postgresql-19-convert_0.1.0-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-convert postgresql-19-convert_0.1.0-4PGSTY~noble_amd64.deb pigsty 0.1.0 661.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/c/convert/postgresql-19-convert_0.1.0-4PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-convert postgresql-19-convert_0.1.0-4PGSTY~noble_arm64.deb pigsty 0.1.0 609.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/c/convert/postgresql-19-convert_0.1.0-4PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-convert postgresql-19-convert_0.1.0-4PGSTY~resolute_amd64.deb pigsty 0.1.0 652.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/c/convert/postgresql-19-convert_0.1.0-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-convert postgresql-19-convert_0.1.0-4PGSTY~resolute_arm64.deb pigsty 0.1.0 607.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/c/convert/postgresql-19-convert_0.1.0-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_convert_18 pg_convert_18-0.1.0-3PIGSTY.el8.x86_64.rpm pigsty 0.1.0 844.0KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_convert_18-0.1.0-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_convert_18 pg_convert_18-0.1.0-3PIGSTY.el8.aarch64.rpm pigsty 0.1.0 760.5KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_convert_18-0.1.0-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_convert_18 pg_convert_18-0.1.0-3PIGSTY.el9.x86_64.rpm pigsty 0.1.0 852.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_convert_18-0.1.0-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_convert_18 pg_convert_18-0.1.0-3PIGSTY.el9.aarch64.rpm pigsty 0.1.0 806.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_convert_18-0.1.0-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_convert_18 pg_convert_18-0.1.0-3PIGSTY.el10.x86_64.rpm pigsty 0.1.0 852.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_convert_18-0.1.0-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_convert_18 pg_convert_18-0.1.0-3PIGSTY.el10.aarch64.rpm pigsty 0.1.0 784.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_convert_18-0.1.0-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-convert postgresql-18-convert_0.1.0-3PIGSTY~bookworm_amd64.deb pigsty 0.1.0 673.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/c/convert/postgresql-18-convert_0.1.0-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-convert postgresql-18-convert_0.1.0-3PIGSTY~bookworm_arm64.deb pigsty 0.1.0 563.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/c/convert/postgresql-18-convert_0.1.0-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-convert postgresql-18-convert_0.1.0-3PIGSTY~trixie_amd64.deb pigsty 0.1.0 673.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/c/convert/postgresql-18-convert_0.1.0-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-convert postgresql-18-convert_0.1.0-3PIGSTY~trixie_arm64.deb pigsty 0.1.0 563.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/c/convert/postgresql-18-convert_0.1.0-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-convert postgresql-18-convert_0.1.0-3PIGSTY~jammy_amd64.deb pigsty 0.1.0 749.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/c/convert/postgresql-18-convert_0.1.0-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-convert postgresql-18-convert_0.1.0-3PIGSTY~jammy_arm64.deb pigsty 0.1.0 665.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/c/convert/postgresql-18-convert_0.1.0-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-convert postgresql-18-convert_0.1.0-3PIGSTY~noble_amd64.deb pigsty 0.1.0 741.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/c/convert/postgresql-18-convert_0.1.0-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-convert postgresql-18-convert_0.1.0-3PIGSTY~noble_arm64.deb pigsty 0.1.0 657.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/c/convert/postgresql-18-convert_0.1.0-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-convert postgresql-18-convert_0.1.0-3PIGSTY~resolute_amd64.deb pigsty 0.1.0 737.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/c/convert/postgresql-18-convert_0.1.0-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-convert postgresql-18-convert_0.1.0-3PIGSTY~resolute_arm64.deb pigsty 0.1.0 656.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/c/convert/postgresql-18-convert_0.1.0-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_convert_18 pg_convert_18-0.1.0-4PGSTY.el9.x86_64.rpm pigsty 0.1.0 874.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_convert_18-0.1.0-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_convert_18 pg_convert_18-0.1.0-4PGSTY.el9.aarch64.rpm pigsty 0.1.0 844.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_convert_18-0.1.0-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_convert_18 pg_convert_18-0.1.0-4PGSTY.el10.x86_64.rpm pigsty 0.1.0 875.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_convert_18-0.1.0-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_convert_18 pg_convert_18-0.1.0-4PGSTY.el10.aarch64.rpm pigsty 0.1.0 846.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_convert_18-0.1.0-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-convert postgresql-18-convert_0.1.0-4PGSTY~bookworm_amd64.deb pigsty 0.1.0 593.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/c/convert/postgresql-18-convert_0.1.0-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-convert postgresql-18-convert_0.1.0-4PGSTY~bookworm_arm64.deb pigsty 0.1.0 518.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/c/convert/postgresql-18-convert_0.1.0-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-convert postgresql-18-convert_0.1.0-4PGSTY~trixie_amd64.deb pigsty 0.1.0 593.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/c/convert/postgresql-18-convert_0.1.0-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-convert postgresql-18-convert_0.1.0-4PGSTY~trixie_arm64.deb pigsty 0.1.0 518.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/c/convert/postgresql-18-convert_0.1.0-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-convert postgresql-18-convert_0.1.0-4PGSTY~jammy_amd64.deb pigsty 0.1.0 662.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/c/convert/postgresql-18-convert_0.1.0-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-convert postgresql-18-convert_0.1.0-4PGSTY~jammy_arm64.deb pigsty 0.1.0 613.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/c/convert/postgresql-18-convert_0.1.0-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-convert postgresql-18-convert_0.1.0-4PGSTY~noble_amd64.deb pigsty 0.1.0 659.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/c/convert/postgresql-18-convert_0.1.0-4PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-convert postgresql-18-convert_0.1.0-4PGSTY~noble_arm64.deb pigsty 0.1.0 606.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/c/convert/postgresql-18-convert_0.1.0-4PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-convert postgresql-18-convert_0.1.0-4PGSTY~resolute_amd64.deb pigsty 0.1.0 649.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/c/convert/postgresql-18-convert_0.1.0-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-convert postgresql-18-convert_0.1.0-4PGSTY~resolute_arm64.deb pigsty 0.1.0 604.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/c/convert/postgresql-18-convert_0.1.0-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_convert_17 pg_convert_17-0.1.0-3PIGSTY.el8.x86_64.rpm pigsty 0.1.0 841.2KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_convert_17-0.1.0-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_convert_17 pg_convert_17-0.1.0-3PIGSTY.el8.aarch64.rpm pigsty 0.1.0 757.2KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_convert_17-0.1.0-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_convert_17 pg_convert_17-0.1.0-3PIGSTY.el9.x86_64.rpm pigsty 0.1.0 849.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_convert_17-0.1.0-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_convert_17 pg_convert_17-0.1.0-3PIGSTY.el9.aarch64.rpm pigsty 0.1.0 803.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_convert_17-0.1.0-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_convert_17 pg_convert_17-0.1.0-3PIGSTY.el10.x86_64.rpm pigsty 0.1.0 849.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_convert_17-0.1.0-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_convert_17 pg_convert_17-0.1.0-3PIGSTY.el10.aarch64.rpm pigsty 0.1.0 785.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_convert_17-0.1.0-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-convert postgresql-17-convert_0.1.0-3PIGSTY~bookworm_amd64.deb pigsty 0.1.0 670.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/c/convert/postgresql-17-convert_0.1.0-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-convert postgresql-17-convert_0.1.0-3PIGSTY~bookworm_arm64.deb pigsty 0.1.0 561.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/c/convert/postgresql-17-convert_0.1.0-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-convert postgresql-17-convert_0.1.0-3PIGSTY~trixie_amd64.deb pigsty 0.1.0 671.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/c/convert/postgresql-17-convert_0.1.0-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-convert postgresql-17-convert_0.1.0-3PIGSTY~trixie_arm64.deb pigsty 0.1.0 562.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/c/convert/postgresql-17-convert_0.1.0-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-convert postgresql-17-convert_0.1.0-3PIGSTY~jammy_amd64.deb pigsty 0.1.0 748.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/c/convert/postgresql-17-convert_0.1.0-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-convert postgresql-17-convert_0.1.0-3PIGSTY~jammy_arm64.deb pigsty 0.1.0 663.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/c/convert/postgresql-17-convert_0.1.0-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-convert postgresql-17-convert_0.1.0-3PIGSTY~noble_amd64.deb pigsty 0.1.0 739.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/c/convert/postgresql-17-convert_0.1.0-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-convert postgresql-17-convert_0.1.0-3PIGSTY~noble_arm64.deb pigsty 0.1.0 654.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/c/convert/postgresql-17-convert_0.1.0-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-convert postgresql-17-convert_0.1.0-3PIGSTY~resolute_amd64.deb pigsty 0.1.0 735.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/c/convert/postgresql-17-convert_0.1.0-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-convert postgresql-17-convert_0.1.0-3PIGSTY~resolute_arm64.deb pigsty 0.1.0 652.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/c/convert/postgresql-17-convert_0.1.0-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_convert_17 pg_convert_17-0.1.0-4PGSTY.el9.x86_64.rpm pigsty 0.1.0 870.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_convert_17-0.1.0-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_convert_17 pg_convert_17-0.1.0-4PGSTY.el9.aarch64.rpm pigsty 0.1.0 839.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_convert_17-0.1.0-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_convert_17 pg_convert_17-0.1.0-4PGSTY.el10.x86_64.rpm pigsty 0.1.0 870.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_convert_17-0.1.0-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_convert_17 pg_convert_17-0.1.0-4PGSTY.el10.aarch64.rpm pigsty 0.1.0 839.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_convert_17-0.1.0-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-convert postgresql-17-convert_0.1.0-4PGSTY~bookworm_amd64.deb pigsty 0.1.0 590.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/c/convert/postgresql-17-convert_0.1.0-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-convert postgresql-17-convert_0.1.0-4PGSTY~bookworm_arm64.deb pigsty 0.1.0 515.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/c/convert/postgresql-17-convert_0.1.0-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-convert postgresql-17-convert_0.1.0-4PGSTY~trixie_amd64.deb pigsty 0.1.0 591.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/c/convert/postgresql-17-convert_0.1.0-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-convert postgresql-17-convert_0.1.0-4PGSTY~trixie_arm64.deb pigsty 0.1.0 517.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/c/convert/postgresql-17-convert_0.1.0-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-convert postgresql-17-convert_0.1.0-4PGSTY~jammy_amd64.deb pigsty 0.1.0 659.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/c/convert/postgresql-17-convert_0.1.0-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-convert postgresql-17-convert_0.1.0-4PGSTY~jammy_arm64.deb pigsty 0.1.0 612.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/c/convert/postgresql-17-convert_0.1.0-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-convert postgresql-17-convert_0.1.0-4PGSTY~noble_amd64.deb pigsty 0.1.0 655.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/c/convert/postgresql-17-convert_0.1.0-4PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-convert postgresql-17-convert_0.1.0-4PGSTY~noble_arm64.deb pigsty 0.1.0 604.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/c/convert/postgresql-17-convert_0.1.0-4PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-convert postgresql-17-convert_0.1.0-4PGSTY~resolute_amd64.deb pigsty 0.1.0 647.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/c/convert/postgresql-17-convert_0.1.0-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-convert postgresql-17-convert_0.1.0-4PGSTY~resolute_arm64.deb pigsty 0.1.0 601.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/c/convert/postgresql-17-convert_0.1.0-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_convert_16 pg_convert_16-0.1.0-3PIGSTY.el8.x86_64.rpm pigsty 0.1.0 840.4KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_convert_16-0.1.0-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_convert_16 pg_convert_16-0.1.0-3PIGSTY.el8.aarch64.rpm pigsty 0.1.0 755.6KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_convert_16-0.1.0-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_convert_16 pg_convert_16-0.1.0-3PIGSTY.el9.x86_64.rpm pigsty 0.1.0 849.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_convert_16-0.1.0-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_convert_16 pg_convert_16-0.1.0-3PIGSTY.el9.aarch64.rpm pigsty 0.1.0 801.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_convert_16-0.1.0-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_convert_16 pg_convert_16-0.1.0-3PIGSTY.el10.x86_64.rpm pigsty 0.1.0 849.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_convert_16-0.1.0-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_convert_16 pg_convert_16-0.1.0-3PIGSTY.el10.aarch64.rpm pigsty 0.1.0 785.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_convert_16-0.1.0-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-convert postgresql-16-convert_0.1.0-3PIGSTY~bookworm_amd64.deb pigsty 0.1.0 671.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/c/convert/postgresql-16-convert_0.1.0-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-convert postgresql-16-convert_0.1.0-3PIGSTY~bookworm_arm64.deb pigsty 0.1.0 560.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/c/convert/postgresql-16-convert_0.1.0-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-convert postgresql-16-convert_0.1.0-3PIGSTY~trixie_amd64.deb pigsty 0.1.0 672.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/c/convert/postgresql-16-convert_0.1.0-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-convert postgresql-16-convert_0.1.0-3PIGSTY~trixie_arm64.deb pigsty 0.1.0 561.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/c/convert/postgresql-16-convert_0.1.0-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-convert postgresql-16-convert_0.1.0-3PIGSTY~jammy_amd64.deb pigsty 0.1.0 747.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/c/convert/postgresql-16-convert_0.1.0-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-convert postgresql-16-convert_0.1.0-3PIGSTY~jammy_arm64.deb pigsty 0.1.0 663.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/c/convert/postgresql-16-convert_0.1.0-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-convert postgresql-16-convert_0.1.0-3PIGSTY~noble_amd64.deb pigsty 0.1.0 739.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/c/convert/postgresql-16-convert_0.1.0-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-convert postgresql-16-convert_0.1.0-3PIGSTY~noble_arm64.deb pigsty 0.1.0 653.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/c/convert/postgresql-16-convert_0.1.0-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-convert postgresql-16-convert_0.1.0-3PIGSTY~resolute_amd64.deb pigsty 0.1.0 735.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/c/convert/postgresql-16-convert_0.1.0-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-convert postgresql-16-convert_0.1.0-3PIGSTY~resolute_arm64.deb pigsty 0.1.0 652.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/c/convert/postgresql-16-convert_0.1.0-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_convert_16 pg_convert_16-0.1.0-4PGSTY.el9.x86_64.rpm pigsty 0.1.0 868.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_convert_16-0.1.0-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_convert_16 pg_convert_16-0.1.0-4PGSTY.el9.aarch64.rpm pigsty 0.1.0 836.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_convert_16-0.1.0-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_convert_16 pg_convert_16-0.1.0-4PGSTY.el10.x86_64.rpm pigsty 0.1.0 867.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_convert_16-0.1.0-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_convert_16 pg_convert_16-0.1.0-4PGSTY.el10.aarch64.rpm pigsty 0.1.0 837.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_convert_16-0.1.0-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-convert postgresql-16-convert_0.1.0-4PGSTY~bookworm_amd64.deb pigsty 0.1.0 589.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/c/convert/postgresql-16-convert_0.1.0-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-convert postgresql-16-convert_0.1.0-4PGSTY~bookworm_arm64.deb pigsty 0.1.0 514.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/c/convert/postgresql-16-convert_0.1.0-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-convert postgresql-16-convert_0.1.0-4PGSTY~trixie_amd64.deb pigsty 0.1.0 590.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/c/convert/postgresql-16-convert_0.1.0-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-convert postgresql-16-convert_0.1.0-4PGSTY~trixie_arm64.deb pigsty 0.1.0 516.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/c/convert/postgresql-16-convert_0.1.0-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-convert postgresql-16-convert_0.1.0-4PGSTY~jammy_amd64.deb pigsty 0.1.0 656.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/c/convert/postgresql-16-convert_0.1.0-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-convert postgresql-16-convert_0.1.0-4PGSTY~jammy_arm64.deb pigsty 0.1.0 610.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/c/convert/postgresql-16-convert_0.1.0-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-convert postgresql-16-convert_0.1.0-4PGSTY~noble_amd64.deb pigsty 0.1.0 649.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/c/convert/postgresql-16-convert_0.1.0-4PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-convert postgresql-16-convert_0.1.0-4PGSTY~noble_arm64.deb pigsty 0.1.0 602.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/c/convert/postgresql-16-convert_0.1.0-4PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-convert postgresql-16-convert_0.1.0-4PGSTY~resolute_amd64.deb pigsty 0.1.0 645.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/c/convert/postgresql-16-convert_0.1.0-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-convert postgresql-16-convert_0.1.0-4PGSTY~resolute_arm64.deb pigsty 0.1.0 600.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/c/convert/postgresql-16-convert_0.1.0-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_convert_15 pg_convert_15-0.1.0-3PIGSTY.el8.x86_64.rpm pigsty 0.1.0 830.8KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_convert_15-0.1.0-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pg_convert_15 pg_convert_15-0.1.0-3PIGSTY.el8.aarch64.rpm pigsty 0.1.0 746.6KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_convert_15-0.1.0-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_convert_15 pg_convert_15-0.1.0-3PIGSTY.el9.x86_64.rpm pigsty 0.1.0 840.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_convert_15-0.1.0-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_convert_15 pg_convert_15-0.1.0-3PIGSTY.el9.aarch64.rpm pigsty 0.1.0 792.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_convert_15-0.1.0-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_convert_15 pg_convert_15-0.1.0-3PIGSTY.el10.x86_64.rpm pigsty 0.1.0 840.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_convert_15-0.1.0-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_convert_15 pg_convert_15-0.1.0-3PIGSTY.el10.aarch64.rpm pigsty 0.1.0 779.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_convert_15-0.1.0-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-convert postgresql-15-convert_0.1.0-3PIGSTY~bookworm_amd64.deb pigsty 0.1.0 663.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/c/convert/postgresql-15-convert_0.1.0-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-convert postgresql-15-convert_0.1.0-3PIGSTY~bookworm_arm64.deb pigsty 0.1.0 555.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/c/convert/postgresql-15-convert_0.1.0-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-convert postgresql-15-convert_0.1.0-3PIGSTY~trixie_amd64.deb pigsty 0.1.0 664.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/c/convert/postgresql-15-convert_0.1.0-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-convert postgresql-15-convert_0.1.0-3PIGSTY~trixie_arm64.deb pigsty 0.1.0 556.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/c/convert/postgresql-15-convert_0.1.0-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-convert postgresql-15-convert_0.1.0-3PIGSTY~jammy_amd64.deb pigsty 0.1.0 738.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/c/convert/postgresql-15-convert_0.1.0-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-convert postgresql-15-convert_0.1.0-3PIGSTY~jammy_arm64.deb pigsty 0.1.0 658.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/c/convert/postgresql-15-convert_0.1.0-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-convert postgresql-15-convert_0.1.0-3PIGSTY~noble_amd64.deb pigsty 0.1.0 731.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/c/convert/postgresql-15-convert_0.1.0-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-convert postgresql-15-convert_0.1.0-3PIGSTY~noble_arm64.deb pigsty 0.1.0 648.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/c/convert/postgresql-15-convert_0.1.0-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-convert postgresql-15-convert_0.1.0-3PIGSTY~resolute_amd64.deb pigsty 0.1.0 727.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/c/convert/postgresql-15-convert_0.1.0-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-convert postgresql-15-convert_0.1.0-3PIGSTY~resolute_arm64.deb pigsty 0.1.0 646.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/c/convert/postgresql-15-convert_0.1.0-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pg_convert_15 pg_convert_15-0.1.0-4PGSTY.el9.x86_64.rpm pigsty 0.1.0 861.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_convert_15-0.1.0-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_convert_15 pg_convert_15-0.1.0-4PGSTY.el9.aarch64.rpm pigsty 0.1.0 829.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_convert_15-0.1.0-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_convert_15 pg_convert_15-0.1.0-4PGSTY.el10.x86_64.rpm pigsty 0.1.0 862.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_convert_15-0.1.0-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_convert_15 pg_convert_15-0.1.0-4PGSTY.el10.aarch64.rpm pigsty 0.1.0 829.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_convert_15-0.1.0-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-convert postgresql-15-convert_0.1.0-4PGSTY~bookworm_amd64.deb pigsty 0.1.0 587.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/c/convert/postgresql-15-convert_0.1.0-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-convert postgresql-15-convert_0.1.0-4PGSTY~bookworm_arm64.deb pigsty 0.1.0 513.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/c/convert/postgresql-15-convert_0.1.0-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-convert postgresql-15-convert_0.1.0-4PGSTY~trixie_amd64.deb pigsty 0.1.0 587.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/c/convert/postgresql-15-convert_0.1.0-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-convert postgresql-15-convert_0.1.0-4PGSTY~trixie_arm64.deb pigsty 0.1.0 512.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/c/convert/postgresql-15-convert_0.1.0-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-convert postgresql-15-convert_0.1.0-4PGSTY~jammy_amd64.deb pigsty 0.1.0 653.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/c/convert/postgresql-15-convert_0.1.0-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-convert postgresql-15-convert_0.1.0-4PGSTY~jammy_arm64.deb pigsty 0.1.0 607.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/c/convert/postgresql-15-convert_0.1.0-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-convert postgresql-15-convert_0.1.0-4PGSTY~noble_amd64.deb pigsty 0.1.0 648.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/c/convert/postgresql-15-convert_0.1.0-4PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-convert postgresql-15-convert_0.1.0-4PGSTY~noble_arm64.deb pigsty 0.1.0 599.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/c/convert/postgresql-15-convert_0.1.0-4PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-convert postgresql-15-convert_0.1.0-4PGSTY~resolute_amd64.deb pigsty 0.1.0 642.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/c/convert/postgresql-15-convert_0.1.0-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-convert postgresql-15-convert_0.1.0-4PGSTY~resolute_arm64.deb pigsty 0.1.0 597.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/c/convert/postgresql-15-convert_0.1.0-4PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -152,7 +166,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_convert;          # 当前活跃 PG 版本安装
+pig install pg_convert
 ```
 
 ```bash {tab="pig" value="pig"}

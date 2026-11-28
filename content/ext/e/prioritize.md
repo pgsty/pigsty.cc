@@ -11,6 +11,11 @@ weight: 5100
     <div class="ext-card__title">schmiddy/pg_prioritize</div>
     <div class="ext-card__desc">https://github.com/schmiddy/pg_prioritize</div>
   </a>
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/postgresql-prioritize_1.0.4.orig.tar.gz">
+    <div class="ext-card__kicker">源码</div>
+    <div class="ext-card__title">postgresql-prioritize_1.0.4.orig.tar.gz</div>
+    <div class="ext-card__desc">postgresql-prioritize_1.0.4.orig.tar.gz</div>
+  </a>
 </div>
 
 
@@ -39,7 +44,7 @@ weight: 5100
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#admin) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `1.0.4` | {{< pgvers "19,18,17,16,15" >}} | `pg_prioritize` | - |
 | [**RPM**](/ext/rpm#admin) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `1.0.4` | {{< pgvers "19,18,17,16,15" >}} | `pg_prioritize_$v` | - |
-| [**DEB**](/ext/deb#admin) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `1.0.4` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-prioritize` | - |
+| [**DEB**](/ext/deb#admin) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `1.0.4` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-prioritize` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -51,20 +56,30 @@ weight: 5100
 | el9.aarch64 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 |
 | el10.x86_64 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 |
 | el10.aarch64 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 4 | AVAIL PGDG 1.0.4 4 | AVAIL PGDG 1.0.4 4 | AVAIL PGDG 1.0.4 4 |
-| d12.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 |
-| d12.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 |
-| d13.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 |
-| d13.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 |
-| u22.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 |
-| u22.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 |
-| u24.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 |
-| u24.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 |
-| u26.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 |
-| u26.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 |
+| d12.x86_64 | AVAIL PIGSTY 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 |
+| d12.aarch64 | AVAIL PIGSTY 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 |
+| d13.x86_64 | AVAIL PIGSTY 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 |
+| d13.aarch64 | AVAIL PIGSTY 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 |
+| u22.x86_64 | AVAIL PIGSTY 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 |
+| u22.aarch64 | AVAIL PIGSTY 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 |
+| u24.x86_64 | AVAIL PIGSTY 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 |
+| u24.aarch64 | AVAIL PIGSTY 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 |
+| u26.x86_64 | AVAIL PIGSTY 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 |
+| u26.aarch64 | AVAIL PIGSTY 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 | AVAIL PGDG 1.0.4 1 |
 @ el9.x86_64 19 pg_prioritize_19 pg_prioritize_19-1.0.4-13PGDG.rhel9.9.x86_64.rpm pgdg 1.0.4 15.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_prioritize_19-1.0.4-13PGDG.rhel9.9.x86_64.rpm
 @ el9.aarch64 19 pg_prioritize_19 pg_prioritize_19-1.0.4-13PGDG.rhel9.9.aarch64.rpm pgdg 1.0.4 14.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_prioritize_19-1.0.4-13PGDG.rhel9.9.aarch64.rpm
 @ el10.x86_64 19 pg_prioritize_19 pg_prioritize_19-1.0.4-13PGDG.rhel10.3.x86_64.rpm pgdg 1.0.4 15.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_prioritize_19-1.0.4-13PGDG.rhel10.3.x86_64.rpm
 @ el10.aarch64 19 pg_prioritize_19 pg_prioritize_19-1.0.4-13PGDG.rhel10.3.aarch64.rpm pgdg 1.0.4 14.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_prioritize_19-1.0.4-13PGDG.rhel10.3.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-prioritize postgresql-19-prioritize_1.0.4-1PGSTY~bookworm_amd64.deb pigsty 1.0.4 11.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgresql-prioritize/postgresql-19-prioritize_1.0.4-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-prioritize postgresql-19-prioritize_1.0.4-1PGSTY~bookworm_arm64.deb pigsty 1.0.4 11.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgresql-prioritize/postgresql-19-prioritize_1.0.4-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-prioritize postgresql-19-prioritize_1.0.4-1PGSTY~trixie_amd64.deb pigsty 1.0.4 11.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/postgresql-prioritize/postgresql-19-prioritize_1.0.4-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-prioritize postgresql-19-prioritize_1.0.4-1PGSTY~trixie_arm64.deb pigsty 1.0.4 11.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/postgresql-prioritize/postgresql-19-prioritize_1.0.4-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-prioritize postgresql-19-prioritize_1.0.4-1PGSTY~jammy_amd64.deb pigsty 1.0.4 12.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/postgresql-prioritize/postgresql-19-prioritize_1.0.4-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-prioritize postgresql-19-prioritize_1.0.4-1PGSTY~jammy_arm64.deb pigsty 1.0.4 12.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/postgresql-prioritize/postgresql-19-prioritize_1.0.4-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-prioritize postgresql-19-prioritize_1.0.4-1PGSTY~noble_amd64.deb pigsty 1.0.4 12.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/postgresql-prioritize/postgresql-19-prioritize_1.0.4-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-prioritize postgresql-19-prioritize_1.0.4-1PGSTY~noble_arm64.deb pigsty 1.0.4 12.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/postgresql-prioritize/postgresql-19-prioritize_1.0.4-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-prioritize postgresql-19-prioritize_1.0.4-1PGSTY~resolute_amd64.deb pigsty 1.0.4 12.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/postgresql-prioritize/postgresql-19-prioritize_1.0.4-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-prioritize postgresql-19-prioritize_1.0.4-1PGSTY~resolute_arm64.deb pigsty 1.0.4 12.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/postgresql-prioritize/postgresql-19-prioritize_1.0.4-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_prioritize_18 pg_prioritize_18-1.0.4-12PGDG.rhel8.10.x86_64.rpm pgdg 1.0.4 15.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pg_prioritize_18-1.0.4-12PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 pg_prioritize_18 pg_prioritize_18-1.0.4-7PGDG.rhel8.x86_64.rpm pgdg 1.0.4 14.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pg_prioritize_18-1.0.4-7PGDG.rhel8.x86_64.rpm
 @ el8.aarch64 18 pg_prioritize_18 pg_prioritize_18-1.0.4-12PGDG.rhel8.10.aarch64.rpm pgdg 1.0.4 15.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_prioritize_18-1.0.4-12PGDG.rhel8.10.aarch64.rpm
@@ -151,6 +166,14 @@ weight: 5100
 @ u26.aarch64 15 postgresql-15-prioritize postgresql-15-prioritize_1.0.4-13.pgdg26.04+1_arm64.deb pgdg 1.0.4 12.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-prioritize/postgresql-15-prioritize_1.0.4-13.pgdg26.04+1_arm64.deb
 {{< /pgext_matrix >}}
 
+## 构建
+
+您可以使用 `pig build` 命令构建 `pg_prioritize` 扩展的 DEB 包：
+
+```bash
+pig build pkg pg_prioritize         # 构建 DEB 包
+```
+
 
 ## 安装
 
@@ -163,7 +186,7 @@ pig repo add pgdg -u          # 添加 PGDG 仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_prioritize;          # 当前活跃 PG 版本安装
+pig install pg_prioritize
 ```
 
 ```bash {tab="pig" value="pig"}

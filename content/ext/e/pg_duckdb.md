@@ -11,10 +11,10 @@ weight: 2430
     <div class="ext-card__title">duckdb/pg_duckdb</div>
     <div class="ext-card__desc">https://github.com/duckdb/pg_duckdb</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_duckdb-1.2.1.tar.gz curl-8.23.0.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_duckdb-1.2.2.tar.gz curl-8.23.0.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">pg_duckdb-1.2.1.tar.gz curl-8.23.0.tar.gz</div>
-    <div class="ext-card__desc">pg_duckdb-1.2.1.tar.gz curl-8.23.0.tar.gz</div>
+    <div class="ext-card__title">pg_duckdb-1.2.2.tar.gz curl-8.23.0.tar.gz</div>
+    <div class="ext-card__desc">pg_duckdb-1.2.2.tar.gz curl-8.23.0.tar.gz</div>
   </a>
 </div>
 
@@ -25,7 +25,7 @@ weight: 2430
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`pg_duckdb`**](/ext/e/pg_duckdb) | `1.2.1` | <a class="ext-badge ext-badge--cate olap" href="/ext/cate/olap">OLAP</a> | <a class="ext-badge ext-badge--license mit" href="/ext/license#mit">MIT</a> | <a class="ext-badge ext-badge--lang cpp" href="/ext/language#cpp">C++</a> |
+| [**`pg_duckdb`**](/ext/e/pg_duckdb) | `1.2.2` | <a class="ext-badge ext-badge--cate olap" href="/ext/cate/olap">OLAP</a> | <a class="ext-badge ext-badge--license mit" href="/ext/license#mit">MIT</a> | <a class="ext-badge ext-badge--lang cpp" href="/ext/language#cpp">C++</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -39,16 +39,16 @@ weight: 2430
 {.ext-table .ext-table--rel}
 
 
-> DuckDB 2.0.0; preload required; conflicts with duckdb_fdw. pg_mooncake 0.3.0 from the PGSTY fork is compatible; the old 0.2.0 community plugin is not.
+> Embeds DuckDB 2.0.1. Preload required. Conflicts with duckdb_fdw.
 
 
 ## 版本
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.2.1` | {{< pgvers "19,18,17,16,15" >}} | `pg_duckdb` | - |
-| [**RPM**](/ext/rpm#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.2.1` | {{< pgvers "19,18,17,16,15" >}} | `pg_duckdb_$v` | - |
-| [**DEB**](/ext/deb#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.2.1` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-duckdb` | - |
+| [**EXT**](/ext/list#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.2.2` | {{< pgvers "19,18,17,16,15" >}} | `pg_duckdb` | - |
+| [**RPM**](/ext/rpm#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.2.2` | {{< pgvers "19,18,17,16,15" >}} | `pg_duckdb_$v` | - |
+| [**DEB**](/ext/deb#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.2.2` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-duckdb` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -56,98 +56,98 @@ weight: 2430
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 |
-| el9.x86_64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| el9.aarch64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| el10.x86_64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| el10.aarch64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| d12.x86_64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| d12.aarch64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| d13.x86_64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| d13.aarch64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| u22.x86_64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| u22.aarch64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| u24.x86_64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| u24.aarch64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| u26.x86_64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| u26.aarch64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-@ el9.x86_64 19 pg_duckdb_19 pg_duckdb_19-1.2.1-1PGSTY.el9.x86_64.rpm pigsty 1.2.1 25.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_duckdb_19-1.2.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 19 pg_duckdb_19 pg_duckdb_19-1.2.1-1PGSTY.el9.aarch64.rpm pigsty 1.2.1 23.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_duckdb_19-1.2.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 19 pg_duckdb_19 pg_duckdb_19-1.2.1-1PGSTY.el10.x86_64.rpm pigsty 1.2.1 26.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_duckdb_19-1.2.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 19 pg_duckdb_19 pg_duckdb_19-1.2.1-1PGSTY.el10.aarch64.rpm pigsty 1.2.1 24.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_duckdb_19-1.2.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 19 postgresql-19-pg-duckdb postgresql-19-pg-duckdb_1.2.1-1PGSTY~bookworm_amd64.deb pigsty 1.2.1 20.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-duckdb/postgresql-19-pg-duckdb_1.2.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 19 postgresql-19-pg-duckdb postgresql-19-pg-duckdb_1.2.1-1PGSTY~bookworm_arm64.deb pigsty 1.2.1 17.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-duckdb/postgresql-19-pg-duckdb_1.2.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 19 postgresql-19-pg-duckdb postgresql-19-pg-duckdb_1.2.1-1PGSTY~trixie_amd64.deb pigsty 1.2.1 21.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-duckdb/postgresql-19-pg-duckdb_1.2.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 19 postgresql-19-pg-duckdb postgresql-19-pg-duckdb_1.2.1-1PGSTY~trixie_arm64.deb pigsty 1.2.1 18.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-duckdb/postgresql-19-pg-duckdb_1.2.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 19 postgresql-19-pg-duckdb postgresql-19-pg-duckdb_1.2.1-1PGSTY~jammy_amd64.deb pigsty 1.2.1 22.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-duckdb/postgresql-19-pg-duckdb_1.2.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 19 postgresql-19-pg-duckdb postgresql-19-pg-duckdb_1.2.1-1PGSTY~jammy_arm64.deb pigsty 1.2.1 20.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-duckdb/postgresql-19-pg-duckdb_1.2.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 19 postgresql-19-pg-duckdb postgresql-19-pg-duckdb_1.2.1-1PGSTY~noble_amd64.deb pigsty 1.2.1 22.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-duckdb/postgresql-19-pg-duckdb_1.2.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 19 postgresql-19-pg-duckdb postgresql-19-pg-duckdb_1.2.1-1PGSTY~noble_arm64.deb pigsty 1.2.1 20.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-duckdb/postgresql-19-pg-duckdb_1.2.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 19 postgresql-19-pg-duckdb postgresql-19-pg-duckdb_1.2.1-1PGSTY~resolute_amd64.deb pigsty 1.2.1 23.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-duckdb/postgresql-19-pg-duckdb_1.2.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 19 postgresql-19-pg-duckdb postgresql-19-pg-duckdb_1.2.1-1PGSTY~resolute_arm64.deb pigsty 1.2.1 21.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-duckdb/postgresql-19-pg-duckdb_1.2.1-1PGSTY~resolute_arm64.deb
+| el9.x86_64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 |
+| el9.aarch64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 |
+| el10.x86_64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 |
+| el10.aarch64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 |
+| d12.x86_64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 |
+| d12.aarch64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 |
+| d13.x86_64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 |
+| d13.aarch64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 |
+| u22.x86_64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 |
+| u22.aarch64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 |
+| u24.x86_64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 |
+| u24.aarch64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 |
+| u26.x86_64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 |
+| u26.aarch64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 |
+@ el9.x86_64 19 pg_duckdb_19 pg_duckdb_19-1.2.2-1PGSTY.el9.x86_64.rpm pigsty 1.2.2 32.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_duckdb_19-1.2.2-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_duckdb_19 pg_duckdb_19-1.2.2-1PGSTY.el9.aarch64.rpm pigsty 1.2.2 29.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_duckdb_19-1.2.2-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_duckdb_19 pg_duckdb_19-1.2.2-1PGSTY.el10.x86_64.rpm pigsty 1.2.2 33.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_duckdb_19-1.2.2-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_duckdb_19 pg_duckdb_19-1.2.2-1PGSTY.el10.aarch64.rpm pigsty 1.2.2 30.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_duckdb_19-1.2.2-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-duckdb postgresql-19-pg-duckdb_1.2.2-1PGSTY~bookworm_amd64.deb pigsty 1.2.2 20.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-duckdb/postgresql-19-pg-duckdb_1.2.2-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-duckdb postgresql-19-pg-duckdb_1.2.2-1PGSTY~bookworm_arm64.deb pigsty 1.2.2 17.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-duckdb/postgresql-19-pg-duckdb_1.2.2-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-duckdb postgresql-19-pg-duckdb_1.2.2-1PGSTY~trixie_amd64.deb pigsty 1.2.2 21.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-duckdb/postgresql-19-pg-duckdb_1.2.2-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-duckdb postgresql-19-pg-duckdb_1.2.2-1PGSTY~trixie_arm64.deb pigsty 1.2.2 18.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-duckdb/postgresql-19-pg-duckdb_1.2.2-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-duckdb postgresql-19-pg-duckdb_1.2.2-1PGSTY~jammy_amd64.deb pigsty 1.2.2 22.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-duckdb/postgresql-19-pg-duckdb_1.2.2-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-duckdb postgresql-19-pg-duckdb_1.2.2-1PGSTY~jammy_arm64.deb pigsty 1.2.2 20.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-duckdb/postgresql-19-pg-duckdb_1.2.2-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-duckdb postgresql-19-pg-duckdb_1.2.2-1PGSTY~noble_amd64.deb pigsty 1.2.2 22.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-duckdb/postgresql-19-pg-duckdb_1.2.2-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-duckdb postgresql-19-pg-duckdb_1.2.2-1PGSTY~noble_arm64.deb pigsty 1.2.2 20.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-duckdb/postgresql-19-pg-duckdb_1.2.2-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-duckdb postgresql-19-pg-duckdb_1.2.2-1PGSTY~resolute_amd64.deb pigsty 1.2.2 23.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-duckdb/postgresql-19-pg-duckdb_1.2.2-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-duckdb postgresql-19-pg-duckdb_1.2.2-1PGSTY~resolute_arm64.deb pigsty 1.2.2 21.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-duckdb/postgresql-19-pg-duckdb_1.2.2-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_duckdb_18 pg_duckdb_18-1.2.0-1PGSTY.el8.x86_64.rpm pigsty 1.2.0 24.8MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_duckdb_18-1.2.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_duckdb_18 pg_duckdb_18-1.2.0-1PGSTY.el8.aarch64.rpm pigsty 1.2.0 21.3MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_duckdb_18-1.2.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_duckdb_18 pg_duckdb_18-1.2.1-1PGSTY.el9.x86_64.rpm pigsty 1.2.1 25.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_duckdb_18-1.2.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_duckdb_18 pg_duckdb_18-1.2.1-1PGSTY.el9.aarch64.rpm pigsty 1.2.1 23.4MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_duckdb_18-1.2.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_duckdb_18 pg_duckdb_18-1.2.1-1PGSTY.el10.x86_64.rpm pigsty 1.2.1 26.6MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_duckdb_18-1.2.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_duckdb_18 pg_duckdb_18-1.2.1-1PGSTY.el10.aarch64.rpm pigsty 1.2.1 24.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_duckdb_18-1.2.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-duckdb postgresql-18-pg-duckdb_1.2.1-1PGSTY~bookworm_amd64.deb pigsty 1.2.1 20.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-duckdb/postgresql-18-pg-duckdb_1.2.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-duckdb postgresql-18-pg-duckdb_1.2.1-1PGSTY~bookworm_arm64.deb pigsty 1.2.1 17.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-duckdb/postgresql-18-pg-duckdb_1.2.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-duckdb postgresql-18-pg-duckdb_1.2.1-1PGSTY~trixie_amd64.deb pigsty 1.2.1 21.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-duckdb/postgresql-18-pg-duckdb_1.2.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-duckdb postgresql-18-pg-duckdb_1.2.1-1PGSTY~trixie_arm64.deb pigsty 1.2.1 18.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-duckdb/postgresql-18-pg-duckdb_1.2.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-duckdb postgresql-18-pg-duckdb_1.2.1-1PGSTY~jammy_amd64.deb pigsty 1.2.1 22.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-duckdb/postgresql-18-pg-duckdb_1.2.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-duckdb postgresql-18-pg-duckdb_1.2.1-1PGSTY~jammy_arm64.deb pigsty 1.2.1 20.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-duckdb/postgresql-18-pg-duckdb_1.2.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-duckdb postgresql-18-pg-duckdb_1.2.1-1PGSTY~noble_amd64.deb pigsty 1.2.1 22.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-duckdb/postgresql-18-pg-duckdb_1.2.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-duckdb postgresql-18-pg-duckdb_1.2.1-1PGSTY~noble_arm64.deb pigsty 1.2.1 20.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-duckdb/postgresql-18-pg-duckdb_1.2.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-duckdb postgresql-18-pg-duckdb_1.2.1-1PGSTY~resolute_amd64.deb pigsty 1.2.1 23.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-duckdb/postgresql-18-pg-duckdb_1.2.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-duckdb postgresql-18-pg-duckdb_1.2.1-1PGSTY~resolute_arm64.deb pigsty 1.2.1 21.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-duckdb/postgresql-18-pg-duckdb_1.2.1-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_duckdb_18 pg_duckdb_18-1.2.2-1PGSTY.el9.x86_64.rpm pigsty 1.2.2 32.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_duckdb_18-1.2.2-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_duckdb_18 pg_duckdb_18-1.2.2-1PGSTY.el9.aarch64.rpm pigsty 1.2.2 29.4MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_duckdb_18-1.2.2-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_duckdb_18 pg_duckdb_18-1.2.2-1PGSTY.el10.x86_64.rpm pigsty 1.2.2 33.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_duckdb_18-1.2.2-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_duckdb_18 pg_duckdb_18-1.2.2-1PGSTY.el10.aarch64.rpm pigsty 1.2.2 30.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_duckdb_18-1.2.2-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-duckdb postgresql-18-pg-duckdb_1.2.2-1PGSTY~bookworm_amd64.deb pigsty 1.2.2 20.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-duckdb/postgresql-18-pg-duckdb_1.2.2-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-duckdb postgresql-18-pg-duckdb_1.2.2-1PGSTY~bookworm_arm64.deb pigsty 1.2.2 17.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-duckdb/postgresql-18-pg-duckdb_1.2.2-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-duckdb postgresql-18-pg-duckdb_1.2.2-1PGSTY~trixie_amd64.deb pigsty 1.2.2 21.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-duckdb/postgresql-18-pg-duckdb_1.2.2-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-duckdb postgresql-18-pg-duckdb_1.2.2-1PGSTY~trixie_arm64.deb pigsty 1.2.2 18.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-duckdb/postgresql-18-pg-duckdb_1.2.2-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-duckdb postgresql-18-pg-duckdb_1.2.2-1PGSTY~jammy_amd64.deb pigsty 1.2.2 22.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-duckdb/postgresql-18-pg-duckdb_1.2.2-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-duckdb postgresql-18-pg-duckdb_1.2.2-1PGSTY~jammy_arm64.deb pigsty 1.2.2 20.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-duckdb/postgresql-18-pg-duckdb_1.2.2-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-duckdb postgresql-18-pg-duckdb_1.2.2-1PGSTY~noble_amd64.deb pigsty 1.2.2 22.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-duckdb/postgresql-18-pg-duckdb_1.2.2-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-duckdb postgresql-18-pg-duckdb_1.2.2-1PGSTY~noble_arm64.deb pigsty 1.2.2 20.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-duckdb/postgresql-18-pg-duckdb_1.2.2-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-duckdb postgresql-18-pg-duckdb_1.2.2-1PGSTY~resolute_amd64.deb pigsty 1.2.2 23.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-duckdb/postgresql-18-pg-duckdb_1.2.2-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-duckdb postgresql-18-pg-duckdb_1.2.2-1PGSTY~resolute_arm64.deb pigsty 1.2.2 21.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-duckdb/postgresql-18-pg-duckdb_1.2.2-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_duckdb_17 pg_duckdb_17-1.2.0-1PGSTY.el8.x86_64.rpm pigsty 1.2.0 24.7MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_duckdb_17-1.2.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_duckdb_17 pg_duckdb_17-1.2.0-1PGSTY.el8.aarch64.rpm pigsty 1.2.0 21.3MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_duckdb_17-1.2.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_duckdb_17 pg_duckdb_17-1.2.1-1PGSTY.el9.x86_64.rpm pigsty 1.2.1 25.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_duckdb_17-1.2.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_duckdb_17 pg_duckdb_17-1.2.1-1PGSTY.el9.aarch64.rpm pigsty 1.2.1 23.4MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_duckdb_17-1.2.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_duckdb_17 pg_duckdb_17-1.2.1-1PGSTY.el10.x86_64.rpm pigsty 1.2.1 26.6MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_duckdb_17-1.2.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_duckdb_17 pg_duckdb_17-1.2.1-1PGSTY.el10.aarch64.rpm pigsty 1.2.1 24.4MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_duckdb_17-1.2.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-duckdb postgresql-17-pg-duckdb_1.2.1-1PGSTY~bookworm_amd64.deb pigsty 1.2.1 20.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-duckdb/postgresql-17-pg-duckdb_1.2.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-duckdb postgresql-17-pg-duckdb_1.2.1-1PGSTY~bookworm_arm64.deb pigsty 1.2.1 17.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-duckdb/postgresql-17-pg-duckdb_1.2.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-duckdb postgresql-17-pg-duckdb_1.2.1-1PGSTY~trixie_amd64.deb pigsty 1.2.1 21.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-duckdb/postgresql-17-pg-duckdb_1.2.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-duckdb postgresql-17-pg-duckdb_1.2.1-1PGSTY~trixie_arm64.deb pigsty 1.2.1 18.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-duckdb/postgresql-17-pg-duckdb_1.2.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-duckdb postgresql-17-pg-duckdb_1.2.1-1PGSTY~jammy_amd64.deb pigsty 1.2.1 22.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-duckdb/postgresql-17-pg-duckdb_1.2.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-duckdb postgresql-17-pg-duckdb_1.2.1-1PGSTY~jammy_arm64.deb pigsty 1.2.1 20.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-duckdb/postgresql-17-pg-duckdb_1.2.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-duckdb postgresql-17-pg-duckdb_1.2.1-1PGSTY~noble_amd64.deb pigsty 1.2.1 22.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-duckdb/postgresql-17-pg-duckdb_1.2.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-duckdb postgresql-17-pg-duckdb_1.2.1-1PGSTY~noble_arm64.deb pigsty 1.2.1 20.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-duckdb/postgresql-17-pg-duckdb_1.2.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-duckdb postgresql-17-pg-duckdb_1.2.1-1PGSTY~resolute_amd64.deb pigsty 1.2.1 23.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-duckdb/postgresql-17-pg-duckdb_1.2.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-duckdb postgresql-17-pg-duckdb_1.2.1-1PGSTY~resolute_arm64.deb pigsty 1.2.1 21.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-duckdb/postgresql-17-pg-duckdb_1.2.1-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_duckdb_17 pg_duckdb_17-1.2.2-1PGSTY.el9.x86_64.rpm pigsty 1.2.2 32.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_duckdb_17-1.2.2-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_duckdb_17 pg_duckdb_17-1.2.2-1PGSTY.el9.aarch64.rpm pigsty 1.2.2 29.4MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_duckdb_17-1.2.2-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_duckdb_17 pg_duckdb_17-1.2.2-1PGSTY.el10.x86_64.rpm pigsty 1.2.2 33.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_duckdb_17-1.2.2-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_duckdb_17 pg_duckdb_17-1.2.2-1PGSTY.el10.aarch64.rpm pigsty 1.2.2 30.7MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_duckdb_17-1.2.2-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-duckdb postgresql-17-pg-duckdb_1.2.2-1PGSTY~bookworm_amd64.deb pigsty 1.2.2 20.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-duckdb/postgresql-17-pg-duckdb_1.2.2-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-duckdb postgresql-17-pg-duckdb_1.2.2-1PGSTY~bookworm_arm64.deb pigsty 1.2.2 17.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-duckdb/postgresql-17-pg-duckdb_1.2.2-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-duckdb postgresql-17-pg-duckdb_1.2.2-1PGSTY~trixie_amd64.deb pigsty 1.2.2 21.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-duckdb/postgresql-17-pg-duckdb_1.2.2-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-duckdb postgresql-17-pg-duckdb_1.2.2-1PGSTY~trixie_arm64.deb pigsty 1.2.2 18.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-duckdb/postgresql-17-pg-duckdb_1.2.2-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-duckdb postgresql-17-pg-duckdb_1.2.2-1PGSTY~jammy_amd64.deb pigsty 1.2.2 22.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-duckdb/postgresql-17-pg-duckdb_1.2.2-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-duckdb postgresql-17-pg-duckdb_1.2.2-1PGSTY~jammy_arm64.deb pigsty 1.2.2 20.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-duckdb/postgresql-17-pg-duckdb_1.2.2-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-duckdb postgresql-17-pg-duckdb_1.2.2-1PGSTY~noble_amd64.deb pigsty 1.2.2 22.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-duckdb/postgresql-17-pg-duckdb_1.2.2-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-duckdb postgresql-17-pg-duckdb_1.2.2-1PGSTY~noble_arm64.deb pigsty 1.2.2 20.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-duckdb/postgresql-17-pg-duckdb_1.2.2-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-duckdb postgresql-17-pg-duckdb_1.2.2-1PGSTY~resolute_amd64.deb pigsty 1.2.2 23.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-duckdb/postgresql-17-pg-duckdb_1.2.2-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-duckdb postgresql-17-pg-duckdb_1.2.2-1PGSTY~resolute_arm64.deb pigsty 1.2.2 21.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-duckdb/postgresql-17-pg-duckdb_1.2.2-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_duckdb_16 pg_duckdb_16-1.2.0-1PGSTY.el8.x86_64.rpm pigsty 1.2.0 24.7MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_duckdb_16-1.2.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_duckdb_16 pg_duckdb_16-1.2.0-1PGSTY.el8.aarch64.rpm pigsty 1.2.0 21.2MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_duckdb_16-1.2.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_duckdb_16 pg_duckdb_16-1.2.1-1PGSTY.el9.x86_64.rpm pigsty 1.2.1 25.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_duckdb_16-1.2.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_duckdb_16 pg_duckdb_16-1.2.1-1PGSTY.el9.aarch64.rpm pigsty 1.2.1 23.4MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_duckdb_16-1.2.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_duckdb_16 pg_duckdb_16-1.2.1-1PGSTY.el10.x86_64.rpm pigsty 1.2.1 26.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_duckdb_16-1.2.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_duckdb_16 pg_duckdb_16-1.2.1-1PGSTY.el10.aarch64.rpm pigsty 1.2.1 24.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_duckdb_16-1.2.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-duckdb postgresql-16-pg-duckdb_1.2.1-1PGSTY~bookworm_amd64.deb pigsty 1.2.1 20.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-duckdb/postgresql-16-pg-duckdb_1.2.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-duckdb postgresql-16-pg-duckdb_1.2.1-1PGSTY~bookworm_arm64.deb pigsty 1.2.1 17.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-duckdb/postgresql-16-pg-duckdb_1.2.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-duckdb postgresql-16-pg-duckdb_1.2.1-1PGSTY~trixie_amd64.deb pigsty 1.2.1 21.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-duckdb/postgresql-16-pg-duckdb_1.2.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-duckdb postgresql-16-pg-duckdb_1.2.1-1PGSTY~trixie_arm64.deb pigsty 1.2.1 18.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-duckdb/postgresql-16-pg-duckdb_1.2.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-duckdb postgresql-16-pg-duckdb_1.2.1-1PGSTY~jammy_amd64.deb pigsty 1.2.1 22.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-duckdb/postgresql-16-pg-duckdb_1.2.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-duckdb postgresql-16-pg-duckdb_1.2.1-1PGSTY~jammy_arm64.deb pigsty 1.2.1 20.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-duckdb/postgresql-16-pg-duckdb_1.2.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-duckdb postgresql-16-pg-duckdb_1.2.1-1PGSTY~noble_amd64.deb pigsty 1.2.1 22.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-duckdb/postgresql-16-pg-duckdb_1.2.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-duckdb postgresql-16-pg-duckdb_1.2.1-1PGSTY~noble_arm64.deb pigsty 1.2.1 20.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-duckdb/postgresql-16-pg-duckdb_1.2.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-duckdb postgresql-16-pg-duckdb_1.2.1-1PGSTY~resolute_amd64.deb pigsty 1.2.1 23.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-duckdb/postgresql-16-pg-duckdb_1.2.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-duckdb postgresql-16-pg-duckdb_1.2.1-1PGSTY~resolute_arm64.deb pigsty 1.2.1 21.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-duckdb/postgresql-16-pg-duckdb_1.2.1-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_duckdb_16 pg_duckdb_16-1.2.2-1PGSTY.el9.x86_64.rpm pigsty 1.2.2 32.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_duckdb_16-1.2.2-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_duckdb_16 pg_duckdb_16-1.2.2-1PGSTY.el9.aarch64.rpm pigsty 1.2.2 29.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_duckdb_16-1.2.2-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_duckdb_16 pg_duckdb_16-1.2.2-1PGSTY.el10.x86_64.rpm pigsty 1.2.2 33.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_duckdb_16-1.2.2-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_duckdb_16 pg_duckdb_16-1.2.2-1PGSTY.el10.aarch64.rpm pigsty 1.2.2 30.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_duckdb_16-1.2.2-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-duckdb postgresql-16-pg-duckdb_1.2.2-1PGSTY~bookworm_amd64.deb pigsty 1.2.2 20.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-duckdb/postgresql-16-pg-duckdb_1.2.2-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-duckdb postgresql-16-pg-duckdb_1.2.2-1PGSTY~bookworm_arm64.deb pigsty 1.2.2 17.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-duckdb/postgresql-16-pg-duckdb_1.2.2-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-duckdb postgresql-16-pg-duckdb_1.2.2-1PGSTY~trixie_amd64.deb pigsty 1.2.2 21.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-duckdb/postgresql-16-pg-duckdb_1.2.2-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-duckdb postgresql-16-pg-duckdb_1.2.2-1PGSTY~trixie_arm64.deb pigsty 1.2.2 18.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-duckdb/postgresql-16-pg-duckdb_1.2.2-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-duckdb postgresql-16-pg-duckdb_1.2.2-1PGSTY~jammy_amd64.deb pigsty 1.2.2 22.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-duckdb/postgresql-16-pg-duckdb_1.2.2-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-duckdb postgresql-16-pg-duckdb_1.2.2-1PGSTY~jammy_arm64.deb pigsty 1.2.2 20.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-duckdb/postgresql-16-pg-duckdb_1.2.2-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-duckdb postgresql-16-pg-duckdb_1.2.2-1PGSTY~noble_amd64.deb pigsty 1.2.2 22.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-duckdb/postgresql-16-pg-duckdb_1.2.2-1PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-duckdb postgresql-16-pg-duckdb_1.2.2-1PGSTY~noble_arm64.deb pigsty 1.2.2 20.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-duckdb/postgresql-16-pg-duckdb_1.2.2-1PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-duckdb postgresql-16-pg-duckdb_1.2.2-1PGSTY~resolute_amd64.deb pigsty 1.2.2 23.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-duckdb/postgresql-16-pg-duckdb_1.2.2-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-duckdb postgresql-16-pg-duckdb_1.2.2-1PGSTY~resolute_arm64.deb pigsty 1.2.2 21.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-duckdb/postgresql-16-pg-duckdb_1.2.2-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_duckdb_15 pg_duckdb_15-1.2.0-1PGSTY.el8.x86_64.rpm pigsty 1.2.0 24.7MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_duckdb_15-1.2.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pg_duckdb_15 pg_duckdb_15-1.2.0-1PGSTY.el8.aarch64.rpm pigsty 1.2.0 21.2MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_duckdb_15-1.2.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_duckdb_15 pg_duckdb_15-1.2.1-1PGSTY.el9.x86_64.rpm pigsty 1.2.1 25.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_duckdb_15-1.2.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_duckdb_15 pg_duckdb_15-1.2.1-1PGSTY.el9.aarch64.rpm pigsty 1.2.1 23.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_duckdb_15-1.2.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_duckdb_15 pg_duckdb_15-1.2.1-1PGSTY.el10.x86_64.rpm pigsty 1.2.1 26.6MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_duckdb_15-1.2.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_duckdb_15 pg_duckdb_15-1.2.1-1PGSTY.el10.aarch64.rpm pigsty 1.2.1 24.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_duckdb_15-1.2.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pg-duckdb postgresql-15-pg-duckdb_1.2.1-1PGSTY~bookworm_amd64.deb pigsty 1.2.1 20.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-duckdb/postgresql-15-pg-duckdb_1.2.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pg-duckdb postgresql-15-pg-duckdb_1.2.1-1PGSTY~bookworm_arm64.deb pigsty 1.2.1 17.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-duckdb/postgresql-15-pg-duckdb_1.2.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pg-duckdb postgresql-15-pg-duckdb_1.2.1-1PGSTY~trixie_amd64.deb pigsty 1.2.1 21.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-duckdb/postgresql-15-pg-duckdb_1.2.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pg-duckdb postgresql-15-pg-duckdb_1.2.1-1PGSTY~trixie_arm64.deb pigsty 1.2.1 18.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-duckdb/postgresql-15-pg-duckdb_1.2.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pg-duckdb postgresql-15-pg-duckdb_1.2.1-1PGSTY~jammy_amd64.deb pigsty 1.2.1 22.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-duckdb/postgresql-15-pg-duckdb_1.2.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pg-duckdb postgresql-15-pg-duckdb_1.2.1-1PGSTY~jammy_arm64.deb pigsty 1.2.1 20.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-duckdb/postgresql-15-pg-duckdb_1.2.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pg-duckdb postgresql-15-pg-duckdb_1.2.1-1PGSTY~noble_amd64.deb pigsty 1.2.1 22.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-duckdb/postgresql-15-pg-duckdb_1.2.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pg-duckdb postgresql-15-pg-duckdb_1.2.1-1PGSTY~noble_arm64.deb pigsty 1.2.1 20.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-duckdb/postgresql-15-pg-duckdb_1.2.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pg-duckdb postgresql-15-pg-duckdb_1.2.1-1PGSTY~resolute_amd64.deb pigsty 1.2.1 23.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-duckdb/postgresql-15-pg-duckdb_1.2.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pg-duckdb postgresql-15-pg-duckdb_1.2.1-1PGSTY~resolute_arm64.deb pigsty 1.2.1 21.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-duckdb/postgresql-15-pg-duckdb_1.2.1-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pg_duckdb_15 pg_duckdb_15-1.2.2-1PGSTY.el9.x86_64.rpm pigsty 1.2.2 32.0MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_duckdb_15-1.2.2-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_duckdb_15 pg_duckdb_15-1.2.2-1PGSTY.el9.aarch64.rpm pigsty 1.2.2 29.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_duckdb_15-1.2.2-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_duckdb_15 pg_duckdb_15-1.2.2-1PGSTY.el10.x86_64.rpm pigsty 1.2.2 33.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_duckdb_15-1.2.2-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_duckdb_15 pg_duckdb_15-1.2.2-1PGSTY.el10.aarch64.rpm pigsty 1.2.2 30.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_duckdb_15-1.2.2-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pg-duckdb postgresql-15-pg-duckdb_1.2.2-1PGSTY~bookworm_amd64.deb pigsty 1.2.2 20.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-duckdb/postgresql-15-pg-duckdb_1.2.2-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-duckdb postgresql-15-pg-duckdb_1.2.2-1PGSTY~bookworm_arm64.deb pigsty 1.2.2 17.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-duckdb/postgresql-15-pg-duckdb_1.2.2-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-duckdb postgresql-15-pg-duckdb_1.2.2-1PGSTY~trixie_amd64.deb pigsty 1.2.2 21.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-duckdb/postgresql-15-pg-duckdb_1.2.2-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-duckdb postgresql-15-pg-duckdb_1.2.2-1PGSTY~trixie_arm64.deb pigsty 1.2.2 18.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-duckdb/postgresql-15-pg-duckdb_1.2.2-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-duckdb postgresql-15-pg-duckdb_1.2.2-1PGSTY~jammy_amd64.deb pigsty 1.2.2 22.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-duckdb/postgresql-15-pg-duckdb_1.2.2-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-duckdb postgresql-15-pg-duckdb_1.2.2-1PGSTY~jammy_arm64.deb pigsty 1.2.2 20.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-duckdb/postgresql-15-pg-duckdb_1.2.2-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-duckdb postgresql-15-pg-duckdb_1.2.2-1PGSTY~noble_amd64.deb pigsty 1.2.2 22.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-duckdb/postgresql-15-pg-duckdb_1.2.2-1PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-duckdb postgresql-15-pg-duckdb_1.2.2-1PGSTY~noble_arm64.deb pigsty 1.2.2 20.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-duckdb/postgresql-15-pg-duckdb_1.2.2-1PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-duckdb postgresql-15-pg-duckdb_1.2.2-1PGSTY~resolute_amd64.deb pigsty 1.2.2 23.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-duckdb/postgresql-15-pg-duckdb_1.2.2-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-duckdb postgresql-15-pg-duckdb_1.2.2-1PGSTY~resolute_arm64.deb pigsty 1.2.2 21.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-duckdb/postgresql-15-pg-duckdb_1.2.2-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -170,7 +170,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_duckdb;          # 当前活跃 PG 版本安装
+pig install pg_duckdb
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -200,7 +200,7 @@ apt install -y postgresql-15-pg-duckdb   # PG 15
 
 **预加载配置**：
 
-```bash
+```ini
 shared_preload_libraries = 'pg_duckdb';
 ```
 
@@ -214,6 +214,9 @@ CREATE EXTENSION pg_duckdb;
 ## 用法
 
 来源：
+
+- [Release 1.2.2](https://github.com/duckdb/pg_duckdb/releases/tag/v1.2.2)
+- [Control 1.2.2](https://github.com/duckdb/pg_duckdb/blob/v1.2.2/pg_duckdb.control)
 
 - [README.md](https://github.com/duckdb/pg_duckdb/blob/v1.2.1/README.md)
 - [pg_duckdb.control](https://github.com/duckdb/pg_duckdb/blob/v1.2.1/pg_duckdb.control)
@@ -256,3 +259,7 @@ SET duckdb.force_execution = false;
 同一事务不能同时写 PostgreSQL 和 DuckDB 表，也不能混用两种引擎的 DDL。应保持 `duckdb.unsafe_allow_mixed_transactions` 关闭，绕过限制可能只提交一侧，破坏一致性。默认也禁止在 PostgreSQL 函数内执行 DuckDB；相应的不安全设置存在已知崩溃风险。
 
 1.2.1 支持嵌套定长数组，改善 numeric 与浮点转换，并修复并行工作进程的内存读取、取消清理和日志/统计中含密钥内容的处理。这些修复不能替代凭据权限控制及类型、查询兼容性检查。安装匹配动态库，遵循预加载重启要求，并在各数据库更新 SQL 扩展后再依赖新行为。
+
+### 1.2.2 发行版
+
+1.2.2 内嵌 DuckDB 2.0.1，增加 PostgreSQL 19 发布制品，并调整 CA 证书包加载。安装匹配服务器主版本的文件后，遵循扩展既有的预加载与 SQL 升级流程；远程对象凭据和 TLS 配置仍需单独管理。

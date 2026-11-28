@@ -46,8 +46,8 @@ weight: 9620
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#etl) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.1` | {{< pgvers "19,18,17,16,15" >}} | `pgmqtt` | - |
-| [**RPM**](/ext/rpm#etl) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.1` | {{< pgvers "18,17,16,15" >}} | `pgmqtt_$v` | - |
-| [**DEB**](/ext/deb#etl) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.1` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pgmqtt` | - |
+| [**RPM**](/ext/rpm#etl) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.1` | {{< pgvers "19,18,17,16,15" >}} | `pgmqtt_$v` | - |
+| [**DEB**](/ext/deb#etl) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.1` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pgmqtt` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,84 +55,98 @@ weight: 9620
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
+@ el9.x86_64 19 pgmqtt_19 pgmqtt_19-0.5.1-2PGSTY.el9.x86_64.rpm pigsty 0.5.1 3.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgmqtt_19-0.5.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pgmqtt_19 pgmqtt_19-0.5.1-2PGSTY.el9.aarch64.rpm pigsty 0.5.1 3.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgmqtt_19-0.5.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pgmqtt_19 pgmqtt_19-0.5.1-2PGSTY.el10.x86_64.rpm pigsty 0.5.1 3.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgmqtt_19-0.5.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pgmqtt_19 pgmqtt_19-0.5.1-2PGSTY.el10.aarch64.rpm pigsty 0.5.1 3.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgmqtt_19-0.5.1-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pgmqtt postgresql-19-pgmqtt_0.5.1-2PGSTY~bookworm_amd64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgmqtt/postgresql-19-pgmqtt_0.5.1-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pgmqtt postgresql-19-pgmqtt_0.5.1-2PGSTY~bookworm_arm64.deb pigsty 0.5.1 2.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgmqtt/postgresql-19-pgmqtt_0.5.1-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pgmqtt postgresql-19-pgmqtt_0.5.1-2PGSTY~trixie_amd64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgmqtt/postgresql-19-pgmqtt_0.5.1-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pgmqtt postgresql-19-pgmqtt_0.5.1-2PGSTY~trixie_arm64.deb pigsty 0.5.1 2.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgmqtt/postgresql-19-pgmqtt_0.5.1-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pgmqtt postgresql-19-pgmqtt_0.5.1-2PGSTY~jammy_amd64.deb pigsty 0.5.1 2.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgmqtt/postgresql-19-pgmqtt_0.5.1-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pgmqtt postgresql-19-pgmqtt_0.5.1-2PGSTY~jammy_arm64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgmqtt/postgresql-19-pgmqtt_0.5.1-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pgmqtt postgresql-19-pgmqtt_0.5.1-2PGSTY~noble_amd64.deb pigsty 0.5.1 2.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgmqtt/postgresql-19-pgmqtt_0.5.1-2PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pgmqtt postgresql-19-pgmqtt_0.5.1-2PGSTY~noble_arm64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgmqtt/postgresql-19-pgmqtt_0.5.1-2PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pgmqtt postgresql-19-pgmqtt_0.5.1-2PGSTY~resolute_amd64.deb pigsty 0.5.1 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgmqtt/postgresql-19-pgmqtt_0.5.1-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pgmqtt postgresql-19-pgmqtt_0.5.1-2PGSTY~resolute_arm64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgmqtt/postgresql-19-pgmqtt_0.5.1-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pgmqtt_18 pgmqtt_18-0.5.1-1PGSTY.el8.x86_64.rpm pigsty 0.5.1 3.6MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgmqtt_18-0.5.1-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pgmqtt_18 pgmqtt_18-0.5.1-1PGSTY.el8.aarch64.rpm pigsty 0.5.1 3.1MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgmqtt_18-0.5.1-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pgmqtt_18 pgmqtt_18-0.5.1-1PGSTY.el9.x86_64.rpm pigsty 0.5.1 3.6MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgmqtt_18-0.5.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pgmqtt_18 pgmqtt_18-0.5.1-1PGSTY.el9.aarch64.rpm pigsty 0.5.1 3.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgmqtt_18-0.5.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pgmqtt_18 pgmqtt_18-0.5.1-1PGSTY.el10.x86_64.rpm pigsty 0.5.1 3.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgmqtt_18-0.5.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pgmqtt_18 pgmqtt_18-0.5.1-1PGSTY.el10.aarch64.rpm pigsty 0.5.1 3.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgmqtt_18-0.5.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pgmqtt postgresql-18-pgmqtt_0.5.1-1PGSTY~bookworm_amd64.deb pigsty 0.5.1 3.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgmqtt/postgresql-18-pgmqtt_0.5.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pgmqtt postgresql-18-pgmqtt_0.5.1-1PGSTY~bookworm_arm64.deb pigsty 0.5.1 2.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgmqtt/postgresql-18-pgmqtt_0.5.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pgmqtt postgresql-18-pgmqtt_0.5.1-1PGSTY~trixie_amd64.deb pigsty 0.5.1 3.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgmqtt/postgresql-18-pgmqtt_0.5.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pgmqtt postgresql-18-pgmqtt_0.5.1-1PGSTY~trixie_arm64.deb pigsty 0.5.1 2.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgmqtt/postgresql-18-pgmqtt_0.5.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pgmqtt postgresql-18-pgmqtt_0.5.1-1PGSTY~jammy_amd64.deb pigsty 0.5.1 3.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgmqtt/postgresql-18-pgmqtt_0.5.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pgmqtt postgresql-18-pgmqtt_0.5.1-1PGSTY~jammy_arm64.deb pigsty 0.5.1 3.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgmqtt/postgresql-18-pgmqtt_0.5.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pgmqtt postgresql-18-pgmqtt_0.5.1-1PGSTY~noble_amd64.deb pigsty 0.5.1 3.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgmqtt/postgresql-18-pgmqtt_0.5.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pgmqtt postgresql-18-pgmqtt_0.5.1-1PGSTY~noble_arm64.deb pigsty 0.5.1 3.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgmqtt/postgresql-18-pgmqtt_0.5.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pgmqtt postgresql-18-pgmqtt_0.5.1-1PGSTY~resolute_amd64.deb pigsty 0.5.1 3.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgmqtt/postgresql-18-pgmqtt_0.5.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pgmqtt postgresql-18-pgmqtt_0.5.1-1PGSTY~resolute_arm64.deb pigsty 0.5.1 3.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgmqtt/postgresql-18-pgmqtt_0.5.1-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pgmqtt_18 pgmqtt_18-0.5.1-2PGSTY.el9.x86_64.rpm pigsty 0.5.1 3.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgmqtt_18-0.5.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pgmqtt_18 pgmqtt_18-0.5.1-2PGSTY.el9.aarch64.rpm pigsty 0.5.1 3.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgmqtt_18-0.5.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pgmqtt_18 pgmqtt_18-0.5.1-2PGSTY.el10.x86_64.rpm pigsty 0.5.1 3.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgmqtt_18-0.5.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pgmqtt_18 pgmqtt_18-0.5.1-2PGSTY.el10.aarch64.rpm pigsty 0.5.1 3.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgmqtt_18-0.5.1-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pgmqtt postgresql-18-pgmqtt_0.5.1-2PGSTY~bookworm_amd64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgmqtt/postgresql-18-pgmqtt_0.5.1-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pgmqtt postgresql-18-pgmqtt_0.5.1-2PGSTY~bookworm_arm64.deb pigsty 0.5.1 2.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgmqtt/postgresql-18-pgmqtt_0.5.1-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pgmqtt postgresql-18-pgmqtt_0.5.1-2PGSTY~trixie_amd64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgmqtt/postgresql-18-pgmqtt_0.5.1-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pgmqtt postgresql-18-pgmqtt_0.5.1-2PGSTY~trixie_arm64.deb pigsty 0.5.1 2.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgmqtt/postgresql-18-pgmqtt_0.5.1-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pgmqtt postgresql-18-pgmqtt_0.5.1-2PGSTY~jammy_amd64.deb pigsty 0.5.1 2.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgmqtt/postgresql-18-pgmqtt_0.5.1-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pgmqtt postgresql-18-pgmqtt_0.5.1-2PGSTY~jammy_arm64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgmqtt/postgresql-18-pgmqtt_0.5.1-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pgmqtt postgresql-18-pgmqtt_0.5.1-2PGSTY~noble_amd64.deb pigsty 0.5.1 2.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgmqtt/postgresql-18-pgmqtt_0.5.1-2PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pgmqtt postgresql-18-pgmqtt_0.5.1-2PGSTY~noble_arm64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgmqtt/postgresql-18-pgmqtt_0.5.1-2PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pgmqtt postgresql-18-pgmqtt_0.5.1-2PGSTY~resolute_amd64.deb pigsty 0.5.1 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgmqtt/postgresql-18-pgmqtt_0.5.1-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pgmqtt postgresql-18-pgmqtt_0.5.1-2PGSTY~resolute_arm64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgmqtt/postgresql-18-pgmqtt_0.5.1-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pgmqtt_17 pgmqtt_17-0.5.1-1PGSTY.el8.x86_64.rpm pigsty 0.5.1 3.6MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgmqtt_17-0.5.1-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pgmqtt_17 pgmqtt_17-0.5.1-1PGSTY.el8.aarch64.rpm pigsty 0.5.1 3.1MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgmqtt_17-0.5.1-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pgmqtt_17 pgmqtt_17-0.5.1-1PGSTY.el9.x86_64.rpm pigsty 0.5.1 3.6MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgmqtt_17-0.5.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pgmqtt_17 pgmqtt_17-0.5.1-1PGSTY.el9.aarch64.rpm pigsty 0.5.1 3.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgmqtt_17-0.5.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pgmqtt_17 pgmqtt_17-0.5.1-1PGSTY.el10.x86_64.rpm pigsty 0.5.1 3.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgmqtt_17-0.5.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pgmqtt_17 pgmqtt_17-0.5.1-1PGSTY.el10.aarch64.rpm pigsty 0.5.1 3.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgmqtt_17-0.5.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pgmqtt postgresql-17-pgmqtt_0.5.1-1PGSTY~bookworm_amd64.deb pigsty 0.5.1 3.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgmqtt/postgresql-17-pgmqtt_0.5.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pgmqtt postgresql-17-pgmqtt_0.5.1-1PGSTY~bookworm_arm64.deb pigsty 0.5.1 2.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgmqtt/postgresql-17-pgmqtt_0.5.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pgmqtt postgresql-17-pgmqtt_0.5.1-1PGSTY~trixie_amd64.deb pigsty 0.5.1 3.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgmqtt/postgresql-17-pgmqtt_0.5.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pgmqtt postgresql-17-pgmqtt_0.5.1-1PGSTY~trixie_arm64.deb pigsty 0.5.1 2.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgmqtt/postgresql-17-pgmqtt_0.5.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pgmqtt postgresql-17-pgmqtt_0.5.1-1PGSTY~jammy_amd64.deb pigsty 0.5.1 3.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgmqtt/postgresql-17-pgmqtt_0.5.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pgmqtt postgresql-17-pgmqtt_0.5.1-1PGSTY~jammy_arm64.deb pigsty 0.5.1 3.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgmqtt/postgresql-17-pgmqtt_0.5.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pgmqtt postgresql-17-pgmqtt_0.5.1-1PGSTY~noble_amd64.deb pigsty 0.5.1 3.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgmqtt/postgresql-17-pgmqtt_0.5.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pgmqtt postgresql-17-pgmqtt_0.5.1-1PGSTY~noble_arm64.deb pigsty 0.5.1 3.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgmqtt/postgresql-17-pgmqtt_0.5.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pgmqtt postgresql-17-pgmqtt_0.5.1-1PGSTY~resolute_amd64.deb pigsty 0.5.1 3.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgmqtt/postgresql-17-pgmqtt_0.5.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pgmqtt postgresql-17-pgmqtt_0.5.1-1PGSTY~resolute_arm64.deb pigsty 0.5.1 3.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgmqtt/postgresql-17-pgmqtt_0.5.1-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pgmqtt_17 pgmqtt_17-0.5.1-2PGSTY.el9.x86_64.rpm pigsty 0.5.1 3.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgmqtt_17-0.5.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pgmqtt_17 pgmqtt_17-0.5.1-2PGSTY.el9.aarch64.rpm pigsty 0.5.1 3.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgmqtt_17-0.5.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pgmqtt_17 pgmqtt_17-0.5.1-2PGSTY.el10.x86_64.rpm pigsty 0.5.1 3.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgmqtt_17-0.5.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pgmqtt_17 pgmqtt_17-0.5.1-2PGSTY.el10.aarch64.rpm pigsty 0.5.1 3.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgmqtt_17-0.5.1-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pgmqtt postgresql-17-pgmqtt_0.5.1-2PGSTY~bookworm_amd64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgmqtt/postgresql-17-pgmqtt_0.5.1-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pgmqtt postgresql-17-pgmqtt_0.5.1-2PGSTY~bookworm_arm64.deb pigsty 0.5.1 2.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgmqtt/postgresql-17-pgmqtt_0.5.1-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pgmqtt postgresql-17-pgmqtt_0.5.1-2PGSTY~trixie_amd64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgmqtt/postgresql-17-pgmqtt_0.5.1-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pgmqtt postgresql-17-pgmqtt_0.5.1-2PGSTY~trixie_arm64.deb pigsty 0.5.1 2.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgmqtt/postgresql-17-pgmqtt_0.5.1-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pgmqtt postgresql-17-pgmqtt_0.5.1-2PGSTY~jammy_amd64.deb pigsty 0.5.1 2.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgmqtt/postgresql-17-pgmqtt_0.5.1-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pgmqtt postgresql-17-pgmqtt_0.5.1-2PGSTY~jammy_arm64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgmqtt/postgresql-17-pgmqtt_0.5.1-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pgmqtt postgresql-17-pgmqtt_0.5.1-2PGSTY~noble_amd64.deb pigsty 0.5.1 2.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgmqtt/postgresql-17-pgmqtt_0.5.1-2PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pgmqtt postgresql-17-pgmqtt_0.5.1-2PGSTY~noble_arm64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgmqtt/postgresql-17-pgmqtt_0.5.1-2PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pgmqtt postgresql-17-pgmqtt_0.5.1-2PGSTY~resolute_amd64.deb pigsty 0.5.1 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgmqtt/postgresql-17-pgmqtt_0.5.1-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pgmqtt postgresql-17-pgmqtt_0.5.1-2PGSTY~resolute_arm64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgmqtt/postgresql-17-pgmqtt_0.5.1-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pgmqtt_16 pgmqtt_16-0.5.1-1PGSTY.el8.x86_64.rpm pigsty 0.5.1 3.6MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgmqtt_16-0.5.1-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pgmqtt_16 pgmqtt_16-0.5.1-1PGSTY.el8.aarch64.rpm pigsty 0.5.1 3.1MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgmqtt_16-0.5.1-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pgmqtt_16 pgmqtt_16-0.5.1-1PGSTY.el9.x86_64.rpm pigsty 0.5.1 3.6MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgmqtt_16-0.5.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pgmqtt_16 pgmqtt_16-0.5.1-1PGSTY.el9.aarch64.rpm pigsty 0.5.1 3.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgmqtt_16-0.5.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pgmqtt_16 pgmqtt_16-0.5.1-1PGSTY.el10.x86_64.rpm pigsty 0.5.1 3.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgmqtt_16-0.5.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pgmqtt_16 pgmqtt_16-0.5.1-1PGSTY.el10.aarch64.rpm pigsty 0.5.1 3.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgmqtt_16-0.5.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pgmqtt postgresql-16-pgmqtt_0.5.1-1PGSTY~bookworm_amd64.deb pigsty 0.5.1 3.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgmqtt/postgresql-16-pgmqtt_0.5.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pgmqtt postgresql-16-pgmqtt_0.5.1-1PGSTY~bookworm_arm64.deb pigsty 0.5.1 2.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgmqtt/postgresql-16-pgmqtt_0.5.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pgmqtt postgresql-16-pgmqtt_0.5.1-1PGSTY~trixie_amd64.deb pigsty 0.5.1 3.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgmqtt/postgresql-16-pgmqtt_0.5.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pgmqtt postgresql-16-pgmqtt_0.5.1-1PGSTY~trixie_arm64.deb pigsty 0.5.1 2.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgmqtt/postgresql-16-pgmqtt_0.5.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pgmqtt postgresql-16-pgmqtt_0.5.1-1PGSTY~jammy_amd64.deb pigsty 0.5.1 3.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgmqtt/postgresql-16-pgmqtt_0.5.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pgmqtt postgresql-16-pgmqtt_0.5.1-1PGSTY~jammy_arm64.deb pigsty 0.5.1 3.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgmqtt/postgresql-16-pgmqtt_0.5.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pgmqtt postgresql-16-pgmqtt_0.5.1-1PGSTY~noble_amd64.deb pigsty 0.5.1 3.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgmqtt/postgresql-16-pgmqtt_0.5.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pgmqtt postgresql-16-pgmqtt_0.5.1-1PGSTY~noble_arm64.deb pigsty 0.5.1 3.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgmqtt/postgresql-16-pgmqtt_0.5.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pgmqtt postgresql-16-pgmqtt_0.5.1-1PGSTY~resolute_amd64.deb pigsty 0.5.1 3.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgmqtt/postgresql-16-pgmqtt_0.5.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pgmqtt postgresql-16-pgmqtt_0.5.1-1PGSTY~resolute_arm64.deb pigsty 0.5.1 3.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgmqtt/postgresql-16-pgmqtt_0.5.1-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pgmqtt_16 pgmqtt_16-0.5.1-2PGSTY.el9.x86_64.rpm pigsty 0.5.1 3.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgmqtt_16-0.5.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pgmqtt_16 pgmqtt_16-0.5.1-2PGSTY.el9.aarch64.rpm pigsty 0.5.1 3.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgmqtt_16-0.5.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pgmqtt_16 pgmqtt_16-0.5.1-2PGSTY.el10.x86_64.rpm pigsty 0.5.1 3.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgmqtt_16-0.5.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pgmqtt_16 pgmqtt_16-0.5.1-2PGSTY.el10.aarch64.rpm pigsty 0.5.1 3.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgmqtt_16-0.5.1-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pgmqtt postgresql-16-pgmqtt_0.5.1-2PGSTY~bookworm_amd64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgmqtt/postgresql-16-pgmqtt_0.5.1-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pgmqtt postgresql-16-pgmqtt_0.5.1-2PGSTY~bookworm_arm64.deb pigsty 0.5.1 2.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgmqtt/postgresql-16-pgmqtt_0.5.1-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pgmqtt postgresql-16-pgmqtt_0.5.1-2PGSTY~trixie_amd64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgmqtt/postgresql-16-pgmqtt_0.5.1-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pgmqtt postgresql-16-pgmqtt_0.5.1-2PGSTY~trixie_arm64.deb pigsty 0.5.1 2.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgmqtt/postgresql-16-pgmqtt_0.5.1-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pgmqtt postgresql-16-pgmqtt_0.5.1-2PGSTY~jammy_amd64.deb pigsty 0.5.1 2.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgmqtt/postgresql-16-pgmqtt_0.5.1-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pgmqtt postgresql-16-pgmqtt_0.5.1-2PGSTY~jammy_arm64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgmqtt/postgresql-16-pgmqtt_0.5.1-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pgmqtt postgresql-16-pgmqtt_0.5.1-2PGSTY~noble_amd64.deb pigsty 0.5.1 2.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgmqtt/postgresql-16-pgmqtt_0.5.1-2PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pgmqtt postgresql-16-pgmqtt_0.5.1-2PGSTY~noble_arm64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgmqtt/postgresql-16-pgmqtt_0.5.1-2PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pgmqtt postgresql-16-pgmqtt_0.5.1-2PGSTY~resolute_amd64.deb pigsty 0.5.1 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgmqtt/postgresql-16-pgmqtt_0.5.1-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pgmqtt postgresql-16-pgmqtt_0.5.1-2PGSTY~resolute_arm64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgmqtt/postgresql-16-pgmqtt_0.5.1-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pgmqtt_15 pgmqtt_15-0.5.1-1PGSTY.el8.x86_64.rpm pigsty 0.5.1 3.6MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgmqtt_15-0.5.1-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pgmqtt_15 pgmqtt_15-0.5.1-1PGSTY.el8.aarch64.rpm pigsty 0.5.1 3.0MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgmqtt_15-0.5.1-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pgmqtt_15 pgmqtt_15-0.5.1-1PGSTY.el9.x86_64.rpm pigsty 0.5.1 3.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgmqtt_15-0.5.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pgmqtt_15 pgmqtt_15-0.5.1-1PGSTY.el9.aarch64.rpm pigsty 0.5.1 3.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgmqtt_15-0.5.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pgmqtt_15 pgmqtt_15-0.5.1-1PGSTY.el10.x86_64.rpm pigsty 0.5.1 3.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgmqtt_15-0.5.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pgmqtt_15 pgmqtt_15-0.5.1-1PGSTY.el10.aarch64.rpm pigsty 0.5.1 3.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgmqtt_15-0.5.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pgmqtt postgresql-15-pgmqtt_0.5.1-1PGSTY~bookworm_amd64.deb pigsty 0.5.1 3.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgmqtt/postgresql-15-pgmqtt_0.5.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pgmqtt postgresql-15-pgmqtt_0.5.1-1PGSTY~bookworm_arm64.deb pigsty 0.5.1 2.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgmqtt/postgresql-15-pgmqtt_0.5.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pgmqtt postgresql-15-pgmqtt_0.5.1-1PGSTY~trixie_amd64.deb pigsty 0.5.1 3.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgmqtt/postgresql-15-pgmqtt_0.5.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pgmqtt postgresql-15-pgmqtt_0.5.1-1PGSTY~trixie_arm64.deb pigsty 0.5.1 2.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgmqtt/postgresql-15-pgmqtt_0.5.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pgmqtt postgresql-15-pgmqtt_0.5.1-1PGSTY~jammy_amd64.deb pigsty 0.5.1 3.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgmqtt/postgresql-15-pgmqtt_0.5.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pgmqtt postgresql-15-pgmqtt_0.5.1-1PGSTY~jammy_arm64.deb pigsty 0.5.1 3.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgmqtt/postgresql-15-pgmqtt_0.5.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pgmqtt postgresql-15-pgmqtt_0.5.1-1PGSTY~noble_amd64.deb pigsty 0.5.1 3.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgmqtt/postgresql-15-pgmqtt_0.5.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pgmqtt postgresql-15-pgmqtt_0.5.1-1PGSTY~noble_arm64.deb pigsty 0.5.1 3.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgmqtt/postgresql-15-pgmqtt_0.5.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pgmqtt postgresql-15-pgmqtt_0.5.1-1PGSTY~resolute_amd64.deb pigsty 0.5.1 3.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgmqtt/postgresql-15-pgmqtt_0.5.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pgmqtt postgresql-15-pgmqtt_0.5.1-1PGSTY~resolute_arm64.deb pigsty 0.5.1 3.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgmqtt/postgresql-15-pgmqtt_0.5.1-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pgmqtt_15 pgmqtt_15-0.5.1-2PGSTY.el9.x86_64.rpm pigsty 0.5.1 3.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgmqtt_15-0.5.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pgmqtt_15 pgmqtt_15-0.5.1-2PGSTY.el9.aarch64.rpm pigsty 0.5.1 3.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgmqtt_15-0.5.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pgmqtt_15 pgmqtt_15-0.5.1-2PGSTY.el10.x86_64.rpm pigsty 0.5.1 3.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgmqtt_15-0.5.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pgmqtt_15 pgmqtt_15-0.5.1-2PGSTY.el10.aarch64.rpm pigsty 0.5.1 3.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgmqtt_15-0.5.1-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pgmqtt postgresql-15-pgmqtt_0.5.1-2PGSTY~bookworm_amd64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgmqtt/postgresql-15-pgmqtt_0.5.1-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pgmqtt postgresql-15-pgmqtt_0.5.1-2PGSTY~bookworm_arm64.deb pigsty 0.5.1 2.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgmqtt/postgresql-15-pgmqtt_0.5.1-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pgmqtt postgresql-15-pgmqtt_0.5.1-2PGSTY~trixie_amd64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgmqtt/postgresql-15-pgmqtt_0.5.1-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pgmqtt postgresql-15-pgmqtt_0.5.1-2PGSTY~trixie_arm64.deb pigsty 0.5.1 2.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgmqtt/postgresql-15-pgmqtt_0.5.1-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pgmqtt postgresql-15-pgmqtt_0.5.1-2PGSTY~jammy_amd64.deb pigsty 0.5.1 2.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgmqtt/postgresql-15-pgmqtt_0.5.1-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pgmqtt postgresql-15-pgmqtt_0.5.1-2PGSTY~jammy_arm64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgmqtt/postgresql-15-pgmqtt_0.5.1-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pgmqtt postgresql-15-pgmqtt_0.5.1-2PGSTY~noble_amd64.deb pigsty 0.5.1 2.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgmqtt/postgresql-15-pgmqtt_0.5.1-2PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pgmqtt postgresql-15-pgmqtt_0.5.1-2PGSTY~noble_arm64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgmqtt/postgresql-15-pgmqtt_0.5.1-2PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pgmqtt postgresql-15-pgmqtt_0.5.1-2PGSTY~resolute_amd64.deb pigsty 0.5.1 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgmqtt/postgresql-15-pgmqtt_0.5.1-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pgmqtt postgresql-15-pgmqtt_0.5.1-2PGSTY~resolute_arm64.deb pigsty 0.5.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgmqtt/postgresql-15-pgmqtt_0.5.1-2PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -155,7 +169,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pgmqtt;          # 当前活跃 PG 版本安装
+pig install pgmqtt
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -185,7 +199,7 @@ apt install -y postgresql-15-pgmqtt   # PG 15
 
 **预加载配置**：
 
-```bash
+```ini
 shared_preload_libraries = 'pgmqtt';
 ```
 

@@ -46,8 +46,8 @@ weight: 2760
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.11` | {{< pgvers "19,18,17,16,15" >}} | `jsonschema` | - |
-| [**RPM**](/ext/rpm#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.11` | {{< pgvers "18,17,16,15" >}} | `jsonschema_$v` | - |
-| [**DEB**](/ext/deb#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.11` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-jsonschema` | - |
+| [**RPM**](/ext/rpm#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.11` | {{< pgvers "19,18,17,16,15" >}} | `jsonschema_$v` | - |
+| [**DEB**](/ext/deb#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.11` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-jsonschema` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,84 +55,98 @@ weight: 2760
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
+@ el9.x86_64 19 jsonschema_19 jsonschema_19-0.1.11-2PGSTY.el9.x86_64.rpm pigsty 0.1.11 1.9MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/jsonschema_19-0.1.11-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 jsonschema_19 jsonschema_19-0.1.11-2PGSTY.el9.aarch64.rpm pigsty 0.1.11 1.8MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/jsonschema_19-0.1.11-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 jsonschema_19 jsonschema_19-0.1.11-2PGSTY.el10.x86_64.rpm pigsty 0.1.11 1.9MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/jsonschema_19-0.1.11-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 jsonschema_19 jsonschema_19-0.1.11-2PGSTY.el10.aarch64.rpm pigsty 0.1.11 1.9MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/jsonschema_19-0.1.11-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-jsonschema postgresql-19-jsonschema_0.1.11-2PGSTY~bookworm_amd64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/j/jsonschema/postgresql-19-jsonschema_0.1.11-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-jsonschema postgresql-19-jsonschema_0.1.11-2PGSTY~bookworm_arm64.deb pigsty 0.1.11 1.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/j/jsonschema/postgresql-19-jsonschema_0.1.11-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-jsonschema postgresql-19-jsonschema_0.1.11-2PGSTY~trixie_amd64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/j/jsonschema/postgresql-19-jsonschema_0.1.11-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-jsonschema postgresql-19-jsonschema_0.1.11-2PGSTY~trixie_arm64.deb pigsty 0.1.11 1.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/j/jsonschema/postgresql-19-jsonschema_0.1.11-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-jsonschema postgresql-19-jsonschema_0.1.11-2PGSTY~jammy_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/j/jsonschema/postgresql-19-jsonschema_0.1.11-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-jsonschema postgresql-19-jsonschema_0.1.11-2PGSTY~jammy_arm64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/j/jsonschema/postgresql-19-jsonschema_0.1.11-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-jsonschema postgresql-19-jsonschema_0.1.11-2PGSTY~noble_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/j/jsonschema/postgresql-19-jsonschema_0.1.11-2PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-jsonschema postgresql-19-jsonschema_0.1.11-2PGSTY~noble_arm64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/j/jsonschema/postgresql-19-jsonschema_0.1.11-2PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-jsonschema postgresql-19-jsonschema_0.1.11-2PGSTY~resolute_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/j/jsonschema/postgresql-19-jsonschema_0.1.11-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-jsonschema postgresql-19-jsonschema_0.1.11-2PGSTY~resolute_arm64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/j/jsonschema/postgresql-19-jsonschema_0.1.11-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 jsonschema_18 jsonschema_18-0.1.11-1PGSTY.el8.x86_64.rpm pigsty 0.1.11 1.7MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/jsonschema_18-0.1.11-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 jsonschema_18 jsonschema_18-0.1.11-1PGSTY.el8.aarch64.rpm pigsty 0.1.11 1.5MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/jsonschema_18-0.1.11-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 jsonschema_18 jsonschema_18-0.1.11-1PGSTY.el9.x86_64.rpm pigsty 0.1.11 1.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/jsonschema_18-0.1.11-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 jsonschema_18 jsonschema_18-0.1.11-1PGSTY.el9.aarch64.rpm pigsty 0.1.11 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/jsonschema_18-0.1.11-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 jsonschema_18 jsonschema_18-0.1.11-1PGSTY.el10.x86_64.rpm pigsty 0.1.11 1.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/jsonschema_18-0.1.11-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 jsonschema_18 jsonschema_18-0.1.11-1PGSTY.el10.aarch64.rpm pigsty 0.1.11 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/jsonschema_18-0.1.11-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-jsonschema postgresql-18-jsonschema_0.1.11-1PGSTY~bookworm_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/j/jsonschema/postgresql-18-jsonschema_0.1.11-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-jsonschema postgresql-18-jsonschema_0.1.11-1PGSTY~bookworm_arm64.deb pigsty 0.1.11 1.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/j/jsonschema/postgresql-18-jsonschema_0.1.11-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-jsonschema postgresql-18-jsonschema_0.1.11-1PGSTY~trixie_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/j/jsonschema/postgresql-18-jsonschema_0.1.11-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-jsonschema postgresql-18-jsonschema_0.1.11-1PGSTY~trixie_arm64.deb pigsty 0.1.11 1.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/j/jsonschema/postgresql-18-jsonschema_0.1.11-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-jsonschema postgresql-18-jsonschema_0.1.11-1PGSTY~jammy_amd64.deb pigsty 0.1.11 1.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/j/jsonschema/postgresql-18-jsonschema_0.1.11-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-jsonschema postgresql-18-jsonschema_0.1.11-1PGSTY~jammy_arm64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/j/jsonschema/postgresql-18-jsonschema_0.1.11-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-jsonschema postgresql-18-jsonschema_0.1.11-1PGSTY~noble_amd64.deb pigsty 0.1.11 1.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/j/jsonschema/postgresql-18-jsonschema_0.1.11-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-jsonschema postgresql-18-jsonschema_0.1.11-1PGSTY~noble_arm64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/j/jsonschema/postgresql-18-jsonschema_0.1.11-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-jsonschema postgresql-18-jsonschema_0.1.11-1PGSTY~resolute_amd64.deb pigsty 0.1.11 1.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/j/jsonschema/postgresql-18-jsonschema_0.1.11-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-jsonschema postgresql-18-jsonschema_0.1.11-1PGSTY~resolute_arm64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/j/jsonschema/postgresql-18-jsonschema_0.1.11-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 jsonschema_18 jsonschema_18-0.1.11-2PGSTY.el9.x86_64.rpm pigsty 0.1.11 1.9MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/jsonschema_18-0.1.11-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 jsonschema_18 jsonschema_18-0.1.11-2PGSTY.el9.aarch64.rpm pigsty 0.1.11 1.8MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/jsonschema_18-0.1.11-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 jsonschema_18 jsonschema_18-0.1.11-2PGSTY.el10.x86_64.rpm pigsty 0.1.11 1.9MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/jsonschema_18-0.1.11-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 jsonschema_18 jsonschema_18-0.1.11-2PGSTY.el10.aarch64.rpm pigsty 0.1.11 1.8MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/jsonschema_18-0.1.11-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-jsonschema postgresql-18-jsonschema_0.1.11-2PGSTY~bookworm_amd64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/j/jsonschema/postgresql-18-jsonschema_0.1.11-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-jsonschema postgresql-18-jsonschema_0.1.11-2PGSTY~bookworm_arm64.deb pigsty 0.1.11 1.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/j/jsonschema/postgresql-18-jsonschema_0.1.11-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-jsonschema postgresql-18-jsonschema_0.1.11-2PGSTY~trixie_amd64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/j/jsonschema/postgresql-18-jsonschema_0.1.11-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-jsonschema postgresql-18-jsonschema_0.1.11-2PGSTY~trixie_arm64.deb pigsty 0.1.11 1.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/j/jsonschema/postgresql-18-jsonschema_0.1.11-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-jsonschema postgresql-18-jsonschema_0.1.11-2PGSTY~jammy_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/j/jsonschema/postgresql-18-jsonschema_0.1.11-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-jsonschema postgresql-18-jsonschema_0.1.11-2PGSTY~jammy_arm64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/j/jsonschema/postgresql-18-jsonschema_0.1.11-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-jsonschema postgresql-18-jsonschema_0.1.11-2PGSTY~noble_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/j/jsonschema/postgresql-18-jsonschema_0.1.11-2PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-jsonschema postgresql-18-jsonschema_0.1.11-2PGSTY~noble_arm64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/j/jsonschema/postgresql-18-jsonschema_0.1.11-2PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-jsonschema postgresql-18-jsonschema_0.1.11-2PGSTY~resolute_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/j/jsonschema/postgresql-18-jsonschema_0.1.11-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-jsonschema postgresql-18-jsonschema_0.1.11-2PGSTY~resolute_arm64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/j/jsonschema/postgresql-18-jsonschema_0.1.11-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 jsonschema_17 jsonschema_17-0.1.11-1PGSTY.el8.x86_64.rpm pigsty 0.1.11 1.7MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/jsonschema_17-0.1.11-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 jsonschema_17 jsonschema_17-0.1.11-1PGSTY.el8.aarch64.rpm pigsty 0.1.11 1.5MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/jsonschema_17-0.1.11-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 jsonschema_17 jsonschema_17-0.1.11-1PGSTY.el9.x86_64.rpm pigsty 0.1.11 1.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/jsonschema_17-0.1.11-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 jsonschema_17 jsonschema_17-0.1.11-1PGSTY.el9.aarch64.rpm pigsty 0.1.11 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/jsonschema_17-0.1.11-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 jsonschema_17 jsonschema_17-0.1.11-1PGSTY.el10.x86_64.rpm pigsty 0.1.11 1.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/jsonschema_17-0.1.11-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 jsonschema_17 jsonschema_17-0.1.11-1PGSTY.el10.aarch64.rpm pigsty 0.1.11 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/jsonschema_17-0.1.11-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-jsonschema postgresql-17-jsonschema_0.1.11-1PGSTY~bookworm_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/j/jsonschema/postgresql-17-jsonschema_0.1.11-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-jsonschema postgresql-17-jsonschema_0.1.11-1PGSTY~bookworm_arm64.deb pigsty 0.1.11 1.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/j/jsonschema/postgresql-17-jsonschema_0.1.11-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-jsonschema postgresql-17-jsonschema_0.1.11-1PGSTY~trixie_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/j/jsonschema/postgresql-17-jsonschema_0.1.11-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-jsonschema postgresql-17-jsonschema_0.1.11-1PGSTY~trixie_arm64.deb pigsty 0.1.11 1.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/j/jsonschema/postgresql-17-jsonschema_0.1.11-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-jsonschema postgresql-17-jsonschema_0.1.11-1PGSTY~jammy_amd64.deb pigsty 0.1.11 1.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/j/jsonschema/postgresql-17-jsonschema_0.1.11-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-jsonschema postgresql-17-jsonschema_0.1.11-1PGSTY~jammy_arm64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/j/jsonschema/postgresql-17-jsonschema_0.1.11-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-jsonschema postgresql-17-jsonschema_0.1.11-1PGSTY~noble_amd64.deb pigsty 0.1.11 1.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/j/jsonschema/postgresql-17-jsonschema_0.1.11-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-jsonschema postgresql-17-jsonschema_0.1.11-1PGSTY~noble_arm64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/j/jsonschema/postgresql-17-jsonschema_0.1.11-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-jsonschema postgresql-17-jsonschema_0.1.11-1PGSTY~resolute_amd64.deb pigsty 0.1.11 1.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/j/jsonschema/postgresql-17-jsonschema_0.1.11-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-jsonschema postgresql-17-jsonschema_0.1.11-1PGSTY~resolute_arm64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/j/jsonschema/postgresql-17-jsonschema_0.1.11-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 jsonschema_17 jsonschema_17-0.1.11-2PGSTY.el9.x86_64.rpm pigsty 0.1.11 1.9MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/jsonschema_17-0.1.11-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 jsonschema_17 jsonschema_17-0.1.11-2PGSTY.el9.aarch64.rpm pigsty 0.1.11 1.8MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/jsonschema_17-0.1.11-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 jsonschema_17 jsonschema_17-0.1.11-2PGSTY.el10.x86_64.rpm pigsty 0.1.11 1.9MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/jsonschema_17-0.1.11-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 jsonschema_17 jsonschema_17-0.1.11-2PGSTY.el10.aarch64.rpm pigsty 0.1.11 1.8MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/jsonschema_17-0.1.11-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-jsonschema postgresql-17-jsonschema_0.1.11-2PGSTY~bookworm_amd64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/j/jsonschema/postgresql-17-jsonschema_0.1.11-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-jsonschema postgresql-17-jsonschema_0.1.11-2PGSTY~bookworm_arm64.deb pigsty 0.1.11 1.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/j/jsonschema/postgresql-17-jsonschema_0.1.11-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-jsonschema postgresql-17-jsonschema_0.1.11-2PGSTY~trixie_amd64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/j/jsonschema/postgresql-17-jsonschema_0.1.11-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-jsonschema postgresql-17-jsonschema_0.1.11-2PGSTY~trixie_arm64.deb pigsty 0.1.11 1.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/j/jsonschema/postgresql-17-jsonschema_0.1.11-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-jsonschema postgresql-17-jsonschema_0.1.11-2PGSTY~jammy_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/j/jsonschema/postgresql-17-jsonschema_0.1.11-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-jsonschema postgresql-17-jsonschema_0.1.11-2PGSTY~jammy_arm64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/j/jsonschema/postgresql-17-jsonschema_0.1.11-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-jsonschema postgresql-17-jsonschema_0.1.11-2PGSTY~noble_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/j/jsonschema/postgresql-17-jsonschema_0.1.11-2PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-jsonschema postgresql-17-jsonschema_0.1.11-2PGSTY~noble_arm64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/j/jsonschema/postgresql-17-jsonschema_0.1.11-2PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-jsonschema postgresql-17-jsonschema_0.1.11-2PGSTY~resolute_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/j/jsonschema/postgresql-17-jsonschema_0.1.11-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-jsonschema postgresql-17-jsonschema_0.1.11-2PGSTY~resolute_arm64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/j/jsonschema/postgresql-17-jsonschema_0.1.11-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 jsonschema_16 jsonschema_16-0.1.11-1PGSTY.el8.x86_64.rpm pigsty 0.1.11 1.6MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/jsonschema_16-0.1.11-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 jsonschema_16 jsonschema_16-0.1.11-1PGSTY.el8.aarch64.rpm pigsty 0.1.11 1.5MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/jsonschema_16-0.1.11-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 jsonschema_16 jsonschema_16-0.1.11-1PGSTY.el9.x86_64.rpm pigsty 0.1.11 1.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/jsonschema_16-0.1.11-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 jsonschema_16 jsonschema_16-0.1.11-1PGSTY.el9.aarch64.rpm pigsty 0.1.11 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/jsonschema_16-0.1.11-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 jsonschema_16 jsonschema_16-0.1.11-1PGSTY.el10.x86_64.rpm pigsty 0.1.11 1.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/jsonschema_16-0.1.11-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 jsonschema_16 jsonschema_16-0.1.11-1PGSTY.el10.aarch64.rpm pigsty 0.1.11 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/jsonschema_16-0.1.11-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-jsonschema postgresql-16-jsonschema_0.1.11-1PGSTY~bookworm_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/j/jsonschema/postgresql-16-jsonschema_0.1.11-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-jsonschema postgresql-16-jsonschema_0.1.11-1PGSTY~bookworm_arm64.deb pigsty 0.1.11 1.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/j/jsonschema/postgresql-16-jsonschema_0.1.11-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-jsonschema postgresql-16-jsonschema_0.1.11-1PGSTY~trixie_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/j/jsonschema/postgresql-16-jsonschema_0.1.11-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-jsonschema postgresql-16-jsonschema_0.1.11-1PGSTY~trixie_arm64.deb pigsty 0.1.11 1.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/j/jsonschema/postgresql-16-jsonschema_0.1.11-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-jsonschema postgresql-16-jsonschema_0.1.11-1PGSTY~jammy_amd64.deb pigsty 0.1.11 1.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/j/jsonschema/postgresql-16-jsonschema_0.1.11-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-jsonschema postgresql-16-jsonschema_0.1.11-1PGSTY~jammy_arm64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/j/jsonschema/postgresql-16-jsonschema_0.1.11-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-jsonschema postgresql-16-jsonschema_0.1.11-1PGSTY~noble_amd64.deb pigsty 0.1.11 1.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/j/jsonschema/postgresql-16-jsonschema_0.1.11-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-jsonschema postgresql-16-jsonschema_0.1.11-1PGSTY~noble_arm64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/j/jsonschema/postgresql-16-jsonschema_0.1.11-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-jsonschema postgresql-16-jsonschema_0.1.11-1PGSTY~resolute_amd64.deb pigsty 0.1.11 1.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/j/jsonschema/postgresql-16-jsonschema_0.1.11-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-jsonschema postgresql-16-jsonschema_0.1.11-1PGSTY~resolute_arm64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/j/jsonschema/postgresql-16-jsonschema_0.1.11-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 16 jsonschema_16 jsonschema_16-0.1.11-2PGSTY.el9.x86_64.rpm pigsty 0.1.11 1.9MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/jsonschema_16-0.1.11-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 jsonschema_16 jsonschema_16-0.1.11-2PGSTY.el9.aarch64.rpm pigsty 0.1.11 1.8MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/jsonschema_16-0.1.11-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 jsonschema_16 jsonschema_16-0.1.11-2PGSTY.el10.x86_64.rpm pigsty 0.1.11 1.9MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/jsonschema_16-0.1.11-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 jsonschema_16 jsonschema_16-0.1.11-2PGSTY.el10.aarch64.rpm pigsty 0.1.11 1.8MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/jsonschema_16-0.1.11-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-jsonschema postgresql-16-jsonschema_0.1.11-2PGSTY~bookworm_amd64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/j/jsonschema/postgresql-16-jsonschema_0.1.11-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-jsonschema postgresql-16-jsonschema_0.1.11-2PGSTY~bookworm_arm64.deb pigsty 0.1.11 1.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/j/jsonschema/postgresql-16-jsonschema_0.1.11-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-jsonschema postgresql-16-jsonschema_0.1.11-2PGSTY~trixie_amd64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/j/jsonschema/postgresql-16-jsonschema_0.1.11-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-jsonschema postgresql-16-jsonschema_0.1.11-2PGSTY~trixie_arm64.deb pigsty 0.1.11 1.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/j/jsonschema/postgresql-16-jsonschema_0.1.11-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-jsonschema postgresql-16-jsonschema_0.1.11-2PGSTY~jammy_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/j/jsonschema/postgresql-16-jsonschema_0.1.11-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-jsonschema postgresql-16-jsonschema_0.1.11-2PGSTY~jammy_arm64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/j/jsonschema/postgresql-16-jsonschema_0.1.11-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-jsonschema postgresql-16-jsonschema_0.1.11-2PGSTY~noble_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/j/jsonschema/postgresql-16-jsonschema_0.1.11-2PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-jsonschema postgresql-16-jsonschema_0.1.11-2PGSTY~noble_arm64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/j/jsonschema/postgresql-16-jsonschema_0.1.11-2PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-jsonschema postgresql-16-jsonschema_0.1.11-2PGSTY~resolute_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/j/jsonschema/postgresql-16-jsonschema_0.1.11-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-jsonschema postgresql-16-jsonschema_0.1.11-2PGSTY~resolute_arm64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/j/jsonschema/postgresql-16-jsonschema_0.1.11-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 jsonschema_15 jsonschema_15-0.1.11-1PGSTY.el8.x86_64.rpm pigsty 0.1.11 1.6MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/jsonschema_15-0.1.11-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 jsonschema_15 jsonschema_15-0.1.11-1PGSTY.el8.aarch64.rpm pigsty 0.1.11 1.5MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/jsonschema_15-0.1.11-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 jsonschema_15 jsonschema_15-0.1.11-1PGSTY.el9.x86_64.rpm pigsty 0.1.11 1.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/jsonschema_15-0.1.11-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 jsonschema_15 jsonschema_15-0.1.11-1PGSTY.el9.aarch64.rpm pigsty 0.1.11 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/jsonschema_15-0.1.11-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 jsonschema_15 jsonschema_15-0.1.11-1PGSTY.el10.x86_64.rpm pigsty 0.1.11 1.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/jsonschema_15-0.1.11-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 jsonschema_15 jsonschema_15-0.1.11-1PGSTY.el10.aarch64.rpm pigsty 0.1.11 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/jsonschema_15-0.1.11-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-jsonschema postgresql-15-jsonschema_0.1.11-1PGSTY~bookworm_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/j/jsonschema/postgresql-15-jsonschema_0.1.11-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-jsonschema postgresql-15-jsonschema_0.1.11-1PGSTY~bookworm_arm64.deb pigsty 0.1.11 1.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/j/jsonschema/postgresql-15-jsonschema_0.1.11-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-jsonschema postgresql-15-jsonschema_0.1.11-1PGSTY~trixie_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/j/jsonschema/postgresql-15-jsonschema_0.1.11-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-jsonschema postgresql-15-jsonschema_0.1.11-1PGSTY~trixie_arm64.deb pigsty 0.1.11 1.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/j/jsonschema/postgresql-15-jsonschema_0.1.11-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-jsonschema postgresql-15-jsonschema_0.1.11-1PGSTY~jammy_amd64.deb pigsty 0.1.11 1.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/j/jsonschema/postgresql-15-jsonschema_0.1.11-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-jsonschema postgresql-15-jsonschema_0.1.11-1PGSTY~jammy_arm64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/j/jsonschema/postgresql-15-jsonschema_0.1.11-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-jsonschema postgresql-15-jsonschema_0.1.11-1PGSTY~noble_amd64.deb pigsty 0.1.11 1.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/j/jsonschema/postgresql-15-jsonschema_0.1.11-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-jsonschema postgresql-15-jsonschema_0.1.11-1PGSTY~noble_arm64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/j/jsonschema/postgresql-15-jsonschema_0.1.11-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-jsonschema postgresql-15-jsonschema_0.1.11-1PGSTY~resolute_amd64.deb pigsty 0.1.11 1.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/j/jsonschema/postgresql-15-jsonschema_0.1.11-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-jsonschema postgresql-15-jsonschema_0.1.11-1PGSTY~resolute_arm64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/j/jsonschema/postgresql-15-jsonschema_0.1.11-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 15 jsonschema_15 jsonschema_15-0.1.11-2PGSTY.el9.x86_64.rpm pigsty 0.1.11 1.9MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/jsonschema_15-0.1.11-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 jsonschema_15 jsonschema_15-0.1.11-2PGSTY.el9.aarch64.rpm pigsty 0.1.11 1.8MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/jsonschema_15-0.1.11-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 jsonschema_15 jsonschema_15-0.1.11-2PGSTY.el10.x86_64.rpm pigsty 0.1.11 1.9MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/jsonschema_15-0.1.11-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 jsonschema_15 jsonschema_15-0.1.11-2PGSTY.el10.aarch64.rpm pigsty 0.1.11 1.8MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/jsonschema_15-0.1.11-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-jsonschema postgresql-15-jsonschema_0.1.11-2PGSTY~bookworm_amd64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/j/jsonschema/postgresql-15-jsonschema_0.1.11-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-jsonschema postgresql-15-jsonschema_0.1.11-2PGSTY~bookworm_arm64.deb pigsty 0.1.11 1.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/j/jsonschema/postgresql-15-jsonschema_0.1.11-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-jsonschema postgresql-15-jsonschema_0.1.11-2PGSTY~trixie_amd64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/j/jsonschema/postgresql-15-jsonschema_0.1.11-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-jsonschema postgresql-15-jsonschema_0.1.11-2PGSTY~trixie_arm64.deb pigsty 0.1.11 1.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/j/jsonschema/postgresql-15-jsonschema_0.1.11-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-jsonschema postgresql-15-jsonschema_0.1.11-2PGSTY~jammy_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/j/jsonschema/postgresql-15-jsonschema_0.1.11-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-jsonschema postgresql-15-jsonschema_0.1.11-2PGSTY~jammy_arm64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/j/jsonschema/postgresql-15-jsonschema_0.1.11-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-jsonschema postgresql-15-jsonschema_0.1.11-2PGSTY~noble_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/j/jsonschema/postgresql-15-jsonschema_0.1.11-2PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-jsonschema postgresql-15-jsonschema_0.1.11-2PGSTY~noble_arm64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/j/jsonschema/postgresql-15-jsonschema_0.1.11-2PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-jsonschema postgresql-15-jsonschema_0.1.11-2PGSTY~resolute_amd64.deb pigsty 0.1.11 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/j/jsonschema/postgresql-15-jsonschema_0.1.11-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-jsonschema postgresql-15-jsonschema_0.1.11-2PGSTY~resolute_arm64.deb pigsty 0.1.11 1.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/j/jsonschema/postgresql-15-jsonschema_0.1.11-2PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -155,7 +169,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install jsonschema;          # 当前活跃 PG 版本安装
+pig install jsonschema
 ```
 
 ```bash {tab="pig" value="pig"}

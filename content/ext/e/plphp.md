@@ -46,7 +46,7 @@ weight: 3170
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#lang) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.6` | {{< pgvers "19,18,17,16,15" >}} | `plphp` | - |
-| [**RPM**](/ext/rpm#lang) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.6` | {{< pgvers "18,17,16,15" >}} | `plphp_$v` | `php-embedded` |
+| [**RPM**](/ext/rpm#lang) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.6` | {{< pgvers "19,18,17,16,15" >}} | `plphp_$v` | `php-embedded` |
 | [**DEB**](/ext/deb#lang) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.6` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-plphp` | `libphp-embed` |
 {.ext-table .wide .expand}
 
@@ -55,10 +55,10 @@ weight: 3170
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 |
+| el9.x86_64 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 |
+| el9.aarch64 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 |
+| el10.x86_64 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 |
+| el10.aarch64 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 |
 | d12.x86_64 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 |
 | d12.aarch64 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 |
 | d13.x86_64 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 |
@@ -69,6 +69,10 @@ weight: 3170
 | u24.aarch64 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 |
 | u26.x86_64 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 |
 | u26.aarch64 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 | AVAIL PIGSTY 2.6 1 |
+@ el9.x86_64 19 plphp_19 plphp_19-2.6-1PGSTY.el9.x86_64.rpm pigsty 2.6 123.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/plphp_19-2.6-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 plphp_19 plphp_19-2.6-1PGSTY.el9.aarch64.rpm pigsty 2.6 120.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/plphp_19-2.6-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 plphp_19 plphp_19-2.6-1PGSTY.el10.x86_64.rpm pigsty 2.6 123.9KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/plphp_19-2.6-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 plphp_19 plphp_19-2.6-1PGSTY.el10.aarch64.rpm pigsty 2.6 121.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/plphp_19-2.6-1PGSTY.el10.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-plphp postgresql-19-plphp_2.6-1PGSTY~bookworm_amd64.deb pigsty 2.6 117.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/plphp/postgresql-19-plphp_2.6-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 19 postgresql-19-plphp postgresql-19-plphp_2.6-1PGSTY~bookworm_arm64.deb pigsty 2.6 114.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/plphp/postgresql-19-plphp_2.6-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 19 postgresql-19-plphp postgresql-19-plphp_2.6-1PGSTY~trixie_amd64.deb pigsty 2.6 117.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/plphp/postgresql-19-plphp_2.6-1PGSTY~trixie_amd64.deb
@@ -165,7 +169,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install plphp;          # 当前活跃 PG 版本安装
+pig install plphp
 ```
 
 ```bash {tab="pig" value="pig"}

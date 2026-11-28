@@ -11,10 +11,10 @@ weight: 3760
     <div class="ext-card__title">pg-uint/pg-uint128</div>
     <div class="ext-card__desc">https://github.com/pg-uint/pg-uint128</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg-uint128-1.3.0.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg-uint128-1.4.0.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">pg-uint128-1.3.0.tar.gz</div>
-    <div class="ext-card__desc">pg-uint128-1.3.0.tar.gz</div>
+    <div class="ext-card__title">pg-uint128-1.4.0.tar.gz</div>
+    <div class="ext-card__desc">pg-uint128-1.4.0.tar.gz</div>
   </a>
 </div>
 
@@ -25,7 +25,7 @@ weight: 3760
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`pg_uint128`**](/ext/e/uint128) | `1.3.0` | <a class="ext-badge ext-badge--cate type" href="/ext/cate/type">TYPE</a> | <a class="ext-badge ext-badge--license postgresql" href="/ext/license#postgresql">PostgreSQL</a> | <a class="ext-badge ext-badge--lang c" href="/ext/language#c">C</a> |
+| [**`pg_uint128`**](/ext/e/uint128) | `1.4.0` | <a class="ext-badge ext-badge--cate type" href="/ext/cate/type">TYPE</a> | <a class="ext-badge ext-badge--license postgresql" href="/ext/license#postgresql">PostgreSQL</a> | <a class="ext-badge ext-badge--lang c" href="/ext/language#c">C</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -45,9 +45,9 @@ weight: 3760
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.3.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_uint128` | - |
-| [**RPM**](/ext/rpm#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.3.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_uint128_$v` | - |
-| [**DEB**](/ext/deb#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.3.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-uint128` | - |
+| [**EXT**](/ext/list#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.4.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_uint128` | - |
+| [**RPM**](/ext/rpm#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.4.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_uint128_$v` | - |
+| [**DEB**](/ext/deb#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.4.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-uint128` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,98 +55,98 @@ weight: 3760
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 |
-| el9.x86_64 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 |
-| el9.aarch64 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 |
-| el10.x86_64 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 |
-| el10.aarch64 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 |
-| d12.x86_64 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 |
-| d12.aarch64 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 |
-| d13.x86_64 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 |
-| d13.aarch64 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 |
-| u22.x86_64 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 |
-| u22.aarch64 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 |
-| u24.x86_64 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 |
-| u24.aarch64 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 |
-| u26.x86_64 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 |
-| u26.aarch64 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 |
-@ el9.x86_64 19 pg_uint128_19 pg_uint128_19-1.3.0-1PGSTY.el9.x86_64.rpm pigsty 1.3.0 387.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_uint128_19-1.3.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 19 pg_uint128_19 pg_uint128_19-1.3.0-1PGSTY.el9.aarch64.rpm pigsty 1.3.0 379.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_uint128_19-1.3.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 19 pg_uint128_19 pg_uint128_19-1.3.0-1PGSTY.el10.x86_64.rpm pigsty 1.3.0 389.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_uint128_19-1.3.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 19 pg_uint128_19 pg_uint128_19-1.3.0-1PGSTY.el10.aarch64.rpm pigsty 1.3.0 382.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_uint128_19-1.3.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 19 postgresql-19-pg-uint128 postgresql-19-pg-uint128_1.3.0-1PGSTY~bookworm_amd64.deb pigsty 1.3.0 330.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-uint128/postgresql-19-pg-uint128_1.3.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 19 postgresql-19-pg-uint128 postgresql-19-pg-uint128_1.3.0-1PGSTY~bookworm_arm64.deb pigsty 1.3.0 320.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-uint128/postgresql-19-pg-uint128_1.3.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 19 postgresql-19-pg-uint128 postgresql-19-pg-uint128_1.3.0-1PGSTY~trixie_amd64.deb pigsty 1.3.0 329.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-uint128/postgresql-19-pg-uint128_1.3.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 19 postgresql-19-pg-uint128 postgresql-19-pg-uint128_1.3.0-1PGSTY~trixie_arm64.deb pigsty 1.3.0 323.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-uint128/postgresql-19-pg-uint128_1.3.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 19 postgresql-19-pg-uint128 postgresql-19-pg-uint128_1.3.0-1PGSTY~jammy_amd64.deb pigsty 1.3.0 368.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-uint128/postgresql-19-pg-uint128_1.3.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 19 postgresql-19-pg-uint128 postgresql-19-pg-uint128_1.3.0-1PGSTY~jammy_arm64.deb pigsty 1.3.0 360.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-uint128/postgresql-19-pg-uint128_1.3.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 19 postgresql-19-pg-uint128 postgresql-19-pg-uint128_1.3.0-1PGSTY~noble_amd64.deb pigsty 1.3.0 358.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-uint128/postgresql-19-pg-uint128_1.3.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 19 postgresql-19-pg-uint128 postgresql-19-pg-uint128_1.3.0-1PGSTY~noble_arm64.deb pigsty 1.3.0 355.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-uint128/postgresql-19-pg-uint128_1.3.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 19 postgresql-19-pg-uint128 postgresql-19-pg-uint128_1.3.0-1PGSTY~resolute_amd64.deb pigsty 1.3.0 359.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-uint128/postgresql-19-pg-uint128_1.3.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 19 postgresql-19-pg-uint128 postgresql-19-pg-uint128_1.3.0-1PGSTY~resolute_arm64.deb pigsty 1.3.0 353.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-uint128/postgresql-19-pg-uint128_1.3.0-1PGSTY~resolute_arm64.deb
+| el9.x86_64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| el9.aarch64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| el10.x86_64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| el10.aarch64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| d12.x86_64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| d12.aarch64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| d13.x86_64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| d13.aarch64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| u22.x86_64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| u22.aarch64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| u24.x86_64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| u24.aarch64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| u26.x86_64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| u26.aarch64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+@ el9.x86_64 19 pg_uint128_19 pg_uint128_19-1.4.0-1PGSTY.el9.x86_64.rpm pigsty 1.4.0 388.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_uint128_19-1.4.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_uint128_19 pg_uint128_19-1.4.0-1PGSTY.el9.aarch64.rpm pigsty 1.4.0 379.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_uint128_19-1.4.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_uint128_19 pg_uint128_19-1.4.0-1PGSTY.el10.x86_64.rpm pigsty 1.4.0 388.9KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_uint128_19-1.4.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_uint128_19 pg_uint128_19-1.4.0-1PGSTY.el10.aarch64.rpm pigsty 1.4.0 382.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_uint128_19-1.4.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-uint128 postgresql-19-pg-uint128_1.4.0-1PGSTY~bookworm_amd64.deb pigsty 1.4.0 330.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-uint128/postgresql-19-pg-uint128_1.4.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-uint128 postgresql-19-pg-uint128_1.4.0-1PGSTY~bookworm_arm64.deb pigsty 1.4.0 320.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-uint128/postgresql-19-pg-uint128_1.4.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-uint128 postgresql-19-pg-uint128_1.4.0-1PGSTY~trixie_amd64.deb pigsty 1.4.0 329.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-uint128/postgresql-19-pg-uint128_1.4.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-uint128 postgresql-19-pg-uint128_1.4.0-1PGSTY~trixie_arm64.deb pigsty 1.4.0 322.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-uint128/postgresql-19-pg-uint128_1.4.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-uint128 postgresql-19-pg-uint128_1.4.0-1PGSTY~jammy_amd64.deb pigsty 1.4.0 368.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-uint128/postgresql-19-pg-uint128_1.4.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-uint128 postgresql-19-pg-uint128_1.4.0-1PGSTY~jammy_arm64.deb pigsty 1.4.0 360.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-uint128/postgresql-19-pg-uint128_1.4.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-uint128 postgresql-19-pg-uint128_1.4.0-1PGSTY~noble_amd64.deb pigsty 1.4.0 357.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-uint128/postgresql-19-pg-uint128_1.4.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-uint128 postgresql-19-pg-uint128_1.4.0-1PGSTY~noble_arm64.deb pigsty 1.4.0 354.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-uint128/postgresql-19-pg-uint128_1.4.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-uint128 postgresql-19-pg-uint128_1.4.0-1PGSTY~resolute_amd64.deb pigsty 1.4.0 359.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-uint128/postgresql-19-pg-uint128_1.4.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-uint128 postgresql-19-pg-uint128_1.4.0-1PGSTY~resolute_arm64.deb pigsty 1.4.0 353.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-uint128/postgresql-19-pg-uint128_1.4.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_uint128_18 pg_uint128_18-1.3.0-1PGSTY.el8.x86_64.rpm pigsty 1.3.0 386.0KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_uint128_18-1.3.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_uint128_18 pg_uint128_18-1.3.0-1PGSTY.el8.aarch64.rpm pigsty 1.3.0 372.4KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_uint128_18-1.3.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_uint128_18 pg_uint128_18-1.3.0-1PGSTY.el9.x86_64.rpm pigsty 1.3.0 387.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_uint128_18-1.3.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_uint128_18 pg_uint128_18-1.3.0-1PGSTY.el9.aarch64.rpm pigsty 1.3.0 379.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_uint128_18-1.3.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_uint128_18 pg_uint128_18-1.3.0-1PGSTY.el10.x86_64.rpm pigsty 1.3.0 389.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_uint128_18-1.3.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_uint128_18 pg_uint128_18-1.3.0-1PGSTY.el10.aarch64.rpm pigsty 1.3.0 382.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_uint128_18-1.3.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-uint128 postgresql-18-pg-uint128_1.3.0-1PGSTY~bookworm_amd64.deb pigsty 1.3.0 331.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-uint128/postgresql-18-pg-uint128_1.3.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-uint128 postgresql-18-pg-uint128_1.3.0-1PGSTY~bookworm_arm64.deb pigsty 1.3.0 320.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-uint128/postgresql-18-pg-uint128_1.3.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-uint128 postgresql-18-pg-uint128_1.3.0-1PGSTY~trixie_amd64.deb pigsty 1.3.0 330.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-uint128/postgresql-18-pg-uint128_1.3.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-uint128 postgresql-18-pg-uint128_1.3.0-1PGSTY~trixie_arm64.deb pigsty 1.3.0 323.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-uint128/postgresql-18-pg-uint128_1.3.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-uint128 postgresql-18-pg-uint128_1.3.0-1PGSTY~jammy_amd64.deb pigsty 1.3.0 368.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-uint128/postgresql-18-pg-uint128_1.3.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-uint128 postgresql-18-pg-uint128_1.3.0-1PGSTY~jammy_arm64.deb pigsty 1.3.0 360.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-uint128/postgresql-18-pg-uint128_1.3.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-uint128 postgresql-18-pg-uint128_1.3.0-1PGSTY~noble_amd64.deb pigsty 1.3.0 357.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-uint128/postgresql-18-pg-uint128_1.3.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-uint128 postgresql-18-pg-uint128_1.3.0-1PGSTY~noble_arm64.deb pigsty 1.3.0 355.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-uint128/postgresql-18-pg-uint128_1.3.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-uint128 postgresql-18-pg-uint128_1.3.0-1PGSTY~resolute_amd64.deb pigsty 1.3.0 359.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-uint128/postgresql-18-pg-uint128_1.3.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-uint128 postgresql-18-pg-uint128_1.3.0-1PGSTY~resolute_arm64.deb pigsty 1.3.0 353.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-uint128/postgresql-18-pg-uint128_1.3.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_uint128_18 pg_uint128_18-1.4.0-1PGSTY.el9.x86_64.rpm pigsty 1.4.0 387.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_uint128_18-1.4.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_uint128_18 pg_uint128_18-1.4.0-1PGSTY.el9.aarch64.rpm pigsty 1.4.0 379.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_uint128_18-1.4.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_uint128_18 pg_uint128_18-1.4.0-1PGSTY.el10.x86_64.rpm pigsty 1.4.0 388.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_uint128_18-1.4.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_uint128_18 pg_uint128_18-1.4.0-1PGSTY.el10.aarch64.rpm pigsty 1.4.0 382.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_uint128_18-1.4.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-uint128 postgresql-18-pg-uint128_1.4.0-1PGSTY~bookworm_amd64.deb pigsty 1.4.0 331.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-uint128/postgresql-18-pg-uint128_1.4.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-uint128 postgresql-18-pg-uint128_1.4.0-1PGSTY~bookworm_arm64.deb pigsty 1.4.0 320.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-uint128/postgresql-18-pg-uint128_1.4.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-uint128 postgresql-18-pg-uint128_1.4.0-1PGSTY~trixie_amd64.deb pigsty 1.4.0 329.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-uint128/postgresql-18-pg-uint128_1.4.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-uint128 postgresql-18-pg-uint128_1.4.0-1PGSTY~trixie_arm64.deb pigsty 1.4.0 323.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-uint128/postgresql-18-pg-uint128_1.4.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-uint128 postgresql-18-pg-uint128_1.4.0-1PGSTY~jammy_amd64.deb pigsty 1.4.0 368.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-uint128/postgresql-18-pg-uint128_1.4.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-uint128 postgresql-18-pg-uint128_1.4.0-1PGSTY~jammy_arm64.deb pigsty 1.4.0 360.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-uint128/postgresql-18-pg-uint128_1.4.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-uint128 postgresql-18-pg-uint128_1.4.0-1PGSTY~noble_amd64.deb pigsty 1.4.0 357.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-uint128/postgresql-18-pg-uint128_1.4.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-uint128 postgresql-18-pg-uint128_1.4.0-1PGSTY~noble_arm64.deb pigsty 1.4.0 354.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-uint128/postgresql-18-pg-uint128_1.4.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-uint128 postgresql-18-pg-uint128_1.4.0-1PGSTY~resolute_amd64.deb pigsty 1.4.0 359.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-uint128/postgresql-18-pg-uint128_1.4.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-uint128 postgresql-18-pg-uint128_1.4.0-1PGSTY~resolute_arm64.deb pigsty 1.4.0 353.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-uint128/postgresql-18-pg-uint128_1.4.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_uint128_17 pg_uint128_17-1.3.0-1PGSTY.el8.x86_64.rpm pigsty 1.3.0 385.9KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_uint128_17-1.3.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_uint128_17 pg_uint128_17-1.3.0-1PGSTY.el8.aarch64.rpm pigsty 1.3.0 372.2KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_uint128_17-1.3.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_uint128_17 pg_uint128_17-1.3.0-1PGSTY.el9.x86_64.rpm pigsty 1.3.0 387.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_uint128_17-1.3.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_uint128_17 pg_uint128_17-1.3.0-1PGSTY.el9.aarch64.rpm pigsty 1.3.0 379.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_uint128_17-1.3.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_uint128_17 pg_uint128_17-1.3.0-1PGSTY.el10.x86_64.rpm pigsty 1.3.0 389.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_uint128_17-1.3.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_uint128_17 pg_uint128_17-1.3.0-1PGSTY.el10.aarch64.rpm pigsty 1.3.0 382.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_uint128_17-1.3.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-uint128 postgresql-17-pg-uint128_1.3.0-1PGSTY~bookworm_amd64.deb pigsty 1.3.0 331.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-uint128/postgresql-17-pg-uint128_1.3.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-uint128 postgresql-17-pg-uint128_1.3.0-1PGSTY~bookworm_arm64.deb pigsty 1.3.0 320.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-uint128/postgresql-17-pg-uint128_1.3.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-uint128 postgresql-17-pg-uint128_1.3.0-1PGSTY~trixie_amd64.deb pigsty 1.3.0 329.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-uint128/postgresql-17-pg-uint128_1.3.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-uint128 postgresql-17-pg-uint128_1.3.0-1PGSTY~trixie_arm64.deb pigsty 1.3.0 322.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-uint128/postgresql-17-pg-uint128_1.3.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-uint128 postgresql-17-pg-uint128_1.3.0-1PGSTY~jammy_amd64.deb pigsty 1.3.0 385.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-uint128/postgresql-17-pg-uint128_1.3.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-uint128 postgresql-17-pg-uint128_1.3.0-1PGSTY~jammy_arm64.deb pigsty 1.3.0 375.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-uint128/postgresql-17-pg-uint128_1.3.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-uint128 postgresql-17-pg-uint128_1.3.0-1PGSTY~noble_amd64.deb pigsty 1.3.0 358.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-uint128/postgresql-17-pg-uint128_1.3.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-uint128 postgresql-17-pg-uint128_1.3.0-1PGSTY~noble_arm64.deb pigsty 1.3.0 355.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-uint128/postgresql-17-pg-uint128_1.3.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-uint128 postgresql-17-pg-uint128_1.3.0-1PGSTY~resolute_amd64.deb pigsty 1.3.0 359.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-uint128/postgresql-17-pg-uint128_1.3.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-uint128 postgresql-17-pg-uint128_1.3.0-1PGSTY~resolute_arm64.deb pigsty 1.3.0 352.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-uint128/postgresql-17-pg-uint128_1.3.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_uint128_17 pg_uint128_17-1.4.0-1PGSTY.el9.x86_64.rpm pigsty 1.4.0 387.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_uint128_17-1.4.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_uint128_17 pg_uint128_17-1.4.0-1PGSTY.el9.aarch64.rpm pigsty 1.4.0 379.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_uint128_17-1.4.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_uint128_17 pg_uint128_17-1.4.0-1PGSTY.el10.x86_64.rpm pigsty 1.4.0 388.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_uint128_17-1.4.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_uint128_17 pg_uint128_17-1.4.0-1PGSTY.el10.aarch64.rpm pigsty 1.4.0 382.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_uint128_17-1.4.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-uint128 postgresql-17-pg-uint128_1.4.0-1PGSTY~bookworm_amd64.deb pigsty 1.4.0 330.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-uint128/postgresql-17-pg-uint128_1.4.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-uint128 postgresql-17-pg-uint128_1.4.0-1PGSTY~bookworm_arm64.deb pigsty 1.4.0 320.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-uint128/postgresql-17-pg-uint128_1.4.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-uint128 postgresql-17-pg-uint128_1.4.0-1PGSTY~trixie_amd64.deb pigsty 1.4.0 329.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-uint128/postgresql-17-pg-uint128_1.4.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-uint128 postgresql-17-pg-uint128_1.4.0-1PGSTY~trixie_arm64.deb pigsty 1.4.0 322.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-uint128/postgresql-17-pg-uint128_1.4.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-uint128 postgresql-17-pg-uint128_1.4.0-1PGSTY~jammy_amd64.deb pigsty 1.4.0 385.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-uint128/postgresql-17-pg-uint128_1.4.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-uint128 postgresql-17-pg-uint128_1.4.0-1PGSTY~jammy_arm64.deb pigsty 1.4.0 375.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-uint128/postgresql-17-pg-uint128_1.4.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-uint128 postgresql-17-pg-uint128_1.4.0-1PGSTY~noble_amd64.deb pigsty 1.4.0 357.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-uint128/postgresql-17-pg-uint128_1.4.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-uint128 postgresql-17-pg-uint128_1.4.0-1PGSTY~noble_arm64.deb pigsty 1.4.0 354.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-uint128/postgresql-17-pg-uint128_1.4.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-uint128 postgresql-17-pg-uint128_1.4.0-1PGSTY~resolute_amd64.deb pigsty 1.4.0 359.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-uint128/postgresql-17-pg-uint128_1.4.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-uint128 postgresql-17-pg-uint128_1.4.0-1PGSTY~resolute_arm64.deb pigsty 1.4.0 353.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-uint128/postgresql-17-pg-uint128_1.4.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_uint128_16 pg_uint128_16-1.3.0-1PGSTY.el8.x86_64.rpm pigsty 1.3.0 385.6KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_uint128_16-1.3.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_uint128_16 pg_uint128_16-1.3.0-1PGSTY.el8.aarch64.rpm pigsty 1.3.0 372.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_uint128_16-1.3.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_uint128_16 pg_uint128_16-1.3.0-1PGSTY.el9.x86_64.rpm pigsty 1.3.0 387.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_uint128_16-1.3.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_uint128_16 pg_uint128_16-1.3.0-1PGSTY.el9.aarch64.rpm pigsty 1.3.0 379.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_uint128_16-1.3.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_uint128_16 pg_uint128_16-1.3.0-1PGSTY.el10.x86_64.rpm pigsty 1.3.0 389.9KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_uint128_16-1.3.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_uint128_16 pg_uint128_16-1.3.0-1PGSTY.el10.aarch64.rpm pigsty 1.3.0 382.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_uint128_16-1.3.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-uint128 postgresql-16-pg-uint128_1.3.0-1PGSTY~bookworm_amd64.deb pigsty 1.3.0 331.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-uint128/postgresql-16-pg-uint128_1.3.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-uint128 postgresql-16-pg-uint128_1.3.0-1PGSTY~bookworm_arm64.deb pigsty 1.3.0 320.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-uint128/postgresql-16-pg-uint128_1.3.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-uint128 postgresql-16-pg-uint128_1.3.0-1PGSTY~trixie_amd64.deb pigsty 1.3.0 329.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-uint128/postgresql-16-pg-uint128_1.3.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-uint128 postgresql-16-pg-uint128_1.3.0-1PGSTY~trixie_arm64.deb pigsty 1.3.0 322.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-uint128/postgresql-16-pg-uint128_1.3.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-uint128 postgresql-16-pg-uint128_1.3.0-1PGSTY~jammy_amd64.deb pigsty 1.3.0 383.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-uint128/postgresql-16-pg-uint128_1.3.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-uint128 postgresql-16-pg-uint128_1.3.0-1PGSTY~jammy_arm64.deb pigsty 1.3.0 374.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-uint128/postgresql-16-pg-uint128_1.3.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-uint128 postgresql-16-pg-uint128_1.3.0-1PGSTY~noble_amd64.deb pigsty 1.3.0 357.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-uint128/postgresql-16-pg-uint128_1.3.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-uint128 postgresql-16-pg-uint128_1.3.0-1PGSTY~noble_arm64.deb pigsty 1.3.0 354.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-uint128/postgresql-16-pg-uint128_1.3.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-uint128 postgresql-16-pg-uint128_1.3.0-1PGSTY~resolute_amd64.deb pigsty 1.3.0 358.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-uint128/postgresql-16-pg-uint128_1.3.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-uint128 postgresql-16-pg-uint128_1.3.0-1PGSTY~resolute_arm64.deb pigsty 1.3.0 352.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-uint128/postgresql-16-pg-uint128_1.3.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_uint128_16 pg_uint128_16-1.4.0-1PGSTY.el9.x86_64.rpm pigsty 1.4.0 387.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_uint128_16-1.4.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_uint128_16 pg_uint128_16-1.4.0-1PGSTY.el9.aarch64.rpm pigsty 1.4.0 379.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_uint128_16-1.4.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_uint128_16 pg_uint128_16-1.4.0-1PGSTY.el10.x86_64.rpm pigsty 1.4.0 388.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_uint128_16-1.4.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_uint128_16 pg_uint128_16-1.4.0-1PGSTY.el10.aarch64.rpm pigsty 1.4.0 382.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_uint128_16-1.4.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-uint128 postgresql-16-pg-uint128_1.4.0-1PGSTY~bookworm_amd64.deb pigsty 1.4.0 330.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-uint128/postgresql-16-pg-uint128_1.4.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-uint128 postgresql-16-pg-uint128_1.4.0-1PGSTY~bookworm_arm64.deb pigsty 1.4.0 321.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-uint128/postgresql-16-pg-uint128_1.4.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-uint128 postgresql-16-pg-uint128_1.4.0-1PGSTY~trixie_amd64.deb pigsty 1.4.0 329.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-uint128/postgresql-16-pg-uint128_1.4.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-uint128 postgresql-16-pg-uint128_1.4.0-1PGSTY~trixie_arm64.deb pigsty 1.4.0 322.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-uint128/postgresql-16-pg-uint128_1.4.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-uint128 postgresql-16-pg-uint128_1.4.0-1PGSTY~jammy_amd64.deb pigsty 1.4.0 383.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-uint128/postgresql-16-pg-uint128_1.4.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-uint128 postgresql-16-pg-uint128_1.4.0-1PGSTY~jammy_arm64.deb pigsty 1.4.0 374.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-uint128/postgresql-16-pg-uint128_1.4.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-uint128 postgresql-16-pg-uint128_1.4.0-1PGSTY~noble_amd64.deb pigsty 1.4.0 357.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-uint128/postgresql-16-pg-uint128_1.4.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-uint128 postgresql-16-pg-uint128_1.4.0-1PGSTY~noble_arm64.deb pigsty 1.4.0 354.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-uint128/postgresql-16-pg-uint128_1.4.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-uint128 postgresql-16-pg-uint128_1.4.0-1PGSTY~resolute_amd64.deb pigsty 1.4.0 359.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-uint128/postgresql-16-pg-uint128_1.4.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-uint128 postgresql-16-pg-uint128_1.4.0-1PGSTY~resolute_arm64.deb pigsty 1.4.0 352.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-uint128/postgresql-16-pg-uint128_1.4.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_uint128_15 pg_uint128_15-1.3.0-1PGSTY.el8.x86_64.rpm pigsty 1.3.0 387.8KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_uint128_15-1.3.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pg_uint128_15 pg_uint128_15-1.3.0-1PGSTY.el8.aarch64.rpm pigsty 1.3.0 373.6KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_uint128_15-1.3.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_uint128_15 pg_uint128_15-1.3.0-1PGSTY.el9.x86_64.rpm pigsty 1.3.0 388.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_uint128_15-1.3.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_uint128_15 pg_uint128_15-1.3.0-1PGSTY.el9.aarch64.rpm pigsty 1.3.0 381.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_uint128_15-1.3.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_uint128_15 pg_uint128_15-1.3.0-1PGSTY.el10.x86_64.rpm pigsty 1.3.0 391.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_uint128_15-1.3.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_uint128_15 pg_uint128_15-1.3.0-1PGSTY.el10.aarch64.rpm pigsty 1.3.0 384.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_uint128_15-1.3.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pg-uint128 postgresql-15-pg-uint128_1.3.0-1PGSTY~bookworm_amd64.deb pigsty 1.3.0 335.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-uint128/postgresql-15-pg-uint128_1.3.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pg-uint128 postgresql-15-pg-uint128_1.3.0-1PGSTY~bookworm_arm64.deb pigsty 1.3.0 324.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-uint128/postgresql-15-pg-uint128_1.3.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pg-uint128 postgresql-15-pg-uint128_1.3.0-1PGSTY~trixie_amd64.deb pigsty 1.3.0 333.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-uint128/postgresql-15-pg-uint128_1.3.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pg-uint128 postgresql-15-pg-uint128_1.3.0-1PGSTY~trixie_arm64.deb pigsty 1.3.0 326.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-uint128/postgresql-15-pg-uint128_1.3.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pg-uint128 postgresql-15-pg-uint128_1.3.0-1PGSTY~jammy_amd64.deb pigsty 1.3.0 386.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-uint128/postgresql-15-pg-uint128_1.3.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pg-uint128 postgresql-15-pg-uint128_1.3.0-1PGSTY~jammy_arm64.deb pigsty 1.3.0 377.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-uint128/postgresql-15-pg-uint128_1.3.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pg-uint128 postgresql-15-pg-uint128_1.3.0-1PGSTY~noble_amd64.deb pigsty 1.3.0 361.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-uint128/postgresql-15-pg-uint128_1.3.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pg-uint128 postgresql-15-pg-uint128_1.3.0-1PGSTY~noble_arm64.deb pigsty 1.3.0 358.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-uint128/postgresql-15-pg-uint128_1.3.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pg-uint128 postgresql-15-pg-uint128_1.3.0-1PGSTY~resolute_amd64.deb pigsty 1.3.0 360.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-uint128/postgresql-15-pg-uint128_1.3.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pg-uint128 postgresql-15-pg-uint128_1.3.0-1PGSTY~resolute_arm64.deb pigsty 1.3.0 354.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-uint128/postgresql-15-pg-uint128_1.3.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pg_uint128_15 pg_uint128_15-1.4.0-1PGSTY.el9.x86_64.rpm pigsty 1.4.0 388.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_uint128_15-1.4.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_uint128_15 pg_uint128_15-1.4.0-1PGSTY.el9.aarch64.rpm pigsty 1.4.0 381.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_uint128_15-1.4.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_uint128_15 pg_uint128_15-1.4.0-1PGSTY.el10.x86_64.rpm pigsty 1.4.0 390.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_uint128_15-1.4.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_uint128_15 pg_uint128_15-1.4.0-1PGSTY.el10.aarch64.rpm pigsty 1.4.0 383.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_uint128_15-1.4.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pg-uint128 postgresql-15-pg-uint128_1.4.0-1PGSTY~bookworm_amd64.deb pigsty 1.4.0 335.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-uint128/postgresql-15-pg-uint128_1.4.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-uint128 postgresql-15-pg-uint128_1.4.0-1PGSTY~bookworm_arm64.deb pigsty 1.4.0 325.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-uint128/postgresql-15-pg-uint128_1.4.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-uint128 postgresql-15-pg-uint128_1.4.0-1PGSTY~trixie_amd64.deb pigsty 1.4.0 334.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-uint128/postgresql-15-pg-uint128_1.4.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-uint128 postgresql-15-pg-uint128_1.4.0-1PGSTY~trixie_arm64.deb pigsty 1.4.0 326.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-uint128/postgresql-15-pg-uint128_1.4.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-uint128 postgresql-15-pg-uint128_1.4.0-1PGSTY~jammy_amd64.deb pigsty 1.4.0 386.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-uint128/postgresql-15-pg-uint128_1.4.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-uint128 postgresql-15-pg-uint128_1.4.0-1PGSTY~jammy_arm64.deb pigsty 1.4.0 377.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-uint128/postgresql-15-pg-uint128_1.4.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-uint128 postgresql-15-pg-uint128_1.4.0-1PGSTY~noble_amd64.deb pigsty 1.4.0 361.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-uint128/postgresql-15-pg-uint128_1.4.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-uint128 postgresql-15-pg-uint128_1.4.0-1PGSTY~noble_arm64.deb pigsty 1.4.0 358.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-uint128/postgresql-15-pg-uint128_1.4.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-uint128 postgresql-15-pg-uint128_1.4.0-1PGSTY~resolute_amd64.deb pigsty 1.4.0 361.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-uint128/postgresql-15-pg-uint128_1.4.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-uint128 postgresql-15-pg-uint128_1.4.0-1PGSTY~resolute_arm64.deb pigsty 1.4.0 354.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-uint128/postgresql-15-pg-uint128_1.4.0-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -169,7 +169,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_uint128;          # 当前活跃 PG 版本安装
+pig install pg_uint128
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -207,13 +207,14 @@ CREATE EXTENSION uint128;
 
 来源：
 
-- [README.md](https://api.pgxn.org/src/uint128/uint128-1.3.0/README.md)
-- [uint128.control](https://api.pgxn.org/src/uint128/uint128-1.3.0/uint128.control)
-- [uint128--1.2.0--1.3.0.sql](https://api.pgxn.org/src/uint128/uint128-1.3.0/uint128--1.2.0--1.3.0.sql)
-- [1.3.0](https://github.com/pg-uint/pg-uint128/releases/tag/1.3.0)
+- [README.md](https://api.pgxn.org/src/uint128/uint128-1.4.0/README.md)
+- [uint128.control](https://api.pgxn.org/src/uint128/uint128-1.4.0/uint128.control)
+- [uint128--1.2.0--1.3.0.sql](https://api.pgxn.org/src/uint128/uint128-1.4.0/uint128--1.2.0--1.3.0.sql)
+- [1.4.0](https://github.com/pg-uint/pg-uint128/releases/tag/1.4.0)
+- [uint128--1.3.0--1.4.0.sql](https://api.pgxn.org/src/uint128/uint128-1.4.0/uint128--1.3.0--1.4.0.sql)
 
 
-`uint128` 提供无符号整数，以及有符号 8 位和 128 位整数类型。1.3.0 支持 PostgreSQL 12–18，并修复了可能使索引比较返回错误结果的操作符元数据。
+`uint128` 提供无符号整数，以及有符号 8 位和 128 位整数类型。1.4.0 支持 PostgreSQL 12–19，并保留 1.3.0 的操作符元数据修复；旧元数据可能使索引比较返回错误结果。
 
 ### 保存与查询整数
 
@@ -235,12 +236,14 @@ SELECT * FROM generate_series(1::uint4, 3::uint4);
 
 有符号与无符号整数的混合运算受操作数顺序和结果类型影响。结果可能为负数时应显式转换类型，因为无符号结果无法表示负数。转换和算术运算可能报越界错误，不能假设数值会回绕。
 
-### 升级至 1.3.0
+### 升级至 1.4.0
 
 安装匹配的文件后，以超级用户执行：
 
 ```sql
-ALTER EXTENSION uint128 UPDATE TO '1.3.0';
+ALTER EXTENSION uint128 UPDATE TO '1.4.0';
 ```
 
-该更新修正比较操作符的交换关系，并移除混合类型加减运算中无效的交换关系；同时修复 PostgreSQL 17.12 更严格的操作符检查导致的安装问题。提供的 SQL 原地更新操作符元数据，保留数据、索引、视图和物化视图。升级后应检查已安装版本，并验证有代表性的索引比较查询。
+此前的 1.3.0 步骤修正比较操作符的交换关系，并移除混合类型加减运算中无效的交换关系；同时修复 PostgreSQL 17.12 更严格的操作符检查导致的安装问题。提供的 SQL 原地更新操作符元数据，保留数据、索引、视图和物化视图。升级后应检查已安装版本，并验证有代表性的索引比较查询。
+
+1.3.0 至 1.4.0 的脚本不改变 SQL 对象，1.4.0 增加 PostgreSQL 19 的共享库兼容性。应安装为实际服务器主版本构建的库，并按需重新连接会话。

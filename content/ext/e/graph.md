@@ -46,8 +46,8 @@ weight: 2630
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.2.1` | {{< pgvers "19,18,17,16,15" >}} | `pggraph` | - |
-| [**RPM**](/ext/rpm#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.2.1` | {{< pgvers "18,17,16,15" >}} | `pggraph_$v` | - |
-| [**DEB**](/ext/deb#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.2.1` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pggraph` | - |
+| [**RPM**](/ext/rpm#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.2.1` | {{< pgvers "19,18,17,16,15" >}} | `pggraph_$v` | - |
+| [**DEB**](/ext/deb#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.2.1` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pggraph` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,84 +55,98 @@ weight: 2630
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
+| el9.x86_64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
+| el9.aarch64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
+| el10.x86_64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
+| el10.aarch64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
+| d12.x86_64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
+| d12.aarch64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
+| d13.x86_64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
+| d13.aarch64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
+| u22.x86_64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
+| u22.aarch64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
+| u24.x86_64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
+| u24.aarch64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
+| u26.x86_64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
+| u26.aarch64 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 | AVAIL PIGSTY 1.2.1 1 |
+@ el9.x86_64 19 pggraph_19 pggraph_19-1.2.1-2PGSTY.el9.x86_64.rpm pigsty 1.2.1 4.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pggraph_19-1.2.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pggraph_19 pggraph_19-1.2.1-2PGSTY.el9.aarch64.rpm pigsty 1.2.1 4.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pggraph_19-1.2.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pggraph_19 pggraph_19-1.2.1-2PGSTY.el10.x86_64.rpm pigsty 1.2.1 4.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pggraph_19-1.2.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pggraph_19 pggraph_19-1.2.1-2PGSTY.el10.aarch64.rpm pigsty 1.2.1 4.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pggraph_19-1.2.1-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pggraph postgresql-19-pggraph_1.2.1-2PGSTY~bookworm_amd64.deb pigsty 1.2.1 3.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-19-pggraph_1.2.1-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pggraph postgresql-19-pggraph_1.2.1-2PGSTY~bookworm_arm64.deb pigsty 1.2.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-19-pggraph_1.2.1-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pggraph postgresql-19-pggraph_1.2.1-2PGSTY~trixie_amd64.deb pigsty 1.2.1 3.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-19-pggraph_1.2.1-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pggraph postgresql-19-pggraph_1.2.1-2PGSTY~trixie_arm64.deb pigsty 1.2.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-19-pggraph_1.2.1-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pggraph postgresql-19-pggraph_1.2.1-2PGSTY~jammy_amd64.deb pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-19-pggraph_1.2.1-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pggraph postgresql-19-pggraph_1.2.1-2PGSTY~jammy_arm64.deb pigsty 1.2.1 3.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-19-pggraph_1.2.1-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pggraph postgresql-19-pggraph_1.2.1-2PGSTY~noble_amd64.deb pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pggraph/postgresql-19-pggraph_1.2.1-2PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pggraph postgresql-19-pggraph_1.2.1-2PGSTY~noble_arm64.deb pigsty 1.2.1 3.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pggraph/postgresql-19-pggraph_1.2.1-2PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pggraph postgresql-19-pggraph_1.2.1-2PGSTY~resolute_amd64.deb pigsty 1.2.1 3.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-19-pggraph_1.2.1-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pggraph postgresql-19-pggraph_1.2.1-2PGSTY~resolute_arm64.deb pigsty 1.2.1 3.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-19-pggraph_1.2.1-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pggraph_18 pggraph_18-1.2.1-1PGSTY.el8.x86_64.rpm pigsty 1.2.1 4.3MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pggraph_18-1.2.1-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pggraph_18 pggraph_18-1.2.1-1PGSTY.el8.aarch64.rpm pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pggraph_18-1.2.1-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pggraph_18 pggraph_18-1.2.1-1PGSTY.el9.x86_64.rpm pigsty 1.2.1 4.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pggraph_18-1.2.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pggraph_18 pggraph_18-1.2.1-1PGSTY.el9.aarch64.rpm pigsty 1.2.1 3.7MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pggraph_18-1.2.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pggraph_18 pggraph_18-1.2.1-1PGSTY.el10.x86_64.rpm pigsty 1.2.1 4.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pggraph_18-1.2.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pggraph_18 pggraph_18-1.2.1-1PGSTY.el10.aarch64.rpm pigsty 1.2.1 3.7MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pggraph_18-1.2.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pggraph postgresql-18-pggraph_1.2.1-1PGSTY~bookworm_amd64.deb pigsty 1.2.1 3.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pggraph postgresql-18-pggraph_1.2.1-1PGSTY~bookworm_arm64.deb pigsty 1.2.1 3.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pggraph postgresql-18-pggraph_1.2.1-1PGSTY~trixie_amd64.deb pigsty 1.2.1 3.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pggraph postgresql-18-pggraph_1.2.1-1PGSTY~trixie_arm64.deb pigsty 1.2.1 3.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pggraph postgresql-18-pggraph_1.2.1-1PGSTY~jammy_amd64.deb pigsty 1.2.1 4.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pggraph postgresql-18-pggraph_1.2.1-1PGSTY~jammy_arm64.deb pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pggraph postgresql-18-pggraph_1.2.1-1PGSTY~noble_amd64.deb pigsty 1.2.1 3.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pggraph postgresql-18-pggraph_1.2.1-1PGSTY~noble_arm64.deb pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pggraph postgresql-18-pggraph_1.2.1-1PGSTY~resolute_amd64.deb pigsty 1.2.1 3.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pggraph postgresql-18-pggraph_1.2.1-1PGSTY~resolute_arm64.deb pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pggraph_18 pggraph_18-1.2.1-2PGSTY.el9.x86_64.rpm pigsty 1.2.1 4.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pggraph_18-1.2.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pggraph_18 pggraph_18-1.2.1-2PGSTY.el9.aarch64.rpm pigsty 1.2.1 4.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pggraph_18-1.2.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pggraph_18 pggraph_18-1.2.1-2PGSTY.el10.x86_64.rpm pigsty 1.2.1 4.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pggraph_18-1.2.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pggraph_18 pggraph_18-1.2.1-2PGSTY.el10.aarch64.rpm pigsty 1.2.1 4.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pggraph_18-1.2.1-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pggraph postgresql-18-pggraph_1.2.1-2PGSTY~bookworm_amd64.deb pigsty 1.2.1 3.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pggraph postgresql-18-pggraph_1.2.1-2PGSTY~bookworm_arm64.deb pigsty 1.2.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pggraph postgresql-18-pggraph_1.2.1-2PGSTY~trixie_amd64.deb pigsty 1.2.1 3.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pggraph postgresql-18-pggraph_1.2.1-2PGSTY~trixie_arm64.deb pigsty 1.2.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pggraph postgresql-18-pggraph_1.2.1-2PGSTY~jammy_amd64.deb pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pggraph postgresql-18-pggraph_1.2.1-2PGSTY~jammy_arm64.deb pigsty 1.2.1 3.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pggraph postgresql-18-pggraph_1.2.1-2PGSTY~noble_amd64.deb pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-2PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pggraph postgresql-18-pggraph_1.2.1-2PGSTY~noble_arm64.deb pigsty 1.2.1 3.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-2PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pggraph postgresql-18-pggraph_1.2.1-2PGSTY~resolute_amd64.deb pigsty 1.2.1 3.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pggraph postgresql-18-pggraph_1.2.1-2PGSTY~resolute_arm64.deb pigsty 1.2.1 3.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pggraph_17 pggraph_17-1.2.1-1PGSTY.el8.x86_64.rpm pigsty 1.2.1 4.3MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pggraph_17-1.2.1-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pggraph_17 pggraph_17-1.2.1-1PGSTY.el8.aarch64.rpm pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pggraph_17-1.2.1-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pggraph_17 pggraph_17-1.2.1-1PGSTY.el9.x86_64.rpm pigsty 1.2.1 4.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pggraph_17-1.2.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pggraph_17 pggraph_17-1.2.1-1PGSTY.el9.aarch64.rpm pigsty 1.2.1 3.7MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pggraph_17-1.2.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pggraph_17 pggraph_17-1.2.1-1PGSTY.el10.x86_64.rpm pigsty 1.2.1 4.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pggraph_17-1.2.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pggraph_17 pggraph_17-1.2.1-1PGSTY.el10.aarch64.rpm pigsty 1.2.1 3.7MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pggraph_17-1.2.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pggraph postgresql-17-pggraph_1.2.1-1PGSTY~bookworm_amd64.deb pigsty 1.2.1 3.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pggraph postgresql-17-pggraph_1.2.1-1PGSTY~bookworm_arm64.deb pigsty 1.2.1 3.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pggraph postgresql-17-pggraph_1.2.1-1PGSTY~trixie_amd64.deb pigsty 1.2.1 3.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pggraph postgresql-17-pggraph_1.2.1-1PGSTY~trixie_arm64.deb pigsty 1.2.1 3.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pggraph postgresql-17-pggraph_1.2.1-1PGSTY~jammy_amd64.deb pigsty 1.2.1 4.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pggraph postgresql-17-pggraph_1.2.1-1PGSTY~jammy_arm64.deb pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pggraph postgresql-17-pggraph_1.2.1-1PGSTY~noble_amd64.deb pigsty 1.2.1 3.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pggraph postgresql-17-pggraph_1.2.1-1PGSTY~noble_arm64.deb pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pggraph postgresql-17-pggraph_1.2.1-1PGSTY~resolute_amd64.deb pigsty 1.2.1 3.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pggraph postgresql-17-pggraph_1.2.1-1PGSTY~resolute_arm64.deb pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pggraph_17 pggraph_17-1.2.1-2PGSTY.el9.x86_64.rpm pigsty 1.2.1 4.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pggraph_17-1.2.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pggraph_17 pggraph_17-1.2.1-2PGSTY.el9.aarch64.rpm pigsty 1.2.1 4.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pggraph_17-1.2.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pggraph_17 pggraph_17-1.2.1-2PGSTY.el10.x86_64.rpm pigsty 1.2.1 4.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pggraph_17-1.2.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pggraph_17 pggraph_17-1.2.1-2PGSTY.el10.aarch64.rpm pigsty 1.2.1 4.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pggraph_17-1.2.1-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pggraph postgresql-17-pggraph_1.2.1-2PGSTY~bookworm_amd64.deb pigsty 1.2.1 3.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pggraph postgresql-17-pggraph_1.2.1-2PGSTY~bookworm_arm64.deb pigsty 1.2.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pggraph postgresql-17-pggraph_1.2.1-2PGSTY~trixie_amd64.deb pigsty 1.2.1 3.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pggraph postgresql-17-pggraph_1.2.1-2PGSTY~trixie_arm64.deb pigsty 1.2.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pggraph postgresql-17-pggraph_1.2.1-2PGSTY~jammy_amd64.deb pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pggraph postgresql-17-pggraph_1.2.1-2PGSTY~jammy_arm64.deb pigsty 1.2.1 3.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pggraph postgresql-17-pggraph_1.2.1-2PGSTY~noble_amd64.deb pigsty 1.2.1 3.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-2PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pggraph postgresql-17-pggraph_1.2.1-2PGSTY~noble_arm64.deb pigsty 1.2.1 3.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-2PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pggraph postgresql-17-pggraph_1.2.1-2PGSTY~resolute_amd64.deb pigsty 1.2.1 3.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pggraph postgresql-17-pggraph_1.2.1-2PGSTY~resolute_arm64.deb pigsty 1.2.1 3.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pggraph_16 pggraph_16-1.2.1-1PGSTY.el8.x86_64.rpm pigsty 1.2.1 4.3MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pggraph_16-1.2.1-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pggraph_16 pggraph_16-1.2.1-1PGSTY.el8.aarch64.rpm pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pggraph_16-1.2.1-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pggraph_16 pggraph_16-1.2.1-1PGSTY.el9.x86_64.rpm pigsty 1.2.1 4.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pggraph_16-1.2.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pggraph_16 pggraph_16-1.2.1-1PGSTY.el9.aarch64.rpm pigsty 1.2.1 3.7MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pggraph_16-1.2.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pggraph_16 pggraph_16-1.2.1-1PGSTY.el10.x86_64.rpm pigsty 1.2.1 4.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pggraph_16-1.2.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pggraph_16 pggraph_16-1.2.1-1PGSTY.el10.aarch64.rpm pigsty 1.2.1 3.7MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pggraph_16-1.2.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pggraph postgresql-16-pggraph_1.2.1-1PGSTY~bookworm_amd64.deb pigsty 1.2.1 3.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pggraph postgresql-16-pggraph_1.2.1-1PGSTY~bookworm_arm64.deb pigsty 1.2.1 3.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pggraph postgresql-16-pggraph_1.2.1-1PGSTY~trixie_amd64.deb pigsty 1.2.1 3.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pggraph postgresql-16-pggraph_1.2.1-1PGSTY~trixie_arm64.deb pigsty 1.2.1 3.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pggraph postgresql-16-pggraph_1.2.1-1PGSTY~jammy_amd64.deb pigsty 1.2.1 4.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pggraph postgresql-16-pggraph_1.2.1-1PGSTY~jammy_arm64.deb pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pggraph postgresql-16-pggraph_1.2.1-1PGSTY~noble_amd64.deb pigsty 1.2.1 3.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pggraph postgresql-16-pggraph_1.2.1-1PGSTY~noble_arm64.deb pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pggraph postgresql-16-pggraph_1.2.1-1PGSTY~resolute_amd64.deb pigsty 1.2.1 3.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pggraph postgresql-16-pggraph_1.2.1-1PGSTY~resolute_arm64.deb pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pggraph_16 pggraph_16-1.2.1-2PGSTY.el9.x86_64.rpm pigsty 1.2.1 4.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pggraph_16-1.2.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pggraph_16 pggraph_16-1.2.1-2PGSTY.el9.aarch64.rpm pigsty 1.2.1 4.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pggraph_16-1.2.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pggraph_16 pggraph_16-1.2.1-2PGSTY.el10.x86_64.rpm pigsty 1.2.1 4.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pggraph_16-1.2.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pggraph_16 pggraph_16-1.2.1-2PGSTY.el10.aarch64.rpm pigsty 1.2.1 4.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pggraph_16-1.2.1-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pggraph postgresql-16-pggraph_1.2.1-2PGSTY~bookworm_amd64.deb pigsty 1.2.1 3.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pggraph postgresql-16-pggraph_1.2.1-2PGSTY~bookworm_arm64.deb pigsty 1.2.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pggraph postgresql-16-pggraph_1.2.1-2PGSTY~trixie_amd64.deb pigsty 1.2.1 3.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pggraph postgresql-16-pggraph_1.2.1-2PGSTY~trixie_arm64.deb pigsty 1.2.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pggraph postgresql-16-pggraph_1.2.1-2PGSTY~jammy_amd64.deb pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pggraph postgresql-16-pggraph_1.2.1-2PGSTY~jammy_arm64.deb pigsty 1.2.1 3.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pggraph postgresql-16-pggraph_1.2.1-2PGSTY~noble_amd64.deb pigsty 1.2.1 3.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-2PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pggraph postgresql-16-pggraph_1.2.1-2PGSTY~noble_arm64.deb pigsty 1.2.1 3.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-2PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pggraph postgresql-16-pggraph_1.2.1-2PGSTY~resolute_amd64.deb pigsty 1.2.1 3.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pggraph postgresql-16-pggraph_1.2.1-2PGSTY~resolute_arm64.deb pigsty 1.2.1 3.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pggraph_15 pggraph_15-1.2.1-1PGSTY.el8.x86_64.rpm pigsty 1.2.1 4.3MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pggraph_15-1.2.1-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pggraph_15 pggraph_15-1.2.1-1PGSTY.el8.aarch64.rpm pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pggraph_15-1.2.1-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pggraph_15 pggraph_15-1.2.1-1PGSTY.el9.x86_64.rpm pigsty 1.2.1 4.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pggraph_15-1.2.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pggraph_15 pggraph_15-1.2.1-1PGSTY.el9.aarch64.rpm pigsty 1.2.1 3.7MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pggraph_15-1.2.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pggraph_15 pggraph_15-1.2.1-1PGSTY.el10.x86_64.rpm pigsty 1.2.1 4.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pggraph_15-1.2.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pggraph_15 pggraph_15-1.2.1-1PGSTY.el10.aarch64.rpm pigsty 1.2.1 3.7MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pggraph_15-1.2.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pggraph postgresql-15-pggraph_1.2.1-1PGSTY~bookworm_amd64.deb pigsty 1.2.1 3.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pggraph postgresql-15-pggraph_1.2.1-1PGSTY~bookworm_arm64.deb pigsty 1.2.1 3.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pggraph postgresql-15-pggraph_1.2.1-1PGSTY~trixie_amd64.deb pigsty 1.2.1 3.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pggraph postgresql-15-pggraph_1.2.1-1PGSTY~trixie_arm64.deb pigsty 1.2.1 3.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pggraph postgresql-15-pggraph_1.2.1-1PGSTY~jammy_amd64.deb pigsty 1.2.1 3.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pggraph postgresql-15-pggraph_1.2.1-1PGSTY~jammy_arm64.deb pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pggraph postgresql-15-pggraph_1.2.1-1PGSTY~noble_amd64.deb pigsty 1.2.1 3.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pggraph postgresql-15-pggraph_1.2.1-1PGSTY~noble_arm64.deb pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pggraph postgresql-15-pggraph_1.2.1-1PGSTY~resolute_amd64.deb pigsty 1.2.1 3.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pggraph postgresql-15-pggraph_1.2.1-1PGSTY~resolute_arm64.deb pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pggraph_15 pggraph_15-1.2.1-2PGSTY.el9.x86_64.rpm pigsty 1.2.1 4.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pggraph_15-1.2.1-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pggraph_15 pggraph_15-1.2.1-2PGSTY.el9.aarch64.rpm pigsty 1.2.1 4.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pggraph_15-1.2.1-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pggraph_15 pggraph_15-1.2.1-2PGSTY.el10.x86_64.rpm pigsty 1.2.1 4.5MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pggraph_15-1.2.1-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pggraph_15 pggraph_15-1.2.1-2PGSTY.el10.aarch64.rpm pigsty 1.2.1 4.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pggraph_15-1.2.1-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pggraph postgresql-15-pggraph_1.2.1-2PGSTY~bookworm_amd64.deb pigsty 1.2.1 3.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pggraph postgresql-15-pggraph_1.2.1-2PGSTY~bookworm_arm64.deb pigsty 1.2.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pggraph postgresql-15-pggraph_1.2.1-2PGSTY~trixie_amd64.deb pigsty 1.2.1 3.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pggraph postgresql-15-pggraph_1.2.1-2PGSTY~trixie_arm64.deb pigsty 1.2.1 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pggraph postgresql-15-pggraph_1.2.1-2PGSTY~jammy_amd64.deb pigsty 1.2.1 3.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pggraph postgresql-15-pggraph_1.2.1-2PGSTY~jammy_arm64.deb pigsty 1.2.1 3.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pggraph postgresql-15-pggraph_1.2.1-2PGSTY~noble_amd64.deb pigsty 1.2.1 3.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-2PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pggraph postgresql-15-pggraph_1.2.1-2PGSTY~noble_arm64.deb pigsty 1.2.1 3.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-2PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pggraph postgresql-15-pggraph_1.2.1-2PGSTY~resolute_amd64.deb pigsty 1.2.1 3.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pggraph postgresql-15-pggraph_1.2.1-2PGSTY~resolute_arm64.deb pigsty 1.2.1 3.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-2PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -155,7 +169,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pggraph;          # 当前活跃 PG 版本安装
+pig install pggraph
 ```
 
 ```bash {tab="pig" value="pig"}

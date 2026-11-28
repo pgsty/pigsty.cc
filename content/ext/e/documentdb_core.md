@@ -41,7 +41,7 @@ weight: 9010
 {.ext-table .ext-table--rel}
 
 
-> SQL 1.0-0; RPM external RUM dependency only on PG15-17.
+> SQL 1.2-0. RPM requires external RUM on PG15–17.
 
 
 ## 版本
@@ -94,7 +94,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install documentdb;          # 当前活跃 PG 版本安装
+pig install documentdb
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -124,7 +124,7 @@ apt install -y postgresql-15-documentdb   # PG 15
 
 **预加载配置**：
 
-```bash
+```ini
 shared_preload_libraries = 'pg_documentdb_core';
 ```
 

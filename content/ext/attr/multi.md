@@ -146,8 +146,8 @@ weight: 40
 
 | **ID** | **扩展名** | **版本** | **属性** | **模式** | **描述** |
 |:------:|:-----------|:--------:|:--------:|:---------|:---------|
-| 2695 | [**`pg_statecharts`**](/ext/e/pg_statecharts) | `0.1.0` | `----d--` | `fsm` | 层次状态机与事务性事件处理 |
-| 2696 | [`pg_statecharts_dev`](/ext/e/pg_statecharts_dev) | `0.1.0` | `----d--` | `fsm` | pg_statecharts 的 SCXML 导入与迁移开发工具 |
+| 2695 | [**`pg_statecharts`**](/ext/e/pg_statecharts) | `0.2.0` | `----d--` | `fsm` | 层次状态机与事务性事件处理 |
+| 2696 | [`pg_statecharts_dev`](/ext/e/pg_statecharts_dev) | `0.2.0` | `----d--` | `fsm` | pg_statecharts 的 SCXML 导入与迁移开发工具 |
 {.ext-table .wide .expand}
 
 ## pg_lion

@@ -11,10 +11,10 @@ weight: 7500
     <div class="ext-card__title">percona/pg_tde</div>
     <div class="ext-card__desc">https://github.com/percona/pg_tde</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/percona-postgresql-18.6.tar.gz percona-pg_tde18-2.2.2.tar.gz pgtde-pg-config percona-postgis-3.5.7.tar.gz percona-pgvector_18-0.8.6.tar.gz percona-wal2json-2.6.tar.gz percona-pg_repack-1.5.3.tar.gz percona-pgaudit-18.0.tar.gz percona-pgaudit18_set_user-4.2.0.tar.gz percona-pg-stat-monitor18-2.3.2.tar.gz percona-pg_gather-33.tar.gz pgtde-sfcgal-config">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/percona-postgresql-19.0.1.tar.gz percona-pg_tde19-2.3.0.tar.gz pgtde-pg-config percona-postgis-3.7.0.tar.gz percona-pgvector_19-0.8.7.tar.gz percona-wal2json-2.7.tar.gz percona-pg_repack-1.5.3.tar.gz percona-pgaudit-19.0.tar.gz percona-pgaudit19_set_user-4.3.0.tar.gz percona-pg_stat_monitor-2.4.1.tar.gz percona-pg_gather-33.tar.gz pgtde-sfcgal-config pgtde-19.0.sources.sha256 percona-address-standardizer19-3.7.0.tar.gz percona-postgis-tiger-geocoder19-2025.2.tar.gz percona-postgresql-18.7.1.tar.gz percona-pg_tde18-2.2.2.tar.gz percona-postgis-3.5.7.tar.gz percona-pgvector_18-0.8.7.tar.gz percona-pgaudit-18.0.tar.gz percona-pgaudit18_set_user-4.3.0.tar.gz percona-pg_stat_monitor-2.4.0.tar.gz pgtde-18.7.sources.sha256">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">percona-postgresql-18.6.tar.gz percona-pg_tde18-2.2.2.tar.gz pgtde-pg-config percona-postgis-3.5.7.tar.gz percona-pgvector_18-0.8.6.tar.gz percona-wal2json-2.6.tar.gz percona-pg_repack-1.5.3.tar.gz percona-pgaudit-18.0.tar.gz percona-pgaudit18_set_user-4.2.0.tar.gz percona-pg-stat-monitor18-2.3.2.tar.gz percona-pg_gather-33.tar.gz pgtde-sfcgal-config</div>
-    <div class="ext-card__desc">percona-postgresql-18.6.tar.gz percona-pg_tde18-2.2.2.tar.gz pgtde-pg-config percona-postgis-3.5.7.tar.gz percona-pgvector_18-0.8.6.tar.gz percona-wal2json-2.6.tar.gz percona-pg_repack-1.5.3.tar.gz percona-pgaudit-18.0.tar.gz percona-pgaudit18_set_user-4.2.0.tar.gz percona-pg-stat-monitor18-2.3.2.tar.gz percona-pg_gather-33.tar.gz pgtde-sfcgal-config</div>
+    <div class="ext-card__title">percona-postgresql-19.0.1.tar.gz percona-pg_tde19-2.3.0.tar.gz pgtde-pg-config percona-postgis-3.7.0.tar.gz percona-pgvector_19-0.8.7.tar.gz percona-wal2json-2.7.tar.gz percona-pg_repack-1.5.3.tar.gz percona-pgaudit-19.0.tar.gz percona-pgaudit19_set_user-4.3.0.tar.gz percona-pg_stat_monitor-2.4.1.tar.gz percona-pg_gather-33.tar.gz pgtde-sfcgal-config pgtde-19.0.sources.sha256 percona-address-standardizer19-3.7.0.tar.gz percona-postgis-tiger-geocoder19-2025.2.tar.gz percona-postgresql-18.7.1.tar.gz percona-pg_tde18-2.2.2.tar.gz percona-postgis-3.5.7.tar.gz percona-pgvector_18-0.8.7.tar.gz percona-pgaudit-18.0.tar.gz percona-pgaudit18_set_user-4.3.0.tar.gz percona-pg_stat_monitor-2.4.0.tar.gz pgtde-18.7.sources.sha256</div>
+    <div class="ext-card__desc">percona-postgresql-19.0.1.tar.gz percona-pg_tde19-2.3.0.tar.gz pgtde-pg-config percona-postgis-3.7.0.tar.gz percona-pgvector_19-0.8.7.tar.gz percona-wal2json-2.7.tar.gz percona-pg_repack-1.5.3.tar.gz percona-pgaudit-19.0.tar.gz percona-pgaudit19_set_user-4.3.0.tar.gz percona-pg_stat_monitor-2.4.1.tar.gz percona-pg_gather-33.tar.gz pgtde-sfcgal-config pgtde-19.0.sources.sha256 percona-address-standardizer19-3.7.0.tar.gz percona-postgis-tiger-geocoder19-2025.2.tar.gz percona-postgresql-18.7.1.tar.gz percona-pg_tde18-2.2.2.tar.gz percona-postgis-3.5.7.tar.gz percona-pgvector_18-0.8.7.tar.gz percona-pgaudit-18.0.tar.gz percona-pgaudit18_set_user-4.3.0.tar.gz percona-pg_stat_monitor-2.4.0.tar.gz pgtde-18.7.sources.sha256</div>
   </a>
 </div>
 
@@ -38,7 +38,7 @@ weight: 7500
 {.ext-table .ext-table--rel}
 
 
-> Percona PG18.6 bundles pg_tde 2.2.2. Preload required.
+> Requires the Percona kernel and pg_tde preload.
 
 
 ## 版本
@@ -46,8 +46,8 @@ weight: 7500
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.3.0` | {{< pgvers "19,18" >}} | `pg_tde` | - |
-| [**RPM**](/ext/rpm#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `18.6` | {{< pgvers "18" >}} | `pgtde-$v` | - |
-| [**DEB**](/ext/deb#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `18.6` | {{< pgvers "18" >}} | `pgtde-$v` | - |
+| [**RPM**](/ext/rpm#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `19.0` | {{< pgvers "19,18" >}} | `pgtde-$v` | - |
+| [**DEB**](/ext/deb#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `19.0` | {{< pgvers "19,18" >}} | `pgtde-$v` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,36 +55,50 @@ weight: 7500
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| el9.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| el9.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| el10.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| el10.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d12.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d12.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d13.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d13.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u22.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u22.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u24.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u24.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u26.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u26.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el9.x86_64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el9.aarch64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el10.x86_64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el10.aarch64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d12.x86_64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d12.aarch64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d13.x86_64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d13.aarch64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u22.x86_64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u22.aarch64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u24.x86_64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u24.aarch64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u26.x86_64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u26.aarch64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+@ el9.x86_64 19 pgtde-19 pgtde-19-19.0-1PGSTY.el9.x86_64.rpm pigsty 19.0 21.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgtde-19-19.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pgtde-19 pgtde-19-19.0-1PGSTY.el9.aarch64.rpm pigsty 19.0 21.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgtde-19-19.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pgtde-19 pgtde-19-19.0-1PGSTY.el10.x86_64.rpm pigsty 19.0 21.6MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgtde-19-19.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pgtde-19 pgtde-19-19.0-1PGSTY.el10.aarch64.rpm pigsty 19.0 21.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgtde-19-19.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 pgtde-19 pgtde-19_19.0-1PGSTY~bookworm_amd64.deb pigsty 19.0 21.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgtde-19/pgtde-19_19.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 pgtde-19 pgtde-19_19.0-1PGSTY~bookworm_arm64.deb pigsty 19.0 20.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgtde-19/pgtde-19_19.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 pgtde-19 pgtde-19_19.0-1PGSTY~trixie_amd64.deb pigsty 19.0 19.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgtde-19/pgtde-19_19.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 pgtde-19 pgtde-19_19.0-1PGSTY~trixie_arm64.deb pigsty 19.0 19.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgtde-19/pgtde-19_19.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 pgtde-19 pgtde-19_19.0-1PGSTY~jammy_amd64.deb pigsty 19.0 22.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgtde-19/pgtde-19_19.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 pgtde-19 pgtde-19_19.0-1PGSTY~jammy_arm64.deb pigsty 19.0 22.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgtde-19/pgtde-19_19.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 pgtde-19 pgtde-19_19.0-1PGSTY~noble_amd64.deb pigsty 19.0 21.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgtde-19/pgtde-19_19.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 pgtde-19 pgtde-19_19.0-1PGSTY~noble_arm64.deb pigsty 19.0 21.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgtde-19/pgtde-19_19.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 pgtde-19 pgtde-19_19.0-1PGSTY~resolute_amd64.deb pigsty 19.0 21.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgtde-19/pgtde-19_19.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 pgtde-19 pgtde-19_19.0-1PGSTY~resolute_arm64.deb pigsty 19.0 20.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgtde-19/pgtde-19_19.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pgtde-18 pgtde-18-18.6-1PGSTY.el8.x86_64.rpm pigsty 18.6 21.9MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgtde-18-18.6-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pgtde-18 pgtde-18-18.6-1PGSTY.el8.aarch64.rpm pigsty 18.6 21.4MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgtde-18-18.6-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pgtde-18 pgtde-18-18.6-1PGSTY.el9.x86_64.rpm pigsty 18.6 20.6MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgtde-18-18.6-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pgtde-18 pgtde-18-18.6-1PGSTY.el9.aarch64.rpm pigsty 18.6 20.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgtde-18-18.6-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pgtde-18 pgtde-18-18.6-1PGSTY.el10.x86_64.rpm pigsty 18.6 20.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgtde-18-18.6-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pgtde-18 pgtde-18-18.6-1PGSTY.el10.aarch64.rpm pigsty 18.6 20.4MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgtde-18-18.6-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 pgtde-18 pgtde-18_18.6-1PGSTY~bookworm_amd64.deb pigsty 18.6 20.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgtde-18/pgtde-18_18.6-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 pgtde-18 pgtde-18_18.6-1PGSTY~bookworm_arm64.deb pigsty 18.6 19.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgtde-18/pgtde-18_18.6-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 pgtde-18 pgtde-18_18.6-1PGSTY~trixie_amd64.deb pigsty 18.6 18.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgtde-18/pgtde-18_18.6-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 pgtde-18 pgtde-18_18.6-1PGSTY~trixie_arm64.deb pigsty 18.6 18.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgtde-18/pgtde-18_18.6-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 pgtde-18 pgtde-18_18.6-1PGSTY~jammy_amd64.deb pigsty 18.6 22.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgtde-18/pgtde-18_18.6-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 pgtde-18 pgtde-18_18.6-1PGSTY~jammy_arm64.deb pigsty 18.6 21.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgtde-18/pgtde-18_18.6-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 pgtde-18 pgtde-18_18.6-1PGSTY~noble_amd64.deb pigsty 18.6 20.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgtde-18/pgtde-18_18.6-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 pgtde-18 pgtde-18_18.6-1PGSTY~noble_arm64.deb pigsty 18.6 20.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgtde-18/pgtde-18_18.6-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 pgtde-18 pgtde-18_18.6-1PGSTY~resolute_amd64.deb pigsty 18.6 20.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgtde-18/pgtde-18_18.6-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 pgtde-18 pgtde-18_18.6-1PGSTY~resolute_arm64.deb pigsty 18.6 19.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgtde-18/pgtde-18_18.6-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pgtde-18 pgtde-18-18.7-1PGSTY.el9.x86_64.rpm pigsty 18.7 20.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgtde-18-18.7-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pgtde-18 pgtde-18-18.7-1PGSTY.el9.aarch64.rpm pigsty 18.7 20.4MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgtde-18-18.7-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pgtde-18 pgtde-18-18.7-1PGSTY.el10.x86_64.rpm pigsty 18.7 20.9MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgtde-18-18.7-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pgtde-18 pgtde-18-18.7-1PGSTY.el10.aarch64.rpm pigsty 18.7 20.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgtde-18-18.7-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 pgtde-18 pgtde-18_18.7-1PGSTY~bookworm_amd64.deb pigsty 18.7 20.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgtde-18/pgtde-18_18.7-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 pgtde-18 pgtde-18_18.7-1PGSTY~bookworm_arm64.deb pigsty 18.7 19.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgtde-18/pgtde-18_18.7-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 pgtde-18 pgtde-18_18.7-1PGSTY~trixie_amd64.deb pigsty 18.7 18.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgtde-18/pgtde-18_18.7-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 pgtde-18 pgtde-18_18.7-1PGSTY~trixie_arm64.deb pigsty 18.7 18.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgtde-18/pgtde-18_18.7-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 pgtde-18 pgtde-18_18.7-1PGSTY~jammy_amd64.deb pigsty 18.7 22.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgtde-18/pgtde-18_18.7-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 pgtde-18 pgtde-18_18.7-1PGSTY~jammy_arm64.deb pigsty 18.7 22.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgtde-18/pgtde-18_18.7-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 pgtde-18 pgtde-18_18.7-1PGSTY~noble_amd64.deb pigsty 18.7 20.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgtde-18/pgtde-18_18.7-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 pgtde-18 pgtde-18_18.7-1PGSTY~noble_arm64.deb pigsty 18.7 20.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgtde-18/pgtde-18_18.7-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 pgtde-18 pgtde-18_18.7-1PGSTY~resolute_amd64.deb pigsty 18.7 20.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgtde-18/pgtde-18_18.7-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 pgtde-18 pgtde-18_18.7-1PGSTY~resolute_arm64.deb pigsty 18.7 20.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgtde-18/pgtde-18_18.7-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -107,7 +121,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_tde;          # 当前活跃 PG 版本安装
+pig install pg_tde
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -128,7 +142,7 @@ apt install -y pgtde-18   # PG 18
 
 **预加载配置**：
 
-```bash
+```ini
 shared_preload_libraries = 'pg_tde';
 ```
 

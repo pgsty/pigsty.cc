@@ -46,8 +46,8 @@ weight: 4180
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#util) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.2.1` | {{< pgvers "19,18,17,16,15" >}} | `pg_smtp_client` | - |
-| [**RPM**](/ext/rpm#util) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.2.1` | {{< pgvers "18,17,16,15" >}} | `pg_smtp_client_$v` | - |
-| [**DEB**](/ext/deb#util) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.2.1` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pg-smtp-client` | - |
+| [**RPM**](/ext/rpm#util) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.2.1` | {{< pgvers "19,18,17,16,15" >}} | `pg_smtp_client_$v` | - |
+| [**DEB**](/ext/deb#util) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.2.1` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-smtp-client` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,84 +55,98 @@ weight: 4180
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 | AVAIL PIGSTY 0.2.1 1 |
+@ el9.x86_64 19 pg_smtp_client_19 pg_smtp_client_19-0.2.1-4PGSTY.el9.x86_64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_smtp_client_19-0.2.1-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_smtp_client_19 pg_smtp_client_19-0.2.1-4PGSTY.el9.aarch64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_smtp_client_19-0.2.1-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_smtp_client_19 pg_smtp_client_19-0.2.1-4PGSTY.el10.x86_64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_smtp_client_19-0.2.1-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_smtp_client_19 pg_smtp_client_19-0.2.1-4PGSTY.el10.aarch64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_smtp_client_19-0.2.1-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-smtp-client postgresql-19-pg-smtp-client_0.2.1-4PGSTY~bookworm_amd64.deb pigsty 0.2.1 931.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-smtp-client/postgresql-19-pg-smtp-client_0.2.1-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-smtp-client postgresql-19-pg-smtp-client_0.2.1-4PGSTY~bookworm_arm64.deb pigsty 0.2.1 817.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-smtp-client/postgresql-19-pg-smtp-client_0.2.1-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-smtp-client postgresql-19-pg-smtp-client_0.2.1-4PGSTY~trixie_amd64.deb pigsty 0.2.1 931.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-smtp-client/postgresql-19-pg-smtp-client_0.2.1-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-smtp-client postgresql-19-pg-smtp-client_0.2.1-4PGSTY~trixie_arm64.deb pigsty 0.2.1 818.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-smtp-client/postgresql-19-pg-smtp-client_0.2.1-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-smtp-client postgresql-19-pg-smtp-client_0.2.1-4PGSTY~jammy_amd64.deb pigsty 0.2.1 1.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-smtp-client/postgresql-19-pg-smtp-client_0.2.1-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-smtp-client postgresql-19-pg-smtp-client_0.2.1-4PGSTY~jammy_arm64.deb pigsty 0.2.1 968.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-smtp-client/postgresql-19-pg-smtp-client_0.2.1-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-smtp-client postgresql-19-pg-smtp-client_0.2.1-4PGSTY~noble_amd64.deb pigsty 0.2.1 1.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-smtp-client/postgresql-19-pg-smtp-client_0.2.1-4PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-smtp-client postgresql-19-pg-smtp-client_0.2.1-4PGSTY~noble_arm64.deb pigsty 0.2.1 957.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-smtp-client/postgresql-19-pg-smtp-client_0.2.1-4PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-smtp-client postgresql-19-pg-smtp-client_0.2.1-4PGSTY~resolute_amd64.deb pigsty 0.2.1 1019.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-smtp-client/postgresql-19-pg-smtp-client_0.2.1-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-smtp-client postgresql-19-pg-smtp-client_0.2.1-4PGSTY~resolute_arm64.deb pigsty 0.2.1 954.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-smtp-client/postgresql-19-pg-smtp-client_0.2.1-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_smtp_client_18 pg_smtp_client_18-0.2.1-3PIGSTY.el8.x86_64.rpm pigsty 0.2.1 1.2MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_smtp_client_18-0.2.1-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_smtp_client_18 pg_smtp_client_18-0.2.1-3PIGSTY.el8.aarch64.rpm pigsty 0.2.1 1.1MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_smtp_client_18-0.2.1-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_smtp_client_18 pg_smtp_client_18-0.2.1-3PIGSTY.el9.x86_64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_smtp_client_18-0.2.1-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_smtp_client_18 pg_smtp_client_18-0.2.1-3PIGSTY.el9.aarch64.rpm pigsty 0.2.1 1.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_smtp_client_18-0.2.1-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_smtp_client_18 pg_smtp_client_18-0.2.1-3PIGSTY.el10.x86_64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_smtp_client_18-0.2.1-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_smtp_client_18 pg_smtp_client_18-0.2.1-3PIGSTY.el10.aarch64.rpm pigsty 0.2.1 1.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_smtp_client_18-0.2.1-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-smtp-client postgresql-18-pg-smtp-client_0.2.1-3PIGSTY~bookworm_amd64.deb pigsty 0.2.1 1011.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-smtp-client/postgresql-18-pg-smtp-client_0.2.1-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-smtp-client postgresql-18-pg-smtp-client_0.2.1-3PIGSTY~bookworm_arm64.deb pigsty 0.2.1 862.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-smtp-client/postgresql-18-pg-smtp-client_0.2.1-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-smtp-client postgresql-18-pg-smtp-client_0.2.1-3PIGSTY~trixie_amd64.deb pigsty 0.2.1 1011.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-smtp-client/postgresql-18-pg-smtp-client_0.2.1-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-smtp-client postgresql-18-pg-smtp-client_0.2.1-3PIGSTY~trixie_arm64.deb pigsty 0.2.1 862.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-smtp-client/postgresql-18-pg-smtp-client_0.2.1-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-smtp-client postgresql-18-pg-smtp-client_0.2.1-3PIGSTY~jammy_amd64.deb pigsty 0.2.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-smtp-client/postgresql-18-pg-smtp-client_0.2.1-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-smtp-client postgresql-18-pg-smtp-client_0.2.1-3PIGSTY~jammy_arm64.deb pigsty 0.2.1 1019.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-smtp-client/postgresql-18-pg-smtp-client_0.2.1-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-smtp-client postgresql-18-pg-smtp-client_0.2.1-3PIGSTY~noble_amd64.deb pigsty 0.2.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-smtp-client/postgresql-18-pg-smtp-client_0.2.1-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-smtp-client postgresql-18-pg-smtp-client_0.2.1-3PIGSTY~noble_arm64.deb pigsty 0.2.1 1006.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-smtp-client/postgresql-18-pg-smtp-client_0.2.1-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-smtp-client postgresql-18-pg-smtp-client_0.2.1-3PIGSTY~resolute_amd64.deb pigsty 0.2.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-smtp-client/postgresql-18-pg-smtp-client_0.2.1-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-smtp-client postgresql-18-pg-smtp-client_0.2.1-3PIGSTY~resolute_arm64.deb pigsty 0.2.1 1003.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-smtp-client/postgresql-18-pg-smtp-client_0.2.1-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_smtp_client_18 pg_smtp_client_18-0.2.1-4PGSTY.el9.x86_64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_smtp_client_18-0.2.1-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_smtp_client_18 pg_smtp_client_18-0.2.1-4PGSTY.el9.aarch64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_smtp_client_18-0.2.1-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_smtp_client_18 pg_smtp_client_18-0.2.1-4PGSTY.el10.x86_64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_smtp_client_18-0.2.1-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_smtp_client_18 pg_smtp_client_18-0.2.1-4PGSTY.el10.aarch64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_smtp_client_18-0.2.1-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-smtp-client postgresql-18-pg-smtp-client_0.2.1-4PGSTY~bookworm_amd64.deb pigsty 0.2.1 928.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-smtp-client/postgresql-18-pg-smtp-client_0.2.1-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-smtp-client postgresql-18-pg-smtp-client_0.2.1-4PGSTY~bookworm_arm64.deb pigsty 0.2.1 816.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-smtp-client/postgresql-18-pg-smtp-client_0.2.1-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-smtp-client postgresql-18-pg-smtp-client_0.2.1-4PGSTY~trixie_amd64.deb pigsty 0.2.1 929.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-smtp-client/postgresql-18-pg-smtp-client_0.2.1-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-smtp-client postgresql-18-pg-smtp-client_0.2.1-4PGSTY~trixie_arm64.deb pigsty 0.2.1 816.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-smtp-client/postgresql-18-pg-smtp-client_0.2.1-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-smtp-client postgresql-18-pg-smtp-client_0.2.1-4PGSTY~jammy_amd64.deb pigsty 0.2.1 1.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-smtp-client/postgresql-18-pg-smtp-client_0.2.1-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-smtp-client postgresql-18-pg-smtp-client_0.2.1-4PGSTY~jammy_arm64.deb pigsty 0.2.1 966.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-smtp-client/postgresql-18-pg-smtp-client_0.2.1-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-smtp-client postgresql-18-pg-smtp-client_0.2.1-4PGSTY~noble_amd64.deb pigsty 0.2.1 1023.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-smtp-client/postgresql-18-pg-smtp-client_0.2.1-4PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-smtp-client postgresql-18-pg-smtp-client_0.2.1-4PGSTY~noble_arm64.deb pigsty 0.2.1 954.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-smtp-client/postgresql-18-pg-smtp-client_0.2.1-4PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-smtp-client postgresql-18-pg-smtp-client_0.2.1-4PGSTY~resolute_amd64.deb pigsty 0.2.1 1015.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-smtp-client/postgresql-18-pg-smtp-client_0.2.1-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-smtp-client postgresql-18-pg-smtp-client_0.2.1-4PGSTY~resolute_arm64.deb pigsty 0.2.1 951.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-smtp-client/postgresql-18-pg-smtp-client_0.2.1-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_smtp_client_17 pg_smtp_client_17-0.2.1-3PIGSTY.el8.x86_64.rpm pigsty 0.2.1 1.2MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_smtp_client_17-0.2.1-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_smtp_client_17 pg_smtp_client_17-0.2.1-3PIGSTY.el8.aarch64.rpm pigsty 0.2.1 1.1MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_smtp_client_17-0.2.1-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_smtp_client_17 pg_smtp_client_17-0.2.1-3PIGSTY.el9.x86_64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_smtp_client_17-0.2.1-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_smtp_client_17 pg_smtp_client_17-0.2.1-3PIGSTY.el9.aarch64.rpm pigsty 0.2.1 1.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_smtp_client_17-0.2.1-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_smtp_client_17 pg_smtp_client_17-0.2.1-3PIGSTY.el10.x86_64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_smtp_client_17-0.2.1-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_smtp_client_17 pg_smtp_client_17-0.2.1-3PIGSTY.el10.aarch64.rpm pigsty 0.2.1 1.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_smtp_client_17-0.2.1-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-smtp-client postgresql-17-pg-smtp-client_0.2.1-3PIGSTY~bookworm_amd64.deb pigsty 0.2.1 1009.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-smtp-client/postgresql-17-pg-smtp-client_0.2.1-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-smtp-client postgresql-17-pg-smtp-client_0.2.1-3PIGSTY~bookworm_arm64.deb pigsty 0.2.1 860.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-smtp-client/postgresql-17-pg-smtp-client_0.2.1-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-smtp-client postgresql-17-pg-smtp-client_0.2.1-3PIGSTY~trixie_amd64.deb pigsty 0.2.1 1010.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-smtp-client/postgresql-17-pg-smtp-client_0.2.1-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-smtp-client postgresql-17-pg-smtp-client_0.2.1-3PIGSTY~trixie_arm64.deb pigsty 0.2.1 860.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-smtp-client/postgresql-17-pg-smtp-client_0.2.1-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-smtp-client postgresql-17-pg-smtp-client_0.2.1-3PIGSTY~jammy_amd64.deb pigsty 0.2.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-smtp-client/postgresql-17-pg-smtp-client_0.2.1-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-smtp-client postgresql-17-pg-smtp-client_0.2.1-3PIGSTY~jammy_arm64.deb pigsty 0.2.1 1018.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-smtp-client/postgresql-17-pg-smtp-client_0.2.1-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-smtp-client postgresql-17-pg-smtp-client_0.2.1-3PIGSTY~noble_amd64.deb pigsty 0.2.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-smtp-client/postgresql-17-pg-smtp-client_0.2.1-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-smtp-client postgresql-17-pg-smtp-client_0.2.1-3PIGSTY~noble_arm64.deb pigsty 0.2.1 1005.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-smtp-client/postgresql-17-pg-smtp-client_0.2.1-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-smtp-client postgresql-17-pg-smtp-client_0.2.1-3PIGSTY~resolute_amd64.deb pigsty 0.2.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-smtp-client/postgresql-17-pg-smtp-client_0.2.1-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-smtp-client postgresql-17-pg-smtp-client_0.2.1-3PIGSTY~resolute_arm64.deb pigsty 0.2.1 1001.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-smtp-client/postgresql-17-pg-smtp-client_0.2.1-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_smtp_client_17 pg_smtp_client_17-0.2.1-4PGSTY.el9.x86_64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_smtp_client_17-0.2.1-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_smtp_client_17 pg_smtp_client_17-0.2.1-4PGSTY.el9.aarch64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_smtp_client_17-0.2.1-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_smtp_client_17 pg_smtp_client_17-0.2.1-4PGSTY.el10.x86_64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_smtp_client_17-0.2.1-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_smtp_client_17 pg_smtp_client_17-0.2.1-4PGSTY.el10.aarch64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_smtp_client_17-0.2.1-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-smtp-client postgresql-17-pg-smtp-client_0.2.1-4PGSTY~bookworm_amd64.deb pigsty 0.2.1 926.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-smtp-client/postgresql-17-pg-smtp-client_0.2.1-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-smtp-client postgresql-17-pg-smtp-client_0.2.1-4PGSTY~bookworm_arm64.deb pigsty 0.2.1 813.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-smtp-client/postgresql-17-pg-smtp-client_0.2.1-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-smtp-client postgresql-17-pg-smtp-client_0.2.1-4PGSTY~trixie_amd64.deb pigsty 0.2.1 926.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-smtp-client/postgresql-17-pg-smtp-client_0.2.1-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-smtp-client postgresql-17-pg-smtp-client_0.2.1-4PGSTY~trixie_arm64.deb pigsty 0.2.1 814.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-smtp-client/postgresql-17-pg-smtp-client_0.2.1-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-smtp-client postgresql-17-pg-smtp-client_0.2.1-4PGSTY~jammy_amd64.deb pigsty 0.2.1 1.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-smtp-client/postgresql-17-pg-smtp-client_0.2.1-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-smtp-client postgresql-17-pg-smtp-client_0.2.1-4PGSTY~jammy_arm64.deb pigsty 0.2.1 962.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-smtp-client/postgresql-17-pg-smtp-client_0.2.1-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-smtp-client postgresql-17-pg-smtp-client_0.2.1-4PGSTY~noble_amd64.deb pigsty 0.2.1 1021.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-smtp-client/postgresql-17-pg-smtp-client_0.2.1-4PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-smtp-client postgresql-17-pg-smtp-client_0.2.1-4PGSTY~noble_arm64.deb pigsty 0.2.1 951.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-smtp-client/postgresql-17-pg-smtp-client_0.2.1-4PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-smtp-client postgresql-17-pg-smtp-client_0.2.1-4PGSTY~resolute_amd64.deb pigsty 0.2.1 1013.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-smtp-client/postgresql-17-pg-smtp-client_0.2.1-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-smtp-client postgresql-17-pg-smtp-client_0.2.1-4PGSTY~resolute_arm64.deb pigsty 0.2.1 949.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-smtp-client/postgresql-17-pg-smtp-client_0.2.1-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_smtp_client_16 pg_smtp_client_16-0.2.1-3PIGSTY.el8.x86_64.rpm pigsty 0.2.1 1.2MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_smtp_client_16-0.2.1-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_smtp_client_16 pg_smtp_client_16-0.2.1-3PIGSTY.el8.aarch64.rpm pigsty 0.2.1 1.1MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_smtp_client_16-0.2.1-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_smtp_client_16 pg_smtp_client_16-0.2.1-3PIGSTY.el9.x86_64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_smtp_client_16-0.2.1-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_smtp_client_16 pg_smtp_client_16-0.2.1-3PIGSTY.el9.aarch64.rpm pigsty 0.2.1 1.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_smtp_client_16-0.2.1-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_smtp_client_16 pg_smtp_client_16-0.2.1-3PIGSTY.el10.x86_64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_smtp_client_16-0.2.1-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_smtp_client_16 pg_smtp_client_16-0.2.1-3PIGSTY.el10.aarch64.rpm pigsty 0.2.1 1.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_smtp_client_16-0.2.1-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-smtp-client postgresql-16-pg-smtp-client_0.2.1-3PIGSTY~bookworm_amd64.deb pigsty 0.2.1 1009.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-smtp-client/postgresql-16-pg-smtp-client_0.2.1-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-smtp-client postgresql-16-pg-smtp-client_0.2.1-3PIGSTY~bookworm_arm64.deb pigsty 0.2.1 859.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-smtp-client/postgresql-16-pg-smtp-client_0.2.1-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-smtp-client postgresql-16-pg-smtp-client_0.2.1-3PIGSTY~trixie_amd64.deb pigsty 0.2.1 1008.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-smtp-client/postgresql-16-pg-smtp-client_0.2.1-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-smtp-client postgresql-16-pg-smtp-client_0.2.1-3PIGSTY~trixie_arm64.deb pigsty 0.2.1 860.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-smtp-client/postgresql-16-pg-smtp-client_0.2.1-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-smtp-client postgresql-16-pg-smtp-client_0.2.1-3PIGSTY~jammy_amd64.deb pigsty 0.2.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-smtp-client/postgresql-16-pg-smtp-client_0.2.1-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-smtp-client postgresql-16-pg-smtp-client_0.2.1-3PIGSTY~jammy_arm64.deb pigsty 0.2.1 1017.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-smtp-client/postgresql-16-pg-smtp-client_0.2.1-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-smtp-client postgresql-16-pg-smtp-client_0.2.1-3PIGSTY~noble_amd64.deb pigsty 0.2.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-smtp-client/postgresql-16-pg-smtp-client_0.2.1-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-smtp-client postgresql-16-pg-smtp-client_0.2.1-3PIGSTY~noble_arm64.deb pigsty 0.2.1 1003.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-smtp-client/postgresql-16-pg-smtp-client_0.2.1-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-smtp-client postgresql-16-pg-smtp-client_0.2.1-3PIGSTY~resolute_amd64.deb pigsty 0.2.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-smtp-client/postgresql-16-pg-smtp-client_0.2.1-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-smtp-client postgresql-16-pg-smtp-client_0.2.1-3PIGSTY~resolute_arm64.deb pigsty 0.2.1 1001.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-smtp-client/postgresql-16-pg-smtp-client_0.2.1-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_smtp_client_16 pg_smtp_client_16-0.2.1-4PGSTY.el9.x86_64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_smtp_client_16-0.2.1-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_smtp_client_16 pg_smtp_client_16-0.2.1-4PGSTY.el9.aarch64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_smtp_client_16-0.2.1-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_smtp_client_16 pg_smtp_client_16-0.2.1-4PGSTY.el10.x86_64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_smtp_client_16-0.2.1-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_smtp_client_16 pg_smtp_client_16-0.2.1-4PGSTY.el10.aarch64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_smtp_client_16-0.2.1-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-smtp-client postgresql-16-pg-smtp-client_0.2.1-4PGSTY~bookworm_amd64.deb pigsty 0.2.1 925.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-smtp-client/postgresql-16-pg-smtp-client_0.2.1-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-smtp-client postgresql-16-pg-smtp-client_0.2.1-4PGSTY~bookworm_arm64.deb pigsty 0.2.1 812.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-smtp-client/postgresql-16-pg-smtp-client_0.2.1-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-smtp-client postgresql-16-pg-smtp-client_0.2.1-4PGSTY~trixie_amd64.deb pigsty 0.2.1 925.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-smtp-client/postgresql-16-pg-smtp-client_0.2.1-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-smtp-client postgresql-16-pg-smtp-client_0.2.1-4PGSTY~trixie_arm64.deb pigsty 0.2.1 813.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-smtp-client/postgresql-16-pg-smtp-client_0.2.1-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-smtp-client postgresql-16-pg-smtp-client_0.2.1-4PGSTY~jammy_amd64.deb pigsty 0.2.1 1.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-smtp-client/postgresql-16-pg-smtp-client_0.2.1-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-smtp-client postgresql-16-pg-smtp-client_0.2.1-4PGSTY~jammy_arm64.deb pigsty 0.2.1 961.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-smtp-client/postgresql-16-pg-smtp-client_0.2.1-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-smtp-client postgresql-16-pg-smtp-client_0.2.1-4PGSTY~noble_amd64.deb pigsty 0.2.1 1019.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-smtp-client/postgresql-16-pg-smtp-client_0.2.1-4PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-smtp-client postgresql-16-pg-smtp-client_0.2.1-4PGSTY~noble_arm64.deb pigsty 0.2.1 950.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-smtp-client/postgresql-16-pg-smtp-client_0.2.1-4PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-smtp-client postgresql-16-pg-smtp-client_0.2.1-4PGSTY~resolute_amd64.deb pigsty 0.2.1 1012.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-smtp-client/postgresql-16-pg-smtp-client_0.2.1-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-smtp-client postgresql-16-pg-smtp-client_0.2.1-4PGSTY~resolute_arm64.deb pigsty 0.2.1 948.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-smtp-client/postgresql-16-pg-smtp-client_0.2.1-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_smtp_client_15 pg_smtp_client_15-0.2.1-3PIGSTY.el8.x86_64.rpm pigsty 0.2.1 1.2MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_smtp_client_15-0.2.1-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pg_smtp_client_15 pg_smtp_client_15-0.2.1-3PIGSTY.el8.aarch64.rpm pigsty 0.2.1 1.1MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_smtp_client_15-0.2.1-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_smtp_client_15 pg_smtp_client_15-0.2.1-3PIGSTY.el9.x86_64.rpm pigsty 0.2.1 1.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_smtp_client_15-0.2.1-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_smtp_client_15 pg_smtp_client_15-0.2.1-3PIGSTY.el9.aarch64.rpm pigsty 0.2.1 1.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_smtp_client_15-0.2.1-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_smtp_client_15 pg_smtp_client_15-0.2.1-3PIGSTY.el10.x86_64.rpm pigsty 0.2.1 1.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_smtp_client_15-0.2.1-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_smtp_client_15 pg_smtp_client_15-0.2.1-3PIGSTY.el10.aarch64.rpm pigsty 0.2.1 1.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_smtp_client_15-0.2.1-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pg-smtp-client postgresql-15-pg-smtp-client_0.2.1-3PIGSTY~bookworm_amd64.deb pigsty 0.2.1 1002.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-smtp-client/postgresql-15-pg-smtp-client_0.2.1-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pg-smtp-client postgresql-15-pg-smtp-client_0.2.1-3PIGSTY~bookworm_arm64.deb pigsty 0.2.1 855.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-smtp-client/postgresql-15-pg-smtp-client_0.2.1-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pg-smtp-client postgresql-15-pg-smtp-client_0.2.1-3PIGSTY~trixie_amd64.deb pigsty 0.2.1 1001.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-smtp-client/postgresql-15-pg-smtp-client_0.2.1-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pg-smtp-client postgresql-15-pg-smtp-client_0.2.1-3PIGSTY~trixie_arm64.deb pigsty 0.2.1 855.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-smtp-client/postgresql-15-pg-smtp-client_0.2.1-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pg-smtp-client postgresql-15-pg-smtp-client_0.2.1-3PIGSTY~jammy_amd64.deb pigsty 0.2.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-smtp-client/postgresql-15-pg-smtp-client_0.2.1-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pg-smtp-client postgresql-15-pg-smtp-client_0.2.1-3PIGSTY~jammy_arm64.deb pigsty 0.2.1 1011.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-smtp-client/postgresql-15-pg-smtp-client_0.2.1-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pg-smtp-client postgresql-15-pg-smtp-client_0.2.1-3PIGSTY~noble_amd64.deb pigsty 0.2.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-smtp-client/postgresql-15-pg-smtp-client_0.2.1-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pg-smtp-client postgresql-15-pg-smtp-client_0.2.1-3PIGSTY~noble_arm64.deb pigsty 0.2.1 997.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-smtp-client/postgresql-15-pg-smtp-client_0.2.1-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pg-smtp-client postgresql-15-pg-smtp-client_0.2.1-3PIGSTY~resolute_amd64.deb pigsty 0.2.1 1.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-smtp-client/postgresql-15-pg-smtp-client_0.2.1-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pg-smtp-client postgresql-15-pg-smtp-client_0.2.1-3PIGSTY~resolute_arm64.deb pigsty 0.2.1 994.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-smtp-client/postgresql-15-pg-smtp-client_0.2.1-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pg_smtp_client_15 pg_smtp_client_15-0.2.1-4PGSTY.el9.x86_64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_smtp_client_15-0.2.1-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_smtp_client_15 pg_smtp_client_15-0.2.1-4PGSTY.el9.aarch64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_smtp_client_15-0.2.1-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_smtp_client_15 pg_smtp_client_15-0.2.1-4PGSTY.el10.x86_64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_smtp_client_15-0.2.1-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_smtp_client_15 pg_smtp_client_15-0.2.1-4PGSTY.el10.aarch64.rpm pigsty 0.2.1 1.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_smtp_client_15-0.2.1-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pg-smtp-client postgresql-15-pg-smtp-client_0.2.1-4PGSTY~bookworm_amd64.deb pigsty 0.2.1 922.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-smtp-client/postgresql-15-pg-smtp-client_0.2.1-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-smtp-client postgresql-15-pg-smtp-client_0.2.1-4PGSTY~bookworm_arm64.deb pigsty 0.2.1 810.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-smtp-client/postgresql-15-pg-smtp-client_0.2.1-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-smtp-client postgresql-15-pg-smtp-client_0.2.1-4PGSTY~trixie_amd64.deb pigsty 0.2.1 922.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-smtp-client/postgresql-15-pg-smtp-client_0.2.1-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-smtp-client postgresql-15-pg-smtp-client_0.2.1-4PGSTY~trixie_arm64.deb pigsty 0.2.1 811.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-smtp-client/postgresql-15-pg-smtp-client_0.2.1-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-smtp-client postgresql-15-pg-smtp-client_0.2.1-4PGSTY~jammy_amd64.deb pigsty 0.2.1 1.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-smtp-client/postgresql-15-pg-smtp-client_0.2.1-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-smtp-client postgresql-15-pg-smtp-client_0.2.1-4PGSTY~jammy_arm64.deb pigsty 0.2.1 960.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-smtp-client/postgresql-15-pg-smtp-client_0.2.1-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-smtp-client postgresql-15-pg-smtp-client_0.2.1-4PGSTY~noble_amd64.deb pigsty 0.2.1 1016.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-smtp-client/postgresql-15-pg-smtp-client_0.2.1-4PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-smtp-client postgresql-15-pg-smtp-client_0.2.1-4PGSTY~noble_arm64.deb pigsty 0.2.1 946.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-smtp-client/postgresql-15-pg-smtp-client_0.2.1-4PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-smtp-client postgresql-15-pg-smtp-client_0.2.1-4PGSTY~resolute_amd64.deb pigsty 0.2.1 1008.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-smtp-client/postgresql-15-pg-smtp-client_0.2.1-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-smtp-client postgresql-15-pg-smtp-client_0.2.1-4PGSTY~resolute_arm64.deb pigsty 0.2.1 945.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-smtp-client/postgresql-15-pg-smtp-client_0.2.1-4PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -155,7 +169,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_smtp_client;          # 当前活跃 PG 版本安装
+pig install pg_smtp_client
 ```
 
 ```bash {tab="pig" value="pig"}

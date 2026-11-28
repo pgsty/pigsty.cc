@@ -47,7 +47,7 @@ weight: 2710
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#feat) | <a class="ext-badge ext-badge--repo mixed" href="/ext/repo#mixed">MIXED</a> | `1.3.15` | {{< pgvers "19,18,17,16,15" >}} | `rum` | - |
 | [**RPM**](/ext/rpm#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.3.15` | {{< pgvers "19,18,17,16,15" >}} | `rum_$v` | - |
-| [**DEB**](/ext/deb#feat) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `1.3.15` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-rum` | - |
+| [**DEB**](/ext/deb#feat) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `1.3.15` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-rum` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -59,20 +59,30 @@ weight: 2710
 | el9.aarch64 | AVAIL PIGSTY 1.3.15 1 | AVAIL PIGSTY 1.3.15 1 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 1 |
 | el10.x86_64 | AVAIL PIGSTY 1.3.15 1 | AVAIL PIGSTY 1.3.15 1 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 1 |
 | el10.aarch64 | AVAIL PIGSTY 1.3.15 1 | AVAIL PIGSTY 1.3.15 1 | AVAIL PGDG 1.3.15 6 | AVAIL PGDG 1.3.15 6 | AVAIL PGDG 1.3.15 5 |
-| d12.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 |
-| d12.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 |
-| d13.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 |
-| d13.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 |
-| u22.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 |
-| u22.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 |
-| u24.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 |
-| u24.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 |
-| u26.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 |
-| u26.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 |
+| d12.x86_64 | AVAIL PIGSTY 1.3.15 1 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 |
+| d12.aarch64 | AVAIL PIGSTY 1.3.15 1 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 |
+| d13.x86_64 | AVAIL PIGSTY 1.3.15 1 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 |
+| d13.aarch64 | AVAIL PIGSTY 1.3.15 1 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 |
+| u22.x86_64 | AVAIL PIGSTY 1.3.15 1 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 |
+| u22.aarch64 | AVAIL PIGSTY 1.3.15 1 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 |
+| u24.x86_64 | AVAIL PIGSTY 1.3.15 1 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 |
+| u24.aarch64 | AVAIL PIGSTY 1.3.15 1 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 |
+| u26.x86_64 | AVAIL PIGSTY 1.3.15 1 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 |
+| u26.aarch64 | AVAIL PIGSTY 1.3.15 1 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 | AVAIL PGDG 1.3.15 2 |
 @ el9.x86_64 19 rum_19 rum_19-1.3.15-1PGSTY.el9.x86_64.rpm pigsty 1.3.15 253.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/rum_19-1.3.15-1PGSTY.el9.x86_64.rpm
 @ el9.aarch64 19 rum_19 rum_19-1.3.15-1PGSTY.el9.aarch64.rpm pigsty 1.3.15 247.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/rum_19-1.3.15-1PGSTY.el9.aarch64.rpm
 @ el10.x86_64 19 rum_19 rum_19-1.3.15-1PGSTY.el10.x86_64.rpm pigsty 1.3.15 255.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/rum_19-1.3.15-1PGSTY.el10.x86_64.rpm
 @ el10.aarch64 19 rum_19 rum_19-1.3.15-1PGSTY.el10.aarch64.rpm pigsty 1.3.15 249.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/rum_19-1.3.15-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-rum postgresql-19-rum_1.3.15-1PGSTY~bookworm_amd64.deb pigsty 1.3.15 235.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgresql-rum/postgresql-19-rum_1.3.15-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-rum postgresql-19-rum_1.3.15-1PGSTY~bookworm_arm64.deb pigsty 1.3.15 226.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgresql-rum/postgresql-19-rum_1.3.15-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-rum postgresql-19-rum_1.3.15-1PGSTY~trixie_amd64.deb pigsty 1.3.15 235.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/postgresql-rum/postgresql-19-rum_1.3.15-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-rum postgresql-19-rum_1.3.15-1PGSTY~trixie_arm64.deb pigsty 1.3.15 227.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/postgresql-rum/postgresql-19-rum_1.3.15-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-rum postgresql-19-rum_1.3.15-1PGSTY~jammy_amd64.deb pigsty 1.3.15 256.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/postgresql-rum/postgresql-19-rum_1.3.15-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-rum postgresql-19-rum_1.3.15-1PGSTY~jammy_arm64.deb pigsty 1.3.15 251.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/postgresql-rum/postgresql-19-rum_1.3.15-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-rum postgresql-19-rum_1.3.15-1PGSTY~noble_amd64.deb pigsty 1.3.15 246.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/postgresql-rum/postgresql-19-rum_1.3.15-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-rum postgresql-19-rum_1.3.15-1PGSTY~noble_arm64.deb pigsty 1.3.15 242.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/postgresql-rum/postgresql-19-rum_1.3.15-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-rum postgresql-19-rum_1.3.15-1PGSTY~resolute_amd64.deb pigsty 1.3.15 244.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/postgresql-rum/postgresql-19-rum_1.3.15-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-rum postgresql-19-rum_1.3.15-1PGSTY~resolute_arm64.deb pigsty 1.3.15 239.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/postgresql-rum/postgresql-19-rum_1.3.15-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 rum_18 rum_18-1.3.15-1PGSTY.el8.x86_64.rpm pigsty 1.3.15 251.3KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/rum_18-1.3.15-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 rum_18 rum_18-1.3.15-1PGSTY.el8.aarch64.rpm pigsty 1.3.15 243.2KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/rum_18-1.3.15-1PGSTY.el8.aarch64.rpm
 @ el9.x86_64 18 rum_18 rum_18-1.3.15-1PGSTY.el9.x86_64.rpm pigsty 1.3.15 252.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/rum_18-1.3.15-1PGSTY.el9.x86_64.rpm
@@ -221,10 +231,10 @@ weight: 2710
 
 ## 构建
 
-您可以使用 `pig build` 命令构建 `rum` 扩展的 RPM 包：
+您可以使用 `pig build` 命令构建 `rum` 扩展的 RPM / DEB 包：
 
 ```bash
-pig build pkg rum         # 构建 RPM 包
+pig build pkg rum         # 构建 RPM / DEB 包
 ```
 
 
@@ -239,7 +249,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install rum;          # 当前活跃 PG 版本安装
+pig install rum
 ```
 
 ```bash {tab="pig" value="pig"}

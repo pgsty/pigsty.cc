@@ -44,7 +44,7 @@ weight: 3650
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#type) | <a class="ext-badge ext-badge--repo mixed" href="/ext/repo#mixed">MIXED</a> | `1.5.2` | {{< pgvers "19,18,17,16,15" >}} | `pgsphere` | - |
 | [**RPM**](/ext/rpm#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.5.2` | {{< pgvers "19,18,17,16,15" >}} | `pgsphere_$v` | - |
-| [**DEB**](/ext/deb#type) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `1.5.2` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pgsphere` | - |
+| [**DEB**](/ext/deb#type) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `1.5.2` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pgsphere` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -56,44 +56,74 @@ weight: 3650
 | el9.aarch64 | AVAIL PIGSTY 1.5.2 1 | AVAIL PIGSTY 1.5.2 1 | AVAIL PIGSTY 1.5.2 1 | AVAIL PIGSTY 1.5.2 1 | AVAIL PIGSTY 1.5.2 1 |
 | el10.x86_64 | AVAIL PIGSTY 1.5.2 1 | AVAIL PIGSTY 1.5.2 1 | AVAIL PIGSTY 1.5.2 1 | AVAIL PIGSTY 1.5.2 1 | AVAIL PIGSTY 1.5.2 1 |
 | el10.aarch64 | AVAIL PIGSTY 1.5.2 1 | AVAIL PIGSTY 1.5.2 1 | AVAIL PIGSTY 1.5.2 1 | AVAIL PIGSTY 1.5.2 1 | AVAIL PIGSTY 1.5.2 1 |
-| d12.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 |
-| d12.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 |
-| d13.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 |
-| d13.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 |
-| u22.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 |
-| u22.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 |
-| u24.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 |
-| u24.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 |
-| u26.x86_64 | MISS PGDG - 0 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 |
-| u26.aarch64 | MISS PGDG - 0 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 2 |
+| d12.x86_64 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 |
+| d12.aarch64 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 |
+| d13.x86_64 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 |
+| d13.aarch64 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 |
+| u22.x86_64 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 |
+| u22.aarch64 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 |
+| u24.x86_64 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 |
+| u24.aarch64 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 |
+| u26.x86_64 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 |
+| u26.aarch64 | AVAIL PGDG 1.5.2 2 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 |
 @ el9.x86_64 19 pgsphere_19 pgsphere_19-1.5.2-1PGSTY.el9.x86_64.rpm pigsty 1.5.2 299.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgsphere_19-1.5.2-1PGSTY.el9.x86_64.rpm
 @ el9.aarch64 19 pgsphere_19 pgsphere_19-1.5.2-1PGSTY.el9.aarch64.rpm pigsty 1.5.2 299.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgsphere_19-1.5.2-1PGSTY.el9.aarch64.rpm
 @ el10.x86_64 19 pgsphere_19 pgsphere_19-1.5.2-1PGSTY.el10.x86_64.rpm pigsty 1.5.2 302.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgsphere_19-1.5.2-1PGSTY.el10.x86_64.rpm
 @ el10.aarch64 19 pgsphere_19 pgsphere_19-1.5.2-1PGSTY.el10.aarch64.rpm pigsty 1.5.2 304.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgsphere_19-1.5.2-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pgsphere postgresql-19-pgsphere_1.5.2-2.pgdg12+1_amd64.deb pgdg 1.5.2 405.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-19-pgsphere_1.5.2-2.pgdg12+1_amd64.deb
+@ d12.x86_64 19 postgresql-19-pgsphere postgresql-19-pgsphere_1.5.2-1PGSTY~bookworm_amd64.deb pigsty 1.5.2 405.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgsphere/postgresql-19-pgsphere_1.5.2-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pgsphere postgresql-19-pgsphere_1.5.2-2.pgdg12+1_arm64.deb pgdg 1.5.2 400.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-19-pgsphere_1.5.2-2.pgdg12+1_arm64.deb
+@ d12.aarch64 19 postgresql-19-pgsphere postgresql-19-pgsphere_1.5.2-1PGSTY~bookworm_arm64.deb pigsty 1.5.2 400.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgsphere/postgresql-19-pgsphere_1.5.2-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pgsphere postgresql-19-pgsphere_1.5.2-2.pgdg13+1_amd64.deb pgdg 1.5.2 405.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-19-pgsphere_1.5.2-2.pgdg13+1_amd64.deb
+@ d13.x86_64 19 postgresql-19-pgsphere postgresql-19-pgsphere_1.5.2-1PGSTY~trixie_amd64.deb pigsty 1.5.2 405.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgsphere/postgresql-19-pgsphere_1.5.2-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pgsphere postgresql-19-pgsphere_1.5.2-2.pgdg13+1_arm64.deb pgdg 1.5.2 403.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-19-pgsphere_1.5.2-2.pgdg13+1_arm64.deb
+@ d13.aarch64 19 postgresql-19-pgsphere postgresql-19-pgsphere_1.5.2-1PGSTY~trixie_arm64.deb pigsty 1.5.2 402.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgsphere/postgresql-19-pgsphere_1.5.2-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pgsphere postgresql-19-pgsphere_1.5.2-2.pgdg22.04+1_amd64.deb pgdg 1.5.2 414.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-19-pgsphere_1.5.2-2.pgdg22.04+1_amd64.deb
+@ u22.x86_64 19 postgresql-19-pgsphere postgresql-19-pgsphere_1.5.2-1PGSTY~jammy_amd64.deb pigsty 1.5.2 439.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgsphere/postgresql-19-pgsphere_1.5.2-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pgsphere postgresql-19-pgsphere_1.5.2-2.pgdg22.04+1_arm64.deb pgdg 1.5.2 407.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-19-pgsphere_1.5.2-2.pgdg22.04+1_arm64.deb
+@ u22.aarch64 19 postgresql-19-pgsphere postgresql-19-pgsphere_1.5.2-1PGSTY~jammy_arm64.deb pigsty 1.5.2 436.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgsphere/postgresql-19-pgsphere_1.5.2-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pgsphere postgresql-19-pgsphere_1.5.2-2.pgdg24.04+1_amd64.deb pgdg 1.5.2 406.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-19-pgsphere_1.5.2-2.pgdg24.04+1_amd64.deb
+@ u24.x86_64 19 postgresql-19-pgsphere postgresql-19-pgsphere_1.5.2-1PGSTY~noble_amd64.deb pigsty 1.5.2 428.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgsphere/postgresql-19-pgsphere_1.5.2-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pgsphere postgresql-19-pgsphere_1.5.2-2.pgdg24.04+1_arm64.deb pgdg 1.5.2 401.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-19-pgsphere_1.5.2-2.pgdg24.04+1_arm64.deb
+@ u24.aarch64 19 postgresql-19-pgsphere postgresql-19-pgsphere_1.5.2-1PGSTY~noble_arm64.deb pigsty 1.5.2 426.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgsphere/postgresql-19-pgsphere_1.5.2-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pgsphere postgresql-19-pgsphere_1.5.2-2.pgdg26.04+1_amd64.deb pgdg 1.5.2 403.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-19-pgsphere_1.5.2-2.pgdg26.04+1_amd64.deb
+@ u26.x86_64 19 postgresql-19-pgsphere postgresql-19-pgsphere_1.5.2-1PGSTY~resolute_amd64.deb pigsty 1.5.2 423.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgsphere/postgresql-19-pgsphere_1.5.2-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pgsphere postgresql-19-pgsphere_1.5.2-2.pgdg26.04+1_arm64.deb pgdg 1.5.2 400.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-19-pgsphere_1.5.2-2.pgdg26.04+1_arm64.deb
+@ u26.aarch64 19 postgresql-19-pgsphere postgresql-19-pgsphere_1.5.2-1PGSTY~resolute_arm64.deb pigsty 1.5.2 424.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgsphere/postgresql-19-pgsphere_1.5.2-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pgsphere_18 pgsphere_18-1.5.2-1PGSTY.el8.x86_64.rpm pigsty 1.5.2 293.2KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgsphere_18-1.5.2-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pgsphere_18 pgsphere_18-1.5.2-1PGSTY.el8.aarch64.rpm pigsty 1.5.2 290.0KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgsphere_18-1.5.2-1PGSTY.el8.aarch64.rpm
 @ el9.x86_64 18 pgsphere_18 pgsphere_18-1.5.2-1PGSTY.el9.x86_64.rpm pigsty 1.5.2 299.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgsphere_18-1.5.2-1PGSTY.el9.x86_64.rpm
 @ el9.aarch64 18 pgsphere_18 pgsphere_18-1.5.2-1PGSTY.el9.aarch64.rpm pigsty 1.5.2 299.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgsphere_18-1.5.2-1PGSTY.el9.aarch64.rpm
 @ el10.x86_64 18 pgsphere_18 pgsphere_18-1.5.2-1PGSTY.el10.x86_64.rpm pigsty 1.5.2 302.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgsphere_18-1.5.2-1PGSTY.el10.x86_64.rpm
 @ el10.aarch64 18 pgsphere_18 pgsphere_18-1.5.2-1PGSTY.el10.aarch64.rpm pigsty 1.5.2 304.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgsphere_18-1.5.2-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-2.pgdg12+1_amd64.deb pgdg 1.5.2 405.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-2.pgdg12+1_amd64.deb
 @ d12.x86_64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-1.pgdg12+2_amd64.deb pgdg 1.5.2 405.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-1.pgdg12+2_amd64.deb
 @ d12.x86_64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-1.pgdg12+1_amd64.deb pgdg 1.5.2 405.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-1.pgdg12+1_amd64.deb
+@ d12.aarch64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-2.pgdg12+1_arm64.deb pgdg 1.5.2 400.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-2.pgdg12+1_arm64.deb
 @ d12.aarch64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-1.pgdg12+2_arm64.deb pgdg 1.5.2 400.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-1.pgdg12+2_arm64.deb
 @ d12.aarch64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-1.pgdg12+1_arm64.deb pgdg 1.5.2 400.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-1.pgdg12+1_arm64.deb
+@ d13.x86_64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-2.pgdg13+1_amd64.deb pgdg 1.5.2 405.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-2.pgdg13+1_amd64.deb
 @ d13.x86_64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-1.pgdg13+2_amd64.deb pgdg 1.5.2 405.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-1.pgdg13+2_amd64.deb
 @ d13.x86_64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-1.pgdg13+1_amd64.deb pgdg 1.5.2 405.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-1.pgdg13+1_amd64.deb
+@ d13.aarch64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-2.pgdg13+1_arm64.deb pgdg 1.5.2 402.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-2.pgdg13+1_arm64.deb
 @ d13.aarch64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-1.pgdg13+2_arm64.deb pgdg 1.5.2 402.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-1.pgdg13+2_arm64.deb
 @ d13.aarch64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-1.pgdg13+1_arm64.deb pgdg 1.5.2 402.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-1.pgdg13+1_arm64.deb
+@ u22.x86_64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-2.pgdg22.04+1_amd64.deb pgdg 1.5.2 414.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-2.pgdg22.04+1_amd64.deb
 @ u22.x86_64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-1.pgdg22.04+2_amd64.deb pgdg 1.5.2 413.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-1.pgdg22.04+2_amd64.deb
 @ u22.x86_64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-1.pgdg22.04+1_amd64.deb pgdg 1.5.2 413.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-1.pgdg22.04+1_amd64.deb
+@ u22.aarch64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-2.pgdg22.04+1_arm64.deb pgdg 1.5.2 407.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-2.pgdg22.04+1_arm64.deb
 @ u22.aarch64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-1.pgdg22.04+2_arm64.deb pgdg 1.5.2 407.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-1.pgdg22.04+2_arm64.deb
 @ u22.aarch64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-1.pgdg22.04+1_arm64.deb pgdg 1.5.2 407.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-1.pgdg22.04+1_arm64.deb
+@ u24.x86_64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-2.pgdg24.04+1_amd64.deb pgdg 1.5.2 406.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-2.pgdg24.04+1_amd64.deb
 @ u24.x86_64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-1.pgdg24.04+2_amd64.deb pgdg 1.5.2 406.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-1.pgdg24.04+2_amd64.deb
 @ u24.x86_64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-1.pgdg24.04+1_amd64.deb pgdg 1.5.2 406.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-1.pgdg24.04+1_amd64.deb
+@ u24.aarch64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-2.pgdg24.04+1_arm64.deb pgdg 1.5.2 401.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-2.pgdg24.04+1_arm64.deb
 @ u24.aarch64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-1.pgdg24.04+2_arm64.deb pgdg 1.5.2 401.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-1.pgdg24.04+2_arm64.deb
 @ u24.aarch64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-1.pgdg24.04+1_arm64.deb pgdg 1.5.2 401.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-1.pgdg24.04+1_arm64.deb
+@ u26.x86_64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-2.pgdg26.04+1_amd64.deb pgdg 1.5.2 403.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-2.pgdg26.04+1_amd64.deb
 @ u26.x86_64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-1.pgdg26.04+2_amd64.deb pgdg 1.5.2 403.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-1.pgdg26.04+2_amd64.deb
 @ u26.x86_64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-1.pgdg26.04+1_amd64.deb pgdg 1.5.2 404.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-1.pgdg26.04+1_amd64.deb
+@ u26.aarch64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-2.pgdg26.04+1_arm64.deb pgdg 1.5.2 400.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-2.pgdg26.04+1_arm64.deb
 @ u26.aarch64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-1.pgdg26.04+2_arm64.deb pgdg 1.5.2 400.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-1.pgdg26.04+2_arm64.deb
 @ u26.aarch64 18 postgresql-18-pgsphere postgresql-18-pgsphere_1.5.2-1.pgdg26.04+1_arm64.deb pgdg 1.5.2 400.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-18-pgsphere_1.5.2-1.pgdg26.04+1_arm64.deb
 @ el8.x86_64 17 pgsphere_17 pgsphere_17-1.5.2-1PGSTY.el8.x86_64.rpm pigsty 1.5.2 293.3KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgsphere_17-1.5.2-1PGSTY.el8.x86_64.rpm
@@ -102,24 +132,34 @@ weight: 3650
 @ el9.aarch64 17 pgsphere_17 pgsphere_17-1.5.2-1PGSTY.el9.aarch64.rpm pigsty 1.5.2 299.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgsphere_17-1.5.2-1PGSTY.el9.aarch64.rpm
 @ el10.x86_64 17 pgsphere_17 pgsphere_17-1.5.2-1PGSTY.el10.x86_64.rpm pigsty 1.5.2 302.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgsphere_17-1.5.2-1PGSTY.el10.x86_64.rpm
 @ el10.aarch64 17 pgsphere_17 pgsphere_17-1.5.2-1PGSTY.el10.aarch64.rpm pigsty 1.5.2 304.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgsphere_17-1.5.2-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-2.pgdg12+1_amd64.deb pgdg 1.5.2 405.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-2.pgdg12+1_amd64.deb
 @ d12.x86_64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-1.pgdg12+2_amd64.deb pgdg 1.5.2 404.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-1.pgdg12+2_amd64.deb
 @ d12.x86_64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-1.pgdg12+1_amd64.deb pgdg 1.5.2 404.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-1.pgdg12+1_amd64.deb
+@ d12.aarch64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-2.pgdg12+1_arm64.deb pgdg 1.5.2 400.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-2.pgdg12+1_arm64.deb
 @ d12.aarch64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-1.pgdg12+2_arm64.deb pgdg 1.5.2 400.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-1.pgdg12+2_arm64.deb
 @ d12.aarch64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-1.pgdg12+1_arm64.deb pgdg 1.5.2 400.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-1.pgdg12+1_arm64.deb
+@ d13.x86_64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-2.pgdg13+1_amd64.deb pgdg 1.5.2 405.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-2.pgdg13+1_amd64.deb
 @ d13.x86_64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-1.pgdg13+2_amd64.deb pgdg 1.5.2 405.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-1.pgdg13+2_amd64.deb
 @ d13.x86_64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-1.pgdg13+1_amd64.deb pgdg 1.5.2 405.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-1.pgdg13+1_amd64.deb
+@ d13.aarch64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-2.pgdg13+1_arm64.deb pgdg 1.5.2 402.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-2.pgdg13+1_arm64.deb
 @ d13.aarch64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-1.pgdg13+2_arm64.deb pgdg 1.5.2 402.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-1.pgdg13+2_arm64.deb
 @ d13.aarch64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-1.pgdg13+1_arm64.deb pgdg 1.5.2 402.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-1.pgdg13+1_arm64.deb
+@ u22.x86_64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-2.pgdg22.04+1_amd64.deb pgdg 1.5.2 434.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-2.pgdg22.04+1_amd64.deb
 @ u22.x86_64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-1.pgdg22.04+2_amd64.deb pgdg 1.5.2 434.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-1.pgdg22.04+2_amd64.deb
 @ u22.x86_64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-1.pgdg22.04+1_amd64.deb pgdg 1.5.2 434.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-1.pgdg22.04+1_amd64.deb
+@ u22.aarch64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-2.pgdg22.04+1_arm64.deb pgdg 1.5.2 427.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-2.pgdg22.04+1_arm64.deb
 @ u22.aarch64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-1.pgdg22.04+2_arm64.deb pgdg 1.5.2 427.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-1.pgdg22.04+2_arm64.deb
 @ u22.aarch64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-1.pgdg22.04+1_arm64.deb pgdg 1.5.2 427.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-1.pgdg22.04+1_arm64.deb
+@ u24.x86_64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-2.pgdg24.04+1_amd64.deb pgdg 1.5.2 406.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-2.pgdg24.04+1_amd64.deb
 @ u24.x86_64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-1.pgdg24.04+2_amd64.deb pgdg 1.5.2 406.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-1.pgdg24.04+2_amd64.deb
 @ u24.x86_64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-1.pgdg24.04+1_amd64.deb pgdg 1.5.2 406.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-1.pgdg24.04+1_amd64.deb
+@ u24.aarch64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-2.pgdg24.04+1_arm64.deb pgdg 1.5.2 401.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-2.pgdg24.04+1_arm64.deb
 @ u24.aarch64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-1.pgdg24.04+2_arm64.deb pgdg 1.5.2 401.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-1.pgdg24.04+2_arm64.deb
 @ u24.aarch64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-1.pgdg24.04+1_arm64.deb pgdg 1.5.2 401.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-1.pgdg24.04+1_arm64.deb
+@ u26.x86_64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-2.pgdg26.04+1_amd64.deb pgdg 1.5.2 403.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-2.pgdg26.04+1_amd64.deb
 @ u26.x86_64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-1.pgdg26.04+2_amd64.deb pgdg 1.5.2 403.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-1.pgdg26.04+2_amd64.deb
 @ u26.x86_64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-1.pgdg26.04+1_amd64.deb pgdg 1.5.2 404.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-1.pgdg26.04+1_amd64.deb
+@ u26.aarch64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-2.pgdg26.04+1_arm64.deb pgdg 1.5.2 400.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-2.pgdg26.04+1_arm64.deb
 @ u26.aarch64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-1.pgdg26.04+2_arm64.deb pgdg 1.5.2 399.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-1.pgdg26.04+2_arm64.deb
 @ u26.aarch64 17 postgresql-17-pgsphere postgresql-17-pgsphere_1.5.2-1.pgdg26.04+1_arm64.deb pgdg 1.5.2 400.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-17-pgsphere_1.5.2-1.pgdg26.04+1_arm64.deb
 @ el8.x86_64 16 pgsphere_16 pgsphere_16-1.5.2-1PGSTY.el8.x86_64.rpm pigsty 1.5.2 293.2KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgsphere_16-1.5.2-1PGSTY.el8.x86_64.rpm
@@ -128,24 +168,34 @@ weight: 3650
 @ el9.aarch64 16 pgsphere_16 pgsphere_16-1.5.2-1PGSTY.el9.aarch64.rpm pigsty 1.5.2 299.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgsphere_16-1.5.2-1PGSTY.el9.aarch64.rpm
 @ el10.x86_64 16 pgsphere_16 pgsphere_16-1.5.2-1PGSTY.el10.x86_64.rpm pigsty 1.5.2 302.4KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgsphere_16-1.5.2-1PGSTY.el10.x86_64.rpm
 @ el10.aarch64 16 pgsphere_16 pgsphere_16-1.5.2-1PGSTY.el10.aarch64.rpm pigsty 1.5.2 304.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgsphere_16-1.5.2-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-2.pgdg12+1_amd64.deb pgdg 1.5.2 405.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-2.pgdg12+1_amd64.deb
 @ d12.x86_64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-1.pgdg12+2_amd64.deb pgdg 1.5.2 404.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-1.pgdg12+2_amd64.deb
 @ d12.x86_64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-1.pgdg12+1_amd64.deb pgdg 1.5.2 404.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-1.pgdg12+1_amd64.deb
+@ d12.aarch64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-2.pgdg12+1_arm64.deb pgdg 1.5.2 400.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-2.pgdg12+1_arm64.deb
 @ d12.aarch64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-1.pgdg12+2_arm64.deb pgdg 1.5.2 400.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-1.pgdg12+2_arm64.deb
 @ d12.aarch64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-1.pgdg12+1_arm64.deb pgdg 1.5.2 400.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-1.pgdg12+1_arm64.deb
+@ d13.x86_64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-2.pgdg13+1_amd64.deb pgdg 1.5.2 405.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-2.pgdg13+1_amd64.deb
 @ d13.x86_64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-1.pgdg13+2_amd64.deb pgdg 1.5.2 405.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-1.pgdg13+2_amd64.deb
 @ d13.x86_64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-1.pgdg13+1_amd64.deb pgdg 1.5.2 405.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-1.pgdg13+1_amd64.deb
+@ d13.aarch64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-2.pgdg13+1_arm64.deb pgdg 1.5.2 402.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-2.pgdg13+1_arm64.deb
 @ d13.aarch64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-1.pgdg13+2_arm64.deb pgdg 1.5.2 402.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-1.pgdg13+2_arm64.deb
 @ d13.aarch64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-1.pgdg13+1_arm64.deb pgdg 1.5.2 402.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-1.pgdg13+1_arm64.deb
+@ u22.x86_64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-2.pgdg22.04+1_amd64.deb pgdg 1.5.2 434.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-2.pgdg22.04+1_amd64.deb
 @ u22.x86_64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-1.pgdg22.04+2_amd64.deb pgdg 1.5.2 433.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-1.pgdg22.04+2_amd64.deb
 @ u22.x86_64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-1.pgdg22.04+1_amd64.deb pgdg 1.5.2 433.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-1.pgdg22.04+1_amd64.deb
+@ u22.aarch64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-2.pgdg22.04+1_arm64.deb pgdg 1.5.2 427.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-2.pgdg22.04+1_arm64.deb
 @ u22.aarch64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-1.pgdg22.04+2_arm64.deb pgdg 1.5.2 427.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-1.pgdg22.04+2_arm64.deb
 @ u22.aarch64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-1.pgdg22.04+1_arm64.deb pgdg 1.5.2 427.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-1.pgdg22.04+1_arm64.deb
+@ u24.x86_64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-2.pgdg24.04+1_amd64.deb pgdg 1.5.2 406.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-2.pgdg24.04+1_amd64.deb
 @ u24.x86_64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-1.pgdg24.04+2_amd64.deb pgdg 1.5.2 406.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-1.pgdg24.04+2_amd64.deb
 @ u24.x86_64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-1.pgdg24.04+1_amd64.deb pgdg 1.5.2 406.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-1.pgdg24.04+1_amd64.deb
+@ u24.aarch64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-2.pgdg24.04+1_arm64.deb pgdg 1.5.2 401.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-2.pgdg24.04+1_arm64.deb
 @ u24.aarch64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-1.pgdg24.04+2_arm64.deb pgdg 1.5.2 401.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-1.pgdg24.04+2_arm64.deb
 @ u24.aarch64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-1.pgdg24.04+1_arm64.deb pgdg 1.5.2 401.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-1.pgdg24.04+1_arm64.deb
+@ u26.x86_64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-2.pgdg26.04+1_amd64.deb pgdg 1.5.2 403.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-2.pgdg26.04+1_amd64.deb
 @ u26.x86_64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-1.pgdg26.04+2_amd64.deb pgdg 1.5.2 403.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-1.pgdg26.04+2_amd64.deb
 @ u26.x86_64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-1.pgdg26.04+1_amd64.deb pgdg 1.5.2 405.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-1.pgdg26.04+1_amd64.deb
+@ u26.aarch64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-2.pgdg26.04+1_arm64.deb pgdg 1.5.2 400.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-2.pgdg26.04+1_arm64.deb
 @ u26.aarch64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-1.pgdg26.04+2_arm64.deb pgdg 1.5.2 399.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-1.pgdg26.04+2_arm64.deb
 @ u26.aarch64 16 postgresql-16-pgsphere postgresql-16-pgsphere_1.5.2-1.pgdg26.04+1_arm64.deb pgdg 1.5.2 400.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-16-pgsphere_1.5.2-1.pgdg26.04+1_arm64.deb
 @ el8.x86_64 15 pgsphere_15 pgsphere_15-1.5.2-1PGSTY.el8.x86_64.rpm pigsty 1.5.2 294.7KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgsphere_15-1.5.2-1PGSTY.el8.x86_64.rpm
@@ -154,34 +204,44 @@ weight: 3650
 @ el9.aarch64 15 pgsphere_15 pgsphere_15-1.5.2-1PGSTY.el9.aarch64.rpm pigsty 1.5.2 297.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgsphere_15-1.5.2-1PGSTY.el9.aarch64.rpm
 @ el10.x86_64 15 pgsphere_15 pgsphere_15-1.5.2-1PGSTY.el10.x86_64.rpm pigsty 1.5.2 297.9KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgsphere_15-1.5.2-1PGSTY.el10.x86_64.rpm
 @ el10.aarch64 15 pgsphere_15 pgsphere_15-1.5.2-1PGSTY.el10.aarch64.rpm pigsty 1.5.2 301.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgsphere_15-1.5.2-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-2.pgdg12+1_amd64.deb pgdg 1.5.2 406.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-2.pgdg12+1_amd64.deb
 @ d12.x86_64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-1.pgdg12+2_amd64.deb pgdg 1.5.2 406.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-1.pgdg12+2_amd64.deb
 @ d12.x86_64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-1.pgdg12+1_amd64.deb pgdg 1.5.2 405.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-1.pgdg12+1_amd64.deb
+@ d12.aarch64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-2.pgdg12+1_arm64.deb pgdg 1.5.2 401.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-2.pgdg12+1_arm64.deb
 @ d12.aarch64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-1.pgdg12+2_arm64.deb pgdg 1.5.2 401.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-1.pgdg12+2_arm64.deb
 @ d12.aarch64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-1.pgdg12+1_arm64.deb pgdg 1.5.2 401.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-1.pgdg12+1_arm64.deb
+@ d13.x86_64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-2.pgdg13+1_amd64.deb pgdg 1.5.2 406.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-2.pgdg13+1_amd64.deb
 @ d13.x86_64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-1.pgdg13+2_amd64.deb pgdg 1.5.2 406.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-1.pgdg13+2_amd64.deb
 @ d13.x86_64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-1.pgdg13+1_amd64.deb pgdg 1.5.2 406.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-1.pgdg13+1_amd64.deb
+@ d13.aarch64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-2.pgdg13+1_arm64.deb pgdg 1.5.2 403.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-2.pgdg13+1_arm64.deb
 @ d13.aarch64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-1.pgdg13+2_arm64.deb pgdg 1.5.2 403.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-1.pgdg13+2_arm64.deb
 @ d13.aarch64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-1.pgdg13+1_arm64.deb pgdg 1.5.2 403.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-1.pgdg13+1_arm64.deb
+@ u22.x86_64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-2.pgdg22.04+1_amd64.deb pgdg 1.5.2 434.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-2.pgdg22.04+1_amd64.deb
 @ u22.x86_64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-1.pgdg22.04+2_amd64.deb pgdg 1.5.2 434.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-1.pgdg22.04+2_amd64.deb
 @ u22.x86_64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-1.pgdg22.04+1_amd64.deb pgdg 1.5.2 434.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-1.pgdg22.04+1_amd64.deb
+@ u22.aarch64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-2.pgdg22.04+1_arm64.deb pgdg 1.5.2 428.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-2.pgdg22.04+1_arm64.deb
 @ u22.aarch64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-1.pgdg22.04+2_arm64.deb pgdg 1.5.2 428.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-1.pgdg22.04+2_arm64.deb
 @ u22.aarch64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-1.pgdg22.04+1_arm64.deb pgdg 1.5.2 428.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-1.pgdg22.04+1_arm64.deb
+@ u24.x86_64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-2.pgdg24.04+1_amd64.deb pgdg 1.5.2 405.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-2.pgdg24.04+1_amd64.deb
 @ u24.x86_64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-1.pgdg24.04+2_amd64.deb pgdg 1.5.2 405.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-1.pgdg24.04+2_amd64.deb
 @ u24.x86_64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-1.pgdg24.04+1_amd64.deb pgdg 1.5.2 404.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-1.pgdg24.04+1_amd64.deb
+@ u24.aarch64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-2.pgdg24.04+1_arm64.deb pgdg 1.5.2 402.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-2.pgdg24.04+1_arm64.deb
 @ u24.aarch64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-1.pgdg24.04+2_arm64.deb pgdg 1.5.2 402.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-1.pgdg24.04+2_arm64.deb
 @ u24.aarch64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-1.pgdg24.04+1_arm64.deb pgdg 1.5.2 402.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-1.pgdg24.04+1_arm64.deb
+@ u26.x86_64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-2.pgdg26.04+1_amd64.deb pgdg 1.5.2 401.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-2.pgdg26.04+1_amd64.deb
 @ u26.x86_64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-1.pgdg26.04+2_amd64.deb pgdg 1.5.2 401.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-1.pgdg26.04+2_amd64.deb
 @ u26.x86_64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-1.pgdg26.04+1_amd64.deb pgdg 1.5.2 402.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-1.pgdg26.04+1_amd64.deb
+@ u26.aarch64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-2.pgdg26.04+1_arm64.deb pgdg 1.5.2 398.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-2.pgdg26.04+1_arm64.deb
 @ u26.aarch64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-1.pgdg26.04+2_arm64.deb pgdg 1.5.2 398.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-1.pgdg26.04+2_arm64.deb
 @ u26.aarch64 15 postgresql-15-pgsphere postgresql-15-pgsphere_1.5.2-1.pgdg26.04+1_arm64.deb pgdg 1.5.2 399.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsphere/postgresql-15-pgsphere_1.5.2-1.pgdg26.04+1_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
 
-您可以使用 `pig build` 命令构建 `pgsphere` 扩展的 RPM 包：
+您可以使用 `pig build` 命令构建 `pgsphere` 扩展的 RPM / DEB 包：
 
 ```bash
-pig build pkg pgsphere         # 构建 RPM 包
+pig build pkg pgsphere         # 构建 RPM / DEB 包
 ```
 
 
@@ -196,7 +256,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pgsphere;          # 当前活跃 PG 版本安装
+pig install pgsphere
 ```
 
 ```bash {tab="pig" value="pig"}

@@ -55,26 +55,30 @@ weight: 4080
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 3 | AVAIL PIGSTY 0.9.2 3 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 3 | AVAIL PIGSTY 0.9.2 3 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 |
 | el10.x86_64 | AVAIL PGDG 0.20.5 1 | AVAIL PGDG 0.20.5 2 | AVAIL PGDG 0.20.5 2 | AVAIL PGDG 0.20.5 2 | AVAIL PGDG 0.20.5 2 |
 | el10.aarch64 | AVAIL PGDG 0.20.5 1 | AVAIL PGDG 0.20.5 9 | AVAIL PGDG 0.20.5 17 | AVAIL PGDG 0.20.5 17 | AVAIL PGDG 0.20.5 17 |
 | d12.x86_64 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 |
 | d12.aarch64 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 |
 | d13.x86_64 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 |
 | d13.aarch64 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 | AVAIL PIGSTY 0.9.2 1 |
 | u24.x86_64 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 |
 | u24.aarch64 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 |
 | u26.x86_64 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 |
 | u26.aarch64 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 | AVAIL PIGSTY 0.20.5 1 |
+@ el9.x86_64 19 pg_net_19 pg_net_19-0.9.2-1PGSTY.el9.x86_64.rpm pigsty 0.9.2 46.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_net_19-0.9.2-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_net_19 pg_net_19-0.9.2-1PGSTY.el9.aarch64.rpm pigsty 0.9.2 45.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_net_19-0.9.2-1PGSTY.el9.aarch64.rpm
 @ el10.x86_64 19 pg_net_19 pg_net_19-0.20.5-4PGDG.rhel10.3.x86_64.rpm pgdg 0.20.5 34.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_net_19-0.20.5-4PGDG.rhel10.3.x86_64.rpm
 @ el10.aarch64 19 pg_net_19 pg_net_19-0.20.5-4PGDG.rhel10.3.aarch64.rpm pgdg 0.20.5 34.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_net_19-0.20.5-4PGDG.rhel10.3.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-pg-net postgresql-19-pg-net_0.20.5-1PGSTY~bookworm_amd64.deb pigsty 0.20.5 64.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-net/postgresql-19-pg-net_0.20.5-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 19 postgresql-19-pg-net postgresql-19-pg-net_0.20.5-1PGSTY~bookworm_arm64.deb pigsty 0.20.5 62.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-net/postgresql-19-pg-net_0.20.5-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 19 postgresql-19-pg-net postgresql-19-pg-net_0.20.5-1PGSTY~trixie_amd64.deb pigsty 0.20.5 64.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-net/postgresql-19-pg-net_0.20.5-1PGSTY~trixie_amd64.deb
 @ d13.aarch64 19 postgresql-19-pg-net postgresql-19-pg-net_0.20.5-1PGSTY~trixie_arm64.deb pigsty 0.20.5 63.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-net/postgresql-19-pg-net_0.20.5-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-net postgresql-19-pg-net_0.9.2-2PGSTY~jammy_amd64.deb pigsty 0.9.2 41.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-net/postgresql-19-pg-net_0.9.2-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-net postgresql-19-pg-net_0.9.2-2PGSTY~jammy_arm64.deb pigsty 0.9.2 40.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-net/postgresql-19-pg-net_0.9.2-2PGSTY~jammy_arm64.deb
 @ u24.x86_64 19 postgresql-19-pg-net postgresql-19-pg-net_0.20.5-1PGSTY~noble_amd64.deb pigsty 0.20.5 66.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-net/postgresql-19-pg-net_0.20.5-1PGSTY~noble_amd64.deb
 @ u24.aarch64 19 postgresql-19-pg-net postgresql-19-pg-net_0.20.5-1PGSTY~noble_arm64.deb pigsty 0.20.5 65.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-net/postgresql-19-pg-net_0.20.5-1PGSTY~noble_arm64.deb
 @ u26.x86_64 19 postgresql-19-pg-net postgresql-19-pg-net_0.20.5-1PGSTY~resolute_amd64.deb pigsty 0.20.5 66.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-net/postgresql-19-pg-net_0.20.5-1PGSTY~resolute_amd64.deb
@@ -233,7 +237,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_net;          # 当前活跃 PG 版本安装
+pig install pg_net
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -263,7 +267,7 @@ apt install -y postgresql-15-pg-net   # PG 15
 
 **预加载配置**：
 
-```bash
+```ini
 shared_preload_libraries = 'pg_net';
 ```
 

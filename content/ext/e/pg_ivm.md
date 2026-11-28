@@ -59,38 +59,48 @@ weight: 2840
 | el9.aarch64 | AVAIL PGDG 1.17 1 | AVAIL PGDG 1.17 2 | AVAIL PGDG 1.17 2 | AVAIL PGDG 1.17 2 | AVAIL PGDG 1.17 2 |
 | el10.x86_64 | AVAIL PGDG 1.17 1 | AVAIL PGDG 1.17 2 | AVAIL PGDG 1.17 2 | AVAIL PGDG 1.17 2 | AVAIL PGDG 1.17 2 |
 | el10.aarch64 | AVAIL PGDG 1.17 1 | AVAIL PGDG 1.17 11 | AVAIL PGDG 1.17 12 | AVAIL PGDG 1.17 12 | AVAIL PGDG 1.17 12 |
-| d12.x86_64 | AVAIL PGDG 1.17 2 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 |
-| d12.aarch64 | AVAIL PGDG 1.17 2 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 |
-| d13.x86_64 | AVAIL PGDG 1.17 2 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 |
-| d13.aarch64 | AVAIL PGDG 1.17 2 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 |
-| u22.x86_64 | AVAIL PGDG 1.17 2 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 |
-| u22.aarch64 | AVAIL PGDG 1.17 2 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 |
-| u24.x86_64 | AVAIL PGDG 1.17 2 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 |
-| u24.aarch64 | AVAIL PGDG 1.17 2 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 |
-| u26.x86_64 | AVAIL PGDG 1.17 2 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 |
-| u26.aarch64 | AVAIL PGDG 1.17 2 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 |
+| d12.x86_64 | AVAIL PGDG 1.17 3 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 |
+| d12.aarch64 | AVAIL PGDG 1.17 3 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 |
+| d13.x86_64 | AVAIL PGDG 1.17 3 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 |
+| d13.aarch64 | AVAIL PGDG 1.17 3 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 |
+| u22.x86_64 | AVAIL PGDG 1.17 3 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 |
+| u22.aarch64 | AVAIL PGDG 1.17 3 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 |
+| u24.x86_64 | AVAIL PGDG 1.17 3 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 |
+| u24.aarch64 | AVAIL PGDG 1.17 3 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 |
+| u26.x86_64 | AVAIL PGDG 1.17 3 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 |
+| u26.aarch64 | AVAIL PGDG 1.17 3 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 | AVAIL PGDG 1.17 4 |
 @ el9.x86_64 19 pg_ivm_19 pg_ivm_19-1.17-2PGDG.rhel9.9.x86_64.rpm pgdg 1.17 53.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_ivm_19-1.17-2PGDG.rhel9.9.x86_64.rpm
 @ el9.aarch64 19 pg_ivm_19 pg_ivm_19-1.17-2PGDG.rhel9.9.aarch64.rpm pgdg 1.17 52.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_ivm_19-1.17-2PGDG.rhel9.9.aarch64.rpm
 @ el10.x86_64 19 pg_ivm_19 pg_ivm_19-1.17-2PGDG.rhel10.3.x86_64.rpm pgdg 1.17 55.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_ivm_19-1.17-2PGDG.rhel10.3.x86_64.rpm
 @ el10.aarch64 19 pg_ivm_19 pg_ivm_19-1.17-2PGDG.rhel10.3.aarch64.rpm pgdg 1.17 54.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_ivm_19-1.17-2PGDG.rhel10.3.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-2.pgdg12+1_amd64.deb pgdg 1.17 126.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-2.pgdg12+1_amd64.deb
 @ d12.x86_64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-1.pgdg12+2_amd64.deb pgdg 1.17 126.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-1.pgdg12+2_amd64.deb
 @ d12.x86_64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-1.pgdg12+1_amd64.deb pgdg 1.17 126.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-1.pgdg12+1_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-2.pgdg12+1_arm64.deb pgdg 1.17 123.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-2.pgdg12+1_arm64.deb
 @ d12.aarch64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-1.pgdg12+2_arm64.deb pgdg 1.17 123.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-1.pgdg12+2_arm64.deb
 @ d12.aarch64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-1.pgdg12+1_arm64.deb pgdg 1.17 122.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-1.pgdg12+1_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-2.pgdg13+1_amd64.deb pgdg 1.17 126.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-2.pgdg13+1_amd64.deb
 @ d13.x86_64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-1.pgdg13+2_amd64.deb pgdg 1.17 126.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-1.pgdg13+2_amd64.deb
 @ d13.x86_64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-1.pgdg13+1_amd64.deb pgdg 1.17 126.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-1.pgdg13+1_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-2.pgdg13+1_arm64.deb pgdg 1.17 123.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-2.pgdg13+1_arm64.deb
 @ d13.aarch64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-1.pgdg13+2_arm64.deb pgdg 1.17 123.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-1.pgdg13+2_arm64.deb
 @ d13.aarch64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-1.pgdg13+1_arm64.deb pgdg 1.17 122.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-1.pgdg13+1_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-2.pgdg22.04+1_amd64.deb pgdg 1.17 129.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-2.pgdg22.04+1_amd64.deb
 @ u22.x86_64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-1.pgdg22.04+2_amd64.deb pgdg 1.17 129.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-1.pgdg22.04+2_amd64.deb
 @ u22.x86_64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-1.pgdg22.04+1_amd64.deb pgdg 1.17 129.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-1.pgdg22.04+1_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-2.pgdg22.04+1_arm64.deb pgdg 1.17 125.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-2.pgdg22.04+1_arm64.deb
 @ u22.aarch64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-1.pgdg22.04+2_arm64.deb pgdg 1.17 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-1.pgdg22.04+2_arm64.deb
 @ u22.aarch64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-1.pgdg22.04+1_arm64.deb pgdg 1.17 125.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-1.pgdg22.04+1_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-2.pgdg24.04+1_amd64.deb pgdg 1.17 126.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-2.pgdg24.04+1_amd64.deb
 @ u24.x86_64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-1.pgdg24.04+2_amd64.deb pgdg 1.17 126.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-1.pgdg24.04+2_amd64.deb
 @ u24.x86_64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-1.pgdg24.04+1_amd64.deb pgdg 1.17 126.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-1.pgdg24.04+1_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-2.pgdg24.04+1_arm64.deb pgdg 1.17 123.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-2.pgdg24.04+1_arm64.deb
 @ u24.aarch64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-1.pgdg24.04+2_arm64.deb pgdg 1.17 123.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-1.pgdg24.04+2_arm64.deb
 @ u24.aarch64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-1.pgdg24.04+1_arm64.deb pgdg 1.17 122.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-1.pgdg24.04+1_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-2.pgdg26.04+1_amd64.deb pgdg 1.17 125.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-2.pgdg26.04+1_amd64.deb
 @ u26.x86_64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-1.pgdg26.04+2_amd64.deb pgdg 1.17 125.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-1.pgdg26.04+2_amd64.deb
 @ u26.x86_64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-1.pgdg26.04+1_amd64.deb pgdg 1.17 124.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-1.pgdg26.04+1_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-2.pgdg26.04+1_arm64.deb pgdg 1.17 121.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-2.pgdg26.04+1_arm64.deb
 @ u26.aarch64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-1.pgdg26.04+2_arm64.deb pgdg 1.17 121.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-1.pgdg26.04+2_arm64.deb
 @ u26.aarch64 19 postgresql-19-pg-ivm postgresql-19-pg-ivm_1.17-1.pgdg26.04+1_arm64.deb pgdg 1.17 121.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-19-pg-ivm_1.17-1.pgdg26.04+1_arm64.deb
 @ el8.x86_64 18 pg_ivm_18 pg_ivm_18-1.17-2PGDG.rhel8.10.x86_64.rpm pgdg 1.17 54.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pg_ivm_18-1.17-2PGDG.rhel8.10.x86_64.rpm
@@ -126,46 +136,46 @@ weight: 2840
 @ el10.aarch64 18 pg_ivm_18 pg_ivm_18-1.14-1PGDG.rhel10.0.aarch64.rpm pgdg 1.14 49.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_ivm_18-1.14-1PGDG.rhel10.0.aarch64.rpm
 @ el10.aarch64 18 pg_ivm_18 pg_ivm_18-1.13-1PGDG.rhel10.aarch64.rpm pgdg 1.13 49.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_ivm_18-1.13-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 18 pg_ivm_18 pg_ivm_18-1.12-1PGDG.rhel10.aarch64.rpm pgdg 1.12 42.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_ivm_18-1.12-1PGDG.rhel10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-2.pgdg12+1_amd64.deb pgdg 1.17 126.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-2.pgdg12+1_amd64.deb
 @ d12.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1.pgdg12+2_amd64.deb pgdg 1.17 126.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1.pgdg12+2_amd64.deb
 @ d12.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1.pgdg12+1_amd64.deb pgdg 1.17 126.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1.pgdg12+1_amd64.deb
 @ d12.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1PGSTY~bookworm_amd64.deb pigsty 1.17 126.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1PGSTY~bookworm_amd64.deb
-@ d12.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.15-2.pgdg12+1_amd64.deb pgdg 1.15 124.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.15-2.pgdg12+1_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-2.pgdg12+1_arm64.deb pgdg 1.17 123.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-2.pgdg12+1_arm64.deb
 @ d12.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1.pgdg12+2_arm64.deb pgdg 1.17 123.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1.pgdg12+2_arm64.deb
 @ d12.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1.pgdg12+1_arm64.deb pgdg 1.17 122.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1.pgdg12+1_arm64.deb
 @ d12.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1PGSTY~bookworm_arm64.deb pigsty 1.17 122.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1PGSTY~bookworm_arm64.deb
-@ d12.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.15-2.pgdg12+1_arm64.deb pgdg 1.15 120.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.15-2.pgdg12+1_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-2.pgdg13+1_amd64.deb pgdg 1.17 126.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-2.pgdg13+1_amd64.deb
 @ d13.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1.pgdg13+2_amd64.deb pgdg 1.17 126.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1.pgdg13+2_amd64.deb
 @ d13.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1.pgdg13+1_amd64.deb pgdg 1.17 126.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1.pgdg13+1_amd64.deb
 @ d13.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1PGSTY~trixie_amd64.deb pigsty 1.17 126.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1PGSTY~trixie_amd64.deb
-@ d13.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.15-2.pgdg13+1_amd64.deb pgdg 1.15 124.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.15-2.pgdg13+1_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-2.pgdg13+1_arm64.deb pgdg 1.17 123.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-2.pgdg13+1_arm64.deb
 @ d13.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1.pgdg13+2_arm64.deb pgdg 1.17 123.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1.pgdg13+2_arm64.deb
 @ d13.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1.pgdg13+1_arm64.deb pgdg 1.17 122.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1.pgdg13+1_arm64.deb
 @ d13.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1PGSTY~trixie_arm64.deb pigsty 1.17 122.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1PGSTY~trixie_arm64.deb
-@ d13.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.15-2.pgdg13+1_arm64.deb pgdg 1.15 120.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.15-2.pgdg13+1_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-2.pgdg22.04+1_amd64.deb pgdg 1.17 129.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-2.pgdg22.04+1_amd64.deb
 @ u22.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1.pgdg22.04+2_amd64.deb pgdg 1.17 129.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1.pgdg22.04+2_amd64.deb
 @ u22.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1.pgdg22.04+1_amd64.deb pgdg 1.17 129.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1.pgdg22.04+1_amd64.deb
 @ u22.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1PGSTY~jammy_amd64.deb pigsty 1.17 138.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1PGSTY~jammy_amd64.deb
-@ u22.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.15-2.pgdg22.04+1_amd64.deb pgdg 1.15 127.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.15-2.pgdg22.04+1_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-2.pgdg22.04+1_arm64.deb pgdg 1.17 125.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-2.pgdg22.04+1_arm64.deb
 @ u22.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1.pgdg22.04+2_arm64.deb pgdg 1.17 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1.pgdg22.04+2_arm64.deb
 @ u22.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1.pgdg22.04+1_arm64.deb pgdg 1.17 125.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1.pgdg22.04+1_arm64.deb
 @ u22.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1PGSTY~jammy_arm64.deb pigsty 1.17 135.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1PGSTY~jammy_arm64.deb
-@ u22.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.15-2.pgdg22.04+1_arm64.deb pgdg 1.15 123.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.15-2.pgdg22.04+1_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-2.pgdg24.04+1_amd64.deb pgdg 1.17 126.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-2.pgdg24.04+1_amd64.deb
 @ u24.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1.pgdg24.04+2_amd64.deb pgdg 1.17 126.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1.pgdg24.04+2_amd64.deb
 @ u24.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1.pgdg24.04+1_amd64.deb pgdg 1.17 126.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1.pgdg24.04+1_amd64.deb
 @ u24.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1PGSTY~noble_amd64.deb pigsty 1.17 131.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1PGSTY~noble_amd64.deb
-@ u24.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.15-2.pgdg24.04+1_amd64.deb pgdg 1.15 124.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.15-2.pgdg24.04+1_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-2.pgdg24.04+1_arm64.deb pgdg 1.17 123.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-2.pgdg24.04+1_arm64.deb
 @ u24.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1.pgdg24.04+2_arm64.deb pgdg 1.17 123.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1.pgdg24.04+2_arm64.deb
 @ u24.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1.pgdg24.04+1_arm64.deb pgdg 1.17 122.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1.pgdg24.04+1_arm64.deb
 @ u24.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1PGSTY~noble_arm64.deb pigsty 1.17 130.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1PGSTY~noble_arm64.deb
-@ u24.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.15-2.pgdg24.04+1_arm64.deb pgdg 1.15 120.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.15-2.pgdg24.04+1_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-2.pgdg26.04+1_amd64.deb pgdg 1.17 125.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-2.pgdg26.04+1_amd64.deb
 @ u26.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1.pgdg26.04+2_amd64.deb pgdg 1.17 125.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1.pgdg26.04+2_amd64.deb
 @ u26.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1.pgdg26.04+1_amd64.deb pgdg 1.17 125.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1.pgdg26.04+1_amd64.deb
 @ u26.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1PGSTY~resolute_amd64.deb pigsty 1.17 130.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1PGSTY~resolute_amd64.deb
-@ u26.x86_64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.15-2.pgdg26.04+1_amd64.deb pgdg 1.15 122.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.15-2.pgdg26.04+1_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-2.pgdg26.04+1_arm64.deb pgdg 1.17 121.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-2.pgdg26.04+1_arm64.deb
 @ u26.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1.pgdg26.04+2_arm64.deb pgdg 1.17 121.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1.pgdg26.04+2_arm64.deb
 @ u26.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1.pgdg26.04+1_arm64.deb pgdg 1.17 121.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1.pgdg26.04+1_arm64.deb
 @ u26.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.17-1PGSTY~resolute_arm64.deb pigsty 1.17 128.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.17-1PGSTY~resolute_arm64.deb
-@ u26.aarch64 18 postgresql-18-pg-ivm postgresql-18-pg-ivm_1.15-2.pgdg26.04+1_arm64.deb pgdg 1.15 119.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-18-pg-ivm_1.15-2.pgdg26.04+1_arm64.deb
 @ el8.x86_64 17 pg_ivm_17 pg_ivm_17-1.17-2PGDG.rhel8.10.x86_64.rpm pgdg 1.17 54.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pg_ivm_17-1.17-2PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 17 pg_ivm_17 pg_ivm_17-1.17-1PGSTY.el8.x86_64.rpm pigsty 1.17 137.7KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_ivm_17-1.17-1PGSTY.el8.x86_64.rpm
 @ el8.x86_64 17 pg_ivm_17 pg_ivm_17-1.17-1PGDG.rhel8.10.x86_64.rpm pgdg 1.17 54.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pg_ivm_17-1.17-1PGDG.rhel8.10.x86_64.rpm
@@ -204,46 +214,46 @@ weight: 2840
 @ el10.aarch64 17 pg_ivm_17 pg_ivm_17-1.13-1PGDG.rhel10.aarch64.rpm pgdg 1.13 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_ivm_17-1.13-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 17 pg_ivm_17 pg_ivm_17-1.11-1PGDG.rhel10.aarch64.rpm pgdg 1.11 42.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_ivm_17-1.11-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 17 pg_ivm_17 pg_ivm_17-1.10-1PGDG.rhel10.aarch64.rpm pgdg 1.10 42.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_ivm_17-1.10-1PGDG.rhel10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-2.pgdg12+1_amd64.deb pgdg 1.17 126.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-2.pgdg12+1_amd64.deb
 @ d12.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1.pgdg12+2_amd64.deb pgdg 1.17 126.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1.pgdg12+2_amd64.deb
 @ d12.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1.pgdg12+1_amd64.deb pgdg 1.17 126.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1.pgdg12+1_amd64.deb
 @ d12.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1PGSTY~bookworm_amd64.deb pigsty 1.17 125.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1PGSTY~bookworm_amd64.deb
-@ d12.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.15-2.pgdg12+1_amd64.deb pgdg 1.15 123.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.15-2.pgdg12+1_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-2.pgdg12+1_arm64.deb pgdg 1.17 122.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-2.pgdg12+1_arm64.deb
 @ d12.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1.pgdg12+2_arm64.deb pgdg 1.17 123.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1.pgdg12+2_arm64.deb
 @ d12.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1.pgdg12+1_arm64.deb pgdg 1.17 122.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1.pgdg12+1_arm64.deb
 @ d12.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1PGSTY~bookworm_arm64.deb pigsty 1.17 122.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1PGSTY~bookworm_arm64.deb
-@ d12.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.15-2.pgdg12+1_arm64.deb pgdg 1.15 120.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.15-2.pgdg12+1_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-2.pgdg13+1_amd64.deb pgdg 1.17 126.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-2.pgdg13+1_amd64.deb
 @ d13.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1.pgdg13+2_amd64.deb pgdg 1.17 126.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1.pgdg13+2_amd64.deb
 @ d13.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1.pgdg13+1_amd64.deb pgdg 1.17 126.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1.pgdg13+1_amd64.deb
 @ d13.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1PGSTY~trixie_amd64.deb pigsty 1.17 126.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1PGSTY~trixie_amd64.deb
-@ d13.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.15-2.pgdg13+1_amd64.deb pgdg 1.15 123.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.15-2.pgdg13+1_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-2.pgdg13+1_arm64.deb pgdg 1.17 122.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-2.pgdg13+1_arm64.deb
 @ d13.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1.pgdg13+2_arm64.deb pgdg 1.17 122.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1.pgdg13+2_arm64.deb
 @ d13.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1.pgdg13+1_arm64.deb pgdg 1.17 122.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1.pgdg13+1_arm64.deb
 @ d13.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1PGSTY~trixie_arm64.deb pigsty 1.17 121.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1PGSTY~trixie_arm64.deb
-@ d13.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.15-2.pgdg13+1_arm64.deb pgdg 1.15 120.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.15-2.pgdg13+1_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-2.pgdg22.04+1_amd64.deb pgdg 1.17 149.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-2.pgdg22.04+1_amd64.deb
 @ u22.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1.pgdg22.04+2_amd64.deb pgdg 1.17 149.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1.pgdg22.04+2_amd64.deb
 @ u22.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1.pgdg22.04+1_amd64.deb pgdg 1.17 149.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1.pgdg22.04+1_amd64.deb
 @ u22.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1PGSTY~jammy_amd64.deb pigsty 1.17 158.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1PGSTY~jammy_amd64.deb
-@ u22.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.15-2.pgdg22.04+1_amd64.deb pgdg 1.15 147.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.15-2.pgdg22.04+1_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-2.pgdg22.04+1_arm64.deb pgdg 1.17 146.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-2.pgdg22.04+1_arm64.deb
 @ u22.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1.pgdg22.04+2_arm64.deb pgdg 1.17 145.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1.pgdg22.04+2_arm64.deb
 @ u22.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1.pgdg22.04+1_arm64.deb pgdg 1.17 145.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1.pgdg22.04+1_arm64.deb
 @ u22.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1PGSTY~jammy_arm64.deb pigsty 1.17 156.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1PGSTY~jammy_arm64.deb
-@ u22.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.15-2.pgdg22.04+1_arm64.deb pgdg 1.15 143.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.15-2.pgdg22.04+1_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-2.pgdg24.04+1_amd64.deb pgdg 1.17 126.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-2.pgdg24.04+1_amd64.deb
 @ u24.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1.pgdg24.04+2_amd64.deb pgdg 1.17 126.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1.pgdg24.04+2_amd64.deb
 @ u24.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1.pgdg24.04+1_amd64.deb pgdg 1.17 126.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1.pgdg24.04+1_amd64.deb
 @ u24.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1PGSTY~noble_amd64.deb pigsty 1.17 131.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1PGSTY~noble_amd64.deb
-@ u24.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.15-2.pgdg24.04+1_amd64.deb pgdg 1.15 124.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.15-2.pgdg24.04+1_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-2.pgdg24.04+1_arm64.deb pgdg 1.17 122.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-2.pgdg24.04+1_arm64.deb
 @ u24.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1.pgdg24.04+2_arm64.deb pgdg 1.17 122.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1.pgdg24.04+2_arm64.deb
 @ u24.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1.pgdg24.04+1_arm64.deb pgdg 1.17 122.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1.pgdg24.04+1_arm64.deb
 @ u24.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1PGSTY~noble_arm64.deb pigsty 1.17 130.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1PGSTY~noble_arm64.deb
-@ u24.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.15-2.pgdg24.04+1_arm64.deb pgdg 1.15 120.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.15-2.pgdg24.04+1_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-2.pgdg26.04+1_amd64.deb pgdg 1.17 125.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-2.pgdg26.04+1_amd64.deb
 @ u26.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1.pgdg26.04+2_amd64.deb pgdg 1.17 125.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1.pgdg26.04+2_amd64.deb
 @ u26.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1.pgdg26.04+1_amd64.deb pgdg 1.17 124.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1.pgdg26.04+1_amd64.deb
 @ u26.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1PGSTY~resolute_amd64.deb pigsty 1.17 129.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1PGSTY~resolute_amd64.deb
-@ u26.x86_64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.15-2.pgdg26.04+1_amd64.deb pgdg 1.15 122.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.15-2.pgdg26.04+1_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-2.pgdg26.04+1_arm64.deb pgdg 1.17 120.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-2.pgdg26.04+1_arm64.deb
 @ u26.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1.pgdg26.04+2_arm64.deb pgdg 1.17 121.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1.pgdg26.04+2_arm64.deb
 @ u26.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1.pgdg26.04+1_arm64.deb pgdg 1.17 120.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1.pgdg26.04+1_arm64.deb
 @ u26.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.17-1PGSTY~resolute_arm64.deb pigsty 1.17 127.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.17-1PGSTY~resolute_arm64.deb
-@ u26.aarch64 17 postgresql-17-pg-ivm postgresql-17-pg-ivm_1.15-2.pgdg26.04+1_arm64.deb pgdg 1.15 118.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-17-pg-ivm_1.15-2.pgdg26.04+1_arm64.deb
 @ el8.x86_64 16 pg_ivm_16 pg_ivm_16-1.17-2PGDG.rhel8.10.x86_64.rpm pgdg 1.17 54.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/pg_ivm_16-1.17-2PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 16 pg_ivm_16 pg_ivm_16-1.17-1PGSTY.el8.x86_64.rpm pigsty 1.17 138.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_ivm_16-1.17-1PGSTY.el8.x86_64.rpm
 @ el8.x86_64 16 pg_ivm_16 pg_ivm_16-1.17-1PGDG.rhel8.10.x86_64.rpm pgdg 1.17 54.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/pg_ivm_16-1.17-1PGDG.rhel8.10.x86_64.rpm
@@ -284,46 +294,46 @@ weight: 2840
 @ el10.aarch64 16 pg_ivm_16 pg_ivm_16-1.13-1PGDG.rhel10.aarch64.rpm pgdg 1.13 49.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_ivm_16-1.13-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 16 pg_ivm_16 pg_ivm_16-1.11-1PGDG.rhel10.aarch64.rpm pgdg 1.11 42.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_ivm_16-1.11-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 16 pg_ivm_16 pg_ivm_16-1.10-1PGDG.rhel10.aarch64.rpm pgdg 1.10 42.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_ivm_16-1.10-1PGDG.rhel10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-2.pgdg12+1_amd64.deb pgdg 1.17 126.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-2.pgdg12+1_amd64.deb
 @ d12.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1.pgdg12+2_amd64.deb pgdg 1.17 126.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1.pgdg12+2_amd64.deb
 @ d12.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1.pgdg12+1_amd64.deb pgdg 1.17 126.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1.pgdg12+1_amd64.deb
 @ d12.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1PGSTY~bookworm_amd64.deb pigsty 1.17 125.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1PGSTY~bookworm_amd64.deb
-@ d12.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.15-2.pgdg12+1_amd64.deb pgdg 1.15 124.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.15-2.pgdg12+1_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-2.pgdg12+1_arm64.deb pgdg 1.17 123.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-2.pgdg12+1_arm64.deb
 @ d12.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1.pgdg12+2_arm64.deb pgdg 1.17 122.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1.pgdg12+2_arm64.deb
 @ d12.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1.pgdg12+1_arm64.deb pgdg 1.17 122.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1.pgdg12+1_arm64.deb
 @ d12.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1PGSTY~bookworm_arm64.deb pigsty 1.17 122.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1PGSTY~bookworm_arm64.deb
-@ d12.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.15-2.pgdg12+1_arm64.deb pgdg 1.15 120.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.15-2.pgdg12+1_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-2.pgdg13+1_amd64.deb pgdg 1.17 126.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-2.pgdg13+1_amd64.deb
 @ d13.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1.pgdg13+2_amd64.deb pgdg 1.17 126.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1.pgdg13+2_amd64.deb
 @ d13.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1.pgdg13+1_amd64.deb pgdg 1.17 126.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1.pgdg13+1_amd64.deb
 @ d13.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1PGSTY~trixie_amd64.deb pigsty 1.17 125.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1PGSTY~trixie_amd64.deb
-@ d13.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.15-2.pgdg13+1_amd64.deb pgdg 1.15 123.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.15-2.pgdg13+1_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-2.pgdg13+1_arm64.deb pgdg 1.17 122.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-2.pgdg13+1_arm64.deb
 @ d13.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1.pgdg13+2_arm64.deb pgdg 1.17 122.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1.pgdg13+2_arm64.deb
 @ d13.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1.pgdg13+1_arm64.deb pgdg 1.17 122.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1.pgdg13+1_arm64.deb
 @ d13.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1PGSTY~trixie_arm64.deb pigsty 1.17 122.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1PGSTY~trixie_arm64.deb
-@ d13.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.15-2.pgdg13+1_arm64.deb pgdg 1.15 120.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.15-2.pgdg13+1_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-2.pgdg22.04+1_amd64.deb pgdg 1.17 149.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-2.pgdg22.04+1_amd64.deb
 @ u22.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1.pgdg22.04+2_amd64.deb pgdg 1.17 149.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1.pgdg22.04+2_amd64.deb
 @ u22.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1.pgdg22.04+1_amd64.deb pgdg 1.17 149.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1.pgdg22.04+1_amd64.deb
 @ u22.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1PGSTY~jammy_amd64.deb pigsty 1.17 157.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1PGSTY~jammy_amd64.deb
-@ u22.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.15-2.pgdg22.04+1_amd64.deb pgdg 1.15 146.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.15-2.pgdg22.04+1_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-2.pgdg22.04+1_arm64.deb pgdg 1.17 145.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-2.pgdg22.04+1_arm64.deb
 @ u22.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1.pgdg22.04+2_arm64.deb pgdg 1.17 145.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1.pgdg22.04+2_arm64.deb
 @ u22.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1.pgdg22.04+1_arm64.deb pgdg 1.17 144.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1.pgdg22.04+1_arm64.deb
 @ u22.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1PGSTY~jammy_arm64.deb pigsty 1.17 155.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1PGSTY~jammy_arm64.deb
-@ u22.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.15-2.pgdg22.04+1_arm64.deb pgdg 1.15 142.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.15-2.pgdg22.04+1_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-2.pgdg24.04+1_amd64.deb pgdg 1.17 126.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-2.pgdg24.04+1_amd64.deb
 @ u24.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1.pgdg24.04+2_amd64.deb pgdg 1.17 126.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1.pgdg24.04+2_amd64.deb
 @ u24.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1.pgdg24.04+1_amd64.deb pgdg 1.17 126.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1.pgdg24.04+1_amd64.deb
 @ u24.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1PGSTY~noble_amd64.deb pigsty 1.17 131.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1PGSTY~noble_amd64.deb
-@ u24.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.15-2.pgdg24.04+1_amd64.deb pgdg 1.15 124.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.15-2.pgdg24.04+1_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-2.pgdg24.04+1_arm64.deb pgdg 1.17 123.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-2.pgdg24.04+1_arm64.deb
 @ u24.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1.pgdg24.04+2_arm64.deb pgdg 1.17 123.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1.pgdg24.04+2_arm64.deb
 @ u24.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1.pgdg24.04+1_arm64.deb pgdg 1.17 122.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1.pgdg24.04+1_arm64.deb
 @ u24.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1PGSTY~noble_arm64.deb pigsty 1.17 133.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1PGSTY~noble_arm64.deb
-@ u24.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.15-2.pgdg24.04+1_arm64.deb pgdg 1.15 120.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.15-2.pgdg24.04+1_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-2.pgdg26.04+1_amd64.deb pgdg 1.17 125.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-2.pgdg26.04+1_amd64.deb
 @ u26.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1.pgdg26.04+2_amd64.deb pgdg 1.17 125.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1.pgdg26.04+2_amd64.deb
 @ u26.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1.pgdg26.04+1_amd64.deb pgdg 1.17 124.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1.pgdg26.04+1_amd64.deb
 @ u26.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1PGSTY~resolute_amd64.deb pigsty 1.17 130.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1PGSTY~resolute_amd64.deb
-@ u26.x86_64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.15-2.pgdg26.04+1_amd64.deb pgdg 1.15 122.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.15-2.pgdg26.04+1_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-2.pgdg26.04+1_arm64.deb pgdg 1.17 121.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-2.pgdg26.04+1_arm64.deb
 @ u26.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1.pgdg26.04+2_arm64.deb pgdg 1.17 121.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1.pgdg26.04+2_arm64.deb
 @ u26.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1.pgdg26.04+1_arm64.deb pgdg 1.17 120.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1.pgdg26.04+1_arm64.deb
 @ u26.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.17-1PGSTY~resolute_arm64.deb pigsty 1.17 127.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.17-1PGSTY~resolute_arm64.deb
-@ u26.aarch64 16 postgresql-16-pg-ivm postgresql-16-pg-ivm_1.15-2.pgdg26.04+1_arm64.deb pgdg 1.15 118.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-16-pg-ivm_1.15-2.pgdg26.04+1_arm64.deb
 @ el8.x86_64 15 pg_ivm_15 pg_ivm_15-1.17-2PGDG.rhel8.10.x86_64.rpm pgdg 1.17 54.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/pg_ivm_15-1.17-2PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 15 pg_ivm_15 pg_ivm_15-1.17-1PGSTY.el8.x86_64.rpm pigsty 1.17 137.9KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_ivm_15-1.17-1PGSTY.el8.x86_64.rpm
 @ el8.x86_64 15 pg_ivm_15 pg_ivm_15-1.17-1PGDG.rhel8.10.x86_64.rpm pgdg 1.17 54.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/pg_ivm_15-1.17-1PGDG.rhel8.10.x86_64.rpm
@@ -374,46 +384,46 @@ weight: 2840
 @ el10.aarch64 15 pg_ivm_15 pg_ivm_15-1.13-1PGDG.rhel10.aarch64.rpm pgdg 1.13 50.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_ivm_15-1.13-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 15 pg_ivm_15 pg_ivm_15-1.11-1PGDG.rhel10.aarch64.rpm pgdg 1.11 43.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_ivm_15-1.11-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 15 pg_ivm_15 pg_ivm_15-1.10-1PGDG.rhel10.aarch64.rpm pgdg 1.10 43.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_ivm_15-1.10-1PGDG.rhel10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-2.pgdg12+1_amd64.deb pgdg 1.17 126.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-2.pgdg12+1_amd64.deb
 @ d12.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1.pgdg12+2_amd64.deb pgdg 1.17 126.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1.pgdg12+2_amd64.deb
 @ d12.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1.pgdg12+1_amd64.deb pgdg 1.17 126.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1.pgdg12+1_amd64.deb
 @ d12.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1PGSTY~bookworm_amd64.deb pigsty 1.17 125.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1PGSTY~bookworm_amd64.deb
-@ d12.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.15-2.pgdg12+1_amd64.deb pgdg 1.15 124.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.15-2.pgdg12+1_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-2.pgdg12+1_arm64.deb pgdg 1.17 122.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-2.pgdg12+1_arm64.deb
 @ d12.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1.pgdg12+2_arm64.deb pgdg 1.17 122.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1.pgdg12+2_arm64.deb
 @ d12.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1.pgdg12+1_arm64.deb pgdg 1.17 122.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1.pgdg12+1_arm64.deb
 @ d12.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1PGSTY~bookworm_arm64.deb pigsty 1.17 145.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1PGSTY~bookworm_arm64.deb
-@ d12.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.15-2.pgdg12+1_arm64.deb pgdg 1.15 120.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.15-2.pgdg12+1_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-2.pgdg13+1_amd64.deb pgdg 1.17 126.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-2.pgdg13+1_amd64.deb
 @ d13.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1.pgdg13+2_amd64.deb pgdg 1.17 125.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1.pgdg13+2_amd64.deb
 @ d13.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1.pgdg13+1_amd64.deb pgdg 1.17 126.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1.pgdg13+1_amd64.deb
 @ d13.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1PGSTY~trixie_amd64.deb pigsty 1.17 125.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1PGSTY~trixie_amd64.deb
-@ d13.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.15-2.pgdg13+1_amd64.deb pgdg 1.15 124.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.15-2.pgdg13+1_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-2.pgdg13+1_arm64.deb pgdg 1.17 122.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-2.pgdg13+1_arm64.deb
 @ d13.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1.pgdg13+2_arm64.deb pgdg 1.17 122.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1.pgdg13+2_arm64.deb
 @ d13.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1.pgdg13+1_arm64.deb pgdg 1.17 122.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1.pgdg13+1_arm64.deb
 @ d13.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1PGSTY~trixie_arm64.deb pigsty 1.17 121.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1PGSTY~trixie_arm64.deb
-@ d13.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.15-2.pgdg13+1_arm64.deb pgdg 1.15 119.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.15-2.pgdg13+1_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-2.pgdg22.04+1_amd64.deb pgdg 1.17 148.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-2.pgdg22.04+1_amd64.deb
 @ u22.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1.pgdg22.04+2_amd64.deb pgdg 1.17 148.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1.pgdg22.04+2_amd64.deb
 @ u22.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1.pgdg22.04+1_amd64.deb pgdg 1.17 148.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1.pgdg22.04+1_amd64.deb
 @ u22.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1PGSTY~jammy_amd64.deb pigsty 1.17 157.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1PGSTY~jammy_amd64.deb
-@ u22.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.15-2.pgdg22.04+1_amd64.deb pgdg 1.15 146.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.15-2.pgdg22.04+1_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-2.pgdg22.04+1_arm64.deb pgdg 1.17 144.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-2.pgdg22.04+1_arm64.deb
 @ u22.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1.pgdg22.04+2_arm64.deb pgdg 1.17 144.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1.pgdg22.04+2_arm64.deb
 @ u22.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1.pgdg22.04+1_arm64.deb pgdg 1.17 144.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1.pgdg22.04+1_arm64.deb
 @ u22.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1PGSTY~jammy_arm64.deb pigsty 1.17 155.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1PGSTY~jammy_arm64.deb
-@ u22.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.15-2.pgdg22.04+1_arm64.deb pgdg 1.15 142.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.15-2.pgdg22.04+1_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-2.pgdg24.04+1_amd64.deb pgdg 1.17 126.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-2.pgdg24.04+1_amd64.deb
 @ u24.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1.pgdg24.04+2_amd64.deb pgdg 1.17 125.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1.pgdg24.04+2_amd64.deb
 @ u24.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1.pgdg24.04+1_amd64.deb pgdg 1.17 126.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1.pgdg24.04+1_amd64.deb
 @ u24.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1PGSTY~noble_amd64.deb pigsty 1.17 131.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1PGSTY~noble_amd64.deb
-@ u24.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.15-2.pgdg24.04+1_amd64.deb pgdg 1.15 124.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.15-2.pgdg24.04+1_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-2.pgdg24.04+1_arm64.deb pgdg 1.17 122.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-2.pgdg24.04+1_arm64.deb
 @ u24.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1.pgdg24.04+2_arm64.deb pgdg 1.17 122.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1.pgdg24.04+2_arm64.deb
 @ u24.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1.pgdg24.04+1_arm64.deb pgdg 1.17 122.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1.pgdg24.04+1_arm64.deb
 @ u24.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1PGSTY~noble_arm64.deb pigsty 1.17 130.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1PGSTY~noble_arm64.deb
-@ u24.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.15-2.pgdg24.04+1_arm64.deb pgdg 1.15 120.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.15-2.pgdg24.04+1_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-2.pgdg26.04+1_amd64.deb pgdg 1.17 124.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-2.pgdg26.04+1_amd64.deb
 @ u26.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1.pgdg26.04+2_amd64.deb pgdg 1.17 124.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1.pgdg26.04+2_amd64.deb
 @ u26.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1.pgdg26.04+1_amd64.deb pgdg 1.17 124.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1.pgdg26.04+1_amd64.deb
 @ u26.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1PGSTY~resolute_amd64.deb pigsty 1.17 129.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1PGSTY~resolute_amd64.deb
-@ u26.x86_64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.15-2.pgdg26.04+1_amd64.deb pgdg 1.15 122.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.15-2.pgdg26.04+1_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-2.pgdg26.04+1_arm64.deb pgdg 1.17 120.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-2.pgdg26.04+1_arm64.deb
 @ u26.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1.pgdg26.04+2_arm64.deb pgdg 1.17 120.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1.pgdg26.04+2_arm64.deb
 @ u26.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1.pgdg26.04+1_arm64.deb pgdg 1.17 121.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1.pgdg26.04+1_arm64.deb
 @ u26.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.17-1PGSTY~resolute_arm64.deb pigsty 1.17 127.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.17-1PGSTY~resolute_arm64.deb
-@ u26.aarch64 15 postgresql-15-pg-ivm postgresql-15-pg-ivm_1.15-2.pgdg26.04+1_arm64.deb pgdg 1.15 118.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-ivm/postgresql-15-pg-ivm_1.15-2.pgdg26.04+1_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -436,7 +446,7 @@ pig repo add pgdg -u          # 添加 PGDG 仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_ivm;          # 当前活跃 PG 版本安装
+pig install pg_ivm
 ```
 
 ```bash {tab="pig" value="pig"}
@@ -466,7 +476,7 @@ apt install -y postgresql-15-pg-ivm   # PG 15
 
 **预加载配置**：
 
-```bash
+```ini
 shared_preload_libraries = 'pg_ivm';
 ```
 

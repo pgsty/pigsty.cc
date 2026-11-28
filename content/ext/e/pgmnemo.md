@@ -45,7 +45,7 @@ weight: 1950
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#rag) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.21.0` | {{< pgvers "19,18,17" >}} | `pgmnemo` | `vector` |
+| [**EXT**](/ext/list#rag) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.21.0` | {{< pgvers "19,18,17,16,15" >}} | `pgmnemo` | `vector` |
 | [**RPM**](/ext/rpm#rag) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.21.0` | {{< pgvers "19,18,17,16,15" >}} | `pgmnemo_$v` | `pgvector_$v` |
 | [**DEB**](/ext/deb#rag) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.21.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pgmnemo` | `postgresql-$v-pgvector` |
 {.ext-table .wide .expand}
@@ -169,25 +169,31 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pgmnemo;          # 当前活跃 PG 版本安装
+pig install pgmnemo
 ```
 
 ```bash {tab="pig" value="pig"}
 pig ext install -y pgmnemo -v 19  # PG 19
 pig ext install -y pgmnemo -v 18  # PG 18
 pig ext install -y pgmnemo -v 17  # PG 17
+pig ext install -y pgmnemo -v 16  # PG 16
+pig ext install -y pgmnemo -v 15  # PG 15
 ```
 
 ```bash {tab="dnf" value="dnf"}
 dnf install -y pgmnemo_19       # PG 19
 dnf install -y pgmnemo_18       # PG 18
 dnf install -y pgmnemo_17       # PG 17
+dnf install -y pgmnemo_16       # PG 16
+dnf install -y pgmnemo_15       # PG 15
 ```
 
 ```bash {tab="apt" value="apt"}
 apt install -y postgresql-19-pgmnemo   # PG 19
 apt install -y postgresql-18-pgmnemo   # PG 18
 apt install -y postgresql-17-pgmnemo   # PG 17
+apt install -y postgresql-16-pgmnemo   # PG 16
+apt install -y postgresql-15-pgmnemo   # PG 15
 ```
 
 

@@ -11,10 +11,10 @@ weight: 4720
     <div class="ext-card__title">wulczer/first_last_agg</div>
     <div class="ext-card__desc">https://github.com/wulczer/first_last_agg</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/first_last_agg-0.1.4.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/first_last_agg-0.1.4.tar.gz first-last-agg_0.1.4-4-gd63ea3b.orig.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">first_last_agg-0.1.4.tar.gz</div>
-    <div class="ext-card__desc">first_last_agg-0.1.4.tar.gz</div>
+    <div class="ext-card__title">first_last_agg-0.1.4.tar.gz first-last-agg_0.1.4-4-gd63ea3b.orig.tar.gz</div>
+    <div class="ext-card__desc">first_last_agg-0.1.4.tar.gz first-last-agg_0.1.4-4-gd63ea3b.orig.tar.gz</div>
   </a>
 </div>
 
@@ -44,7 +44,7 @@ weight: 4720
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#func) | <a class="ext-badge ext-badge--repo mixed" href="/ext/repo#mixed">MIXED</a> | `0.1.4` | {{< pgvers "19,18,17,16,15" >}} | `first_last_agg` | - |
 | [**RPM**](/ext/rpm#func) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.1.4` | {{< pgvers "19,18,17,16,15" >}} | `first_last_agg_$v` | - |
-| [**DEB**](/ext/deb#func) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `0.1.4` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-first-last-agg` | - |
+| [**DEB**](/ext/deb#func) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `0.1.4` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-first-last-agg` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -56,20 +56,30 @@ weight: 4720
 | el9.aarch64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 |
 | el10.x86_64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 |
 | el10.aarch64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 | AVAIL PIGSTY 0.1.4 1 |
-| d12.x86_64 | MISS PGDG - 0 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 |
-| d12.aarch64 | MISS PGDG - 0 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 |
-| d13.x86_64 | MISS PGDG - 0 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 |
-| d13.aarch64 | MISS PGDG - 0 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 |
-| u22.x86_64 | MISS PGDG - 0 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 |
-| u22.aarch64 | MISS PGDG - 0 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 |
-| u24.x86_64 | MISS PGDG - 0 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 |
-| u24.aarch64 | MISS PGDG - 0 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 |
-| u26.x86_64 | MISS PGDG - 0 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 |
-| u26.aarch64 | MISS PGDG - 0 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 | AVAIL PGDG 0.1.4 1 |
 @ el9.x86_64 19 first_last_agg_19 first_last_agg_19-0.1.4-1PGSTY.el9.x86_64.rpm pigsty 0.1.4 15.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/first_last_agg_19-0.1.4-1PGSTY.el9.x86_64.rpm
 @ el9.aarch64 19 first_last_agg_19 first_last_agg_19-0.1.4-1PGSTY.el9.aarch64.rpm pigsty 0.1.4 15.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/first_last_agg_19-0.1.4-1PGSTY.el9.aarch64.rpm
 @ el10.x86_64 19 first_last_agg_19 first_last_agg_19-0.1.4-1PGSTY.el10.x86_64.rpm pigsty 0.1.4 15.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/first_last_agg_19-0.1.4-1PGSTY.el10.x86_64.rpm
 @ el10.aarch64 19 first_last_agg_19 first_last_agg_19-0.1.4-1PGSTY.el10.aarch64.rpm pigsty 0.1.4 15.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/first_last_agg_19-0.1.4-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-first-last-agg postgresql-19-first-last-agg_0.1.4-2PGSTY~bookworm_amd64.deb pigsty 0.1.4 8.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/first-last-agg/postgresql-19-first-last-agg_0.1.4-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-first-last-agg postgresql-19-first-last-agg_0.1.4-2PGSTY~bookworm_arm64.deb pigsty 0.1.4 8.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/first-last-agg/postgresql-19-first-last-agg_0.1.4-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-first-last-agg postgresql-19-first-last-agg_0.1.4-2PGSTY~trixie_amd64.deb pigsty 0.1.4 8.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/first-last-agg/postgresql-19-first-last-agg_0.1.4-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-first-last-agg postgresql-19-first-last-agg_0.1.4-2PGSTY~trixie_arm64.deb pigsty 0.1.4 8.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/first-last-agg/postgresql-19-first-last-agg_0.1.4-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-first-last-agg postgresql-19-first-last-agg_0.1.4-2PGSTY~jammy_amd64.deb pigsty 0.1.4 8.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/first-last-agg/postgresql-19-first-last-agg_0.1.4-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-first-last-agg postgresql-19-first-last-agg_0.1.4-2PGSTY~jammy_arm64.deb pigsty 0.1.4 9.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/first-last-agg/postgresql-19-first-last-agg_0.1.4-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-first-last-agg postgresql-19-first-last-agg_0.1.4-2PGSTY~noble_amd64.deb pigsty 0.1.4 9.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/first-last-agg/postgresql-19-first-last-agg_0.1.4-2PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-first-last-agg postgresql-19-first-last-agg_0.1.4-2PGSTY~noble_arm64.deb pigsty 0.1.4 8.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/first-last-agg/postgresql-19-first-last-agg_0.1.4-2PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-first-last-agg postgresql-19-first-last-agg_0.1.4-2PGSTY~resolute_amd64.deb pigsty 0.1.4 8.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/first-last-agg/postgresql-19-first-last-agg_0.1.4-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-first-last-agg postgresql-19-first-last-agg_0.1.4-2PGSTY~resolute_arm64.deb pigsty 0.1.4 9.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/first-last-agg/postgresql-19-first-last-agg_0.1.4-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 first_last_agg_18 first_last_agg_18-0.1.4-1PGSTY.el8.x86_64.rpm pigsty 0.1.4 15.4KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/first_last_agg_18-0.1.4-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 first_last_agg_18 first_last_agg_18-0.1.4-1PGSTY.el8.aarch64.rpm pigsty 0.1.4 15.8KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/first_last_agg_18-0.1.4-1PGSTY.el8.aarch64.rpm
 @ el9.x86_64 18 first_last_agg_18 first_last_agg_18-0.1.4-1PGSTY.el9.x86_64.rpm pigsty 0.1.4 15.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/first_last_agg_18-0.1.4-1PGSTY.el9.x86_64.rpm
@@ -138,10 +148,10 @@ weight: 4720
 
 ## 构建
 
-您可以使用 `pig build` 命令构建 `first_last_agg` 扩展的 RPM 包：
+您可以使用 `pig build` 命令构建 `first_last_agg` 扩展的 RPM / DEB 包：
 
 ```bash
-pig build pkg first_last_agg         # 构建 RPM 包
+pig build pkg first_last_agg         # 构建 RPM / DEB 包
 ```
 
 
@@ -156,7 +166,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install first_last_agg;          # 当前活跃 PG 版本安装
+pig install first_last_agg
 ```
 
 ```bash {tab="pig" value="pig"}

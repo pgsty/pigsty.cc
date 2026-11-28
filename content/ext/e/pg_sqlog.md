@@ -46,8 +46,8 @@ weight: 6500
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#stat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.7` | {{< pgvers "19,18,17,16,15" >}} | `pg_sqlog` | `file_fdw` |
-| [**RPM**](/ext/rpm#stat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.7` | {{< pgvers "19,18,17,16,15" >}} | `pg_sqlog_$v` | - |
-| [**DEB**](/ext/deb#stat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.7` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-sqlog` | - |
+| [**RPM**](/ext/rpm#stat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.7.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_sqlog_$v` | - |
+| [**DEB**](/ext/deb#stat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.7.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-sqlog` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,98 +55,98 @@ weight: 6500
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 |
-| el9.x86_64 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 |
-| el9.aarch64 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 |
-| el10.x86_64 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 |
-| el10.aarch64 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 |
-| d12.x86_64 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 |
-| d12.aarch64 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 |
-| d13.x86_64 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 |
-| d13.aarch64 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 |
-| u22.x86_64 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 |
-| u22.aarch64 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 |
-| u24.x86_64 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 |
-| u24.aarch64 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 |
-| u26.x86_64 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 |
-| u26.aarch64 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 |
-@ el9.x86_64 19 pg_sqlog_19 pg_sqlog_19-1.7-1.git20241118.b016539PGSTY.el9.noarch.rpm pigsty 1.7 17.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_sqlog_19-1.7-1.git20241118.b016539PGSTY.el9.noarch.rpm
-@ el9.aarch64 19 pg_sqlog_19 pg_sqlog_19-1.7-1.git20241118.b016539PGSTY.el9.noarch.rpm pigsty 1.7 17.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_sqlog_19-1.7-1.git20241118.b016539PGSTY.el9.noarch.rpm
-@ el10.x86_64 19 pg_sqlog_19 pg_sqlog_19-1.7-1.git20241118.b016539PGSTY.el10.noarch.rpm pigsty 1.7 17.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_sqlog_19-1.7-1.git20241118.b016539PGSTY.el10.noarch.rpm
-@ el10.aarch64 19 pg_sqlog_19 pg_sqlog_19-1.7-1.git20241118.b016539PGSTY.el10.noarch.rpm pigsty 1.7 17.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_sqlog_19-1.7-1.git20241118.b016539PGSTY.el10.noarch.rpm
-@ d12.x86_64 19 postgresql-19-pg-sqlog postgresql-19-pg-sqlog_1.7+git20241118.b016539-1PGSTY~bookworm_all.deb pigsty 1.7 10.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-sqlog/postgresql-19-pg-sqlog_1.7+git20241118.b016539-1PGSTY~bookworm_all.deb
-@ d12.aarch64 19 postgresql-19-pg-sqlog postgresql-19-pg-sqlog_1.7+git20241118.b016539-1PGSTY~bookworm_all.deb pigsty 1.7 10.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-sqlog/postgresql-19-pg-sqlog_1.7+git20241118.b016539-1PGSTY~bookworm_all.deb
-@ d13.x86_64 19 postgresql-19-pg-sqlog postgresql-19-pg-sqlog_1.7+git20241118.b016539-1PGSTY~trixie_all.deb pigsty 1.7 10.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-sqlog/postgresql-19-pg-sqlog_1.7+git20241118.b016539-1PGSTY~trixie_all.deb
-@ d13.aarch64 19 postgresql-19-pg-sqlog postgresql-19-pg-sqlog_1.7+git20241118.b016539-1PGSTY~trixie_all.deb pigsty 1.7 10.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-sqlog/postgresql-19-pg-sqlog_1.7+git20241118.b016539-1PGSTY~trixie_all.deb
-@ u22.x86_64 19 postgresql-19-pg-sqlog postgresql-19-pg-sqlog_1.7+git20241118.b016539-1PGSTY~jammy_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-sqlog/postgresql-19-pg-sqlog_1.7+git20241118.b016539-1PGSTY~jammy_all.deb
-@ u22.aarch64 19 postgresql-19-pg-sqlog postgresql-19-pg-sqlog_1.7+git20241118.b016539-1PGSTY~jammy_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-sqlog/postgresql-19-pg-sqlog_1.7+git20241118.b016539-1PGSTY~jammy_all.deb
-@ u24.x86_64 19 postgresql-19-pg-sqlog postgresql-19-pg-sqlog_1.7+git20241118.b016539-1PGSTY~noble_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-sqlog/postgresql-19-pg-sqlog_1.7+git20241118.b016539-1PGSTY~noble_all.deb
-@ u24.aarch64 19 postgresql-19-pg-sqlog postgresql-19-pg-sqlog_1.7+git20241118.b016539-1PGSTY~noble_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-sqlog/postgresql-19-pg-sqlog_1.7+git20241118.b016539-1PGSTY~noble_all.deb
-@ u26.x86_64 19 postgresql-19-pg-sqlog postgresql-19-pg-sqlog_1.7+git20241118.b016539-1PGSTY~resolute_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-sqlog/postgresql-19-pg-sqlog_1.7+git20241118.b016539-1PGSTY~resolute_all.deb
-@ u26.aarch64 19 postgresql-19-pg-sqlog postgresql-19-pg-sqlog_1.7+git20241118.b016539-1PGSTY~resolute_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-sqlog/postgresql-19-pg-sqlog_1.7+git20241118.b016539-1PGSTY~resolute_all.deb
+| el9.x86_64 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 |
+| el9.aarch64 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 |
+| el10.x86_64 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 |
+| el10.aarch64 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 |
+| d12.x86_64 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 |
+| d12.aarch64 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 |
+| d13.x86_64 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 |
+| d13.aarch64 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 |
+| u22.x86_64 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 |
+| u22.aarch64 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 |
+| u24.x86_64 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 |
+| u24.aarch64 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 |
+| u26.x86_64 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 |
+| u26.aarch64 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 | AVAIL PIGSTY 1.7.0 1 |
+@ el9.x86_64 19 pg_sqlog_19 pg_sqlog_19-1.7.0-1PGSTY.el9.noarch.rpm pigsty 1.7.0 17.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_sqlog_19-1.7.0-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 19 pg_sqlog_19 pg_sqlog_19-1.7.0-1PGSTY.el9.noarch.rpm pigsty 1.7.0 17.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_sqlog_19-1.7.0-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 19 pg_sqlog_19 pg_sqlog_19-1.7.0-1PGSTY.el10.noarch.rpm pigsty 1.7.0 17.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_sqlog_19-1.7.0-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 19 pg_sqlog_19 pg_sqlog_19-1.7.0-1PGSTY.el10.noarch.rpm pigsty 1.7.0 17.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_sqlog_19-1.7.0-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 19 postgresql-19-pg-sqlog postgresql-19-pg-sqlog_1.7.0-1PGSTY~bookworm_all.deb pigsty 1.7.0 10.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-sqlog/postgresql-19-pg-sqlog_1.7.0-1PGSTY~bookworm_all.deb
+@ d12.aarch64 19 postgresql-19-pg-sqlog postgresql-19-pg-sqlog_1.7.0-1PGSTY~bookworm_all.deb pigsty 1.7.0 10.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-sqlog/postgresql-19-pg-sqlog_1.7.0-1PGSTY~bookworm_all.deb
+@ d13.x86_64 19 postgresql-19-pg-sqlog postgresql-19-pg-sqlog_1.7.0-1PGSTY~trixie_all.deb pigsty 1.7.0 10.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-sqlog/postgresql-19-pg-sqlog_1.7.0-1PGSTY~trixie_all.deb
+@ d13.aarch64 19 postgresql-19-pg-sqlog postgresql-19-pg-sqlog_1.7.0-1PGSTY~trixie_all.deb pigsty 1.7.0 10.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-sqlog/postgresql-19-pg-sqlog_1.7.0-1PGSTY~trixie_all.deb
+@ u22.x86_64 19 postgresql-19-pg-sqlog postgresql-19-pg-sqlog_1.7.0-1PGSTY~jammy_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-sqlog/postgresql-19-pg-sqlog_1.7.0-1PGSTY~jammy_all.deb
+@ u22.aarch64 19 postgresql-19-pg-sqlog postgresql-19-pg-sqlog_1.7.0-1PGSTY~jammy_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-sqlog/postgresql-19-pg-sqlog_1.7.0-1PGSTY~jammy_all.deb
+@ u24.x86_64 19 postgresql-19-pg-sqlog postgresql-19-pg-sqlog_1.7.0-1PGSTY~noble_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-sqlog/postgresql-19-pg-sqlog_1.7.0-1PGSTY~noble_all.deb
+@ u24.aarch64 19 postgresql-19-pg-sqlog postgresql-19-pg-sqlog_1.7.0-1PGSTY~noble_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-sqlog/postgresql-19-pg-sqlog_1.7.0-1PGSTY~noble_all.deb
+@ u26.x86_64 19 postgresql-19-pg-sqlog postgresql-19-pg-sqlog_1.7.0-1PGSTY~resolute_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-sqlog/postgresql-19-pg-sqlog_1.7.0-1PGSTY~resolute_all.deb
+@ u26.aarch64 19 postgresql-19-pg-sqlog postgresql-19-pg-sqlog_1.7.0-1PGSTY~resolute_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-sqlog/postgresql-19-pg-sqlog_1.7.0-1PGSTY~resolute_all.deb
 @ el8.x86_64 18 pg_sqlog_18 pg_sqlog_18-1.7-1.git20241118.b016539PGSTY.el8.noarch.rpm pigsty 1.7 17.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_sqlog_18-1.7-1.git20241118.b016539PGSTY.el8.noarch.rpm
 @ el8.aarch64 18 pg_sqlog_18 pg_sqlog_18-1.7-1.git20241118.b016539PGSTY.el8.noarch.rpm pigsty 1.7 17.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_sqlog_18-1.7-1.git20241118.b016539PGSTY.el8.noarch.rpm
-@ el9.x86_64 18 pg_sqlog_18 pg_sqlog_18-1.7-1.git20241118.b016539PGSTY.el9.noarch.rpm pigsty 1.7 17.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_sqlog_18-1.7-1.git20241118.b016539PGSTY.el9.noarch.rpm
-@ el9.aarch64 18 pg_sqlog_18 pg_sqlog_18-1.7-1.git20241118.b016539PGSTY.el9.noarch.rpm pigsty 1.7 17.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_sqlog_18-1.7-1.git20241118.b016539PGSTY.el9.noarch.rpm
-@ el10.x86_64 18 pg_sqlog_18 pg_sqlog_18-1.7-1.git20241118.b016539PGSTY.el10.noarch.rpm pigsty 1.7 17.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_sqlog_18-1.7-1.git20241118.b016539PGSTY.el10.noarch.rpm
-@ el10.aarch64 18 pg_sqlog_18 pg_sqlog_18-1.7-1.git20241118.b016539PGSTY.el10.noarch.rpm pigsty 1.7 17.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_sqlog_18-1.7-1.git20241118.b016539PGSTY.el10.noarch.rpm
-@ d12.x86_64 18 postgresql-18-pg-sqlog postgresql-18-pg-sqlog_1.7+git20241118.b016539-1PGSTY~bookworm_all.deb pigsty 1.7 10.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-sqlog/postgresql-18-pg-sqlog_1.7+git20241118.b016539-1PGSTY~bookworm_all.deb
-@ d12.aarch64 18 postgresql-18-pg-sqlog postgresql-18-pg-sqlog_1.7+git20241118.b016539-1PGSTY~bookworm_all.deb pigsty 1.7 10.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-sqlog/postgresql-18-pg-sqlog_1.7+git20241118.b016539-1PGSTY~bookworm_all.deb
-@ d13.x86_64 18 postgresql-18-pg-sqlog postgresql-18-pg-sqlog_1.7+git20241118.b016539-1PGSTY~trixie_all.deb pigsty 1.7 10.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-sqlog/postgresql-18-pg-sqlog_1.7+git20241118.b016539-1PGSTY~trixie_all.deb
-@ d13.aarch64 18 postgresql-18-pg-sqlog postgresql-18-pg-sqlog_1.7+git20241118.b016539-1PGSTY~trixie_all.deb pigsty 1.7 10.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-sqlog/postgresql-18-pg-sqlog_1.7+git20241118.b016539-1PGSTY~trixie_all.deb
-@ u22.x86_64 18 postgresql-18-pg-sqlog postgresql-18-pg-sqlog_1.7+git20241118.b016539-1PGSTY~jammy_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-sqlog/postgresql-18-pg-sqlog_1.7+git20241118.b016539-1PGSTY~jammy_all.deb
-@ u22.aarch64 18 postgresql-18-pg-sqlog postgresql-18-pg-sqlog_1.7+git20241118.b016539-1PGSTY~jammy_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-sqlog/postgresql-18-pg-sqlog_1.7+git20241118.b016539-1PGSTY~jammy_all.deb
-@ u24.x86_64 18 postgresql-18-pg-sqlog postgresql-18-pg-sqlog_1.7+git20241118.b016539-1PGSTY~noble_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-sqlog/postgresql-18-pg-sqlog_1.7+git20241118.b016539-1PGSTY~noble_all.deb
-@ u24.aarch64 18 postgresql-18-pg-sqlog postgresql-18-pg-sqlog_1.7+git20241118.b016539-1PGSTY~noble_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-sqlog/postgresql-18-pg-sqlog_1.7+git20241118.b016539-1PGSTY~noble_all.deb
-@ u26.x86_64 18 postgresql-18-pg-sqlog postgresql-18-pg-sqlog_1.7+git20241118.b016539-1PGSTY~resolute_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-sqlog/postgresql-18-pg-sqlog_1.7+git20241118.b016539-1PGSTY~resolute_all.deb
-@ u26.aarch64 18 postgresql-18-pg-sqlog postgresql-18-pg-sqlog_1.7+git20241118.b016539-1PGSTY~resolute_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-sqlog/postgresql-18-pg-sqlog_1.7+git20241118.b016539-1PGSTY~resolute_all.deb
+@ el9.x86_64 18 pg_sqlog_18 pg_sqlog_18-1.7.0-1PGSTY.el9.noarch.rpm pigsty 1.7.0 17.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_sqlog_18-1.7.0-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 18 pg_sqlog_18 pg_sqlog_18-1.7.0-1PGSTY.el9.noarch.rpm pigsty 1.7.0 17.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_sqlog_18-1.7.0-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 18 pg_sqlog_18 pg_sqlog_18-1.7.0-1PGSTY.el10.noarch.rpm pigsty 1.7.0 17.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_sqlog_18-1.7.0-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 18 pg_sqlog_18 pg_sqlog_18-1.7.0-1PGSTY.el10.noarch.rpm pigsty 1.7.0 17.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_sqlog_18-1.7.0-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 18 postgresql-18-pg-sqlog postgresql-18-pg-sqlog_1.7.0-1PGSTY~bookworm_all.deb pigsty 1.7.0 10.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-sqlog/postgresql-18-pg-sqlog_1.7.0-1PGSTY~bookworm_all.deb
+@ d12.aarch64 18 postgresql-18-pg-sqlog postgresql-18-pg-sqlog_1.7.0-1PGSTY~bookworm_all.deb pigsty 1.7.0 10.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-sqlog/postgresql-18-pg-sqlog_1.7.0-1PGSTY~bookworm_all.deb
+@ d13.x86_64 18 postgresql-18-pg-sqlog postgresql-18-pg-sqlog_1.7.0-1PGSTY~trixie_all.deb pigsty 1.7.0 10.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-sqlog/postgresql-18-pg-sqlog_1.7.0-1PGSTY~trixie_all.deb
+@ d13.aarch64 18 postgresql-18-pg-sqlog postgresql-18-pg-sqlog_1.7.0-1PGSTY~trixie_all.deb pigsty 1.7.0 10.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-sqlog/postgresql-18-pg-sqlog_1.7.0-1PGSTY~trixie_all.deb
+@ u22.x86_64 18 postgresql-18-pg-sqlog postgresql-18-pg-sqlog_1.7.0-1PGSTY~jammy_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-sqlog/postgresql-18-pg-sqlog_1.7.0-1PGSTY~jammy_all.deb
+@ u22.aarch64 18 postgresql-18-pg-sqlog postgresql-18-pg-sqlog_1.7.0-1PGSTY~jammy_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-sqlog/postgresql-18-pg-sqlog_1.7.0-1PGSTY~jammy_all.deb
+@ u24.x86_64 18 postgresql-18-pg-sqlog postgresql-18-pg-sqlog_1.7.0-1PGSTY~noble_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-sqlog/postgresql-18-pg-sqlog_1.7.0-1PGSTY~noble_all.deb
+@ u24.aarch64 18 postgresql-18-pg-sqlog postgresql-18-pg-sqlog_1.7.0-1PGSTY~noble_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-sqlog/postgresql-18-pg-sqlog_1.7.0-1PGSTY~noble_all.deb
+@ u26.x86_64 18 postgresql-18-pg-sqlog postgresql-18-pg-sqlog_1.7.0-1PGSTY~resolute_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-sqlog/postgresql-18-pg-sqlog_1.7.0-1PGSTY~resolute_all.deb
+@ u26.aarch64 18 postgresql-18-pg-sqlog postgresql-18-pg-sqlog_1.7.0-1PGSTY~resolute_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-sqlog/postgresql-18-pg-sqlog_1.7.0-1PGSTY~resolute_all.deb
 @ el8.x86_64 17 pg_sqlog_17 pg_sqlog_17-1.7-1.git20241118.b016539PGSTY.el8.noarch.rpm pigsty 1.7 17.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_sqlog_17-1.7-1.git20241118.b016539PGSTY.el8.noarch.rpm
 @ el8.aarch64 17 pg_sqlog_17 pg_sqlog_17-1.7-1.git20241118.b016539PGSTY.el8.noarch.rpm pigsty 1.7 17.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_sqlog_17-1.7-1.git20241118.b016539PGSTY.el8.noarch.rpm
-@ el9.x86_64 17 pg_sqlog_17 pg_sqlog_17-1.7-1.git20241118.b016539PGSTY.el9.noarch.rpm pigsty 1.7 17.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_sqlog_17-1.7-1.git20241118.b016539PGSTY.el9.noarch.rpm
-@ el9.aarch64 17 pg_sqlog_17 pg_sqlog_17-1.7-1.git20241118.b016539PGSTY.el9.noarch.rpm pigsty 1.7 17.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_sqlog_17-1.7-1.git20241118.b016539PGSTY.el9.noarch.rpm
-@ el10.x86_64 17 pg_sqlog_17 pg_sqlog_17-1.7-1.git20241118.b016539PGSTY.el10.noarch.rpm pigsty 1.7 17.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_sqlog_17-1.7-1.git20241118.b016539PGSTY.el10.noarch.rpm
-@ el10.aarch64 17 pg_sqlog_17 pg_sqlog_17-1.7-1.git20241118.b016539PGSTY.el10.noarch.rpm pigsty 1.7 17.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_sqlog_17-1.7-1.git20241118.b016539PGSTY.el10.noarch.rpm
-@ d12.x86_64 17 postgresql-17-pg-sqlog postgresql-17-pg-sqlog_1.7+git20241118.b016539-1PGSTY~bookworm_all.deb pigsty 1.7 10.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-sqlog/postgresql-17-pg-sqlog_1.7+git20241118.b016539-1PGSTY~bookworm_all.deb
-@ d12.aarch64 17 postgresql-17-pg-sqlog postgresql-17-pg-sqlog_1.7+git20241118.b016539-1PGSTY~bookworm_all.deb pigsty 1.7 10.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-sqlog/postgresql-17-pg-sqlog_1.7+git20241118.b016539-1PGSTY~bookworm_all.deb
-@ d13.x86_64 17 postgresql-17-pg-sqlog postgresql-17-pg-sqlog_1.7+git20241118.b016539-1PGSTY~trixie_all.deb pigsty 1.7 10.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-sqlog/postgresql-17-pg-sqlog_1.7+git20241118.b016539-1PGSTY~trixie_all.deb
-@ d13.aarch64 17 postgresql-17-pg-sqlog postgresql-17-pg-sqlog_1.7+git20241118.b016539-1PGSTY~trixie_all.deb pigsty 1.7 10.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-sqlog/postgresql-17-pg-sqlog_1.7+git20241118.b016539-1PGSTY~trixie_all.deb
-@ u22.x86_64 17 postgresql-17-pg-sqlog postgresql-17-pg-sqlog_1.7+git20241118.b016539-1PGSTY~jammy_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-sqlog/postgresql-17-pg-sqlog_1.7+git20241118.b016539-1PGSTY~jammy_all.deb
-@ u22.aarch64 17 postgresql-17-pg-sqlog postgresql-17-pg-sqlog_1.7+git20241118.b016539-1PGSTY~jammy_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-sqlog/postgresql-17-pg-sqlog_1.7+git20241118.b016539-1PGSTY~jammy_all.deb
-@ u24.x86_64 17 postgresql-17-pg-sqlog postgresql-17-pg-sqlog_1.7+git20241118.b016539-1PGSTY~noble_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-sqlog/postgresql-17-pg-sqlog_1.7+git20241118.b016539-1PGSTY~noble_all.deb
-@ u24.aarch64 17 postgresql-17-pg-sqlog postgresql-17-pg-sqlog_1.7+git20241118.b016539-1PGSTY~noble_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-sqlog/postgresql-17-pg-sqlog_1.7+git20241118.b016539-1PGSTY~noble_all.deb
-@ u26.x86_64 17 postgresql-17-pg-sqlog postgresql-17-pg-sqlog_1.7+git20241118.b016539-1PGSTY~resolute_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-sqlog/postgresql-17-pg-sqlog_1.7+git20241118.b016539-1PGSTY~resolute_all.deb
-@ u26.aarch64 17 postgresql-17-pg-sqlog postgresql-17-pg-sqlog_1.7+git20241118.b016539-1PGSTY~resolute_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-sqlog/postgresql-17-pg-sqlog_1.7+git20241118.b016539-1PGSTY~resolute_all.deb
+@ el9.x86_64 17 pg_sqlog_17 pg_sqlog_17-1.7.0-1PGSTY.el9.noarch.rpm pigsty 1.7.0 17.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_sqlog_17-1.7.0-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 17 pg_sqlog_17 pg_sqlog_17-1.7.0-1PGSTY.el9.noarch.rpm pigsty 1.7.0 17.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_sqlog_17-1.7.0-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 17 pg_sqlog_17 pg_sqlog_17-1.7.0-1PGSTY.el10.noarch.rpm pigsty 1.7.0 17.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_sqlog_17-1.7.0-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 17 pg_sqlog_17 pg_sqlog_17-1.7.0-1PGSTY.el10.noarch.rpm pigsty 1.7.0 17.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_sqlog_17-1.7.0-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 17 postgresql-17-pg-sqlog postgresql-17-pg-sqlog_1.7.0-1PGSTY~bookworm_all.deb pigsty 1.7.0 10.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-sqlog/postgresql-17-pg-sqlog_1.7.0-1PGSTY~bookworm_all.deb
+@ d12.aarch64 17 postgresql-17-pg-sqlog postgresql-17-pg-sqlog_1.7.0-1PGSTY~bookworm_all.deb pigsty 1.7.0 10.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-sqlog/postgresql-17-pg-sqlog_1.7.0-1PGSTY~bookworm_all.deb
+@ d13.x86_64 17 postgresql-17-pg-sqlog postgresql-17-pg-sqlog_1.7.0-1PGSTY~trixie_all.deb pigsty 1.7.0 10.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-sqlog/postgresql-17-pg-sqlog_1.7.0-1PGSTY~trixie_all.deb
+@ d13.aarch64 17 postgresql-17-pg-sqlog postgresql-17-pg-sqlog_1.7.0-1PGSTY~trixie_all.deb pigsty 1.7.0 10.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-sqlog/postgresql-17-pg-sqlog_1.7.0-1PGSTY~trixie_all.deb
+@ u22.x86_64 17 postgresql-17-pg-sqlog postgresql-17-pg-sqlog_1.7.0-1PGSTY~jammy_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-sqlog/postgresql-17-pg-sqlog_1.7.0-1PGSTY~jammy_all.deb
+@ u22.aarch64 17 postgresql-17-pg-sqlog postgresql-17-pg-sqlog_1.7.0-1PGSTY~jammy_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-sqlog/postgresql-17-pg-sqlog_1.7.0-1PGSTY~jammy_all.deb
+@ u24.x86_64 17 postgresql-17-pg-sqlog postgresql-17-pg-sqlog_1.7.0-1PGSTY~noble_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-sqlog/postgresql-17-pg-sqlog_1.7.0-1PGSTY~noble_all.deb
+@ u24.aarch64 17 postgresql-17-pg-sqlog postgresql-17-pg-sqlog_1.7.0-1PGSTY~noble_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-sqlog/postgresql-17-pg-sqlog_1.7.0-1PGSTY~noble_all.deb
+@ u26.x86_64 17 postgresql-17-pg-sqlog postgresql-17-pg-sqlog_1.7.0-1PGSTY~resolute_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-sqlog/postgresql-17-pg-sqlog_1.7.0-1PGSTY~resolute_all.deb
+@ u26.aarch64 17 postgresql-17-pg-sqlog postgresql-17-pg-sqlog_1.7.0-1PGSTY~resolute_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-sqlog/postgresql-17-pg-sqlog_1.7.0-1PGSTY~resolute_all.deb
 @ el8.x86_64 16 pg_sqlog_16 pg_sqlog_16-1.7-1.git20241118.b016539PGSTY.el8.noarch.rpm pigsty 1.7 17.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_sqlog_16-1.7-1.git20241118.b016539PGSTY.el8.noarch.rpm
 @ el8.aarch64 16 pg_sqlog_16 pg_sqlog_16-1.7-1.git20241118.b016539PGSTY.el8.noarch.rpm pigsty 1.7 17.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_sqlog_16-1.7-1.git20241118.b016539PGSTY.el8.noarch.rpm
-@ el9.x86_64 16 pg_sqlog_16 pg_sqlog_16-1.7-1.git20241118.b016539PGSTY.el9.noarch.rpm pigsty 1.7 17.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_sqlog_16-1.7-1.git20241118.b016539PGSTY.el9.noarch.rpm
-@ el9.aarch64 16 pg_sqlog_16 pg_sqlog_16-1.7-1.git20241118.b016539PGSTY.el9.noarch.rpm pigsty 1.7 17.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_sqlog_16-1.7-1.git20241118.b016539PGSTY.el9.noarch.rpm
-@ el10.x86_64 16 pg_sqlog_16 pg_sqlog_16-1.7-1.git20241118.b016539PGSTY.el10.noarch.rpm pigsty 1.7 17.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_sqlog_16-1.7-1.git20241118.b016539PGSTY.el10.noarch.rpm
-@ el10.aarch64 16 pg_sqlog_16 pg_sqlog_16-1.7-1.git20241118.b016539PGSTY.el10.noarch.rpm pigsty 1.7 17.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_sqlog_16-1.7-1.git20241118.b016539PGSTY.el10.noarch.rpm
-@ d12.x86_64 16 postgresql-16-pg-sqlog postgresql-16-pg-sqlog_1.7+git20241118.b016539-1PGSTY~bookworm_all.deb pigsty 1.7 10.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-sqlog/postgresql-16-pg-sqlog_1.7+git20241118.b016539-1PGSTY~bookworm_all.deb
-@ d12.aarch64 16 postgresql-16-pg-sqlog postgresql-16-pg-sqlog_1.7+git20241118.b016539-1PGSTY~bookworm_all.deb pigsty 1.7 10.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-sqlog/postgresql-16-pg-sqlog_1.7+git20241118.b016539-1PGSTY~bookworm_all.deb
-@ d13.x86_64 16 postgresql-16-pg-sqlog postgresql-16-pg-sqlog_1.7+git20241118.b016539-1PGSTY~trixie_all.deb pigsty 1.7 10.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-sqlog/postgresql-16-pg-sqlog_1.7+git20241118.b016539-1PGSTY~trixie_all.deb
-@ d13.aarch64 16 postgresql-16-pg-sqlog postgresql-16-pg-sqlog_1.7+git20241118.b016539-1PGSTY~trixie_all.deb pigsty 1.7 10.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-sqlog/postgresql-16-pg-sqlog_1.7+git20241118.b016539-1PGSTY~trixie_all.deb
-@ u22.x86_64 16 postgresql-16-pg-sqlog postgresql-16-pg-sqlog_1.7+git20241118.b016539-1PGSTY~jammy_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-sqlog/postgresql-16-pg-sqlog_1.7+git20241118.b016539-1PGSTY~jammy_all.deb
-@ u22.aarch64 16 postgresql-16-pg-sqlog postgresql-16-pg-sqlog_1.7+git20241118.b016539-1PGSTY~jammy_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-sqlog/postgresql-16-pg-sqlog_1.7+git20241118.b016539-1PGSTY~jammy_all.deb
-@ u24.x86_64 16 postgresql-16-pg-sqlog postgresql-16-pg-sqlog_1.7+git20241118.b016539-1PGSTY~noble_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-sqlog/postgresql-16-pg-sqlog_1.7+git20241118.b016539-1PGSTY~noble_all.deb
-@ u24.aarch64 16 postgresql-16-pg-sqlog postgresql-16-pg-sqlog_1.7+git20241118.b016539-1PGSTY~noble_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-sqlog/postgresql-16-pg-sqlog_1.7+git20241118.b016539-1PGSTY~noble_all.deb
-@ u26.x86_64 16 postgresql-16-pg-sqlog postgresql-16-pg-sqlog_1.7+git20241118.b016539-1PGSTY~resolute_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-sqlog/postgresql-16-pg-sqlog_1.7+git20241118.b016539-1PGSTY~resolute_all.deb
-@ u26.aarch64 16 postgresql-16-pg-sqlog postgresql-16-pg-sqlog_1.7+git20241118.b016539-1PGSTY~resolute_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-sqlog/postgresql-16-pg-sqlog_1.7+git20241118.b016539-1PGSTY~resolute_all.deb
+@ el9.x86_64 16 pg_sqlog_16 pg_sqlog_16-1.7.0-1PGSTY.el9.noarch.rpm pigsty 1.7.0 17.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_sqlog_16-1.7.0-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 16 pg_sqlog_16 pg_sqlog_16-1.7.0-1PGSTY.el9.noarch.rpm pigsty 1.7.0 17.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_sqlog_16-1.7.0-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 16 pg_sqlog_16 pg_sqlog_16-1.7.0-1PGSTY.el10.noarch.rpm pigsty 1.7.0 17.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_sqlog_16-1.7.0-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 16 pg_sqlog_16 pg_sqlog_16-1.7.0-1PGSTY.el10.noarch.rpm pigsty 1.7.0 17.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_sqlog_16-1.7.0-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 16 postgresql-16-pg-sqlog postgresql-16-pg-sqlog_1.7.0-1PGSTY~bookworm_all.deb pigsty 1.7.0 10.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-sqlog/postgresql-16-pg-sqlog_1.7.0-1PGSTY~bookworm_all.deb
+@ d12.aarch64 16 postgresql-16-pg-sqlog postgresql-16-pg-sqlog_1.7.0-1PGSTY~bookworm_all.deb pigsty 1.7.0 10.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-sqlog/postgresql-16-pg-sqlog_1.7.0-1PGSTY~bookworm_all.deb
+@ d13.x86_64 16 postgresql-16-pg-sqlog postgresql-16-pg-sqlog_1.7.0-1PGSTY~trixie_all.deb pigsty 1.7.0 10.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-sqlog/postgresql-16-pg-sqlog_1.7.0-1PGSTY~trixie_all.deb
+@ d13.aarch64 16 postgresql-16-pg-sqlog postgresql-16-pg-sqlog_1.7.0-1PGSTY~trixie_all.deb pigsty 1.7.0 10.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-sqlog/postgresql-16-pg-sqlog_1.7.0-1PGSTY~trixie_all.deb
+@ u22.x86_64 16 postgresql-16-pg-sqlog postgresql-16-pg-sqlog_1.7.0-1PGSTY~jammy_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-sqlog/postgresql-16-pg-sqlog_1.7.0-1PGSTY~jammy_all.deb
+@ u22.aarch64 16 postgresql-16-pg-sqlog postgresql-16-pg-sqlog_1.7.0-1PGSTY~jammy_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-sqlog/postgresql-16-pg-sqlog_1.7.0-1PGSTY~jammy_all.deb
+@ u24.x86_64 16 postgresql-16-pg-sqlog postgresql-16-pg-sqlog_1.7.0-1PGSTY~noble_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-sqlog/postgresql-16-pg-sqlog_1.7.0-1PGSTY~noble_all.deb
+@ u24.aarch64 16 postgresql-16-pg-sqlog postgresql-16-pg-sqlog_1.7.0-1PGSTY~noble_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-sqlog/postgresql-16-pg-sqlog_1.7.0-1PGSTY~noble_all.deb
+@ u26.x86_64 16 postgresql-16-pg-sqlog postgresql-16-pg-sqlog_1.7.0-1PGSTY~resolute_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-sqlog/postgresql-16-pg-sqlog_1.7.0-1PGSTY~resolute_all.deb
+@ u26.aarch64 16 postgresql-16-pg-sqlog postgresql-16-pg-sqlog_1.7.0-1PGSTY~resolute_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-sqlog/postgresql-16-pg-sqlog_1.7.0-1PGSTY~resolute_all.deb
 @ el8.x86_64 15 pg_sqlog_15 pg_sqlog_15-1.7-1.git20241118.b016539PGSTY.el8.noarch.rpm pigsty 1.7 17.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_sqlog_15-1.7-1.git20241118.b016539PGSTY.el8.noarch.rpm
 @ el8.aarch64 15 pg_sqlog_15 pg_sqlog_15-1.7-1.git20241118.b016539PGSTY.el8.noarch.rpm pigsty 1.7 17.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_sqlog_15-1.7-1.git20241118.b016539PGSTY.el8.noarch.rpm
-@ el9.x86_64 15 pg_sqlog_15 pg_sqlog_15-1.7-1.git20241118.b016539PGSTY.el9.noarch.rpm pigsty 1.7 17.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_sqlog_15-1.7-1.git20241118.b016539PGSTY.el9.noarch.rpm
-@ el9.aarch64 15 pg_sqlog_15 pg_sqlog_15-1.7-1.git20241118.b016539PGSTY.el9.noarch.rpm pigsty 1.7 17.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_sqlog_15-1.7-1.git20241118.b016539PGSTY.el9.noarch.rpm
-@ el10.x86_64 15 pg_sqlog_15 pg_sqlog_15-1.7-1.git20241118.b016539PGSTY.el10.noarch.rpm pigsty 1.7 17.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_sqlog_15-1.7-1.git20241118.b016539PGSTY.el10.noarch.rpm
-@ el10.aarch64 15 pg_sqlog_15 pg_sqlog_15-1.7-1.git20241118.b016539PGSTY.el10.noarch.rpm pigsty 1.7 17.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_sqlog_15-1.7-1.git20241118.b016539PGSTY.el10.noarch.rpm
-@ d12.x86_64 15 postgresql-15-pg-sqlog postgresql-15-pg-sqlog_1.7+git20241118.b016539-1PGSTY~bookworm_all.deb pigsty 1.7 10.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-sqlog/postgresql-15-pg-sqlog_1.7+git20241118.b016539-1PGSTY~bookworm_all.deb
-@ d12.aarch64 15 postgresql-15-pg-sqlog postgresql-15-pg-sqlog_1.7+git20241118.b016539-1PGSTY~bookworm_all.deb pigsty 1.7 10.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-sqlog/postgresql-15-pg-sqlog_1.7+git20241118.b016539-1PGSTY~bookworm_all.deb
-@ d13.x86_64 15 postgresql-15-pg-sqlog postgresql-15-pg-sqlog_1.7+git20241118.b016539-1PGSTY~trixie_all.deb pigsty 1.7 10.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-sqlog/postgresql-15-pg-sqlog_1.7+git20241118.b016539-1PGSTY~trixie_all.deb
-@ d13.aarch64 15 postgresql-15-pg-sqlog postgresql-15-pg-sqlog_1.7+git20241118.b016539-1PGSTY~trixie_all.deb pigsty 1.7 10.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-sqlog/postgresql-15-pg-sqlog_1.7+git20241118.b016539-1PGSTY~trixie_all.deb
-@ u22.x86_64 15 postgresql-15-pg-sqlog postgresql-15-pg-sqlog_1.7+git20241118.b016539-1PGSTY~jammy_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-sqlog/postgresql-15-pg-sqlog_1.7+git20241118.b016539-1PGSTY~jammy_all.deb
-@ u22.aarch64 15 postgresql-15-pg-sqlog postgresql-15-pg-sqlog_1.7+git20241118.b016539-1PGSTY~jammy_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-sqlog/postgresql-15-pg-sqlog_1.7+git20241118.b016539-1PGSTY~jammy_all.deb
-@ u24.x86_64 15 postgresql-15-pg-sqlog postgresql-15-pg-sqlog_1.7+git20241118.b016539-1PGSTY~noble_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-sqlog/postgresql-15-pg-sqlog_1.7+git20241118.b016539-1PGSTY~noble_all.deb
-@ u24.aarch64 15 postgresql-15-pg-sqlog postgresql-15-pg-sqlog_1.7+git20241118.b016539-1PGSTY~noble_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-sqlog/postgresql-15-pg-sqlog_1.7+git20241118.b016539-1PGSTY~noble_all.deb
-@ u26.x86_64 15 postgresql-15-pg-sqlog postgresql-15-pg-sqlog_1.7+git20241118.b016539-1PGSTY~resolute_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-sqlog/postgresql-15-pg-sqlog_1.7+git20241118.b016539-1PGSTY~resolute_all.deb
-@ u26.aarch64 15 postgresql-15-pg-sqlog postgresql-15-pg-sqlog_1.7+git20241118.b016539-1PGSTY~resolute_all.deb pigsty 1.7 10.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-sqlog/postgresql-15-pg-sqlog_1.7+git20241118.b016539-1PGSTY~resolute_all.deb
+@ el9.x86_64 15 pg_sqlog_15 pg_sqlog_15-1.7.0-1PGSTY.el9.noarch.rpm pigsty 1.7.0 17.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_sqlog_15-1.7.0-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 15 pg_sqlog_15 pg_sqlog_15-1.7.0-1PGSTY.el9.noarch.rpm pigsty 1.7.0 17.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_sqlog_15-1.7.0-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 15 pg_sqlog_15 pg_sqlog_15-1.7.0-1PGSTY.el10.noarch.rpm pigsty 1.7.0 17.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_sqlog_15-1.7.0-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 15 pg_sqlog_15 pg_sqlog_15-1.7.0-1PGSTY.el10.noarch.rpm pigsty 1.7.0 17.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_sqlog_15-1.7.0-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 15 postgresql-15-pg-sqlog postgresql-15-pg-sqlog_1.7.0-1PGSTY~bookworm_all.deb pigsty 1.7.0 10.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-sqlog/postgresql-15-pg-sqlog_1.7.0-1PGSTY~bookworm_all.deb
+@ d12.aarch64 15 postgresql-15-pg-sqlog postgresql-15-pg-sqlog_1.7.0-1PGSTY~bookworm_all.deb pigsty 1.7.0 10.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-sqlog/postgresql-15-pg-sqlog_1.7.0-1PGSTY~bookworm_all.deb
+@ d13.x86_64 15 postgresql-15-pg-sqlog postgresql-15-pg-sqlog_1.7.0-1PGSTY~trixie_all.deb pigsty 1.7.0 10.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-sqlog/postgresql-15-pg-sqlog_1.7.0-1PGSTY~trixie_all.deb
+@ d13.aarch64 15 postgresql-15-pg-sqlog postgresql-15-pg-sqlog_1.7.0-1PGSTY~trixie_all.deb pigsty 1.7.0 10.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-sqlog/postgresql-15-pg-sqlog_1.7.0-1PGSTY~trixie_all.deb
+@ u22.x86_64 15 postgresql-15-pg-sqlog postgresql-15-pg-sqlog_1.7.0-1PGSTY~jammy_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-sqlog/postgresql-15-pg-sqlog_1.7.0-1PGSTY~jammy_all.deb
+@ u22.aarch64 15 postgresql-15-pg-sqlog postgresql-15-pg-sqlog_1.7.0-1PGSTY~jammy_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-sqlog/postgresql-15-pg-sqlog_1.7.0-1PGSTY~jammy_all.deb
+@ u24.x86_64 15 postgresql-15-pg-sqlog postgresql-15-pg-sqlog_1.7.0-1PGSTY~noble_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-sqlog/postgresql-15-pg-sqlog_1.7.0-1PGSTY~noble_all.deb
+@ u24.aarch64 15 postgresql-15-pg-sqlog postgresql-15-pg-sqlog_1.7.0-1PGSTY~noble_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-sqlog/postgresql-15-pg-sqlog_1.7.0-1PGSTY~noble_all.deb
+@ u26.x86_64 15 postgresql-15-pg-sqlog postgresql-15-pg-sqlog_1.7.0-1PGSTY~resolute_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-sqlog/postgresql-15-pg-sqlog_1.7.0-1PGSTY~resolute_all.deb
+@ u26.aarch64 15 postgresql-15-pg-sqlog postgresql-15-pg-sqlog_1.7.0-1PGSTY~resolute_all.deb pigsty 1.7.0 10.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-sqlog/postgresql-15-pg-sqlog_1.7.0-1PGSTY~resolute_all.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -169,7 +169,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_sqlog;          # 当前活跃 PG 版本安装
+pig install pg_sqlog
 ```
 
 ```bash {tab="pig" value="pig"}

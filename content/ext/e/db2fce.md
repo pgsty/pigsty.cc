@@ -47,7 +47,7 @@ weight: 9200
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#sim) | <a class="ext-badge ext-badge--repo mixed" href="/ext/repo#mixed">MIXED</a> | `0.0.17` | {{< pgvers "19,18,17,16,15" >}} | `db2fce` | `plpgsql` |
 | [**RPM**](/ext/rpm#sim) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.0.17` | {{< pgvers "19,18,17,16,15" >}} | `db2fce_$v` | - |
-| [**DEB**](/ext/deb#sim) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `0.0.17` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-db2fce` | - |
+| [**DEB**](/ext/deb#sim) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `0.0.17` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-db2fce` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -59,20 +59,30 @@ weight: 9200
 | el9.aarch64 | AVAIL PIGSTY 0.0.17 1 | AVAIL PIGSTY 0.0.17 1 | AVAIL PIGSTY 0.0.17 1 | AVAIL PIGSTY 0.0.17 1 | AVAIL PIGSTY 0.0.17 1 |
 | el10.x86_64 | AVAIL PIGSTY 0.0.17 1 | AVAIL PIGSTY 0.0.17 1 | AVAIL PIGSTY 0.0.17 1 | AVAIL PIGSTY 0.0.17 1 | AVAIL PIGSTY 0.0.17 1 |
 | el10.aarch64 | AVAIL PIGSTY 0.0.17 1 | AVAIL PIGSTY 0.0.17 1 | AVAIL PIGSTY 0.0.17 1 | AVAIL PIGSTY 0.0.17 1 | AVAIL PIGSTY 0.0.17 1 |
-| d12.x86_64 | MISS PGDG - 0 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 |
-| d12.aarch64 | MISS PGDG - 0 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 |
-| d13.x86_64 | MISS PGDG - 0 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 |
-| d13.aarch64 | MISS PGDG - 0 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 |
-| u22.x86_64 | MISS PGDG - 0 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 |
-| u22.aarch64 | MISS PGDG - 0 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 |
-| u24.x86_64 | MISS PGDG - 0 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 |
-| u24.aarch64 | MISS PGDG - 0 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 |
-| u26.x86_64 | MISS PGDG - 0 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 |
-| u26.aarch64 | MISS PGDG - 0 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 |
+| d12.x86_64 | AVAIL PIGSTY 0.0.17 1 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 |
+| d12.aarch64 | AVAIL PIGSTY 0.0.17 1 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 |
+| d13.x86_64 | AVAIL PIGSTY 0.0.17 1 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 |
+| d13.aarch64 | AVAIL PIGSTY 0.0.17 1 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 |
+| u22.x86_64 | AVAIL PIGSTY 0.0.17 1 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 |
+| u22.aarch64 | AVAIL PIGSTY 0.0.17 1 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 |
+| u24.x86_64 | AVAIL PIGSTY 0.0.17 1 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 |
+| u24.aarch64 | AVAIL PIGSTY 0.0.17 1 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 |
+| u26.x86_64 | AVAIL PIGSTY 0.0.17 1 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 |
+| u26.aarch64 | AVAIL PIGSTY 0.0.17 1 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 | AVAIL PGDG 0.0.17 2 |
 @ el9.x86_64 19 db2fce_19 db2fce_19-0.0.17-1PGSTY.el9.noarch.rpm pigsty 0.0.17 17.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/db2fce_19-0.0.17-1PGSTY.el9.noarch.rpm
 @ el9.aarch64 19 db2fce_19 db2fce_19-0.0.17-1PGSTY.el9.noarch.rpm pigsty 0.0.17 17.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/db2fce_19-0.0.17-1PGSTY.el9.noarch.rpm
 @ el10.x86_64 19 db2fce_19 db2fce_19-0.0.17-1PGSTY.el10.noarch.rpm pigsty 0.0.17 17.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/db2fce_19-0.0.17-1PGSTY.el10.noarch.rpm
 @ el10.aarch64 19 db2fce_19 db2fce_19-0.0.17-1PGSTY.el10.noarch.rpm pigsty 0.0.17 17.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/db2fce_19-0.0.17-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 19 postgresql-19-db2fce postgresql-19-db2fce_0.0.17-1PGSTY~bookworm_all.deb pigsty 0.0.17 9.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/d/db2fce/postgresql-19-db2fce_0.0.17-1PGSTY~bookworm_all.deb
+@ d12.aarch64 19 postgresql-19-db2fce postgresql-19-db2fce_0.0.17-1PGSTY~bookworm_all.deb pigsty 0.0.17 9.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/d/db2fce/postgresql-19-db2fce_0.0.17-1PGSTY~bookworm_all.deb
+@ d13.x86_64 19 postgresql-19-db2fce postgresql-19-db2fce_0.0.17-1PGSTY~trixie_all.deb pigsty 0.0.17 9.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/d/db2fce/postgresql-19-db2fce_0.0.17-1PGSTY~trixie_all.deb
+@ d13.aarch64 19 postgresql-19-db2fce postgresql-19-db2fce_0.0.17-1PGSTY~trixie_all.deb pigsty 0.0.17 9.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/d/db2fce/postgresql-19-db2fce_0.0.17-1PGSTY~trixie_all.deb
+@ u22.x86_64 19 postgresql-19-db2fce postgresql-19-db2fce_0.0.17-1PGSTY~jammy_all.deb pigsty 0.0.17 9.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/d/db2fce/postgresql-19-db2fce_0.0.17-1PGSTY~jammy_all.deb
+@ u22.aarch64 19 postgresql-19-db2fce postgresql-19-db2fce_0.0.17-1PGSTY~jammy_all.deb pigsty 0.0.17 9.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/d/db2fce/postgresql-19-db2fce_0.0.17-1PGSTY~jammy_all.deb
+@ u24.x86_64 19 postgresql-19-db2fce postgresql-19-db2fce_0.0.17-1PGSTY~noble_all.deb pigsty 0.0.17 9.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/d/db2fce/postgresql-19-db2fce_0.0.17-1PGSTY~noble_all.deb
+@ u24.aarch64 19 postgresql-19-db2fce postgresql-19-db2fce_0.0.17-1PGSTY~noble_all.deb pigsty 0.0.17 9.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/d/db2fce/postgresql-19-db2fce_0.0.17-1PGSTY~noble_all.deb
+@ u26.x86_64 19 postgresql-19-db2fce postgresql-19-db2fce_0.0.17-1PGSTY~resolute_all.deb pigsty 0.0.17 9.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/d/db2fce/postgresql-19-db2fce_0.0.17-1PGSTY~resolute_all.deb
+@ u26.aarch64 19 postgresql-19-db2fce postgresql-19-db2fce_0.0.17-1PGSTY~resolute_all.deb pigsty 0.0.17 9.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/d/db2fce/postgresql-19-db2fce_0.0.17-1PGSTY~resolute_all.deb
 @ el8.x86_64 18 db2fce_18 db2fce_18-0.0.17-1PGSTY.el8.noarch.rpm pigsty 0.0.17 17.5KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/db2fce_18-0.0.17-1PGSTY.el8.noarch.rpm
 @ el8.aarch64 18 db2fce_18 db2fce_18-0.0.17-1PGSTY.el8.noarch.rpm pigsty 0.0.17 17.5KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/db2fce_18-0.0.17-1PGSTY.el8.noarch.rpm
 @ el9.x86_64 18 db2fce_18 db2fce_18-0.0.17-1PGSTY.el9.noarch.rpm pigsty 0.0.17 17.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/db2fce_18-0.0.17-1PGSTY.el9.noarch.rpm
@@ -199,7 +209,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install db2fce;          # 当前活跃 PG 版本安装
+pig install db2fce
 ```
 
 ```bash {tab="pig" value="pig"}

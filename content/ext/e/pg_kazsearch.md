@@ -43,8 +43,8 @@ weight: 2210
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.3.0` | {{< pgvers "19,18,17,16" >}} | `pg_kazsearch` | - |
-| [**RPM**](/ext/rpm#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.3.0` | {{< pgvers "18,17,16" >}} | `pg_kazsearch_$v` | - |
-| [**DEB**](/ext/deb#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.3.0` | {{< pgvers "18,17,16" >}} | `postgresql-$v-pg-kazsearch` | - |
+| [**RPM**](/ext/rpm#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.3.0` | {{< pgvers "19,18,17,16" >}} | `pg_kazsearch_$v` | - |
+| [**DEB**](/ext/deb#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.3.0` | {{< pgvers "19,18,17,16" >}} | `postgresql-$v-pg-kazsearch` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -52,68 +52,82 @@ weight: 2210
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
+| el9.x86_64 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
+| el9.aarch64 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
+| el10.x86_64 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
+| el10.aarch64 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
+| d12.x86_64 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
+| d12.aarch64 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
+| d13.x86_64 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
+| d13.aarch64 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
+| u22.x86_64 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
+| u22.aarch64 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
+| u24.x86_64 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
+| u24.aarch64 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
+| u26.x86_64 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
+| u26.aarch64 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
+@ el9.x86_64 19 pg_kazsearch_19 pg_kazsearch_19-2.3.0-2PGSTY.el9.x86_64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_kazsearch_19-2.3.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_kazsearch_19 pg_kazsearch_19-2.3.0-2PGSTY.el9.aarch64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_kazsearch_19-2.3.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_kazsearch_19 pg_kazsearch_19-2.3.0-2PGSTY.el10.x86_64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_kazsearch_19-2.3.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_kazsearch_19 pg_kazsearch_19-2.3.0-2PGSTY.el10.aarch64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_kazsearch_19-2.3.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-kazsearch postgresql-19-pg-kazsearch_2.3.0-2PGSTY~bookworm_amd64.deb pigsty 2.3.0 764.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kazsearch/postgresql-19-pg-kazsearch_2.3.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-kazsearch postgresql-19-pg-kazsearch_2.3.0-2PGSTY~bookworm_arm64.deb pigsty 2.3.0 686.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kazsearch/postgresql-19-pg-kazsearch_2.3.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-kazsearch postgresql-19-pg-kazsearch_2.3.0-2PGSTY~trixie_amd64.deb pigsty 2.3.0 764.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kazsearch/postgresql-19-pg-kazsearch_2.3.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-kazsearch postgresql-19-pg-kazsearch_2.3.0-2PGSTY~trixie_arm64.deb pigsty 2.3.0 687.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kazsearch/postgresql-19-pg-kazsearch_2.3.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-kazsearch postgresql-19-pg-kazsearch_2.3.0-2PGSTY~jammy_amd64.deb pigsty 2.3.0 854.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kazsearch/postgresql-19-pg-kazsearch_2.3.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-kazsearch postgresql-19-pg-kazsearch_2.3.0-2PGSTY~jammy_arm64.deb pigsty 2.3.0 808.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kazsearch/postgresql-19-pg-kazsearch_2.3.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-kazsearch postgresql-19-pg-kazsearch_2.3.0-2PGSTY~noble_amd64.deb pigsty 2.3.0 847.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kazsearch/postgresql-19-pg-kazsearch_2.3.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-kazsearch postgresql-19-pg-kazsearch_2.3.0-2PGSTY~noble_arm64.deb pigsty 2.3.0 796.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kazsearch/postgresql-19-pg-kazsearch_2.3.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-kazsearch postgresql-19-pg-kazsearch_2.3.0-2PGSTY~resolute_amd64.deb pigsty 2.3.0 839.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kazsearch/postgresql-19-pg-kazsearch_2.3.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-kazsearch postgresql-19-pg-kazsearch_2.3.0-2PGSTY~resolute_arm64.deb pigsty 2.3.0 794.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kazsearch/postgresql-19-pg-kazsearch_2.3.0-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_kazsearch_18 pg_kazsearch_18-2.3.0-1PIGSTY.el8.x86_64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_kazsearch_18-2.3.0-1PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_kazsearch_18 pg_kazsearch_18-2.3.0-1PIGSTY.el8.aarch64.rpm pigsty 2.3.0 1016.2KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_kazsearch_18-2.3.0-1PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_kazsearch_18 pg_kazsearch_18-2.3.0-1PIGSTY.el9.x86_64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_kazsearch_18-2.3.0-1PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_kazsearch_18 pg_kazsearch_18-2.3.0-1PIGSTY.el9.aarch64.rpm pigsty 2.3.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_kazsearch_18-2.3.0-1PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_kazsearch_18 pg_kazsearch_18-2.3.0-1PIGSTY.el10.x86_64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_kazsearch_18-2.3.0-1PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_kazsearch_18 pg_kazsearch_18-2.3.0-1PIGSTY.el10.aarch64.rpm pigsty 2.3.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_kazsearch_18-2.3.0-1PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-kazsearch postgresql-18-pg-kazsearch_2.3.0-1PIGSTY~bookworm_amd64.deb pigsty 2.3.0 858.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kazsearch/postgresql-18-pg-kazsearch_2.3.0-1PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-kazsearch postgresql-18-pg-kazsearch_2.3.0-1PIGSTY~bookworm_arm64.deb pigsty 2.3.0 749.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kazsearch/postgresql-18-pg-kazsearch_2.3.0-1PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-kazsearch postgresql-18-pg-kazsearch_2.3.0-1PIGSTY~trixie_amd64.deb pigsty 2.3.0 858.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kazsearch/postgresql-18-pg-kazsearch_2.3.0-1PIGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-kazsearch postgresql-18-pg-kazsearch_2.3.0-1PIGSTY~trixie_arm64.deb pigsty 2.3.0 749.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kazsearch/postgresql-18-pg-kazsearch_2.3.0-1PIGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-kazsearch postgresql-18-pg-kazsearch_2.3.0-1PIGSTY~jammy_amd64.deb pigsty 2.3.0 959.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kazsearch/postgresql-18-pg-kazsearch_2.3.0-1PIGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-kazsearch postgresql-18-pg-kazsearch_2.3.0-1PIGSTY~jammy_arm64.deb pigsty 2.3.0 883.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kazsearch/postgresql-18-pg-kazsearch_2.3.0-1PIGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-kazsearch postgresql-18-pg-kazsearch_2.3.0-1PIGSTY~noble_amd64.deb pigsty 2.3.0 953.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kazsearch/postgresql-18-pg-kazsearch_2.3.0-1PIGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-kazsearch postgresql-18-pg-kazsearch_2.3.0-1PIGSTY~noble_arm64.deb pigsty 2.3.0 869.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kazsearch/postgresql-18-pg-kazsearch_2.3.0-1PIGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-kazsearch postgresql-18-pg-kazsearch_2.3.0-1PIGSTY~resolute_amd64.deb pigsty 2.3.0 945.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kazsearch/postgresql-18-pg-kazsearch_2.3.0-1PIGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-kazsearch postgresql-18-pg-kazsearch_2.3.0-1PIGSTY~resolute_arm64.deb pigsty 2.3.0 867.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kazsearch/postgresql-18-pg-kazsearch_2.3.0-1PIGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_kazsearch_18 pg_kazsearch_18-2.3.0-2PGSTY.el9.x86_64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_kazsearch_18-2.3.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_kazsearch_18 pg_kazsearch_18-2.3.0-2PGSTY.el9.aarch64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_kazsearch_18-2.3.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_kazsearch_18 pg_kazsearch_18-2.3.0-2PGSTY.el10.x86_64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_kazsearch_18-2.3.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_kazsearch_18 pg_kazsearch_18-2.3.0-2PGSTY.el10.aarch64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_kazsearch_18-2.3.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-kazsearch postgresql-18-pg-kazsearch_2.3.0-2PGSTY~bookworm_amd64.deb pigsty 2.3.0 762.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kazsearch/postgresql-18-pg-kazsearch_2.3.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-kazsearch postgresql-18-pg-kazsearch_2.3.0-2PGSTY~bookworm_arm64.deb pigsty 2.3.0 683.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kazsearch/postgresql-18-pg-kazsearch_2.3.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-kazsearch postgresql-18-pg-kazsearch_2.3.0-2PGSTY~trixie_amd64.deb pigsty 2.3.0 763.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kazsearch/postgresql-18-pg-kazsearch_2.3.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-kazsearch postgresql-18-pg-kazsearch_2.3.0-2PGSTY~trixie_arm64.deb pigsty 2.3.0 685.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kazsearch/postgresql-18-pg-kazsearch_2.3.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-kazsearch postgresql-18-pg-kazsearch_2.3.0-2PGSTY~jammy_amd64.deb pigsty 2.3.0 851.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kazsearch/postgresql-18-pg-kazsearch_2.3.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-kazsearch postgresql-18-pg-kazsearch_2.3.0-2PGSTY~jammy_arm64.deb pigsty 2.3.0 804.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kazsearch/postgresql-18-pg-kazsearch_2.3.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-kazsearch postgresql-18-pg-kazsearch_2.3.0-2PGSTY~noble_amd64.deb pigsty 2.3.0 845.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kazsearch/postgresql-18-pg-kazsearch_2.3.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-kazsearch postgresql-18-pg-kazsearch_2.3.0-2PGSTY~noble_arm64.deb pigsty 2.3.0 793.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kazsearch/postgresql-18-pg-kazsearch_2.3.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-kazsearch postgresql-18-pg-kazsearch_2.3.0-2PGSTY~resolute_amd64.deb pigsty 2.3.0 837.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kazsearch/postgresql-18-pg-kazsearch_2.3.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-kazsearch postgresql-18-pg-kazsearch_2.3.0-2PGSTY~resolute_arm64.deb pigsty 2.3.0 790.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kazsearch/postgresql-18-pg-kazsearch_2.3.0-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_kazsearch_17 pg_kazsearch_17-2.3.0-1PIGSTY.el8.x86_64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_kazsearch_17-2.3.0-1PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_kazsearch_17 pg_kazsearch_17-2.3.0-1PIGSTY.el8.aarch64.rpm pigsty 2.3.0 1013.8KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_kazsearch_17-2.3.0-1PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_kazsearch_17 pg_kazsearch_17-2.3.0-1PIGSTY.el9.x86_64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_kazsearch_17-2.3.0-1PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_kazsearch_17 pg_kazsearch_17-2.3.0-1PIGSTY.el9.aarch64.rpm pigsty 2.3.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_kazsearch_17-2.3.0-1PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_kazsearch_17 pg_kazsearch_17-2.3.0-1PIGSTY.el10.x86_64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_kazsearch_17-2.3.0-1PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_kazsearch_17 pg_kazsearch_17-2.3.0-1PIGSTY.el10.aarch64.rpm pigsty 2.3.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_kazsearch_17-2.3.0-1PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-kazsearch postgresql-17-pg-kazsearch_2.3.0-1PIGSTY~bookworm_amd64.deb pigsty 2.3.0 856.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kazsearch/postgresql-17-pg-kazsearch_2.3.0-1PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-kazsearch postgresql-17-pg-kazsearch_2.3.0-1PIGSTY~bookworm_arm64.deb pigsty 2.3.0 748.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kazsearch/postgresql-17-pg-kazsearch_2.3.0-1PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-kazsearch postgresql-17-pg-kazsearch_2.3.0-1PIGSTY~trixie_amd64.deb pigsty 2.3.0 857.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kazsearch/postgresql-17-pg-kazsearch_2.3.0-1PIGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-kazsearch postgresql-17-pg-kazsearch_2.3.0-1PIGSTY~trixie_arm64.deb pigsty 2.3.0 748.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kazsearch/postgresql-17-pg-kazsearch_2.3.0-1PIGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-kazsearch postgresql-17-pg-kazsearch_2.3.0-1PIGSTY~jammy_amd64.deb pigsty 2.3.0 958.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kazsearch/postgresql-17-pg-kazsearch_2.3.0-1PIGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-kazsearch postgresql-17-pg-kazsearch_2.3.0-1PIGSTY~jammy_arm64.deb pigsty 2.3.0 881.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kazsearch/postgresql-17-pg-kazsearch_2.3.0-1PIGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-kazsearch postgresql-17-pg-kazsearch_2.3.0-1PIGSTY~noble_amd64.deb pigsty 2.3.0 948.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kazsearch/postgresql-17-pg-kazsearch_2.3.0-1PIGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-kazsearch postgresql-17-pg-kazsearch_2.3.0-1PIGSTY~noble_arm64.deb pigsty 2.3.0 868.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kazsearch/postgresql-17-pg-kazsearch_2.3.0-1PIGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-kazsearch postgresql-17-pg-kazsearch_2.3.0-1PIGSTY~resolute_amd64.deb pigsty 2.3.0 941.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kazsearch/postgresql-17-pg-kazsearch_2.3.0-1PIGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-kazsearch postgresql-17-pg-kazsearch_2.3.0-1PIGSTY~resolute_arm64.deb pigsty 2.3.0 866.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kazsearch/postgresql-17-pg-kazsearch_2.3.0-1PIGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_kazsearch_17 pg_kazsearch_17-2.3.0-2PGSTY.el9.x86_64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_kazsearch_17-2.3.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_kazsearch_17 pg_kazsearch_17-2.3.0-2PGSTY.el9.aarch64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_kazsearch_17-2.3.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_kazsearch_17 pg_kazsearch_17-2.3.0-2PGSTY.el10.x86_64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_kazsearch_17-2.3.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_kazsearch_17 pg_kazsearch_17-2.3.0-2PGSTY.el10.aarch64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_kazsearch_17-2.3.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-kazsearch postgresql-17-pg-kazsearch_2.3.0-2PGSTY~bookworm_amd64.deb pigsty 2.3.0 759.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kazsearch/postgresql-17-pg-kazsearch_2.3.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-kazsearch postgresql-17-pg-kazsearch_2.3.0-2PGSTY~bookworm_arm64.deb pigsty 2.3.0 682.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kazsearch/postgresql-17-pg-kazsearch_2.3.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-kazsearch postgresql-17-pg-kazsearch_2.3.0-2PGSTY~trixie_amd64.deb pigsty 2.3.0 759.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kazsearch/postgresql-17-pg-kazsearch_2.3.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-kazsearch postgresql-17-pg-kazsearch_2.3.0-2PGSTY~trixie_arm64.deb pigsty 2.3.0 683.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kazsearch/postgresql-17-pg-kazsearch_2.3.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-kazsearch postgresql-17-pg-kazsearch_2.3.0-2PGSTY~jammy_amd64.deb pigsty 2.3.0 847.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kazsearch/postgresql-17-pg-kazsearch_2.3.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-kazsearch postgresql-17-pg-kazsearch_2.3.0-2PGSTY~jammy_arm64.deb pigsty 2.3.0 803.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kazsearch/postgresql-17-pg-kazsearch_2.3.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-kazsearch postgresql-17-pg-kazsearch_2.3.0-2PGSTY~noble_amd64.deb pigsty 2.3.0 844.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kazsearch/postgresql-17-pg-kazsearch_2.3.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-kazsearch postgresql-17-pg-kazsearch_2.3.0-2PGSTY~noble_arm64.deb pigsty 2.3.0 791.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kazsearch/postgresql-17-pg-kazsearch_2.3.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-kazsearch postgresql-17-pg-kazsearch_2.3.0-2PGSTY~resolute_amd64.deb pigsty 2.3.0 832.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kazsearch/postgresql-17-pg-kazsearch_2.3.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-kazsearch postgresql-17-pg-kazsearch_2.3.0-2PGSTY~resolute_arm64.deb pigsty 2.3.0 787.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kazsearch/postgresql-17-pg-kazsearch_2.3.0-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_kazsearch_16 pg_kazsearch_16-2.3.0-1PIGSTY.el8.x86_64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_kazsearch_16-2.3.0-1PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_kazsearch_16 pg_kazsearch_16-2.3.0-1PIGSTY.el8.aarch64.rpm pigsty 2.3.0 1012.5KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_kazsearch_16-2.3.0-1PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_kazsearch_16 pg_kazsearch_16-2.3.0-1PIGSTY.el9.x86_64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_kazsearch_16-2.3.0-1PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_kazsearch_16 pg_kazsearch_16-2.3.0-1PIGSTY.el9.aarch64.rpm pigsty 2.3.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_kazsearch_16-2.3.0-1PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_kazsearch_16 pg_kazsearch_16-2.3.0-1PIGSTY.el10.x86_64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_kazsearch_16-2.3.0-1PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_kazsearch_16 pg_kazsearch_16-2.3.0-1PIGSTY.el10.aarch64.rpm pigsty 2.3.0 1.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_kazsearch_16-2.3.0-1PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-kazsearch postgresql-16-pg-kazsearch_2.3.0-1PIGSTY~bookworm_amd64.deb pigsty 2.3.0 856.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kazsearch/postgresql-16-pg-kazsearch_2.3.0-1PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-kazsearch postgresql-16-pg-kazsearch_2.3.0-1PIGSTY~bookworm_arm64.deb pigsty 2.3.0 747.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kazsearch/postgresql-16-pg-kazsearch_2.3.0-1PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-kazsearch postgresql-16-pg-kazsearch_2.3.0-1PIGSTY~trixie_amd64.deb pigsty 2.3.0 853.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kazsearch/postgresql-16-pg-kazsearch_2.3.0-1PIGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-kazsearch postgresql-16-pg-kazsearch_2.3.0-1PIGSTY~trixie_arm64.deb pigsty 2.3.0 747.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kazsearch/postgresql-16-pg-kazsearch_2.3.0-1PIGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-kazsearch postgresql-16-pg-kazsearch_2.3.0-1PIGSTY~jammy_amd64.deb pigsty 2.3.0 956.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kazsearch/postgresql-16-pg-kazsearch_2.3.0-1PIGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-kazsearch postgresql-16-pg-kazsearch_2.3.0-1PIGSTY~jammy_arm64.deb pigsty 2.3.0 881.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kazsearch/postgresql-16-pg-kazsearch_2.3.0-1PIGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-kazsearch postgresql-16-pg-kazsearch_2.3.0-1PIGSTY~noble_amd64.deb pigsty 2.3.0 954.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kazsearch/postgresql-16-pg-kazsearch_2.3.0-1PIGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-kazsearch postgresql-16-pg-kazsearch_2.3.0-1PIGSTY~noble_arm64.deb pigsty 2.3.0 867.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kazsearch/postgresql-16-pg-kazsearch_2.3.0-1PIGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-kazsearch postgresql-16-pg-kazsearch_2.3.0-1PIGSTY~resolute_amd64.deb pigsty 2.3.0 941.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kazsearch/postgresql-16-pg-kazsearch_2.3.0-1PIGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-kazsearch postgresql-16-pg-kazsearch_2.3.0-1PIGSTY~resolute_arm64.deb pigsty 2.3.0 863.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kazsearch/postgresql-16-pg-kazsearch_2.3.0-1PIGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_kazsearch_16 pg_kazsearch_16-2.3.0-2PGSTY.el9.x86_64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_kazsearch_16-2.3.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_kazsearch_16 pg_kazsearch_16-2.3.0-2PGSTY.el9.aarch64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_kazsearch_16-2.3.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_kazsearch_16 pg_kazsearch_16-2.3.0-2PGSTY.el10.x86_64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_kazsearch_16-2.3.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_kazsearch_16 pg_kazsearch_16-2.3.0-2PGSTY.el10.aarch64.rpm pigsty 2.3.0 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_kazsearch_16-2.3.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-kazsearch postgresql-16-pg-kazsearch_2.3.0-2PGSTY~bookworm_amd64.deb pigsty 2.3.0 758.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kazsearch/postgresql-16-pg-kazsearch_2.3.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-kazsearch postgresql-16-pg-kazsearch_2.3.0-2PGSTY~bookworm_arm64.deb pigsty 2.3.0 682.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-kazsearch/postgresql-16-pg-kazsearch_2.3.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-kazsearch postgresql-16-pg-kazsearch_2.3.0-2PGSTY~trixie_amd64.deb pigsty 2.3.0 758.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kazsearch/postgresql-16-pg-kazsearch_2.3.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-kazsearch postgresql-16-pg-kazsearch_2.3.0-2PGSTY~trixie_arm64.deb pigsty 2.3.0 682.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-kazsearch/postgresql-16-pg-kazsearch_2.3.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-kazsearch postgresql-16-pg-kazsearch_2.3.0-2PGSTY~jammy_amd64.deb pigsty 2.3.0 847.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kazsearch/postgresql-16-pg-kazsearch_2.3.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-kazsearch postgresql-16-pg-kazsearch_2.3.0-2PGSTY~jammy_arm64.deb pigsty 2.3.0 802.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-kazsearch/postgresql-16-pg-kazsearch_2.3.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-kazsearch postgresql-16-pg-kazsearch_2.3.0-2PGSTY~noble_amd64.deb pigsty 2.3.0 844.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kazsearch/postgresql-16-pg-kazsearch_2.3.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-kazsearch postgresql-16-pg-kazsearch_2.3.0-2PGSTY~noble_arm64.deb pigsty 2.3.0 790.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-kazsearch/postgresql-16-pg-kazsearch_2.3.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-kazsearch postgresql-16-pg-kazsearch_2.3.0-2PGSTY~resolute_amd64.deb pigsty 2.3.0 830.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kazsearch/postgresql-16-pg-kazsearch_2.3.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-kazsearch postgresql-16-pg-kazsearch_2.3.0-2PGSTY~resolute_arm64.deb pigsty 2.3.0 787.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-kazsearch/postgresql-16-pg-kazsearch_2.3.0-2PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -136,7 +150,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_kazsearch;          # 当前活跃 PG 版本安装
+pig install pg_kazsearch
 ```
 
 ```bash {tab="pig" value="pig"}

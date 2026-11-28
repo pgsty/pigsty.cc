@@ -43,8 +43,8 @@ weight: 7090
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_enigma` | - |
-| [**RPM**](/ext/rpm#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.0` | {{< pgvers "18,17,16,15" >}} | `pg_enigma_$v` | - |
-| [**DEB**](/ext/deb#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.0` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-enigma` | - |
+| [**RPM**](/ext/rpm#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_enigma_$v` | - |
+| [**DEB**](/ext/deb#sec) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.5.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-enigma` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -52,84 +52,98 @@ weight: 7090
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| el9.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| el9.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| el10.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| el10.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| d12.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| d12.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| d13.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| d13.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| u22.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| u22.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| u24.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| u24.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| u26.x86_64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
-| u26.aarch64 | MISS PIGSTY - 0 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 | AVAIL PIGSTY 0.5.0 1 |
+@ el9.x86_64 19 pg_enigma_19 pg_enigma_19-0.5.0-4PGSTY.el9.x86_64.rpm pigsty 0.5.0 3.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_enigma_19-0.5.0-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_enigma_19 pg_enigma_19-0.5.0-4PGSTY.el9.aarch64.rpm pigsty 0.5.0 3.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_enigma_19-0.5.0-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_enigma_19 pg_enigma_19-0.5.0-4PGSTY.el10.x86_64.rpm pigsty 0.5.0 3.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_enigma_19-0.5.0-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_enigma_19 pg_enigma_19-0.5.0-4PGSTY.el10.aarch64.rpm pigsty 0.5.0 3.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_enigma_19-0.5.0-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-enigma postgresql-19-enigma_0.5.0-4PGSTY~bookworm_amd64.deb pigsty 0.5.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-enigma/postgresql-19-enigma_0.5.0-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-enigma postgresql-19-enigma_0.5.0-4PGSTY~bookworm_arm64.deb pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-enigma/postgresql-19-enigma_0.5.0-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-enigma postgresql-19-enigma_0.5.0-4PGSTY~trixie_amd64.deb pigsty 0.5.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-enigma/postgresql-19-enigma_0.5.0-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-enigma postgresql-19-enigma_0.5.0-4PGSTY~trixie_arm64.deb pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-enigma/postgresql-19-enigma_0.5.0-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-enigma postgresql-19-enigma_0.5.0-4PGSTY~jammy_amd64.deb pigsty 0.5.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-enigma/postgresql-19-enigma_0.5.0-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-enigma postgresql-19-enigma_0.5.0-4PGSTY~jammy_arm64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-enigma/postgresql-19-enigma_0.5.0-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-enigma postgresql-19-enigma_0.5.0-4PGSTY~noble_amd64.deb pigsty 0.5.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-enigma/postgresql-19-enigma_0.5.0-4PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-enigma postgresql-19-enigma_0.5.0-4PGSTY~noble_arm64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-enigma/postgresql-19-enigma_0.5.0-4PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-enigma postgresql-19-enigma_0.5.0-4PGSTY~resolute_amd64.deb pigsty 0.5.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-enigma/postgresql-19-enigma_0.5.0-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-enigma postgresql-19-enigma_0.5.0-4PGSTY~resolute_arm64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-enigma/postgresql-19-enigma_0.5.0-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_enigma_18 pg_enigma_18-0.5.0-3PIGSTY.el8.x86_64.rpm pigsty 0.5.0 3.4MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_enigma_18-0.5.0-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_enigma_18 pg_enigma_18-0.5.0-3PIGSTY.el8.aarch64.rpm pigsty 0.5.0 3.0MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_enigma_18-0.5.0-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_enigma_18 pg_enigma_18-0.5.0-3PIGSTY.el9.x86_64.rpm pigsty 0.5.0 3.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_enigma_18-0.5.0-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_enigma_18 pg_enigma_18-0.5.0-3PIGSTY.el9.aarch64.rpm pigsty 0.5.0 3.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_enigma_18-0.5.0-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_enigma_18 pg_enigma_18-0.5.0-3PIGSTY.el10.x86_64.rpm pigsty 0.5.0 3.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_enigma_18-0.5.0-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_enigma_18 pg_enigma_18-0.5.0-3PIGSTY.el10.aarch64.rpm pigsty 0.5.0 3.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_enigma_18-0.5.0-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-enigma postgresql-18-enigma_0.5.0-3PIGSTY~bookworm_amd64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-enigma/postgresql-18-enigma_0.5.0-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-enigma postgresql-18-enigma_0.5.0-3PIGSTY~bookworm_arm64.deb pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-enigma/postgresql-18-enigma_0.5.0-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-enigma postgresql-18-enigma_0.5.0-3PIGSTY~trixie_amd64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-enigma/postgresql-18-enigma_0.5.0-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-enigma postgresql-18-enigma_0.5.0-3PIGSTY~trixie_arm64.deb pigsty 0.5.0 2.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-enigma/postgresql-18-enigma_0.5.0-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-enigma postgresql-18-enigma_0.5.0-3PIGSTY~jammy_amd64.deb pigsty 0.5.0 3.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-enigma/postgresql-18-enigma_0.5.0-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-enigma postgresql-18-enigma_0.5.0-3PIGSTY~jammy_arm64.deb pigsty 0.5.0 2.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-enigma/postgresql-18-enigma_0.5.0-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-enigma postgresql-18-enigma_0.5.0-3PIGSTY~noble_amd64.deb pigsty 0.5.0 3.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-enigma/postgresql-18-enigma_0.5.0-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-enigma postgresql-18-enigma_0.5.0-3PIGSTY~noble_arm64.deb pigsty 0.5.0 2.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-enigma/postgresql-18-enigma_0.5.0-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-enigma postgresql-18-enigma_0.5.0-3PIGSTY~resolute_amd64.deb pigsty 0.5.0 3.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-enigma/postgresql-18-enigma_0.5.0-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-enigma postgresql-18-enigma_0.5.0-3PIGSTY~resolute_arm64.deb pigsty 0.5.0 2.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-enigma/postgresql-18-enigma_0.5.0-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_enigma_18 pg_enigma_18-0.5.0-4PGSTY.el9.x86_64.rpm pigsty 0.5.0 3.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_enigma_18-0.5.0-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_enigma_18 pg_enigma_18-0.5.0-4PGSTY.el9.aarch64.rpm pigsty 0.5.0 3.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_enigma_18-0.5.0-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_enigma_18 pg_enigma_18-0.5.0-4PGSTY.el10.x86_64.rpm pigsty 0.5.0 3.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_enigma_18-0.5.0-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_enigma_18 pg_enigma_18-0.5.0-4PGSTY.el10.aarch64.rpm pigsty 0.5.0 3.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_enigma_18-0.5.0-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-enigma postgresql-18-enigma_0.5.0-4PGSTY~bookworm_amd64.deb pigsty 0.5.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-enigma/postgresql-18-enigma_0.5.0-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-enigma postgresql-18-enigma_0.5.0-4PGSTY~bookworm_arm64.deb pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-enigma/postgresql-18-enigma_0.5.0-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-enigma postgresql-18-enigma_0.5.0-4PGSTY~trixie_amd64.deb pigsty 0.5.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-enigma/postgresql-18-enigma_0.5.0-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-enigma postgresql-18-enigma_0.5.0-4PGSTY~trixie_arm64.deb pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-enigma/postgresql-18-enigma_0.5.0-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-enigma postgresql-18-enigma_0.5.0-4PGSTY~jammy_amd64.deb pigsty 0.5.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-enigma/postgresql-18-enigma_0.5.0-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-enigma postgresql-18-enigma_0.5.0-4PGSTY~jammy_arm64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-enigma/postgresql-18-enigma_0.5.0-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-enigma postgresql-18-enigma_0.5.0-4PGSTY~noble_amd64.deb pigsty 0.5.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-enigma/postgresql-18-enigma_0.5.0-4PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-enigma postgresql-18-enigma_0.5.0-4PGSTY~noble_arm64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-enigma/postgresql-18-enigma_0.5.0-4PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-enigma postgresql-18-enigma_0.5.0-4PGSTY~resolute_amd64.deb pigsty 0.5.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-enigma/postgresql-18-enigma_0.5.0-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-enigma postgresql-18-enigma_0.5.0-4PGSTY~resolute_arm64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-enigma/postgresql-18-enigma_0.5.0-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_enigma_17 pg_enigma_17-0.5.0-3PIGSTY.el8.x86_64.rpm pigsty 0.5.0 3.4MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_enigma_17-0.5.0-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_enigma_17 pg_enigma_17-0.5.0-3PIGSTY.el8.aarch64.rpm pigsty 0.5.0 3.0MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_enigma_17-0.5.0-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_enigma_17 pg_enigma_17-0.5.0-3PIGSTY.el9.x86_64.rpm pigsty 0.5.0 3.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_enigma_17-0.5.0-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_enigma_17 pg_enigma_17-0.5.0-3PIGSTY.el9.aarch64.rpm pigsty 0.5.0 3.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_enigma_17-0.5.0-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_enigma_17 pg_enigma_17-0.5.0-3PIGSTY.el10.x86_64.rpm pigsty 0.5.0 3.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_enigma_17-0.5.0-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_enigma_17 pg_enigma_17-0.5.0-3PIGSTY.el10.aarch64.rpm pigsty 0.5.0 3.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_enigma_17-0.5.0-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-enigma postgresql-17-enigma_0.5.0-3PIGSTY~bookworm_amd64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-enigma/postgresql-17-enigma_0.5.0-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-enigma postgresql-17-enigma_0.5.0-3PIGSTY~bookworm_arm64.deb pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-enigma/postgresql-17-enigma_0.5.0-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-enigma postgresql-17-enigma_0.5.0-3PIGSTY~trixie_amd64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-enigma/postgresql-17-enigma_0.5.0-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-enigma postgresql-17-enigma_0.5.0-3PIGSTY~trixie_arm64.deb pigsty 0.5.0 2.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-enigma/postgresql-17-enigma_0.5.0-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-enigma postgresql-17-enigma_0.5.0-3PIGSTY~jammy_amd64.deb pigsty 0.5.0 3.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-enigma/postgresql-17-enigma_0.5.0-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-enigma postgresql-17-enigma_0.5.0-3PIGSTY~jammy_arm64.deb pigsty 0.5.0 2.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-enigma/postgresql-17-enigma_0.5.0-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-enigma postgresql-17-enigma_0.5.0-3PIGSTY~noble_amd64.deb pigsty 0.5.0 3.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-enigma/postgresql-17-enigma_0.5.0-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-enigma postgresql-17-enigma_0.5.0-3PIGSTY~noble_arm64.deb pigsty 0.5.0 2.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-enigma/postgresql-17-enigma_0.5.0-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-enigma postgresql-17-enigma_0.5.0-3PIGSTY~resolute_amd64.deb pigsty 0.5.0 3.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-enigma/postgresql-17-enigma_0.5.0-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-enigma postgresql-17-enigma_0.5.0-3PIGSTY~resolute_arm64.deb pigsty 0.5.0 2.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-enigma/postgresql-17-enigma_0.5.0-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_enigma_17 pg_enigma_17-0.5.0-4PGSTY.el9.x86_64.rpm pigsty 0.5.0 3.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_enigma_17-0.5.0-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_enigma_17 pg_enigma_17-0.5.0-4PGSTY.el9.aarch64.rpm pigsty 0.5.0 3.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_enigma_17-0.5.0-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_enigma_17 pg_enigma_17-0.5.0-4PGSTY.el10.x86_64.rpm pigsty 0.5.0 3.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_enigma_17-0.5.0-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_enigma_17 pg_enigma_17-0.5.0-4PGSTY.el10.aarch64.rpm pigsty 0.5.0 3.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_enigma_17-0.5.0-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-enigma postgresql-17-enigma_0.5.0-4PGSTY~bookworm_amd64.deb pigsty 0.5.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-enigma/postgresql-17-enigma_0.5.0-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-enigma postgresql-17-enigma_0.5.0-4PGSTY~bookworm_arm64.deb pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-enigma/postgresql-17-enigma_0.5.0-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-enigma postgresql-17-enigma_0.5.0-4PGSTY~trixie_amd64.deb pigsty 0.5.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-enigma/postgresql-17-enigma_0.5.0-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-enigma postgresql-17-enigma_0.5.0-4PGSTY~trixie_arm64.deb pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-enigma/postgresql-17-enigma_0.5.0-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-enigma postgresql-17-enigma_0.5.0-4PGSTY~jammy_amd64.deb pigsty 0.5.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-enigma/postgresql-17-enigma_0.5.0-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-enigma postgresql-17-enigma_0.5.0-4PGSTY~jammy_arm64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-enigma/postgresql-17-enigma_0.5.0-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-enigma postgresql-17-enigma_0.5.0-4PGSTY~noble_amd64.deb pigsty 0.5.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-enigma/postgresql-17-enigma_0.5.0-4PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-enigma postgresql-17-enigma_0.5.0-4PGSTY~noble_arm64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-enigma/postgresql-17-enigma_0.5.0-4PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-enigma postgresql-17-enigma_0.5.0-4PGSTY~resolute_amd64.deb pigsty 0.5.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-enigma/postgresql-17-enigma_0.5.0-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-enigma postgresql-17-enigma_0.5.0-4PGSTY~resolute_arm64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-enigma/postgresql-17-enigma_0.5.0-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_enigma_16 pg_enigma_16-0.5.0-3PIGSTY.el8.x86_64.rpm pigsty 0.5.0 3.4MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_enigma_16-0.5.0-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_enigma_16 pg_enigma_16-0.5.0-3PIGSTY.el8.aarch64.rpm pigsty 0.5.0 3.0MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_enigma_16-0.5.0-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_enigma_16 pg_enigma_16-0.5.0-3PIGSTY.el9.x86_64.rpm pigsty 0.5.0 3.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_enigma_16-0.5.0-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_enigma_16 pg_enigma_16-0.5.0-3PIGSTY.el9.aarch64.rpm pigsty 0.5.0 3.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_enigma_16-0.5.0-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_enigma_16 pg_enigma_16-0.5.0-3PIGSTY.el10.x86_64.rpm pigsty 0.5.0 3.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_enigma_16-0.5.0-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_enigma_16 pg_enigma_16-0.5.0-3PIGSTY.el10.aarch64.rpm pigsty 0.5.0 3.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_enigma_16-0.5.0-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-enigma postgresql-16-enigma_0.5.0-3PIGSTY~bookworm_amd64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-enigma/postgresql-16-enigma_0.5.0-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-enigma postgresql-16-enigma_0.5.0-3PIGSTY~bookworm_arm64.deb pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-enigma/postgresql-16-enigma_0.5.0-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-enigma postgresql-16-enigma_0.5.0-3PIGSTY~trixie_amd64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-enigma/postgresql-16-enigma_0.5.0-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-enigma postgresql-16-enigma_0.5.0-3PIGSTY~trixie_arm64.deb pigsty 0.5.0 2.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-enigma/postgresql-16-enigma_0.5.0-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-enigma postgresql-16-enigma_0.5.0-3PIGSTY~jammy_amd64.deb pigsty 0.5.0 3.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-enigma/postgresql-16-enigma_0.5.0-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-enigma postgresql-16-enigma_0.5.0-3PIGSTY~jammy_arm64.deb pigsty 0.5.0 2.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-enigma/postgresql-16-enigma_0.5.0-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-enigma postgresql-16-enigma_0.5.0-3PIGSTY~noble_amd64.deb pigsty 0.5.0 3.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-enigma/postgresql-16-enigma_0.5.0-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-enigma postgresql-16-enigma_0.5.0-3PIGSTY~noble_arm64.deb pigsty 0.5.0 2.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-enigma/postgresql-16-enigma_0.5.0-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-enigma postgresql-16-enigma_0.5.0-3PIGSTY~resolute_amd64.deb pigsty 0.5.0 3.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-enigma/postgresql-16-enigma_0.5.0-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-enigma postgresql-16-enigma_0.5.0-3PIGSTY~resolute_arm64.deb pigsty 0.5.0 2.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-enigma/postgresql-16-enigma_0.5.0-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_enigma_16 pg_enigma_16-0.5.0-4PGSTY.el9.x86_64.rpm pigsty 0.5.0 3.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_enigma_16-0.5.0-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_enigma_16 pg_enigma_16-0.5.0-4PGSTY.el9.aarch64.rpm pigsty 0.5.0 3.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_enigma_16-0.5.0-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_enigma_16 pg_enigma_16-0.5.0-4PGSTY.el10.x86_64.rpm pigsty 0.5.0 3.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_enigma_16-0.5.0-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_enigma_16 pg_enigma_16-0.5.0-4PGSTY.el10.aarch64.rpm pigsty 0.5.0 3.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_enigma_16-0.5.0-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-enigma postgresql-16-enigma_0.5.0-4PGSTY~bookworm_amd64.deb pigsty 0.5.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-enigma/postgresql-16-enigma_0.5.0-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-enigma postgresql-16-enigma_0.5.0-4PGSTY~bookworm_arm64.deb pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-enigma/postgresql-16-enigma_0.5.0-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-enigma postgresql-16-enigma_0.5.0-4PGSTY~trixie_amd64.deb pigsty 0.5.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-enigma/postgresql-16-enigma_0.5.0-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-enigma postgresql-16-enigma_0.5.0-4PGSTY~trixie_arm64.deb pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-enigma/postgresql-16-enigma_0.5.0-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-enigma postgresql-16-enigma_0.5.0-4PGSTY~jammy_amd64.deb pigsty 0.5.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-enigma/postgresql-16-enigma_0.5.0-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-enigma postgresql-16-enigma_0.5.0-4PGSTY~jammy_arm64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-enigma/postgresql-16-enigma_0.5.0-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-enigma postgresql-16-enigma_0.5.0-4PGSTY~noble_amd64.deb pigsty 0.5.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-enigma/postgresql-16-enigma_0.5.0-4PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-enigma postgresql-16-enigma_0.5.0-4PGSTY~noble_arm64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-enigma/postgresql-16-enigma_0.5.0-4PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-enigma postgresql-16-enigma_0.5.0-4PGSTY~resolute_amd64.deb pigsty 0.5.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-enigma/postgresql-16-enigma_0.5.0-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-enigma postgresql-16-enigma_0.5.0-4PGSTY~resolute_arm64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-enigma/postgresql-16-enigma_0.5.0-4PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_enigma_15 pg_enigma_15-0.5.0-3PIGSTY.el8.x86_64.rpm pigsty 0.5.0 3.4MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_enigma_15-0.5.0-3PIGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pg_enigma_15 pg_enigma_15-0.5.0-3PIGSTY.el8.aarch64.rpm pigsty 0.5.0 3.0MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_enigma_15-0.5.0-3PIGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_enigma_15 pg_enigma_15-0.5.0-3PIGSTY.el9.x86_64.rpm pigsty 0.5.0 3.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_enigma_15-0.5.0-3PIGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_enigma_15 pg_enigma_15-0.5.0-3PIGSTY.el9.aarch64.rpm pigsty 0.5.0 3.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_enigma_15-0.5.0-3PIGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_enigma_15 pg_enigma_15-0.5.0-3PIGSTY.el10.x86_64.rpm pigsty 0.5.0 3.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_enigma_15-0.5.0-3PIGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_enigma_15 pg_enigma_15-0.5.0-3PIGSTY.el10.aarch64.rpm pigsty 0.5.0 3.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_enigma_15-0.5.0-3PIGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-enigma postgresql-15-enigma_0.5.0-3PIGSTY~bookworm_amd64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-enigma/postgresql-15-enigma_0.5.0-3PIGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-enigma postgresql-15-enigma_0.5.0-3PIGSTY~bookworm_arm64.deb pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-enigma/postgresql-15-enigma_0.5.0-3PIGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-enigma postgresql-15-enigma_0.5.0-3PIGSTY~trixie_amd64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-enigma/postgresql-15-enigma_0.5.0-3PIGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-enigma postgresql-15-enigma_0.5.0-3PIGSTY~trixie_arm64.deb pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-enigma/postgresql-15-enigma_0.5.0-3PIGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-enigma postgresql-15-enigma_0.5.0-3PIGSTY~jammy_amd64.deb pigsty 0.5.0 3.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-enigma/postgresql-15-enigma_0.5.0-3PIGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-enigma postgresql-15-enigma_0.5.0-3PIGSTY~jammy_arm64.deb pigsty 0.5.0 2.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-enigma/postgresql-15-enigma_0.5.0-3PIGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-enigma postgresql-15-enigma_0.5.0-3PIGSTY~noble_amd64.deb pigsty 0.5.0 3.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-enigma/postgresql-15-enigma_0.5.0-3PIGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-enigma postgresql-15-enigma_0.5.0-3PIGSTY~noble_arm64.deb pigsty 0.5.0 2.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-enigma/postgresql-15-enigma_0.5.0-3PIGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-enigma postgresql-15-enigma_0.5.0-3PIGSTY~resolute_amd64.deb pigsty 0.5.0 3.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-enigma/postgresql-15-enigma_0.5.0-3PIGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-enigma postgresql-15-enigma_0.5.0-3PIGSTY~resolute_arm64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-enigma/postgresql-15-enigma_0.5.0-3PIGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pg_enigma_15 pg_enigma_15-0.5.0-4PGSTY.el9.x86_64.rpm pigsty 0.5.0 3.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_enigma_15-0.5.0-4PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_enigma_15 pg_enigma_15-0.5.0-4PGSTY.el9.aarch64.rpm pigsty 0.5.0 3.5MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_enigma_15-0.5.0-4PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_enigma_15 pg_enigma_15-0.5.0-4PGSTY.el10.x86_64.rpm pigsty 0.5.0 3.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_enigma_15-0.5.0-4PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_enigma_15 pg_enigma_15-0.5.0-4PGSTY.el10.aarch64.rpm pigsty 0.5.0 3.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_enigma_15-0.5.0-4PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-enigma postgresql-15-enigma_0.5.0-4PGSTY~bookworm_amd64.deb pigsty 0.5.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-enigma/postgresql-15-enigma_0.5.0-4PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-enigma postgresql-15-enigma_0.5.0-4PGSTY~bookworm_arm64.deb pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-enigma/postgresql-15-enigma_0.5.0-4PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-enigma postgresql-15-enigma_0.5.0-4PGSTY~trixie_amd64.deb pigsty 0.5.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-enigma/postgresql-15-enigma_0.5.0-4PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-enigma postgresql-15-enigma_0.5.0-4PGSTY~trixie_arm64.deb pigsty 0.5.0 2.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-enigma/postgresql-15-enigma_0.5.0-4PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-enigma postgresql-15-enigma_0.5.0-4PGSTY~jammy_amd64.deb pigsty 0.5.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-enigma/postgresql-15-enigma_0.5.0-4PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-enigma postgresql-15-enigma_0.5.0-4PGSTY~jammy_arm64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-enigma/postgresql-15-enigma_0.5.0-4PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-enigma postgresql-15-enigma_0.5.0-4PGSTY~noble_amd64.deb pigsty 0.5.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-enigma/postgresql-15-enigma_0.5.0-4PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-enigma postgresql-15-enigma_0.5.0-4PGSTY~noble_arm64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-enigma/postgresql-15-enigma_0.5.0-4PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-enigma postgresql-15-enigma_0.5.0-4PGSTY~resolute_amd64.deb pigsty 0.5.0 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-enigma/postgresql-15-enigma_0.5.0-4PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-enigma postgresql-15-enigma_0.5.0-4PGSTY~resolute_arm64.deb pigsty 0.5.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-enigma/postgresql-15-enigma_0.5.0-4PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -152,7 +166,7 @@ pig repo add pgsql -u          # 添加仓库并更新缓存
 使用 [**pig**](https://pig.pgsty.com/zh) 或者是 `apt/yum/dnf` 安装扩展：
 
 ```bash {tab="安装" group="extension-install" value="install"}
-pig install pg_enigma;          # 当前活跃 PG 版本安装
+pig install pg_enigma
 ```
 
 ```bash {tab="pig" value="pig"}
