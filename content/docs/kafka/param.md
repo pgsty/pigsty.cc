@@ -44,7 +44,7 @@ KAFKA 角色刻意只公开 16 项持久参数。拓扑、Listener、安全实�
 
 ### `kafka_cluster`
 
-必填的集群身份。必须以字母或数字开头，只能包含字母、数字、下划线和连字符：
+必填的集群身份。必须以字母或数字开头，只能包含字母、数字、下划线和连字符，最长 51 字符（保证按集群隔离的节点证书 `CN=pigsty-kafka-<cluster>` 不超过 X.509 64 字符上限）：
 
 ```yaml
 kafka_cluster: kf-main
@@ -258,7 +258,7 @@ kafka_users:
 
 约束：
 
-- `name` 在列表中唯一，且不能使用角色保留的 `pigsty-admin`、`pigsty-monitor`、`pigsty-broker-a`、`pigsty-broker-b`；`password` 必填且至少 12 个字符，应引用秘密管理系统；
+- `name` 在列表中唯一，且不能使用角色保留的 `pigsty-monitor`、`pigsty-broker-a`、`pigsty-broker-b`；`password` 必填且必须是长度至少 12 个字符的引号字符串，应引用秘密管理系统；
 - ACL `resource` 为 `topic`、`group`、`transactional_id`、`cluster`；
 - `pattern` 为 `literal`（默认）或 `prefixed`；
 - 操作为 `Read`、`Write`、`Create`、`Delete`、`Alter`、`Describe`、`ClusterAction`、`DescribeConfigs`、`AlterConfigs`、`IdempotentWrite`；
@@ -282,7 +282,7 @@ kafka_topics:
       retention.ms: 604800000
 ```
 
-资源声明校验只检查 `name` 在列表中唯一；Partition 数与 RF 的合法性（至少为 1、RF 不超过当前 Broker 数）由 Kafka 在创建时判定，因此这类错误会在资源收敛阶段暴露，而不是在 `--check` 阶段。收敛语义是：
+资源声明校验会检查 `name` 唯一，且要求 `replication_factor` 不低于其有效 `min.insync.replicas`（Topic `config` 中的声明，否则为集群冻结默认值）；Partition 数与 RF 上下界（至少为 1、RF 不超过当前 Broker 数）由 Kafka 在创建时判定，这类错误会在资源收敛阶段暴露，而不是在 `--check` 阶段。收敛语义是：
 
 - Topic 不存在时幂等创建；
 - Partition 只允许增加，减少会失败；
@@ -299,7 +299,8 @@ kafka_topics:
 
 | 动作     | 剧本             | 临时变量                                                                                | 保护条件                                     |
 |:-------|:---------------|:------------------------------------------------------------------------------------|:-----------------------------------------|
-| 轮换内部凭据 | `kafka.yml`    | `kafka_rotate_credentials=true`、`kafka_rotate_confirm=<cluster>`                    | 健康、全员已格式化的 `scram` 集群                    |
+| 门控滚动重启 | `kafka.yml`    | `kafka_restart=true`（集群级 extra-var 或单主机变量）                                      | 完整集群；经 Quorum 与 minISR 前后置门禁逐节点滚动（如升级包后）  |
+| 轮换内部凭据 | `kafka.yml`    | `kafka_rotate_credentials=true`、`kafka_rotate_confirm=<cluster>`                    | 健康、全员已格式化且无未完成旧轮换的 `scram` 集群           |
 | 轮换证书   | `kafka.yml`    | `kafka_rotate_certificates=true`、`kafka_rotate_confirm=<cluster>`                   | 健康、全员已格式化的 `scram` 集群                    |
 | 下线集群   | `kafka-rm.yml` | `kafka_rm_data`（默认 `true`）、`kafka_rm_pkg`（默认 `false`）、`kafka_safeguard`（默认 `false`） | 强制显式 `-l`；`kafka_safeguard=true` 时中止一切删除 |
 {.full-width .wide .expand}

@@ -21,9 +21,11 @@ KAFKA 模块提供两个剧本：[`kafka.yml`](https://github.com/pgsty/pigsty/b
 ## `kafka.yml`
 
 ```bash
-./kafka.yml --check -l kf-main   # 先空跑
-./kafka.yml -l kf-main           # 创建或收敛单个集群
-./kafka.yml                      # 裸跑：一次创建/收敛清单中的所有 Kafka 集群
+./kafka.yml --check -l kf-main                  # 先空跑
+./kafka.yml -l kf-main                          # 创建或收敛单个集群
+./kafka.yml                                     # 裸跑：一次创建/收敛清单中的所有 Kafka 集群
+./kafka.yml -l kf-main -e kafka_restart=true    # 经门禁逐节点滚动重启全集群（如升级软件包后）
+./kafka.yml -l kf-main --skip-tags kafka_launch # 降级集群下不触碰服务，仅收敛资源与监控
 ```
 
 Limit 规则是：**每个被选中的集群必须完整**。可以选择一个集群、多个集群，或不加 `-l` 对全部集群裸跑（集群内严格串行、集群间并发推进）；但部分选择某个集群的成员会被直接拒绝。
@@ -41,13 +43,13 @@ Limit 规则是：**每个被选中的集群必须完整**。可以选择一个�
 |:-----|:------------------|:-------------------------------------------------------|
 | 身份预检 | `kafka-id`        | 派生并断言身份、集群完整性、角色、Rack、端口与保留键                      |
 | 安装   | `kafka_install`   | 创建 `kafka` 系统用户，安装 `java-runtime` 与 `kafka-stack` 软件包  |
-| 配置   | `kafka_config`    | 读取/恢复/创建 Manifest，签发安全材料，渲染配置，计算静态指纹，格式化空存储，判定生命周期路径   |
-| 启动   | `kafka_launch`    | 收敛不健康集群、逐个加入 Controller 与准入 Broker、严格滚动，确认 Manifest 与已生效静态状态      |
+| 配置   | `kafka_config`    | 读取/恢复/创建 Manifest，安装辅助脚本，签发安全材料，渲染配置，检查静态配置加载状态，判定生命周期路径，格式化空存储 |
+| 启动   | `kafka_launch`    | 收敛不健康集群、逐个加入 Controller 与准入 Broker、严格滚动，定型 Manifest 并退役已轮换的备用凭据槽位 |
 | 资源收敛 | `kafka_provision` | 收敛动态 minISR、用户凭据、ACL、Quota 与声明式 Topic，报告内部 Topic RF 漂移 |
 | 监控   | `kafka_monitor`   | 配置协议 Exporter 并注册 VictoriaMetrics Target               |
 {.full-width .wide .expand}
 
-Play 使用 `any_errors_fatal: true`。某个阶段失败时，后续危险推进会停止；修正原因后可以重跑完整集群，角色会从现场状态和持久指纹恢复，而不是盲目重复格式化。
+Play 使用 `any_errors_fatal: true`。某个阶段失败时，后续危险推进会停止；修正原因后可以重跑完整集群，角色会从现场状态和 systemd 启动时间戳对比配置文件 mtime 恢复，而不是盲目重复格式化。
 
 
 --------
@@ -65,50 +67,50 @@ Play 使用 `any_errors_fatal: true`。某个阶段失败时，后续危险推�
 3. 首次 Bootstrap 时验证初始 Controller Directory ID 已进入现场 Quorum；若恢复的是全停的已定型集群且存在尚未完成晋升的待加入 Controller Observer，恢复后继续完成 `add-controller` 晋升；
 4. 启动纯 Broker；
 5. 等待 Broker listener 并要求完整集群健康；
-6. 只有配置已证明成功运行（且所有声明的 Controller 均已成为正式 Voter，而非停留在 Observer 状态）后，才完成 Manifest 定型（`kafka_commission`）并持久化静态指纹。
+6. 只有集群已通过健康验收（且所有声明的 Controller 均已成为正式 Voter，而非停留在 Observer 状态）后，才完成 Manifest 定型。
 
 JMX 不参与生命周期门禁：启动、准入与滚动的判定完全基于角色自有的 Kafka CLI/metadata 管理通道。
 
 
 ### 健康集群新增 Broker 或 Controller
 
-新格式化的 `kafka_role: broker` 逐个准入（`admit`）：启动后要求它已经注册且未 Fenced 才继续下一个。
+新格式化的 `kafka_role: broker` 逐个准入：启动后要求它已经注册且未 Fenced 才继续下一个。
 
-新的 Combined/Controller 节点则逐个加入动态 Quorum（`join`）：已 Commission 的集群以 `--no-initial-controllers` 全新格式化该节点，它以 Observer 身份启动并追平元数据，随后角色执行 `add-controller` 将其提升为 Voter，并用健康后置检查确认它进入 Voter 集合且集群完整健康（待晋升节点的静态指纹会推迟到晋升完成后才落盘）。加入流程可重入：中断后重跑会从现场状态继续；若其 `node.id` 在 Quorum 中残留着死去前任的 Voter 条目，配置阶段会快速失败并给出先行 `kafka-rm.yml` 退役的确切命令。
+新的 Combined/Controller 节点则逐个加入动态 Quorum：已 Commission 的集群以 `--no-initial-controllers` 全新格式化该节点，它以 Observer 身份启动并追平元数据，随后角色执行 `add-controller` 将其提升为 Voter，并用健康后置检查确认它进入 Voter 集合且集群完整健康。加入流程可重入：中断后重跑会从现场状态继续；若其 `node.id` 在 Quorum 中残留着死去前任的 Voter 条目，配置阶段会快速失败并给出先行 `kafka-rm.yml` 退役的确切命令。
 
 准入/加入只证明服务成为成员；已有 Partition 不会自动迁移到新 Broker，必须另行执行显式 Reassignment。
 
 
 ### 健康集群静态变化
 
-当渲染后的静态指纹变化时，严格滚动每次只处理一个节点：
+当任一静态输入文件的新近时间晚于当前 Kafka 进程启动时间（或显式指定 `kafka_restart=true` / 证书轮换）时，严格滚动每次只处理一个节点：
 
-- 重启前检查 Controller 多数派、全部正式 Voter 零 Lag 且最近完成追平、Offline Partition、Under Replicated、Under Min ISR，以及移除目标后每个 Partition 的有效 ISR；
+- 重启前检查 Controller 多数派、全部正式 Voter 最近完成追平（`<= 5000ms`）、Offline Partition、Under Replicated Partition，以及移除目标后各多副本 Partition 的剩余 ISR 是否满足 `min.insync.replicas`；对于 `RF == min.insync.replicas`（`RF > 1`）的 Topic，预检会立即快速失败并给出修复提示；单副本 Topic（`RF = 1`）与 `RF < min.insync.replicas` 的 Topic 打印警告后放行；
 - 单 Controller 或单 Broker 开发集群自动跳过多数派/ISR 预检并打印短暂中断提示；双 Controller 集群仅在两个声明的 Controller 均已确认为正式活跃 Voter（绝非待晋升 Observer）时跳过 Controller 多数派损失检查（仍保留 Broker `min.insync.replicas` 预检）并输出告警提示；
 - 重启后要求目标 Controller 回到 Voter 且重新追平、目标 Broker 注册且未 Fenced、其副本重新进入 ISR；
 - 任一门禁失败立即停止后续节点。
 
 如果故障修复与静态变化同时存在，Converge 只启动已停止的成员，不并行重启仍在线成员；Quorum 恢复并追平后，尚未加载的静态变化继续进入严格滚动。
 
-如果静态指纹没有变化，Kafka 不重启。动态资源变化仍会在资源收敛阶段在线生效。
+如果没有静态文件晚于进程启动时间，Kafka 不重启。动态资源变化仍会在资源收敛阶段在线生效。
 
 
 --------
 
 ## 任务标签
 
-`kafka.yml` 主要标签：
+`kafka.yml` 主要标签（六个阶段按顺序共享前一阶段派生的 fact，因此仅 `kafka_install` 与 `register` 可单独作为入口执行）：
 
 | 标签                                            | 阶段/作用                                                  |
 |:----------------------------------------------|:-------------------------------------------------------|
 | `id` / `node-id`                              | 通过 `node_id` 角色推导主机身份                                  |
 | `kafka-id`                                    | 始终执行的身份、完整集群与拓扑派生断言                                    |
-| `kafka_install`                               | 安装阶段总入口（含 `kafka_user`、`kafka_pkg`）                    |
-| `kafka_config`                                | 配置阶段总入口（含 `kafka_dir`、`kafka_meta`、`kafka_manifest`、`kafka_security`、`kafka_fingerprint`、`kafka_format`、`kafka_lifecycle`） |
-| `kafka_launch`                                | 启动阶段总入口（含 `converge`、`join`、`admit`、`roll`、`kafka_commission`） |
+| `kafka_install`                               | 安装阶段总入口，含 `kafka_user`、`kafka_pkg`（可单独运行）              |
+| `kafka_config`                                | Manifest、辅助脚本、安全材料、运行配置、静态状态检测、生命周期判定与存储格式化           |
+| `kafka_launch`                                | Converge、逐节点入群与门控滚动重启、Manifest 定型与备用凭据退役                |
 | `kafka_provision`                             | 动态 minISR、Topic、User、ACL 与 Quota 收敛                    |
 | `kafka_monitor` / `monitor`                   | 协议 Exporter 配置与清理（`kafka_exporter`）及监控注册总入口            |
-| `kafka_register` / `register` / `add_metrics` | 仅刷新 VictoriaMetrics 文件发现 Target                        |
+| `kafka_register` / `register` / `add_metrics` | 仅刷新 VictoriaMetrics 文件发现 Target（可单独运行）                  |
 {.full-width}
 
 `kafka-rm.yml` 主要标签：
@@ -124,7 +126,7 @@ JMX 不参与生命周期门禁：启动、准入与滚动的判定完全基于�
 | `kafka_pkg`                                     | 按 `kafka_rm_pkg` 卸载 `kafka-stack` 软件包    |
 {.full-width}
 
-正常配置变更应运行完整 `kafka.yml`，让角色自行选择生命周期路径。阶段标签主要用于开发、诊断和受控修复；不能用 `-t kafka_config` 或只限制单节点来绕过完整状态机。
+正常配置变更应运行完整 `kafka.yml`，让角色自行选择生命周期路径。仅 `kafka_install` 与 `register` 支持作为独立入口；若集群处于降级态（存在尚未替换的死节点），可通过 `--skip-tags kafka_launch` 在不触碰 Kafka 服务的前提下继续收敛用户、ACL、Quota、Topic 与监控，期间渲染的配置会在下一次完整运行时滚动生效。不要用 `-t kafka_config` 或只限制单节点来绕过完整状态机。
 
 
 --------
@@ -160,14 +162,11 @@ Bootstrap Manifest 的权威副本位于每个集群成员上：
 
 --------
 
-## 静态指纹与可恢复重跑
+## 静态变更检测与可恢复重跑
 
-角色对影响 Kafka 进程的静态文件计算期望指纹，并只在以下条件之一成立后写入 `/etc/kafka/.pigsty-applied-static.sha256`：
+Kafka 仅在进程启动时读取静态配置。对每个处于 `active` 状态的节点，角色直接将 `systemd` 记录的 UTC 启动时间（`ExecMainStartTimestamp`）与静态输入文件（`/etc/kafka/server.properties`、`/etc/kafka/log4j2.yaml`、`/etc/kafka/jmx_exporter.yml`、`/etc/default/kafka`、`/etc/systemd/system/kafka.service`，以及 `scram` 模式下的 `/etc/kafka/pki/kafka.pem` 和 `/etc/pki/ca.crt`）的修改时间比对；任一文件晚于进程启动时间即触发门控滚动重启，无需维护额外状态文件。
 
-- Converge 已经成功启动并通过全局健康检查（处于待加入 Quorum 晋升状态的节点则会推迟至 `join` 晋升完成后写入）；
-- 严格滚动已经让该节点重启、追平并通过后置门禁。
-
-如果执行中断，未被证明生效的变化不会被记成“已应用”。下一次完整重跑仍能识别待处理的静态重启。
+如果前一次执行在渲染完新配置后于重启前中断，下一次完整重跑仍会自动检出这些较新的配置文件并继续完成滚动。
 
 
 --------
@@ -210,7 +209,7 @@ Target 文件每次完整运行按当前 Exporter 放置与 JMX 开关刷新；T
   -e kafka_rotate_confirm=kf-main
 ```
 
-角色使用 active/standby 内部身份：先通过活管理通道更新非活动凭据，再原子切换本地受保护记录，并进入正常严格滚动。旧 active 保留为下一轮 standby，使中断后的重跑可恢复。
+角色拥有两个超级用户槽位（`pigsty-broker-a|b`，供 Broker 间通信与管理通道复用）及 `pigsty-monitor`（供 `kafka_exporter` 使用）。凭据轮换先通过活管理通道为备用槽位写入新密码并更新 `pigsty-monitor` 密码，随后写回 `/etc/kafka/secrets.yml` 并逐节点严格滚动（滚动期间旧活跃槽位保持有效）；全部节点切到新槽位后，角色将退下的备用槽位重设为一个不落盘的随机密码（**绝不删除**，以规避 [KAFKA-20774](/docs/kafka/faq#为什么-scram-凭据只重设密码而不删除kafka-20774)）。轮换若中途中断，不带轮换参数直接重跑 `./kafka.yml` 即可收尾；在备用槽位仍可登录期间，新的轮换请求会被拒绝。
 
 
 ### 证书轮换
@@ -225,7 +224,7 @@ Target 文件每次完整运行按当前 Exporter 放置与 JMX 开关刷新；T
   -e kafka_rotate_confirm=kf-main
 ```
 
-角色废弃共享 PKI 树中已签发的节点证书，用同一 Pigsty CA 为每个节点重新签发私钥与证书，更新节点上的 PEM 证书包并进入严格滚动。新旧证书由同一 CA 签发、彼此互信，因此不需要分阶段互换信任；健康预检失败时不会开始轮换，节点上的现有证书保持不变。
+角色使用同一 Pigsty CA 在共享 PKI 树（`files/pki/kafka/`）中就地重签每节点私钥与证书（按集群隔离的 `CN=pigsty-kafka-<cluster>`），更新节点上的 PEM 证书包并进入严格滚动。新旧证书由同一 CA 签发、彼此互信，因此不需要分阶段互换信任；健康预检失败时不会开始轮换，节点上的现有证书保持不变。
 
 
 --------
@@ -237,7 +236,7 @@ Target 文件每次完整运行按当前 Exporter 放置与 JMX 开关刷新；T
 
 1. 经幸存成员摘除 KRaft Voter 条目（`kafka_retire`，仅真子集退役时执行，且 **在停服与删盘之前运行**；要求 Quorum 可读，若 Quorum 不可读或 `remove-controller` 失败立即终止整个 Play，不继续停服或删除数据）；
 2. 注销 VictoriaMetrics Target（`kafka_deregister`）；
-3. 停止并禁用 `kafka_exporter` 与 `kafka` 服务（`kafka`）；
+3. 停止并禁用 `kafka_exporter` 与 `kafka` 服务（`kafka`）。全集群下线且 `kafka_rm_data=true` 时，会先对 Kafka 发送 `SIGKILL` 立即结束，避免全员同退无 Quorum 响应而触发 180 秒受控停机超时；成员退役与 `kafka_rm_data=false` 仍走优雅停服；
 4. 经幸存成员注销 Broker 注册（`kafka_retire`，仅真子集退役时在停服后执行 `kafka-cluster.sh unregister`，仅容忍已未注册的幂等返回，其余错误失败中止）；
 5. 删除 Exporter 配置、Systemd 环境/Unit 与辅助脚本（`kafka_config`）；
 6. 删除数据目录与节点上的 `/etc/kafka` 恢复状态（`kafka_data`，受 `kafka_rm_data` 控制）；

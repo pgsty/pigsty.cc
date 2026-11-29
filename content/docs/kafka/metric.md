@@ -247,7 +247,7 @@ JMX 配置采用白名单，只导出 JVM 基线和有界的 Broker、复制、�
 | `kafka:csg_topic:lag`           |  Group/Topic   | 当前值 | Partition Lag 去重后汇总                  |
 | `kafka:csg:lag`                 | Consumer Group | 当前值 | Group 跨 Topic 总 Lag                  |
 | `kafka:cls:lag`                 |      逻辑集群      | 当前值 | 集群跨 Consumer Group 总 Lag             |
-{.full-width}
+{.full-width .wide .expand}
 
 ### JVM 与 Broker
 

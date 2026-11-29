@@ -154,12 +154,12 @@ Manifest 是集群的"出生证明"：首次 Commission 之后，成员关系以
 
 | 身份 | 来源 | 示例 | 约束 |
 |:---|:---|:---|:---|
-| 集群名 | `kafka_cluster` | `kf-main` | 字母或数字开头，只含字母、数字、下划线和连字符 |
+| 集群名 | `kafka_cluster` | `kf-main` | 字母或数字开头，只含字母、数字、下划线和连字符（最长 51 字符，用于节点证书 CN） |
 | 节点号 | `kafka_seq` | `1` | 非负整数，同一集群内唯一 |
 | 实例名 | 自动生成 | `kf-main-1` | `${kafka_cluster}-${kafka_seq}` |
 | 节点角色 | `kafka_role` | `combined` | 三种原生角色之一 |
 | KRaft Cluster ID | Bootstrap 随机生成 | 22 字符 Kafka UUID | `kafka_cluster_id` 仅作接管/恢复断言 |
-{.full-width}
+{.full-width .wide .expand}
 
 已格式化节点会从 `${kafka_data}/metadata/meta.properties` 读取 `cluster.id` 与 `node.id`，并与 Manifest 及清单交叉校验；初始 Controller 的 Directory ID 则在启动后与活 quorum 比对。身份不匹配是保护性失败，不应通过删除 `meta.properties` 或清空数据绕过。
 
@@ -241,7 +241,7 @@ min_insync_replicas = max(1, replication_factor - 1)
 
 初始的未来 Topic 默认 RF、内部 Topic RF 与集群 minISR 都会写入 Manifest 并冻结。扩容后：
 
-- `default.replication.factor` 保持初建值；Kafka 4.3 不允许通过动态 Broker 配置在线修改它；
+- `default.replication.factor` 保持初建值；Kafka 4.x 不允许通过动态 Broker 配置在线修改它；
 - 已有内部/业务 Topic 的 RF 不会自动提高；
 - 角色不会把“Broker 已加入”报告成“数据已均衡”；
 - RF 变化必须使用经过评审的 `kafka-reassign-partitions.sh` 计划；提升静态默认值还需要
@@ -294,11 +294,11 @@ listener.*
 
 `kafka_security: scram` 是一个完整生产档位，而不是一组可任意组合的开关。它自动启用：
 
-- Pigsty CA 签发的每节点证书；
+- Pigsty CA 签发的每节点证书，采用按集群隔离的 `CN=pigsty-kafka-<cluster>`（同一 CA 下的不同集群无法互相通过 Controller mTLS）；
 - Controller listener 双向 TLS；
 - Broker/client 与 Broker 间 SASL_SSL + SCRAM-SHA-512；
-- `StandardAuthorizer`、默认拒绝，以及角色自有管理/监控身份；
-- 在协议 Exporter 启动前收敛其最小监控 ACL。
+- `StandardAuthorizer`、默认拒绝，以及三个角色自有身份（`pigsty-broker-a`、`pigsty-broker-b`、`pigsty-monitor`）；
+- 在协议 Exporter 启动前收敛其最小监控 ACL（密码通过 `/etc/default/kafka_exporter` 的 `SASL_USER_PASSWORD` 环境变量传入，不出现在进程命令行参数中）。
 
 应用资源由两个领域对象声明：
 
@@ -337,19 +337,18 @@ kafka_topics:
 
 ## 软件包与文件布局
 
-角色通过平台映射安装 `java-runtime` 与 `kafka-stack`。2026-07-16 验证的载荷为 Kafka 4.3.1、`kafka_exporter` 1.9.0、JMX Exporter 1.6.0；实际版本仍以目标平台仓库与已安装包为准。
+角色通过平台映射安装 `java-runtime` 与 `kafka-stack`。在 EL9 与 Ubuntu 24.04 验证的载荷为 Kafka 4.4.0、`kafka_exporter` 1.11.0、JMX Exporter 1.7.0；实际版本仍以目标平台仓库与已安装包为准。
 
 | 路径 | 用途 |
 |:---|:---|
 | `/opt/kafka/` | Kafka 程序与 CLI |
 | `/etc/kafka/server.properties` | 角色生成的服务配置 |
-| `/etc/kafka/admin.properties` | 角色生成的 Broker 管理通道；CLI 应始终使用 |
+| `/etc/kafka/admin.properties` | 角色生成的 Broker 管理通道（复用当前活跃的 broker 槽位）；CLI 应始终使用 |
 | `/etc/kafka/controller.properties` | 角色生成的 Controller 管理通道 |
 | `/etc/kafka/log4j2.yaml` | Journald 日志配置 |
 | `/etc/kafka/jmx_exporter.yml` | 启用 JMX 时渲染的有界指标规则 |
 | `/etc/kafka/manifest.yml` | 节点上的 Bootstrap Manifest 权威副本 |
 | `/etc/kafka/secrets.yml` | `scram` 节点上的内部 Secret 副本 |
-| `/etc/kafka/.pigsty-applied-static.sha256` | 已证明生效的静态配置指纹，滚动重启的判定依据 |
 | `/etc/kafka/pki/kafka.pem` | `scram` 节点 PEM 私钥与证书；信任锚使用系统 `/etc/pki/ca.crt` |
 | `${kafka_data}/data/` | Topic 日志数据 |
 | `${kafka_data}/metadata/` | KRaft 元数据与 `meta.properties` |

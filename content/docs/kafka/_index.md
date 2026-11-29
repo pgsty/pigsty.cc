@@ -108,7 +108,7 @@ flowchart LR
 当前角色提供的是 Kafka 核心部署基线，不替代完整的流平台或托管服务。下列能力仍需显式运行手册或独立组件：
 
 - Broker 扩容后的既有 Partition Reassignment 与副本再均衡（成员的加入/退役/替换已由剧本编排，数据搬迁仍需显式计划）
-- 扩容后提升冻结的 `default.replication.factor`：Kafka 4.3 需要显式数据迁移与静态配置维护窗口
+- 扩容后提升冻结的 `default.replication.factor`：Kafka 4.x 需要显式数据迁移与静态配置维护窗口
 - 已有 Topic 的副本因子变更、Topic 删除与用户删除
 - 已格式化集群从 `plaintext` 在线迁移到 `scram`
 - Kafka 版本升级、Feature Level 终结、数据备份、恢复与灾难演练

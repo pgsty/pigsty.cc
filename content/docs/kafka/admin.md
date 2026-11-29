@@ -14,7 +14,7 @@ KAFKA 模块把 Kafka 安装在 `/opt/kafka`，使用 Systemd 管理服务，并
 以下 Kafka CLI 示例都使用角色生成的 `/etc/kafka/admin.properties`。即使当前是 `plaintext` 也建议始终保留 `--command-config`：切换到 `scram` 管理通道时命令结构不变。将 `<broker>:9092` 替换为可达的 `inventory_hostname` 与端口。
 
 > [!NOTE] Console 工具的 --command-config 需要 Kafka 4.2+ CLI
-> [KIP-1147](https://cwiki.apache.org/confluence/display/KAFKA/KIP-1147:+Improve+consistency+of+command-line+arguments) 从 Kafka 4.2 起把所有 CLI 的配置文件参数统一为 `--command-config`、键值参数统一为 `--command-property`。节点上 `/opt/kafka/bin` 的 CLI 由 Pigsty 仓库提供（当前载荷 4.3.x），可直接使用；若从 4.1 或更早的外部 CLI 执行，Console Producer/Consumer 仍须使用旧名 `--producer.config` / `--consumer.config`。管理类工具（`kafka-topics.sh`、`kafka-configs.sh`、`kafka-acls.sh`、`kafka-consumer-groups.sh`、`kafka-metadata-quorum.sh` 等）一直使用 `--command-config`，不受影响。
+> [KIP-1147](https://cwiki.apache.org/confluence/display/KAFKA/KIP-1147:+Improve+consistency+of+command-line+arguments) 从 Kafka 4.2 起把所有 CLI 的配置文件参数统一为 `--command-config`、键值参数统一为 `--command-property`。节点上 `/opt/kafka/bin` 的 CLI 由 Pigsty 仓库提供（当前载荷 4.4.x），可直接使用；若从 4.1 或更早的外部 CLI 执行，Console Producer/Consumer 仍须使用旧名 `--producer.config` / `--consumer.config`。管理类工具（`kafka-topics.sh`、`kafka-configs.sh`、`kafka-acls.sh`、`kafka-consumer-groups.sh`、`kafka-metadata-quorum.sh` 等）一直使用 `--command-config`，不受影响。
 
 
 --------
@@ -29,6 +29,7 @@ KAFKA 模块把 Kafka 安装在 `/opt/kafka`，使用 Systemd 管理服务，并
 | [**销毁集群**](/docs/kafka/playbook#集群下线) | `./kafka-rm.yml -l <cls>`         | 下线整个集群，默认删除数据                    |
 | [**替换故障节点**](#替换故障节点)                 | 退役 → 纳管 → 重入                      | 三条命令补换死节点，自动继承副本分配               |
 | [**配置集群**](#配置集群)                     | `./kafka.yml -l <cls>`            | 修改清单后在门禁保护下滚动生效                  |
+| [**滚动重启**](#配置集群)                     | `./kafka.yml -l <cls> -e kafka_restart=true` | 经门禁逐节点滚动重启全集群（如升级包后）     |
 | [**管理 Topic**](#管理-topic)             | `./kafka.yml -l <cls>`            | 声明式创建 Topic、扩分区、改配置              |
 | [**管理用户**](#管理用户与权限)                  | `./kafka.yml -l <cls>`            | 声明式收敛用户、ACL 与 Quota              |
 | [**轮换密钥证书**](#轮换密钥与证书)                | `./kafka.yml -e kafka_rotate_...` | 受保护的内部凭据 / 证书轮换                  |
@@ -71,7 +72,7 @@ curl -fsS http://<exporter-ip>:9308/metrics | grep -E '^(kafka_brokers|kafka_top
 
 ## 健康检查
 
-角色的生命周期门禁不依赖 JMX，而是通过同一管理通道检查动态 Quorum、不可用 Partition、副本不足与 Under Min ISR：
+角色的生命周期门禁不依赖 JMX，而是通过同一管理通道检查动态 Quorum、不可用 Partition 与副本不足（逐分区 `min.insync.replicas` 校验在滚动预检阶段执行）：
 
 ```bash
 sudo -u kafka /usr/local/bin/pigsty-kafka-health cluster \
@@ -115,7 +116,7 @@ sudo -u kafka /usr/local/bin/pigsty-kafka-health cluster \
   describe --replication
 ```
 
-如果看到没有 Leader、成员长期落后或 Voter 集合与预期不一致，应先停止其他变更，保留日志、Manifest 与 `meta.properties` 证据再分析（`pigsty-kafka-health` 门禁同样直接解析 `describe --replication` 逐个正式 Voter 校验 `Lag == 0` 且最近拉取/追平时间在阈值内，排除尚未晋升的 Observer）。死掉的 Voter 用 [缩容](#缩容集群) 或 [替换故障节点](#替换故障节点) 流程摘除；不要手工改写 quorum 状态。
+如果看到没有 Leader、成员长期落后或 Voter 集合与预期不一致，应先停止其他变更，保留日志、Manifest 与 `meta.properties` 证据再分析（`pigsty-kafka-health` 门禁同样直接解析 `describe --replication` 校验全部正式 Voter 在 `5000ms` 内完成拉取与追平，排除尚未晋升的 Observer；空闲 Leader 每 500ms 追加一条 no-op 记录，采样瞬间相差 1 条属于正常现象）。死掉的 Voter 用 [缩容](#缩容集群) 或 [替换故障节点](#替换故障节点) 流程摘除；不要手工改写 quorum 状态。
 
 
 --------
@@ -182,7 +183,10 @@ kafka_users:
       consumer_byte_rate: 20971520
 ```
 
-完整剧本会幂等收敛密码、该用户的 ACL 集合与显式给出的 Quota 字段。密码不要以明文提交到仓库或输出到日志。移除用户条目不会自动删除 Principal/凭据；删除或彻底撤权需要独立受审流程。
+完整剧本会幂等收敛密码、该用户的 ACL 集合与显式给出的 Quota 字段。密码不要以明文提交到仓库或输出到日志。移除用户条目不会自动删除 Principal/凭据。
+
+> [!WARNING] Kafka <= 4.4 切勿手工删除 SCRAM 凭据（KAFKA-20774）
+> 在 Kafka 4.4 及以前版本中（上游已在 4.5 作为 [KAFKA-20774](https://issues.apache.org/jira/browse/KAFKA-20774) 修复），执行 `--delete-config SCRAM-SHA-512` 删除 SCRAM 凭据后，任何从空基线重建元数据镜像的 Broker（在下一次元数据快照前重启，或空盘新加入）都可能丢失**全部** SCRAM 凭据并拒绝所有客户端与节点间认证。废止用户应清空其 ACL 并将密码重设为不落盘的随机串，而非删除凭据。详见 [常见问题：KAFKA-20774](/docs/kafka/faq#为什么-scram-凭据只重设密码而不删除kafka-20774)。
 
 
 --------
@@ -242,14 +246,16 @@ Lag 要结合消费速率与业务 SLO 判断：短暂积压可能是批处理�
 ```bash
 ./kafka.yml --check -l kf-main
 ./kafka.yml -l kf-main
+./kafka.yml -l kf-main -e kafka_restart=true      # 经门禁逐节点滚动重启全集群（如升级包后）
+./kafka.yml -l kf-main --skip-tags kafka_launch   # 降级集群下不触碰服务，仅收敛用户/ACL/Topic/监控
 ```
 
-角色根据现场健康和静态指纹自动选择路径：
+角色根据现场健康和 systemd 进程启动时间与静态配置文件修改时间的比对自动选择路径：
 
 - 集群不健康或停止：只启动已停止的 Controller，恢复并追平 Quorum 后再启动 Broker（若恢复前存在挂起的 Controller Observer 晋升，也会继续完成晋升）；若同时存在静态变化，仍在线成员随后进入严格滚动；
 - 存在待加入的 Controller-capable 节点：逐个以 Observer 追平后 `add-controller` 提升为 Voter；
 - 健康集群新增纯 Broker：逐个格式化、启动并确认注册；
-- 健康集群存在静态变化：严格逐节点滚动，每节点重启前后执行 Controller 零 Lag/最近追平、Quorum、Offline Partition、Under Min ISR 与 ISR 追平门禁（单节点开发集群或两个声明 Controller 均已是活跃正式 Voter 的双 Controller 集群会按拓扑豁免多数派损失检查并给出告警提示）；
+- 健康集群存在静态变化（或指定 `kafka_restart=true`）：严格逐节点滚动，每节点重启前后执行 Controller 多数派与最近追平（`<= 5000ms`）、Offline Partition、Under Replicated Partition、逐分区 `min.insync.replicas` 与 ISR 追平门禁；`RF == min.insync.replicas`（`RF > 1`）的 Topic 会立即快速失败并阻断滚动，单副本或 `RF < min.insync.replicas` 的 Topic 打印告警后放行；单节点开发集群或两个声明 Controller 均已是活跃正式 Voter 的双 Controller 集群按拓扑豁免多数派损失检查并给出告警提示；
 - 没有静态变化：不重启 Kafka。
 
 不要用 `-t kafka_config` 绕过完整状态机。动态 Topic/User/ACL/Quota 收敛位于 `kafka_provision` 资源收敛阶段，静态变化是否重启由角色决定。
@@ -269,17 +275,17 @@ Lag 要结合消费速率与业务 SLO 判断：短暂积压可能是批处理�
 
 角色按成员类型自动选择路径，每次只处理一个新节点：
 
-- **纯 Broker**：格式化、启动，并验证 Broker 已注册且未 Fenced（`admit`）；
-- **Combined / Controller**：以 `--no-initial-controllers` 全新格式化、以 Observer 身份启动并追平元数据，再通过 `add-controller` 提升为 Voter，最后验证其已进入 Voter 集合且集群完整健康（`join`）。
+- **纯 Broker**：格式化、启动，并验证 Broker 已注册且未 Fenced；
+- **Combined / Controller**：以 `--no-initial-controllers` 全新格式化、以 Observer 身份启动并追平元数据，再通过 `add-controller` 提升为 Voter，最后验证其已进入 Voter 集合且集群完整健康。
 
-运行结束时的 `quorum-join-hosts` / `broker-admission-hosts` 摘要会列出本次实际处理的节点。两点提醒：
+两点提醒：
 
 - 新增 Controller-capable 节点会改变所有成员的 `controller.quorum.bootstrap.servers`，因此存量节点会随之执行一轮门禁保护下的严格滚动，属于预期行为；
 - 扩出偶数个 Controller 时角色会打印警告：偶数 Quorum 不提升容错能力，请尽量保持奇数。
 
 新 Broker 加入不会迁移已有 Partition。必须另外生成、评审并监控 `kafka-reassign-partitions.sh` 计划，控制磁盘/网络负载并准备回退。"服务已注册"不等于"扩容完成"。
 
-复制策略也不会随 Broker 数自动放大。尤其是 Kafka 4.3 的
+复制策略也不会随 Broker 数自动放大。尤其是 Kafka 4.x 的
 `default.replication.factor` 不能动态修改：由 1 Broker 扩到 3 Broker 后，它仍为初建的
 RF=1，未来未显式指定 RF 的 Topic 也仍按 RF=1 创建。应先完成既有 Partition
 Reassignment，再规划 Controller 高可用或维护窗口，最后让新的静态默认值通过完整集群
@@ -329,7 +335,7 @@ Reassignment，再规划 Controller 高可用或维护窗口，最后让新的�
 
 ## 轮换密钥与证书
 
-已格式化且健康的 `scram` 集群支持两种互斥的受保护动作：内部凭据轮换和证书轮换。两者都要求精确完整集群、匹配的 `kafka_rotate_confirm` 确认字符串，并且建议先执行 `--check`。证书由同一 Pigsty CA 重新签发，新旧证书互信，轮换通过严格滚动逐节点生效。
+已格式化且健康的 `scram` 集群支持两种互斥的受保护动作：内部凭据轮换和证书轮换。两者都要求精确完整集群、匹配的 `kafka_rotate_confirm` 确认字符串，并且建议先执行 `--check`。凭据轮换在 `pigsty-broker-a|b` 双槽位间切换并同步轮换 `pigsty-monitor`，全员滚动完成后将退下的备用槽位重设为不落盘的随机密码（绝不删除 SCRAM 凭据，规避 KAFKA-20774）。证书轮换由同一 Pigsty CA 就地重签按集群隔离（`CN=pigsty-kafka-<cluster>`）的节点证书，新旧证书互信，通过严格滚动逐节点生效。
 
 具体命令和失败语义见 [**预置剧本：受保护轮换**](/docs/kafka/playbook#受保护轮换)。安全模式本身是 Bootstrap-only 属性；这些动作不等于支持 `plaintext` 到 `scram` 的在线迁移。
 
