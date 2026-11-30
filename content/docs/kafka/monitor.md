@@ -45,7 +45,7 @@ KAFKA 模块使用两个互补的 Exporter：
 
 [`kafka_jmx_exporter_enabled`](/docs/kafka/param#kafka_jmx_exporter_enabled) 默认 `true`。关闭后需完整运行 `kafka.yml`，通过滚动重启移除 Java Agent 并更新监控目标；`-t register` 只刷新 Target 文件。
 
-关闭 JMX 的实例没有 JVM、KRaft、Broker 内部状态或实例存活指标，相应告警也失去数据。如果集群全部关闭 JMX，Kafka Overview / Kafka Instance 无法再发现该集群，`KafkaDown` 不能检测它。协议 Exporter 继续运行，因此 Topic、Partition 与 Consumer Group 监控仍可使用。
+关闭 JMX 的实例没有 JVM、KRaft、Broker 内部状态或实例存活指标，相应告警也失去数据；可靠评估 `KafkaControllerCountMismatch` 需要所有 Controller-capable 成员启用 JMX。如果集群全部关闭 JMX，Kafka Overview / Kafka Instance 无法再发现该集群，`KafkaDown` 不能检测它。协议 Exporter 继续运行，因此 Topic、Partition 与 Consumer Group 监控仍可使用。
 
 同时没有 JMX 和协议 Exporter 的实例，其 Target 文件是合法的空列表 `[]`。不要将此状态误判为目标文件损坏。
 

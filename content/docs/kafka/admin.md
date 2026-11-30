@@ -247,7 +247,7 @@ Lag 要结合消费速率与业务 SLO 判断：短暂积压可能是批处理�
 ./kafka.yml --check -l kf-main
 ./kafka.yml -l kf-main
 ./kafka.yml -l kf-main -e kafka_restart=true      # 经门禁逐节点滚动重启全集群（如升级包后）
-./kafka.yml -l kf-main --skip-tags kafka_launch   # 降级集群下不触碰服务，仅收敛用户/ACL/Topic/监控
+./kafka.yml -l kf-main --skip-tags kafka_launch   # 节点可达的降级集群下跳过 Kafka 启动/滚动，仅收敛用户/ACL/Topic/监控
 ```
 
 角色根据现场健康和 systemd 进程启动时间与静态配置文件修改时间的比对自动选择路径：
@@ -255,7 +255,7 @@ Lag 要结合消费速率与业务 SLO 判断：短暂积压可能是批处理�
 - 集群不健康或停止：只启动已停止的 Controller，恢复并追平 Quorum 后再启动 Broker（若恢复前存在挂起的 Controller Observer 晋升，也会继续完成晋升）；若同时存在静态变化，仍在线成员随后进入严格滚动；
 - 存在待加入的 Controller-capable 节点：逐个以 Observer 追平后 `add-controller` 提升为 Voter；
 - 健康集群新增纯 Broker：逐个格式化、启动并确认注册；
-- 健康集群存在静态变化（或指定 `kafka_restart=true`）：严格逐节点滚动，每节点重启前后执行 Controller 多数派与最近追平（`<= 5000ms`）、Offline Partition、Under Replicated Partition、逐分区 `min.insync.replicas` 与 ISR 追平门禁；`RF == min.insync.replicas`（`RF > 1`）的 Topic 会立即快速失败并阻断滚动，单副本或 `RF < min.insync.replicas` 的 Topic 打印告警后放行；单节点开发集群或两个声明 Controller 均已是活跃正式 Voter 的双 Controller 集群按拓扑豁免多数派损失检查并给出告警提示；
+- 健康集群存在静态变化（或指定 `kafka_restart=true`）：严格逐节点滚动，每节点重启前后执行 Controller 多数派与最近追平（`<= 5000ms`）、Offline Partition、Under Replicated Partition、逐分区生效 `min.insync.replicas`（`min(min.insync.replicas, RF)`）与 ISR 追平门禁；`min.insync.replicas >= RF`（`RF > 1`）的 Topic 会立即快速失败并阻断滚动，单副本 Topic 打印告警后放行；单 Controller、单 Broker 与双 Controller（两个声明 Controller 均已是活跃正式 Voter）分别独立豁免对应预检并给出告警提示；
 - 没有静态变化：不重启 Kafka。
 
 不要用 `-t kafka_config` 绕过完整状态机。动态 Topic/User/ACL/Quota 收敛位于 `kafka_provision` 资源收敛阶段，静态变化是否重启由角色决定。
@@ -304,7 +304,7 @@ Reassignment，再规划 Controller 高可用或维护窗口，最后让新的�
 
 执行内容依次为：先在停服前通过幸存成员执行 `remove-controller` 摘除 KRaft Voter 条目（若该成员是 Voter；多成员退役时严格串行，若 Quorum 不可读或摘除失败会立即终止剧本而不停服删盘）→ 注销监控 Target → 停止服务 → 通过幸存成员执行 `kafka-cluster.sh unregister` 注销 Broker（仅对已未注册的幂等状态放行，其余错误失败中止）→ 清理本机配置与数据（受 `kafka_rm_data` 控制）。如果集群中同时存在已死节点与存活待缩容节点，必须先退役已死节点；只有在核对现场 Quorum、Broker 注册、副本健康以及目标本机状态后，才从 `pigsty.yml` 删除该成员条目。
 
-退役前请自行确认：剩余 Controller 仍构成多数派、保持奇数个 Controller、剩余 Broker 数不低于现有 Topic 的最大 RF。如果被退役 Broker 上仍有 Partition 副本，角色会打印警告：这些 Partition 将保持副本不足，直到同 `kafka_seq` 的替换节点重新加入（自动继承副本分配并补数据），或你显式执行 Reassignment 将副本迁走。**计划内缩容应当先 Reassignment 排空、再退役**。
+退役前请自行确认：剩余 Controller 仍构成多数派、保持奇数个 Controller、剩余 Broker 数不低于现有 Topic 的最大 RF。如果被退役 Broker 上仍有 Partition 副本，角色会在停服注销后打印警告：这些 Partition 将保持副本不足，直到同 `kafka_seq` 的替换节点重新加入（继承**副本分配**并仅从**幸存副本**补齐数据；若该盘保存了某分区的唯一副本，删盘后需依赖备份恢复），或你显式执行 Reassignment 将副本迁走。**计划内缩容应当先 Reassignment 排空、再退役**。
 
 
 --------
@@ -316,10 +316,10 @@ Reassignment，再规划 Controller 高可用或维护窗口，最后让新的�
 ```bash
 ./kafka-rm.yml -l 10.10.10.13     # ① 退役死者：摘除 Voter 条目与 Broker 注册（节点不可达也能执行）
 ./node.yml     -l 10.10.10.13     # ② 纳管替换机器（修复或换新，保持 IP）
-./kafka.yml    -l kf-main         # ③ 重新加入：格式化、追平、准入/提升，自动继承原副本分配并补数据
+./kafka.yml    -l kf-main         # ③ 重新加入：格式化、追平、准入/提升，继承原副本分配并从幸存副本补数据
 ```
 
-第 ① 步的所有元数据操作都委派给幸存成员执行，因此对已经无法连接的死节点同样有效；它还会一并清理监控 Target，避免死节点持续触发 `KafkaDown` 告警。第 ③ 步中，同 `kafka_seq` 的 Broker 会自动继承原 Partition 分配并从副本重新同步数据，无需手工 Reassignment。
+第 ① 步的所有元数据操作都委派给幸存成员执行，因此对已经无法连接的死节点同样有效；它还会一并清理监控 Target，避免死节点持续触发 `KafkaDown` 告警。第 ③ 步中，同 `kafka_seq` 的 Broker 会自动继承原 Partition 分配并从幸存副本重新同步数据，无需手工 Reassignment（仅存唯一副本且已损毁的分区需依赖备份恢复）。
 
 如果跳过第 ① 步直接重装节点并重跑 `kafka.yml`，角色会在配置阶段快速失败，并在报错中给出残留 Voter 条目的 Directory ID 与确切的 `kafka-rm.yml` 命令——按提示执行后重跑即可。加入流程可安全重入：任一步骤被中断后，重跑 `kafka.yml` 会从现场状态继续。
 

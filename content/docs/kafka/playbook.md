@@ -25,7 +25,7 @@ KAFKA 模块提供两个剧本：[`kafka.yml`](https://github.com/pgsty/pigsty/b
 ./kafka.yml -l kf-main                          # 创建或收敛单个集群
 ./kafka.yml                                     # 裸跑：一次创建/收敛清单中的所有 Kafka 集群
 ./kafka.yml -l kf-main -e kafka_restart=true    # 经门禁逐节点滚动重启全集群（如升级软件包后）
-./kafka.yml -l kf-main --skip-tags kafka_launch # 降级集群下不触碰服务，仅收敛资源与监控
+./kafka.yml -l kf-main --skip-tags kafka_launch # 节点可达的降级集群下跳过 Kafka 启动/滚动，仅收敛资源与监控
 ```
 
 Limit 规则是：**每个被选中的集群必须完整**。可以选择一个集群、多个集群，或不加 `-l` 对全部集群裸跑（集群内严格串行、集群间并发推进）；但部分选择某个集群的成员会被直接拒绝。
@@ -85,8 +85,8 @@ JMX 不参与生命周期门禁：启动、准入与滚动的判定完全基于�
 
 当任一静态输入文件的新近时间晚于当前 Kafka 进程启动时间（或显式指定 `kafka_restart=true` / 证书轮换）时，严格滚动每次只处理一个节点：
 
-- 重启前检查 Controller 多数派、全部正式 Voter 最近完成追平（`<= 5000ms`）、Offline Partition、Under Replicated Partition，以及移除目标后各多副本 Partition 的剩余 ISR 是否满足 `min.insync.replicas`；对于 `RF == min.insync.replicas`（`RF > 1`）的 Topic，预检会立即快速失败并给出修复提示；单副本 Topic（`RF = 1`）与 `RF < min.insync.replicas` 的 Topic 打印警告后放行；
-- 单 Controller 或单 Broker 开发集群自动跳过多数派/ISR 预检并打印短暂中断提示；双 Controller 集群仅在两个声明的 Controller 均已确认为正式活跃 Voter（绝非待晋升 Observer）时跳过 Controller 多数派损失检查（仍保留 Broker `min.insync.replicas` 预检）并输出告警提示；
+- 重启前检查 Controller 多数派、全部正式 Voter 最近完成追平（`<= 5000ms`）、Offline Partition、Under Replicated Partition，以及移除目标后各多副本 Partition 的剩余 ISR 是否满足生效的 `min.insync.replicas`（`min(min.insync.replicas, RF)`）；对于 `min.insync.replicas >= RF`（`RF > 1`）的 Topic，预检会立即快速失败并给出修复提示；单副本 Topic（`RF = 1`）打印警告后放行；
+- 单 Controller 与单 Broker 豁免相互独立：单 Controller 仅跳过 Controller 多数派检查（仍有其他 Broker 时保留 Broker `min.insync.replicas` 预检），单 Broker 仅跳过 Broker 预检，各自打印短暂中断提示；双 Controller 集群仅在两个声明的 Controller 均已确认为正式活跃 Voter（绝非待晋升 Observer）时跳过 Controller 多数派损失检查（仍保留 Broker `min.insync.replicas` 预检）并输出告警提示；
 - 重启后要求目标 Controller 回到 Voter 且重新追平、目标 Broker 注册且未 Fenced、其副本重新进入 ISR；
 - 任一门禁失败立即停止后续节点。
 
@@ -122,11 +122,11 @@ JMX 不参与生命周期门禁：启动、准入与滚动的判定完全基于�
 | `kafka_deregister` / `deregister` / `rm_metrics` | 移除 VictoriaMetrics 文件发现 Target           |
 | `kafka`                                         | 停止并禁用 `kafka_exporter` 与 `kafka` 服务      |
 | `kafka_config`                                  | 删除 Exporter 配置、Systemd 单元/环境文件与健康脚本      |
-| `kafka_data`                                    | 按 `kafka_rm_data` 删除数据根目录与 `/etc/kafka`  |
+| `kafka_data`                                    | 真子集时先执行 `kafka_retire`（Voter 与 Broker）并停服，再按 `kafka_rm_data` 删除数据根目录与 `/etc/kafka`（跳过 `kafka_retire` 时拒绝真子集删盘） |
 | `kafka_pkg`                                     | 按 `kafka_rm_pkg` 卸载 `kafka-stack` 软件包    |
 {.full-width}
 
-正常配置变更应运行完整 `kafka.yml`，让角色自行选择生命周期路径。仅 `kafka_install` 与 `register` 支持作为独立入口；若集群处于降级态（存在尚未替换的死节点），可通过 `--skip-tags kafka_launch` 在不触碰 Kafka 服务的前提下继续收敛用户、ACL、Quota、Topic 与监控，期间渲染的配置会在下一次完整运行时滚动生效。不要用 `-t kafka_config` 或只限制单节点来绕过完整状态机。
+正常配置变更应运行完整 `kafka.yml`，让角色自行选择生命周期路径。仅 `kafka_install` 与 `register` 支持作为独立入口；若集群处于降级态（所有选中机器可被 Ansible 访问且至少一台 Broker 可响应管理请求，如进程停止或副本未追平），可通过 `--skip-tags kafka_launch` 跳过 Kafka 启动与滚动重启，继续收敛用户、ACL、Quota、Topic 与监控（监控阶段仍可能更新 `kafka_exporter`），期间渲染的配置会在下一次完整运行时滚动生效。不要用 `-t kafka_config` 或只限制单节点来绕过完整状态机。
 
 
 --------
