@@ -19,7 +19,7 @@ aliases:  # /docs/ferret/ 根路径重定向到内核页 /docs/pgsql/kernel/docu
 
 `mongo` 配置模板（`conf/fork/mongo.yml`，可通过 `-c mongo` 或 `-c fork/mongo` 选择）是一个 **PostgreSQL 部署模式**，而不是独立的 Pigsty 模块。它由以下组件组成：
 
-- 由标准 `PGSQL` 模块管理的 PostgreSQL 18
+- 由标准 `PGSQL` 模块管理的 PostgreSQL，默认版本为 18。模板支持 PG16–19，EL8 上可选 PG16–18。
 - `documentdb` 扩展及其预加载库
 - 通过 Pigsty Docker APP 工作流部署的无状态 FerretDB 代理
 
