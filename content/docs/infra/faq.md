@@ -95,6 +95,34 @@ PGSQL 集群/实例域名默认注册到 infra 节点的 `/etc/dnsmasq.d/pigsty/
 
 ----------------
 
+## Infra 节点上的 dnsmasq 把查询转发给自己，导致解析超时怎么办？
+
+如果 Infra 节点的地址所在网卡晚于 dnsmasq 启动才出现（例如 WireGuard、Tailscale 等叠加网络，或以 VIP 作为节点地址），dnsmasq 启动时认不出 `/etc/resolv.conf` 中的本机地址，会把它当作上游服务器。
+批量查询（例如 `apt update`）期间，内部域名与外部域名可能一起超时数十秒到一分钟，随后自行恢复。可以从 dnsmasq 日志确认：
+
+```bash
+journalctl -u dnsmasq | grep nameserver    # 出现 "using nameserver <本机地址>#53" 即为此问题
+```
+
+为 dnsmasq 显式指定上游即可解决。在配置清单中设置 [`dns_upstreams`](/docs/infra/param#dns_upstreams)，填写本站可达的上游 DNS 服务器 IP：
+
+```yaml
+dns_upstreams: [ 10.0.0.53 ]
+```
+
+然后重新生成配置并重启 dnsmasq：
+
+```bash
+./infra.yml -t dns_config,dns_launch
+```
+
+如果此前在 `/etc/dnsmasq.d/` 下手工放置过 `no-resolv` 与 `server=` 配置，改用参数后请移除手工文件，避免两处的 `server=` 叠加生效。
+
+
+
+
+----------------
+
 ## 如何使用Nginx对外暴露新的上游服务？
 
 尽管您可以直接通过 IP:Port 的方式访问服务，但我们依然建议收敛访问入口，使用域名并统一从 Nginx 代理访问各类带有 Web 界面的服务。

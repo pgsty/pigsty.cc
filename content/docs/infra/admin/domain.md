@@ -120,6 +120,7 @@ Pigsty 在 INFRA 节点上运行 dnsmasq 作为 DNS 服务器。
 | [`dns_enabled`](/docs/infra/param#dns_enabled)         | `true`          | 是否启用 DNS 服务  |
 | [`dns_port`](/docs/infra/param#dns_port)               | `53`            | DNS 监听端口     |
 | [`dns_records`](/docs/infra/param#dns_records)         | 见下文             | 默认 DNS 记录列表  |
+| [`dns_upstreams`](/docs/infra/param#dns_upstreams)     | `[]`            | 上游 DNS 服务器   |
 {.full-width}
 
 默认的 DNS 记录：
@@ -128,6 +129,15 @@ Pigsty 在 INFRA 节点上运行 dnsmasq 作为 DNS 服务器。
 dns_records:
   - "${admin_ip} i.pigsty"
   - "${admin_ip} m.pigsty supa.pigsty api.pigsty adm.pigsty cli.pigsty ddl.pigsty"
+```
+
+dnsmasq 自己无法应答的查询，默认转发给 `/etc/resolv.conf` 中的 DNS 服务器。
+如需固定上游或配置分域转发，请设置 [`dns_upstreams`](/docs/infra/param#dns_upstreams)。dnsmasq 会跳过 `/etc/resolv.conf`，列表中的上游与 `/etc/dnsmasq.d/` 中的 `server=` 规则一起生效。
+
+```yaml
+dns_upstreams:
+  - 10.0.0.53                     # 全局上游
+  - /corp.internal/10.1.1.53      # 分域上游
 ```
 
 ### 动态 DNS 注册

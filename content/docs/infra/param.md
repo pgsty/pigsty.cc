@@ -105,13 +105,14 @@ INFRA 模块负责配置 Pigsty 的基础设施组件：本地软件源、Nginx�
 | [`certbot_options`](#certbot_options)               |  `string`  | `G/A` | certbot 额外的命令行参数                      |
 {.full-width .wide .expand}
 
-[`DNS`](#dns) 参数组用于配置 DNSMasq 域名解析服务，包括启用开关、监听端口以及动态 DNS 记录。
+[`DNS`](#dns) 参数组用于配置 DNSMasq 域名解析服务，包括启用开关、监听端口、动态 DNS 记录以及上游服务器。
 
-| 参数                            |     类型     |  级别   | 说明                     |
-|:------------------------------|:----------:|:-----:|:-----------------------|
-| [`dns_enabled`](#dns_enabled) |   `bool`   | `G/I` | 在此基础设施节点上设置 dnsmasq？   |
-| [`dns_port`](#dns_port)       |   `port`   |  `G`  | DNS 服务器监听端口，默认为 53     |
-| [`dns_records`](#dns_records) | `string[]` |  `G`  | 由 dnsmasq 解析的动态 DNS 记录 |
+| 参数                                |     类型     |  级别   | 说明                                    |
+|:----------------------------------|:----------:|:-----:|:--------------------------------------|
+| [`dns_enabled`](#dns_enabled)     |   `bool`   | `G/I` | 在此基础设施节点上设置 dnsmasq？                  |
+| [`dns_port`](#dns_port)           |   `port`   |  `G`  | DNS 服务器监听端口，默认为 53                    |
+| [`dns_records`](#dns_records)     | `string[]` |  `G`  | 由 dnsmasq 解析的动态 DNS 记录                |
+| [`dns_upstreams`](#dns_upstreams) | `string[]` | `G/I` | dnsmasq 的上游 DNS 服务器，留空则使用 `/etc/resolv.conf` |
 {.full-width}
 
 [`VICTORIA`](#victoria) 参数组用于配置 VictoriaMetrics/Logs/Traces 可观测性套件，包括启用开关、端口、数据保留策略等。
@@ -991,6 +992,7 @@ dns_port: 53                      # DNS 服务器监听端口
 dns_records:                      # 动态 DNS 记录
   - "${admin_ip} i.pigsty"
   - "${admin_ip} m.pigsty supa.pigsty api.pigsty adm.pigsty cli.pigsty ddl.pigsty"
+dns_upstreams: []                 # dnsmasq 的上游 DNS 服务器，留空则使用 /etc/resolv.conf
 ```
 
 
@@ -1041,6 +1043,38 @@ dns_records:
 - `api.pigsty`：API 服务
 - `adm.pigsty`：管理服务
 - 其他根据实际部署需求自定义
+
+
+
+
+### `dns_upstreams`
+
+参数名称： `dns_upstreams`， 类型： `string[]`， 层次：`G/I`
+
+dnsmasq 的上游 DNS 服务器列表，默认值为空数组 `[]`。
+
+留空时，dnsmasq 把自己无法应答的查询转发给 `/etc/resolv.conf` 中的 DNS 服务器。
+指定后，Pigsty 在 `/etc/dnsmasq.conf` 中写入 `no-resolv`，让 dnsmasq 跳过 `/etc/resolv.conf`，并为每个条目生成一行 `server=`。
+
+```yaml
+dns_upstreams:
+  - 10.0.0.53                     # 全局上游：其余域名都转发到这里
+  - /corp.internal/10.1.1.53      # 分域上游：只把 corp.internal 转发到这台服务器
+  - 127.0.0.1#5353                # 本机其他端口上的解析器
+```
+
+条目按 dnsmasq 的 `server=` 语法原样写入。以下情况建议显式指定上游：
+
+- 节点地址所在的网卡晚于 dnsmasq 启动才出现，例如叠加网络（WireGuard、Tailscale）或以 VIP 作为节点地址。此时 dnsmasq 认不出 `/etc/resolv.conf` 中的本机地址，会把查询转发给自己，批量查询时内外域名可能一起超时。
+- 多个 Infra 节点同时写在 [`node_dns_servers`](/docs/node/param#node_dns_servers) 中，它们的 dnsmasq 会互为上游。
+- 希望在配置清单中统一声明企业 DNS 或分域转发规则。
+
+使用时请注意：
+
+- 请填写 IP 地址。主机名要经过本机解析器解析，而本机解析器的第一项正是 dnsmasq 自己。
+- 至少保留一个不带域名的全局上游，否则未匹配的域名会被直接拒绝（`REFUSED`）。
+- `/etc/dnsmasq.d/` 中已有的 `server=` 会与本参数叠加生效，上游服务器请只在一处维护。
+- 执行 `./infra.yml -t dns_config,dns_launch` 生成配置并重启 dnsmasq。显式配置上游时，Pigsty 会在替换文件前运行 `dnsmasq --test`。清空列表并重新执行即可恢复默认行为。
 
 
 
