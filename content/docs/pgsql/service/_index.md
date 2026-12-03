@@ -466,4 +466,6 @@ pg_default_services:  [{ name: primary ,port: 10013 ,dest: postgres  ,check: /pr
 
 用户需要确保每个委托服务的端口，在代理集群中都是 **唯一** 的。
 
+使用 `sslmode=verify-full` 时，HAProxy 透传后端的 PostgreSQL 证书。各成员证书自动包含专用代理节点的 IP 及已启用的节点 VIP。多个集群共用代理 IP 时，可为每个集群分配独立的业务域名，并将该域名加入对应集群的 [`pg_sans`](/docs/pgsql/param/#pg_sans)。
+
 在 20 节点生产环境仿真 [**沙箱**](/docs/deploy/sandbox) 中提供了一个使用专用负载均衡器集群的例子：[`conf/ha/simu.yml`](https://github.com/pgsty/pigsty/blob/main/conf/ha/simu.yml)

@@ -30,6 +30,7 @@ PostgreSQL 安全由身份认证、权限控制、网络边界、加密通信、
 
 ## 配置参考
 
+- 客户端使用 `sslmode=verify-full` 时，可用 [`pg_sans`](/docs/pgsql/param/#pg_sans) 为服务端证书添加业务域名、IPv4 或 IPv6 地址。
 - [**HBA 配置**](/docs/pgsql/config/hba)：声明 PostgreSQL 与 PgBouncer 的认证规则。
 - [**访问控制配置**](/docs/pgsql/config/acl)：配置默认角色、业务用户、对象权限与数据库 ACL。
 - [**用户配置**](/docs/pgsql/config/user)：定义用户属性、角色成员关系和连接池选项。

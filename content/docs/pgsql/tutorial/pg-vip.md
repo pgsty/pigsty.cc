@@ -70,17 +70,13 @@ pg-test:
 
 ## TLS 证书与 SAN
 
-在集群首次初始化签发 `/pg/cert/server.crt` 时，若已启用 `pg_vip_enabled` 并设置 `pg_vip_address`（或节点启用了 `vip_enabled` / `vip_address`），Pigsty 会自动将不带掩码的 VIP 地址写入 PostgreSQL 服务端证书的 `Subject Alternative Name`（SAN），以便客户端通过 `sslmode=verify-full` 安全连接 VIP。
+若已启用 `pg_vip_enabled` 并设置 `pg_vip_address`（或节点启用了 `vip_enabled` / `vip_address`），Pigsty 会自动将不带掩码的 VIP 地址写入 `/pg/cert/server.crt` 的 `Subject Alternative Name`（SAN），以便客户端通过 `sslmode=verify-full` 安全连接 VIP。
 
-由于证书任务默认在管理节点已存在 `files/pki/pgsql/<cls>-<seq>.crt` 时跳过重签，若您在 **集群初始化之后** 新增或修改了 `pg_vip_address`，需要先在管理节点删除该集群各实例的旧证书文件，再重新签发下发并重载 PostgreSQL：
+若您在 **集群初始化之后** 新增或修改了 `pg_vip_address`，重新执行证书任务即可：SAN 列表变化时，会沿用集群原有私钥重签各成员证书，随后重载 PostgreSQL：
 
 ```bash
-# 在管理节点移除目标集群旧服务端证书（将 pg-test-* 替换为实际实例前缀）
-rm -f files/pki/pgsql/pg-test-*.{key,crt} files/pki/csr/pg-test-*.csr
-
-# 重新签发分发证书并刷新 VIP 配置
-./pgsql.yml -l pg-test -t pg_cert,pg_vip
-
-# 重载 PostgreSQL 使新服务端证书生效
-ansible pg-test -b -m shell -a 'su - postgres -c "pg_ctl -D /pg/data reload"'
+# 重新签发分发证书、刷新 VIP 配置并重载 PostgreSQL
+./pgsql.yml -l pg-test -t pg_cert,pg_vip,pg_reload
 ```
+
+如果客户端还通过业务域名、其他 IPv4 或 IPv6 地址连接，可将这些入口写入集群的 [`pg_sans`](/docs/pgsql/param/#pg_sans)。已自动签入的 VIP 可以省略。

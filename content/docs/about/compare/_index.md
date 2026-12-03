@@ -221,7 +221,7 @@ Pigsty 提供了 638 与 PostgreSQL 有关的监控指标，而 AWS RDS 只有 9
 | 变更方式          | 幂等剧本 基于 Ansible Playbook                    | 控制台点击操作                                                                                                               | 控制台点击操作       |
 | 参数调优          | 自动根据节点适配 四种预置模板 OLTP, OLAP, TINY, CRIT      |                                                                                                                       |               |
 | Infra as Code | 原生支持                                        | 可使用 Terraform                                                                                                         | 可使用 Terraform |
-| 可定制参数点        | [Pigsty Parameters](/docs/ref/param/) 399 个 |                                                                                                                       |               |
+| 可定制参数点        | [Pigsty Parameters](/docs/ref/param/) 402 个 |                                                                                                                       |               |
 | 服务与支持         | 提供商业订阅支持兜底                                  | 提供售后工单支持                                                                                                              | 提供售后工单支持      |
 | 无互联网部署        | 可离线安装部署                                     | N/A                                                                                                                   | N/A           |
 | 数据库迁移         | 提供从现有 v10+ PG 实例基于逻辑复制不停机迁移至 Pigsty 托管实例的剧本 | 提供上云辅助迁移 [Aliyun RDS 数据同步](https://help.aliyun.com/document_detail/322179.html?spm=a2c4g.11186623.0.0.5fb374c9OOi4Dm) |               |

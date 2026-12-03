@@ -153,7 +153,9 @@ openssl verify -CAfile files/pki/ca/ca.crt files/pki/misc/myservice.crt
 
 PostgreSQL 客户端证书的 `cn` 必须与 HBA/cert 认证预期的数据库角色一致。将证书、私钥与根证书安装到客户端时，私钥应为 `0600`，且连接串使用 `sslmode=verify-full` 时，目标主机名或 IP 必须出现在服务器证书 SAN 中。
 
-PostgreSQL 服务端证书（`files/pki/pgsql/<cls>-<seq>.crt`）在首次签发时自动将 `localhost`、`<pg_cluster>`、`<pg_cluster>-<pg_seq>`、`<pg_cluster><pg_dns_suffix>`、实例 IP、集群 VIP（`pg_vip_address`）及节点 VIP（`vip_address`）写入 SAN；Nginx 自签名证书（`files/pki/nginx/pigsty.crt`）则自动将 `i.pigsty`、`localhost`、`infra_portal` 中的全部 `domain` 与 `domains`、全部 `infra` 节点 IP 以及开启 `vip_enabled` 的节点 `vip_address` 写入 SAN。由于证书任务默认在控制机已有同名 `.crt` 时跳过重签，集群初始化后若新增或变更域名、VIP，需先在管理节点移除对应旧证书文件（如 `files/pki/nginx/pigsty.{key,crt}` 或 `files/pki/pgsql/<cls>-<seq>.{key,crt}`），再重新执行 `./infra.yml -l infra -t nginx_cert,nginx_reload` 或 `./pgsql.yml -l <cls> -t pg_cert` 并重载服务。
+PostgreSQL 服务端证书（`files/pki/pgsql/<cls>-<seq>.crt`）自动将 `localhost`、`<pg_cluster>`、`<pg_cluster>-<pg_seq>`、`<pg_cluster><pg_dns_suffix>`、实例 IP、集群 VIP（`pg_vip_address`）、节点 VIP（`vip_address`）、[`pg_service_provider`](/docs/pgsql/param#pg_service_provider) 节点组的节点 IP 与 VIP，以及 [`pg_sans`](/docs/pgsql/param#pg_sans) 中的额外域名、IPv4 或 IPv6 地址写入 SAN。`pg_sans` 接受裸值，也接受 `DNS:` 或 `IP:` 前缀。这份 SAN 列表变化后，执行 `./pgsql.yml -l <cls> -t pg_cert,pg_reload` 即可沿用集群原有私钥重签证书并重载 PostgreSQL。
+
+Nginx 自签名证书（`files/pki/nginx/pigsty.crt`）则自动将 `i.pigsty`、`localhost`、`infra_portal` 中的全部 `domain` 与 `domains`、全部 `infra` 节点 IP 以及开启 `vip_enabled` 的节点 `vip_address` 写入 SAN。控制机已有 `pigsty.crt` 时 Nginx 证书任务会跳过重签，变更域名或 VIP 后需先移除 `files/pki/nginx/pigsty.{key,crt}`，再重新执行 `./infra.yml -l infra -t nginx_cert,nginx_reload`。
 
 --------
 

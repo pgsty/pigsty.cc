@@ -10,7 +10,7 @@ feedback: false
 
 PGSQL 是 Pigsty 的核心模块：通过 Ansible 清单声明 PostgreSQL 集群，以 Patroni 与 etcd 提供高可用编排，以 pgBackRest 提供备份/PITR，并通过 HAProxy、VIP、DNS、PgBouncer 与完整可观测性栈提供数据库服务。
 
-本页按 Pigsty v4.6.0 源码组织入口。具体默认值只在 [参数参考](/docs/pgsql/param/) 中维护，避免在模块首页复制一份会漂移的参数快照。
+各项配置及其默认值见 [参数参考](/docs/pgsql/param/)。
 
 
 ----------------
@@ -76,7 +76,7 @@ PGSQL 是 Pigsty 的核心模块：通过 Ansible 清单声明 PostgreSQL 集群
 
 ## 参数组
 
-[PGSQL 参数参考](/docs/pgsql/param/) 是 v4.6.0 默认值与语义的唯一文档入口：
+[PGSQL 参数参考](/docs/pgsql/param/) 按 10 个参数组列出 126 项配置的默认值与用法。
 
 - `PG_ID`：集群/实例身份。
 - `PG_BUSINESS`：用户、数据库、服务等业务对象。
@@ -84,7 +84,8 @@ PGSQL 是 Pigsty 的核心模块：通过 Ansible 清单声明 PostgreSQL 集群
 - `PG_BOOTSTRAP`：Patroni 引导、复制与数据库初始化。
 - `PG_PROVISION`：库内对象与权限置备。
 - `PG_BACKUP`：pgBackRest 与备份仓库。
-- `PG_ACCESS`：PgBouncer、服务、VIP 与 DNS。
+- `PG_PITR`：时间点恢复目标与选项。
+- `PG_ACCESS`：PgBouncer、服务、VIP、DNS 与服务端证书的附加 SAN（[`pg_sans`](/docs/pgsql/param/#pg_sans)）。
 - `PG_MONITOR`：exporter、监控注册与指标采集。
 - `PG_REMOVE`：移除保险与清理范围。
 

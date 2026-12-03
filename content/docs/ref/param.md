@@ -9,7 +9,7 @@ categories: [参考]
 本文是 Pigsty v4.x 的参数导航页，不重复展开每个参数的详细解释。
 参数细节请进入各模块的 `param` 页面查看。
 
-下表按 `files/cmdb.sql` 默认参数基线统计，12 个模块合计收录 **401** 个公开配置参数（包含各模块的部署与受保护移除参数）。各模块成熟度详见 [**模块列表**](/docs/ref/module/)。
+下表按 `files/cmdb.sql` 默认参数基线统计，12 个模块合计收录 **402** 个公开配置参数（包含各模块的部署与受保护移除参数）。各模块成熟度详见 [**模块列表**](/docs/ref/module/)。
 
 --------
 
@@ -17,7 +17,7 @@ categories: [参考]
 
 |                 模块                 |  参数组   |   参数量   | 说明                                   |
 |:----------------------------------:|:------:|:-------:|:-------------------------------------|
-|  [**`PGSQL`**](/docs/pgsql/param)  |   10   |   125   | PostgreSQL 高可用集群、备份与 PITR 配置         |
+|  [**`PGSQL`**](/docs/pgsql/param)  |   10   |   126   | PostgreSQL 高可用集群、备份与 PITR 配置         |
 |  [**`INFRA`**](/docs/infra/param)  |   10   |   74    | 软件仓库与 Victoria 可观测基础设施               |
 |   [**`NODE`**](/docs/node/param)   |   11   |   73    | 节点初始化、系统调优与运维基线                      |
 |   [**`ETCD`**](/docs/etcd/param)   |   2    |   13    | ETCD 集群与移除保护参数                       |
@@ -29,10 +29,10 @@ categories: [参考]
 |   [**`VIBE`**](/docs/vibe/param)   |   6    |   18    | Code/Jupyter/Node.js/Claude/Codex 配置 |
 |  [**`KAFKA`**](/docs/kafka/param)  |   2    |   19    | Kafka 部署参数（含 `kafka_jmx_exporter_enabled`）与移除保护参数 |
 |  [**`MYSQL`**](/docs/mysql/param)  |   6    |   16    | 原生 MySQL 8.4 部署、备份、监控与移除参数           |
-|              **合计**                | **55** | **401** | `files/cmdb.sql` 默认参数记录总数            |
+|              **合计**                | **55** | **402** | `files/cmdb.sql` 默认参数记录总数            |
 {.wide .expand}
 
-> 注：`INFRA` 在 `cmdb.sql` 中将 `INFRA_ID` 与 `INFRA_PACKAGE` 合并为同一分组（共 9 组），参数文档拆分为 10 组以便查阅；另 `NODE` 角色在 `defaults/main.yml` 中还包含平台派生参数 `node_tuned_profile_dir`（[**NODE 参数列表**](/docs/node/param) 共列 74 项）。原生 [**`MYSQL` 8.4**](/docs/mysql/param/#参数概览) 当前公开 16 个参数（含 `mysql_data`、`mysql_backup_dir`、`mysql_backup_retention` 与 3 个移除保护参数），固定的端口、软件版本和定时器不属于公开参数。
+> CMDB 登记了 54 个参数组。文档将 INFRA 中合并登记的 `INFRA_ID` 和 `INFRA_PACKAGE` 分开列出，因此导航表共有 55 组。`NODE` 角色在 `defaults/main.yml` 中还包含平台派生参数 `node_tuned_profile_dir`（[**NODE 参数列表**](/docs/node/param) 共列 74 项）。原生 [**`MYSQL` 8.4**](/docs/mysql/param/#参数概览) 当前公开 16 个参数（含 `mysql_data`、`mysql_backup_dir`、`mysql_backup_retention` 与 3 个移除保护参数），固定的端口、软件版本和定时器不属于公开参数。
 
 --------
 
@@ -40,7 +40,7 @@ categories: [参考]
 
 |                 模块                 | 主要参数组                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 |:----------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|  [**`PGSQL`**](/docs/pgsql/param)  | [`PG_ID`](/docs/pgsql/param/#pg_id)、[`PG_BUSINESS`](/docs/pgsql/param/#pg_business)、[`PG_INSTALL`](/docs/pgsql/param/#pg_install)、[`PG_BOOTSTRAP`](/docs/pgsql/param/#pg_bootstrap)、[`PG_PROVISION`](/docs/pgsql/param/#pg_provision)、[`PG_BACKUP`](/docs/pgsql/param/#pg_backup)、[`PG_ACCESS`](/docs/pgsql/param/#pg_access)、[`PG_MONITOR`](/docs/pgsql/param/#pg_monitor)、[`PG_PITR`](/docs/pgsql/param/)、[`PG_REMOVE`](/docs/pgsql/param/#pg_remove)                                |
+|  [**`PGSQL`**](/docs/pgsql/param)  | [`PG_ID`](/docs/pgsql/param/#pg_id)、[`PG_BUSINESS`](/docs/pgsql/param/#pg_business)、[`PG_INSTALL`](/docs/pgsql/param/#pg_install)、[`PG_BOOTSTRAP`](/docs/pgsql/param/#pg_bootstrap)、[`PG_PROVISION`](/docs/pgsql/param/#pg_provision)、[`PG_BACKUP`](/docs/pgsql/param/#pg_backup)、[`PG_PITR`](/docs/pgsql/param/#pg_pitr-group)、[`PG_ACCESS`](/docs/pgsql/param/#pg_access)、[`PG_MONITOR`](/docs/pgsql/param/#pg_monitor)、[`PG_REMOVE`](/docs/pgsql/param/#pg_remove)                                |
 |  [**`INFRA`**](/docs/infra/param)  | [`META`](/docs/infra/param/#meta)、[`CA`](/docs/infra/param/#ca)、[`INFRA_ID`](/docs/infra/param/#infra_id)、[`REPO`](/docs/infra/param/#repo)、[`INFRA_PACKAGE`](/docs/infra/param/#infra_package)、[`NGINX`](/docs/infra/param/#nginx)、[`DNS`](/docs/infra/param/#dns)、[`VICTORIA`](/docs/infra/param/#victoria)、[`PROMETHEUS`](/docs/infra/param/#prometheus)、[`GRAFANA`](/docs/infra/param/#grafana)                                                                                     |
 |   [**`NODE`**](/docs/node/param)   | [`NODE_ID`](/docs/node/param/#node_id)、[`NODE_DNS`](/docs/node/param/#node_dns)、[`NODE_PACKAGE`](/docs/node/param/#node_package)、[`NODE_TUNE`](/docs/node/param/#node_tune)、[`NODE_SEC`](/docs/node/param/#node_sec)、[`NODE_ADMIN`](/docs/node/param/#node_admin)、[`NODE_TIME`](/docs/node/param/#node_time)、[`NODE_VIP`](/docs/node/param/#node_vip)<br>[`HAPROXY`](/docs/node/param/#haproxy)、[`NODE_EXPORTER`](/docs/node/param/#node_exporter)、[`VECTOR`](/docs/node/param/#vector) |
 |   [**`ETCD`**](/docs/etcd/param)   | [`ETCD`](/docs/etcd/param/#etcd)、[`ETCD_REMOVE`](/docs/etcd/param/#etcd_remove)                                                                                                                                                                                                                                                                                                                                                                                                         |

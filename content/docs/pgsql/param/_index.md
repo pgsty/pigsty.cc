@@ -1,7 +1,7 @@
 ---
 title: 参数列表
 weight: 2000
-description: PGSQL 模块提供的 PostgreSQL 相关配置参数详解
+description: PGSQL 模块的 126 个配置参数，按 10 个参数组列出默认值、作用范围和示例。
 icon: fa-solid fa-sliders
 categories: [参考]
 ---
@@ -20,17 +20,20 @@ categories: [参考]
 ------------------------------
 
 
-| 参数组                             | 功能说明                           |
-|:--------------------------------|:-------------------------------|
-| [`PG_ID`](#pg_id)               | PostgreSQL 集群与实例的身份标识参数        |
-| [`PG_BUSINESS`](#pg_business)   | 业务用户、数据库、服务与访问控制规则定义           |
-| [`PG_INSTALL`](#pg_install)     | PostgreSQL 安装相关：版本、路径、软件包      |
-| [`PG_BOOTSTRAP`](#pg_bootstrap) | PostgreSQL 集群初始化引导：Patroni 高可用 |
-| [`PG_PROVISION`](#pg_provision) | PostgreSQL 集群模板置备：角色、权限、扩展     |
-| [`PG_BACKUP`](#pg_backup)       | pgBackRest 备份与恢复配置             |
-| [`PG_ACCESS`](#pg_access)       | 服务暴露、连接池、VIP、DNS 等客户端访问配置      |
-| [`PG_MONITOR`](#pg_monitor)     | PostgreSQL 监控 Exporter 配置      |
-| [`PG_REMOVE`](#pg_remove)       | PostgreSQL 实例清理与卸载配置           |
+按 CMDB 登记，PGSQL 的 126 个参数分属 10 组。
+
+| 参数组 | 参数数 | 功能 |
+|:---|---:|:---|
+| [`PG_ID`](#pg_id) | 11 | PostgreSQL 集群与实例的身份标识参数 |
+| [`PG_BUSINESS`](#pg_business) | 13 | 业务用户、数据库、服务与访问控制规则定义 |
+| [`PG_INSTALL`](#pg_install) | 10 | PostgreSQL 安装相关：版本、路径、软件包 |
+| [`PG_BOOTSTRAP`](#pg_bootstrap) | 38 | PostgreSQL 集群初始化引导：Patroni 高可用 |
+| [`PG_PROVISION`](#pg_provision) | 9 | PostgreSQL 集群模板置备：角色、权限、扩展 |
+| [`PG_BACKUP`](#pg_backup) | 5 | pgBackRest 备份与恢复配置 |
+| [`PG_PITR`](#pg_pitr-group) | 1 | 时间点恢复目标与选项 |
+| [`PG_ACCESS`](#pg_access) | 17 | 连接池、服务、VIP、DNS 与 PostgreSQL 证书 SAN |
+| [`PG_MONITOR`](#pg_monitor) | 18 | PostgreSQL 监控 Exporter 配置 |
+| [`PG_REMOVE`](#pg_remove) | 4 | PostgreSQL 实例清理与卸载配置 |
 {.full-width}
 
 
@@ -148,7 +151,7 @@ categories: [参考]
 
 | 参数                                                |      类型       |  级别   | 说明                                   |
 |:--------------------------------------------------|:-------------:|:-----:|:-------------------------------------|
-| [`pg_provision`](#pg_provision)                   |    `bool`     |  `C`  | 在引导后置备 postgres 集群内部的业务对象？           |
+| [`pg_provision`](#pg_provision-1)                   |    `bool`     |  `C`  | 在引导后置备 postgres 集群内部的业务对象？           |
 | [`pg_init`](#pg_init)                             |   `string`    | `G/C` | 为集群模板提供初始化脚本，默认为 `pg-init`           |
 | [`pg_default_roles`](#pg_default_roles)           |   `role[]`    | `G/C` | postgres 集群中的默认预定义角色和系统用户            |
 | [`pg_default_privileges`](#pg_default_privileges) |  `string[]`   | `G/C` | 由管理员用户创建数据库内对象时的默认权限                 |
@@ -170,12 +173,20 @@ categories: [参考]
 | [`pgbackrest_method`](#pgbackrest_method)           | `enum` |  `C`  | pgbackrest 使用的仓库：local,minio,等...        |
 | [`pgbackrest_init_backup`](#pgbackrest_init_backup) | `bool` |  `C`  | pgbackrest 初始化完成后是否立即执行全量备份？默认为 `true`   |
 | [`pgbackrest_repo`](#pgbackrest_repo)               | `dict` | `G/C` | pgbackrest 仓库定义                          |
+{.full-width}
+
+--------
+
+[`PG_PITR`](#pg_pitr-group) 定义时间点恢复时使用的目标与选项。
+
+| 参数 | 类型 | 级别 | 说明 |
+|:---|:---:|:---:|:---|
 | [`pg_pitr`](#pg_pitr)                               | `dict` | `C/A` | 定义 PITR 时间点恢复目标、源仓库与恢复选项                 |
 {.full-width}
 
 --------
 
-[`PG_ACCESS`](#pg_access) 参数组用于配置服务暴露、连接池、VIP、DNS 等客户端访问相关选项。
+[`PG_ACCESS`](#pg_access) 的 17 个参数控制服务入口、连接池、VIP、DNS 和 PostgreSQL 服务端证书 SAN。
 
 | 参数                                                    |     类型      |  级别   | 说明                                                  |
 |:------------------------------------------------------|:-----------:|:-----:|:----------------------------------------------------|
@@ -195,6 +206,7 @@ categories: [参考]
 | [`pg_vip_interface`](#pg_vip_interface)               |  `string`   | `C/I` | 监听的 vip 网络接口，默认为 auto                               |
 | [`pg_dns_suffix`](#pg_dns_suffix)                     |  `string`   |  `C`  | pgsql dns 后缀，默认为空                                   |
 | [`pg_dns_target`](#pg_dns_target)                     |   `enum`    |  `C`  | PG DNS 解析到哪里？auto、primary、vip、none 或者特定的 IP 地址      |
+| [`pg_sans`](#pg_sans)                                 | `string[]`  | `C/I` | PostgreSQL 服务端证书的额外域名、IPv4 或 IPv6 地址 |
 {.full-width .wide .expand}
 
 --------
@@ -2028,7 +2040,6 @@ pgbackrest_repo:                  # pgbackrest 仓库：https://pgbackrest.org/c
     cipher_pass: pgBackRest       # AES 加密密码，默认为 'pgBackRest'
     retention_full_type: time     # 在 minio 仓库上按时间保留完整备份
     retention_full: 14            # 保留过去 14 天的完整备份
-#pg_pitr: {}                      # 定义时间点恢复（PITR）任务，默认未定义
 ```
 
 
@@ -2129,6 +2140,10 @@ pgbackrest_repo:                  # pgbackrest 仓库：https://pgbackrest.org/c
 
 
 
+------------------------------
+
+## `PG_PITR` {#pg_pitr-group}
+
 ### `pg_pitr`
 
 参数名称： `pg_pitr`， 类型： `dict`， 层次：`C/A`
@@ -2173,6 +2188,7 @@ pg_pitr:                          # 定义一个 PITR 恢复任务
 - 在每个 PGSQL 节点上部署 Pgbouncer 连接池并设定默认行为
 - 通过本地或专用 haproxy 节点发布服务端口
 - 绑定可选的 L2 VIP、注册 DNS 记录
+- 用 [`pg_sans`](#pg_sans) 为 PostgreSQL 服务端证书添加客户端使用的域名或地址
 
 ```yaml
 pgbouncer_enabled: true           # if disabled, pgbouncer will not be launched on pgsql host
@@ -2195,6 +2211,7 @@ pg_vip_address: 127.0.0.1/24      # vip address in `<ipv4>/<mask>` format, requi
 pg_vip_interface: auto            # vip network interface to listen, auto by default
 pg_dns_suffix: ''                 # pgsql dns suffix, '' by default
 pg_dns_target: auto               # auto, primary, vip, none, or ad hoc ip
+pg_sans: []                       # extra DNS names, IPv4 or IPv6 addresses for the PostgreSQL server certificate SAN
 ```
 
 
@@ -2331,6 +2348,8 @@ pg_default_services:             # alloc port 10001 and 10002 for pg-test primar
   - { name: replica ,port: 10002 ,dest: postgres  ,check: /read-only ,selector: "[]" , backup: "[? pg_role == `primary` || pg_role == `offline` ]" }
 ```
 
+HAProxy 以 TCP 透传 PostgreSQL 连接。Pigsty 将代理组各节点的 IP 和已启用的节点 [`vip_address`](/docs/node/param#vip_address) 写入每个 PG 成员的证书。代理节点的 `vip_enabled` 使用 YAML 布尔值 `true` 或 `false`。业务使用的额外域名或 IP 可写入 [`pg_sans`](#pg_sans)。首次更新控制端角色或调整代理组成员后，即使 `pg_sans: []`，也可能因 SAN 集合变化而重签。对此组服务的每个 PG 集群执行 `./pgsql.yml -l <cls> -t pg_cert,pg_reload` 以应用变更。
+
 
 
 
@@ -2392,7 +2411,7 @@ L2 VIP 只能在相同的 L2 网络中使用，这可能会对您的网络拓扑
 
 默认值： `127.0.0.1/24`。这个值由两部分组成：`ipv4` 和 `mask`，用 `/` 分隔。
 
-当启用 [`pg_vip_enabled`](#pg_vip_enabled) 时，集群首次签发 `/pg/cert/server.crt` 会自动将去掉掩码后的 `pg_vip_address`（以及节点启用 `vip_enabled` 时的节点 `vip_address`）写入服务端证书 SAN，支持客户端以 `sslmode=verify-full` 连接 VIP。若在集群初始化后新增或修改此地址，需先删除控制机 `files/pki/pgsql/<cls>-<seq>.{key,crt}` 后重跑 `./pgsql.yml -l <cls> -t pg_cert` 并重载 PostgreSQL，详见 [**配置 PG VIP**](/docs/pgsql/tutorial/pg-vip/#tls-证书与-san)。
+当启用 [`pg_vip_enabled`](#pg_vip_enabled) 时，`/pg/cert/server.crt` 会自动将去掉掩码后的 `pg_vip_address`（以及节点启用 `vip_enabled` 时的节点 `vip_address`）写入服务端证书 SAN，支持客户端以 `sslmode=verify-full` 连接 VIP。之后若修改此地址，重新执行 `./pgsql.yml -l <cls> -t pg_cert,pg_reload` 即可：SAN 列表变化时会沿用原私钥自动重签证书。详见 [**配置 PG VIP**](/docs/pgsql/tutorial/pg-vip/#tls-证书与-san)。
 
 
 
@@ -2437,7 +2456,7 @@ PostgreSQL DNS 名称后缀，默认为空字符串。
 
 例如，如果您将 `pg_dns_suffix` 设置为 `.db.vip.company.tld`，那么 `pg-test` 的集群 DNS 名称将是 `pg-test.db.vip.company.tld`。
 
-当 `pg_dns_suffix` 非空时，集群首次签发 `/pg/cert/server.crt` 还会自动将该完整集群域名（若后缀未以 `.` 开头会自动补 `.`）写入服务端证书 SAN。若在集群初始化后新增或修改后缀，同样需移除控制机 `files/pki/pgsql/<cls>-<seq>.{key,crt}` 后重新执行 `./pgsql.yml -l <cls> -t pg_cert` 并重载 PostgreSQL。
+后缀会原样拼接在集群名之后，请以 `.` 开头。当 `pg_dns_suffix` 非空时，`/pg/cert/server.crt` 还会将该完整集群域名写入服务端证书 SAN。修改后缀后，执行 `./pgsql.yml -l <cls> -t pg_cert,pg_reload,pg_dns` 更新证书和 Pigsty 管理的 DNS 记录。额外的业务域名可写入 [`pg_sans`](#pg_sans)。
 
 
 
@@ -2467,6 +2486,43 @@ default values: `auto` , which will bind to `pg_vip_address` if `pg_vip_enabled`
 - `auto`：如果 [`pg_vip_enabled`](#pg_vip_enabled)，解析为 [`pg_vip_address`](#pg_vip_address)，或回退到集群主实例 ip 地址。
 - `none`：不绑定到任何 ip 地址
 - `<ipv4>`：绑定到指定的 IP 地址
+
+
+
+
+### `pg_sans`
+
+参数名称：`pg_sans`，类型：`string[]`，层次：`C/I`，默认值：`[]`。
+
+把客户端连接时使用的额外域名、IPv4 或 IPv6 地址写入 PostgreSQL 服务端证书的 SAN（Subject Alternative Name）。在集群的 `vars` 中设置，所有成员都能在主备切换后通过同一名称的 `verify-full` 校验。实例级设置会整体替换该实例继承的列表。
+
+```yaml
+pg-test:
+  vars:
+    pg_sans:
+      - 'writer.example.net'  # DNS:writer.example.net
+      - '203.0.113.10'        # IP:203.0.113.10
+      - '2001:db8::10'        # IP:2001:db8::10
+```
+
+即使只有一个入口，也要使用列表，例如 `pg_sans: ['writer.example.net']`。每项只填主机名或地址本身，省略 URL 协议、端口、IPv6 方括号和 CIDR 掩码。域名自动补 `DNS:`，IPv4 和 IPv6 自动补 `IP:`。也可以显式使用这两个大写前缀。通配域名可写成 `'*.db.example.net'`，纯数字短域名请写成 `'DNS:123'`。建议给字符串加引号，尤其是 IPv6 地址。用域名连接时，证书覆盖该域名即可。若客户端也直接用 IP 连接，再加入相应 IP。DNS 解析记录由 DNS 服务单独管理。
+
+Pigsty 保留按配置清单推导的 SAN，再与 `pg_sans` 合并去重。
+
+- `localhost`、`127.0.0.1`、集群名、实例名 `<pg_cluster>-<pg_seq>` 与本实例 IP。
+- 配置了 [`pg_dns_suffix`](#pg_dns_suffix) 时的完整集群名 `<pg_cluster><pg_dns_suffix>`。
+- 已启用的集群 [`pg_vip_address`](#pg_vip_address) 与本节点 [`vip_address`](/docs/node/param#vip_address)。
+- 专用 [`pg_service_provider`](#pg_service_provider) 组中每个代理节点的 IP，以及这些节点已启用的节点 VIP。
+
+`pg_sans` 在 v4.6.0 发布后加入，已有 v4.6.0 部署需先更新控制端的 `pgsql` 角色。三类输入已在 Ansible 2.9 至 2.22 的代表版本上实签验证。2.10 起的精简安装需配备兼容的 `community.crypto` 集合。
+
+SAN 集合变化后，使用原有集群私钥和 CA 重签并重载 PostgreSQL。
+
+```bash
+./pgsql.yml -l pg-test -t pg_cert,pg_reload
+```
+
+新连接会使用新证书。启用了 PgBouncer 客户端 TLS 时，还需应用 `pgbouncer_reload`。启用了 [Patroni HTTPS](#patroni_ssl_enabled) 时，可逐个成员应用 `patroni_reload`。通过最终入口发起新的 TLS 握手验证结果，操作示例见 [**Cloudflare Hyperdrive**](/docs/pgsql/tutorial/hyperdrive/)。
 
 
 

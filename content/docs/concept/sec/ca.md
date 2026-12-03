@@ -85,7 +85,7 @@ psql "host=pg-meta dbname=postgres user=dbuser_dba sslmode=verify-full sslrootce
 
 关键服务端证书的 **SAN（Subject Alternative Name）** 自动覆盖常见接入入口，便于客户端启用 `verify-full` 主机名校验：
 
-- **PostgreSQL 服务端证书**：包含 `localhost`、`<pg_cluster>`、`<pg_cluster>-<pg_seq>`、`<pg_cluster><pg_dns_suffix>`（当配置了非空 `pg_dns_suffix` 时）、`127.0.0.1`、实例 IP，以及启用时的集群 L2 VIP [`pg_vip_address`](/docs/pgsql/param#pg_vip_address) 与节点 L2 VIP [`vip_address`](/docs/node/param#vip_address)。
+- **PostgreSQL 服务端证书**：包含 `localhost`、`<pg_cluster>`、`<pg_cluster>-<pg_seq>`、`<pg_cluster><pg_dns_suffix>`（当配置了非空 `pg_dns_suffix` 时）、`127.0.0.1`、实例 IP、启用时的集群 L2 VIP [`pg_vip_address`](/docs/pgsql/param#pg_vip_address) 与节点 L2 VIP [`vip_address`](/docs/node/param#vip_address)、专用 [`pg_service_provider`](/docs/pgsql/param#pg_service_provider) 节点组的节点 IP 与 VIP，以及 [`pg_sans`](/docs/pgsql/param#pg_sans) 中声明的额外域名、IPv4 或 IPv6 地址。客户端用域名连接时校验 `DNS:` 项，直接用地址连接时校验对应的 `IP:` 项。
 - **VAULT（OpenBao）证书**：部署在 `/etc/openbao/tls/`（含 `ca.crt`、`server.crt`、`server.key`），SAN 包含 `localhost`、`<vault_instance>`、[`vault_domain`](/docs/vault/param#vault_domain)、`127.0.0.1`、实例 IP 与可选节点 VIP。
 - **Nginx 自签名证书**：包含 `i.pigsty`、`infra_portal` 中声明的全部域名、`localhost`，以及所有 `infra` 节点的 IP 与已启用的节点 L2 VIP。
 
