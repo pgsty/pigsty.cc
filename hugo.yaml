@@ -744,7 +744,7 @@ params:
   # UI settings
   ui:
     preset: paper
-    preset_menu: [paper, slate, ink, terminal]
+    preset_menu: [paper, slate, github, ink, news, terminal]
     blog_index_size: 10
     breadcrumb: true
     navbar_logo: true

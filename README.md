@@ -8,7 +8,7 @@ This is the website repo for http://pigsty.cc
 - https://github.com/pgsty/pigsty.cc (Chinese)
 - https://github.com/pgsty/pigsty.io (English)
 
-Powered by [**Hugo**](https://gohugo.io/) and [**OINK 1.6.0**](https://github.com/pgsty/oink/releases/tag/v1.6.0)
+Powered by [**Hugo**](https://gohugo.io/) and [**OINK 1.9.0**](https://github.com/pgsty/oink/releases/tag/v1.9.0)
 
 ---------------
 
@@ -27,7 +27,7 @@ Run `make check` before publishing to validate Markdown, Hugo rendering, and int
 
 The homepage and documentation share OINK's navbar, appearance controls, language
 link, search/action manifest, and runtime scripts. Menu links live in `hugo.yaml`.
-Paper, Slate, Ink, and Terminal use the theme's palettes and typography; light,
+Paper, Slate, GitHub, Ink, News, and Terminal use the theme's palettes and typography; light,
 dark, and system mode share `td-color-theme` across pages.
 
 | Site customization | Ownership |
@@ -43,7 +43,7 @@ homepage theme controller. When upgrading OINK, review the small menu-body
 override and check both grouped menus, all four styles, language/search controls,
 and mobile drawers on the homepage and documentation.
 
-OINK 1.5.1's Mermaid viewer and `.wide .expand` table reader are inherited by
+OINK 1.9.0's Mermaid viewer and `.wide .expand` table reader are inherited by
 existing content. Keep summary search for this large site; enable local PlantUML
 or blog galleries only when the content needs them. Legacy static vendor files
 require a separate reference audit before removal.

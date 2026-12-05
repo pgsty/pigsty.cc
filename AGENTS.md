@@ -4,7 +4,7 @@
 
 ## OINK build baseline
 
-`go.mod` owns the Go toolchain minimum and the published OINK `v1.6.0` pin.
+`go.mod` owns the Go toolchain minimum and the published OINK `v1.9.0` pin.
 Use the installed Hugo and review build warnings. Keep `--panicOnWarning` and
 `HUGO_PANICONWARNING` disabled. Site styles are plain CSS: the homepage loads
 the theme's `chrome` and `search` stylesheets via `partial "css/bundle.html"`
