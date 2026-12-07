@@ -75,7 +75,7 @@ pg_default_roles:
 
 默认 `polar` 内核安装目录已调整为 `/usr/polar-17`。这里特别注意，PolarDB PG 要求 `replicator` 复制用户为 `SUPERUSER`，与原生 PG 不同。
 
-此外，由于 PolarDB 可能将备份结束记录留在当前活跃 WAL 段中，当 `pg_mode: polar` 时，Pigsty 会在 `/etc/pgbackrest/pgbackrest.conf` 的 `[global:backup]` 与 `[global:check]` 段自动设置 `archive-timeout=600`（高于默认的 300 秒 `archive_timeout`），避免 `pgbackrest backup` 或 `pgbackrest check` 在低写入负载下因等待 WAL 段切换超时而误报失败。
+此外，PolarDB 上游面向共享存储将默认 WAL 段设为 1 GiB，并关闭了备份首尾自动切段与切段尾部补零。当 `pg_mode: polar` 时，Pigsty 会在 Patroni 初始化配置中自动传入 `initdb --wal-segsize=16`，并设置 `polar_enable_switch_wal_in_backup = on` 与 `polar_skip_padding_zero_wal_pages = off`，使本地存储下的 WAL 段大小、切段归档压缩及 pgBackRest 在线备份行为与原生 PostgreSQL 保持一致。
 
 
 

@@ -248,7 +248,7 @@ pgbackrest_repo:
 
 - **`ivory`（IvorySQL）**：自动写入 `archive-header-check=n` 与 `pg-version-force=<pg_version>`（两处同步）。
 - **`agens`（AgensGraph）**：自动写入 `pg-version-force=<pg_version>`（两处同步），并在 `pgbackrest.conf` 中设置 `checksum-page=n` 以跳过非标准数据页文件 `AG_VERSION` 的页级校验。
-- **`polar`（PolarDB）**：在 `pgbackrest.conf` 的 `[global:backup]` 与 `[global:check]` 段自动设置 `archive-timeout=600`，避免因活跃 WAL 段尚未切换导致归档等待超时。
+- **`polar`（PolarDB）**：`pgbackrest.conf` 无需额外特判；Patroni 模板在初始化时已通过 `initdb --wal-segsize=16`、`polar_enable_switch_wal_in_backup = on` 与 `polar_skip_padding_zero_wal_pages = off` 将 WAL 段大小与备份切段归档行为对齐原生 PostgreSQL。
 
 
 --------
