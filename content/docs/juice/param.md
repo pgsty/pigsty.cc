@@ -45,7 +45,7 @@ juice_instances: {}
 参数名称：`juice_cache`，类型：`path`，级别：`C`
 
 所有 JuiceFS 实例共享的本地缓存目录，默认 `/data/juice`。
-JuiceFS 会在此目录下按文件系统 UUID 进行隔离。该路径必须是非根绝对路径（不含 `.` 或 `..`），且不得与任一活跃实例的挂载路径 `path` 相同或互相包含。
+JuiceFS 会在此目录下按文件系统 UUID 进行隔离。该路径必须是标准非根绝对路径（仅含 `[A-Za-z0-9._/-]`，不含空格、`.` 或 `..`），且不得与任一活跃实例的挂载路径 `path` 相同或互相包含。
 
 ```yaml
 juice_cache: /data/juice
@@ -76,7 +76,7 @@ juice_instances:
 |:--------|:--:|:-----------------|:-----------------------------------|
 | `path`  | 条件 | -                | 挂载点非根绝对路径（`create` 时必填，同节点唯一）      |
 | `meta`  | 条件 | -                | 元数据引擎 URL（`create` 时必填，建议 PostgreSQL） |
-| `data`  | 否  | `''`             | `juicefs format` 选项（仅首次创建生效）       |
+| `data`  | 否  | `''`             | `juicefs format` 选项（仅首次创建生效，含空格的值需加引号） |
 | `unit`  | 否  | `juicefs-<name>` | 裸 systemd 服务名（不含 `.service`，全实例唯一） |
 | `mount` | 否  | `''`             | `juicefs mount` 额外参数               |
 | `port`  | 否  | `9567`           | 指标端口（同节点活跃实例需唯一）                   |

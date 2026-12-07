@@ -33,12 +33,12 @@ categories: [任务]
 初始化流程：
 
 - 跳过未定义 `juice_instances`、其值为 `null` 或为空字典的主机（以及指定 `-e fsname=<name>` 但未命中的主机）
-- 校验控制端 `ansible-core >= 2.16`、`juice_cache` 与实例配置（实例名、必填字段、`unit`、端口与路径冲突，见 [**配置校验**](/docs/juice/config#配置校验)）
+- 校验 `juice_cache` 与实例配置（实例名、必填字段、`unit`、端口与路径冲突，见 [**配置校验**](/docs/juice/config#配置校验)）
 - 安装 `juicefs` 软件包
 - 创建共享缓存目录（默认 `/data/juice`）
 - 执行 `juicefs format --no-update`（仅首次创建有效，失败时打印最后一行错误），并通过 `juicefs status` 核验已有元数据的卷名与当前实例名一致
 - 渲染环境文件 `/etc/default/<unit>`（权限 `0600`）与 systemd 单元（权限 `0644`）
-- 启动服务，并通过 `systemctl is-active`、`findmnt`（精确核验 `FSTYPE="fuse.juicefs"` 与 `SOURCE="JuiceFS:<name>"`）及 `stat -f` 等待真实挂载就绪；挂载点目录不存在时由 `juicefs mount` 自动创建
+- 启动服务，并通过 `systemctl is-active`、`findmnt`（精确核验 `fuse.juicefs JuiceFS:<name>`）及 `stat -f` 等待真实挂载就绪；挂载点目录不存在时由 `juicefs mount` 自动创建
 - 核验挂载就绪后设置文件系统根目录的属主、属组与权限（默认 `root:root 0755`）
 - 注册到 VictoriaMetrics（若存在 infra 节点）
 
@@ -85,7 +85,7 @@ juice_instances:
 
 移除动作：
 
-- 停止并禁用活跃的 systemd 服务（`ExecStop` 执行 `juicefs umount`），并强校验 `systemctl show <unit> --property=Result` 为 `success`（**不执行 `umount -l` 强制懒卸载**）
+- 停止并禁用活跃的 systemd 服务（`ExecStop` 执行 `juicefs umount`），并强校验 `systemctl show <unit> --property=Result` 为 `Result=success`（若配置保留了 `path`，同时核验该路径栈顶不再是当前卷；**不执行 `umount -l` 强制懒卸载**）
 - 若卸载失败（例如 `Device or resource busy`），任务在删除单元与环境文件、刷新监控目标之前立即报错中止，保留现场以便排查；使用 `fuser -vm <path>` 或 `lsof` 释放占用后重跑 `juice_clean` 即可完成清理
 - 确认停止成功后删除 `.service` 单元与 `/etc/default/<unit>` 环境文件，重载 systemd
 - 重写该节点的 VictoriaMetrics 目标文件，移除 `state: absent` 的实例（若该节点已无 `state: create` 实例，则直接删除 `/infra/targets/juice/<ip>.yml`）
@@ -214,8 +214,8 @@ invalid juice_instances: [jfs] port conflicts with jfs2. [jfs2] port conflicts w
 
 `juice_launch` 启动服务后每 2 秒执行一次就绪核验（最多重试 30 次，共等待 60 秒；单独执行 `-t juice_dir` 时也会在修改目录属性前做一次同样的挂载核验），要求同时满足：
 
-1. `systemctl is-active --quiet <unit>` 服务处于活跃态；
-2. `findmnt -knP -d backward -f -M <path> -o FSTYPE,SOURCE` 输出精确为 `FSTYPE="fuse.juicefs" SOURCE="JuiceFS:<name>"`；
+1. `systemctl is-active <unit>` 服务处于活跃态；
+2. `findmnt -krn -d backward -f -M <path> -o FSTYPE,SOURCE` 输出精确为 `fuse.juicefs JuiceFS:<name>`；
 3. `stat -f <path>` 能正常访问挂载点文件系统。
 
 超时或来源不匹配时任务失败，请查看服务状态、挂载表与日志：
@@ -223,7 +223,7 @@ invalid juice_instances: [jfs] port conflicts with jfs2. [jfs2] port conflicts w
 ```bash
 systemctl show juicefs-jfs -p ActiveState -p MainPID -p Result
 journalctl -u juicefs-jfs -n 50 --no-pager
-findmnt -knP -d backward -f -M /fs -o FSTYPE,SOURCE
+findmnt -krn -d backward -f -M /fs -o FSTYPE,SOURCE
 ```
 
 ### 元数据连接问题

@@ -16,7 +16,7 @@ JUICE 模块提供 `juice.yml` 剧本，用于部署与移除 JuiceFS 实例。
 [`juice.yml`](https://github.com/pgsty/pigsty/blob/main/juice.yml) 的任务结构如下：
 
 ```bash
-juice_id        : 校验 ansible-core 版本、缓存目录、实例字段与冲突（always）
+juice_id        : 校验缓存目录、实例字段与冲突（always）
 juice_install   : 安装 juicefs 软件包
 juice_cache     : 创建共享缓存目录
 juice_clean     : 停止并移除实例（state=absent），校验卸载成功后刷新监控目标
@@ -45,7 +45,7 @@ juice_register  : 注册到 VictoriaMetrics 目标文件（无活跃实例时删
 ./juice.yml -l 10.10.10.10 -e fsname=jfs   # 仅部署 jfs 实例
 ```
 
-控制端要求 `ansible-core >= 2.16`。未定义 `juice_instances`、其值为 `null` 或为空字典的主机（以及指定 `-e fsname=<name>` 但该主机未定义对应实例时）会被直接跳过：即使不带 `-l` 执行，也不会给无关节点安装软件包、创建缓存目录或写入空的监控目标文件。不过仍建议用 `-l` 明确执行范围。
+未定义 `juice_instances`、其值为 `null` 或为空字典的主机（以及指定 `-e fsname=<name>` 但该主机未定义对应实例时）会被直接跳过：即使不带 `-l` 执行，也不会给无关节点安装软件包、创建缓存目录或写入空的监控目标文件。不过仍建议用 `-l` 明确执行范围。
 
 --------
 
@@ -53,7 +53,7 @@ juice_register  : 注册到 VictoriaMetrics 目标文件（无活跃实例时删
 
 | 标签               | 说明                                                    |
 |:-----------------|:------------------------------------------------------|
-| `juice_id`       | 校验 `ansible-core >= 2.16`、缓存路径、实例字段与冲突，任何标签组合下都会执行     |
+| `juice_id`       | 校验缓存路径、实例字段与冲突，任何标签组合下都会执行                    |
 | `juice_install`  | 安装 `juicefs` 软件包                                      |
 | `juice_cache`    | 创建共享缓存目录                                              |
 | `juice_clean`    | 停止并移除 `state: absent` 的实例（卸载失败则中止并保留配置），同步刷新监控目标文件    |
@@ -110,9 +110,9 @@ juice_instances:
 ./juice.yml -l <host> -e fsname=jfs -t juice_clean
 ```
 
-移除动作包括：停止并禁用 systemd 服务（触发 `ExecStop` 执行 `juicefs umount`）、强校验 `systemctl show <unit> --property=Result` 为 `success`、删除 systemd 单元与环境文件、重载 systemd。
+移除动作包括：停止并禁用活跃的 systemd 服务（触发 `ExecStop` 执行 `juicefs umount`）、强校验 `systemctl show <unit> --property=Result` 为 `Result=success`（若配置中保留了 `path`，同时确认该路径栈顶已不再挂载当前卷）、删除 systemd 单元与环境文件、按需重载 systemd。
 角色 **不会执行 `umount -l` 强制懒卸载**：若挂载点仍被进程占用导致 `ExecStop` 失败，清理任务会在删除单元文件、环境文件和刷新监控目标之前立即报错中止，保留现场以便排查。
-清理成功后，`juice_clean` 还会刷新该节点的监控目标文件（若该节点已无 `state: create` 的活跃实例，则直接删除目标文件）。不带标签完整执行 `juice.yml` 同样会清理 `state: absent` 的实例。
+清理成功后，`juice_clean` 还会刷新该节点的监控目标文件（若该节点已无 `state: create` 的活跃实例，则直接删除目标文件）。不带标签完整执行 `juice.yml` 同样会清理 `state: absent` 的实例（若本次仅选中 `absent` 实例，会自动跳过装包与缓存目录创建）。
 清理完成前不要从配置中直接删除该条目，否则剧本无从得知需要清理哪个实例。
 
 以下内容 **不会删除**，如需回收请手动处理：
