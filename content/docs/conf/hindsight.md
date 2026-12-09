@@ -8,6 +8,8 @@ categories: [参考]
 
 `app/hindsight` 配置模板用于部署 Hindsight，并将其内置开发数据库替换为 Pigsty 托管的外部 PostgreSQL。
 
+2026-11-30 的 amd64 启动验证中，`latest` 对应 Hindsight `1.3.0`，使用外部 PG18.7，LLM 提供商设为 `none`。`make health` 使用容器自带的 Python 请求 API 就绪端点和 UI 代理。
+
 更多细节请参考：**[Hindsight 部署教程](/docs/app/hindsight/)**
 
 

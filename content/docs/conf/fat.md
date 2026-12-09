@@ -63,7 +63,7 @@ categories: [参考]
 | PostgreSQL 15–18 | 四个大版本的内核及各类扩展包 |
 | 扩展分类包 | `time`, `gis`, `rag`, `fts`, `olap`, `feat`, `lang`, `type`, `util`, `func`, `admin`, `stat`, `sec`, `fdw`, `sim`, `etl` |
 | 企业组件 | `kafka-stack`、Java 运行时、Sealos、TigerBeetle |
-| 数据库内核 | PolarDB 17、IvorySQL 18（含 contrib） |
+| 数据库内核 | PolarDB 17、IvorySQL 6.0（PG19）以及 IvorySQL 5.6（PG18，含 contrib） |
 
 **与 rich 的区别**：
 - `fat` 缓存 PostgreSQL 15–18 四个版本，`rich` 只缓存当前默认版本

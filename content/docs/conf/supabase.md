@@ -72,8 +72,10 @@ categories: [参考]
 
 **部署步骤**：
 
+先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
+
 ```bash
-curl -fsSL https://repo.pigsty.cc/get | bash; cd ~/pigsty
+cd ~/pigsty
 ./configure -c supabase                   # 使用 supabase 配置模板
 vi pigsty.yml                            # 修改域名、密码与密钥
 ./deploy.yml                              # 安装 Pigsty、PostgreSQL、Silo
@@ -100,6 +102,7 @@ psql postgres://supabase_admin:DBUser.Supa@10.10.10.10:5432/postgres
 
 **注意事项**：
 - **必须修改 JWT_SECRET**：使用至少 32 字符的随机字符串，并重新生成 ANON_KEY 和 SERVICE_ROLE_KEY。内置样例令牌于 2031-11-07 UTC 过期，仅用于演示
+- 若使用 Supabase Vault（模板默认预加载 `supabase_vault` 并通过 `/pg/bin/pg-getkey` 加载密钥），生产环境请显式设置随机 [`pg_secret_key`](/docs/pgsql/param/#pg_secret_key)（`openssl rand -hex 32`）
 - 需要配置正确的域名（`SITE_URL`、`API_EXTERNAL_URL`）
 - 生产环境建议启用 HTTPS（可使用 certbot 自动签发证书）
 - Docker 网络需要能访问 PostgreSQL；模板中的 Docker HBA 范围为 `172.16.0.0/12`，应根据实际容器网络调整

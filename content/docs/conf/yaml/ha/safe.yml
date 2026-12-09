@@ -76,7 +76,7 @@ all:
   #                          Parameters                              #
   ####################################################################
   vars: # global variables
-    version: v4.6.0                   # pigsty version string
+    version: v4.7.0                   # pigsty version string
     admin_ip: 10.10.10.10             # admin node ip address
     region: default                   # upstream mirror region: default|china|europe
     node_etc_hosts: [ "${admin_ip} i.pigsty sss.pigsty" ]
@@ -85,6 +85,7 @@ all:
     #docker_registry_mirrors: ["https://docker.1panel.live","https://docker.1ms.run","https://docker.xuanyuan.me","https://registry-1.docker.io"]
     patroni_ssl_enabled: true         # secure patroni RestAPI communications with SSL?
     pgbouncer_sslmode: require        # pgbouncer client ssl mode: disable|allow|prefer|require|verify-ca|verify-full, disable by default
+    pg_ssl_groups: auto               # tls key exchange groups (PG18+): enable hybrid post-quantum ML-KEM when supported
     pg_default_service_dest: postgres # default service destination to postgres instead of pgbouncer
     pgbackrest_method: minio          # pgbackrest repo method: local,minio,[user-defined...]
 
@@ -175,6 +176,7 @@ all:
     #----------------------------------------------#
     #grafana_admin_username: admin
     grafana_admin_password: You.Have2Use-A_VeryStrongPassword
+    grafana_anon_enabled: false
     grafana_view_password: Make.3ure-Compl1ance
     #pg_admin_username: dbuser_dba
     pg_admin_password: PessWorb.Should8eStrong-eNough

@@ -63,7 +63,7 @@ cd ~/pigsty      # 进入 Pigsty 目录
 | [**Locale**](/docs/deploy/prepare#locale) | `C.UTF-8` 或 `C`              |    [**防火墙**](/docs/deploy/admin#防火墙)    | 端口：`80` / `443` / `22` / `5432` （可选）                    |
 |      [**用户**](/docs/deploy/admin#用户)      | 避免使用 `root` 和 `postgres`     |   [**Sudo**](/docs/deploy/admin#sudo)   | sudo 权限，最好带有 `nopass` 免密选项                              |
 |     [**SSH**](/docs/deploy/admin#ssh)     | 通过公钥 `nopass` SSH 登陆纳管节点     |   [**可达性**](/docs/deploy/admin#验证可达性)   | `ssh <ip\|alias> sudo ls` 无错误                           |
-{.full-width}
+{.full-width .wide .expand}
 
 
 
@@ -88,6 +88,16 @@ curl -fsSL https://repo.pigsty.io/get | bash -s {{< param stable_version >}}  # 
 ```bash
 git clone https://github.com/pgsty/pigsty; cd pigsty;
 git checkout {{< param stable_version >}};  # 使用 git 安装时，请务必检出已发布的 tag
+```
+
+### 从源码安装 v4.7 {#source-v47}
+
+要复现本文档的 v4.7 配置，可在管理节点的新目录中检出以下提交，再继续执行后面的引导与配置步骤。
+
+```bash
+git clone https://github.com/pgsty/pigsty.git ~/pigsty
+cd ~/pigsty
+git checkout --detach 848ab4ac10978f82ac6460312c82ed28d8bb9e4d
 ```
 
 手工下载克隆安装时，请额外执行 [**`bootstrap`**](/docs/setup/offline#bootstrap) 脚本以手动安装 Ansible 等部署依赖，您也可以 [**自行安装**](/docs/setup/playbook#安装-ansible)。
@@ -157,7 +167,7 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 | 参数                      | 说明                                                               |
 |:------------------------|:-----------------------------------------------------------------|
 | `-c\|--conf`            | 用于指定使用的 [**配置模板**](/docs/conf/)，相对于 `conf/` 目录，不带 `.yml` 后缀的配置名称 |
-| `-v\|--version`         | 指定 PostgreSQL 大版本 `14`～`19`；PG19 当前为 Beta                        |
+| `-v\|--version`         | 指定 PostgreSQL 大版本 `14`～`19`，PG19 来自稳定仓库                        |
 | `-r\|--region`          | 用于指定上游软件源的区域，加速下载： (`default\|china\|europe`)                    |
 | `-n\|--non-interactive` | 直接使用命令行参数提供首要 IP 地址，跳过交互式向导                                      |
 | `-x\|--proxy`           | 使用当前环境变量配置 [`proxy_env`](/docs/infra/param#proxy_env) 变量         |

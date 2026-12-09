@@ -6,7 +6,7 @@ icon: fa-solid fa-shield-halved
 categories: [参考]
 ---
 
-`app/jumpserver` 配置模板部署 JumpServer Community Edition，并使用 Pigsty 托管的 PostgreSQL 18 作为外部数据库。当前模板使用 JumpServer v5.1.1-ce，最近一次运行时验收基于 v5.0.0-ce。
+`app/jumpserver` 配置模板部署 JumpServer Community Edition，并使用 Pigsty 托管的 PostgreSQL 18 作为外部数据库。2026-11-30 在 amd64、PG18.7 的全新部署上验证了 `v5.1.1-ce`。数据库迁移完成，七个常驻服务均健康，Nginx 转发的 API 可用。
 
 
 --------

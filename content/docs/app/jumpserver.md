@@ -20,8 +20,10 @@ PostgreSQL、备份、监控、Nginx 入口和数据库生命周期由 Pigsty �
 
 在运行 [兼容操作系统](/docs/deploy/prepare/) 的全新 Linux x86_64 服务器上执行。当前镜像组合与实测平台为 `linux/amd64`，未验证 ARM64：
 
+先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
+
 ```bash
-curl -fsSL https://repo.pigsty.cc/get | bash; cd ~/pigsty
+cd ~/pigsty
 ./bootstrap
 ./configure -c app/jumpserver
 vi pigsty.yml                 # 必改：密码、密钥、域名、IP
@@ -450,7 +452,7 @@ make health
 
 本模板使用 JumpServer 5.1.1 社区版的 Core、Celery、KoKo、Chen、Kael 和 Web，另有一次性 init 与本地 Redis。5.x 不再部署独立 Lion 容器，其远程桌面实现已整合到 KoKo。JumpServer 项目采用 GPLv3，Pigsty 模板采用 Apache-2.0。
 
-下表的运行时验收基于 `v5.0.0-ce`。对于 `v5.1.1-ce`，目前只核验了 Compose 渲染结果与两个镜像仓库中的镜像清单，运行时检查仍需重新执行。
+2026-11-30 在 amd64、PG18.7 的全新部署上验证了 `v5.1.1-ce`。数据库迁移完成，七个常驻服务均健康，Nginx 转发的 API 可用。 下表的完整功能验收和跨版本升级记录来自 `v5.0.0-ce`。
 
 外部 PostgreSQL 18 后端与 PostgreSQL 数据库资产是两条独立连接路径。实测范围见下表；RDP/VNC、原生客户端、ARM64、企业版组件和外部模型推理不在本次验收范围内。Kael 的登录鉴权、会话存储与权限隔离可以在未配置模型提供商时验证，模型推理仍需另行配置和验证。上游仅持久保存含消息的普通会话，空白会话草稿在重启后不保留。5.0.0 上的 Core / Kael 委托认证已验证，成功加载 952 项操作定义；5.1 改为转发用户的 Core 会话，不再使用委托认证。
 

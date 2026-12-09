@@ -8,6 +8,8 @@ categories: [参考]
 
 `app/insforge` 配置模板用于部署 InsForge OSS，并使用 Pigsty 托管的 PostgreSQL 作为外部数据库。
 
+2026-11-30 的 amd64 启动验证使用 InsForge `v2.3.5`、PostgreSQL 18.7 和 `insforge_pg_utils`。API 与 Deno 运行时均通过健康检查。
+
 更多细节请参考：**[InsForge 部署教程](/docs/app/insforge/)**
 
 

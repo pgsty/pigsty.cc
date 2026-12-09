@@ -20,7 +20,7 @@ Pigsty 提供对自托管 Dify 的支持，允许您使用单个命令部署 Dif
 - [升级](#升级)
 - [文件备份](#文件备份)
 
-> 当前模板使用 Dify `v1.19.0`，配套 plugin daemon `v0.6.14-local` 与 sandbox `v0.2.15`。上一版 `v1.17.1` 模板于 2026-10-08 在 Linux amd64、PostgreSQL 18.6 上验证了登录、已有 Code 工作流及相关服务连接。Dify v1.16 起原生支持 PostgreSQL 18 的 `uuidv7()`，不再需要本地迁移补丁。
+> 4.7 模板使用 Dify `1.20.0`、plugin daemon `0.6.15-local` 和 sandbox `0.2.15`。2026-11-30 在 amd64 与 PostgreSQL 18.7 上验证了 API 与 Socket.IO 握手。
 
 ------
 
@@ -28,8 +28,10 @@ Pigsty 提供对自托管 Dify 的支持，允许您使用单个命令部署 Dif
 
 在运行 [**兼容操作系统**](/docs/deploy/prepare) 的全新 Linux x86 / ARM 服务器上执行：
 
+先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
+
 ```bash
-curl -fsSL https://repo.pigsty.cc/get | bash; cd ~/pigsty
+cd ~/pigsty
 ./bootstrap                # 安装 Pigsty 依赖
 ./configure -c app/dify    # 使用 Dify 配置模板
 vi pigsty.yml              # 编辑密码、域名、密钥等
@@ -64,7 +66,7 @@ Pigsty 为 Dify 提供声明式部署，并可使用镜像解决中国地区的�
 首先，使用 Pigsty 的 [标准安装过程](/docs/setup/install) 安装 Dify 所需的 PostgreSQL 实例：
 
 ```bash
-curl -fsSL https://repo.pigsty.cc/get | bash; cd ~/pigsty
+cd ~/pigsty
 ./bootstrap               # 准备 Pigsty 依赖
 ./configure -c app/dify   # 使用 Dify 应用程序模板
 vi pigsty.yml             # 编辑配置文件，修改域名和密码
@@ -178,6 +180,10 @@ all:
 ```bash
 docker compose exec api flask db upgrade
 ```
+
+**升级到 1.20.0**
+
+使用配套 Compose 同步更新 API、worker、Beat、web、Agent backend、本地沙箱与 plugin daemon。模板补充了 web 的 URL 设置，并默认关闭 DeepEval 遥测。跨越 1.18/1.19 的安装还需完成下节的迁移。请查阅 [**Dify 1.20.0 发布说明**](https://github.com/langgenius/dify/releases/tag/1.20.0)。
 
 **从 1.17.x 升级到 1.19.0。** Dify 1.19.0 包含 1.18.0 的全部变更，请完整阅读 [1.18.0](https://github.com/langgenius/dify/releases/tag/1.18.0) 与 [1.19.0](https://github.com/langgenius/dify/releases/tag/1.19.0) 发布说明中的升级指南。对本模板而言：
 

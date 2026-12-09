@@ -8,6 +8,8 @@ categories: [参考]
 
 [**InsForge**](https://github.com/InsForge/InsForge) 是面向 AI 编程代理的开源 Backend-as-a-Service 平台。它以 PostgreSQL 为核心，提供认证、数据库 API、文件存储、模型网关、边缘函数、站点部署和支付集成等能力，让应用可以跳过大部分后端样板代码。
 
+2026-11-30 的 amd64 启动验证使用 InsForge `v2.3.5`、PostgreSQL 18.7 和 `insforge_pg_utils`。API 与 Deno 运行时均通过健康检查。
+
 Pigsty 提供 `app/insforge` 配置模板，将 InsForge OSS 的无状态服务运行在 Docker Compose 中，并把最关键的状态放入 Pigsty 托管的 PostgreSQL。这样可以继续使用 Pigsty 的高可用、备份恢复、监控、入口域名与基础设施能力，而不是把数据库藏在临时容器卷里。
 
 当前模板面向 InsForge OSS `v2.3.5`，使用外部 PostgreSQL，默认运行 InsForge Dashboard/API、PostgREST 和 Deno Runtime 三个服务；后两者只绑定宿主机回环地址。
@@ -18,8 +20,10 @@ Pigsty 提供 `app/insforge` 配置模板，将 InsForge OSS 的无状态服务�
 
 在运行 [兼容操作系统](/docs/deploy/prepare/) 的全新 Linux x86 / ARM 服务器上执行：
 
+先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
+
 ```bash
-curl -fsSL https://repo.pigsty.cc/get | bash; cd ~/pigsty
+cd ~/pigsty
 ./bootstrap                  # 安装 Pigsty 依赖
 ./configure -c app/insforge  # 使用 InsForge 配置模板
 vi pigsty.yml                # 必改：密钥、管理员账号、数据库密码、域名

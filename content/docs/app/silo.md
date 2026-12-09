@@ -7,23 +7,7 @@ module: [SOFTWARE]
 categories: [参考]
 ---
 
-[**Silo**](https://github.com/pgsty/silo) 是 Pigsty 维护的 S3 兼容对象存储。`app/silo` 自 2026 年 8 月起替代原 `app/minio`，适合应用专用的单节点存储。共享备份仓库、存储桶与用户初始化、监控、TLS 或多节点集群使用 [**MINIO 模块**](/docs/minio/)。
-
-部署时请使用同一 Pigsty 版本配套的 [`app/silo/`](https://github.com/pgsty/pigsty/tree/main/app/silo) 与 [`conf/app/silo.yml`](https://github.com/pgsty/pigsty/blob/main/conf/app/silo.yml)。
-
-## 使用配置模板
-
-[`app/silo` 配置模板](/docs/conf/silo/) 提供单节点部署：
-
-```bash
-./configure -c app/silo
-vi pigsty.yml              # 修改口令、域名、数据目录
-./deploy.yml
-./docker.yml -l silo
-./app.yml -l silo
-```
-
-默认 S3 API 为 `http://<IP>:9000`，Web 控制台为 `http://<IP>:9001`。配置好 DNS 后，还可通过 `sss.pigsty` 与 `silo.pigsty` 门户访问。
+`app/silo/` 提供单节点 Silo 的 Docker Compose 文件。v4.7 已移除配套的 `conf/app/silo.yml` 清单。共享备份仓库、存储桶与用户初始化、TLS、监控或多节点部署请使用 [**MINIO 模块**](/docs/minio/)。
 
 ## 直接运行 Compose
 

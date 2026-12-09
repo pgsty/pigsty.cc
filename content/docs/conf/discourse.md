@@ -8,6 +8,8 @@ categories: [参考]
 
 `app/discourse` 配置模板提供 Discourse 社区论坛的单节点参考配置：PostgreSQL 由 Pigsty 托管，Redis 内嵌在应用容器中，经 Pigsty Nginx 与 Unix Socket 对外提供服务。该模板与同版本的 `app/discourse/` 及 `files/discourse.sql` 配套使用。
 
+`bin/validate` 现在接受 `pg_users[].roles` 中的成员对象；本模板可直接声明 PG16+ 的 `admin`、`inherit` 与 `set` 选项。
+
 更多细节，请参考 **[Discourse 部署教程](/docs/app/discourse/)**
 
 

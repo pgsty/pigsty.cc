@@ -8,12 +8,16 @@ categories: [参考]
 
 [**Hindsight**](https://github.com/vectorize-io/hindsight) 是面向 AI Agent 的 PostgreSQL-native 长期记忆服务。
 
+2026-11-30 的 amd64 启动验证中，`latest` 对应 Hindsight `1.3.0`，使用外部 PG18.7，LLM 提供商设为 `none`。`make health` 使用容器自带的 Python 请求 API 就绪端点和 UI 代理。
+
 Pigsty 提供 `app/hindsight` 配置模板（`conf/app/hindsight.yml`），默认使用 Pigsty 托管的 PostgreSQL，而不是 Hindsight 内置的开发数据库。
 
 ## 快速开始
 
+先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
+
 ```bash
-curl -fsSL https://repo.pigsty.cc/get | bash; cd ~/pigsty
+cd ~/pigsty
 ./bootstrap
 ./configure -c app/hindsight
 vi pigsty.yml                 # 修改域名、数据库密码与 LLM 设置

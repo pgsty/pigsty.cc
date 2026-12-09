@@ -44,13 +44,13 @@ categories: [参考]
 
 该模板用单节点集群展示不同内核的最低可用配置：
 
-- `pg-citus`：PostgreSQL 18 + Citus
-- `pg-ivory`：IvorySQL，兼容 PostgreSQL 18
-- `pg-mssql`：Babelfish，兼容 PostgreSQL 17
+- `pg-citus`：PostgreSQL 19 + Citus（在 EL8 上请把该集群的 `pg_version` 改为 `18`）
+- `pg-ivory`：IvorySQL 6.0（PostgreSQL 19）
+- `pg-mssql`：Babelfish（PostgreSQL 18）
 - `pg-polar`：PolarDB for PostgreSQL，兼容 PostgreSQL 17
-- `pg-tde`：Percona PostgreSQL 18 + `pg_tde`
+- `pg-tde`：Percona PostgreSQL 19 + `pg_tde`（EL8 使用 PG18）
 - `pg-oriole`：OrioleDB，支持 PostgreSQL 16、17、18；当前演示配置默认使用 PG18
-- `pg-mysql`：OpenHalo，兼容 PostgreSQL 14
+- `pg-mysql`：OpenHalo（PostgreSQL 19）
 - `pg-mongo`：PostgreSQL Mongo 模式的 DocumentDB 后端，默认 PostgreSQL 18
 - `pg-agens`：AgensGraph 2.18，兼容 PostgreSQL 18
 - `pg-edge`：pgEdge，兼容 PostgreSQL 18

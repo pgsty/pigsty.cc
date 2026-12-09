@@ -9,7 +9,7 @@ categories: [参考]
 
 `halo` 配置模板（`conf/fork/halo.yml`，可通过 `-c halo` 或 `-c fork/halo` 选择）使用 OpenHalo 数据库内核替代原生 PostgreSQL，提供 MySQL 线缆协议与 SQL 语法兼容能力。
 
-注意：在 Pigsty `v4.6.0` 中，`-c mysql`（或 `-c demo/mysql`）选择原生 MySQL 8.4 示例模板 [`conf/demo/mysql.yml`](/docs/conf/mysql84/)；OpenHalo 请使用 `-c halo`。
+注意：自 Pigsty `v4.6.0` 起，`-c mysql`（或 `-c demo/mysql`）选择原生 MySQL 8.4 示例模板 [`conf/demo/mysql.yml`](/docs/conf/mysql84/)；OpenHalo 请使用 `-c halo`。
 
 
 --------
@@ -19,7 +19,7 @@ categories: [参考]
 - 配置名称：`halo`（显式路径：`fork/halo`）
 - 节点数量： 单节点
 - 配置说明：OpenHalo MySQL 兼容内核配置
-- 适用系统：EL 8/9/10、Debian 12/13、Ubuntu 22/24/26
+- 适用系统：EL 9/10、Debian 12/13、Ubuntu 22/24/26
 - 适用架构：`x86_64`、`aarch64`
 - 相关配置：[`meta`](/docs/conf/meta/)、[`demo/mysql`](/docs/conf/mysql84/)
 
@@ -69,6 +69,6 @@ psql postgres://dbuser_meta:DBUser.Meta@10.10.10.10:5432/meta
 - 希望利用 PostgreSQL 生态同时保持 MySQL 兼容性
 
 **注意事项**：
-- OpenHalo 基于 PostgreSQL 14，不支持更高版本特性
+- OpenHalo 19 基于 PostgreSQL 19，模板安装 `openhalo-19` 并预加载 `aux_mysql`。
 - 部分 MySQL 语法可能存在兼容性差异
-- 当前 `openhalo` 包别名已覆盖 Pigsty 支持的 Linux 平台与双架构；实际安装仍以目标平台的软件仓库索引为准
+- EL8 缺少 OpenHalo 19 的软件包和安装路径映射。

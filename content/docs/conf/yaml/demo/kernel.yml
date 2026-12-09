@@ -3,7 +3,7 @@
 # File      :   kernel.yml
 # Desc      :   Pigsty 10-node kernel matrix demo
 # Ctime     :   2025-03-25
-# Mtime     :   2026-07-23
+# Mtime     :   2026-12-07
 # Docs      :   https://pigsty.io/docs/conf
 # License   :   Apache-2.0 @ https://pigsty.io/docs/about/license/
 # Copyright :   2018-2026  Ruohang Feng / Vonng (rh@vonng.com)
@@ -21,26 +21,28 @@ all:
         10.10.10.10: { pg_seq: 1, pg_role: primary }
       vars:
         pg_cluster: pg-citus
-        pg_version: 18
+        pg_version: 19                  # use 18 for this cluster on EL8
         pg_packages: [ pgsql-main, pgsql-common, citus ]
         pg_users:
           - { name: dbuser_meta ,password: DBUser.Meta   ,pgbouncer: true ,roles: [dbrole_admin]    ,comment: pigsty admin user }
           - { name: dbuser_view ,password: DBUser.Viewer ,pgbouncer: true ,roles: [dbrole_readonly] ,comment: read-only viewer  }
         pg_databases:
           - { name: meta ,baseline: cmdb.sql ,comment: pigsty meta database ,schemas: [pigsty] ,extensions: [citus, postgis, vector] }
-        pg_extensions: [ citus, postgis, timescaledb, pgvector ]
+        pg_hba_rules:
+          - { user: all ,db: all ,addr: 127.0.0.1/32 ,order: 1 ,auth: trust ,title: 'citus ipv4 loopback trust access (demo only)' }
+        pg_extensions: [ citus, postgis, pgvector ]
         pg_libs: 'citus, pg_stat_statements, auto_explain'
 
-    # 2. IvorySQL kernel
+    # 2. IvorySQL 6.0 (Oracle compatible) kernel
     pg-ivory:
       hosts:
         10.10.10.11: { pg_seq: 1, pg_role: primary }
       vars:
         pg_mode: ivory
         pg_cluster: pg-ivory
-        pg_version: 18
+        pg_version: 19
         pg_packages: [ ivorysql, pgsql-common ]
-        pg_libs: 'liboracle_parser, pg_stat_statements, auto_explain'
+        pg_libs: 'liboracle_parser, ivorysql_ora, pg_stat_statements, auto_explain'
         pg_users:
           - { name: dbuser_meta ,password: DBUser.Meta   ,pgbouncer: true ,roles: [dbrole_admin]    ,comment: pigsty admin user }
           - { name: dbuser_view ,password: DBUser.Viewer ,pgbouncer: true ,roles: [dbrole_readonly] ,comment: read-only viewer  }
@@ -54,7 +56,7 @@ all:
       vars:
         pg_mode: mssql
         pg_cluster: pg-mssql
-        pg_version: 17
+        pg_version: 18
         pg_packages: [ babelfish, pgsql-common, sqlcmd ]
         pg_users:
           - { name: dbuser_mssql ,password: DBUser.MSSQL ,superuser: true ,pgbouncer: true ,roles: [dbrole_admin] ,comment: superuser & owner for babelfish }
@@ -67,8 +69,9 @@ all:
             comment: babelfish cluster, a MSSQL compatible pg cluster
         pg_libs: 'babelfishpg_tds, pg_stat_statements, auto_explain'
         pg_hba_rules:
-          - { user: dbuser_mssql ,db: mssql ,addr: intra ,auth: md5 ,title: 'allow mssql dbsu intranet access'      ,order: 525 }
-          - { user: all          ,db: all   ,addr: intra ,auth: md5 ,title: 'everyone intranet access with md5 pwd' ,order: 800 }
+          - { user: all ,db: mssql ,addr: localhost ,auth: md5 ,title: 'babelfish tds localhost access with md5' ,order: 520 }
+          - { user: all ,db: mssql ,addr: intra     ,auth: md5 ,title: 'babelfish tds intranet access with md5'  ,order: 525 }
+          - { user: all ,db: all   ,addr: intra     ,auth: md5 ,title: 'everyone intranet access with md5 pwd'   ,order: 800 }
         pg_default_services:
           - { name: primary ,port: 5433 ,dest: 1433     ,check: /primary   ,selector: "[]" }
           - { name: replica ,port: 5434 ,dest: 1433     ,check: /read-only ,selector: "[]" ,backup: "[? pg_role == `primary` || pg_role == `offline` ]" }
@@ -102,7 +105,7 @@ all:
       vars:
         pg_mode: pgtde
         pg_cluster: pg-tde
-        pg_version: 18
+        pg_version: 19                  # use 18 for this cluster on EL8
         pg_packages: [ pgtde, pgsql-common ]
         pg_libs: 'pg_tde, pgaudit, pg_stat_statements, pg_stat_monitor, auto_explain'
         pg_users:
@@ -131,15 +134,16 @@ all:
         pg_databases:
           - { name: meta ,baseline: cmdb.sql ,comment: pigsty meta database ,schemas: [pigsty] ,extensions: [orioledb] }
 
-    # 7. OpenHaloDB (MySQL compatible) kernel
+    # 7. OpenHalo 19 (MySQL compatible) kernel
     pg-mysql:
       hosts:
         10.10.10.16: { pg_seq: 1, pg_role: primary }
       vars:
         pg_mode: mysql
         pg_cluster: pg-mysql
-        pg_version: 14
-        pg_packages: [ openhalo, pgsql-common ]
+        pg_version: 19
+        pg_packages: [ openhalo-19, pgsql-common ]
+        pg_libs: 'aux_mysql, pg_stat_statements, auto_explain'
         pg_users:
           - { name: dbuser_meta ,password: DBUser.Meta   ,pgbouncer: true ,roles: [dbrole_admin]    ,comment: pigsty admin user }
           - { name: dbuser_view ,password: DBUser.Viewer ,pgbouncer: true ,roles: [dbrole_readonly] ,comment: read-only viewer  }
@@ -201,7 +205,7 @@ all:
           - { name: meta ,baseline: cmdb.sql ,comment: pigsty meta database ,schemas: [pigsty] ,extensions: [spock, snowflake, lolor] }
 
   vars:
-    version: v4.6.0                   # pigsty version string
+    version: v4.7.0                   # pigsty version string
     admin_ip: 10.10.10.10             # admin node ip address
     region: default                   # upstream mirror region: default|china|europe
     node_tune: oltp                   # node tuning specs: oltp,olap,tiny,crit

@@ -24,10 +24,10 @@ Pigsty 可以帮助您在自己的服务器上（物理机/虚拟机/云服务�
 
 ## 简短版本
 
-[准备](/docs/deploy/prepare) [**Linux 系统**](/docs/deploy/prepare)，执行 Pigsty [**标准单机安装**](/docs/setup/install) 流程，选择 `supabase` 配置模板，依次执行：
+[准备](/docs/deploy/prepare) [**Linux 系统**](/docs/deploy/prepare)，执行 Pigsty [**v4.7 源码安装**](/docs/deploy/install/#source-v47) 流程，选择 `supabase` 配置模板，依次执行：
 
 ```bash
-curl -fsSL https://repo.pigsty.cc/get | bash; cd ~/pigsty
+cd ~/pigsty
 ./configure -c supabase    # 使用 supabase 配置（请在 pigsty.yml 中更改凭据）
 vi pigsty.yml              # 编辑域名、密码、密钥...
 ./deploy.yml               # 标准单机部署 pigsty
@@ -110,9 +110,9 @@ Supabase 内置了一系列由他们自己开发维护的 PG 扩展。Supabase �
 | [`wrappers`](/ext/e/wrappers/)           | Supabase 提供的外部数据源包装器捆绑包，Rust 扩展，由 PIGSTY 提供                |
 | [`index_advisor`](/ext/e/index_advisor/) | 查询索引建议器，SQL 扩展，由 PIGSTY 提供                                 |
 | [`pg_net`](/ext/e/pg_net/)               | 用 SQL 进行异步非阻塞 HTTP/HTTPS 请求的扩展 (supabase)，C 扩展，由 PIGSTY 提供 |
-| [`vault`](/ext/e/supabase_vault/)        | 在 Vault 中存储加密凭证的扩展 (supabase)，C 扩展，由 PIGSTY 提供             |
+| [`vault`](/ext/e/supabase_vault/)        | 在 Vault 中存储加密凭证的扩展 (`supabase_vault`)，C 扩展，由 PIGSTY 提供（默认预加载） |
 | [`pgjwt`](/ext/e/pgjwt/)                 | JSON Web Token API 的 PG 实现 (supabase)，SQL 扩展，由 PIGSTY 提供   |
-| [`pgsodium`](/ext/e/pgsodium/)           | 表数据加密存储 TDE，扩展，由 PIGSTY 提供                                 |
+| [`pgsodium`](/ext/e/pgsodium/)           | 表数据加密扩展，由 PIGSTY 提供（上游已弃用，模板已切换至 `supabase_vault`）         |
 | [`supautils`](/ext/e/supautils/)         | 用于在云环境中确保数据库集群的安全，C 扩展，由 PIGSTY 提供                         |
 | [`pg_plan_filter`](/ext/e/plan_filter/)  | 使用执行计划代价过滤阻止特定查询语句，C 扩展，由 PIGSTY 提供                        |
 {.full-width .wide .expand}
@@ -137,7 +137,7 @@ Supabase 内置了一系列由他们自己开发维护的 PG 扩展。Supabase �
 然后额外运行 [`docker.yml`](/docs/docker/playbook#dockeryml) 与 `app.yml` 拉起无状态部分的 Supabase 容器即可（默认 `api-gw` HTTP 端口为 `8000`，可通过 Nginx 门户接入 HTTPS）。
 
 ```bash
-curl -fsSL https://repo.pigsty.cc/get | bash; cd ~/pigsty
+cd ~/pigsty
 ./configure -c supabase    # 使用 supabase 配置（请在 pigsty.yml 中更改凭据）
 vi pigsty.yml              # 编辑域名、密码、密钥...
 ./deploy.yml               # 安装 pigsty
@@ -222,7 +222,7 @@ Supabase 的部分功能需要发送邮件，所以要用到 SMTP 服务。除�
 
 **先备份数据库。** Storage `v1.89.12` 启动时会对 `storage` 模式执行单向迁移，之后回退到 Storage `v1.74.0` 会导致所有上传失败。重建容器前用 `pb info` 确认存在最近一次可恢复备份。如果实例曾通过手工固定镜像运行过 Storage `v1.72.0`-`v1.72.3`，先应用 [storage#1394](https://github.com/supabase/storage/issues/1394) 中的修复。
 
-本次无需新增 SQL：上游 `docker/volumes/db/` 与配套的 `supabase/postgres` 镜像在 0.8.2 与 0.8.4 之间完全相同。Pigsty 不提供 `files/supabase-0.8.4.sql`，`files/supabase.sql` 也未改变；Auth、Storage 与 Realtime 会在启动时执行各自的模式迁移。尚未升级到 0.8.2 的数据库仍需先完成下方的 0.8.2 步骤。
+本次升级无需变更存量数据库 SQL：上游 `docker/volumes/db/` 与配套的 `supabase/postgres` 镜像在 0.8.2 与 0.8.4 之间完全相同，Auth、Storage 与 Realtime 会在启动时执行各自的模式迁移。全新部署现默认通过 `/pg/bin/pg-getkey` 预加载 `supabase_vault`（`0.3.2+`）替代 `pgsodium`，已运行 `pgsodium` 的存量集群升级 `0.8.4` 无需改动数据库扩展。尚未升级到 0.8.2 的数据库仍需先完成下方的 0.8.2 步骤。
 
 请检查以下行为变化：
 
@@ -245,27 +245,22 @@ Supabase 的部分功能需要发送邮件，所以要用到 SMTP 服务。除�
 
 先检查依赖 `current_setting('app.settings.jwt_secret')` 的自定义 SQL 函数。如仍需签名密钥，按 [上游迁移说明](https://github.com/supabase/supabase/pull/45003) 改用受限的 Vault secret，仅授权函数所有者读取，避免通过公开 RPC 返回解密后的密钥。
 
-完成配套文件准备、依赖处理和备份后，使用 `files/supabase-0.8.2.sql` 执行以下窄升级。这里保留 SQL 供审查；它不能单独完成应用升级：
+完成配套文件准备、依赖处理和备份后，以数据库管理员身份连接到目标库执行以下窄升级 SQL（它不能单独完成应用升级）：
 
-```sql
-\set ON_ERROR_STOP on
+```bash
+psql -X -v ON_ERROR_STOP=1 -d '<target-supabase-database>' <<'SQL'
 BEGIN;
-
 DO $$
 BEGIN
     EXECUTE format('ALTER DATABASE %I RESET "app.settings.jwt_secret"', current_database());
 END
 $$;
-
 GRANT USAGE ON SCHEMA extensions TO supabase_functions_admin;
 COMMIT;
+SQL
 ```
 
-```bash
-psql -X -v ON_ERROR_STOP=1 -d '<target-supabase-database>' -f files/supabase-0.8.2.sql
-```
-
-该脚本只重置当前数据库级别的旧密钥设置，并授予 webhook 所有者 `supabase_functions_admin` 对 `extensions` 模式的 `USAGE`，保留 JWT 过期时间与现有数据。还需从部署清单删除旧参数，更新 Compose 并重建 PostgREST；若曾通过 `ALTER ROLE`、服务器设置或会话 SQL 注入同名密钥，需分别检查和移除这些来源。旧连接可能保留原值，请重新连接，并用普通应用角色在新会话中验证，避免输出密钥：
+以上语句只重置当前数据库级别的旧密钥设置，并授予 webhook 所有者 `supabase_functions_admin` 对 `extensions` 模式的 `USAGE`，保留 JWT 过期时间与现有数据。还需从部署清单删除旧参数，更新 Compose 并重建 PostgREST；若曾通过 `ALTER ROLE`、服务器设置或会话 SQL 注入同名密钥，需分别检查和移除这些来源。旧连接可能保留原值，请重新连接，并用普通应用角色在新会话中验证，避免输出密钥：
 
 ```sql
 SELECT nullif(current_setting('app.settings.jwt_secret', true), '') IS NULL
@@ -296,6 +291,7 @@ SELECT has_schema_privilege('supabase_functions_admin', 'extensions', 'USAGE')
 - [`minio_secret_key`](/docs/minio/param/#minio_secret_key): `S3User.MinIO`，Silo 根用户密钥
 - [`etcd_root_password`](/docs/etcd/param/#etcd_root_password): `Etcd.Root`，Etcd 根用户密码
 - 此外，强烈建议您修改 Supabase 使用的 [PostgreSQL 业务用户](/docs/conf/supabase/) 密码，默认为 `DBUser.Supa`
+- 若使用 Supabase Vault 存储凭据，建议在 `pg-meta` 集群参数中设置随机 64 位十六进制 [`pg_secret_key`](/docs/pgsql/param/#pg_secret_key)（`openssl rand -hex 32`），替代默认的 `sha256(pg_cluster)`
 
 以上密码为 Pigsty 组件模块的密码，强烈建议在安装部署前就设置完毕。
 

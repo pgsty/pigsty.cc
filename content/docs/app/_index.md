@@ -18,8 +18,10 @@ Pigsty 的“应用”分为两类：
 
 推荐使用以下流程部署应用：
 
+先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
+
 ```bash
-curl -fsSL https://repo.pigsty.cc/get | bash; cd ~/pigsty
+cd ~/pigsty
 ./bootstrap
 ./configure -c <template>     # 例如 app/dify、app/immich、app/jumpserver、app/maybe、supabase
 vi pigsty.yml                 # 修改密码、域名、IP、密钥
@@ -45,7 +47,6 @@ Pigsty 提供以下应用配置模板（`conf/app/*.yml`、`conf/supabase.yml` �
 - `app/immich`
 - `app/jumpserver`
 - `app/registry`
-- `app/silo`
 - `app/insforge`
 - `app/hindsight`
 - `app/discourse`

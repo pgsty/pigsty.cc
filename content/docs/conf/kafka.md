@@ -17,7 +17,7 @@ categories: [参考]
 - 节点数量：4 个
 - `kf-meta`：单节点 combined Broker/Controller，明文模式
 - `kf-test`：3 个 combined 节点，TLS/SCRAM/ACL，Topic 副本数 3、`min.insync.replicas=2`
-- 模块状态：KAFKA BETA
+- 模块状态：KAFKA GA
 
 ```bash
 ./configure -c demo/kafka -s

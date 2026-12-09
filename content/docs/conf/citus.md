@@ -95,9 +95,11 @@ pg_libs: 'citus, pg_cron, pg_stat_statements'
 
 ## 部署步骤
 
+先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
+
 ```bash
-# 1. 下载 Pigsty
-curl -fsSL https://repo.pigsty.cc/get | bash; cd ~/pigsty
+# 1. 进入 v4.7 源码目录
+cd ~/pigsty
 
 # 2. 使用 ha/citus 配置模板
 ./configure -c ha/citus
@@ -178,7 +180,7 @@ SELECT create_reference_table('tenants');
 
 ## 注意事项
 
-- **PostgreSQL 版本**：Citus 支持 PostgreSQL 14~18，此模板默认使用 PG18
+- **PostgreSQL 版本**：模板默认使用 PG18。PG19 可在 EL9/10、Debian 12/13 和 Ubuntu 22.04/24.04/26.04 使用 Citus 包
 - **分布列选择**：合理选择分布列（通常是租户 ID 或时间戳）对性能至关重要
 - **跨分片限制**：外键约束必须包含分布列，部分 DDL 操作有限制
 - **网络要求**：`pg_vip_interface` 默认为 `auto`，特殊网络环境可显式指定网卡

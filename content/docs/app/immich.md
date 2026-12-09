@@ -7,6 +7,8 @@ categories: [参考]
 ---
 
 [**Immich**](https://github.com/immich-app/immich) 是高性能自托管照片与视频管理应用，也是最流行的 Google Photos 开源替代品之一。
+
+2026-11-30 在 arm64 上，`v3` 解析为 `v3.4.2`，Server 和 ML 服务均通过启动健康检查。
 它提供 Web 与移动端上传、相册共享、时间线、地图、EXIF、RAW、LivePhoto、语义搜索、人脸识别与自动备份等能力，采用 AGPL-3.0 许可证。
 
 Pigsty 的 `app/immich` 模板使用 Docker Compose 拉起 Immich 应用层，并使用 Pigsty 托管的 PostgreSQL 保存元数据。
@@ -22,8 +24,10 @@ Immich 建议至少 2C / 6GB 内存，流畅使用建议 4C / 8GB 内存；v3 �
 
 在运行 [兼容操作系统](/docs/deploy/prepare/) 的全新 Linux x86 / ARM 服务器上执行：
 
+先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
+
 ```bash
-curl -fsSL https://repo.pigsty.cc/get | bash; cd ~/pigsty
+cd ~/pigsty
 ./bootstrap
 ./configure -c app/immich
 vi pigsty.yml              # 必改：密码、域名、媒体文件路径
@@ -135,10 +139,10 @@ PostgreSQL 只保存元数据和文件路径。媒体文件不在 PostgreSQL 中
 ```bash
 docker pull ghcr.io/immich-app/immich-server:v3
 docker pull ghcr.io/immich-app/immich-machine-learning:v3
-docker pull docker.io/valkey/valkey:9@sha256:c123e3715db63d06d4ad6964884037aa0d5d4d703939b9929954112889708e1d
+docker pull docker.io/valkey/valkey:9@sha256:418652cfb58ef879d4978c33553735d7147016032d5aefaa14c828e611eb9dfd
 ```
 
-Valkey digest 与 [Immich 3.3.0 发布 Compose](https://github.com/immich-app/immich/releases/download/v3.3.0/docker-compose.yml) 一致；`make pull` 与 `make save` 都从 Compose 解析同一镜像引用。
+Valkey digest 与 [Immich 3.4.2 发布 Compose](https://github.com/immich-app/immich/releases/download/v3.4.2/docker-compose.yml) 一致；`make pull` 与 `make save` 都从 Compose 解析同一镜像引用。
 
 如果拉取镜像较慢或受限，请配置 Docker daemon 的代理；只有 shell `proxy_env` 不会配置 Docker 拉取代理。Docker Hub 镜像加速不覆盖 GHCR。可用 `docker compose config --images` 核对最终镜像集合。
 
@@ -162,7 +166,7 @@ make down     # 停止并移除容器
 如需固定具体 Immich 版本，在 `pigsty.yml` 中设置：
 
 ```yaml
-IMMICH_VERSION: v3.3.0  # 可选固定版本；模板默认跟随 v3
+IMMICH_VERSION: v3.4.2  # 可选固定版本；模板默认跟随 v3
 ```
 
 升级 Immich 或 VectorChord 前，请先阅读上游 release notes。VectorChord 包升级后，通常还需要在 `immich` 数据库中更新扩展并重建相关索引：

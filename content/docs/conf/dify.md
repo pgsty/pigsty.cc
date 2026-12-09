@@ -42,7 +42,7 @@ categories: [参考]
 
 ## 配置解读
 
-`app/dify` 模板提供了 Dify AI 应用开发平台的一键部署方案，当前镜像为 Dify v1.19.0，配套 plugin daemon v0.6.14-local；上一版 v1.17.1 模板于 2026-10-08 在 Linux amd64、PostgreSQL 18.6 上完成基本功能验证。
+4.7 模板使用 Dify `1.20.0`、plugin daemon `0.6.15-local` 和 sandbox `0.2.15`。2026-11-30 在 amd64 与 PostgreSQL 18.7 上验证了 API 与 Socket.IO 握手。
 
 **Dify 是什么**：
 - 开源的 LLM 应用开发平台
