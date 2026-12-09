@@ -1,3 +1,16 @@
+# PIG manual entry points. Chapter HTML uses the shared Hugo redirect layout.
+/docs/pig https://pig.pgsty.com/zh/docs/ 301
+/docs/pig/ https://pig.pgsty.com/zh/docs/ 301
+/docs/pig/index.html https://pig.pgsty.com/zh/docs/ 301
+/ext/pig https://pig.pgsty.com/zh/docs/ 301
+/ext/pig/ https://pig.pgsty.com/zh/docs/ 301
+/ext/pig/index.html https://pig.pgsty.com/zh/docs/ 301
+
+# Markdown editions use the same command slugs, except for the former divider.
+/docs/pig/index.md https://pig.pgsty.com/zh/docs/index.md 301
+/docs/pig/_div_cmd/index.md https://pig.pgsty.com/zh/cmd/index.md 301
+/docs/pig/:chapter/index.md https://pig.pgsty.com/zh/:chapter/index.md 301
+
 # Component manual home pages
 /docs/patroni https://doc.pg.center/patroni/zh/v4.1/ 301
 /docs/patroni/ https://doc.pg.center/patroni/zh/v4.1/ 301

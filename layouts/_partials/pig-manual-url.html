@@ -1,0 +1,4 @@
+{{- $slug := .File.TranslationBaseName -}}
+{{- if eq $slug "_div_cmd" }}{{ $slug = "cmd" }}{{ end -}}
+{{- $base := cond (eq .Site.Language.Lang "en") "https://pig.pgsty.com/" "https://pig.pgsty.com/zh/" -}}
+{{- return (.Params.manual_link | default (printf "%s%s/" $base $slug)) -}}

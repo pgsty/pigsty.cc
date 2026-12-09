@@ -1,0 +1,49 @@
+{{- $page := .page -}}
+{{- $url := partial "pig-manual-url.html" $page -}}
+{{- $zh := ne $page.Site.Language.Lang "en" -}}
+<!doctype html>
+<html lang="{{ $page.Site.Language.Lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ $page.Title }} · PIG</title>
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="{{ $url }}">
+  <noscript><meta http-equiv="refresh" content="0; url={{ $url }}"></noscript>
+</head>
+<body>
+  <p>{{ if $zh }}PIG 手册已迁移。{{ else }}The PIG manual has moved. {{ end }}<a href="{{ $url }}">{{ if $zh }}在新站阅读{{ else }}Read this page on the new site{{ end }}</a></p>
+  {{- partial "pig-redirect-bookmarks.html" (dict "page" $page "prefix" "") }}
+  {{- with .chapters }}
+  <details>
+    <summary>Chapters in the former print edition</summary>
+    <ul>
+      {{- range . }}
+      {{- $id := partial "print/page-id.html" . }}
+      <li><a id="{{ $id }}" href="{{ partial "pig-manual-url.html" . }}">{{ .Title }}</a>
+        {{- partial "pig-redirect-bookmarks.html" (dict "page" . "prefix" (print $id "--")) }}
+      </li>
+      {{- end }}
+    </ul>
+  </details>
+  {{- end }}
+  <script>
+    let id = location.hash.slice(1);
+    try { id = decodeURIComponent(id); } catch { /* Keep malformed fragments as supplied. */ }
+    const bookmark = document.getElementById(id);
+    const destination = new URL((bookmark || document.querySelector('link[rel="canonical"]')).href);
+    if (!bookmark) destination.hash = location.hash;
+    {{- with .chapters }}
+    // The old print edition prefixed each heading with its chapter ID.
+    const chapterHeading = /^(pg-[a-f0-9]{32})--(.+)$/.exec(id);
+    const chapter = chapterHeading && document.getElementById(chapterHeading[1]);
+    if (!bookmark && chapter) {
+      destination.pathname = new URL(chapter.href).pathname;
+      destination.hash = chapterHeading[2];
+    }
+    {{- end }}
+    destination.search = location.search;
+    location.replace(destination.href);
+  </script>
+</body>
+</html>

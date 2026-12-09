@@ -2,6 +2,12 @@
 
 项目原有说明见 [CLAUDE.md](CLAUDE.md)。继续遵循其中的项目背景、工作流程和验收要求；用户当前明确指令优先。
 
+## PIG manual
+
+Maintain the English and Chinese PIG manuals in `pgsty/pig.pgsty.com`. Link directly to
+[the PIG manual](https://pig.pgsty.com/zh/docs/) or its command pages when editing this site.
+Hugo uses `content/docs/pig/` only to preserve old URLs and release bookmarks.
+
 ## OINK build baseline
 
 `go.mod` owns the Go toolchain minimum and the published OINK `v1.9.0` pin.

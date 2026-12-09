@@ -1,0 +1,13 @@
+{{- $url := partial "pig-manual-url.html" .page -}}
+{{- $prefix := .prefix -}}
+{{- $zh := ne .page.Site.Language.Lang "en" -}}
+{{- with .page.Params.bookmarks }}
+  <details>
+    <summary>{{ if $zh }}旧版书签{{ else }}Former bookmarks{{ end }}</summary>
+    <ul>
+      {{- range $id, $target := . }}
+      <li><a id="{{ $prefix }}{{ $id }}" href="{{ printf "%s%s" $url $target }}">{{ $id }}</a></li>
+      {{- end }}
+    </ul>
+  </details>
+{{- end }}
