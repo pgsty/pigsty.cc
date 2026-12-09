@@ -6,6 +6,14 @@ icon: fa-solid fa-clipboard-list
 categories: [参考]
 ---
 
+## 2026-12-09 {.update date="2026-12-09"}
+
+| 名称 | 旧版本 | 新版本 | 备注 |
+| --- | --- | --- | --- |
+| [lego](https://github.com/go-acme/lego/releases/tag/v5.9.0) | — | 5.9.0-1PGSTY | 新增 ACME 客户端。两种架构的 APT 和 YUM 仓库均已签名并建立索引，待发布至 CDN。 |
+
+沿用 Debian 和 Ubuntu 的包名 `lego`。从 v4 升级后，须先运行 `lego migrate` 迁移现有数据，并将续期任务改为 `lego run`。详见 [上游 CLI 迁移指南](https://go-acme.github.io/lego/migration/cli/)。
+
 ## 2026-11-23
 
 本批升级 10 个软件包，新增 2 个 cargo-pgrx 版本槽。24 个 DEB 和 24 个 RPM 已在本地签名仓库建立索引，APT 和 DNF 的两种架构均已验收。线上发布待办。
