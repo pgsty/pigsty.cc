@@ -11,7 +11,7 @@ categories: [概念]
 
 ## 概览
 
-Pigsty 的 PostgreSQL 集群带有开箱即用的高可用方案，由 [**Patroni**](/docs/patroni)、[**Etcd**](https://etcd.io/) 和 [**HAProxy**](http://www.haproxy.org/) 提供核心能力。
+Pigsty 的 PostgreSQL 集群带有开箱即用的高可用方案，由 [**Patroni**](https://doc.pg.center/patroni/zh/v4.1/)、[**Etcd**](https://etcd.io/) 和 [**HAProxy**](http://www.haproxy.org/) 提供核心能力。
 
 当您的 PostgreSQL 集群含有两个或更多实例时，您无需任何配置即拥有了硬件故障自愈的数据库高可用能力 —— 只要集群中有任意实例存活，集群就可以对外提供完整的服务，而客户端只要连接至集群中的任意节点，即可获得完整的服务，而无需关心主从拓扑变化。
 

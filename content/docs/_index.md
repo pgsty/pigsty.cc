@@ -163,6 +163,6 @@ OpenBao 密钥管理集群，提供统一的 KMS、自动解封、TLS 与快照�
 {{< card title="组件手册" link="/docs/pig/" icon="fa-solid fa-toolbox" >}}
 Pigsty 所用周边组件与工具的中文文档：包管理、高可用、连接池、备份与监控。
 
-[pig](/docs/pig/) [piglet](/docs/piglet/) [patroni](/docs/patroni/) [pgbouncer](/docs/pgbouncer/) [pgbackrest](/docs/pgbackrest/) [pg_exporter](/docs/pg_exporter/)
+[pig](/docs/pig/) [piglet](/docs/piglet/) [patroni](https://doc.pg.center/patroni/zh/v4.1/) [pgbouncer](https://doc.pg.center/pgbouncer/zh/v1.26/) [pgbackrest](https://doc.pg.center/pgbackrest/zh/v2.60/) [pg_exporter](/docs/pg_exporter/)
 {{< /card >}}
 {{< /cards >}}

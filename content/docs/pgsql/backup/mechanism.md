@@ -6,7 +6,7 @@ icon: fa-solid fa-gears
 categories: [任务]
 ---
 
-Pigsty 的备份恢复功能，最终都会落实为 [**pgBackRest**](/docs/pgbackrest/) 命令的执行。
+Pigsty 的备份恢复功能，最终都会落实为 [**pgBackRest**](https://doc.pg.center/pgbackrest/zh/v2.60/) 命令的执行。
 所以要真正掌握这套系统，需要理解两件事：**pgBackRest 本身的概念体系**（stanza、仓库、备份链、保留、时间线），
 以及 **Pigsty 各层封装如何映射到它**（参数如何变成命令行选项）。本页依次讲清这两部分。
 
@@ -24,8 +24,8 @@ Pigsty 将 stanza 直接映射为集群名 [**`pg_cluster`**](/docs/pgsql/param#
 
 Stanza 记录着源集群的 system-id 与主版本号，写入备份前会核对身份 —— 这正是
 [**克隆集群**](/docs/pgsql/backup/cluster) 后需要 `stanza-upgrade` 善后的原因。
-Stanza 由 [**`stanza-create`**](/docs/pgbackrest/command/stanza-create) 创建（Pigsty 在集群初始化时自动完成），
-版本升级后用 [**`stanza-upgrade`**](/docs/pgbackrest/command/stanza-upgrade) 更新。
+Stanza 由 [**`stanza-create`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/stanza-create/) 创建（Pigsty 在集群初始化时自动完成），
+版本升级后用 [**`stanza-upgrade`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/stanza-upgrade/) 更新。
 
 ### 仓库：备份存放在哪里
 
@@ -56,7 +56,7 @@ pgBackRest 支持三种备份类型，后两种依赖前面的备份构成 **备
 `repo1-retention-full-type`（`count` 按份数 / `time` 按天数）控制全量备份的保留；
 全量备份过期时，依附它的差异/增量备份与对应的 WAL 归档一并清除。
 Pigsty 默认启用 `expire-auto`，每次备份完成后自动执行过期清理，也可用
-[**`expire`**](/docs/pgbackrest/command/expire) 命令手动触发。
+[**`expire`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/expire/) 命令手动触发。
 
 `time` 表示 **最短时间窗口**，不是“只保留最近 N 天内的全量备份”。只有在仓库中还存在另一份年龄达到 N 天的全量备份时，
 更老的全量备份才会过期。因此 `retention_full: 14` 配合每周全备，稳态会保留三条全量备份链，恢复窗口约为 14～21 天。
@@ -64,8 +64,8 @@ Pigsty 默认启用 `expire-auto`，每次备份完成后自动执行过期清�
 ### WAL 归档：保留下来的历史
 
 PostgreSQL 的 `archive_command` 在每个 WAL 段写满（或 `archive_timeout` 超时）后触发，
-Pigsty 将其配置为 [**`archive-push`**](/docs/pgbackrest/command/archive-push)，把 WAL 推入仓库；
-恢复时则由 `restore_command` 调用 [**`archive-get`**](/docs/pgbackrest/command/archive-get) 按需拉取。
+Pigsty 将其配置为 [**`archive-push`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/archive-push/)，把 WAL 推入仓库；
+恢复时则由 `restore_command` 调用 [**`archive-get`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/archive-get/) 按需拉取。
 Pigsty 启用了异步归档（`archive-async=y`），经由 `/pg/spool` 假脱机目录批量推送，避免归档拖慢主库。
 
 ### 时间线：分叉的历史
@@ -76,7 +76,7 @@ Pigsty 启用了异步归档（`archive-async=y`），经由 `/pg/spool` 假脱�
 
 ### 恢复机制：restore 命令做了什么
 
-理解 [**`restore`**](/docs/pgbackrest/command/restore) 命令的行为，就理解了 PITR 的执行过程。它做两件事：
+理解 [**`restore`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/restore/) 命令的行为，就理解了 PITR 的执行过程。它做两件事：
 
 1. **重建数据目录**：从备份集还原数据文件。带 `--delta` 选项（Pigsty 默认启用）时执行增量还原 ——
    校验现有文件，只重写与备份不一致的部分，大幅缩短大库的还原时间。
@@ -174,7 +174,7 @@ stanza: pg-meta
 | 集群编排 | `pg_pitr` + `pgsql-pitr.yml`                         | 编排整个集群的恢复：暂停 HA → 停库 → 渲染配置并调用 `pgbackrest restore` → 输出控制信息 → 清理 etcd → 拉起 HA |
 | 实例编排 | [**`pig pitr`**](/docs/pig/pitr)                     | 单节点编排：预检 → 停 Patroni/PG → 调用 `pgbackrest restore` → 可选启动 PG，Patroni 保持停止 |
 | 命令原语 | [**`pig pb`**](/docs/pig/pb) / `pb` 别名 / `pg-backup` | 自动填充 `--stanza` 与 DBSU 身份，转发给 pgbackrest 对应子命令                               |
-| 底层引擎 | [**`pgbackrest`**](/docs/pgbackrest/)                | 读取 `/etc/pgbackrest/pgbackrest.conf`，实际执行备份/归档/恢复                            |
+| 底层引擎 | [**`pgbackrest`**](https://doc.pg.center/pgbackrest/zh/v2.60/)                | 读取 `/etc/pgbackrest/pgbackrest.conf`，实际执行备份/归档/恢复                            |
 {.full-width .wide .expand}
 
 ### 命令原语层
@@ -229,7 +229,7 @@ Pigsty 恢复接口的每个参数，都对应一个 pgbackrest 选项 —— �
 
 [**`pgbackrest_repo`**](/docs/pgsql/param#pgbackrest_repo) 中被 [**`pgbackrest_method`**](/docs/pgsql/param#pgbackrest_method)
 选中的仓库定义，会按简单规则渲染进 `/etc/pgbackrest/pgbackrest.conf`：
-键名的下划线替换为连字符，加上 `repo1-` 前缀 —— 因此 [**pgBackRest 支持的仓库级配置项**](/docs/pgbackrest/configuration)
+键名的下划线替换为连字符，加上 `repo1-` 前缀 —— 因此 [**pgBackRest 支持的仓库级配置项**](https://doc.pg.center/pgbackrest/zh/v2.60/configuration/)
 可以直接写入参数：
 
 ```yaml
@@ -305,6 +305,6 @@ pgBackRest 组件在 [**`pgsql.yml`**](/docs/pgsql/playbook/#pgsqlyml) 剧本中
 ### 监控
 
 每个节点运行 `pgbackrest_exporter` 服务（端口 [**`pgbackrest_exporter_port`**](/docs/pgsql/param#pgbackrest_exporter_port)：`9854`），
-将备份状态导出为监控指标（参见 [**pgBackRest 监控指标**](/docs/pgbackrest/metric)）。
+将备份状态导出为监控指标（参见 [**pgBackRest 监控指标**](https://doc.pg.center/pgbackrest/zh/v2.60/metric/)）。
 可通过 [**`pgbackrest_exporter_options`**](/docs/pgsql/param#pgbackrest_exporter_options) 定制，
 或将 [**`pgbackrest_exporter_enabled`**](/docs/pgsql/param#pgbackrest_exporter_enabled) 设为 `false` 禁用。

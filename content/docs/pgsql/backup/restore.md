@@ -277,7 +277,7 @@ pig pitr -t "..." --plan                # 只显示执行计划，不实际执�
 ## 原语：pig pb restore
 
 对于 **不由 Patroni 托管** 的实例（或已明确停管的场景），可以使用最底层的恢复原语 ——
-它是 [**`pgbackrest restore`**](/docs/pgbackrest/command/restore) 的直接封装，自动处理 stanza、DBSU 与时间格式，
+它是 [**`pgbackrest restore`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/restore/) 的直接封装，自动处理 stanza、DBSU 与时间格式，
 执行前显示恢复计划并要求确认：
 
 ```bash

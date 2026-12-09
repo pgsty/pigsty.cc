@@ -11,7 +11,7 @@ categories: [任务]
 
 - **`pig pb`**：[**pig 命令行工具**](/docs/pig/pb) 的封装 —— 自动检测 stanza、自动切换 DBSU 身份、带安全检查，**推荐使用**
 - **`pb`**：登录 shell 的别名函数，自动填充 `--stanza` 后转发给 pgbackrest
-- **`pgbackrest`**：原生命令，完整选项参阅 [**pgBackRest 命令参考**](/docs/pgbackrest/command/)
+- **`pgbackrest`**：原生命令，完整选项参阅 [**pgBackRest 命令参考**](https://doc.pg.center/pgbackrest/zh/v2.60/command/)
 
 
 --------
@@ -20,17 +20,17 @@ categories: [任务]
 
 | pig 命令                           |  别名  | 对应 pgbackrest 命令                                                | 说明                                                                      |
 |:---------------------------------|:----:|:----------------------------------------------------------------|:------------------------------------------------------------------------|
-| `pig pb info`                    | `i`  | [**`info`**](/docs/pgbackrest/command/info)                     | 查看备份与归档状态                                                               |
+| `pig pb info`                    | `i`  | [**`info`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/info/)                     | 查看备份与归档状态                                                               |
 | `pig pb list`                    | `ls` | —                                                               | 列出仓库中的 stanza 与备份                                                       |
-| `pig pb backup [full/diff/incr]` | `b`  | [**`backup`**](/docs/pgbackrest/command/backup)                 | 执行备份（自动检查主库角色）                                                          |
-| `pig pb restore`                 | `r`  | [**`restore`**](/docs/pgbackrest/command/restore)               | 恢复（显示计划并确认，详见 [**恢复操作**](/docs/pgsql/backup/restore/#原语pig-pb-restore)） |
-| `pig pb expire`                  | `e`  | [**`expire`**](/docs/pgbackrest/command/expire)                 | 按保留策略清理过期备份（`--plan` 预览）                                                |
-| `pig pb create`                  | `c`  | [**`stanza-create`**](/docs/pgbackrest/command/stanza-create)   | 创建 stanza                                                               |
-| `pig pb upgrade`                 | `u`  | [**`stanza-upgrade`**](/docs/pgbackrest/command/stanza-upgrade) | 升级 stanza（版本升级或克隆善后）                                                    |
-| `pig pb delete`                  | `d`  | [**`stanza-delete`**](/docs/pgbackrest/command/stanza-delete)   | 删除 stanza 及其全部备份                                                        |
-| `pig pb check`                   | `ck` | [**`check`**](/docs/pgbackrest/command/check)                   | 校验备份配置与归档链路                                                             |
-| `pig pb start`                   | `up` | [**`start`**](/docs/pgbackrest/command/start)                   | 恢复 pgbackrest 操作                                                        |
-| `pig pb stop`                    | `dw` | [**`stop`**](/docs/pgbackrest/command/stop)                     | 暂停 pgbackrest 操作                                                        |
+| `pig pb backup [full/diff/incr]` | `b`  | [**`backup`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/backup/)                 | 执行备份（自动检查主库角色）                                                          |
+| `pig pb restore`                 | `r`  | [**`restore`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/restore/)               | 恢复（显示计划并确认，详见 [**恢复操作**](/docs/pgsql/backup/restore/#原语pig-pb-restore)） |
+| `pig pb expire`                  | `e`  | [**`expire`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/expire/)                 | 按保留策略清理过期备份（`--plan` 预览）                                                |
+| `pig pb create`                  | `c`  | [**`stanza-create`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/stanza-create/)   | 创建 stanza                                                               |
+| `pig pb upgrade`                 | `u`  | [**`stanza-upgrade`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/stanza-upgrade/) | 升级 stanza（版本升级或克隆善后）                                                    |
+| `pig pb delete`                  | `d`  | [**`stanza-delete`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/stanza-delete/)   | 删除 stanza 及其全部备份                                                        |
+| `pig pb check`                   | `ck` | [**`check`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/check/)                   | 校验备份配置与归档链路                                                             |
+| `pig pb start`                   | `up` | [**`start`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/start/)                   | 恢复 pgbackrest 操作                                                        |
+| `pig pb stop`                    | `dw` | [**`stop`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/stop/)                     | 暂停 pgbackrest 操作                                                        |
 | `pig pb log [list/show/tail]`    | `l`  | —                                                               | 查看 pgbackrest 日志                                                        |
 {.full-width .wide .expand}
 
@@ -116,7 +116,7 @@ pig pb list      # 列出仓库中所有 stanza
 它与最早的全量备份共同描述 [**恢复窗口**](/docs/concept/pitr/mechanism/#恢复窗口)。
 
 监控系统同样提供备份状态的持续观测：`pgbackrest_exporter`（端口 `9854`）导出的
-[**指标**](/docs/pgbackrest/metric) 覆盖最近备份时间、类型、大小与错误状态，可直接用于告警。
+[**指标**](https://doc.pg.center/pgbackrest/zh/v2.60/metric/) 覆盖最近备份时间、类型、大小与错误状态，可直接用于告警。
 
 
 --------

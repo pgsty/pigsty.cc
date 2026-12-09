@@ -133,7 +133,7 @@ menus:
   - identifier: docs-docs-pgbouncer
     parent: docs
     name: PgBouncer
-    url: /docs/pgbouncer/
+    url: https://doc.pg.center/pgbouncer/zh/v1.26/
     weight: 90
     params:
       icon: fas fa-baseball
@@ -142,7 +142,7 @@ menus:
   - identifier: docs-docs-patroni
     parent: docs
     name: Patroni
-    url: /docs/patroni/
+    url: https://doc.pg.center/patroni/zh/v4.1/
     weight: 100
     params:
       icon: fas fa-yin-yang
@@ -151,7 +151,7 @@ menus:
   - identifier: docs-docs-pgbackrest
     parent: docs
     name: pgBackRest
-    url: /docs/pgbackrest/
+    url: https://doc.pg.center/pgbackrest/zh/v2.60/
     weight: 110
     params:
       icon: fas fa-couch
