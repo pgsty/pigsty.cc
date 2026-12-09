@@ -36,13 +36,15 @@ cd ~/pigsty
 - 使用 IP 地址替换配置模板中的占位符 **`10.10.10.10`**，并将其配置为 [**`admin_ip`**](/docs/infra/param#admin_ip) 参数的值。
 - 检测当前区域，将 [**`region`**](/docs/infra/param#region) 设置为 **`default`** （全球默认仓库）或 **`china`** （使用中国镜像仓库）
 - 针对小微实例（vCPU < 4），为 [**`node_tune`**](/docs/node/param#node_tune) 和 [**`pg_conf`**](/docs/pgsql/param#pg_conf) 参数使用 **`tiny`** 参数模板，优化资源使用。
-- 如果指定了 **`-v`** PG 大版本，将 [**`pg_version`**](/docs/pgsql/param#pg_version) 与模板中的 `pg18-*` 包组别名切换到对应大版本；`mssql`、`polar`、`pg19` 是固定内核模板，不执行该替换。
+- 如果指定了 **`-v`** PG 大版本，将 [**`pg_version`**](/docs/pgsql/param#pg_version) 与模板中的 `pg18-*` 包组别名切换到对应大版本；`polar`、`pg19` 是固定内核模板，不执行该替换。
 - 如果指定了 **`-g`** 参数，将配置向导识别的默认密码替换为随机生成的强密码；仍需按 [**默认凭证清单**](/docs/concept/sec/compliance#默认凭证清单) 检查未覆盖的凭据。（**强烈推荐**）
 - 当 PG 大版本 ≥ 17 时优先使用内置的 **`C.UTF-8`** Locale，次选由操作系统支持的 **`C.UTF-8`**。
 - 检测当前环境中，用于执行部署的核心依赖 **`ansible`** 是否可用
 - 同时检测部署目标节点是否 ssh 可达，并可以使用 sudo 执行命令。（**`-s`** 跳过）
 
 
+
+`fat` 的 `-v` 接受 15–18，`fork/mssql` 接受 17/18，`fork/ivory` 与 `fork/pgtde` 接受 18/19，`fork/halo` 只接受 19。显式指定其他大版本会在探测主机之前报错。
 
 -----------------
 
@@ -66,7 +68,7 @@ cd ~/pigsty
 ./configure -v 18                 # 使用 PostgreSQL 18（默认）
 ./configure -v 16                 # 使用 PostgreSQL 16
 ./configure -c rich -v 15         # rich 模板 + PG 15
-./configure -c pg19               # 使用专用 PostgreSQL 19 Beta 模板
+./configure -c pg19               # 使用专用 PostgreSQL 19 稳定版模板
 
 # 区域与代理
 ./configure -r china              # 使用中国镜像源
@@ -113,7 +115,7 @@ cd ~/pigsty
 |:------------------------|:------------------------------------------------------------------|
 | `-c, --conf`            | 选择模板，裸名称如 `full` 按序查找，显式路径如 `ha/full` 直接定位                   |
 | `-i, --ip`              | 用指定 IP 替换配置模板中的占位符 `10.10.10.10`                                  |
-| `-v, --version`         | 指定 PostgreSQL 大版本号（14-19）；PG19 为 Beta，建议直接使用 `pg19` 模板            |
+| `-v, --version`         | 指定 PostgreSQL 大版本号（14-19）；PG19 使用稳定的 `pgsql` 仓库            |
 | `-r, --region`          | 设置软件仓库镜像区域：`default`（默认）、`china`（中国镜像）、`europe`（欧洲镜像）             |
 | `-o, --output`          | 指定输出文件路径，默认为 `pigsty.yml`；相对路径基于 Pigsty 目录，绝对路径原样使用               |
 | `-s, --skip`            | 跳过 IP 探测、目标节点 SSH/Sudo 检查与实质 IP 替换，保留 `10.10.10.10` 占位符           |
@@ -313,7 +315,7 @@ conf/ → conf/ha/ → conf/fork/ → conf/app/ → conf/demo/ → conf/build/
 |  `slim`  | 精简版：仅 PostgreSQL + ETCD，无监控基础设施               |
 |  `fat`   | 完整版：rich 基础上安装更多扩展                            |
 | `pgsql`  | 纯 PostgreSQL 模板                               |
-|  `pg19`  | PostgreSQL 19 Beta 单节点试用模板                    |
+|  `pg19`  | PostgreSQL 19 单节点模板，含 PostGIS 与 pgvector                    |
 | `infra`  | 纯基础设施模板                                       |
 {.full-width}
 
@@ -347,7 +349,6 @@ conf/ → conf/ha/ → conf/fork/ → conf/app/ → conf/demo/ → conf/build/
 |   `app/immich`   | Immich 相册与视频管理配置   |
 | `app/jumpserver` | JumpServer 堡垒机配置   |
 | `app/discourse`  | Discourse 社区论坛配置   |
-|    `app/silo`    | 独立 Silo 对象存储应用配置   |
 {.full-width .wide .expand}
 
 ### 特殊内核模板/模式
@@ -384,6 +385,7 @@ OpenHalo 使用 `halo` 或 `fork/halo`；其内部配置值仍为 `pg_mode: mysq
 | `demo/redis`  | Redis 主从、哨兵与原生集群演示     |
 | `demo/minio`  | Silo 多节点多盘集群演示         |
 | `demo/kafka`  | Kafka KRaft 开发与安全集群演示  |
+| [**`demo/vault`**](/docs/conf/vault/) | 一个管理节点、三个 OpenBao Raft 成员与一个 VIP |
 | `demo/mysql`  | 原生 MySQL 8.4 试点演示      |
 | `demo/remote` | 远程 PostgreSQL/RDS 监控示例 |
 |  `demo/saas`  | 传统单节点 SaaS 组件组合示例      |

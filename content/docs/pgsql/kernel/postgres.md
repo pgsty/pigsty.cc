@@ -9,7 +9,7 @@ categories: [概念]
 
 [PostgreSQL](https://www.postgresql.org/) 是世界上最先进和最受欢迎的开源数据库。
 
-默认安装 PostgreSQL 18（当前发布基线为 `18.7`），支持 PostgreSQL 14 ~ 18，并提供 {{< param pgext_count >}} 个 PG 扩展。
+默认安装 PostgreSQL 18，v4.7 的小版本基线为 `18.7`。EL8 提供 PG15–18，其他受支持平台提供 PG15–19。已打包的 {{< param pgext_count >}} 个扩展中，各扩展可用的系统和大版本见 [**扩展矩阵**](https://pgext.cloud/matrix)。
 
 
 ------
@@ -65,11 +65,11 @@ pg-meta:
 
 ```bash
 ./configure -c pgsql            # 默认就是 postgresql 18，无需显式指定
+./configure -c pgsql -v 19      # 使用 PostgreSQL 19（EL9/10、Debian 12/13、Ubuntu 22/24/26）
 ./configure -c pgsql -v 18      # 显式指定 postgresql 18
 ./configure -c pgsql -v 17      # 使用 postgresql 17
 ./configure -c pgsql -v 16      # 使用 postgresql 16
 ./configure -c pgsql -v 15      # 使用 postgresql 15
-./configure -c pgsql -v 14      # 使用 postgresql 14
 ```
 
 `-v` 用于生成新部署的配置，不会升级已有数据目录。已有集群需要切换主版本时，请按 [**PostgreSQL 大版本升级**](/docs/pgsql/admin/upgrade/) 流程规划兼容性检查、备份与迁移。

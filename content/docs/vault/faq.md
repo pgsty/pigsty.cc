@@ -57,7 +57,7 @@ VAULT 使用 Raft 共识，超过半数（包括正好一半）的成员不可�
 - 需要重新获取密钥的操作会失败：例如 `pg_tde` 加密的 PostgreSQL 重启，或者 KES 需要获取新的数据密钥时；
 - 业务应用的机密读取与加解密请求都会失败。
 
-因此，生产环境中 VAULT 的可用性应当不低于依赖它的数据库。VAULT 的告警 `VaultDown` 与 `VaultNoLeader` 都是 CRIT 级别。
+因此，生产环境中 VAULT 的可用性应当不低于依赖它的数据库。VAULT 的告警 `VaultDown`、`VaultVipDown` 与 `VaultNoLeader` 都是 CRIT 级别。
 
 
 
@@ -140,7 +140,7 @@ failed to read environment: Error loading CA File: open /etc/openbao/tls/ca.crt:
 
 ## 为什么指标抓取不需要令牌，又为什么走 HTTPS？
 
-OpenBao 的 `/v1/sys/metrics` 默认需要令牌。VAULT 在节点 IP 的监听器上开启了 `unauthenticated_metrics_access`，这样监控系统不需要持有任何 VAULT 凭据；回环地址的监听器则不开放免认证的指标访问。
+OpenBao 的 `/v1/sys/metrics` 默认需要令牌。VAULT 在监听器上开启了 `unauthenticated_metrics_access`，这样监控系统不需要持有任何 VAULT 凭据。
 指标中只包含计数与状态，不包含任何机密内容。
 
 OpenBao 的监听器只提供 TLS，指标与业务 API 共用 `8200` 端口。为了指标单独开放一个明文端口既增加暴露面，也没有必要，因此 VictoriaMetrics 直接使用 Pigsty CA 通过 HTTPS 抓取。
@@ -170,7 +170,7 @@ OpenBao 的监听器只提供 TLS，指标与业务 API 共用 `8200` 端口。�
 Raft 的 leader 依靠心跳维持任期，心跳超时就会触发重新选举。常见原因是成员之间网络抖动、磁盘延迟过高，或者宿主机负载过高导致进程长时间得不到调度（在资源超卖的虚拟机上尤其常见）。
 
 可以在 Vault Overview 面板的 **Leader Elections**、**Follower Last Heartbeat** 与 **Raft Commit Time** 中观察选举次数、心跳间隔与提交延迟，再结合节点的 CPU、磁盘与网络监控定位原因。
-偶尔的 leader 切换不会影响数据一致性，HAProxy 入口会自动转向新的 active 成员。
+偶尔的 leader 切换不会影响数据一致性，standby 会把请求转发给新的 active 成员。
 
 
 
@@ -179,7 +179,7 @@ Raft 的 leader 依靠心跳维持任期，心跳超时就会触发重新选举�
 
 ## 审计日志在哪里？
 
-每个成员都启用了文件审计设备，审计日志写入本地的 `/var/log/openbao/audit.log`，由 logrotate 每天轮转、保留 7 份。审计日志中的敏感字段会由 OpenBao 进行 HMAC 处理。
+每个成员都启用了文件审计设备，审计日志写入本地的 `/var/log/openbao/audit.log`，由 logrotate 每天轮转，默认保留 7 天，可以通过 [`vault_audit_retention`](/docs/vault/param#vault_audit_retention) 调整。审计日志中的敏感字段会由 OpenBao 进行 HMAC 处理。
 
 standby 将业务请求转发给 active，由 active 记录审计；尚未担任过 active 的成员可能还没有 `audit.log`，这不表示审计配置失效。
 

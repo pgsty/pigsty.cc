@@ -57,10 +57,12 @@ Pigsty 默认从互联网上游 [**安装**](/docs/setup/install/) 所需软件�
 如果跳板机能够访问互联网，也可以在解压源码后直接运行内置辅助脚本 [**`bin/get-pkg`**](https://github.com/pgsty/pigsty/blob/main/bin/get-pkg) 自动识别当前系统或按指定平台下载离线包到 `/var/tmp/pkg.tgz`：
 
 ```bash
-bin/get-pkg                                   # 自动探测当前系统架构，从 GitHub 下载 v4.6.0 离线包到 /var/tmp/pkg.tgz
-bin/get-pkg -c                                # 从中国镜像 CDN（repo.pigsty.cc）下载当前系统离线包
-bin/get-pkg -c -o el9.x86_64 -p /var/tmp/pkg.tgz  # 下载指定系统与架构的离线包
+bin/get-pkg -v v4.6.0                                   # 自动探测当前系统架构，从 GitHub 下载 v4.6.0 离线包到 /var/tmp/pkg.tgz
+bin/get-pkg -v v4.6.0 -c                                # 从中国镜像 CDN（repo.pigsty.cc）下载当前系统离线包
+bin/get-pkg -v v4.6.0 -c -o el9.x86_64 -p /var/tmp/pkg.tgz  # 下载指定系统与架构的离线包
 ```
+
+v4.7 源码中的 `bin/get-pkg` 默认版本是 `v4.7.0`。以上命令显式选择已发布的 `v4.6.0` 归档。请配套使用该版本源码、运行系统和 CPU 架构。
 
 发布页面同时提供源码包、`checksums` 校验文件及对应的 `.asc` GPG 签名，每个发布资产也在 [**GitHub 发布页面**](https://github.com/pgsty/pigsty/releases/tag/v4.6.0) 展示 SHA-256 摘要；验证方法详见 [**GPG 签名**](/docs/repo/gpg/#github-发布资产验证)。旧版离线包可从 [**历史发布页面**](https://github.com/pgsty/pigsty/releases) 获取。
 

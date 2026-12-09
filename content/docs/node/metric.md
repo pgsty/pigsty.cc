@@ -637,7 +637,7 @@ categories: [参考]
 | `node:env:cpu_usage_5m` | `avg_over_time(node:env:cpu_usage[5m])` |
 | `node:env:cpu_usage_15m` | `avg_over_time(node:env:cpu_usage[15m])` |
 | `node:cpu:sched_timeslices_rate1m` | `rate(node_schedstat_timeslices_total[1m])` |
-| `node:ins:sched_timeslices_rate1m` | `sum without (cpu) (node:cpu:sched_timeslices)` |
+| `node:ins:sched_timeslices_rate1m` | `sum without (cpu) (node:cpu:sched_timeslices_rate1m)` |
 | `node:cpu:sched_wait_rate1m` | `rate(node_schedstat_waiting_seconds_total[1m])` |
 | `node:ins:sched_wait_rate1m` | `avg without (cpu) (node:cpu:sched_wait_rate1m)` |
 | `node:ins:forks_rate1m` | `rate(node_forks_total[1m])` |

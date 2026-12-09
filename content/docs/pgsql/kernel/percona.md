@@ -9,9 +9,7 @@ categories: [概念]
 
 [Percona Postgres](https://www.percona.com/postgresql/software/postgresql-distribution) 是一个带有 [`pg_tde`](https://docs.percona.com/pg-tde/index.html)（透明数据加密）扩展的补丁 Postgres 内核。
 
-Pigsty 从 v4.4.0 起将 Percona PostgreSQL 打包到私有前缀 `/usr/pgtde-$v`（PostgreSQL 18 对应 `/usr/pgtde-18`，当前包基线为 Percona Server for PostgreSQL `18.6.1`，含 `pg_tde 2.2.2`）。`pgtde` 包别名会同时安装内核包
-与 contrib 包，其中包含 `pg_tde`、PostGIS、pgvector、wal2json、pg_repack、
-pgaudit、pg_stat_monitor 等常用组件。
+`fork/pgtde` 默认安装 Percona Server for PostgreSQL 19.0.1（PG19，`pg_tde` 2.3）。需要 PG18 时使用 `./configure -c fork/pgtde -v 18`；在 EL8 上请选择 PG18。内核与 contrib 安装在 `/usr/pgtde-$v`，模板通过 `pgsql` 仓库获取配套包。
 
 - [Percona 透明数据加密（TDE）性能测试](https://andreas.scherbaum.la/post/2025-06-30_performance-test-for-percona-transparent-data-encryption-tde/)
 
@@ -20,10 +18,10 @@ pgaudit、pg_stat_monitor 等常用组件。
 
 ## 快速开始
 
-使用 Pigsty [**标准安装流程**](/docs/setup/install)，配合 [`fork/pgtde`](/docs/conf/pgtde/) 配置模板（[`conf/fork/pgtde.yml`](https://github.com/pgsty/pigsty/blob/main/conf/fork/pgtde.yml)，`-c pgtde` 与 `-c fork/pgtde` 等价）：
+使用 Pigsty [**v4.7 源码安装**](/docs/deploy/install/#source-v47)，配合 [`fork/pgtde`](/docs/conf/pgtde/) 配置模板（[`conf/fork/pgtde.yml`](https://github.com/pgsty/pigsty/blob/main/conf/fork/pgtde.yml)，`-c pgtde` 与 `-c fork/pgtde` 等价）：
 
 ```bash
-curl -fsSL https://repo.pigsty.io/get | bash; cd ~/pigsty;
+cd ~/pigsty
 ./configure -c fork/pgtde # 使用 Percona PostgreSQL 内核
 ./deploy.yml              # 部署 Pigsty 核心链路与 Percona PostgreSQL
 ```
@@ -42,6 +40,7 @@ pg-meta:
     10.10.10.10: { pg_seq: 1, pg_role: primary }
   vars:
     pg_mode: pgtde
+    pg_version: 19
     pg_cluster: pg-meta
     pg_users:
       - { name: dbuser_meta ,password: DBUser.Meta   ,pgbouncer: true ,roles: [dbrole_admin   ] ,comment: pigsty admin user }
@@ -69,7 +68,7 @@ pg-meta:
 
 ## 可用扩展
 
-以下列出部分非 Contrib 扩展供参考；实际可用性与版本请在目标实例上 [**查询确认**](/docs/pgsql/kernel/#版本)。
+下表为早期 PG18 包的示例。请在目标实例 [**查询当前版本**](/docs/pgsql/kernel/#版本)。
 
 | 扩展名                                                                 | 版本号     | 说明                                                                                                                                                                                                                                                        |
 |:--------------------------------------------------------------------|:--------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -93,7 +92,7 @@ pg-meta:
 ## 关键特性
 
 - **透明数据加密**：使用 pg_tde 扩展提供静态数据加密
-- **PostgreSQL 18 兼容**：基于 Percona PostgreSQL 18 包集
+- **内核版本**：PG19 或 PG18，依目标平台选择。
 - **企业级扩展**：包含 pgaudit、pg_stat_monitor 等企业级功能
 - **完整生态**：支持 pgvector、PostGIS 等流行扩展
 

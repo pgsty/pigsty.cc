@@ -17,6 +17,8 @@ Pigsty 原生支持 Citus。这是一个基于原生 PostgreSQL 内核的分布�
 
 ## 安装
 
+截至 2026-12-05，PG15 对应 Citus **13.6.0**，PG16 对应 **14.4.1**，PG17–19 对应 **15.0.0**。`citus` 与 `citus_columnar` 都缺少从 `14.3-1` 到 `15.0-1` 的直接 SQL 升级路径。升级前请检查数据库内的扩展版本与可用路径。[**Citus 软件包及升级说明**](/ext/e/citus/)
+
 Citus 是一个 PostgreSQL [扩展插件](/docs/pgsql/ext/)，可以按照标准插件安装的流程，在原生 PostgreSQL 集群上加装启用。
 
 ```bash

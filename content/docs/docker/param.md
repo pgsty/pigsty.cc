@@ -1,12 +1,12 @@
 ---
 title: 参数列表
 weight: 4220
-description: DOCKER 模块提供了 8 个配置参数
+description: DOCKER 模块提供了 9 个配置参数
 icon: fa-solid fa-sliders
 categories: [参考]
 ---
 
-DOCKER 模块提供了 8 个配置参数。
+DOCKER 模块提供了 9 个配置参数。
 
 
 ## 参数概览
@@ -19,11 +19,12 @@ DOCKER 模块提供了 8 个配置参数。
 | [`docker_data`](#docker_data)                         |   `path`   | `G/C/I`  | Docker 数据目录，默认为 `/data/docker`             |
 | [`docker_storage_driver`](#docker_storage_driver)     |   `enum`   | `G/C/I`  | Docker 存储驱动，默认为 `overlay2`                 |
 | [`docker_cgroups_driver`](#docker_cgroups_driver)     |   `enum`   | `G/C/I`  | Docker CGroup 文件系统驱动：cgroupfs,systemd      |
+| [`docker_firewall_backend`](#docker_firewall_backend) | `enum` | `C` | Docker 防火墙后端，默认为 `auto` |
 | [`docker_registry_mirrors`](#docker_registry_mirrors) | `string[]` | `G/C/I`  | Docker 仓库镜像列表                              |
 | [`docker_exporter_port`](#docker_exporter_port)       |   `port`   |   `G`    | Docker 监控指标导出端口，默认为 `9323`                 |
 | [`docker_image`](#docker_image)                       | `string[]` | `G/C/I`  | Docker 待拉取的镜像列表，默认为空列表                     |
 | [`docker_image_cache`](#docker_image_cache)           |   `path`   | `G/C/I`  | Docker 待导入的镜像压缩包路径，默认为 `/tmp/docker/*.tgz` |
-{.full-width}
+{.full-width .wide .expand}
 
 
 您可以使用 [`docker.yml`](https://github.com/pgsty/pigsty/blob/main/docker.yml) 剧本，在节点上安装并启用 Docker。
@@ -36,6 +37,7 @@ docker_enabled: false             # 在当前节点启用 Docker？
 docker_data: /data/docker         # Docker 数据目录，默认为 /data/docker
 docker_storage_driver: overlay2   # Docker 存储驱动，可选 zfs, btrfs 等
 docker_cgroups_driver: systemd    # Docker CGroup 驱动：cgroupfs 或 systemd
+docker_firewall_backend: auto     # auto, iptables, nftables, none
 docker_registry_mirrors: []       # Docker 镜像仓库加速列表
 docker_exporter_port: 9323        # Docker 监控指标导出端口，默认 9323
 docker_image: []                  # Docker 启动后待拉取的镜像列表
@@ -91,6 +93,13 @@ Docker 使用的 CGroup FS 驱动，可以是 `cgroupfs` 或 `systemd`，默认�
 
 
 
+
+
+### `docker_firewall_backend`
+
+集群级枚举参数，默认 `auto`。在 EL 10 及以上选择 `nftables`，其他平台使用 Docker 引擎的默认后端。显式指定 `iptables` 或 `nftables` 需要 Docker Engine 29 及以上版本。`none` 或空字符串让引擎自行选择。
+
+使用 `nftables` 时，角色会启用 IPv4 转发。已有自定义 `DOCKER-USER` 规则的主机可先设置 `none`，待规则迁移后再切换。
 
 
 ### `docker_registry_mirrors`

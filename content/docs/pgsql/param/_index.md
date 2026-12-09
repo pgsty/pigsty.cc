@@ -1,7 +1,7 @@
 ---
 title: 参数列表
 weight: 2000
-description: PGSQL 模块的 126 个配置参数，按 10 个参数组列出默认值、作用范围和示例。
+description: PGSQL 模块的 127 个配置参数，按 10 个参数组列出默认值、作用范围和示例。
 icon: fa-solid fa-sliders
 categories: [参考]
 ---
@@ -20,14 +20,14 @@ categories: [参考]
 ------------------------------
 
 
-按 CMDB 登记，PGSQL 的 126 个参数分属 10 组。
+按 CMDB 登记，PGSQL 的 127 个参数分属 10 组。
 
 | 参数组 | 参数数 | 功能 |
 |:---|---:|:---|
 | [`PG_ID`](#pg_id) | 11 | PostgreSQL 集群与实例的身份标识参数 |
 | [`PG_BUSINESS`](#pg_business) | 13 | 业务用户、数据库、服务与访问控制规则定义 |
 | [`PG_INSTALL`](#pg_install) | 10 | PostgreSQL 安装相关：版本、路径、软件包 |
-| [`PG_BOOTSTRAP`](#pg_bootstrap) | 38 | PostgreSQL 集群初始化引导：Patroni 高可用 |
+| [`PG_BOOTSTRAP`](#pg_bootstrap) | 39 | PostgreSQL 集群初始化引导：Patroni 高可用 |
 | [`PG_PROVISION`](#pg_provision) | 9 | PostgreSQL 集群模板置备：角色、权限、扩展 |
 | [`PG_BACKUP`](#pg_backup) | 5 | pgBackRest 备份与恢复配置 |
 | [`PG_PITR`](#pg_pitr-group) | 1 | 时间点恢复目标与选项 |
@@ -141,8 +141,9 @@ categories: [参考]
 | [`pg_lc_ctype`](#pg_lc_ctype)                       |   `enum`   |  `C`  | 数据库字符类型，默认为 `C`                                       |
 | [`pg_io_method`](#pg_io_method)                     |   `enum`   |  `C`  | PostgreSQL IO 方法：`auto`, `sync`, `worker`, `io_uring` |
 | [`pg_etcd_password`](#pg_etcd_password)             | `password` |  `C`  | 此 PostgreSQL 集群在 etcd 中使用的密码，默认使用集群名                  |
-| [`pgsodium_key`](#pgsodium_key)                     |  `string`  |  `C`  | pgsodium 加密主密钥，64 位十六进制数字，默认使用 sha256(pg_cluster)     |
-| [`pgsodium_getkey_script`](#pgsodium_getkey_script) |   `path`   |  `C`  | pgsodium 获取密钥脚本路径，默认使用模板中的 pgsodium_getkey            |
+| [`pg_ssl_groups`](#pg_ssl_groups) | `string` | `G/C` | PostgreSQL 18+ 的 TLS 密钥交换组，默认 `default` |
+| [`pg_secret_key`](#pg_secret_key)                   |  `string`  |  `C`  | 服务端加密根密钥（vault/pgsodium），64 位十六进制，默认 sha256(pg_cluster) |
+| [`pg_getkey_script`](#pg_getkey_script)             |   `path`   |  `C`  | 获取服务端根密钥脚本模板路径，默认使用模板中的 `pg-getkey`                 |
 {.full-width .wide .expand}
 
 --------
@@ -160,7 +161,7 @@ categories: [参考]
 | [`pg_reload`](#pg_reload)                         |    `bool`     |  `A`  | 更改 HBA 后，是否立即重载 postgres 配置          |
 | [`pg_default_hba_rules`](#pg_default_hba_rules)   |    `hba[]`    | `G/C` | postgres 基于主机的认证规则，全局 PG 默认 HBA      |
 | [`pgb_default_hba_rules`](#pgb_default_hba_rules) |    `hba[]`    | `G/C` | pgbouncer 默认的基于主机的认证规则，全局 PGB 默认 HBA |
-{.full-width}
+{.full-width .wide .expand}
 
 --------
 
@@ -173,7 +174,7 @@ categories: [参考]
 | [`pgbackrest_method`](#pgbackrest_method)           | `enum` |  `C`  | pgbackrest 使用的仓库：local,minio,等...        |
 | [`pgbackrest_init_backup`](#pgbackrest_init_backup) | `bool` |  `C`  | pgbackrest 初始化完成后是否立即执行全量备份？默认为 `true`   |
 | [`pgbackrest_repo`](#pgbackrest_repo)               | `dict` | `G/C` | pgbackrest 仓库定义                          |
-{.full-width}
+{.full-width .wide .expand}
 
 --------
 
@@ -182,7 +183,7 @@ categories: [参考]
 | 参数 | 类型 | 级别 | 说明 |
 |:---|:---:|:---:|:---|
 | [`pg_pitr`](#pg_pitr)                               | `dict` | `C/A` | 定义 PITR 时间点恢复目标、源仓库与恢复选项                 |
-{.full-width}
+{.full-width .wide .expand}
 
 --------
 
@@ -1070,8 +1071,9 @@ pg_encoding: UTF8                 # database cluster encoding, `UTF8` by default
 pg_locale: C                      # database cluster local, `C` by default
 pg_lc_collate: C                  # database cluster collate, `C` by default
 pg_lc_ctype: C                    # database character type, `C` by default
-#pgsodium_key: ""                 # pgsodium key, 64 hex digit, default to sha256(pg_cluster)
-#pgsodium_getkey_script: ""       # pgsodium getkey script path, pgsodium_getkey by default
+pg_ssl_groups: default            # TLS key exchange groups (PG18+)
+#pg_secret_key: ""                # server secret key (64 hex digits) for vault/pgsodium, default to sha256(pg_cluster)
+#pg_getkey_script: ""             # getkey script template path, `pg-getkey` by default (-> /pg/bin/pg-getkey)
 ```
 
 
@@ -1681,18 +1683,26 @@ PostgreSQL 的 IO 方法，默认为 `worker`。可选值包括：
 
 
 
-### `pgsodium_key`
+### `pg_ssl_groups`
 
-参数名称： `pgsodium_key`， 类型： `string`， 层次：`C`
+类型为 `string`，可在全局或集群层设置。新建 PostgreSQL 18 及以上集群时，Patroni 将所选配置写入 DCS。同一集群的所有成员共享该值。PostgreSQL 17 及以下和 `gpsql` 跳过此设置。
 
-用于 pgsodium 扩展的加密主密钥，由 64 位十六进制数字组成。
+- `default`、空字符串或 `null`：沿用 PostgreSQL 内置的 `X25519:prime256v1`。
+- `auto`：在 EL 9.7+、EL 10.1+、Debian 13+ 或 Ubuntu 26.04+ 的 `pgsql`、`citus` 集群启用混合后量子密钥交换，并允许传统客户端连接。若 `pg_parameters` 已设置 `ssl_groups` 或 `ssl_ecdh_curve`，则保留现有设置。
+- `pqtls` 要求 OpenSSL 3.5+。`nist` 选择 `prime256v1:secp384r1`。也可以直接填写区分大小写的 OpenSSL 组列表。
 
-默认不设置此参数，如果未指定，Pigsty 会使用 `sha256(pg_cluster)` 的值自动生成一个确定性的密钥。
+`auto` 按引导节点的操作系统版本选择配置。混合操作系统集群应指定所有成员均支持的组。已有集群通过 `patronictl edit-config` 修改 `ssl_groups`。
 
-[pgsodium](https://github.com/michelp/pgsodium) 是一个基于 libsodium 的 PostgreSQL 扩展，提供加密函数和透明列加密功能。
-如果您需要使用 pgsodium 的加密功能，建议显式指定一个安全的随机密钥，并妥善保管。
 
-生成随机密钥的命令示例：
+<a id="pgsodium_key"></a>
+
+### `pg_secret_key`
+
+参数名称： `pg_secret_key`（兼容旧名 `pgsodium_key`）， 类型： `string`， 层次：`C`
+
+供 [`supabase_vault`](/ext/e/supabase_vault/) 与 [`pgsodium`](/ext/e/pgsodium/) 等扩展使用的服务端加密根密钥，由 64 位十六进制数字组成，落地于 `/pg/conf/pg.key`。
+
+默认不设置此参数；如果未指定，Pigsty 会使用 `sha256(pg_cluster)` 的值自动生成一个确定性的密钥。在生产环境中使用 Supabase Vault 或 pgsodium 存储机密信息时，建议显式指定一个安全的随机密钥并妥善备份：
 
 ```bash
 openssl rand -hex 32   # 生成 64 位十六进制密钥
@@ -1700,15 +1710,17 @@ openssl rand -hex 32   # 生成 64 位十六进制密钥
 
 
 
-### `pgsodium_getkey_script`
+<a id="pgsodium_getkey_script"></a>
 
-参数名称： `pgsodium_getkey_script`， 类型： `path`， 层次：`C`
+### `pg_getkey_script`
 
-pgsodium 获取密钥脚本的路径，默认使用 Pigsty 模板中的 `pgsodium_getkey` 脚本。
+参数名称： `pg_getkey_script`， 类型： `path`， 层次：`C`
 
-此脚本用于在 PostgreSQL 启动时获取 pgsodium 的主密钥。该模板会被渲染至 `/pg/bin/pgsodium_getkey`，默认脚本读取 `/pg/conf/pgsodium.key` 文件中的密钥，文件不存在时回退输出 [`pgsodium_key`](#pgsodium_key) 的值。
+获取服务端根密钥的脚本模板路径，默认使用 Pigsty 模板中的 `pg-getkey` 脚本。升级已有清单时，请将自定义脚本设置从 `pgsodium_getkey_script` 改名为 `pg_getkey_script`。
 
-如果您有自定义的密钥管理需求（如使用 HashiCorp Vault、AWS KMS 等），可以提供自定义脚本路径。
+该模板会被渲染至 `/pg/bin/pg-getkey`。当 `pg_libs` 中预加载了 `supabase_vault` 或 `pgsodium` 时，Patroni 模板会自动将 `vault.getkey_script` / `pgsodium.getkey_script` 指向 `/pg/bin/pg-getkey`，在 PostgreSQL 启动时读取 `/pg/conf/pg.key` 中的根密钥。
+
+如果您有自定义的密钥管理需求（如对接 OpenBao / HashiCorp Vault、AWS KMS 等），可以提供自定义脚本模板路径。
 
 
 ## `PG_PROVISION`
@@ -1918,7 +1930,7 @@ pg_default_extensions: # default extensions to be created
   - { name: pg_repack }
 ```
 
-唯一的三方扩展是 `pg_repack`，这对于数据库维护很重要，所有其他扩展都是内置的 PostgreSQL Contrib 扩展插件。
+列表中的 `pg_repack` 是第三方扩展，其余均由 PostgreSQL Contrib 提供。IvorySQL 6.0（PG19）的默认列表省略 `pg_repack`，可以使用 PG19 的原生 `REPACK` 命令。
 
 监控相关的扩展默认安装在 `monitor` 模式中，该模式由 [`pg_default_schemas`](#pg_default_schemas) 创建。
 

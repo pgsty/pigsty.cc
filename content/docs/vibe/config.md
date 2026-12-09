@@ -130,19 +130,19 @@ npm_packages: []
 
 ```yaml
 claude_enabled: true
-claude_package: claude
+claude_package: claude-code
 claude_env:
   ANTHROPIC_API_KEY: sk-ant-xxx
 ```
 
-`claude_install` 通过系统包管理器（APT/YUM）从 `pigsty-infra` 软件源安装 `claude_package`（默认为 `claude`；软件源中亦提供新官方包名 `claude-code`，可按需覆盖 `claude_package: claude-code`）。
+从 `pigsty-infra` 安装 `claude-code`。使用默认包名时，`claude_install` 会先移除旧 `claude` 包。
 
 生成与维护的文件（位于 `~<node_user>/` 下，权限 `0600`）：
 
 - `~/.claude.json`：写入跳过首次引导与权限确认的初始状态，采用 `force: false`（若文件已存在则不覆盖用户状态）
 - `~/.claude/settings.json`：读取已有配置后执行非破坏性 `combine` 合并，保留用户自定义顶层字段与自定义 `env` 键，同时刷新受管的 OpenTelemetry 默认项并应用 `claude_env` 覆盖项（值为 `null` 的键会被剔除）
 
-默认 OpenTelemetry 端点会自动指向控制平面 `admin_ip`（未定义时回退 `127.0.0.1`）上的 `vmetrics_port`（默认 `8428`）与 `vlogs_port`（默认 `9428`），支持非管理节点直接向中心 VictoriaMetrics / VictoriaLogs 上报遥测数据。
+默认设置 `DISABLE_TELEMETRY=1` 和 `DISABLE_ERROR_REPORTING=1`，关闭厂商遥测与错误上报。仅当清单的 `infra` 组包含主机时，才添加用于本地 VictoriaMetrics 和 VictoriaLogs 的 OpenTelemetry 默认项。`claude_env` 的显式设置优先。
 
 --------
 

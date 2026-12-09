@@ -18,7 +18,7 @@ categories: [任务]
 
 每个 Hyperdrive 配置连接一个源站。Pigsty 负责根据 Patroni 角色选择主库或副本，Hyperdrive 始终连接同一个稳定入口。
 
-```
+```text
 Worker → Hyperdrive →（Tunnel）→ VIP 或域名 → HAProxy :5436 → 当前主库 :5432
 ```
 
@@ -38,7 +38,7 @@ pg_services:
 
 **高可用**：Hyperdrive 自身由 Cloudflare 负责。在您这一侧，源站应当是一个 VIP，或解析到 VIP 的域名；只填某一台 HAProxy 节点的 IP 就是单点。
 主库切换时，HAProxy 会断开旧主库上的会话（`on-marked-down shutdown-sessions`），Hyperdrive 重新连接同一个源站，就会落到新主库。
-Cloudflare 的说法是 Hyperdrive 能自行发现大多数切换；如果池中连接仍停留在旧主库，可以[重启连接池](https://developers.cloudflare.com/hyperdrive/concepts/connection-pooling/#restart-the-connection-pool)。
+Cloudflare 的说法是 Hyperdrive 能自行发现大多数切换；如果池中连接仍停留在旧主库，可以 [重启连接池](https://developers.cloudflare.com/hyperdrive/concepts/connection-pooling/#restart-the-connection-pool)。
 
 
 ------
@@ -64,7 +64,7 @@ pg-meta:
 ./pgsql.yml -l pg-meta -t pg_cert,pg_reload
 ```
 
-通过入口建立一次**新的** TLS 连接，验证源站域名与证书链。OpenSSL 在校验失败时返回非零退出码。
+通过入口建立一次 **新的** TLS 连接，验证源站域名与证书链。OpenSSL 在校验失败时返回非零退出码。
 
 ```bash
 openssl s_client -starttls postgres -connect 10.10.10.3:5436 \
@@ -130,7 +130,7 @@ npx wrangler@4.170.0 hyperdrive create pg-meta \
 ```
 
 该主机名必须解析到公网地址。Cloudflare DNS 的代理记录（橙云）不转发 PostgreSQL 流量，请使用仅 DNS 记录。
-防火墙只向 [Cloudflare IP 段](https://developers.cloudflare.com/hyperdrive/configuration/firewall-and-networking-configuration/)开放该端口。这些地址段由所有 Cloudflare 用户共享，谁能登录仍由数据库密码与 HBA 规则决定。
+防火墙只向 [Cloudflare IP 段](https://developers.cloudflare.com/hyperdrive/configuration/firewall-and-networking-configuration/) 开放该端口。这些地址段由所有 Cloudflare 用户共享，谁能登录仍由数据库密码与 HBA 规则决定。
 
 
 ------

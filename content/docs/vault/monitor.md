@@ -8,7 +8,7 @@ categories: [参考]
 ---
 
 VAULT 模块复用 Pigsty 的可观测性基座：OpenBao 指标经 HTTPS 采集进入 VictoriaMetrics，服务日志与备份日志经 Journald / Vector 进入 VictoriaLogs，
-vmalert 加载 14 条记录规则与 6 条告警规则，Grafana 提供一个 Vault Overview 监控面板。
+vmalert 加载 14 条记录规则与 7 条告警规则，Grafana 提供一个 Vault Overview 监控面板。
 
 
 --------
@@ -60,7 +60,7 @@ Vault Overview：VAULT 集群概览，路径为 `/ui/d/vault-overview`，可以�
 
 抓取任务直接访问 OpenBao 的遥测接口 `https://<ip>:8200/v1/sys/metrics?format=prometheus`，使用 Pigsty CA 校验成员证书。指标接口与业务 API 共用同一个端口，不需要额外部署 Exporter：
 
-- OpenBao 只在节点 IP 的监听器上开启了 `unauthenticated_metrics_access`，因此抓取 **不需要令牌**；回环地址的监听器不开放免认证的指标访问；
+- OpenBao 的监听器开启了 `unauthenticated_metrics_access`，因此抓取 **不需要令牌**；
 - 抓取走 HTTPS 而不是 HTTP：OpenBao 的监听器只提供 TLS，为指标单独开放明文端口没有必要；
 - 被封印的成员依然可以被抓取，因此 `vault_up` 反映的是进程与网络是否可达，封印状态由 `vault_core_unsealed` 单独反映。
 
@@ -81,7 +81,7 @@ job:syslog unit:openbao                  # OpenBao 服务日志
 job:syslog app:="vault-backup"           # 快照备份日志
 ```
 
-审计日志写入成员本地的 `/var/log/openbao/audit.log`，每天轮转、保留 7 份，**不会** 被采集到 VictoriaLogs。审计日志中包含请求路径与客户端信息，如需集中保存，请按照合规要求自行接入。
+审计日志写入成员本地的 `/var/log/openbao/audit.log`，每天轮转、默认保留 7 天（[`vault_audit_retention`](/docs/vault/param#vault_audit_retention)），**不会** 被采集到 VictoriaLogs。审计日志中包含请求路径与客户端信息，如需集中保存，请按照合规要求自行接入。
 
 如果审计设备无法写入（例如磁盘写满），OpenBao 会拒绝所有请求。这种情况由 `VaultAuditFailure` 告警覆盖。
 
@@ -90,17 +90,18 @@ job:syslog app:="vault-backup"           # 快照备份日志
 
 ## 告警规则
 
-Pigsty 针对 VAULT 提供了以下六条预置告警规则，定义于 [`files/victoria/rules/vault.yml`](https://github.com/pgsty/pigsty/blob/main/files/victoria/rules/vault.yml)：
+Pigsty 针对 VAULT 提供了以下七条预置告警规则，定义于 [`files/victoria/rules/vault.yml`](https://github.com/pgsty/pigsty/blob/main/files/victoria/rules/vault.yml)：
 
 | 告警 | 级别 | 触发条件 | 说明 |
 |:---|:---:|:---|:---|
-| `VaultDown` | CRIT | `vault_up < 1` 持续 1 分钟 | 成员指标无法抓取：进程退出或网络不可达 |
+| `VaultDown` | CRIT | `vault_up < 1` 持续 1 分钟 | 成员指标无法抓取：进程退出或网络不可达；如果它持有 VIP，入口也会中断，请 [让出 VIP](/docs/vault/admin#vip-入口) |
 | `VaultSealed` | WARN | `vault_core_unsealed < 1` 持续 1 分钟 | 成员处于封印状态，无法提供密钥；单节点集群被封印时由 `VaultNoLeader` 报 CRIT |
+| `VaultVipDown` | CRIT | 持有 VIP 的成员无法抓取或被封印，持续 1 分钟 | 经 VIP 访问的客户端已经中断：VIP 不跟随 OpenBao 的健康状态，请 [让出 VIP](/docs/vault/admin#vip-入口) |
 | `VaultNoLeader` | CRIT | `vault:cls:active != 1` 持续 30 秒 | 集群没有、或者不止一个 active 成员 |
 | `VaultAuditFailure` | CRIT | 5 分钟内审计写入失败次数大于 0，持续 1 分钟 | 审计设备无法写入时 OpenBao 拒绝请求，请检查磁盘 |
 | `VaultNoFailureTolerance` | WARN | 三成员及以上的集群容错数小于 1，持续 2 分钟 | 再失去一个成员就会失去仲裁 |
 | `VaultBackupStale` | WARN | 成员超过 26 小时没有成功的快照（或从未成功），持续 5 分钟 | 检查 `journalctl -t vault-backup` 与 node_exporter |
-{.full-width}
+{.full-width .wide .expand}
 
 此外，INFRA 模块的通用告警 `AgentDown` 已排除 `vault` 任务，避免与 `VaultDown` 重复告警。
 
@@ -130,6 +131,19 @@ Pigsty 针对 VAULT 提供了以下六条预置告警规则，定义于 [`files/
     description: |
       vault_core_unsealed[ins={{ $labels.ins }}] = {{ $value }} < 1
       the member is sealed and can not serve keys: check `bao status` on {{ $labels.ip }}
+      /ui/d/vault-overview?var-cls={{ $labels.cls }}
+
+# the member holding the node vip is down or sealed: clients using the vip are cut off,
+# because the vip is managed by keepalived (NODE) and does not follow openbao health
+- alert: VaultVipDown
+  expr: (vault_up < 1 or vault_core_unsealed{job="vault"} < 1) and on (ip) (keepalived_vrrp_state == 2)
+  for: 1m
+  labels: { level: 0, severity: CRIT, category: vault }
+  annotations:
+    summary: "CRIT VaultVipDown {{ $labels.ins }}@{{ $labels.instance }}"
+    description: |
+      {{ $labels.ins }} holds the vip but is down or sealed: requests to the vip fail
+      hand the vip over with `systemctl stop keepalived` on {{ $labels.ip }}
       /ui/d/vault-overview?var-cls={{ $labels.cls }}
 
 # not exactly one active member observed: kms outage for cache misses & restarts

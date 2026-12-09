@@ -31,6 +31,8 @@ curl -fsSL https://repo.pigsty.cc/get | bash
 curl -fsSL https://repo.pigsty.io/get | bash
 ```
 
+上述命令安装已发布的 **{{< param stable_version >}}**。要使用 v4.7 配置，请按 [**从源码安装 v4.7**](/docs/deploy/install/#source-v47) 准备管理节点，然后继续下方的配置步骤。
+
 该命令会执行 [**安装**](#安装) 脚本，下载并提取 Pigsty 源码至家目录并安装依赖，接下来依次完成 [**配置**](#配置) 与 [**部署**](#部署) 即可完成交付。
 
 {{% steps %}}
@@ -152,7 +154,7 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 裸名称按 `conf/ → ha/ → fork/ → app/ → demo/ → build/` 顺序查找（所有子目录均位于 `conf/` 下），
 首个匹配生效，显式目录路径不回退。详见 [**模板查找规则**](/docs/concept/iac/configure#配置模板)。
 
-下面展示的是 `v4.6.0`（`{{< param version >}}`）的运行输出；若安装其他版本，首行会显示对应版本号。
+下面展示的是 `v4.6.0` 的运行输出；若安装其他版本，首行会显示对应版本号。
 
 {{< eg num="1" id="configure-output" caption="configure 样例输出" >}}
 
@@ -193,7 +195,7 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
   {{< /field >}}
 
   {{< field name="-v | --version" type="integer" >}}
-  指定 PostgreSQL 大版本 `14`～`19`；PG19 当前为 Beta，建议使用专用 [`pg19`](/docs/conf/pg19/) 模板。
+  指定 PostgreSQL 大版本 `14`～`19`，PG19 使用稳定仓库，参见 [`pg19`](/docs/conf/pg19/) 模板。
   {{< /field >}}
 
   {{< field name="-r | --region" type="enum" default="default" >}}

@@ -14,15 +14,19 @@ categories: [概念]
 
 ## 概览
 
-Pigsty PGSQL 仓库直接提供 IvorySQL 5.6 软件包，兼容 PostgreSQL 18.6，并覆盖当前支持的 EL、Debian、Ubuntu 与双架构平台。
-在线安装使用 Pigsty 的 `pgsql` 仓库；商业版同时提供对应平台的离线交付方案。
+IvorySQL 6.0 基于 PostgreSQL 19.0。Pigsty 的 `pgsql` 仓库为 EL 8/9/10、Debian 12/13 和 Ubuntu 22.04/24.04/26.04 提供 x86_64 与 ARM64 软件包。商业版另提供离线交付方案。[IvorySQL 6.0 发布说明](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_6.0)
 
 
 ![IvorySQL](/img/pigsty/ivory.jpg)
 
-当前 Pigsty 的 `ivorysql` 包别名指向 IvorySQL 5，兼容 PostgreSQL 18。不同发行版的真实包名由 `roles/node_id/vars/` 中的平台变量映射，当前 EL 与 Debian/Ubuntu 均映射为 `ivorysql-$v`，即 `pg_version: 18` 时为 `ivorysql-18`。
+在 EL、Debian 和 Ubuntu 上，Pigsty 的 `ivorysql` 包别名随 `pg_version` 选择内核。
 
-> 最后一个支持 EL7 的 IvorySQL 版本为 3.3，对应 PostgreSQL 16.3；最后一个基于 PostgreSQL 17 的版本为 IvorySQL 4.4
+| `pg_version` | IvorySQL | 安装的软件包 | 安装目录 |
+|:--|:--|:--|:--|
+| `19`（默认） | 6.0 | `ivorysql-19` | `/usr/ivory-19` |
+| `18` | 5.6 | `ivorysql-18`、`ivorysql-18-contrib` | `/usr/ivory-18` |
+
+> 最后一个支持 EL7 的 IvorySQL 版本为 3.3，对应 PostgreSQL 16.3。IvorySQL 4.x 基于 PostgreSQL 17。
 
 
 
@@ -37,6 +41,8 @@ Pigsty PGSQL 仓库直接提供 IvorySQL 5.6 软件包，兼容 PostgreSQL 18.6�
 ./deploy.yml
 ```
 
+需要 IvorySQL 5.6 的扩展包时，使用 `./configure -c ivory -v 18` 生成 PG18 清单。
+
 
 --------
 
@@ -50,25 +56,30 @@ Pigsty PGSQL 仓库直接提供 IvorySQL 5.6 软件包，兼容 PostgreSQL 18.6�
 #----------------------------------#
 node_repo_modules: node,infra,pgsql       # use Pigsty node/infra/pgsql repos
 pg_mode: ivory                    # IvorySQL Oracle Compatible Mode
+pg_version: 19
 pg_packages: [ ivorysql, pgsql-common ]
-pg_libs: 'liboracle_parser, pg_stat_statements, auto_explain'
+pg_libs: 'liboracle_parser, ivorysql_ora, pg_stat_statements, auto_explain'
 pg_extensions: [ ]                # do not install any vanilla postgresql extensions
 ```
 
-> 使用 Oracle 兼容性模式时，需要动态加载 `liboracle_parser` 扩展插件。当 `pg_mode: ivory` 时，Pigsty 还会在 `/etc/pgbackrest/pgbackrest.conf` 与 PITR 恢复配置中自动注入 `archive-header-check=n` 和 `pg-version-force=18`（匹配 `pg_version`），兼容 IvorySQL 的控制文件与 WAL 头标识。
+模板通过 `pg_libs` 预加载 `liboracle_parser` 解析 Oracle 语法，并加载 `ivorysql_ora`，供 `NVL` 等 Oracle 函数使用。`pg_mode: ivory` 还会在 pgBackRest 的备份和 PITR 配置中设置 `archive-header-check=n`，并将 `pg-version-force` 设为所选的 PostgreSQL 主版本，默认值为 `19`。
 
 
 --------
 
 ## 客户端访问
 
-IvorySQL 5 等效于 PostgreSQL 18，任何兼容 PostgreSQL 线缆协议的客户端工具都可以访问 IvorySQL 集群。
+两个端口都使用 PostgreSQL 线缆协议。`psql` 等客户端可连接默认端口 `5432` 执行 PostgreSQL 语法，或连接 `1521` 执行 Oracle 语法。
+
+在 IvorySQL 6.0 上，启用查询标识计算时，`SELECT ROWNUM FROM DUAL` 返回 `1`，同时报告 `WARNING: unrecognized node type: 60`。
 
 --------
 
 ## 可用扩展
 
-以下列出部分非 Contrib 扩展供参考；实际可用性与版本请在目标实例上 [**查询确认**](/docs/pgsql/kernel/#版本)。
+`ivorysql-19` 内置 `ivorysql_ora`、`plisql`、`ora_btree_gin`、`ora_btree_gist` 等 Oracle 兼容扩展。PG19 提供原生 SQL 命令 `REPACK`，IvorySQL 6.0 的默认初始化清单会跳过外部扩展 `pg_repack`。可以通过 `pg_available_extensions` 查看当前实例提供的扩展。[查询示例](/docs/pgsql/kernel/#版本)
+
+下表供使用 **IvorySQL 5.6（PG18）** 的集群参考，其中包含 `ivorysql-18-contrib` 提供的第三方扩展。
 
 | 扩展名                                                                 | 版本号     | 说明                                                                                                                                                                                                                                                        |
 |:--------------------------------------------------------------------|:--------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

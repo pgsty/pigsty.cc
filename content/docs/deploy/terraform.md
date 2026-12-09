@@ -192,14 +192,14 @@ export ALICLOUD_REGION="cn-shanghai"
 
 Pigsty 当前推荐 Rocky Linux 10.3 / 9.9 和 Debian 13.8 / 12.15，完整列表见 [**Linux 兼容性**](/docs/ref/linux/)。
 
-下表列出阿里云模板使用的公共镜像前缀。2026-11-27 核对上海地域（`cn-shanghai`）时，`el9`、`el10`、`d13` 在两种架构上分别匹配 Rocky Linux 9.8、10.2 和 Debian 13.7。`al3` 在两种架构上均匹配 `20261119` 构建（ECS 镜像版本 `v2026.11.23`）。 [**阿里云公共镜像**](https://help.aliyun.com/zh/ecs/user-guide/public-mirroring-overview)
+下表列出上海地域的公共镜像前缀。本文档所用源码快照 `848ab4ac` 的阿里云模板仍匹配 Rocky 9.8 和 10.2。使用该快照创建 9.9 或 10.3 的主机时，请按表中的前缀更新所选模板。2026-12-09 在上海地域（`cn-shanghai`）核对，`el9` 和 `el10` 在两种架构上分别匹配 Rocky Linux 9.9 和 10.3，构建号均为 `20261126`。2026-11-27 核对时，`d13` 匹配 Debian 13.7，`al3` 在两种架构上均匹配 `20261119` 构建（ECS 镜像版本 `v2026.11.23`）。 [**阿里云公共镜像**](https://help.aliyun.com/zh/ecs/user-guide/public-mirroring-overview)
 
 | 发行版                   | 代码     | x86_64 镜像前缀                       | aarch64 镜像前缀                        |
 |-----------------------|--------|-----------------------------------|-------------------------------------|
 | CentOS 7.9            | `el7`  | `centos_7_9_x64`                  | -                                   |
 | Rocky 8.10            | `el8`  | `rockylinux_8_10_x64`             | `rockylinux_8_10_arm64`             |
-| Rocky 9.8             | `el9`  | `rockylinux_9_8_x64`              | `rockylinux_9_8_arm64`              |
-| Rocky 10.2            | `el10` | `rockylinux_10_2_x64`             | `rockylinux_10_2_arm64`             |
+| Rocky 9.9             | `el9`  | `rockylinux_9_9_x64`              | `rockylinux_9_9_arm64`              |
+| Rocky 10.3            | `el10` | `rockylinux_10_3_x64`             | `rockylinux_10_3_arm64`             |
 | Debian 11.11          | `d11`  | `debian_11_11_x64`                | -                                   |
 | Debian 12.15          | `d12`  | `debian_12_15_x64`                | `debian_12_15_arm64`                |
 | Debian 13.7           | `d13`  | `debian_13_7_x64`                 | `debian_13_7_arm64`                 |

@@ -57,7 +57,7 @@ make deci       # 10 节点环境
 您可以使用变体别名指定不同的操作系统镜像：
 
 ```bash
-make meta9      # 使用 Rocky Linux 9.8 创建单节点
+make meta9      # 使用 Rocky Linux 9 创建单节点
 make full12     # 使用 Debian 12.15 创建 4 节点沙箱
 make simu24     # 使用 Ubuntu 24.04.5 创建 20 节点仿真环境
 make full26     # 使用 Ubuntu 26.04.1 创建 4 节点沙箱
@@ -143,7 +143,7 @@ vagrant/config [spec] [image] [scale] [provider]
 
 # 示例
 vagrant/config meta u24            # 使用 1 节点规格，Ubuntu 24.04.5 镜像
-vagrant/config dual el9            # 使用 2 节点规格，Rocky Linux 9.8 镜像
+vagrant/config dual el9            # 使用 2 节点规格，Rocky Linux 9 镜像
 vagrant/config trio d12 2          # 使用 3 节点规格，Debian 12.15 镜像，双倍资源
 vagrant/config full u22 4          # 使用 4 节点规格，Ubuntu 22.04.5 镜像，4 倍资源
 vagrant/config simu u26 1 libvirt  # 使用 20 节点规格，Ubuntu 26.04.1 镜像，libvirt 提供商
@@ -234,6 +234,8 @@ ssh-keygen -t rsa -b 2048 -N '' -f ~/.ssh/id_rsa -q
 ## 支持的镜像
 
 标准 EL、Debian、Ubuntu、AlmaLinux 镜像矩阵使用 [**Vagrant Cloud**](https://portal.cloud.hashicorp.com/vagrant/discover/cloud-image) 上的 `cloud-image/*` Box；显式的 RHEL / Oracle Linux 直连别名使用 `generic/*` Box。当前配置脚本对 VirtualBox、libvirt 以及 `amd64`、`arm64` 使用同一套 `cloud-image/*` 名称映射；具体 Box 载荷是否可用仍由 Vagrant Cloud 在运行时解析。
+
+要在这些 Box 上部署 Pigsty，先在虚拟机内运行 `sudo dnf upgrade --refresh` 并重启，再用 `cat /etc/os-release` 确认 EL9 为 9.9、EL10 为 10.3。
 
 VirtualBox 与 libvirt 使用同一套映射。`vagrant/config` 会为所有受支持的 `cloud-image/*` 镜像写入下表中的已验证版本，以保证 amd64 与 arm64 环境可复现：
 

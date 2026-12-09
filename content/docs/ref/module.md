@@ -23,10 +23,10 @@ categories: [参考]
 |  [**`MINIO`**](/docs/minio)  |   扩展   |  GA   | `/docs/minio`  | 部署 Silo S3 兼容对象存储，可作为 PostgreSQL 备份仓库。                              |
 |  [**`REDIS`**](/docs/redis)  |   扩展   |  GA   | `/docs/redis`  | Redis（默认）或 Valkey 的独立/哨兵/集群模式部署与监控。                                 |
 | [**`DOCKER`**](/docs/docker) |   扩展   |  GA   | `/docs/docker` | Docker Daemon 及容器化应用运行基础能力。                                         |
-|  [**`VAULT`**](/docs/vault)  |   扩展   | BETA  | `/docs/vault`  | 基于 OpenBao 的密钥管理服务（KMS）与机密存储集群（`roles/vault`、`roles/vault_remove`）。 |
+|  [**`VAULT`**](/docs/vault)  |   扩展   | GA  | `/docs/vault`  | 基于 OpenBao 的密钥管理服务（KMS）与机密存储集群（`roles/vault`、`roles/vault_remove`）。 |
 |  [**`JUICE`**](/docs/juice)  |   扩展   | BETA  | `/docs/juice`  | JuiceFS 分布式文件系统，使用 PostgreSQL 作为元数据引擎。                              |
 |   [**`VIBE`**](/docs/vibe)   |   扩展   | BETA  |  `/docs/vibe`  | 浏览器化开发环境，集成 Code-Server、JupyterLab、Node.js、Claude Code 与 Codex CLI。 |
-|  [**`KAFKA`**](/docs/kafka)  |   扩展   | PILOT | `/docs/kafka`  | Apache Kafka 4.x dynamic KRaft 集群部署、安全基线与监控。                        |
+|  [**`KAFKA`**](/docs/kafka)  |   扩展   | GA | `/docs/kafka`  | Apache Kafka 4.x dynamic KRaft 集群部署、安全基线与监控。                        |
 |  [**`MYSQL`**](/docs/mysql)  |   扩展   | PILOT | `/docs/mysql`  | 原生 MySQL 8.4 LTS 单节点或三节点 InnoDB Cluster，内置 TLS、备份与监控。               |
 {.wide .expand}
 

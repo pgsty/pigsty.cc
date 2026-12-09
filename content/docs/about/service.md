@@ -41,7 +41,7 @@ Pigsty 旨在聚集 PG 生态的合力，并用自动驾驶的数据库管控软
 **无规模限制，无质保承诺**
 
 <p><b>许可协议：<a href="/docs/about/license">Apache-2.0</a></b></p>
-<p><b>PG 支持：18（默认），14 - 18 可选</b></p>
+<p><b>PG 支持：默认 18，可选 15–19（EL8 最高 18）</b></p>
 <p><b>架构支持：x86_64，Arm64</b></p>
 <p><b>OS 支持：三系最新小版本</b><p>
 <ul>
@@ -152,15 +152,15 @@ Pigsty 开源版支持在 `x86_64` 和 `aarch64` 上在线部署，当前推荐 
 
 使用 Pigsty 开源版本，可以让初级研发工程师 / 运维工程师拥有专业 DBA **70%+** 的能力，在缺少数据库专家的情况下，也能够轻松搭建一个高可用，高性能，易维护，安全可靠的 PostgreSQL 数据库集群。
 
-|    代号    | 操作系统发行版版本                  |   `x86_64`    |   `aarch64`    |                       PG18                       |                   PG17                    |                   PG16                    |                   PG15                    |                   PG14                    |
+|    代号    | 操作系统发行版版本                  |   `x86_64`    |   `aarch64`    |                       PG19                       |                   PG18                    |                   PG17                    |                   PG16                    |                   PG15                    |
 |:--------:|----------------------------|:-------------:|:--------------:|:------------------------------------------------:|:-----------------------------------------:|:-----------------------------------------:|:-----------------------------------------:|:-----------------------------------------:|
-| **EL10** | RHEL 10 / Rocky10 / Alma10 | `el10.x86_64` | `el10.aarch64` | <i class="fas fa-circle-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> |
-| **EL9**  | RHEL 9 / Rocky9 / Alma9    | `el9.x86_64`  | `el9.aarch64`  | <i class="fas fa-circle-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> |
-| **U26**  | Ubuntu 26.04 (`resolute`)  | `u26.x86_64`  | `u26.aarch64`  | <i class="fas fa-circle-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> |
-| **U24**  | Ubuntu 24.04 (`noble`)     | `u24.x86_64`  | `u24.aarch64`  | <i class="fas fa-circle-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> |
-| **U22**  | Ubuntu 22.04 (`jammy`)     | `u22.x86_64`  | `u22.aarch64`  | <i class="fas fa-circle-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> |
-| **D13**  | Debian 13 (`trixie`)       | `d13.x86_64`  | `d13.aarch64`  | <i class="fas fa-circle-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> |
-| **D12**  | Debian 12 (`bookworm`)     | `d12.x86_64`  | `d12.aarch64`  | <i class="fas fa-circle-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> |
+| **EL10** | RHEL 10 / Rocky10 / Alma10 | `el10.x86_64` | `el10.aarch64` | <i class="fas fa-check text-primary"></i> | <i class="fas fa-circle-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> |
+| **EL9**  | RHEL 9 / Rocky9 / Alma9    | `el9.x86_64`  | `el9.aarch64`  | <i class="fas fa-check text-primary"></i> | <i class="fas fa-circle-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> |
+| **U26**  | Ubuntu 26.04 (`resolute`)  | `u26.x86_64`  | `u26.aarch64`  | <i class="fas fa-check text-primary"></i> | <i class="fas fa-circle-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> |
+| **U24**  | Ubuntu 24.04 (`noble`)     | `u24.x86_64`  | `u24.aarch64`  | <i class="fas fa-check text-primary"></i> | <i class="fas fa-circle-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> |
+| **U22**  | Ubuntu 22.04 (`jammy`)     | `u22.x86_64`  | `u22.aarch64`  | <i class="fas fa-check text-primary"></i> | <i class="fas fa-circle-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> |
+| **D13**  | Debian 13 (`trixie`)       | `d13.x86_64`  | `d13.aarch64`  | <i class="fas fa-check text-primary"></i> | <i class="fas fa-circle-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> |
+| **D12**  | Debian 12 (`bookworm`)     | `d12.x86_64`  | `d12.aarch64`  | <i class="fas fa-check text-primary"></i> | <i class="fas fa-circle-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> | <i class="fas fa-check text-primary"></i> |
 {.full-width .wide .expand}
 
 > <i class="fas fa-circle-check text-primary"></i> = 首要支持，<i class="fas fa-check text-primary"></i> = 选配支持
@@ -248,13 +248,13 @@ Pigsty 专业版/企业版相比开源版本，包含以下额外功能：
 - **命令行管理工具**： 解锁 Pigsty 命令行工具（`pig`）的完整功能
 - **系统定制能力**：针对精确的主流 Linux 操作系统发行版大小版本提供预制的离线安装包
 - **离线安装能力**：在没有互联网访问的环境中（断网环境）实现 Pigsty 的完整安装
-- **PG 内核多版本**：允许用户自由指定并安装 PostgreSQL 生命周期内大版本的内核（14 - 18）
+- **PG 内核多版本**：原生软件仓库提供 PG15–19，EL8 最高为 PG18。商业支持范围以所选方案为准。
 - **内核替换能力**：允许用户使用其他 PostgreSQL 系兼容内核，替换原生 PG 内核，以及离线安装这些内核的能力
     - [**Babelfish**](/docs/pgsql/kernel/babelfish)：提供 Microsoft SQL Server 线缆协议级兼容能力
     - [**IvorySQL**](/docs/pgsql/kernel/ivorysql)：基于 PG 提供 Oracle 语法/类型/存储过程兼容能力
     - [**PolarDB PG**](/docs/pgsql/kernel/polardb)：提供基于开源的 PolarDB for PostgreSQL 内核支持
     - [**PolarDB O**](/docs/pgsql/kernel/polardb-o)：信创数据库，满足国产化合规要求的 Oracle 兼容内核（**仅限企业版订阅**）
-- **扩展支持能力**：针对 {{< param pgext_count >}} 个可用 PG Extension，提供 PG 14-18 在主流操作系统上开箱即用的安装能力。
+- **扩展支持能力**：收录 {{< param pgext_count >}} 个已打包扩展，每个扩展可用的 PostgreSQL 大版本、操作系统与架构见 [**扩展矩阵**](https://pgext.cloud/matrix)。
 - **完整功能模块**：提供所有功能模块：
     - [**Supabase**](/docs/pgsql/kernel/supabase)：可靠地自建生产级开源 Firebase
     - [**Vault**](/docs/vault)：基于 OpenBao 的高可用机密存储与密钥管理服务

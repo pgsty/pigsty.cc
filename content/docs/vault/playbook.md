@@ -22,7 +22,7 @@ VAULT 模块提供了两个剧本：[`vault.yml`](#vaultyml) 用于创建、更�
 在 [`vault.yml`](https://github.com/pgsty/pigsty/blob/main/vault.yml) 中，提供了以下可用的任务子集：
 
 - `id`：通过 `node_id` 角色推导节点身份与变量
-- `vault_assert`：校验成员编号、数据目录、端口与 VIP 配置，推导实例名与成员列表（总是执行）
+- `vault_assert`：校验成员编号、数据目录、端口与审计日志保留期，推导实例名与成员列表（总是执行）
 - `vault_install`：安装 `openbao` 软件包，确保 `openbao` 系统用户存在
 - `vault_dir`：创建配置、数据、快照与审计日志目录
 - `vault_config`：生成 VAULT 配置
@@ -34,7 +34,6 @@ VAULT 模块提供了两个剧本：[`vault.yml`](#vaultyml) 用于创建、更�
 - `vault_launch`：启动已停止的成员；仅对执行前已在运行且本次证书、解封密钥、配置或单元发生变化的成员逐个滚动重启（刚从停止状态首次拉起的成员跳过二次重启，避免启动竞态），并等待成员重新入群
 - `vault_init`：在 `vault_seq` 最小的成员上执行一次性初始化，随后等待所有成员自动解封并完成 Raft 选主（`leader_address` 非空）
 - `vault_provision`：启用 `secret/`、`transit/` 与 `approle`；签发备份令牌，已有的令牌无效时（例如上一套集群遗留的）自动重新签发
-- `vault_haproxy`：启用 VIP 时在各成员上生成 `<VIP>:8200` 的 HAProxy 入口，否则移除该入口
 - `vault_backup`：安装 `vault-backup` 脚本、每日定时任务，并拍摄第一份快照
 - `vault_register`（别名 `register`、`add_metrics`）：将 VAULT 成员注册到 VictoriaMetrics 监控
 
@@ -47,7 +46,7 @@ VAULT 模块提供了两个剧本：[`vault.yml`](#vaultyml) 用于创建、更�
 因此，使用 `-l <ip>` 扩容或者重建单个成员时，永远不会引导出第二套空集群：新成员会通过 Raft `retry_join` 加入已有集群，并用同一把解封密钥自动解封。
 如果有成员不可达，导致集群的初始化状态无法确定，剧本会中止；如果所有成员都未初始化、但管理节点上存在 `init.json`，说明这套集群曾经初始化过而数据已经丢失，剧本同样会中止，请参考 [恢复快照](/docs/vault/admin#恢复快照)。
 
-初始化生成的 root token 与恢复密钥会保存到管理节点的 `files/pki/vault/init.json`。如果保存失败，它们会暂存在该成员的 `/root/vault-init.json` 中，剧本随后中止，请手工将其移动到管理节点。
+初始化生成的 root token 与恢复密钥先写入引导成员的 `/root/vault-init.json`（仅 root 可读），取回到管理节点的 `files/pki/vault/init.json` 之后再从成员上删除。如果剧本在这两步之间中断，重新执行即可接着取回。
 
 
 
@@ -62,10 +61,10 @@ VAULT 模块提供了两个剧本：[`vault.yml`](#vaultyml) 用于创建、更�
 - `vault_safeguard`：检查防误删保险，**默认开启**，开启时直接中止执行
 - `vault_consumer`：移除整个集群时，列出 `tde/*` 与 `kes/*` 消费者，提示哪些数据将永久无法解密
 - `vault_pause`：暂停 5 秒，允许用户使用 Ctrl-C 中止执行
-- `vault_snapshot`：移除整个集群时，先拍摄一份最终快照并回收到管理节点的 `files/pki/vault/backup/`；**失败则中止**，不会继续删除数据
-- `vault_leave`：仅移除部分成员时，在一个存活成员上执行 `bao operator raft remove-peer`；**失败则中止**，不会继续删除数据
+- `vault_snapshot`：移除整个集群时，先拍摄一份最终快照并回收到管理节点的 `files/pki/vault/backup/`；拍摄前会核对管理节点与成员上的 `unseal.key` 是否一致；**失败则中止**，不会继续删除数据
+- `vault_leave`：仅移除部分成员时，在一个存活成员上逐个执行 `bao operator raft remove-peer`，摘除前核对实例号与 Raft 地址是否对应；**失败则中止**，不会继续删除数据
 - `vault_deregister`（别名 `deregister`、`rm_metrics`）：从 VictoriaMetrics 监控目标中移除成员
-- `vault_svc`：删除备份定时任务与备份指标，停止并禁用 `openbao` 服务，移除 HAProxy 入口
+- `vault_svc`：删除备份定时任务与备份指标，停止并禁用 `openbao` 服务（单独执行 `vault_data` 标签时也会先停止服务）
 - `vault_data`：删除数据、配置、TLS 证书、解封密钥与备份令牌的节点副本，以及本地快照（可通过 `vault_rm_data=false` 禁用）
 - `vault_pkg`：卸载 `openbao` 软件包（需通过 `vault_rm_pkg=true` 显式启用）
 
@@ -99,7 +98,6 @@ VAULT 模块提供了两个剧本：[`vault.yml`](#vaultyml) 用于创建、更�
 ./vault.yml -l vault --check                      # 预检：查看将要发生的变更
 ./vault.yml -l vault -t vault_conf,vault_launch   # 刷新配置，按需逐个重启成员
 ./vault.yml -l vault -t vault_cert,vault_launch   # 重新签发并分发证书，按需逐个重启成员
-./vault.yml -l vault -t vault_haproxy             # 刷新 VIP 上的 HAProxy 入口
 ./vault.yml -l vault -t vault_backup              # 刷新快照脚本、定时任务与备份令牌
 ./vault.yml -l vault -t vault_register            # 重新注册监控目标
 ./vault.yml -l 10.10.10.14                        # 扩容：将新成员加入现有集群
@@ -123,15 +121,15 @@ VAULT 模块提供了两个剧本：[`vault.yml`](#vaultyml) 用于创建、更�
 ```bash
 bin/vault-add                  # 创建或更新整个 vault 集群，等价于 ./vault.yml -l vault
 bin/vault-add 10.10.10.14      # 向现有集群添加新成员（可指定多个 IP）
-bin/vault-rm                   # 销毁整个 vault 集群，需要手工输入集群名 vault 确认
+bin/vault-rm                   # 销毁整个 vault 集群
 bin/vault-rm 10.10.10.13       # 从集群中摘除指定成员（可指定多个 IP）
 ```
 
 两个脚本都只接受完整的 IPv4 地址作为参数，带有倒计时，并在完成后提示后续操作。
-例如，添加或摘除成员后，脚本会提示刷新其余成员的配置与 HAProxy 入口：
+例如，添加或摘除成员后，脚本会提示刷新其余成员的配置：
 
 ```bash
-./vault.yml -l 'vault,!10.10.10.14' -t vault_config,vault_launch,vault_haproxy,vault_backup
+./vault.yml -l 'vault,!10.10.10.14' -t vault_config,vault_launch
 ```
 
 

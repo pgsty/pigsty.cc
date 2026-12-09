@@ -1,5 +1,5 @@
 ---
-title: Pigsty 中文文档 v4.6
+title: Pigsty 中文文档 v4.7
 weight: 10
 module: [PIGSTY]
 categories: [参考]
@@ -33,7 +33,7 @@ cascade:
 
 ## 版本范围
 
-当前文档与快速安装入口对应公开稳定版 **{{< param stable_version >}}**；各版本新增特性、升级说明与校验信息见 [**发布说明**](/docs/about/release/#v460)。
+本文档介绍 **Pigsty {{< param version_short >}}** 的功能与配置。下方快速安装命令下载已发布的 **{{< param stable_version >}}**。使用 v4.7 功能时，请按 [**源码安装说明**](/docs/deploy/install/#source-v47) 部署。版本差异见 [**v4.7 发布注记**](/docs/about/release/#v470)。
 
 ## 简介
 

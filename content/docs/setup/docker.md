@@ -17,11 +17,12 @@ Pigsty 旨在运行于原生 Linux 系统上，但也可以在带有 systemd 的
 
 ## 快速开始
 
-进入 Pigsty 源码包的 [**`docker/`**](https://github.com/pgsty/pigsty/tree/main/docker) 目录，使用以下一键命令启动 Pigsty：
+从 [**v4.7 源码**](/docs/deploy/install/#source-v47) 检出 Git 工作树，进入 `docker/` 目录构建镜像。Dockerfile 默认指定 PIG 1.12.0，以下命令选择构建用 APT 仓库当前提供的 1.12.1。macOS 构建还需要 GNU tar（`gtar`）。
 
 ```bash
 cd ~/pigsty/docker
-make launch          # 启动容器 + 生成配置 + 执行部署
+make build PIG_VERSION=1.12.1
+make launch
 ```
 
 部署完成后，您可以通过以下方式访问服务：
@@ -76,13 +77,13 @@ Pigsty 提供开箱即用的 Docker 镜像，发布在 [**Docker Hub**](https://
 
 | 镜像             | 拉取大小   | 解压大小  | 内容                                               |
 |:---------------|:-------|:------|:-------------------------------------------------|
-| `pgsty/pigsty` | ~500MB | 1.3GB | Debian 13.7 + systemd + SSH + pig 1.11.0 + Ansible |
+| `pgsty/pigsty` | ~500MB | 1.3GB | Debian 13.7 + systemd + SSH + pig CLI + Ansible |
 
 - 同时支持 **amd64**（x86_64）和 **arm64**（Apple Silicon、AWS Graviton）架构
-- 镜像标签按 Pigsty 版本命名，当前默认版本为 `v4.6.0`（`{{< param version >}}`）；拉取或部署前仍应确认远端已有同名镜像
+- v4.7 源码的本地构建标签默认为 `v4.7.0`。拉取已发布镜像时请使用 Docker Hub 上已有的标签。
 - 镜像内已预生成 `docker` 配置模板，可直接执行 `./deploy.yml` 部署（默认安装 **PostgreSQL 18.7**）
 
-镜像基于 **Debian 13.7 (Trixie)** 构建，预装了 [**`pig`**](https://pig.pgsty.com/zh/docs/) `v1.11.0` CLI 工具和 Ansible，并已初始化好 Pigsty 源码。
+镜像基于 **Debian 13.7 (Trixie)** 构建，预装了 [**`pig`**](https://pig.pgsty.com/zh/docs/)（由 `PIG_VERSION` 指定版本）和 Ansible，并已初始化好 Pigsty 源码。
 
 
 ----------------
@@ -91,7 +92,7 @@ Pigsty 提供开箱即用的 Docker 镜像，发布在 [**Docker Hub**](https://
 
 Pigsty 提供了开箱即用的 Docker 支持，位于源码的 [**`docker/`**](https://github.com/pgsty/pigsty/tree/main/docker) 目录中。
 
-最简单的方式是使用 `make launch` 一键启动，它会自动完成启动容器、生成配置、执行部署三个步骤：
+本地镜像构建完成后，使用 `make launch` 启动，它会自动完成启动容器、生成配置、执行部署三个步骤：
 
 ```bash
 cd ~/pigsty/docker
@@ -112,7 +113,7 @@ make exec            # 进入容器
 
 ```bash
 cd ~/pigsty/docker
-make build           # 本地构建镜像
+make build PIG_VERSION=1.12.1  # 本地构建镜像
 make launch          # 启动容器 + 生成配置 + 执行部署
 ```
 
@@ -124,7 +125,7 @@ make launch          # 启动容器 + 生成配置 + 执行部署
 您可以通过修改 [**`.env`**](https://github.com/pgsty/pigsty/blob/main/docker/.env) 文件来自定义镜像版本和端口映射：
 
 ```bash
-PIGSTY_VERSION=v4.6.0         # Pigsty 镜像版本标签；拉取前请确认远端标签可用
+PIGSTY_VERSION=v4.7.0         # Pigsty 镜像版本标签；拉取前请确认远端标签可用
 PIGSTY_SSH_PORT=2222          # SSH 端口
 PIGSTY_HTTP_PORT=8080         # Nginx HTTP 端口
 PIGSTY_HTTPS_PORT=8443        # Nginx HTTPS 端口
@@ -135,7 +136,7 @@ PIGSTY_PG_PORT=5432           # PostgreSQL 端口
 
 | 环境变量                | 默认值      | 容器端口 | 说明                       |
 |:--------------------|:---------|:-----|:-------------------------|
-| `PIGSTY_VERSION`    | `v4.6.0` | -    | Pigsty 镜像版本标签；远端标签需确认可用 |
+| `PIGSTY_VERSION`    | `v4.7.0` | -    | Pigsty 镜像版本标签；远端标签需确认可用 |
 | `PIGSTY_SSH_PORT`   | `2222`   | 22   | SSH 访问端口                   |
 | `PIGSTY_HTTP_PORT`  | `8080`   | 80   | Nginx HTTP 端口              |
 | `PIGSTY_HTTPS_PORT` | `8443`   | 443  | Nginx HTTPS 端口             |
@@ -164,7 +165,7 @@ make down         # 停止并删除容器
 make start        # 启动已停止的容器
 make stop         # 停止容器
 make restart      # 重启容器
-make pull         # 拉取最新镜像
+PIGSTY_VERSION=v4.5.0 make pull  # 示例：拉取已发布的 v4.5.0 镜像
 make config       # 在容器内执行 ./configure
 make deploy       # 在容器内执行 ./deploy.yml
 make launch       # 一键启动：up + config + deploy
@@ -186,9 +187,9 @@ make pass         # 查看配置中的密码
 
 ```bash
 make source       # 将当前 Git 检出源码打包为 pigsty.tgz
-make build        # 本地构建镜像（自动依赖 make source）
-make buildnc      # 不使用缓存构建镜像（自动依赖 make source）
-make push         # 构建并推送多架构镜像（自动依赖 make source）
+make build PIG_VERSION=1.12.1  # 本地构建镜像（自动依赖 make source）
+make buildnc PIG_VERSION=1.12.1  # 不使用缓存构建镜像（自动依赖 make source）
+make push PIG_VERSION=1.12.1  # 构建并推送多架构镜像（自动依赖 make source）
 ```
 
 若不通过 `Makefile` 而直接手动执行 `docker build`，请务必先执行 `make source` 在 `docker/` 目录下生成构建所需的 `pigsty.tgz` 源码归档。
@@ -252,7 +253,7 @@ Pigsty Docker 镜像基于 **Debian 13.7 (Trixie)**，启用了 **systemd** 作�
 - **SSH 访问**：预配置了 SSH 服务，root 密码为 `pigsty`
 - **特权模式**：需要 `--privileged` 参数以支持 systemd
 - **数据持久化**：通过 `/data` 卷挂载实现数据持久化
-- **预装软件**：预装 `pig`（`v1.11.0`）CLI 和 Ansible，已完成 Pigsty `v4.6.0` 源码初始化（默认部署 PostgreSQL 18.7）
+- **预装软件**：预装 `pig` CLI（版本由 `PIG_VERSION` 指定） 和 Ansible，已完成 Pigsty `v4.7.0` 源码初始化（默认部署 PostgreSQL 18.7）
 
 镜像构建时会执行以下初始化步骤：
 

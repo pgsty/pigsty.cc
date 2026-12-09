@@ -75,6 +75,8 @@ pg18-main:   "postgresql18 postgresql18-server postgresql18-libs postgresql18-co
 
 ## 别名列表
 
+v4.7 的 PG19 分类包组加入 Citus（`pg19-olap`）、PL/JS（`pg19-lang`）和 tds_fdw（`pg19-fdw`）。Debian 和 Ubuntu 的映射还覆盖 jsquery、PL/Lua、PL/Profiler、pgpool 和 pg_failover_slots。原生 PG19 包组适用于 EL9/10、Debian 12/13 和 Ubuntu 22.04/24.04/26.04。EL8 使用 PG15–18。
+
 你可以在 Pigsty 项目源代码的 [`roles/node_id/vars/`](https://github.com/pgsty/pigsty/tree/main/roles/node_id/vars) 目录下，找到各操作系统与架构对应的别名映射文件：
 
 - [`el10.x86_64`](https://github.com/pgsty/pigsty/blob/main/roles/node_id/vars/el10.x86_64.yml)

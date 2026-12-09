@@ -31,19 +31,19 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 ./configure -c slim             # 使用最小化的单节点模板
 
 # 使用不同的数据库内核与兼容栈
-./configure -c pgsql            # 原生 PostgreSQL 内核，基础功能 (14~18)
-./configure -c pg19             # PostgreSQL 19 Beta 专用试用模板
+./configure -c pgsql            # 原生 PostgreSQL 内核，基础功能 (15–19)
+./configure -c pg19             # PostgreSQL 19 单节点模板，含 PostGIS 与 pgvector
 ./configure -c mssql            # Babelfish 内核，兼容 SQL Server 协议 (17/18)
 ./configure -c polar            # PolarDB PG 内核，Aurora/RAC 风格 (17)
-./configure -c ivory            # IvorySQL 内核，兼容 Oracle 语法 (18)
-./configure -c halo             # OpenHalo 内核，兼容 MySQL 协议 (14)，等价于 fork/halo
-./configure -c pgtde            # Percona PostgreSQL Server 透明加密 (18)
+./configure -c ivory            # IvorySQL 6.0，兼容 Oracle 语法（PG19）
+./configure -c halo             # OpenHalo 内核，兼容 MySQL 协议（PG19），等价于 fork/halo
+./configure -c pgtde            # Percona PostgreSQL Server 透明加密（默认 PG19，EL8 选 PG18）
 ./configure -c oriole           # OrioleDB 内核，OLTP 增强 (16~18)
 ./configure -c agens            # AgensGraph 图数据库内核 (18)，等价于 fork/agens
 ./configure -c pgedge           # pgEdge 分布式数据库内核 (15~18，默认 18)
 ./configure -c mongo            # FerretDB / MongoDB 协议兼容栈，等价于 fork/mongo
 ./configure -c mysql            # 原生 MySQL 8.4 部署模板，等价于 demo/mysql
-./configure -c ha/citus         # Citus 分布式高可用 PostgreSQL (14~18)
+./configure -c ha/citus         # Citus 分布式高可用集群（默认 PG18）
 ./configure -c supabase         # Supabase 自托管配置 (15~18)
 
 # 使用多节点高可用模板
@@ -76,13 +76,13 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 
 | 模板                                           | 说明                                    |
 |----------------------------------------------|---------------------------------------|
-| [**`fork/pgsql.yml`**](/docs/conf/pgsql/)    | 原生 PostgreSQL 内核，基础功能 (14~18)         |
-| [**`pg19.yml`**](/docs/conf/pg19/)           | PostgreSQL 19 Beta 专用试用模板             |
+| [**`fork/pgsql.yml`**](/docs/conf/pgsql/)    | 原生 PostgreSQL 内核，基础功能 (15–19)         |
+| [**`pg19.yml`**](/docs/conf/pg19/)           | PostgreSQL 19 单节点模板，含 PostGIS 与 pgvector             |
 | [**`fork/mssql.yml`**](/docs/conf/mssql/)    | Babelfish 内核，兼容 SQL Server 协议 (17/18) |
 | [**`fork/polar.yml`**](/docs/conf/polar/)    | PolarDB PG 内核，Aurora/RAC 风格 (17)      |
-| [**`fork/ivory.yml`**](/docs/conf/ivory/)    | IvorySQL 内核，兼容 Oracle 语法 (18)         |
-| [**`fork/halo.yml`**](/docs/conf/mysql/)     | OpenHalo 内核，兼容 MySQL 协议 (14)          |
-| [**`fork/pgtde.yml`**](/docs/conf/pgtde/)    | Percona PostgreSQL Server 透明加密 (18)   |
+| [**`fork/ivory.yml`**](/docs/conf/ivory/)    | IvorySQL 6.0，兼容 Oracle 语法（PG19）         |
+| [**`fork/halo.yml`**](/docs/conf/mysql/)     | OpenHalo 内核，兼容 MySQL 协议（PG19）          |
+| [**`fork/pgtde.yml`**](/docs/conf/pgtde/)    | Percona PostgreSQL Server 透明加密（默认 PG19，EL8 选 PG18）   |
 | [**`fork/oriole.yml`**](/docs/conf/oriole/)  | OrioleDB 内核，OLTP 增强 (16~18)           |
 | [**`fork/agens.yml`**](/docs/conf/agens/)    | AgensGraph 图数据库内核 (18)                |
 | [**`fork/pgedge.yml`**](/docs/conf/pgedge/)  | pgEdge 分布式数据库内核 (15~18，默认 18)         |
@@ -107,7 +107,7 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 | [**`ha/safe.yml`**](/docs/conf/safe/)   | 3 节点安全增强部署，含离线查询从库              |
 | [**`ha/octo.yml`**](/docs/conf/octo/)   | 8 节点紧凑高可用仿真                     |
 | [**`ha/simu.yml`**](/docs/conf/simu/)   | 20 节点生产环境模拟                     |
-| [**`ha/citus.yml`**](/docs/conf/citus/) | Citus 分布式高可用 PostgreSQL (14~18) |
+| [**`ha/citus.yml`**](/docs/conf/citus/) | Citus 分布式高可用集群（默认 PG18） |
 {.full-width}
 
 
@@ -133,7 +133,6 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 | [**`app/immich.yml`**](/docs/conf/immich/)         | 启动 Immich 相册管理应用    |
 | [**`app/jumpserver.yml`**](/docs/conf/jumpserver/) | 启动 JumpServer 堡垒机   |
 | [**`app/discourse.yml`**](/docs/conf/discourse/)   | 启动 Discourse 社区论坛   |
-| [**`app/silo.yml`**](/docs/conf/silo/)             | 启动独立的 Silo 对象存储应用   |
 {.full-width .wide .expand}
 
 
@@ -152,6 +151,7 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 | [**`demo/redis.yml`**](/docs/conf/redis/)    | Redis 集群示例配置                                            |
 | [**`demo/minio.yml`**](/docs/conf/minio/)    | 4 节点 Silo 多盘集群示例                                        |
 | [**`demo/kafka.yml`**](/docs/conf/kafka/)    | 单节点开发集群 + 三节点安全集群的 Kafka dynamic KRaft 示例               |
+| [**`demo/vault`**](/docs/conf/vault/) | 一个管理节点、三个 OpenBao Raft 成员与一个 VIP |
 | [**`demo/mysql.yml`**](/docs/conf/mysql84/)  | 原生 MySQL 8.4 单节点/三节点试点示例（区别于 OpenHalo `fork/halo.yml`）  |
 | [**`demo/kernel.yml`**](/docs/conf/kernel/)  | 10 节点内核矩阵演示配置                                           |
 | [**`demo/saas.yml`**](/docs/conf/saas/)      | 含全部扩展的富功能单节点模板                                          |

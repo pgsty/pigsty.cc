@@ -12,7 +12,7 @@ toc_hide: true
 
 PostgresML (pgml) 是一个用 Rust 编写的 PostgreSQL 扩展。您可以运行独立的 Docker 镜像，但本文档不是 docker-compose 模板介绍，仅供参考。
 
-PostgresML 官方支持 Ubuntu 22.04，但我们也为 EL 8/9 维护了 RPM 版本，如果您不需要 CUDA 和 NVIDIA 相关功能的话。
+PostgresML 官方支持 Ubuntu 22.04，Pigsty 也为 EL 8/9/10 提供无 CUDA 和 NVIDIA 功能的 RPM 包。
 
 您需要在数据库节点上能够访问互联网，以便从 PyPI 下载 Python 依赖，并从 HuggingFace 下载模型。
 
@@ -24,12 +24,12 @@ PostgresML 官方支持 Ubuntu 22.04，但我们也为 EL 8/9 维护了 RPM 版�
 
 ## 配置
 
-PostgresML 是一个用 Rust 编写的扩展。Pigsty 在 EL8/EL9 以及 Debian/Ubuntu 平台维护了 PG14-17 的预编译包。
+PostgresML 是一个用 Rust 编写的扩展。Pigsty 仓库为 EL8/9/10、Debian 和 Ubuntu 提供 PG15–17 的 [**PostgresML 软件包**](/ext/e/pgml/)。
 
 
 **创建新集群**
 
-PostgresML 2.10.0 可用于 PostgreSQL 14-17。下面示例使用 PG17；如果使用 PG14-16，只需把 `pg_version` 改为对应主版本。
+PostgresML 2.10.0 可用于 PostgreSQL 15–17。下面示例使用 PG17；如果使用 PG15–16，只需把 `pg_version` 改为对应主版本。
 
 ```yaml
 pg-meta:

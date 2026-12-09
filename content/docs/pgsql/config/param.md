@@ -81,6 +81,8 @@ Patroni 将集群配置存储在 DCS（分布式配置存储，默认为 etcd）
 - DCS 不可用时：使用本地缓存继续运行（但无法进行主从切换）
 
 
+四种 `pg_conf` 模板在 Patroni 引导配置中为支持 `output_plugin_libraries` 的 PostgreSQL 版本预授权 12 个逻辑解码插件。新集群可使用 `pgoutput`、`test_decoding`、`wal2json`、`wal2mongo`、`decoder_raw`、`decoderbufs`、`pglogical_output`、`pgactive`、`spock_output`、`pgmqtt`、`kafgres` 和 `pg_squeeze`。使用第三方插件仍需安装相应软件包。已有集群的引导配置已写入 DCS，需要通过 Patroni 更新该参数。
+
 ### 配置文件层次
 
 Patroni 会将 DCS 中的配置渲染到本地 PostgreSQL 配置文件，形成以下层次结构：

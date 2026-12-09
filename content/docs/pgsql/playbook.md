@@ -122,7 +122,7 @@ bin/pgsql-hba pg-test             # 重载 pg-test 的 pg/pgb HBA 规则
 # pg_bootstrap            : 引导 postgres 集群
 #   - pg_config           : 生成 postgres 配置
 #     - pg_conf           : 生成 patroni 配置
-#     - pg_key            : 生成 pgsodium 密钥
+#     - pg_key            : 生成服务端根密钥 (pg-getkey)
 #   - pg_cert             : 为 postgres 签发证书
 #     - pg_cert_private   : 检查 pg 私钥是否存在
 #     - pg_cert_issue     : 签发 pg 服务端证书

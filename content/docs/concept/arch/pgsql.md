@@ -190,7 +190,7 @@ PGSQL 模块在生产环境中以 **集群** 的形式组织，这些 **集群**
 
 [**PostgreSQL**](https://www.postgresql.org/) 是 PGSQL 模块的核心，默认监听 `5432` 端口提供关系型数据库服务，采用与 [**节点**](/docs/node) 1:1 对应的部署模型。
 
-Pigsty 目前支持 PostgreSQL 14 - 18（生命周期内的大版本），使用 [**PGDG 官方仓库**](/docs/repo/pgdg/) 提供的二进制包安装。
+Pigsty 目前支持 PostgreSQL 15 - 19（生命周期内的大版本），使用 [**PGDG 官方仓库**](/docs/repo/pgdg/) 提供的二进制包安装。EL8 的原生仓库覆盖 PG15–18。
 Pigsty 还允许您使用其他的 [**PG 内核分支**](/docs/pgsql/kernel) 替换默认的 PostgreSQL 内核，
 并在 PG 内核上加装多达 [**{{< param pgext_count >}}**](/docs/pgsql/ext) 个扩展插件。
 

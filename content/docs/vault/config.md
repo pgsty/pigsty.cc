@@ -17,8 +17,8 @@ categories: [参考]
 |:----|:----|:------|:-----|:-----|
 | 1 | 1 | 0 | 实验 | `vault.pigsty` 指向该成员 |
 | 2 | 2 | 0 | 警告 | 任意一个成员故障都会失去仲裁 |
-| 3 | 2 | 1 | 生产 | `vault.pigsty` 指向 VIP，HAProxy 转发到 active 成员 |
-{.full-width}
+| 3 | 2 | 1 | 生产 | `vault.pigsty` 指向 VIP，由持有 VIP 的成员应答 |
+{.full-width .wide}
 
 VAULT 使用 OpenBao 内置的 Raft 存储，同一时刻只有一个 **active** 成员处理写请求，其余成员为 **standby**，会把收到的请求转发给 active 成员。
 
@@ -69,27 +69,23 @@ all:
                   vault.pigsty -> 10.10.10.8 (VIP, node_etc_hosts)
                                    |
         +--------------------------+--------------------------+
-        |    keepalived VIP + haproxy :8200 (check /v1/sys/health == 200)
+        |        keepalived VIP：由持有它的成员应答，standby 转发给 active
    vault-1 10.10.10.11      vault-2 10.10.10.12      vault-3 10.10.10.13
    openbao :8200/:8201      openbao :8200/:8201      openbao :8200/:8201
         +------------- Raft（仲裁数 2，容忍 1 个成员故障）--------------+
 ```
 
-当 `vip_enabled` 为 `true` 且成员数大于 1 时，[`vault.yml`](/docs/vault/playbook#vaultyml) 会在每个成员上生成 HAProxy 服务配置 `/etc/haproxy/conf.d/vault.cfg`：
+OpenBao 监听所有地址（`0.0.0.0:8200`），因此启用 VIP 后不需要额外的负载均衡器：
 
-- 绑定 `<VIP>:8200`，以 TCP 模式工作，**TLS 透传**，证书校验仍由客户端与 OpenBao 完成
-- 使用 `GET /v1/sys/health` 做健康检查：active 返回 `200`，standby 返回 `429`，被封印返回 `503`，未初始化返回 `501`；只有返回 `200` 的成员会接收流量
-- 健康检查本身也走 HTTPS，并使用 `/etc/pki/ca.crt` 校验成员证书
-- 不持有 VIP 的成员也要绑定 `<VIP>:8200`，这依赖内核参数 `net.ipv4.ip_nonlocal_bind=1`：NODE 的各个 tuned 模板都已设置；如果使用 `node_tune: none`，请自行设置，否则剧本会在此处中止
+- VIP 落在哪个成员上，就由该成员的 OpenBao 直接应答，TLS 由客户端与 OpenBao 端到端完成
+- 如果该成员是 standby，它会把请求转发给 active 成员，并保留原始客户端地址：审计日志与 `token_bound_cidrs` 看到的都是真实来源
+- VIP 由 NODE 模块的 keepalived 管理，在节点宕机或 keepalived 故障时漂移到其他成员；它 **不跟随** OpenBao 进程的健康状态，参见 [VIP 入口](/docs/vault/admin#vip-入口)
 
 启用 VIP 后，成员的服务端证书 SAN 中也会包含 VIP 地址。成员的 [`node_cluster`](/docs/node/param#node_cluster) 应当保持一致，否则 NODE 会为它们推导出不同的 VRRP 认证信息，导致 VIP 无法正常漂移。
 
 > [!TIP] 不启用 VIP 的三节点集群
 > 三节点集群也可以不启用 VIP：把 `vault.pigsty` 解析到其中一个成员，standby 收到的请求会被转发给 active 成员。
 > 这样集群本身仍然可以容忍一个成员故障，但被域名指向的那个成员成为入口单点。
-
-> [!NOTE] HAProxy 配置被清空
-> 如果您在 vault 节点上以 `haproxy_clean=true` 重跑了 `node.yml`，`/etc/haproxy/conf.d/` 下的配置会被清空。此时请执行 `./vault.yml -l vault -t vault_haproxy` 重新生成 VAULT 入口。
 
 
 
@@ -157,7 +153,7 @@ VAULT 的全部信任根都保存在管理节点的 `files/pki/vault/` 目录中
 > 一份 Raft 快照加上对应的 `unseal.key`，就能恢复出全部加密存储；`init.json` 中的 root token 与恢复密钥则是恢复后取得管理权限所必需的。
 > 丢失 `unseal.key` 意味着所有快照都无法解开。请把 `files/pki/` 目录与快照一起，妥善保存到异地。
 
-由于每个成员上都有一份 `unseal.key` 的副本，Pigsty 在分发前会比对校验和：如果某个成员上已有的密钥与管理节点上的不一致，剧本会立即中止，避免用错误的密钥封装数据。
+由于每个成员上都有一份 `unseal.key` 的副本，Pigsty 在分发前会比对校验和：如果某个成员上已有的密钥与管理节点上的不一致，剧本会立即中止，避免用错误的密钥封装数据。因此也不能通过替换 `unseal.key` 来轮换解封密钥：当前模块不支持轮换。
 
 
 
@@ -176,14 +172,13 @@ VAULT 模块在成员节点上创建以下目录和文件：
 | `/etc/openbao/backup.token` | 备份令牌的节点副本 | `0600`，`root:root` |
 | `/data/vault/raft/` | Raft 数据目录（可配置） | `0700`，`openbao:openbao` |
 | `/data/vault/backup/` | 本地快照目录，保留 7 份（含并发互斥锁 `.backup.lock`） | `0700`，`root:root` |
-| `/var/log/openbao/` | 审计日志 `audit.log`，每天轮转，保留 7 份 | `0750`，`openbao:openbao` |
+| `/var/log/openbao/` | 审计日志 `audit.log`，每天轮转，保留天数由 [`vault_audit_retention`](/docs/vault/param#vault_audit_retention) 决定（默认 7 天） | `0750`，`openbao:openbao` |
 | `/etc/systemd/system/openbao.service` | systemd 服务定义 | `0644`，`root:root` |
 | `/etc/profile.d/bao.sh` | `bao` 客户端环境变量 | `0644`，`root:root` |
 | `/etc/logrotate.d/openbao` | 审计日志轮转配置 | `0644`，`root:root` |
 | `/usr/local/bin/vault-backup` | 快照脚本 | `0755`，`root:root` |
 | `/etc/cron.d/vault-backup` | 每日快照定时任务 | `0644`，`root:root` |
 | `/var/lib/node_exporter/textfile/vault.prom` | 最近一次快照的成功时间与大小 | 由 node_exporter 采集 |
-| `/etc/haproxy/conf.d/vault.cfg` | VIP 上的 HAProxy 入口（仅启用 VIP 时） | `0644`，`root:root` |
 {.full-width .wide .expand}
 
 此外，INFRA 节点上的 `/infra/targets/vault/<vault_cluster>-<vault_seq>.yml` 是该成员的监控抓取目标。

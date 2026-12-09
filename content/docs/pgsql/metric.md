@@ -7,11 +7,11 @@ module: [PGSQL]
 categories: [参考]
 ---
 
-本页区分 **采集端点的原始指标** 与 **vmalert 计算生成的记录指标**。[**`files/victoria/rules/pgsql.yml`**](https://github.com/pgsty/pigsty/blob/main/files/victoria/rules/pgsql.yml) 定义了 **402 条记录规则**；常用示例见下表，完整名称与表达式见 [**记录指标索引**](#记录指标索引)。记录指标应在 VictoriaMetrics 中查询，不在 Exporter 的 `/metrics` 端点中。
-
-想从数据库仪表盘上的事务提交速率查到原始计数器，可参照 [PG Exporter 的指标追溯示例](https://exp.pgsty.com/zh/collectors/#find-a-metric)。
+本页区分 **采集端点的原始指标** 与 **vmalert 计算生成的记录指标**。[**`files/victoria/rules/pgsql.yml`**](https://github.com/pgsty/pigsty/blob/main/files/victoria/rules/pgsql.yml) 定义了 **403 条记录规则**；常用示例见下表，完整名称与表达式见 [**记录指标索引**](#记录指标索引)。记录指标应在 VictoriaMetrics 中查询，不在 Exporter 的 `/metrics` 端点中。
 
 原始指标会随软件版本、采集器、权限、实例角色与运行状态变化。页末保留历史抓取样本，仅供识别指标，不代表当前版本的完整接口。
+
+想从数据库仪表盘上的事务提交速率查到原始计数器，可参照 [PG Exporter 的指标追溯示例](https://exp.pgsty.com/zh/collectors/#find-a-metric)。
 
 原始 PostgreSQL 与 PgBouncer 指标分别由 [`pg_exporter.yml`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml) 和 [`pgbouncer_exporter.yml`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pgbouncer_exporter.yml) 定义；Patroni、pgBackRest Exporter 与 Exporter 自身的运行时指标由各自实现提供。SQL 采集器按 `min_version` / `max_version`、角色标签及探测查询选择，不会在同一实例上全部同时生效。
 
@@ -451,7 +451,7 @@ categories: [参考]
 以下按规则文件的分组列出完整名称与表达式，可用页面搜索查找指标。若规则有变，以部署到 `/infra/rules/` 的文件为准。
 
 <details>
-<summary>PostgreSQL：233 条记录规则</summary>
+<summary>PostgreSQL：234 条记录规则</summary>
 
 | 记录指标 | 表达式 |
 |:---|:---|
@@ -551,7 +551,7 @@ categories: [参考]
 | `pg:cls:rlock_count` | `sum by (job, cls) (pg:ins:rlock_count)` |
 | `pg:db:wlock_count` | `sum without (mode) (pg_lock_count{mode=~"RowShareLock\|RowExclusiveLock"})` |
 | `pg:ins:wlock_count` | `sum without(datname) (pg:db:wlock_count)` |
-| `pg:cls:wlock_count` | `sum by (job, cls) (pg:ins:wlock)` |
+| `pg:cls:wlock_count` | `sum by (job, cls) (pg:ins:wlock_count)` |
 | `pg:db:xlock_count` | `sum without (mode) (pg_lock_count{mode!~"AccessShareLock\|RowShareLock\|RowExclusiveLock"})` |
 | `pg:ins:xlock_count` | `sum without(datname) (pg:db:xlock_count)` |
 | `pg:cls:xlock_count` | `sum by (job, cls) (pg:ins:xlock_count)` |
@@ -647,11 +647,11 @@ categories: [参考]
 | `pg:cls:tup_modified_rate1m` | `sum by (job, cls) (pg:ins:tup_modified_rate1m)` |
 | `pg:env:tup_modified_rate1m` | `sum by (job) (pg:cls:tup_modified_rate1m)` |
 | `pg:db:temp_bytes_rate1m` | `rate(pg_db_temp_bytes[1m])` |
-| `pg:ins:temp_bytes` | `sum without (datname) (pg:db:temp_bytes)` |
-| `pg:cls:temp_bytes` | `sum by (job, cls) (pg:ins:temp_bytes)` |
+| `pg:ins:temp_bytes_rate1m` | `sum without (datname) (pg:db:temp_bytes_rate1m)` |
+| `pg:cls:temp_bytes_rate1m` | `sum by (job, cls) (pg:ins:temp_bytes_rate1m)` |
 | `pg:db:temp_files_1m` | `increase(pg_db_temp_files[1m])` |
-| `pg:ins:temp_files_1m` | `sum without(datname) (pg:db:temp_files)` |
-| `pg:cls:temp_files_1m` | `sum by (job, cls) (pg:ins:temp_files)` |
+| `pg:ins:temp_files_1m` | `sum without(datname) (pg:db:temp_files_1m)` |
+| `pg:cls:temp_files_1m` | `sum by (job, cls) (pg:ins:temp_files_1m)` |
 | `pg:db:db_size` | `pg_size_bytes{datname!~"wal\|log"}` |
 | `pg:ins:db_size` | `sum without (datname) (pg:db:db_size)` |
 | `pg:cls:db_size` | `sum by (job, cls) (pg:ins:db_size)` |
@@ -673,10 +673,11 @@ categories: [参考]
 | `pg:cls:buf_flush_checkpoint_rate1m` | `sum by (job, cls) (pg:ins:buf_flush_checkpoint_rate1m)` |
 | `pg:ins:buf_flush_backend_rate1m` | `rate(pg_bgwriter_buffers_backend[1m])` |
 | `pg:cls:buf_flush_backend_rate1m` | `sum by (job, cls) (pg:ins:buf_flush_backend_rate1m)` |
+| `pg:ins:io_backend_rel_write_bytes_rate1m` | `sum without (type, object, context) (rate(pg_io_write_bytes{object="relation", type!~"background writer\|checkpointer"}[1m])) or ((sum without (type, object, context) (rate(pg_io_writes{object="relation", type!~"background writer\|checkpointer"}[1m])) * on (job, instance) group_left() max by (job, instance) (pg_setting_block_size > 0)) and on (job, instance) pg_meta_info{ver_num=~"17[0-9]{4}"})` |
 | `pg:ins:buf_clean_rate1m` | `rate(pg_bgwriter_buffers_clean[1m])` |
 | `pg:cls:buf_clean_rate1m` | `sum by (job, cls) (pg:ins:buf_clean_rate1m)` |
-| `pg:ins:buf_write_rate1m` | `pg:ins:buf_flush_backend + pg:ins:buf_flush_checkpoint + pg:ins:buf_clean_rate1m` |
-| `pg:cls:buf_write_rate1m` | `sum by (job, cls) (pg:ins:buf_flush_rate1m)` |
+| `pg:ins:buf_write_rate1m` | `( pg:ins:buf_flush_backend_rate1m or (sum without (type, object, context) (rate(pg_io_writes{object="relation", type!~"background writer\|checkpointer"}[1m])) and on (job, instance) pg_meta_info{ver_num=~"1[67][0-9]{4}"}) or (pg:ins:io_backend_rel_write_bytes_rate1m / on (job, instance) group_left() max by (job, instance) (pg_setting_block_size > 0)) ) + pg:ins:buf_flush_checkpoint_rate1m + pg:ins:buf_clean_rate1m` |
+| `pg:cls:buf_write_rate1m` | `sum by (job, cls) (pg:ins:buf_write_rate1m)` |
 | `pg:ins:buf_alloc_rate1m` | `rate(pg_bgwriter_buffers_alloc[1m])` |
 | `pg:cls:buf_alloc_rate1m` | `sum by (job, cls) (pg:ins:buf_alloc_rate1m)` |
 | `pg:ins:ckpt_timed_1m` | `increase(pg_checkpointer_timed[1m])` |

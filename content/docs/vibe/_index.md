@@ -57,7 +57,7 @@ VIBE 依赖 [`NODE`](/docs/node) 与 [`INFRA`](/docs/infra)：
 
 - **统一工作区**：`vibe_data` 作为 Code-Server 与 Jupyter 的根目录
 - **可选共享存储**：配合 `JUICE` 实现多节点共享
-- **可观测性**：Claude Code OpenTelemetry 默认对接 VictoriaMetrics/VictoriaLogs
+- **可观测性**：Claude Code 在清单含有 `infra` 主机时通过 OpenTelemetry 对接 VictoriaMetrics/VictoriaLogs
 - **可组件化**：Code/Jupyter/Node.js/Claude/Codex 可按需启用
 
 --------

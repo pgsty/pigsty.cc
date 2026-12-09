@@ -15,7 +15,7 @@ Patroni 在 v3.0 后，提供了对 Citus 原生高可用的支持，简化了 C
 - [Citus 是什么](https://docs.citusdata.com/en/stable/get_started/what_is_citus.html)
 - [Patroni Citus 支持](https://patroni.readthedocs.io/en/latest/citus.html)
 
-> 注意：Citus 13.x 支持 PostgreSQL 18、17、16、15、14 五个大版本。Pigsty 扩展仓库提供了 Citus ARM64 软件包。
+> PG15、PG16、PG17–19 分别使用 Citus 13.6.0、14.4.1、15.0.0。两个架构都提供软件包，EL8 最高到 PG18。已有 Citus 14.3-1 数据库升级前须先检查 SQL 升级路径。[**版本与升级说明**](/docs/pgsql/kernel/citus/)
 
 
 --------
@@ -35,7 +35,7 @@ pg-citus:
     10.10.10.13: { pg_group: 2, pg_cluster: pg-citus2 ,pg_vip_address: 10.10.10.4/24 ,pg_seq: 1, pg_role: primary }
   vars:
     pg_mode: citus                            # pgsql cluster mode: citus
-    pg_version: 18                            # citus 13.x supports PG 14-18
+    pg_version: 18                            # PostgreSQL major for the Citus cluster
     pg_shard: pg-citus                        # citus shard name: pg-citus
     pg_primary_db: citus                      # primary database used by citus
     pg_vip_enabled: true                      # enable vip for citus cluster
@@ -211,7 +211,7 @@ pg-citus: # citus group
     10.10.10.59: { pg_group: 4, pg_cluster: pg-citus4 ,pg_vip_address: 10.10.10.64/24 ,pg_seq: 1, pg_role: replica }
   vars:
     pg_mode: citus                            # pgsql cluster mode: citus
-    pg_version: 18                            # citus 13.x supports PG 14-18
+    pg_version: 18                            # PostgreSQL major for the Citus cluster
     pg_shard: pg-citus                        # citus shard name: pg-citus
     pg_primary_db: citus                      # primary database used by citus
     pg_vip_enabled: true                      # enable vip for citus cluster

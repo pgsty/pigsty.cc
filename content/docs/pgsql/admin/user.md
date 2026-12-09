@@ -52,6 +52,8 @@ bin/pgsql-user pg-meta dbuser_app    # 在 pg-meta 集群上创建/修改 dbuser
 
 ## 创建用户
 
+v4.7 置备角色时只连接可写实例。生成的 SQL 根据角色是否存在选择 `CREATE USER` 或 `ALTER USER`，在同一事务中应用声明的属性、授权和成员关系，遇错回滚。`roles` 可使用角色名，也可在 PG16 及以上使用带成员选项的对象。
+
 定义在 [**`pg_users`**](/docs/pgsql/param#pg_users) 里面的用户会在 PostgreSQL [**集群创建**](/docs/pgsql/admin/cluster#创建集群) 的时候在 `pg_user` 任务中自动创建。
 
 要在现有的 PostgreSQL 集群上创建新的业务用户，请将 [**用户定义**](/docs/pgsql/config/user) 添加到 `all.children.<cls>.pg_users`，然后执行：
@@ -350,6 +352,8 @@ ORDER BY rolvaliduntil;
 ----------------
 
 ## 连接池管理
+
+`pgb-user` 在文件锁内更新 `userlist.txt`，写入临时文件后通过重命名替换，清理未修改的上游示例。`/etc/pgbouncer` 由 `pg_dbsu:postgres` 持有，权限为 `0750`，用户列表和锁文件为 `0600`。口令更新任务的 Ansible 输出已隐藏。
 
 在用户定义中配置的 [**连接池参数**](/docs/pgsql/config/user#pgbouncer) 会在创建/修改用户时应用到 Pgbouncer 连接池中。
 

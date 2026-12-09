@@ -37,7 +37,7 @@ VIBE 模块共有 **18** 个参数，分为：
 | [`nodejs_registry`](#nodejs_registry)   |   `url`    | `C` | `''`                        | npm 镜像地址          |
 | [`npm_packages`](#npm_packages)         | `string[]` | `C` | `[]`                        | 额外全局 npm 包        |
 | [`claude_enabled`](#claude_enabled)     |   `bool`   | `C` | `true`        | 安装并配置 Claude Code  |
-| [`claude_package`](#claude_package)     |  `string`  | `C` | `claude`      | Claude Code 系统软件包名 |
+| [`claude_package`](#claude_package)     |  `string`  | `C` | `claude-code`      | Claude Code 系统软件包名 |
 | [`claude_env`](#claude_env)             |   `dict`   | `C` | `{}`          | Claude 环境变量        |
 | [`codex_enabled`](#codex_enabled)       |   `bool`   | `C` | `true`        | 安装 Codex CLI 软件包   |
 {.full-width .wide .expand}
@@ -68,7 +68,7 @@ nodejs_registry: ''
 npm_packages: []
 
 claude_enabled: true
-claude_package: claude
+claude_package: claude-code
 claude_env: {}
 
 codex_enabled: true
@@ -159,13 +159,13 @@ Claude Code 与 Codex CLI 均由各自的独立任务通过原生系统包安装
 
 ### `claude_package`
 
-Claude Code 使用的 `pigsty-infra` 原生系统软件包名，默认为 `claude`（仓库亦提供新官方包名 `claude-code`，可按需覆盖）。
+从 `pigsty-infra` 安装 `claude-code`。使用默认包名时，`claude_install` 会先移除旧 `claude` 包。
 
 ### `claude_env`
 
 额外环境变量，非破坏性合并至 `~/.claude/settings.json` 的 `env` 字典（优先级高于受管默认项，且保留文件中已有的其他用户自定义键）。
 
-默认环境变量包括（其中 `<admin_ip>` 默认回退 `127.0.0.1`，端口取 `vmetrics_port: 8428` 与 `vlogs_port: 9428`）：
+默认设置 `DISABLE_TELEMETRY=1` 和 `DISABLE_ERROR_REPORTING=1`，关闭厂商遥测与错误上报。仅当清单的 `infra` 组包含主机时，才添加下列用于本地 VictoriaMetrics 和 VictoriaLogs 的 OpenTelemetry 默认项。`claude_env` 的显式设置优先。
 
 - `CLAUDE_CODE_ENABLE_TELEMETRY=1`
 - `OTEL_METRICS_EXPORTER=otlp`

@@ -19,9 +19,9 @@ Pigsty 允许您使用 `mssql` 模式部署 Babelfish 内核，在 PostgreSQL �
 - T-SQL 语法兼容
 - 与 Pigsty 现有能力（高可用、备份、监控、IaC）统一集成
 
-Pigsty 提供 **PostgreSQL 17/18** 兼容的 Babelfish 软件包（当前 PG18 包基线为 Babelfish `6.2.0`，基于 PostgreSQL `18.6`），默认模板 `conf/fork/mssql.yml` 选择 `pg_version: 17`。版本与平台可用性见 [**软件包清单**](/docs/repo/pgsql/)。
+Pigsty 提供 **PostgreSQL 17/18** 兼容的 Babelfish 软件包（当前 PG18 包基线为 Babelfish `6.2.0`，基于 PostgreSQL `18.6`），默认模板 `conf/fork/mssql.yml` 选择 `pg_version: 18`。版本与平台可用性见 [**软件包清单**](/docs/repo/pgsql/)。
 
-`./configure` 对 `fork/mssql`（及 `-c mssql` 简写）显式排除了 `-v` 大版本覆盖；如需改用 PG18，请在生成 `pigsty.yml` 后手动将 `pg_version` 改为 `18` 并核对目标平台软件包，详细说明见 [**MSSQL 配置模板**](/docs/conf/mssql/)。
+`./configure -c fork/mssql -v 17` 可选用 PG17。默认 PG18；两种写法（`mssql` 和 `fork/mssql`）都将所选大版本写入集群及全局清单。
 
 
 --------
@@ -50,7 +50,7 @@ sqlcmd -S <ip>,1433 -U dbuser_mssql -P DBUser.MSSQL -d mssql
 
 ```yaml
 pg_mode: mssql
-pg_version: 17
+pg_version: 18
 pg_packages: [ babelfish, pgsql-common, sqlcmd ]
 pg_libs: 'babelfishpg_tds, pg_stat_statements, auto_explain'
 
@@ -101,7 +101,7 @@ sqlcmd -S <任意节点IP>,5434 -U dbuser_mssql -P DBUser.MSSQL
 
 ## 注意事项
 
-- Babelfish 认证规则需使用 `md5`，而不是默认 `scram-sha-256`。
+- Babelfish 的 TDS 客户端使用 `mssql` 数据库对应的 `md5` 认证规则。
 - 默认迁移模式为 `multi-db`，如需 `single-db` 可修改 `babelfishpg_tsql.migration_mode`。
 - 并非所有原生 PostgreSQL 扩展都可直接在 Babelfish 内核使用；请以包可用性与兼容性测试为准。
 - 生产环境请收紧 HBA 与网络暴露策略，不要沿用演示级开放配置。

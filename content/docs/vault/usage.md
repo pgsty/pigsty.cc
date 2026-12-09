@@ -34,7 +34,7 @@ OpenBao 的 API 与 HashiCorp Vault 基本兼容，常见的 Vault 客户端库�
 | TLS 版本 | 最低 TLS 1.3 |
 {.full-width}
 
-在三节点集群上，`vault.pigsty` 指向 VIP，HAProxy 会把请求转发给当前的 active 成员。直接访问 standby 成员也可以，它会把请求转发给 active 成员。
+在三节点集群上，`vault.pigsty` 指向 VIP，由持有 VIP 的成员应答。它是 active 还是 standby 都可以：standby 会把请求转发给 active 成员。leader 切换的几秒内，standby 可能返回 `307` 重定向或 `5xx` 错误，客户端应当重试。
 
 ```bash
 export BAO_ADDR=https://vault.pigsty:8200
@@ -128,7 +128,7 @@ bao write auth/approle/login role_id=<role_id> secret_id=<secret_id>
 
 请通过安全的渠道把 `secret_id` 交给应用，并根据需要设置 `secret_id_ttl`、`secret_id_num_uses`、`token_bound_cidrs` 等参数进一步收紧凭据的使用范围。
 
-请注意，经 VIP 入口访问时，HAProxy 以 TCP 模式转发，OpenBao 看到的来源地址是 VAULT 成员而不是真实客户端：审计日志中记录的也是成员地址，按客户端网段设置的 `token_bound_cidrs` 会拒绝这些请求。
+客户端直接连接 OpenBao，经 standby 转发的请求也会保留原始客户端地址。因此无论请求落在哪个成员上，审计日志与 `token_bound_cidrs` 看到的都是真实来源。
 
 
 --------
@@ -152,8 +152,8 @@ curl -s --cacert $CA -H "X-Vault-Token: $TOKEN" $URL/v1/secret/data/app/db | jq 
 无需认证的接口可以用于健康检查与监控：
 
 ```bash
-curl -s --cacert /etc/pki/ca.crt https://vault.pigsty:8200/v1/sys/health     # 健康状态
-curl -s --cacert /etc/pki/ca.crt https://vault.pigsty:8200/v1/sys/leader     # active 成员
+curl -s --cacert /etc/pki/ca.crt 'https://vault.pigsty:8200/v1/sys/health?standbyok=true'   # 健康状态：应答的成员已解封即返回 200
+curl -s --cacert /etc/pki/ca.crt https://vault.pigsty:8200/v1/sys/leader                    # active 成员
 ```
 
 

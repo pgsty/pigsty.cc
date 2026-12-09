@@ -14,11 +14,13 @@ Code-Server 与 JupyterLab 本身不暴露 Prometheus 指标，可通过 systemd
 
 ## Claude Code 可观测性
 
-VIBE 在 `~/.claude/settings.json` 中通过非破坏性合并写入默认 OpenTelemetry 环境变量（默认将指标与日志发往控制平面 `admin_ip` 上的 `vmetrics_port: 8428` 与 `vlogs_port: 9428`，未定义 `admin_ip` 时回退 `127.0.0.1`）：
+默认设置 `DISABLE_TELEMETRY=1` 和 `DISABLE_ERROR_REPORTING=1`，关闭厂商遥测与错误上报。仅当清单的 `infra` 组包含主机时，才添加下列用于本地 VictoriaMetrics 和 VictoriaLogs 的 OpenTelemetry 默认项。`claude_env` 的显式设置优先。
 
 ```json
 {
   "env": {
+    "DISABLE_TELEMETRY": "1",
+    "DISABLE_ERROR_REPORTING": "1",
     "CLAUDE_CODE_ENABLE_TELEMETRY": "1",
     "OTEL_METRICS_EXPORTER": "otlp",
     "OTEL_LOGS_EXPORTER": "otlp",

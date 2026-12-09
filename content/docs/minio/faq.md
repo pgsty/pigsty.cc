@@ -12,7 +12,7 @@ categories: [参考]
 
 ## MINIO 模块默认部署哪个引擎？
 
-自 Pigsty v4.5 起（含当前 v4.6.0），MINIO 模块部署并且只部署 Silo，`minio_type` 唯一合法值是 `silo`。MINIO 是兼容模块名，不表示运行 MinIO 服务端。
+自 Pigsty v4.5 起，MINIO 模块部署并且只部署 Silo，`minio_type` 唯一合法值是 `silo`。MINIO 是兼容模块名，不表示运行 MinIO 服务端。
 
 - 新建集群建议显式写出 `minio_type: silo`。
 - `minio_type: minio` 与 `minio_type: rustfs` 都会在身份检查阶段失败。

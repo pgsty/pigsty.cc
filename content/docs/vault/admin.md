@@ -16,6 +16,7 @@ categories: [任务]
 - [移除成员](#移除成员)：如何从集群中摘除老成员？
 - [重建成员](#重建成员)：成员数据损坏或更换硬件时如何处理？
 - [更新配置](#更新配置)：如何刷新配置与证书？
+- [VIP 入口](#vip-入口)：持有 VIP 的成员故障、或者要摘除它时如何处理？
 - [备份](#备份)：快照如何生成，如何手工备份与异地保存？
 - [恢复快照](#恢复快照)：如何回滚数据，或在数据全部丢失后重建集群？
 - [升级版本](#升级版本)：如何升级 OpenBao 软件包？
@@ -76,7 +77,7 @@ Initialized              true
 Sealed                   false
 Total Recovery Shares    5
 Threshold                3
-Version                  2.7.2
+Version                  2.7.3
 Storage Type             raft
 Cluster Name             vault
 HA Enabled               true
@@ -98,9 +99,11 @@ bao operator raft autopilot state            # Autopilot 视角：集群健康�
 健康检查接口无需令牌，任何纳管节点都可以通过服务域名访问：
 
 ```bash
-curl -s --cacert /etc/pki/ca.crt https://vault.pigsty:8200/v1/sys/health   # active 返回 200
-curl -s --cacert /etc/pki/ca.crt https://vault.pigsty:8200/v1/sys/leader   # 当前 active 成员地址
+curl -s --cacert /etc/pki/ca.crt 'https://vault.pigsty:8200/v1/sys/health?standbyok=true'   # 应答的成员已解封即返回 200
+curl -s --cacert /etc/pki/ca.crt https://vault.pigsty:8200/v1/sys/leader                    # 当前 active 成员地址
 ```
+
+不带 `standbyok=true` 时，只有 active 成员返回 `200`，standby 返回 `429`，被封印的成员返回 `503`。经 VIP 访问时，应答的成员可能是 standby，探活请带上这个参数。
 
 在 Grafana 中，**Vault Overview** 面板展示了成员列表、角色、封印状态、Raft 复制延迟、快照时间等关键信息，参见 [监控告警](/docs/vault/monitor)。
 
@@ -148,10 +151,10 @@ bin/vault-add 10.10.10.14
 脚本会执行 `./vault.yml -l 10.10.10.14`：新成员签发证书、获取解封密钥，通过 Raft `retry_join` 加入现有集群并自动解封，同时注册到监控系统。
 新成员不是 `vault_seq` 最小的成员，所以绝不会执行初始化。
 
-完成后，刷新现有成员的配置、证书、HAProxy 入口与备份脚本：
+完成后，刷新现有成员的配置与证书：
 
 ```bash
-./vault.yml -l 'vault,!10.10.10.14' -t vault_config,vault_launch,vault_haproxy,vault_backup
+./vault.yml -l 'vault,!10.10.10.14' -t vault_config,vault_launch
 ```
 
 配置或证书发生变化时，`vault_launch` 会逐个重启现有成员，使更新立即生效。
@@ -164,14 +167,14 @@ bin/vault-add 10.10.10.14
 1. 在配置清单中添加两个新成员，并在 `vault` 分组上配置 `node_cluster`、`vip_enabled`、`vip_vrid` 与 `vip_address`；
 2. 纳管新节点并配置 VIP：`./node.yml -l vault`（已纳管的节点只需执行 `./node.yml -l vault -t node_vip`）；
 3. 添加新成员：`bin/vault-add 10.10.10.12 10.10.10.13`；
-4. 刷新原有成员的证书、配置与入口，证书变化会触发它的重启：
+4. 刷新原有成员的证书与配置，证书变化会触发它的重启：
 
    ```bash
-   ./vault.yml -l 10.10.10.11 -t vault_config,vault_launch,vault_haproxy,vault_backup
+   ./vault.yml -l 10.10.10.11 -t vault_config,vault_launch
    ```
 
 5. 将 `node_etc_hosts` 中的 `vault.pigsty` 改为指向 VIP，然后执行 `./node.yml -t node_hosts` 刷新所有节点；
-6. 检查 `bao operator raft list-peers` 中有三个 voter，`curl` 通过 VIP 访问 `/v1/sys/health` 返回 `200`。
+6. 检查 `bao operator raft list-peers` 中有三个 voter，`curl` 通过 VIP 访问 `/v1/sys/health?standbyok=true` 返回 `200`（不带这个参数时，VIP 落在 standby 上会返回 `429`）。
 
 证书是否已经包含 VIP，可以在成员上用 `openssl x509 -in /etc/openbao/tls/server.crt -noout -ext subjectAltName` 检查（需要 root 权限）。
 如果没有，删除管理节点上对应的 `files/pki/vault/vault-<seq>.crt` 后重新执行第 4 步。
@@ -190,20 +193,28 @@ bin/vault-add 10.10.10.14
 bin/vault-rm 10.10.10.13          # 从集群中摘除 10.10.10.13
 ```
 
-脚本会执行 `./vault-rm.yml -l 10.10.10.13 -e vault_safeguard=false`，依次完成：在存活成员上执行 `bao operator raft remove-peer vault-3`，注销监控目标，停止服务，删除本机数据与配置。
+脚本会执行 `./vault-rm.yml -l 10.10.10.13 -e vault_safeguard=false`，依次完成：在存活成员上执行 `bao operator raft remove-peer vault-3`，注销监控目标，停止服务，删除本机数据与配置。一次传入多个成员时，剧本会逐个摘除。摘除之前，剧本会核对该成员的实例号与它在 Raft 中登记的地址是否对应：清单中的 `vault_seq` 写错时会中止，不会误摘其他成员。
 
-**执行期间，被移除的成员必须仍在配置清单的 `vault` 分组中**：剧本需要从清单中找到存活成员来执行摘除操作。如果摘除失败（例如管理员令牌无效），剧本会立即中止，不会删除任何数据。
+**执行期间，被移除的成员必须仍在配置清单的 `vault` 分组中**：剧本需要从清单中找到存活成员来执行摘除操作。如果摘除失败（例如管理员令牌无效），剧本会在重试几次后中止，不会删除任何数据。
 
-成功后，编辑配置清单删除该成员，再刷新其余成员的配置与 HAProxy 入口：
+成功后，编辑配置清单删除该成员，再刷新其余成员的配置：
 
 ```bash
 vi pigsty.yml                     # 从 vault 分组中删除 10.10.10.13
-./vault.yml -l vault -t vault_config,vault_launch,vault_haproxy,vault_backup
+./vault.yml -l vault -t vault_config,vault_launch
 ```
 
 > [!WARNING] 注意容错能力
 > 从三节点集群中摘除一个成员后，剩下的两个成员 **没有任何容错能力**。如果是为了替换故障节点，请尽快补充新成员；
 > 生产环境更稳妥的做法是先添加新成员（临时变成四节点），再摘除老成员。
+
+> [!WARNING] 启用了 VIP 时
+> `vault-rm` 只移除 VAULT，不会改动节点上的 VIP。如果被移除的成员正持有 VIP，入口会立即中断，请先 [让出 VIP](#vip-入口)。
+> 永久摘除成员后，还要让它所在的节点 [退出 VIP 组](#vip-入口)，这是 NODE 模块的操作。
+
+> [!TIP] 摘除 active 成员前先让位
+> 直接摘除 active 成员时，集群要等 Raft 超时后才会选出新的 active 成员，测试环境中约有 10 秒无法服务。
+> 先在它上面执行 `bao operator step-down`（需要管理员令牌）平滑交出 active 身份，再执行摘除，中断可以缩短到 1 秒以内。
 
 
 ### 手工方式：分步操作
@@ -229,6 +240,8 @@ bin/vault-rm  10.10.10.13          # 从 raft 中摘除，停服并清理本机�
 bin/vault-add 10.10.10.13          # 以同样的 vault_seq 重新加入集群
 ```
 
+如果该成员正持有 VIP，请先 [让出 VIP](#vip-入口)，否则重建期间入口不可用。
+
 以上做法只适用于多成员集群：单节点集群的唯一成员一旦执行 `bin/vault-rm`，就等于销毁整个集群，请改用 [恢复快照](#恢复快照) 的流程。
 
 重建出来的成员会从 active 成员同步全部数据。即使重建的是 `vault_seq` 最小的成员，由于其他成员已经初始化，剧本也不会执行初始化。
@@ -253,7 +266,7 @@ VAULT 的配置都由剧本生成，请修改配置清单后重跑剧本，不�
 ./vault.yml -l vault -t vault_conf,vault_launch     # 刷新配置文件，变化时逐个重启成员
 ```
 
-`vault_launch` 先启动所有选中成员中已经停止的服务，再逐个重启那些执行前已在运行且本次证书、解封密钥、配置文件或 systemd 单元发生变化的成员（本次刚从停止状态首次拉起的成员已直接加载最新配置，不再重复重启，以避免冷启动与初始化阶段的竞态）。集群已有 leader 时，等待当前成员重新入群后才重启下一个；尚无 leader 时，继续启动流程，使集群有机会恢复法定人数。更新前应确认集群健康；若上次运行在写入配置后中断，需要手工逐个重启尚未加载新配置的成员。
+`vault_launch` 先启动所有选中成员中已经停止的服务，再逐个重启那些执行前已在运行且本次证书、解封密钥、配置文件或 systemd 单元发生变化的成员（本次刚从停止状态首次拉起的成员已直接加载最新配置，不再重复重启，以避免冷启动与初始化阶段的竞态）。集群已有 leader 时，等待当前成员重新入群后才重启下一个；尚无 leader 时，继续启动流程，使集群有机会恢复法定人数。更新前应确认集群健康；若上次运行在写入配置后中断，需要手工逐个重启尚未加载新配置的成员。持有 VIP 的成员重启的几秒内，VIP 入口不可用。
 
 **更新证书**：服务端证书默认有效期为 20 年。如需重新签发（例如更换了 VIP 或域名），删除管理节点上对应的证书后重新执行：
 
@@ -262,11 +275,37 @@ rm -f files/pki/vault/vault-*.crt                   # 删除旧证书（私钥�
 ./vault.yml -l vault -t vault_cert,vault_launch     # 重新签发、分发，并逐个重启成员
 ```
 
-**刷新 HAProxy 入口**：启用或关闭 VIP、增减成员后，或者 `node.yml` 以 `haproxy_clean=true` 清空了 HAProxy 配置后执行：
+**启用或更换 VIP**：VIP 地址会写入成员证书的 SAN。修改 `vip_address` 后先执行 `./node.yml -l vault -t node_vip`，再按上面的方式重新签发证书。
+
+
+
+
+
+------
+
+## VIP 入口
+
+启用 VIP 时，`vault.pigsty` 指向 VIP，由持有 VIP 的成员直接应答。VIP 由 NODE 模块的 keepalived 管理，VAULT 不参与：它在节点宕机或 keepalived 故障时自动漂移，但 **不跟随 OpenBao 进程的健康状态**。
+
+OpenBao 进程崩溃时，systemd 会自动拉起并解封，通常不需要干预。需要手工处理的是下面两种情况。
+
+**让出 VIP**：持有 VIP 的成员上 OpenBao 持续不可用（`VaultVipDown` 告警），或者要移除、重建这个成员时，先停掉它的 keepalived，VIP 会在几秒内漂移到其他成员：
 
 ```bash
-./vault.yml -l vault -t vault_haproxy
+ip -4 addr | grep -w 10.10.10.8                                         # 在成员上执行，确认 VIP 是否在本机
+ansible 10.10.10.13 -b -m systemd -a 'name=keepalived state=stopped'    # 让出 VIP
+ansible 10.10.10.13 -b -m systemd -a 'name=keepalived state=started'    # 成员恢复后，重新加入 VIP 组
 ```
+
+**永久退出 VIP 组**：`vault-rm` 只移除 VAULT，不会改动节点。成员被永久摘除后，它所在的节点仍在 VIP 组里，需要通过 NODE 模块让它退出。请在从配置清单删除它 **之前** 停止并禁用它的 keepalived，然后编辑配置清单，再刷新其余成员的 VRRP 对端列表：
+
+```bash
+ansible 10.10.10.13 -b -m systemd -a 'name=keepalived state=stopped enabled=no'
+vi pigsty.yml                          # 从 vault 分组中删除 10.10.10.13
+./node.yml -l vault -t vip_refresh     # 刷新其余成员的 keepalived 配置
+```
+
+如果该节点要整体下线，同样在从配置清单删除它之前执行 `bin/node-rm 10.10.10.13`，它会一并停掉 keepalived。
 
 
 
@@ -346,19 +385,21 @@ Raft 会把恢复后的状态复制到其余成员。完成后检查 `bao status
    ./vault.yml -l vault
    ```
 
-4. 将快照复制到临时集群的 active 成员上（`bao status` 中 `HA Mode` 为 `active`），例如 `/tmp/restore.snap`，然后使用 **临时集群** 的 root token 强制恢复（`-force` 用于恢复来自另一套集群的快照）：
+4. 将第 1 步准备的快照复制到临时集群的 active 成员上（`bao status` 中 `HA Mode` 为 `active`），例如 `/tmp/restore.snap`。注意：引导临时集群时，它自己的初始快照也被回收到了 `files/pki/vault/backup/`，该目录下最新的文件 **不是** 要恢复的那一份。然后使用 **临时集群** 的 root token 恢复。只要 `unseal.key` 是同一把，来自另一套集群的快照可以直接恢复，**不要加 `-force`**：它会跳过快照与解封密钥的一致性检查。如果恢复被拒绝，说明快照与当前的 `unseal.key` 不匹配，请换回正确的密钥：
 
    ```bash
    sudo -i
    read -rs BAO_TOKEN && export BAO_TOKEN    # 输入新 init.json 中的 root token
-   bao operator raft snapshot restore -force /tmp/restore.snap
+   bao operator raft snapshot restore /tmp/restore.snap
    ```
 
-5. 等待所有成员恢复健康。OpenBao 2.7.2 实测中，跨集群强制恢复后，个别 standby 可能持续报 `decryption failed: cipher: message authentication failed`。先确认该成员的 `unseal.key` 与管理节点一致，再单独重启受影响的成员，等待 `bao status` 恢复正常后继续；不要同时重启全部成员：
+5. **逐个重启全部成员**。跨集群恢复不会刷新运行中成员内存里的 Raft TLS 密钥：不重启的话，集群暂时看起来一切正常，但此后任何成员重启、或者有新成员加入时，都会被隔离在 Raft 之外（日志持续报 `tls: unrecognized name`），而且只重启那一个成员无法修复。OpenBao 2.7.3 实测如此，恢复时是否加 `-force` 都一样：
 
    ```bash
-   ansible 10.10.10.13 -b -m systemd -a 'name=openbao state=restarted'   # 替换为受影响成员的地址
+   ansible vault -b -f 1 -m systemd -a 'name=openbao state=restarted'   # -f 1：一次只重启一个成员
    ```
+
+   重启期间会有一次短暂的选主。如果某个成员重启后仍然停在封印状态，或者持续报 `decryption failed: cipher: message authentication failed`，先确认它的 `unseal.key` 与管理节点一致，再单独重启它一次。
 
 6. 恢复之后，原来的 root token 重新生效，临时集群的凭据全部作废。放回原来的 `init.json`，再执行令牌签发与备份任务：剧本发现当前的备份令牌已经无效，会重新签发并分发到各成员：
 
@@ -367,7 +408,7 @@ Raft 会把恢复后的状态复制到其余成员。完成后检查 `bao status
    ./vault.yml -l vault -t vault_provision,vault_backup
    ```
 
-7. 使用原来的 root token 检查 `bao operator raft list-peers`、业务密钥，并在每个成员上手工执行一次 `vault-backup` 确认备份链路恢复正常。
+7. 使用原来的 root token 检查 `bao operator raft list-peers` 与业务密钥，确认 `bao operator raft autopilot state` 显示 `Healthy true`、`Failure Tolerance 1`（有成员被隔离在 Raft 之外时，这里会如实显示），并在每个成员上手工执行一次 `vault-backup` 确认备份链路恢复正常。
 
 快照中也保存了审计设备的配置，OpenBao 在解封后会尝试写入原来的审计路径 `/var/log/openbao/audit.log`。如果该路径不可写，解封后的初始化会失败，请检查目录权限，**不要通过关闭审计来绕过问题**。
 
@@ -385,7 +426,9 @@ Raft 会把恢复后的状态复制到其余成员。完成后检查 `bao status
 
 1. 在任意成员上执行 `vault-backup`，并将快照复制到安全位置；
 2. 先逐个升级 **standby** 成员：升级软件包，`systemctl restart openbao`，等待 `bao status` 显示已解封，`bao operator raft autopilot state` 显示该成员健康，再处理下一个；
-3. 最后升级 **active** 成员。它重启时，集群会选出新的 active 成员，VIP 入口随之切换。
+3. 最后升级 **active** 成员。它重启时，集群会选出新的 active 成员。
+
+持有 VIP 的成员重启期间，VIP 入口会短暂不可用，可以先 [让出 VIP](#vip-入口) 再升级它。
 
 ```bash
 ansible 10.10.10.12 -b -m package -a 'name=openbao state=latest'   # 升级单个成员的软件包
@@ -409,11 +452,11 @@ ansible 10.10.10.12 -b -m systemd -a 'name=openbao state=restarted'
 > 执行前请确认：没有任何消费者仍在使用 VAULT；管理节点上的 `files/pki/vault/` 完好。成员上的本地快照会随数据目录一起删除，剧本会先把一份最终快照回收到管理节点。
 
 ```bash
-bin/vault-rm                                        # 需要手工输入集群名 vault 确认
+bin/vault-rm                                        # 倒计时后销毁整个集群
 ./vault-rm.yml -l vault -e vault_safeguard=false    # 与上一条等价
 ```
 
-移除整个集群时，剧本会先列出现存的 `tde/*` 与 `kes/*` 消费者，暂停 5 秒，在一个成员上拍摄 **最终快照** 并回收到管理节点的 `files/pki/vault/backup/`，然后才注销监控、停止服务并删除数据。它不会执行 `raft remove-peer`，也不会删除管理节点上的 `files/pki/vault/` 与成员上的审计日志。
+移除整个集群时，剧本会先列出现存的 `tde/*` 与 `kes/*` 消费者，暂停 5 秒，在一个成员上拍摄 **最终快照** 并回收到管理节点的 `files/pki/vault/backup/`，然后才注销监控、停止服务并删除数据。拍摄之前，剧本会核对管理节点上的 `unseal.key` 与成员上的是否一致：没有这把密钥，最终快照无法解开，因此不一致时同样会中止。它不会执行 `raft remove-peer`，也不会删除管理节点上的 `files/pki/vault/` 与成员上的审计日志。
 
 如果最终快照失败，剧本会在删除任何东西之前中止。对于已经损坏、或者从未初始化成功的集群，没有快照可拍，可以显式跳过这一步：
 

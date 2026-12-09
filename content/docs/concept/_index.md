@@ -27,7 +27,7 @@ Pigsty 为您提供：
 
 - **开箱即用的 PostgreSQL 发行版**
 
-  Pigsty 整合了 PostgreSQL 生态中的 [**{{< param pgext_count >}} 个扩展插件**](/ext/list/)，提供开箱即用的分布式、时序、地理、空间、图、向量、搜索等多模态数据库能力。从内核到 RDS 发行版，在 EL/Debian/Ubuntu 下提供 14 - 18 版本的生产级数据库服务。
+  Pigsty 整合了 PostgreSQL 生态中的 [**{{< param pgext_count >}} 个扩展插件**](/ext/list/)，提供开箱即用的分布式、时序、地理、空间、图、向量、搜索等多模态数据库能力。从内核到 RDS 发行版，在 EL/Debian/Ubuntu 下提供 15 - 19 版本的生产级数据库服务。
 
 - **故障自愈的高可用架构**
 
@@ -43,7 +43,7 @@ Pigsty 为您提供：
 
 - **惊艳的可观测性**
 
-  基于 Victoria 与 Grafana 的可观测性技术栈，提供无与伦比的 [**监控最佳实践**](/docs/concept/monitor)。通过 68 个仪表盘、790 条预计算规则与 79 条告警规则，覆盖数据库、主机与基础设施的运行状态；具体统计口径见 [**监控系统**](/docs/concept/monitor#监控规模与统计口径)。
+  基于 Victoria 与 Grafana 的可观测性技术栈，提供无与伦比的 [**监控最佳实践**](/docs/concept/monitor)。通过 68 个仪表盘、791 条预计算规则与 80 条告警规则，覆盖数据库、主机与基础设施的运行状态；具体统计口径见 [**监控系统**](/docs/concept/monitor#监控规模与统计口径)。
 
 - **声明式的配置管理**
 

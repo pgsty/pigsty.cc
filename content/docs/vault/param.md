@@ -1,15 +1,15 @@
 ---
 title: 参数列表
 weight: 4982
-description: VAULT 模块提供了 8 个配置参数，其余约定一律固定，由拓扑推导。
+description: VAULT 模块提供了 9 个配置参数，其余约定一律固定，由拓扑推导。
 icon: fa-solid fa-sliders
 module: [VAULT]
 categories: [参考]
 ---
 
-VAULT 模块的参数列表，共有 **8** 个参数，分为两个部分：
+VAULT 模块的参数列表，共有 **9** 个参数，分为两个部分：
 
-- [**`VAULT`**](#vault)：5 个参数，用于 VAULT 集群的部署与配置
+- [**`VAULT`**](#vault)：6 个参数，用于 VAULT 集群的部署与配置
 - [**`VAULT_REMOVE`**](#vault_remove)：3 个参数，控制 VAULT 集群的移除
 
 VAULT 刻意只开放很少的参数：集群模式由成员数推导，高可用入口复用 NODE 模块的 [VIP 参数](#相关参数)，其余端口、目录、引擎与备份策略都是 [固定约定](#固定约定)。
@@ -19,7 +19,7 @@ VAULT 刻意只开放很少的参数：集群模式由成员数推导，高可�
 
 ## 参数概览
 
-[`VAULT`](#vault) 参数组用于 VAULT 集群的部署与配置，包括实例标识、集群名称、数据目录、端口以及服务域名。
+[`VAULT`](#vault) 参数组用于 VAULT 集群的部署与配置，包括实例标识、集群名称、数据目录、端口、服务域名以及审计日志保留期。
 
 | 参数 | 类型 | 级别 | 说明 |
 |:---|:---:|:---:|:---|
@@ -28,6 +28,7 @@ VAULT 刻意只开放很少的参数：集群模式由成员数推导，高可�
 | [`vault_data`](#vault_data) | `path` | `C` | VAULT 数据目录，默认为 `/data/vault` |
 | [`vault_port`](#vault_port) | `port` | `G` | VAULT API 端口，默认为 `8200` |
 | [`vault_domain`](#vault_domain) | `string` | `G` | VAULT 服务域名，默认为 `vault.pigsty` |
+| [`vault_audit_retention`](#vault_audit_retention) | `int` | `C` | 审计日志保留天数，默认为 `7` |
 {.full-width .wide .expand}
 
 [`VAULT_REMOVE`](#vault_remove) 参数组控制 VAULT 集群的移除行为，包括防误删保险、数据清理以及软件包卸载。
@@ -56,6 +57,7 @@ vault_cluster: vault              # vault 集群名，默认为 vault
 vault_data: /data/vault           # vault 数据目录：raft 存储与本地快照
 vault_port: 8200                  # vault api 端口，raft 集群端口为端口号 +1
 vault_domain: vault.pigsty        # vault 服务域名，用于证书 SAN 与所有客户端
+vault_audit_retention: 7          # 审计日志保留天数，默认为 7 天
 ```
 
 
@@ -117,7 +119,7 @@ VAULT API 端口，默认为 `8200`。
 
 Raft 集群端口固定为 `vault_port + 1`，即默认的 `8201`，这是 OpenBao 自身的约定，因此没有单独的参数。
 
-客户端、HAProxy 入口与监控抓取都使用这个端口。集群创建后请不要修改它。
+客户端与监控抓取都使用这个端口。集群创建后请不要修改它。
 
 
 
@@ -131,6 +133,26 @@ VAULT 服务域名，默认为 `vault.pigsty`。
 该域名会写入每个成员服务端证书的 SAN，所有客户端都应通过 `https://<vault_domain>:<vault_port>` 访问 VAULT。
 
 Pigsty 不会自动解析这个域名，您需要通过 [`node_etc_hosts`](/docs/node/param#node_etc_hosts) 将它指向单节点集群的成员，或者三节点集群的 VIP，参见 [服务域名](/docs/vault/config#服务域名)。
+
+
+
+
+### `vault_audit_retention`
+
+参数名称： `vault_audit_retention`， 类型： `int`， 层次：`C`
+
+审计日志的保留天数，默认为 `7`，必须是正整数。
+
+审计日志 `/var/log/openbao/audit.log` 由 logrotate 每天轮转并压缩，此参数决定保留多少份历史文件。合规要求更长的留存期时可以调大，例如 `90` 或 `180`：
+
+```yaml
+vault:
+  vars: { vault_audit_retention: 90 }
+```
+
+修改后执行 `./vault.yml -l vault -t vault_conf` 刷新轮转配置，不需要重启服务。
+
+请注意磁盘空间：审计设备无法写入时，OpenBao 会 **拒绝所有请求**。请求量较大时，请先评估 `/var/log` 所在磁盘的容量，再调大此参数。
 
 
 
@@ -209,12 +231,11 @@ VAULT 的高可用入口与域名解析直接复用其他模块的已有参数�
 
 | 参数 | 模块 | 在 VAULT 中的作用 |
 |:---|:---|:---|
-| [`vip_enabled`](/docs/node/param#vip_enabled) | NODE | 在 `vault` 节点集群上启用 L2 VIP，同时启用 HAProxy 入口与证书中的 VIP SAN |
+| [`vip_enabled`](/docs/node/param#vip_enabled) | NODE | 在 `vault` 节点集群上启用 L2 VIP，VIP 地址会写入成员证书的 SAN |
 | [`vip_address`](/docs/node/param#vip_address) | NODE | VIP 地址，`vault.pigsty` 应当解析到这里 |
 | [`vip_vrid`](/docs/node/param#vip_vrid) | NODE | VRRP 路由器 ID，在同一 L2 网络内必须唯一 |
 | [`node_cluster`](/docs/node/param#node_cluster) | NODE | 成员应使用相同的节点集群名，以生成一致的 VRRP 认证 |
 | [`node_etc_hosts`](/docs/node/param#node_etc_hosts) | NODE | 将 `vault_domain` 写入所有节点的 `/etc/hosts` |
-| [`haproxy_enabled`](/docs/node/param#haproxy_enabled) | NODE | 为 `false` 时不生成 VAULT 的 HAProxy 入口 |
 | [`cert_validity`](/docs/infra/param#cert_validity) | INFRA | 服务端证书有效期，默认为 20 年 |
 {.full-width}
 
@@ -231,14 +252,15 @@ VAULT 的高可用入口与域名解析直接复用其他模块的已有参数�
 | 分组名 / 实例名 | 固定分组 `vault`，实例名 `<vault_cluster>-<vault_seq>` |
 | 集群模式 | 由成员数推导：1 个为实验，3 个为生产 |
 | 端口 | API `vault_port`（8200），Raft `vault_port + 1`（8201） |
+| 监听地址 | `0.0.0.0`，启用 VIP 时由持有它的成员直接应答；暴露范围由节点防火墙控制 |
 | 服务 / 用户 / 命令 | `openbao.service` / `openbao` / `bao`，均来自上游软件包 |
 | 软件版本 | 由 Pigsty Infra 仓库中的 `openbao` 软件包决定 |
 | 解封方式 | static seal，密钥为管理节点上的 `files/pki/vault/unseal.key` |
 | 初始化参数 | 5 份恢复密钥，阈值为 3 |
 | 默认引擎 | `secret/`（KV v2）、`transit/`、`auth/approle` |
 | 令牌 | `token/` 认证方式的最长租期为 10 年（87600h），备份令牌有效期 10 年 |
-| 审计 | 文件审计设备，写入 `/var/log/openbao/audit.log`，每天轮转，保留 7 份 |
+| 审计 | 文件审计设备，写入 `/var/log/openbao/audit.log`，每天轮转，保留天数见 [`vault_audit_retention`](#vault_audit_retention) |
 | 备份 | 每个成员每天 3 点拍摄快照，分钟数为 `(vault_seq × 10) % 60` 以错开执行，本地保留 7 份 |
 | TLS | Pigsty CA 签发证书，最低 TLS 1.3 |
-| 遥测 | 节点 IP 监听器上允许免认证读取 `/v1/sys/metrics`，回环监听器不开放 |
+| 遥测 | 允许免认证读取 `/v1/sys/metrics` |
 {.full-width}
