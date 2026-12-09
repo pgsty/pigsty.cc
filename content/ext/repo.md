@@ -8,7 +8,7 @@ icon: fas fa-warehouse
 
 | **仓库** | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | <a class="ext-badge ext-badge--repo mixed" href="/ext/repo#mixed">MIXED</a> | <a class="ext-badge ext-badge--repo contrib" href="/ext/repo#contrib">CONTRIB</a> | **总计** |
 |:------:|:------:|:------:|:------:|:------:|:------:|
-| **扩展数量** | 106 | 407 | 41 | 73 | **627** |
+| **扩展数量** | 106 | 415 | 38 | 73 | **632** |
 {.ext-table .wide .expand}
 
 
@@ -133,7 +133,7 @@ PostgreSQL 全球开发组提供的二进制制成品仓库，包括 106 个扩�
 
 ## PIGSTY 仓库 {#pigsty}
 
-Pigsty 扩展仓库在 PGDG 仓库的基础上，额外提供了 407 个扩展。
+目录中有 415 个扩展以 Pigsty 为主要软件包来源。
 
 | **扩展** | **RPM仓库** | **RPM包** | **RPM版本** | **DEB仓库** | **DEB包** | **DEB版本** |
 |:---------|:----------:|:---------|:----------:|:----------:|:---------|:----------:|
@@ -551,7 +551,7 @@ Pigsty 扩展仓库在 PGDG 仓库的基础上，额外提供了 407 个扩展�
 
 ## 两者皆有 {#mixed}
 
-有一些扩展在 PIGSTY 和 PGDG 仓库中同时提供（41 个）。
+38 个扩展的主要供应方按包格式区分，详见下表。
 
 | **扩展** | **RPM仓库** | **RPM包** | **RPM版本** | **DEB仓库** | **DEB包** | **DEB版本** |
 |:---------|:----------:|:---------|:----------:|:----------:|:---------|:----------:|

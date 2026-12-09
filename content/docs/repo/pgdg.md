@@ -7,7 +7,7 @@ weight: 5410
 
 Pigsty PGSQL 仓库旨在与 PostgreSQL [PGDG 官方仓库](https://www.postgresql.org/download/linux/) 配合使用。
 
-Pigsty 依赖 PGDG 仓库中原生的 PostgreSQL 内核软件包，在此基础上提供了额外的 340+ 扩展插件。
+PGDG 提供原生 PostgreSQL 内核软件包。两个仓库合用时，可按平台查询 [**{{< param pgext_count >}} 个已打包扩展**](/ext/)。
 
 > PGDG 镜像持续滚动同步，实际状态以各仓库的 `InRelease` 或 `repomd.xml` 元数据为准。
 

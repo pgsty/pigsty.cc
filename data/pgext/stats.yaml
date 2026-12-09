@@ -1,22 +1,22 @@
-# bin/gen-pgext.py 生成，日期 2026-11-13；来源 pgsty/pgext 的 db/*.csv。
+# bin/gen-pgext.py 生成，日期 2026-12-09；来源 pgsty/pgext 的 db/*.csv。
 # 扩展软件包：lead 且非 contrib 的独立包族；Linux 平台：OS 大版本 × 架构。
-# 矩阵槽位：457 包族 × 16 平台 × 5 PG 大版本；包含不适用与缺失组合，不代表已交付二进制包数。
-# universe.csv SHA-256: 356b8920ff17c6bc6733a5c1715f521da429de8a273e3b84a76d50b9b068d69f
-# extension.csv SHA-256: 85227d0a11187b5292114b5d7973d3f7457527683c79979fe7d6b38dafb3003f
-# os.csv SHA-256: 6085f351770ff2a951f174f933a5494a3e12d67bd7bad55e1f08a1d4e16402c8
-# pg.csv SHA-256: 35875bd75678e927bba58e67c2df2ebb7cd1ee0f6fdfccb38921725cdc54a17b
+# 矩阵槽位：462 包族 × 16 平台 × 5 PG 大版本；包含不适用与缺失组合，不代表已交付二进制包数。
+# universe.csv SHA-256: 2d9279a208d786835095e02525ffe84c9b7ea5ac33fd21227c4965e1ebd33c4a
+# extension.csv SHA-256: 040b0ba8841548ce6bb244b9a3d13a6c12d295cb21ee705ab9921dc6e50e7b9b
+# os.csv SHA-256: ef4bbf3914e9de6cdbc3c66e42ef95b885eeb9c6e31965a85ab47458a3ef8e36
+# pg.csv SHA-256: b3204cc7545a3a67ebee43f248dc865c90f9ee38350778bc2ecfc3ff5f75da26
 - label: 内核与方案
   param: pg_kernel_count
   href: /docs/pgsql/kernel/
   title: 不含原生 PostgreSQL；包含内核分支、Supabase、Citus 和 DocumentDB
 - label: 收录在册扩展
-  value: 2740
+  value: 2930
   href: https://pgext.cloud/
 - label: 已打包扩展
-  value: 625
+  value: 632
   href: https://pgext.cloud/?scope=packaged
 - label: 独立扩展包族
-  value: 457
+  value: 462
   href: https://pgext.cloud/?scope=packaged&entity=pkg
   title: 不含 contrib 的独立扩展包族，按主扩展去重
 - label: Linux 平台
@@ -24,6 +24,6 @@
   href: https://pgext.cloud/list/os
   title: 操作系统大版本与 CPU 架构的组合
 - label: 构建矩阵槽位
-  value: 36560
+  value: 36960
   href: https://pgext.cloud/matrix
-  title: 457 包族 × 16 平台 × 5 PG 大版本，包含不适用及缺失组合
+  title: 462 包族 × 16 平台 × 5 PG 大版本，包含不适用及缺失组合
