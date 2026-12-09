@@ -6,230 +6,197 @@ icon: fa-solid fa-clipboard-list
 categories: [参考]
 ---
 
-## 2026-12-09 {.update date="2026-12-09"}
+## 2026-12-09
 
-| 名称 | 旧版本 | 新版本 | 备注 |
-| --- | --- | --- | --- |
-| [lego](https://github.com/go-acme/lego/releases/tag/v5.9.0) | — | 5.9.0-1PGSTY | 新增 ACME 客户端。两种架构的 APT 和 YUM 仓库均已签名并建立索引，待发布至 CDN。 |
+截至 12 月 9 日，两站公开的 APT 和 YUM 索引均已收录表中标记为“已入库”的版本，覆盖 amd64 和 arm64。九个新版已构建、待入库。 [**APT 索引**](https://repo.pigsty.cc/apt/infra/dists/generic/main/binary-amd64/Packages) · [**YUM 索引**](https://repo.pigsty.cc/yum/infra/x86_64/repodata/repomd.xml)
 
-沿用 Debian 和 Ubuntu 的包名 `lego`。从 v4 升级后，须先运行 `lego migrate` 迁移现有数据，并将续期任务改为 `lego run`。详见 [上游 CLI 迁移指南](https://go-acme.github.io/lego/migration/cli/)。
-
-## 2026-11-23
-
-本批升级 10 个软件包，新增 2 个 cargo-pgrx 版本槽。24 个 DEB 和 24 个 RPM 已在本地签名仓库建立索引，APT 和 DNF 的两种架构均已验收。线上发布待办。
-
-| 包 | 原版本 | 新版本 | 说明 |
-|---|---|---|---|
-| [barn](https://github.com/pgsty/barn/releases/tag/v1.3.0) | 1.2.0 | 1.3.0 | 官方 DEB/RPM。`rocky` 和 `ubuntu` 别名现在分别选择 Rocky 10 和 Ubuntu 26.04。 |
-| [sow](https://github.com/pgsty/sow/releases/tag/v0.8.0) | 0.7.1 | 0.8.0 | R2 GC 默认记录候选。若 0.7.1 的本地 GC 曾中断，先用 0.7.1 完成，再升级。 |
-| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.7.2) | 1.7.1 | 1.7.2 | 官方 DEB/RPM。扩展构建目标为 PG15–19，EL8 上为 PG15–18。 |
-| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.48.0) | 0.47.0 | 0.48.0 | 支持从 Chrome 增量导入 ChatGPT 历史，以及导入 Gemini 和 Grok 会话。 |
-| [mtail](https://github.com/jaqx0r/mtail/releases/tag/v3.4.22) | 3.4.21 | 3.4.22 | 更新日志指标采集器。 |
-| [npgsqlrest](https://github.com/NpgsqlRest/NpgsqlRest/releases/tag/v4.1.0) | 4.0.1 | 4.1.0 | 采用 Npgsql 11，新增 `--inspect` 和 `--parse`。 |
-| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.271) | 1.4.267 | 1.4.271 | 官方 DEB/RPM。RPM 许可字段为 `unknown`，该版本源码标注 MIT。 |
-| [pgschema](https://github.com/pgplex/pgschema/releases/tag/v1.15.0) | 1.14.1 | 1.15.0 | 跟随 1.x 正式发行版。 |
-| [redis-exporter](https://github.com/oliver006/redis_exporter/releases/tag/v1.98.0) | 1.97.0 | 1.98.0 | 修复延迟直方图和 stream group 指标。 |
-| [seaweedfs](https://github.com/seaweedfs/seaweedfs/releases/tag/4.55) | 4.54 | 4.55 | 上游标签 `4.55` 对应包版本 `4.55.0`。 |
-| [cargo-pgrx-0195](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.19.5) | — | 0.19.5 | 新增独立槽，Rust ≥ 1.96.0，支持 PG13–19。 |
-| [cargo-pgrx-0201](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.20.1) | — | 0.20.1 | 新增独立槽，Rust ≥ 1.99.1，支持 PG15–19。交叉编译改用 `package --bundle`。 |
-
-## 2026-11-21
-
-### 常规软件更新
-
-最终扫描覆盖 106 个配方及 Grafana 合集内的全部 14 个插件。本常规批次含 **38 个配方、158 个包（79 个 DEB、79 个 RPM）**，包括已锁定的 Sealos 回滚包。加上下方 Rust/pgrx 的 12 个包，**41 个配方的 170 个制品（85 个 DEB、85 个 RPM）已全部导入本地 APT/YUM 仓库**：166 个常规新增／更新包，4 个 Sealos 降级包。下载使用 `8888` 端口，构建、本地入库、签名、索引更新和四路客户端验收均已完成；尚未在线发布。
-
-本地入库放置 171 份仓库副本：85 个 DEB，以及两个 YUM 架构目录各 43 个 RPM，noarch RPM 各放一份。初次验收使用四个隔离的 Debian 12／EL8 客户端，每路解析 43 个目标版本，校验 20 个下载包并安装 16 个代表包，包括 Sealos 显式降级验证。随后按用户要求清理 77 个未引用 DEB 和 78 个历史 RPM，包文件合计 8.45 GB。清理后 APT 每架构保留 119 条活跃记录，YUM 每架构保留 129 个 RPM；492 个保留包的字节均未改变。Release/InRelease、repomd 和全部 258 个 RPM 的 PGSTY 签名验证通过，最终仓库验收覆盖全部 106 个现行配方、432 件独立制品。四路客户端解析了全部活跃记录（APT 每架构 119 条、YUM 每架构 129 条，合计 496 条），并在不指定版本的情况下下载、安装了 Sealos 5.0.1-2PGSTY。包头、依赖与文件清单、摘要及签名全部一致，没有缺失架构、未索引包或未引用 DEB；22 个保留的历史包名及旧 repodata 已单独记录。本地验收完成，尚未远端同步或在线发布。
-
-| 名称 | 原版本 | 新版本 | 备注 |
-|---|---|---|---|
-| [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/main/binary-amd64/Packages) | 2.1.322 | 2.1.330 | 官方原生包；保持上游签名与字节 |
-| [cloudflared](https://github.com/cloudflare/cloudflared/releases/tag/2026.11.1) | 2026.10.7 | 2026.11.1 | 双架构重打包 |
-| [code](https://update.code.visualstudio.com/api/update/linux-deb-x64/stable/latest) | 1.146.0 | 1.147.0 | 官方原生包 |
-| [code-server](https://github.com/coder/code-server/releases/tag/v4.146.0) | 4.145.2 | 4.146.0 | 官方双架构 DEB／RPM；四路安装、CLI 与 HTTP 工作台检查通过 |
-| [codex](https://github.com/openai/codex/releases/tag/rust-v0.171.0) | 0.167.2 | 0.171.0 | 保留完整上游运行时与原始 bwrap |
-| [crush](https://github.com/charmbracelet/crush/releases/tag/v0.102.0) | 0.100.0 | 0.102.0 | 双架构重打包 |
-| [duckdb](https://github.com/duckdb/duckdb/releases/tag/v2.0.1) | 2.0.0 | 2.0.1 | 双架构重打包 |
-| [etcd](https://github.com/etcd-io/etcd/releases/tag/v3.7.4) | 3.7.3 | 3.7.4 | 双架构重打包 |
-| [grafana-infinity-ds](https://github.com/grafana/grafana-infinity-datasource/releases/tag/v4.1.8) | 4.1.6 | 4.1.8 | 双架构重打包 |
-| [grafana-victoriametrics-ds](https://github.com/VictoriaMetrics/victoriametrics-datasource/releases/tag/v1.0.2) | 1.0.1 | 1.0.2 | 双架构重打包 |
-| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.170.1) | 0.169.0 | 0.170.1 | 双架构重打包 |
-| [logcli](https://github.com/grafana/loki/releases/tag/v3.7.10) | 3.7.9 | 3.7.10 | 双架构重打包 |
-| [loki](https://github.com/grafana/loki/releases/tag/v3.7.10) | 3.7.9 | 3.7.10 | 双架构重打包 |
-| [loki-canary](https://github.com/grafana/loki/releases/tag/v3.7.10) | 3.7.9 | 3.7.10 | 双架构重打包 |
-| [maddy](https://github.com/foxcpp/maddy/releases/tag/v0.9.8) | 0.9.7 | 0.9.8 | 双架构重打包 |
-| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.18.0) | 1.16.0 | 1.18.0 | Go 1.27.4＋CGO 源码构建；glibc 2.28 |
-| [mtail](https://github.com/jaqx0r/mtail/releases/tag/v3.4.21) | 3.4.20 | 3.4.21 | 双架构重打包 |
-| [node-exporter](https://github.com/prometheus/node_exporter/releases/tag/v1.13.1) | 1.12.1 | 1.13.1 | 双架构重打包 |
-| [npgsqlrest](https://github.com/NpgsqlRest/NpgsqlRest/releases/tag/v4.0.1) | 3.21.0 | 4.0.1 | 4.0 安全大版本；4.0.1 修复登录与角色检查 |
-| [openbao](https://github.com/openbao/openbao/releases/tag/v2.7.3) | 2.7.2 | 2.7.3 | 官方原生包 |
-| [opencode](https://github.com/anomalyco/opencode/releases/tag/v1.19.6) | 1.19.5-2PGSTY | 1.19.6-1PGSTY | 上游版本更新；发行号重置为 1PGSTY |
-| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.267) | — | 1.4.267 | 官方双架构 DEB／RPM |
-| [pgbot](https://github.com/pgrundev/pgbot/releases/tag/v0.10.0) | 0.9.0 | 0.10.0 | 双架构重打包 |
-| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.6.0) | 1.5.2 | 1.6.0 | 保留完整上游运行时 |
-| [postgrest](https://github.com/PostgREST/postgrest/releases/tag/v16.6) | 16.5 | 16.6 | 双架构重打包 |
-| [restic](https://github.com/restic/restic/releases/tag/v0.20.0) | 0.19.1 | 0.20.0 | 包含恢复操作的安全修复 |
-| [rustfs](https://github.com/rustfs/rustfs/releases/tag/1.0.6) | 1.0.5 | 1.0.6 | 双架构重打包 |
-| [sabiql](https://github.com/riii111/sabiql/releases/tag/v3.1.0) | 3.0.3 | 3.1.0 | 上游二进制要求 glibc 2.39 |
-| [sealos](https://github.com/labring/sealos/releases/tag/v5.0.1) | 5.1.1 | 5.0.1-2PGSTY | 回滚并永久锁定于最后的 Apache-2.0 正式版 |
-| [seaweedfs](https://github.com/seaweedfs/seaweedfs/releases/tag/4.54) | 4.53 | 4.54 | 包版本规范化为 4.54.0 |
-| [sql-studio](https://github.com/frectonz/sql-studio/releases/tag/0.1.54) | 0.1.53 | 0.1.54 | 缓存文件名加入版本号 |
-| [sqlcmd](https://github.com/microsoft/go-sqlcmd/releases/tag/v1.11.0) | 1.10.0 | 1.11.0 | 双架构重打包 |
-| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.1.1) | 1.1.0 | 1.1.1 | 双架构重打包 |
-| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.11) | — | 0.1.11 | 官方 DEB；同载荷重打包 RPM |
-| [uv](https://github.com/astral-sh/uv/releases/tag/0.13.9) | 0.13.7 | 0.13.9 | 双架构重打包 |
-| [vector](https://github.com/vectordotdev/vector/releases/tag/v0.62.0) | 0.61.0 | 0.62.0 | 官方原生包；含破坏性变更 |
-| [victoria-logs](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.54.0) | 1.53.0 | 1.54.0 | 同时更新 vlagent、vlogscli |
-| [grafana-plugins](https://grafana.com/grafana/plugins/marcusolsson-json-datasource/) | 13.3.0 | 13.3.1 | JSON datasource 1.4.4 → 1.4.5；其余 13 个插件内容不变 |
+| 名称                                                                                              |       旧版本       |       新版本        | 备注（amd64、arm64 的 DEB 和 RPM）                                                                                                           |
+| :------------------------------------------------------------------------------------------------ | :----------------: | :-----------------: | :------------------------------------------------------------------------------------------------------------------------------------------- |
+| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.50.0)                          |       0.49.1       |       0.50.0        | 已入库                                                                                                                       |
+| [barn](https://github.com/pgsty/barn/releases/tag/v1.5.0)                                         |       1.4.0        |        1.5.0        | 已入库                                                                                                                       |
+| [blackbox-exporter](https://github.com/prometheus/blackbox_exporter/releases/tag/v0.30.0)         |       0.29.1       |       0.30.0        | 新增 TLS 密钥交换指标。已入库                                                                                                |
+| [claude-code](https://github.com/anthropics/claude-code/releases/tag/v2.1.340)                    |     2.1.333-1      |      2.1.340-1      | Anthropic 官方包。2.1.339-1 已入库，2.1.340-1 待入库                                                                                     |
+| [cloudflared](https://github.com/cloudflare/cloudflared/releases/tag/2026.12.0)                   |     2026.11.2      |      2026.12.0      | 已入库                                                                                                                       |
+| [code](https://github.com/microsoft/vscode/releases/tag/1.149.1)                                  |      1.148.0       |       1.149.1       | 保留微软各架构、格式的发行号。待入库                                                                                                         |
+| [code-server](https://github.com/coder/code-server/releases/tag/v4.149.1)                         |      4.146.0       |       4.149.1       | 内置 VS Code 1.149.1，支持设置 Cookie 有效期和 `--app-icon`。待入库                                                                          |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.175.0)                               |      0.172.0       |       0.175.0       | 含官方 CLI、辅助程序和语音运行时。待入库                                                                                                     |
+| [crush](https://github.com/charmbracelet/crush/releases/tag/v0.105.0)                             |      0.104.0       |       0.105.0       | 已入库                                                                                                                       |
+| [dblab](https://github.com/danvergara/dblab/releases/tag/v0.55.3)                                 |       0.55.2       |       0.55.3        | 已入库                                                                                                                       |
+| [golang](https://go.dev/doc/devel/release#go1.27.5)                                               |       1.27.4       |       1.27.5        | 修复 JSON、MIME、HTTP 标准库安全问题。待入库                                                                                                 |
+| [grafana](https://grafana.com/api/grafana/versions/13.4.0)                                        |       13.3.2       |       13.4.0        | OSS 构建 `47910217634`，DEB 移除 systemd 依赖。待入库                                                                                        |
+| [grafana-infinity-ds](https://github.com/grafana/grafana-infinity-datasource/releases/tag/v4.1.9) |       4.1.8        |        4.1.9        | 每次重定向均检查允许的主机和基础 URL。待入库                                                                                                 |
+| [grafana-plugins](https://grafana.com/api/plugins/marcusolsson-json-datasource)                   |       13.3.1       |       13.3.2        | noarch，JSON 数据源 1.4.6。已入库                                                                                            |
+| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.172.0)                                    |      0.171.0       |       0.172.0       | Extended 版。修复共享资源链接及构建失败后的页面重建。0.171.2 已入库，0.172.0 新增客户端搜索（待入库）                                    |
+| [ivorysql](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_6.0)                        |        5.6         |         6.0         | PG 19.0，新包名 ivorysql-6（DEB）、ivorysql6（RPM）。已入库                                                                  |
+| [k3s](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1)                                  |    1.37.2+k3s1     |     1.37.3+k3s1     | 已入库                                                                                                                       |
+| [k3s-images](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1)                           |    1.37.2+k3s1     |     1.37.3+k3s1     | 须配套本批 K3s。已入库                                                                                                       |
+| [kafka-exporter](https://github.com/danielqsj/kafka_exporter/releases/tag/v1.12.0)                |       1.11.0       |       1.12.0        | 已入库                                                                                                                       |
+| [kes](https://github.com/pgsty/kes/releases/tag/RELEASE.2026-12-07T07-00-00Z)                     | 20261026000000.0.0 | 20261207070000.0.0  | 更新云 KMS SDK。已入库                                                                                                       |
+| [lego](https://github.com/go-acme/lego/releases/tag/v5.9.0)                                       |         —          |    5.9.0-1PGSTY     | ACME 客户端。 [从 v4 升级](https://go-acme.github.io/lego/migration/cli/) 先执行 `lego migrate`，续期改用 `lego run`。已入库 |
+| [mcli](https://github.com/pgsty/mc/releases/tag/RELEASE.2026-12-07T07-00-00Z)                     | 20261112000000.0.0 | 20261207070000.0.0  | 适配 SILO 20261207。已入库                                                                                                   |
+| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.19.0)                     |       1.18.0       |       1.19.0        | 双架构源码构建，glibc ≥ 2.28。已入库                                                                                         |
+| [mtail](https://github.com/jaqx0r/mtail/releases/tag/v3.5.0)                                      |       3.4.23       |        3.5.0        | 新增 ipmatch() 函数。已入库                                                                                                  |
+| [nginx-exporter](https://github.com/nginx/nginx-prometheus-exporter/releases/tag/v1.5.4)          |       1.5.3        |        1.5.4        | 已入库                                                                                                                       |
+| [npgsqlrest](https://github.com/NpgsqlRest/NpgsqlRest/releases/tag/v4.2.0)                        |       4.1.0        |        4.2.0        | 已入库                                                                                                                       |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.300)                                |      1.4.284       |       1.4.300       | 官方 Linux 桌面包。支持多仓库，修复工作树并更新安装脚本。1.4.297 已入库，1.4.300 待入库                                                  |
+| [pg-exporter](https://github.com/pgsty/pg_exporter/releases/tag/v1.7.0)                           |       1.6.1        |        1.7.0        | 优化统计查询，支持两段式 PgBouncer 版本号。已入库                                                                            |
+| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.9.1)                                       |       1.8.0        |        1.9.1        | 收录 632 个包。旧目录导入前须迁移 ID，独立 1.9.0 目录库须迁移 4 个 Universe ID。已入库                                       |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.8.0)                       |       1.7.0        |        1.8.0        | 已入库                                                                                                                       |
+| [pig](https://github.com/pgsty/pig/releases/tag/v1.12.1)                                          |       1.11.0       |       1.12.1        | 支持 PG19，收录 632 个扩展。刷新 161 条记录，补齐 26 个 PG19 平台与架构组合。已入库                                          |
+| [postgrest](https://github.com/PostgREST/postgrest/releases/tag/v16.7)                            |        16.6        |        16.7         | 已入库                                                                                                                       |
+| [seaweedfs](https://github.com/seaweedfs/seaweedfs/releases/tag/4.57)                             |        4.56        |        4.57         | 包版本为 `4.57.0-1PGSTY`。已入库                                                                                             |
+| [silo](https://github.com/pgsty/silo/releases/tag/RELEASE.2026-12-07T07-00-00Z)                   | 20261112000000.0.0 | 20261207070000.0.0  | 内置 Console 2.8.2 和 mcli 20261207。已入库                                                                                  |
+| [silo-console](https://github.com/pgsty/silo-console/releases/tag/v2.8.2)                         |       2.7.2        |        2.8.2        | 适配 SILO 20261207 的独立控制台。已入库                                                                                      |
+| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.3)                          |       1.2.1        |        1.2.1        | 1.2.3 暂缓入库，待确认 SELv2 分发授权                                                                                                        |
+| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.15)                                |       0.1.13       |       0.1.15        | 官方 DEB，RPM 使用相同内容。已入库                                                                                           |
+| [uv](https://github.com/astral-sh/uv/releases/tag/0.13.13)                                        |      0.13.10       |       0.13.13       | 已入库                                                                                                                       |
+| [victoria-metrics](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0)      |      1.157.0       |       1.158.0       | 含 `victoria-metrics-cluster` 和 `vmutils`。创建快照等写操作须用 POST。已入库                                                |
+| [wg](https://git.zx2c4.com/wireguard-tools/tag/?h=v1.0.20260223)                                  |         —          | 1.0.20260223-1PGSTY | WireGuard 用户态工具，与 `wireguard-tools` 冲突。两种架构已入库                                                              |
 {.wide .expand}
 
-最终复核补入 Claude Code 2.1.330、code-server 4.146.0、Orca 1.4.267 与 MCP Toolbox 1.18.0。新增的 16 个包通过包头、摘要和架构检查，其中 12 个官方包与已验证输入逐字节一致。Claude 与 code-server 的四路安装和 CLI 检查通过，code-server 的 HTTP 工作台也可访问；MCP Toolbox 的四个包均通过安装、CLI SQL 与 MCP SQL 调用检查。Orca 四路 Linux 安装、内置 Electron/Node 运行时与 agent-browser 检查也已通过，未测试桌面图形交互。Orca 和 T3 Code 本次首次纳入活跃仓库索引。OpenCode 继续采用 V1 渠道的 1.19.6，V2 2.3.2 使用独立安装器与包；Loki 4.0.0-rc.4 虽被上游标为非预发布，仍按 RC 排除。
+## 2026-12-01 {.update date="2026-12-01"}
 
-Sealos 撤回此前准备的 5.1.2 候选包，恢复 Apache-2.0 nFPM 配方，回滚至 **5.0.1-2PGSTY（锁定）**。除非用户明确解除 Sealos 锁定，后续常规扫描与更新均跳过。双架构四个 RPM／DEB 制品已入库。历史 5.1.1 仓库包已清理，APT 与 DNF 现在均默认选择 5.0.1-2PGSTY。已安装 5.1.1 的机器仍需显式降级。四路客户端从 5.1.1 降级至 5.0.1-2PGSTY 均已验证，尚未在线发布。
-
-下载输入均在解包前校验；官方 DEB 和 dist／tarball 中的原生 RPM 保持上游字节，YUM 仓库 RPM 副本重签为 PGSTY，包头和载荷保持一致。已核验包头版本、架构、可执行载荷及本地重打包 DEB／RPM 的一致性，并完成双架构 Linux CLI 检查。MCP Toolbox 附带源码／依赖校验及构建溯源。Rust/pgrx 更新由同日的独立工具链批次负责。`make lint` 通过。
-
-升级注意事项：
-
-- [NpgsqlRest 4.0](https://github.com/NpgsqlRest/NpgsqlRest/blob/v4.0.0/changelog/v4.0.0.md) 是安全大版本：登录、授权、转发头、抗伪造和上传行为有变化；可执行文件使用自包含 .NET 11，x86_64 要求 x86-64-v2。4.0.1 修复用户参数登录及 JWT 角色检查问题。
-- [Vector 0.62](https://vector.dev/releases/0.62.0/#breaking-changes) 先解析配置，再对字符串值做插值；已移除部分弃用指标，MongoDB 指标源要求 MongoDB 4.4 及以上。升级前检查配置与监控查询。
-- Sabiql 继续要求 glibc 2.39。T3 Code 的核心辅助程序要求 glibc 2.34，可选 KDE 截图组件及 arm64 Cursor 沙箱要求 2.39；桌面图形交互未在本批次验证。
-- VS Code 1.147.0 与 code-server 4.146.0 官方 arm64 DEB／RPM 的 `@vscode/sandbox-runtime` 仅附带 x64 `apply-seccomp`，缺少 arm64 对应文件。按架构查找逻辑不会选用 x64 文件；该模块的 Unix socket 过滤需要外部 arm64 辅助程序或调用方覆盖。保留官方包字节，桌面沙箱行为未验证。
-- [Restic 0.20](https://github.com/restic/restic/releases/tag/v0.20.0) 修复恢复时的所有权处理及重复节点名问题。构建工具 [nFPM 2.49.0](https://github.com/goreleaser/nfpm/releases/tag/v2.49.0) 包含两项安全修复，仓库版本锁同步更新。
-
-SQL Studio 和 NpgsqlRest 改用带版本号的缓存文件名，避免命中旧版本下载。Promtail、Promscale 保持冻结，Sealos 永久锁定于 5.0.1；cargo-pgrx 旧版本槽保留；预发布版本未作为常规更新。
-
-### Rust/pgrx 工具链更新
-
-将 Rust 升级至 1.100.0，并新增两个独立 cargo-pgrx 版本包，共 12 个本地 RPM/DEB 制品，覆盖 amd64、arm64 双架构。下载使用 8888 端口代理；12 个制品均已完成本地入库、签名与索引验收，尚未在线发布。
-
-| 软件包 | 原版本 | 新版本 | 依赖与兼容性 |
-|---|---|---|---|
-| `rust-toolchain` | 1.99.1 | 1.100.0 | 官方签名工具链；私有前缀 `/usr/lib/pgsty/rust`；glibc >= 2.17 |
-| `cargo-pgrx-0194` | — | 0.19.4 | Rust >= 1.96.0；glibc >= 2.28；0.19 分支最终维护版 |
-| `cargo-pgrx-0200` | — | 0.20.0 | Rust >= 1.99.1；glibc >= 2.28；支持 PostgreSQL 15–19 |
-
-两个 cargo-pgrx 包均使用 Rust 1.100.0，在 EL8 环境中基于锁定的离线依赖源码构建。显式依赖 `tar`、`gzip`，使用独立的可执行文件路径与 `PGRX_HOME`，并与 0191/0192/0193 共存。使用 0.20 构建扩展时，需要选择主版本一致的 clang、libclang，以及对应的 `llvm-ar` 和目标 PostgreSQL 开发头文件。
-
-pgrx 0.19.4 与 0.20.0 中的 CVE-2026-6460 修复需要各扩展更新 pgrx 依赖，并针对已修补的 PostgreSQL 头文件重新编译。仅安装 CLI 不会修复已有扩展；使用修补后的头文件构建的扩展不能加载到更早的 PostgreSQL 小版本。详见 [**0.19.4 发布说明**](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.19.4) 和 [**0.20 迁移指南**](https://github.com/pgcentralfoundation/pgrx/blob/v0.20.0/v0.20.0-MIGRATION.md)。
-
-所有包的版本、架构、Rust 最低版本依赖、上游 Rust 签名、ELF ABI 基线及 RPM/DEB 二进制一致性均已验证。16 组操作系统与架构安装检查全部通过，包括 Rust 编译，以及两个 cargo-pgrx 版本的独立初始化。
-
-## 2026-11-12
-
-### 补充更新：SILO、Console 与 pig
-
-补充更新以下三个配方，共 12 个包（6 个 DEB、6 个 RPM），覆盖 `amd64` / `arm64` 双架构并完成仓库签名与索引更新：
-
-| 软件包 | 原版本 | 新版本 | 说明 |
-|---|---|---|---|
-| [silo](https://github.com/pgsty/silo/releases/tag/RELEASE.2026-11-12T00-00-00Z) | 20261109000000.0.0 | 20261112000000.0.0 | 正式发布原生包，发行号 1PGSTY |
-| [silo-console](https://github.com/pgsty/silo-console/releases/tag/v2.7.2) | 2.7.1 | 2.7.2 | 官方原生包，与 SILO 20261112 配套 |
-| [pig](https://github.com/pgsty/pig/releases/tag/v1.11.0) | 1.10.4 | 1.11.0 | 双架构重打包，发行号 1PGSTY；支持 Pigsty 4.6.0，内置 625 项扩展目录 |
+| 名称                                                                                                            | 原版本        | 新版本        | 备注                                                                      |
+|-----------------------------------------------------------------------------------------------------------------|---------------|---------------|---------------------------------------------------------------------------|
+| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.49.1)                                        | 0.47.0        | 0.49.1        |                                                                           |
+| [alertmanager](https://github.com/prometheus/alertmanager/releases/tag/v0.35.1)                                 | 0.35.0        | 0.35.1        |                                                                           |
+| [barn](https://github.com/pgsty/barn/releases/tag/v1.4.0)                                                       | 1.2.0         | 1.4.0         | 先升级 Barn 再刷新镜像目录（Rocky 10、Ubuntu 26.04）                      |
+| [cargo-pgrx-0194](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.19.4)                             | —             | 0.19.4        | PG13–19，修复 CVE-2026-6460 需重编扩展                                    |
+| [cargo-pgrx-0195](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.19.5)                             | —             | 0.19.5        | PG13–19，Rust 1.96+                                                       |
+| [cargo-pgrx-0200](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.20.0)                             | —             | 0.20.0        | PG15–19，修复 CVE-2026-6460 需重编扩展                                    |
+| [cargo-pgrx-0201](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.20.1)                             | —             | 0.20.1        | PG15–19，Rust 1.99.1+                                                     |
+| [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/main/binary-amd64/Packages.gz)    | 2.1.322       | 2.1.333-1     |                                                                           |
+| [cloudflared](https://github.com/cloudflare/cloudflared/releases/tag/2026.11.2)                                 | 2026.10.7     | 2026.11.2     |                                                                           |
+| [code](https://code.visualstudio.com/updates)                                                                   | 1.146.0       | 1.148.0       | arm64 套接字过滤需 `apply-seccomp`                                        |
+| [code-server](https://github.com/coder/code-server/releases/tag/v4.146.0)                                       | 4.145.2       | 4.146.0       | arm64 套接字过滤需 `apply-seccomp`                                        |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.172.0)                                             | 0.167.2       | 0.172.0       |                                                                           |
+| [crush](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)                                           | 0.100.0       | 0.104.0       |                                                                           |
+| [duckdb](https://github.com/duckdb/duckdb/releases/tag/v2.0.1)                                                  | 2.0.0         | 2.0.1         |                                                                           |
+| [etcd](https://github.com/etcd-io/etcd/releases/tag/v3.7.4)                                                     | 3.7.3         | 3.7.4         |                                                                           |
+| [garage](https://git.deuxfleurs.fr/Deuxfleurs/garage/releases/tag/v2.6.0)                                       | 2.5.0         | 2.6.0         |                                                                           |
+| [grafana](https://grafana.com/grafana/download/13.3.2)                                                          | 13.3.1        | 13.3.2        |                                                                           |
+| [grafana-infinity-ds](https://github.com/grafana/grafana-infinity-datasource/releases/tag/v4.1.8)               | 4.1.6         | 4.1.8         |                                                                           |
+| [grafana-plugins](https://grafana.com/grafana/plugins/marcusolsson-json-datasource/)                            | 13.3.0        | 13.3.1        | JSON 数据源 1.4.5                                                         |
+| [grafana-victorialogs-ds](https://github.com/VictoriaMetrics/victorialogs-datasource/releases/tag/v0.35.0)      | 0.34.0        | 0.35.0        | VictoriaLogs ≥ 1.54.0                                                     |
+| [grafana-victoriametrics-ds](https://github.com/VictoriaMetrics/victoriametrics-datasource/releases/tag/v1.0.3) | 1.0.1         | 1.0.3         |                                                                           |
+| [headscale](https://github.com/juanfont/headscale/releases/tag/v0.29.8)                                         | 0.29.7        | 0.29.8        | Tailscale 客户端 ≥ 1.80.0                                                 |
+| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.171.0)                                                  | 0.169.0       | 0.171.0       |                                                                           |
+| [logcli](https://github.com/grafana/loki/releases/tag/v3.7.11)                                                  | 3.7.9         | 3.7.11        |                                                                           |
+| [loki](https://github.com/grafana/loki/releases/tag/v3.7.11)                                                    | 3.7.9         | 3.7.11        |                                                                           |
+| [loki-canary](https://github.com/grafana/loki/releases/tag/v3.7.11)                                             | 3.7.9         | 3.7.11        |                                                                           |
+| [maddy](https://github.com/foxcpp/maddy/releases/tag/v0.9.8)                                                    | 0.9.7         | 0.9.8         |                                                                           |
+| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.18.0)                                   | 1.16.0        | 1.18.0        | glibc 2.28+                                                               |
+| [mongodb-exporter](https://github.com/percona/mongodb_exporter/releases/tag/v0.55.0)                            | 0.54.0        | 0.55.0        |                                                                           |
+| [mtail](https://github.com/jaqx0r/mtail/releases/tag/v3.4.23)                                                   | 3.4.20        | 3.4.23        |                                                                           |
+| [node-exporter](https://github.com/prometheus/node_exporter/releases/tag/v1.13.1)                               | 1.12.1        | 1.13.1        |                                                                           |
+| [nodejs](https://nodejs.org/dist/v26.14.0/)                                                                     | 26.13.1       | 26.14.0       | RPM Epoch 2                                                               |
+| [npgsqlrest](https://github.com/NpgsqlRest/NpgsqlRest/releases/tag/v4.1.0)                                      | 3.21.0        | 4.1.0         | 登录与授权变更，amd64 需 x86-64-v2                                        |
+| [openbao](https://github.com/openbao/openbao/releases/tag/v2.7.3)                                               | 2.7.2         | 2.7.3         |                                                                           |
+| [opencode](https://github.com/anomalyco/opencode/releases/tag/v1.19.6)                                          | 1.19.5-2PGSTY | 1.19.6-1PGSTY |                                                                           |
+| [opentofu](https://github.com/opentofu/opentofu/releases/tag/v1.13.11)                                          | 1.13.9        | 1.13.11       | 包名 `tofu`，修复 GO-2026-6859                                            |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.284)                                              | —             | 1.4.284       | 官方 DEB/RPM                                                              |
+| [pgbot](https://github.com/pgrundev/pgbot/releases/tag/v0.11.1)                                                 | 0.9.0         | 0.11.1        |                                                                           |
+| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.8.0)                                                     | 1.7.1         | 1.8.0         | 构建机改用 `pgext repo`                                                   |
+| [pgschema](https://github.com/pgplex/pgschema/releases/tag/v1.15.0)                                             | 1.14.1        | 1.15.0        |                                                                           |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.7.0)                                     | 1.5.2         | 1.7.0         |                                                                           |
+| [postgrest](https://github.com/PostgREST/postgrest/releases/tag/v16.6)                                          | 16.5          | 16.6          |                                                                           |
+| [redis-exporter](https://github.com/oliver006/redis_exporter/releases/tag/v1.99.0)                              | 1.97.0        | 1.99.0        |                                                                           |
+| [restic](https://github.com/restic/restic/releases/tag/v0.20.0)                                                 | 0.19.1        | 0.20.0        |                                                                           |
+| [rust-toolchain](https://static.rust-lang.org/dist/2026-11-27/channel-rust-stable.toml)                         | 1.99.1        | 1.100.1       | glibc ≥ 2.17                                                              |
+| [rustfs](https://github.com/rustfs/rustfs/releases/tag/1.0.7)                                                   | 1.0.5         | 1.0.7         |                                                                           |
+| [sabiql](https://github.com/riii111/sabiql/releases/tag/v3.3.0)                                                 | 3.0.3         | 3.3.0         | glibc ≥ 2.39                                                              |
+| [sealos](https://github.com/labring/sealos/releases/tag/v5.0.1)                                                 | 5.1.1         | 5.0.1-2PGSTY  | 锁定 Apache-2.0 版，须手动降级                                            |
+| [seaweedfs](https://github.com/seaweedfs/seaweedfs/releases/tag/4.56)                                           | 4.53          | 4.56          | 包版本 4.56.0                                                             |
+| [sow](https://github.com/pgsty/sow/releases/tag/v0.9.0)                                                         | 0.7.1         | 0.9.0         | 先用 0.7.1 完成中断的 GC。严格校验用 `--strict`                           |
+| [sql-studio](https://github.com/frectonz/sql-studio/releases/tag/0.1.54)                                        | 0.1.53        | 0.1.54        |                                                                           |
+| [sqlcmd](https://github.com/microsoft/go-sqlcmd/releases/tag/v1.11.0)                                           | 1.10.0        | 1.11.0        |                                                                           |
+| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.1)                                        | 1.1.0         | 1.2.1         | 1.2.2 暂缓入库，待确认 SELv2 分发授权                                     |
+| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.13)                                              | —             | 0.1.13        | glibc 2.34+（可选组件 2.39+）                                             |
+| [tailcat](https://github.com/tailscale/tailcat/releases/tag/v0.8.0)                                             | 0.7.0         | 0.8.0         |                                                                           |
+| [tigerbeetle](https://github.com/tigerbeetle/tigerbeetle/releases/tag/0.18.0)                                   | 0.17.9        | 0.18.0        | 副本须从 0.17.6+ 升级，先于客户端（最低 0.16.4）                          |
+| [timescaledb-tools](https://github.com/timescale/timescaledb-parallel-copy/releases/tag/v0.14.1)                | 0.19.1-1PGSTY | 0.19.1-3PGSTY | parallel-copy 0.13.2 → 0.14.1                                             |
+| [uv](https://github.com/astral-sh/uv/releases/tag/0.13.10)                                                      | 0.13.7        | 0.13.10       |                                                                           |
+| [vector](https://vector.dev/releases/0.63.0/)                                                                   | 0.61.0        | 0.63.0        | VRL 指标字段及 Kubernetes CA 变更，MongoDB 源需 4.4+                      |
+| [victoria-logs](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.55.0)                           | 1.53.0        | 1.55.0        |                                                                           |
+| [victoria-metrics](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.157.0)                    | 1.156.0       | 1.157.0       | 含 cluster 和 vmutils，`vmctl vm-native` 需 `--vm-native-filter-time-end` |
+| [vlagent](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.55.0)                                 | 1.53.0        | 1.55.0        |                                                                           |
+| [vlogscli](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.55.0)                                | 1.53.0        | 1.55.0        |                                                                           |
 {.wide .expand}
 
-SILO 双架构二进制及 Go 构建信息均对应标签提交 `44e848fed`，内嵌 Console 2.7.2。双架构包头、可执行文件及版本检查通过，隔离 APT/DNF 客户端均通过 GPG 签名验证并命中目标版本（APT 每架构 115 条索引记录，YUM 每架构 156 个包）。
+## 2026-11-12 {.update date="2026-11-12"}
 
-### 常规升级批次
-
-完成 28 个配方的同步升级，共 120 个包（60 个 DEB、60 个 RPM），覆盖 `amd64` / `arm64` 双架构，双架构索引、`Release` / `repomd` 签名及包校验和均已验证通过：
-
-| 软件包 | 入库前仓库版本 | 已入库版本 | 说明 |
-|---|---|---|---|
-| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.47.0) | 0.46.1 | 0.47.0 | 双架构重打包 |
-| [alertmanager](https://github.com/prometheus/alertmanager/releases/tag/v0.35.0) | 0.34.1 | 0.35.0 | 双架构重打包 |
-| [barn](https://github.com/pgsty/barn/releases/tag/v1.2.0) | 1.1.0 | 1.2.0 | 官方原生包 |
-| [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/main/binary-amd64/Packages) | 2.1.319 | 2.1.322 | 官方新包名 claude-code；旧 claude 保留 |
-| [code](https://update.code.visualstudio.com/api/update/linux-deb-x64/stable/latest) | 1.145.2 | 1.146.0 | 官方原生包 |
-| [codex](https://github.com/openai/codex/releases/tag/rust-v0.167.2) | 0.167.0 | 0.167.2 | 保留完整上游运行时及原始 bwrap |
-| [dblab](https://github.com/danvergara/dblab/releases/tag/v0.55.2) | 0.55.1 | 0.55.2 | 双架构重打包 |
-| [golang](https://go.dev/dl/?mode=json) | 1.27.3 | 1.27.4 | 双架构重打包 |
-| [grafana](https://github.com/grafana/grafana/releases/tag/v13.3.1) | 13.3.0 | 13.3.1 | 官方原生包 |
-| [ivorysql](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_5.6) | 5.4 | 5.6 | 新增原包配方；DEB ivorysql-5 / RPM ivorysql5；PG 18.6 内核 |
-| [mcli](https://github.com/pgsty/mc/releases/tag/RELEASE.2026-11-12T00-00-00Z) | 20261109000000.0.0 | 20261112000000.0.0 | 官方原生包 |
-| [nodejs](https://nodejs.org/dist/index.json) | 24.22.1 | 26.13.1 | Node 26 LTS；RPM epoch 2；npm prefix 为 /usr/local |
-| [opencode](https://github.com/anomalyco/opencode/releases/tag/v1.19.5) | 1.19.5-1PGSTY | 1.19.5-2PGSTY | 发行号 1PGSTY → 2PGSTY；上游版本未变 |
-| [pg-exporter](https://github.com/pgsty/pg_exporter/releases/tag/v1.6.1) | 1.6.0 | 1.6.1 | 双架构重打包 |
-| [pg-hardstorage](https://github.com/cybertec-postgresql/pg_hardstorage/releases/tag/v1.7.0) | 1.6.0 | 1.7.0 | 双架构重打包 |
-| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.7.1) | 1.6.0 | 1.7.1 | 官方原生包 |
-| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.5.2) | 尚未收录 | 1.5.2 | 首次收录；保留完整上游运行时 |
-| [rainfrog](https://github.com/achristmascarl/rainfrog/releases/tag/v0.4.7) | 0.4.6 | 0.4.7 | 双架构重打包 |
-| [rustfs](https://github.com/rustfs/rustfs/releases/tag/1.0.5) | 1.0.4 | 1.0.5 | 双架构重打包 |
-| [sabiql](https://github.com/riii111/sabiql/releases/tag/v3.0.3) | 3.0.2 | 3.0.3 | 双架构重打包 |
-| [sealos](https://github.com/labring/sealos/releases/tag/v5.1.1) | 5.0.1 | 5.1.1 | 官方原包；Sustainable Use License；RPM 许可证字段与源码不一致 |
-| [silo](https://github.com/pgsty/silo/releases/tag/RELEASE.2026-11-09T00-00-00Z) | 20261026000000.0.0 | 20261109000000.0.0 | 官方原生包 |
-| [silo-console](https://github.com/pgsty/silo-console/releases/tag/v2.7.1) | 2.7.0 | 2.7.1 | 官方原生包 |
-| [sow](https://github.com/pgsty/sow/releases/tag/v0.7.1) | 0.7.0 | 0.7.1 | 双架构重打包 |
-| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.1.0) | 1.0.3 | 1.1.0 | 双架构重打包 |
-| [timescaledb-tools](https://github.com/timescale/timescaledb-tune/releases/tag/v0.19.1) | 0.19.0 | 0.19.1 | tune 0.19.1 + parallel-copy 0.13.2；Go 1.27.4 源码构建 |
-| [victoria-metrics](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.156.0) | 1.155.0 | 1.156.0 | 同时产出 victoria-metrics-cluster 与 vmutils |
-| [xray](https://github.com/XTLS/Xray-core/releases/tag/v26.11.9) | 26.10.31 | 26.11.9 | 双架构重打包 |
+| 名称                                                                                                      | 原版本             | 新版本             | 备注                                                      |
+|-----------------------------------------------------------------------------------------------------------|--------------------|--------------------|-----------------------------------------------------------|
+| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.47.0)                                  | 0.46.1             | 0.47.0             |                                                           |
+| [alertmanager](https://github.com/prometheus/alertmanager/releases/tag/v0.35.0)                           | 0.34.1             | 0.35.0             |                                                           |
+| [barn](https://github.com/pgsty/barn/releases/tag/v1.2.0)                                                 | 1.1.0              | 1.2.0              |                                                           |
+| [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/main/binary-amd64/Packages) | 2.1.319            | 2.1.322            | 改用官方包，旧 `claude` 用户须手动迁移                    |
+| [code](https://update.code.visualstudio.com/api/update/linux-deb-x64/stable/latest)                       | 1.145.2            | 1.146.0            |                                                           |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.167.2)                                       | 0.167.0            | 0.167.2            | 完整运行时，含 `bwrap`                                    |
+| [dblab](https://github.com/danvergara/dblab/releases/tag/v0.55.2)                                         | 0.55.1             | 0.55.2             |                                                           |
+| [golang](https://go.dev/dl/?mode=json)                                                                    | 1.27.3             | 1.27.4             |                                                           |
+| [grafana](https://github.com/grafana/grafana/releases/tag/v13.3.1)                                        | 13.3.0             | 13.3.1             |                                                           |
+| [ivorysql](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_5.6)                                | 5.4                | 5.6                | 基于 PG 18.6。DEB 名为 `ivorysql-5`，RPM 名为 `ivorysql5` |
+| [mcli](https://github.com/pgsty/mc/releases/tag/RELEASE.2026-11-12T00-00-00Z)                             | 20261109000000.0.0 | 20261112000000.0.0 |                                                           |
+| [nodejs](https://nodejs.org/dist/index.json)                                                              | 24.22.1            | 26.13.1            | Node 26 LTS，RPM epoch 2，npm 全局前缀 `/usr/local`       |
+| [opencode](https://github.com/anomalyco/opencode/releases/tag/v1.19.5)                                    | 1.19.5-1PGSTY      | 1.19.5-2PGSTY      | 仅更新打包修订号                                          |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.256)                                        | —                  | 1.4.256            | 官方 DEB/RPM 已校验，待入库                               |
+| [pg-exporter](https://github.com/pgsty/pg_exporter/releases/tag/v1.6.1)                                   | 1.6.0              | 1.6.1              |                                                           |
+| [pg-hardstorage](https://github.com/cybertec-postgresql/pg_hardstorage/releases/tag/v1.7.0)               | 1.6.0              | 1.7.0              |                                                           |
+| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.7.1)                                               | 1.6.0              | 1.7.1              |                                                           |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.5.2)                               | —                  | 1.5.2              | 首次入库，含完整运行时                                    |
+| [pig](https://github.com/pgsty/pig/releases/tag/v1.11.0)                                                  | 1.10.4             | 1.11.0             | 支持 Pigsty 4.6.0，内置 625 项扩展                        |
+| [rainfrog](https://github.com/achristmascarl/rainfrog/releases/tag/v0.4.7)                                | 0.4.6              | 0.4.7              |                                                           |
+| [rustfs](https://github.com/rustfs/rustfs/releases/tag/1.0.5)                                             | 1.0.4              | 1.0.5              |                                                           |
+| [sabiql](https://github.com/riii111/sabiql/releases/tag/v3.0.3)                                           | 3.0.2              | 3.0.3              |                                                           |
+| [sealos](https://github.com/labring/sealos/releases/tag/v5.1.1)                                           | 5.0.1              | 5.1.1              | 源码为 Sustainable Use License，RPM 标为 Apache 2.0       |
+| [silo](https://github.com/pgsty/silo/releases/tag/RELEASE.2026-11-12T00-00-00Z)                           | 20261026000000.0.0 | 20261112000000.0.0 | 内置 Console 2.7.2                                        |
+| [silo-console](https://github.com/pgsty/silo-console/releases/tag/v2.7.2)                                 | 2.7.0              | 2.7.2              | 配套 SILO 20261112                                        |
+| [sow](https://github.com/pgsty/sow/releases/tag/v0.7.1)                                                   | 0.7.0              | 0.7.1              |                                                           |
+| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.1.0)                                  | 1.0.3              | 1.1.0              |                                                           |
+| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.9)                                         | —                  | 0.1.9              | 已构建，待入库。RPM 复用官方 DEB 载荷                     |
+| [timescaledb-tools](https://github.com/timescale/timescaledb-tune/releases/tag/v0.19.1)                   | 0.19.0             | 0.19.1             | tune 0.19.1，parallel-copy 0.13.2                         |
+| [victoria-metrics](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.156.0)              | 1.155.0            | 1.156.0            | 同步更新 victoria-metrics-cluster、vmutils                |
+| [xray](https://github.com/XTLS/Xray-core/releases/tag/v26.11.9)                                           | 26.10.31           | 26.11.9            |                                                           |
 {.wide .expand}
 
-120 个包的包头与载荷架构检查通过，`dist` 中 40 个原生源包与上游 SHA256 完全一致，本地重打包的 DEB/RPM 可执行载荷一致。双架构 Linux 容器完成 82 项 CLI／配置检查，另核验两份 VS Code 应用版本清单。Codex 完整运行时与上游归档一致；Node 保留 RPM epoch 2 与 npm 配置；Timescale 两个工具附带源码与构建溯源信息。
-
-Sealos 5.1.1 改用官方原包配方。[**对应源码许可证**](https://github.com/labring/sealos/blob/v5.1.1/LICENSE.md) 为 Sealos Sustainable Use License，而官方 RPM 仍标注 Apache 2.0。本次在 `dist` 保留上游包字节并记录该元数据差异，原 Apache-2.0 本地重打包锁定作为历史说明保留。
-
-入库验收：APT amd64/arm64 各有 115 条索引记录，YUM x86_64/aarch64 各有 153 个 RPM。四路隔离 APT/DNF 客户端均通过 Pigsty 公钥验证，并选中本批次全部 30 个软件包版本。60 个 DEB 保留源文件字节；60 个 RPM 中 56 个完成新增签名或改签，4 个已有有效 Pigsty 签名而保持原字节。全部 RPM 的主包头和载荷与构建源包一致，`dist` 中的上游原包完整保留。未执行旧包清理。
-
-新包名 `claude-code` 已入库，旧 `claude` 包仍保留。上游原包没有声明对 `claude` 的替换关系，已安装旧包的机器需要按包名迁移。
-
-新增 T3 Code 与 Orca 桌面软件包，覆盖 amd64/arm64，共 4 个 DEB 与 4 个 RPM，已完成本地下载、构建与校验，尚未入库、签名或发布。
-
-| 名称 | 原版本 | 新版本 | 备注 |
-|---|---|---|---|
-| t3code | — | 0.1.9 | T3 Code；DEB 保留官方原包，RPM 使用同一套应用文件封装，发行号 1PGSTY |
-| orca-ide | — | 1.4.256 | Orca；双架构 DEB/RPM 均保留官方原包 |
-{.wide .expand}
-
-构建入口为 `make t3-code` 与 `make orca`，实际包名分别为 `t3code` 与 `orca-ide`。T3 Code 的核心辅助程序要求 glibc 2.34，可选的 KDE 截图组件要求 2.39；两个项目均使用 MIT 许可证。
-
-## 2026-11-10
-
-Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `claude-code` 直接从官方 apt/dnf latest 仓库下载，版本为 `2.1.322`，四个包的 SHA256 均按官方仓库索引校验；原自维护的 `claude` 本地 nFPM 重打包配方已封存为 obsolete。
-
-| 名称 | 原版本 | 新版本 | 备注 |
-|---|---|---|---|
-| claude-code | 2.1.319 | 2.1.322 | 官方原生 DEB/RPM；SHA256 按官方 apt/dnf 索引固定 |
-{.wide .expand}
-
-## 2026-11-09
+## 2026-11-09 {.update date="2026-11-09"}
 
 合并 11 月 8 日、9 日扫描结果，并重新核对 PGEXT 与 SILO Console。16 个配方已完成构建与验证，共 62 个包（31 个 DEB、31 个 RPM）；除 Grafana 插件合集为 noarch 外，均覆盖 `amd64` / `arm64`，包与索引的签名及校验和均已验证通过。
 
-| 名称 | 原版本 | 新版本 | 备注 |
-|---|---|---|---|
-| barn | 1.0.0 | 1.1.0 | 上游原生包 |
-| claude | 2.1.318 | 2.1.319 | 双架构重打包 |
-| code | 1.145.1 | 1.145.2 | 上游原生包 |
-| code-server | 4.145.0 | 4.145.2 | 上游原生包 |
-| grafana-plugins | 13.2.3 | 13.3.0 | noarch；更新下列六个插件 |
-| grafana-victorialogs-ds | 0.33.1 | 0.34.0 | 双架构重打包 |
-| mcli | 20261026000000.0.0 | 20261109000000.0.0 | 上游原生包 |
-| mtail | 3.4.19 | 3.4.20 | 双架构重打包 |
-| pg-exporter | 1.5.0 | 1.6.0 | 双架构重打包 |
-| pgext | — | 1.6.0 | 新增配方；前次扫描为 1.5.0 |
-| pgschema | 1.13.4 | 1.14.1 | 双架构重打包 |
-| pgstream | 1.5.0 | 1.6.0 | 固定提交源码构建 |
-| rclone | 1.75.2 | 1.76.0 | 双架构重打包 |
-| seaweedfs | 4.52 | 4.53 | 包版本为 4.53.0 |
-| silo-console | 2.6.0 | 2.7.0 | 上游 Draft；本地验证 |
-| sow | 0.6.1 | 0.7.0 | 双架构重打包 |
-| marcusolsson-dynamictext-panel | 6.3.0 | 6.3.1 | grafana-plugins |
-| marcusolsson-json-datasource | 1.4.3 | 1.4.4 | grafana-plugins |
-| volkovlabs-echarts-panel | 7.2.5 | 7.3.0 | grafana-plugins |
-| volkovlabs-form-panel | 6.3.5 | 6.3.6 | grafana-plugins |
-| volkovlabs-image-panel | 7.3.3 | 7.3.4 | grafana-plugins |
-| volkovlabs-table-panel | 3.6.8 | 3.6.9 | grafana-plugins |
-| nFPM | 2.43.1 | 2.48.0 | 构建工具；三平台缓存 |
-| Zig | 0.15.2 | 0.17.1 | 仅下载；Linux 双架构 |
+| 名称                           | 原版本             | 新版本             | 备注                       |
+|--------------------------------|--------------------|--------------------|----------------------------|
+| barn                           | 1.0.0              | 1.1.0              | 上游原生包                 |
+| claude                         | 2.1.318            | 2.1.319            | 双架构重打包               |
+| code                           | 1.145.1            | 1.145.2            | 上游原生包                 |
+| code-server                    | 4.145.0            | 4.145.2            | 上游原生包                 |
+| grafana-plugins                | 13.2.3             | 13.3.0             | noarch；更新下列六个插件   |
+| grafana-victorialogs-ds        | 0.33.1             | 0.34.0             | 双架构重打包               |
+| mcli                           | 20261026000000.0.0 | 20261109000000.0.0 | 上游原生包                 |
+| mtail                          | 3.4.19             | 3.4.20             | 双架构重打包               |
+| pg-exporter                    | 1.5.0              | 1.6.0              | 双架构重打包               |
+| pgext                          | —                  | 1.6.0              | 新增配方；前次扫描为 1.5.0 |
+| pgschema                       | 1.13.4             | 1.14.1             | 双架构重打包               |
+| pgstream                       | 1.5.0              | 1.6.0              | 固定提交源码构建           |
+| rclone                         | 1.75.2             | 1.76.0             | 双架构重打包               |
+| seaweedfs                      | 4.52               | 4.53               | 包版本为 4.53.0            |
+| silo-console                   | 2.6.0              | 2.7.0              | 上游 Draft；本地验证       |
+| sow                            | 0.6.1              | 0.7.0              | 双架构重打包               |
+| marcusolsson-dynamictext-panel | 6.3.0              | 6.3.1              | grafana-plugins            |
+| marcusolsson-json-datasource   | 1.4.3              | 1.4.4              | grafana-plugins            |
+| volkovlabs-echarts-panel       | 7.2.5              | 7.3.0              | grafana-plugins            |
+| volkovlabs-form-panel          | 6.3.5              | 6.3.6              | grafana-plugins            |
+| volkovlabs-image-panel         | 7.3.3              | 7.3.4              | grafana-plugins            |
+| volkovlabs-table-panel         | 3.6.8              | 3.6.9              | grafana-plugins            |
+| nFPM                           | 2.43.1             | 2.48.0             | 构建工具；三平台缓存       |
+| Zig                            | 0.15.2             | 0.17.1             | 仅下载；Linux 双架构       |
 {.wide .expand}
 
 [**PGEXT 1.6.0**](https://github.com/pgsty/pgext/releases/tag/v1.6.0) 已正式发布，覆盖前次扫描到的 1.5.0，并新增 `pgext` 原生包配方。SILO Console 2.7.0 在本次核对时仍为上游 Draft，公开 latest 为 2.6.0；本地采用经过 SHA256 校验的四个草稿附件，保留原生包字节，未发布该草稿。
 
 [**PGStream 1.6.0**](https://github.com/xataio/pgstream/releases/tag/v1.6.0) 没有上游二进制附件，使用固定提交 `97d7ab464f0accf6cf1373b3c3f7b328debae4b9`、Go 1.27.3 与上游 `go.mod`/`go.sum` 构建，附带 `BUILDINFO`。Grafana 插件合集升级六个插件，其余八个插件文件保持一致。nFPM 升级为本次实际使用的 2.48.0；Zig 0.17.1 仅更新 Linux 双架构下载缓存。
 
-## 2026-11-06
+## 2026-11-06 {.update date="2026-11-06"}
 
 | 名称                       | 旧版本  | 新版本  | 备注                   |
 | :------------------------- | :------ | :------ | :--------------------- |
@@ -258,7 +225,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 | uv                         | 0.13.6  | 0.13.7  |                        |
 | victoria-traces            | 0.12.1  | 0.13.0  | gRPC TLS 改为可选      |
 
-## 2026-11-01
+## 2026-11-01 {.update date="2026-11-01"}
 
 | 名称                | 旧版本    | 新版本    | 备注          |
 | :------------------ | :-------- | :-------- | :------------ |
@@ -284,7 +251,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 | vector              | 0.60.0    | 0.61.0    |               |
 | xray                | 26.10.21  | 26.10.31  |               |
 
-## 2026-10-27
+## 2026-10-27 {.update date="2026-10-27"}
 
 | 名称                     | 旧版本             | 新版本             | 备注                         |
 |:-------------------------|:-------------------|:-------------------|:-----------------------------|
@@ -349,7 +316,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-10-19
+## 2026-10-19 {.update date="2026-10-19"}
 
 | 名称                    | 旧版本             | 新版本             | 备注                                                                        |
 |:------------------------|:-------------------|:-------------------|:----------------------------------------------------------------------------|
@@ -370,7 +337,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-10-16
+## 2026-10-16 {.update date="2026-10-16"}
 
 | 名称                    | 旧版本        | 新版本        | 备注                                                                                        |
 |:------------------------|:--------------|:--------------|:--------------------------------------------------------------------------------------------|
@@ -399,7 +366,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-10-11
+## 2026-10-11 {.update date="2026-10-11"}
 
 | 名称                | 旧版本   | 新版本    | 备注                                      |
 |:--------------------|:---------|:----------|:------------------------------------------|
@@ -429,7 +396,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-10-05
+## 2026-10-05 {.update date="2026-10-05"}
 
 | 名称            | 旧版本  | 新版本  | 备注                                                                                          |
 |-----------------|---------|---------|-----------------------------------------------------------------------------------------------|
@@ -460,7 +427,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-09-29
+## 2026-09-29 {.update date="2026-09-29"}
 
 | 名称             | 旧版本   | 新版本   | 备注                                                       |
 |------------------|----------|----------|------------------------------------------------------------|
@@ -496,7 +463,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-09-19
+## 2026-09-19 {.update date="2026-09-19"}
 
 | 名称                       | 旧版本             | 新版本             | 备注                                                         |
 |----------------------------|--------------------|--------------------|--------------------------------------------------------------|
@@ -551,7 +518,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-09-01
+## 2026-09-01 {.update date="2026-09-01"}
 
 | 名称               | 旧值                              | 新值               | 备注                                               |
 |:-------------------|:----------------------------------|:-------------------|:---------------------------------------------------|
@@ -590,7 +557,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-08-30
+## 2026-08-30 {.update date="2026-08-30"}
 
 | 名称      | 旧值 | 新值                              | 备注                                                              |
 |:----------|:-----|:----------------------------------|:------------------------------------------------------------------|
@@ -600,7 +567,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-08-24
+## 2026-08-24 {.update date="2026-08-24"}
 
 | 名称                  | 旧值       | 新值       | 备注                                               |
 |:----------------------|:-----------|:-----------|:---------------------------------------------------|
@@ -643,7 +610,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-08-12
+## 2026-08-12 {.update date="2026-08-12"}
 
 | 名称                  | 旧值    | 新值    | 备注                                               |
 |:----------------------|:--------|:--------|:---------------------------------------------------|
@@ -663,7 +630,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-08-08
+## 2026-08-08 {.update date="2026-08-08"}
 
 | 名称        | 旧值      | 新值      | 备注                                               |
 |:------------|:----------|:----------|:---------------------------------------------------|
@@ -681,7 +648,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-08-07
+## 2026-08-07 {.update date="2026-08-07"}
 
 | 名称                      | 旧值                 | 新值           | 备注                                            |
 |:--------------------------|:---------------------|:---------------|:------------------------------------------------|
@@ -708,7 +675,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 本轮同时按当前版本 `2.7.0` 重新构建了 `ferretdb2` 双架构 RPM/DEB。`silo` 已正式替换 `minio`，并与 `mcli` 一并纳入 Infra 仓库。
 
 
-## 2026-08-05
+## 2026-08-05 {.update date="2026-08-05"}
 
 | 名称                  | 旧值           | 新值           | 备注                                     |
 |:----------------------|:---------------|:---------------|:-----------------------------------------|
@@ -740,7 +707,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-07-30
+## 2026-07-30 {.update date="2026-07-30"}
 
 | 名称              | 旧值          | 新值          | 备注                                    |
 |:------------------|:--------------|:--------------|:----------------------------------------|
@@ -774,7 +741,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-07-23
+## 2026-07-23 {.update date="2026-07-23"}
 
 | 名称                      | 旧值    | 新值    | 备注                               |
 |:--------------------------|:--------|:--------|:-----------------------------------|
@@ -798,7 +765,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-07-20
+## 2026-07-20 {.update date="2026-07-20"}
 
 下划线式命名的 `xxx_exporter` rpm 包现在重命名为 `xxx-exporter`，从而与 DEB 包保持一致。
 
@@ -831,7 +798,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-07-16
+## 2026-07-16 {.update date="2026-07-16"}
 
 | 名称             | 旧版本   | 新版本   | 备注                     |
 |:-----------------|:---------|:---------|:-------------------------|
@@ -862,7 +829,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-07-10
+## 2026-07-10 {.update date="2026-07-10"}
 
 | 名称          | 旧版本   | 新版本   | 备注                     |
 |:--------------|:---------|:---------|:-------------------------|
@@ -881,7 +848,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-07-08
+## 2026-07-08 {.update date="2026-07-08"}
 
 | 名称                         | 旧版本  | 新版本  | 备注 |
 |:-----------------------------|:--------|:--------|:-----|
@@ -915,7 +882,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-07-04
+## 2026-07-04 {.update date="2026-07-04"}
 
 | 名称                         | 旧版本  | 新版本  | 备注 |
 |:-----------------------------|:--------|:--------|:-----|
@@ -945,7 +912,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-07-01
+## 2026-07-01 {.update date="2026-07-01"}
 
 | 名称                       | 旧版本         | 新版本         | 备注 |
 |:---------------------------|:---------------|:---------------|:-----|
@@ -992,7 +959,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-06-12
+## 2026-06-12 {.update date="2026-06-12"}
 
 | 名称                         | 旧版本   | 新版本   | 备注                              |
 |:-----------------------------|:---------|:---------|:----------------------------------|
@@ -1046,7 +1013,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-05-11
+## 2026-05-11 {.update date="2026-05-11"}
 
 | 名称                       | 旧版本   | 新版本   | 备注                     |
 |:---------------------------|:---------|:---------|:-------------------------|
@@ -1080,7 +1047,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-05-01
+## 2026-05-01 {.update date="2026-05-01"}
 
 | 名称                       | 旧版本         | 新版本   | 备注                                   |
 |:---------------------------|:---------------|:---------|:---------------------------------------|
@@ -1113,7 +1080,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-04-25
+## 2026-04-25 {.update date="2026-04-25"}
 
 | 名称                  | 旧版本  | 新版本  | 备注                     |
 |:----------------------|:--------|:--------|:-------------------------|
@@ -1135,7 +1102,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-04-19
+## 2026-04-19 {.update date="2026-04-19"}
 
 | 名称                         | 旧版本          | 新版本         | 备注                                |
 |:-----------------------------|:----------------|:---------------|:------------------------------------|
@@ -1165,7 +1132,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-04-14
+## 2026-04-14 {.update date="2026-04-14"}
 
 | 名称                         | 旧版本         | 新版本          | 备注                                        |
 |:-----------------------------|:---------------|:----------------|:--------------------------------------------|
@@ -1221,7 +1188,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-03-21
+## 2026-03-21 {.update date="2026-03-21"}
 
 | 名称                       | 旧版本         | 新版本         | 备注 |
 |:---------------------------|:---------------|:---------------|:-----|
@@ -1276,7 +1243,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-03-05
+## 2026-03-05 {.update date="2026-03-05"}
 
 | 名称                       | 旧版本         | 新版本         | 备注 |
 |:---------------------------|:---------------|:---------------|:-----|
@@ -1302,7 +1269,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-02-26
+## 2026-02-26 {.update date="2026-02-26"}
 
 | 名称                         | 旧版本  | 新版本  | 备注 |
 |:-----------------------------|:--------|:--------|:-----|
@@ -1332,7 +1299,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-02-22
+## 2026-02-22 {.update date="2026-02-22"}
 
 | 名称                       | 旧版本  | 新版本  | 备注 |
 |:---------------------------|:--------|:--------|:-----|
@@ -1351,7 +1318,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-02-18
+## 2026-02-18 {.update date="2026-02-18"}
 
 | 名称                         | 旧版本         | 新版本         | 备注 |
 |:-----------------------------|:---------------|:---------------|:-----|
@@ -1380,7 +1347,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-02-12
+## 2026-02-12 {.update date="2026-02-12"}
 
 | 名称                  | 旧版本         | 新版本         | 备注       |
 |:----------------------|:---------------|:---------------|:-----------|
@@ -1397,7 +1364,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-02-08
+## 2026-02-08 {.update date="2026-02-08"}
 
 | 名称                         | 旧版本         | 新版本         | 备注 |
 |:-----------------------------|:---------------|:---------------|:-----|
@@ -1442,7 +1409,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-01-25
+## 2026-01-25 {.update date="2026-01-25"}
 
 | 名称                         | 旧版本  | 新版本   | 备注 |
 |:-----------------------------|:--------|:---------|:-----|
@@ -1465,7 +1432,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-01-16
+## 2026-01-16 {.update date="2026-01-16"}
 
 | 名称                         | 旧版本   | 新版本   | 备注 |
 |:-----------------------------|:---------|:---------|:-----|
@@ -1496,7 +1463,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2026-01-08
+## 2026-01-08 {.update date="2026-01-08"}
 
 | 名称            | 旧版本   | 新版本    | 备注                    |
 |-----------------|----------|-----------|-------------------------|
@@ -1514,7 +1481,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2025-12-25
+## 2025-12-25 {.update date="2025-12-25"}
 
 | 名称                      | 旧版本   | 新版本   | 备注               |
 |---------------------------|----------|----------|--------------------|
@@ -1536,7 +1503,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2025-12-16
+## 2025-12-16 {.update date="2025-12-16"}
 
 | 名称                | 旧版本           | 新版本           | 备注     |
 |---------------------|------------------|------------------|----------|
@@ -1555,7 +1522,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2025-12-04
+## 2025-12-04 {.update date="2025-12-04"}
 
 | 名称                      | 旧版本    | 新版本      | 备注 |
 |---------------------------|-----------|-------------|------|
@@ -1577,7 +1544,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2025-11-23
+## 2025-11-23 {.update date="2025-11-23"}
 
 | 名称                         | 旧版本    | 新版本    | 备注                     |
 |------------------------------|-----------|-----------|--------------------------|
@@ -1605,7 +1572,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2025-11-11
+## 2025-11-11 {.update date="2025-11-11"}
 
 | 名称                         | 旧版本    | 新版本    | 备注             |
 |------------------------------|-----------|-----------|------------------|
@@ -1635,7 +1602,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2025-10-18
+## 2025-10-18 {.update date="2025-10-18"}
 
 | 名称                         | 旧版本           | 新版本           | 备注 |
 |------------------------------|------------------|------------------|------|
@@ -1664,7 +1631,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2025-08-15
+## 2025-08-15 {.update date="2025-08-15"}
 
 | 名称                         | 旧版本    | 新版本    | 备注 |
 |------------------------------|-----------|-----------|------|
@@ -1688,7 +1655,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2025-07-24
+## 2025-07-24 {.update date="2025-07-24"}
 
 | 名称       | 旧版本 | 新版本                 | 备注                     |
 |------------|--------|------------------------|--------------------------|
@@ -1702,7 +1669,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2025-07-16
+## 2025-07-16 {.update date="2025-07-16"}
 
 | 名称                         | 旧版本    | 新版本    | 备注                    |
 |------------------------------|-----------|-----------|-------------------------|
@@ -1723,7 +1690,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2025-07-04
+## 2025-07-04 {.update date="2025-07-04"}
 
 | 名称                         | 旧版本    | 新版本    | 备注 |
 |------------------------------|-----------|-----------|------|
@@ -1749,7 +1716,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2025-06-01
+## 2025-06-01 {.update date="2025-06-01"}
 
 | 名称                      | 旧版本 | 新版本    | 备注 |
 |---------------------------|--------|-----------|------|
@@ -1767,7 +1734,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2025-05-22
+## 2025-05-22 {.update date="2025-05-22"}
 
 | 名称                         | 旧版本 | 新版本           | 备注                      |
 |------------------------------|--------|------------------|---------------------------|
@@ -1799,7 +1766,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2025-04-23
+## 2025-04-23 {.update date="2025-04-23"}
 
 | 名称                  | 旧版本 | 新版本           | 备注 |
 |-----------------------|--------|------------------|------|
@@ -1822,7 +1789,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2025-04-05
+## 2025-04-05 {.update date="2025-04-05"}
 
 | 名称               | 旧版本 | 新版本           | 备注 |
 |--------------------|--------|------------------|------|
@@ -1844,7 +1811,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2025-03-23
+## 2025-03-23 {.update date="2025-03-23"}
 
 | 名称                  | 旧版本 | 新版本   | 备注     |
 |-----------------------|--------|----------|----------|
@@ -1857,7 +1824,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2025-03-17
+## 2025-03-17 {.update date="2025-03-17"}
 
 | 名称                         | 旧版本 | 新版本    | 备注 |
 |------------------------------|--------|-----------|------|
@@ -1889,7 +1856,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2025-02-12
+## 2025-02-12 {.update date="2025-02-12"}
 
 | 名称                  | 旧版本           | 新版本           | 备注 |
 |-----------------------|------------------|------------------|------|
@@ -1916,7 +1883,7 @@ Claude Code 已改用 Anthropic 官方签名的 DEB/RPM 原生包。新配方 `c
 
 
 
-## 2024-11-19
+## 2024-11-19 {.update date="2024-11-19"}
 
 | 名称                  | 旧版本    | 新版本    | 备注 |
 |-----------------------|-----------|-----------|------|

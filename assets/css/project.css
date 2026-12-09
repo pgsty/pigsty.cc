@@ -1058,3 +1058,40 @@ div.drawio > .drawiobtn {
 .docs-eyebrow + h2, .docs-eyebrow + .h2 {
   margin-top: 0.4rem;
 }
+
+.td-content .td-table-scroll > table.package-changelog {
+  width: 100%;
+}
+
+.td-content .td-table-scroll > table.package-changelog :is(th, td) {
+  padding: 0.35rem 0.45rem;
+}
+
+.package-changelog :is(th, td):first-child {
+  white-space: nowrap;
+}
+
+.package-changelog :is(th, td):is(:nth-child(2), :nth-child(3)) {
+  width: 1%;
+  min-width: 5.5rem;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.package-changelog :is(th, td):last-child {
+  min-width: 13rem;
+}
+
+@media (max-width: 600px) {
+  .td-content .td-table-scroll > table.package-changelog {
+    font-size: 0.875rem;
+  }
+
+  .package-changelog :is(th, td):is(:nth-child(2), :nth-child(3)) {
+    width: 4.5rem;
+    min-width: 4.5rem;
+    max-width: 4.5rem;
+    overflow-wrap: anywhere;
+  }
+}

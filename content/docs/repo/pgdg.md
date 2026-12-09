@@ -22,8 +22,10 @@ PGDG 提供原生 PostgreSQL 内核软件包。两个仓库合用时，可按平
 pig repo add pgdg                         # 添加 PGDG 仓库
 pig repo add pgdg -u                      # 添加 PGDG 仓库，并更新本地缓存
 pig repo add pgdg -u --region=default     # 强制使用全球默认区域的仓库（postgresql.org）
-pig repo add pgdg -u --region=china       # 使用中国镜像仓库 (repo.pigsty.cc)
+pig repo add pgdg -u --region=china       # 使用中国区域源（RPM 首选腾讯云）
 pig repo add pgsql -u                     # pgsql = pgdg + pigsty-pgsql (同时添加 Pigsty 与 PGDG 官方仓库)
+pig repo reload                             # 刷新 PIG 仓库目录
+pig repo add extra -u --region=default      # 启用可选仓库（含 pgdg19-nonfree）
 pig repo add -u                           # all = node + pgsql (pgdg + pigsty) + infra，一次性添加所有仓库
 ```
 
@@ -34,7 +36,7 @@ pig repo add -u                           # all = node + pgsql (pgdg + pigsty) +
 
 2025年5月中旬，PGDG 关闭了 rsync/ftp 同步渠道，导致全球几乎所有 PGDG 镜像站失去同步。根据观察，目前只有 YANDEX，XTOM，PIGSTY 提供定期同步。
 
-Pigsty 在中国区域提供了 PGDG 镜像的子集，更新频率约为一周一更新。对于 EL 7-10，Debian 11-13，Ubuntu 22.04 - 26.04 提供 x86_64 与 arm64 架构的镜像仓库。稳定仓库覆盖生命周期内的 PG14 - PG18，`beta` 模块额外提供 PostgreSQL 19 Beta。
+Pigsty 镜像同步 PGDG 仓库的子集。v4.7 的 `pgsql` 模块在 EL8 提供 PG15–18，在 EL9/10、Debian 12/13 与 Ubuntu 22.04/24.04/26.04 提供 PG15–19。原生 PG19 使用稳定仓库。
 
 > [!NOTE] 2025-11 更新通知：阿里云/清华TUNA 恢复更新
 > 目前阿里云/清华 TUNA 镜像站已经恢复 PGDG 仓库的同步。
@@ -46,20 +48,24 @@ Pigsty 在中国区域提供了 PGDG 镜像的子集，更新频率约为一周�
 
 ### EL YUM/DNF 仓库
 
+Pigsty 当前的 EL 部署基线为 9.9 和 10.3。PGDG 镜像继续为 9.8 和 10.2 主机同步兼容仓库。
+
+PIG 1.12.1 内置目录发布后才加入 `pgdg19-nonfree`。先运行 `pig repo reload` 刷新目录，再启用 `extra`。该条目适用于 EL9、EL10 的 `x86_64`，提供 `db2_fdw_19`、`oracle_fdw_19` 等 PG19 扩展。截至 12 月 9 日，Pigsty 镜像还没有发布这两个 non-free/19 目录，可用 `--region=default` 访问 PGDG 上游。 [**仓库目录**](https://github.com/pgsty/pig/blob/ca8933590bea462f0d6d5fcc91e1b90b695479dc/cli/repo/assets/repo.yml)
+
 ```yaml
-- { name: pgdg14         ,description: 'PostgreSQL 14'      ,module: pgsql   ,releases: [7,8,9,10]       ,arch: [x86_64, aarch64] ,baseurl: { default: 'https://download.postgresql.org/pub/repos/yum/14/redhat/rhel-$releasever-$basearch' ,china: 'https://repo.pigsty.cc/yum/pgdg/14/redhat/rhel-$releasever-$basearch' ,europe: 'https://mirrors.xtom.de/postgresql/repos/yum/14/redhat/rhel-$releasever-$basearch' }}
-- { name: pgdg15         ,description: 'PostgreSQL 15'      ,module: pgsql   ,releases: [7,8,9,10]       ,arch: [x86_64, aarch64] ,baseurl: { default: 'https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-$releasever-$basearch' ,china: 'https://repo.pigsty.cc/yum/pgdg/15/redhat/rhel-$releasever-$basearch' ,europe: 'https://mirrors.xtom.de/postgresql/repos/yum/15/redhat/rhel-$releasever-$basearch' }}
-- { name: pgdg16         ,description: 'PostgreSQL 16'      ,module: pgsql   ,releases: [  8,9,10]       ,arch: [x86_64, aarch64] ,baseurl: { default: 'https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-$releasever-$basearch' ,china: 'https://repo.pigsty.cc/yum/pgdg/16/redhat/rhel-$releasever-$basearch' ,europe: 'https://mirrors.xtom.de/postgresql/repos/yum/16/redhat/rhel-$releasever-$basearch' }}
-- { name: pgdg17         ,description: 'PostgreSQL 17'      ,module: pgsql   ,releases: [  8,9,10]       ,arch: [x86_64, aarch64] ,baseurl: { default: 'https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-$releasever-$basearch' ,china: 'https://repo.pigsty.cc/yum/pgdg/17/redhat/rhel-$releasever-$basearch' ,europe: 'https://mirrors.xtom.de/postgresql/repos/yum/17/redhat/rhel-$releasever-$basearch' }}
-- { name: pgdg18         ,description: 'PostgreSQL 18'      ,module: pgsql   ,releases: [  8,9,10]       ,arch: [x86_64, aarch64] ,baseurl: { default: 'https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-$releasever-$basearch' ,china: 'https://repo.pigsty.cc/yum/pgdg/18/redhat/rhel-$releasever-$basearch' ,europe: 'https://mirrors.xtom.de/postgresql/repos/yum/18/redhat/rhel-$releasever-$basearch' }}
-- { name: pgdg19-beta    ,description: 'PostgreSQL 19 Beta' ,module: beta    ,releases: [  8,9,10]       ,arch: [x86_64, aarch64] ,baseurl: { default: 'https://download.postgresql.org/pub/repos/yum/testing/19/redhat/rhel-$releasever-$basearch' ,china: 'https://repo.pigsty.cc/yum/pgdg/testing/19/redhat/rhel-$releasever-$basearch' ,europe: 'https://mirrors.xtom.de/postgresql/repos/yum/testing/19/redhat/rhel-$releasever-$basearch' }}
+- { name: pgdg-common    ,description: 'PostgreSQL Common'  ,module: pgsql   ,releases: [8,9,10] ,arch: [x86_64, aarch64] ,baseurl: { default: 'https://download.postgresql.org/pub/repos/yum/common/redhat/rhel-$releasever-$basearch'      ,china: 'https://mirrors.cloud.tencent.com/postgresql/repos/yum/common/redhat/rhel-$releasever-$basearch https://repo.pigsty.cc/yum/pgdg/common/redhat/rhel-$releasever-$basearch' ,europe: 'https://mirrors.xtom.de/postgresql/repos/yum/common/redhat/rhel-$releasever-$basearch' } ,meta: { priority: 40 ,module_hotfixes: 1 }}
+- { name: pgdg15         ,description: 'PostgreSQL 15'      ,module: pgsql   ,releases: [8,9,10] ,arch: [x86_64, aarch64] ,baseurl: { default: 'https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-$releasever-$basearch'          ,china: 'https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-$releasever-$basearch https://repo.pigsty.cc/yum/pgdg/15/redhat/rhel-$releasever-$basearch'         ,europe: 'https://mirrors.xtom.de/postgresql/repos/yum/15/redhat/rhel-$releasever-$basearch' }     ,meta: { priority: 40 ,module_hotfixes: 1 }}
+- { name: pgdg16         ,description: 'PostgreSQL 16'      ,module: pgsql   ,releases: [8,9,10] ,arch: [x86_64, aarch64] ,baseurl: { default: 'https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-$releasever-$basearch'          ,china: 'https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-$releasever-$basearch https://repo.pigsty.cc/yum/pgdg/16/redhat/rhel-$releasever-$basearch'         ,europe: 'https://mirrors.xtom.de/postgresql/repos/yum/16/redhat/rhel-$releasever-$basearch' }     ,meta: { priority: 40 ,module_hotfixes: 1 }}
+- { name: pgdg17         ,description: 'PostgreSQL 17'      ,module: pgsql   ,releases: [8,9,10] ,arch: [x86_64, aarch64] ,baseurl: { default: 'https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-$releasever-$basearch'          ,china: 'https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-$releasever-$basearch https://repo.pigsty.cc/yum/pgdg/17/redhat/rhel-$releasever-$basearch'         ,europe: 'https://mirrors.xtom.de/postgresql/repos/yum/17/redhat/rhel-$releasever-$basearch' }     ,meta: { priority: 40 ,module_hotfixes: 1 }}
+- { name: pgdg18         ,description: 'PostgreSQL 18'      ,module: pgsql   ,releases: [8,9,10] ,arch: [x86_64, aarch64] ,baseurl: { default: 'https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-$releasever-$basearch'          ,china: 'https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-$releasever-$basearch https://repo.pigsty.cc/yum/pgdg/18/redhat/rhel-$releasever-$basearch'         ,europe: 'https://mirrors.xtom.de/postgresql/repos/yum/18/redhat/rhel-$releasever-$basearch' }     ,meta: { priority: 40 ,module_hotfixes: 1 }}
+- { name: pgdg19         ,description: 'PostgreSQL 19'      ,module: pgsql   ,releases: [  9,10] ,arch: [x86_64, aarch64] ,baseurl: { default: 'https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-$releasever-$basearch'          ,china: 'https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-$releasever-$basearch https://repo.pigsty.cc/yum/pgdg/19/redhat/rhel-$releasever-$basearch'         ,europe: 'https://mirrors.xtom.de/postgresql/repos/yum/19/redhat/rhel-$releasever-$basearch' }     ,meta: { priority: 40 ,module_hotfixes: 1 }}
+- { name: pgdg19-nonfree ,description: 'PostgreSQL 19+'     ,module: extra   ,releases: [  9,10] ,arch: [x86_64         ] ,baseurl: { default: 'https://download.postgresql.org/pub/repos/yum/non-free/19/redhat/rhel-$releasever-$basearch' ,china: 'https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/19/redhat/rhel-$releasever-$basearch https://repo.pigsty.cc/yum/pgdg/non-free/19/redhat/rhel-$releasever-$basearch' ,europe: 'https://mirrors.xtom.de/postgresql/repos/yum/non-free/19/redhat/rhel-$releasever-$basearch' } ,meta: { module_hotfixes: 1 ,skip_if_unavailable: 1 }}
 ```
 
 ### Debian / Ubuntu APT 仓库
 
 ```yaml
-- { name: pgdg           ,description: 'PGDG'               ,module: pgsql   ,releases: [11,12,13,22,24,26] ,arch: [x86_64, aarch64] ,baseurl: { default: 'http://apt.postgresql.org/pub/repos/apt/ ${distro_codename}-pgdg main'            ,china: 'https://repo.pigsty.cc/apt/pgdg/ ${distro_codename}-pgdg main' }}
-- { name: pgdg-beta      ,description: 'PGDG Beta'          ,module: beta    ,releases: [11,12,13,22,24,26] ,arch: [x86_64, aarch64] ,baseurl: { default: 'http://apt.postgresql.org/pub/repos/apt/ ${distro_codename}-pgdg-testing main 19' ,china: 'https://repo.pigsty.cc/apt/pgdg/ ${distro_codename}-pgdg-testing main 19' }}
+- { name: pgdg           ,description: 'PGDG'               ,module: pgsql   ,releases: [11,12,13,22,24,26] ,arch: [x86_64, aarch64] ,baseurl: { default: 'https://apt.postgresql.org/pub/repos/apt/ ${distro_codename}-pgdg main'            ,china: 'https://mirrors.cloud.tencent.com/postgresql/repos/apt/ ${distro_codename}-pgdg main' }}
 ```
 
 
@@ -95,25 +101,8 @@ PGDG YUM 仓库使用 `https://ftp.postgresql.org/pub/repos/yum/keys/` 中的一
 
 ## 兼容性
 
-|   OS 系统代码    | 厂商     | 大版本 |               PG 大版本               |   备注   |
-|:------------:|:-------|:---:|:----------------------------------:|:------:|
-|  el7.x86_64  | EL     |  7  | **18** **17** **16** **15** **14** |  EOL   |
-|  el8.x86_64  | EL     |  8  | **18** **17** **16** **15** **14** | 即将 EOL |
-| el8.aarch64  | EL     |  8  | **18** **17** **16** **15** **14** | 即将 EOL |
-|  el9.x86_64  | EL     |  9  | **18** **17** **16** **15** **14** |   OK   |
-| el9.aarch64  | EL     |  9  | **18** **17** **16** **15** **14** |   OK   |
-| el10.x86_64  | EL     | 10  | **18** **17** **16** **15** **14** |   OK   |
-| el10.aarch64 | EL     | 10  | **18** **17** **16** **15** **14** |   OK   |
-|  d11.x86_64  | Debian | 11  | **18** **17** **16** **15** **14** |  EOL   |
-| d11.aarch64  | Debian | 11  | **18** **17** **16** **15** **14** |  EOL   |
-|  d12.x86_64  | Debian | 12  | **18** **17** **16** **15** **14** |   OK   |
-| d12.aarch64  | Debian | 12  | **18** **17** **16** **15** **14** |   OK   |
-|  d13.x86_64  | Debian | 13  | **18** **17** **16** **15** **14** |   OK   |
-| d13.aarch64  | Debian | 13  | **18** **17** **16** **15** **14** |   OK   |
-|  u22.x86_64  | Ubuntu | 22  | **18** **17** **16** **15** **14** |   OK   |
-| u22.aarch64  | Ubuntu | 22  | **18** **17** **16** **15** **14** |   OK   |
-|  u24.x86_64  | Ubuntu | 24  | **18** **17** **16** **15** **14** |   OK   |
-| u24.aarch64  | Ubuntu | 24  | **18** **17** **16** **15** **14** |   OK   |
-|  u26.x86_64  | Ubuntu | 26  | **18** **17** **16** **15** **14** |   OK   |
-| u26.aarch64  | Ubuntu | 26  | **18** **17** **16** **15** **14** |   OK   |
+| 平台（x86_64、aarch64） | `pgsql` 提供的 PostgreSQL 大版本 |
+|:---|:---|
+| EL8 | 15–18 |
+| EL9/10, Debian 12/13, Ubuntu 22.04/24.04/26.04 | 15–19 |
 {.full-width .wide .expand}

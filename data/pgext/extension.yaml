@@ -1,16 +1,16 @@
 # 首页扩展索引：由 bin/gen-pgext.py 从 pgext/db/universe.csv 生成。
-# 成员统计：2026-12-09，共 2930 个扩展，其中 632 个已打包。
+# 生成日期 2026-12-09 · 共 2930 个扩展，其中 632 个已打包。
 # universe.csv SHA-256: 2d9279a208d786835095e02525ffe84c9b7ea5ac33fd21227c4965e1ebd33c4a
 # stars 为目录采集值，并非生成时对所有上游仓库重新抓取。
-- {name: "timescaledb", cat: TIME, pkg: true, stars: 23829, desc: "时序数据库扩展插件"}
-- {name: "pg_cron", cat: TIME, pkg: true, stars: 3918, desc: "定时任务调度器"}
+- {name: "timescaledb", cat: TIME, pkg: true, stars: 23916, desc: "时序数据库扩展插件"}
+- {name: "pg_cron", cat: TIME, pkg: true, stars: 3928, desc: "定时任务调度器"}
 - {name: "temporal_tables", cat: TIME, pkg: true, stars: 1059, desc: "时态表功能支持"}
-- {name: "timescaledb_toolkit", cat: TIME, pkg: true, stars: 493, desc: "分析型超函数库、时间序列管道处理及其他 SQL 工具"}
+- {name: "timescaledb_toolkit", cat: TIME, pkg: true, stars: 495, desc: "分析型超函数库、时间序列管道处理及其他 SQL 工具"}
 - {name: "timeseries", cat: TIME, pkg: true, stars: 423, desc: "时序数据API封装"}
 - {name: "pg_later", cat: TIME, pkg: true, stars: 376, desc: "执行查询，并在稍后异步获取查询结果"}
-- {name: "periods", cat: TIME, pkg: true, stars: 322, desc: "为 PERIODs 和 SYSTEM VERSIONING 提供标准 SQL 功能"}
-- {name: "pg_deltax", cat: TIME, pkg: false, stars: 292, desc: "快速时间序列扩展"}
-- {name: "pg_background", cat: TIME, pkg: true, stars: 262, desc: "在后台运行 SQL 查询"}
+- {name: "periods", cat: TIME, pkg: true, stars: 324, desc: "为 PERIODs 和 SYSTEM VERSIONING 提供标准 SQL 功能"}
+- {name: "pg_deltax", cat: TIME, pkg: false, stars: 293, desc: "快速时间序列扩展"}
+- {name: "pg_background", cat: TIME, pkg: true, stars: 263, desc: "在后台运行 SQL 查询"}
 - {name: "emaj", cat: TIME, pkg: true, stars: 94, desc: "让数据库的子集具有细粒度日志和时间旅行功能"}
 - {name: "gnomon", cat: TIME, pkg: false, stars: 70, desc: "表历史、时态读取、分支与经过审核的三方合并。"}
 - {name: "gnomon_c", cat: TIME, pkg: false, stars: 70, desc: "Gnomon 的可选 C 触发器、路由钩子与心跳工作进程。"}
@@ -24,7 +24,7 @@
 - {name: "pgchronos", cat: TIME, pkg: false, stars: 25, desc: "pgchronos：时间序列类 PostgreSQL 扩展；上游说明为“SQL functions and operators for union, intersection, and difference over daterange and tstzrange arrays”。"}
 - {name: "time_for_keys", cat: TIME, pkg: false, stars: 23, desc: "以 C 与 PL/pgSQL 约束触发器在有效时间表之间实现时态外键。"}
 - {name: "kingres_timepart", cat: TIME, pkg: false, stars: 17, desc: "时间范围分区创建、保留策略与维护历史。"}
-- {name: "pg_dispatch", cat: TIME, pkg: true, stars: 15, desc: "基于 pg_cron 的异步 SQL 分发器"}
+- {name: "pg_dispatch", cat: TIME, pkg: true, stars: 16, desc: "基于 pg_cron 的异步 SQL 分发器"}
 - {name: "postgres_ical", cat: TIME, pkg: false, stars: 13, desc: "在 PostgreSQL 内解析 RFC 5545 iCalendar 文本与远程 URL。"}
 - {name: "spiral", cat: TIME, pkg: false, stars: 13, desc: "增量时间序列汇总与后台刷新"}
 - {name: "schedulerx", cat: TIME, pkg: false, stars: 7, desc: "通过后台工作进程运行周期、单次或 NOTIFY 触发 SQL 作业的原型调度器。"}
@@ -43,6 +43,7 @@
 - {name: "history", cat: TIME, pkg: false, stars: 2, desc: "通过触发器维护历史表快照"}
 - {name: "pg_background_queue", cat: TIME, pkg: false, stars: 2, desc: "支持主题、并发限制与重试的后台 SQL 任务队列。"}
 - {name: "pg_change_point_detection", cat: TIME, pkg: false, stars: 2, desc: "检测时间序列数据中的变化点"}
+- {name: "pg_morlet", cat: TIME, pkg: false, stars: 2, desc: "事务式波形存储与 Morlet 特征精确相似搜索"}
 - {name: "pgpm-partman", cat: TIME, pkg: false, stars: 2, desc: "将 PGPM 元模式中的分区记录连接到 pg_partman 维护功能。"}
 - {name: "timeflux", cat: TIME, pkg: false, stars: 2, desc: "高级时间序列存储引擎TimeFlux+"}
 - {name: "async", cat: TIME, pkg: false, stars: 1, desc: "通过 dblink 运行后台 SQL 任务的队列和编排器"}
@@ -52,7 +53,6 @@
 - {name: "pg_calendar", cat: TIME, pkg: false, stars: 1, desc: "支持节假日、例外日期与日期运算的工作日历。"}
 - {name: "pg_conduit", cat: TIME, pkg: false, stars: 1, desc: "通过 SQL 编排有向无环图，支持重试、补跑和运行监控"}
 - {name: "pg_flashback", cat: TIME, pkg: false, stars: 1, desc: "通过触发器或 WAL 捕获，为 PostgreSQL 提供表级时间点恢复和历史查询。"}
-- {name: "pg_morlet", cat: TIME, pkg: false, stars: 1, desc: "事务式波形存储与 Morlet 特征精确相似搜索"}
 - {name: "pg_timelord", cat: TIME, pkg: false, stars: 1, desc: "利用提交时间戳与自定义 MVCC 快照进行时间旅行查询的概念验证扩展。"}
 - {name: "pgtime", cat: TIME, pkg: false, stars: 1, desc: "自动跟踪任何表事务时间（系统时间）的时间表扩展"}
 - {name: "schedule", cat: TIME, pkg: false, stars: 1, desc: "PostgreSQL 的 cron 格式 schedule 类型及 UTC 时间匹配函数。"}
@@ -90,18 +90,18 @@
 - {name: "temporalbox", cat: TIME, pkg: false, stars: 0, desc: "将带键的时间区间映射为立方体"}
 - {name: "timeql", cat: TIME, pkg: false, stars: 0, desc: "使用PostgreSQL范围类型和GiST索引的原生时间历史跟踪及时间点查询"}
 - {name: "timetravel", cat: TIME, pkg: false, stars: 0, desc: "腾讯云 PostgreSQL 提供的 timetravel 扩展，1.0 版本仅支持 PostgreSQL 10 和 11。"}
-- {name: "pg_lake_spatial", cat: GIS, pkg: false, stars: 1670, desc: "通过 PostGIS 与基于 GDAL 的流程为 pg_lake 增加地理空间文件格式和空间函数支持。"}
-- {name: "pgrouting", cat: GIS, pkg: true, stars: 1447, desc: "提供寻路能力"}
-- {name: "mobilitydb", cat: GIS, pkg: true, stars: 634, desc: "MobilityDB 地理空间轨迹数据管理与分析平台"}
-- {name: "mobilitydb_datagen", cat: GIS, pkg: true, stars: 634, desc: "MobilityDB随机数据生成函数"}
-- {name: "pointcloud", cat: GIS, pkg: true, stars: 429, desc: "提供激光雷达点云数据类型支持"}
-- {name: "pointcloud_postgis", cat: GIS, pkg: true, stars: 429, desc: "将激光雷达点云与PostGIS几何类型相集成"}
+- {name: "pg_lake_spatial", cat: GIS, pkg: false, stars: 1674, desc: "通过 PostGIS 与基于 GDAL 的流程为 pg_lake 增加地理空间文件格式和空间函数支持。"}
+- {name: "pgrouting", cat: GIS, pkg: true, stars: 1448, desc: "提供寻路能力"}
+- {name: "mobilitydb", cat: GIS, pkg: true, stars: 635, desc: "MobilityDB 地理空间轨迹数据管理与分析平台"}
+- {name: "mobilitydb_datagen", cat: GIS, pkg: true, stars: 635, desc: "MobilityDB随机数据生成函数"}
+- {name: "pointcloud", cat: GIS, pkg: true, stars: 430, desc: "提供激光雷达点云数据类型支持"}
+- {name: "pointcloud_postgis", cat: GIS, pkg: true, stars: 430, desc: "将激光雷达点云与PostGIS几何类型相集成"}
 - {name: "h3", cat: GIS, pkg: true, stars: 387, desc: "H3六边形层级索引支持"}
 - {name: "h3_postgis", cat: GIS, pkg: true, stars: 387, desc: "H3与PostGIS集成的扩展插件"}
 - {name: "ogr_fdw", cat: GIS, pkg: true, stars: 264, desc: "GIS 数据外部数据源包装器"}
 - {name: "postal", cat: GIS, pkg: false, stars: 144, desc: "postal 为 PostgreSQL 提供 libpostal 绑定，可标准化自由格式地址并将其解析为带标签的组成部分。"}
 - {name: "cartodb", cat: GIS, pkg: false, stars: 112, desc: "cartodb：已归档的 PostgreSQL 扩展，用于将数据库转换为 CartoDB 用户数据库。"}
-- {name: "q3c", cat: GIS, pkg: true, stars: 89, desc: "Q3C天空索引插件"}
+- {name: "q3c", cat: GIS, pkg: true, stars: 90, desc: "Q3C天空索引插件"}
 - {name: "pgh3", cat: GIS, pkg: false, stars: 85, desc: "为 PostGIS 几何对象提供 Uber H3 分层地理空间索引函数"}
 - {name: "crankshaft", cat: GIS, pkg: false, stars: 54, desc: "已归档的 CARTO 空间分析扩展，提供聚类、分群与空间统计函数。"}
 - {name: "geoip", cat: GIS, pkg: true, stars: 52, desc: "IP 地理位置扩展（围绕 MaxMind GeoLite 数据集的包装器）"}
@@ -127,6 +127,7 @@
 - {name: "pg_eviltransform", cat: GIS, pkg: true, stars: 12, desc: "基于PostGIS ST_Transform 的 BD09/GCJ02 坐标转换扩展"}
 - {name: "mobilitydb_mest", cat: GIS, pkg: false, stars: 11, desc: "面向 MobilityDB 时态类型的多条目索引"}
 - {name: "postgis_mest", cat: GIS, pkg: false, stars: 11, desc: "面向 PostGIS 几何对象的多条目空间索引"}
+- {name: "vexec_postgis", cat: GIS, pkg: false, stars: 10, desc: "为 vexec 批处理执行器声明 PostGIS 几何运算内核"}
 - {name: "postgis", cat: GIS, pkg: true, stars: 9, desc: "PostGIS 几何和地理空间扩展"}
 - {name: "postgis_raster", cat: GIS, pkg: true, stars: 9, desc: "PostGIS 光栅类型和函数"}
 - {name: "postgis_sfcgal", cat: GIS, pkg: true, stars: 9, desc: "PostGIS SFCGAL 函数"}
@@ -146,7 +147,6 @@
 - {name: "historical_geocoding", cat: GIS, pkg: false, stars: 5, desc: "结合文本、时间与空间证据对历史地址进行地理编码的 SQL 工具集。"}
 - {name: "postgis_letters", cat: GIS, pkg: false, stars: 5, desc: "使用内置矢量字体将文本字母转换为 PostGIS 几何对象。"}
 - {name: "rostgis", cat: GIS, pkg: false, stars: 5, desc: "使用 Rust 编写的实验性 PostGIS 兼容空间扩展。"}
-- {name: "vexec_postgis", cat: GIS, pkg: false, stars: 5, desc: "为 vexec 批处理执行器声明 PostGIS 几何运算内核"}
 - {name: "geohash_extra", cat: GIS, pkg: false, stars: 4, desc: "geohash_extra：地理空间类 PostgreSQL 扩展；上游说明为“Additional geohash functions”。"}
 - {name: "geoip2lookup", cat: GIS, pkg: false, stars: 4, desc: "使用 MaxMind GeoIP2 MMDB 文件查询 IP 地址地理信息的 PL/PerlU 扩展。"}
 - {name: "gpu_spatial", cat: GIS, pkg: false, stars: 4, desc: "通过 SQL 查询由 CUDA 守护进程管理的 GPU 常驻空间图层。"}
@@ -155,12 +155,12 @@
 - {name: "pg_trajectory", cat: GIS, pkg: false, stars: 4, desc: "以 SQL 和 PL/pgSQL 定义 PostGIS 轨迹类型及其时空分析函数"}
 - {name: "qdgc", cat: GIS, pkg: true, stars: 4, desc: "用纯 SQL 编码、解码、遍历和填充扩展四分之一度网格单元（QDGC）编码。"}
 - {name: "qdgc_postgis", cat: GIS, pkg: true, stars: 4, desc: "为 QDGC 增加 PostGIS geometry/geography 绑定与区域到网格单元的填充能力。"}
+- {name: "yukon_geogridcoder", cat: GIS, pkg: false, stars: 4, desc: "openGauss Yukon 的 GeoSOT 网格编码与空间索引。"}
+- {name: "yukon_geomodel", cat: GIS, pkg: false, stars: 4, desc: "openGauss Yukon 的三维模型存储与管理。"}
+- {name: "yukon_vector_pyramid", cat: GIS, pkg: false, stars: 4, desc: "openGauss Yukon 的矢量金字塔与瓦片处理。"}
 - {name: "coordconv", cat: GIS, pkg: false, stars: 3, desc: "在 IAU 1958 银道坐标与 J2000 FK5 赤道坐标之间进行转换"}
 - {name: "frapi", cat: GIS, pkg: false, stars: 3, desc: "为法国公共管理数据 API 提供数据库内封装函数。"}
 - {name: "mapcode", cat: GIS, pkg: false, stars: 3, desc: "mapcode：地理空间类 PostgreSQL 扩展；在 PostgreSQL 中使用 mapcode。"}
-- {name: "yukon_geogridcoder", cat: GIS, pkg: false, stars: 3, desc: "openGauss Yukon 的 GeoSOT 网格编码与空间索引。"}
-- {name: "yukon_geomodel", cat: GIS, pkg: false, stars: 3, desc: "openGauss Yukon 的三维模型存储与管理。"}
-- {name: "yukon_vector_pyramid", cat: GIS, pkg: false, stars: 3, desc: "openGauss Yukon 的矢量金字塔与瓦片处理。"}
 - {name: "brin4postgis", cat: GIS, pkg: false, stars: 2, desc: "brin4postgis：地理空间类 PostgreSQL 扩展；上游说明为“BRIN indexes for PostGIS”。"}
 - {name: "dggs_stream", cat: GIS, pkg: false, stars: 2, desc: "将栅格数据流式聚合到 H3、A5、S2 和 HEALPix 网格"}
 - {name: "geohistorical_objects", cat: GIS, pkg: false, stars: 2, desc: "geohistorical_objects：地理空间类 PostgreSQL 扩展；上游说明为“Geohistorical objects support”。"}
@@ -224,87 +224,88 @@
 - {name: "rtiles", cat: GIS, pkg: false, stars: 0, desc: "基于 Rust 与 PostGIS，为自托管交互式地图生成可配置 Mapbox Vector Tile 图层的扩展。"}
 - {name: "sgp4", cat: GIS, pkg: false, stars: 0, desc: "用 SGP4 传播卫星 TLE，并以 WKT 返回 WGS84 位置的 C 扩展。"}
 - {name: "ybgist", cat: GIS, pkg: false, stars: 0, desc: "为定制 YugabyteDB 访问方法提供空间索引运算符类"}
-- {name: "vector", cat: RAG, pkg: true, stars: 23624, desc: "向量数据类型和 ivfflat / hnsw 访问方法"}
-- {name: "pg_dist_rag", cat: RAG, pkg: false, stars: 10659, desc: "用于分布式文档与嵌入流水线的 SQL 目录和任务队列"}
-- {name: "pg_deeplake", cat: RAG, pkg: false, stars: 9264, desc: "Deeplake是AI数据运行时，提供无服务器PostgreSQL和多模态数据湖，支持可扩展检索与训练"}
-- {name: "pgml", cat: RAG, pkg: true, stars: 6830, desc: "PostgresML：用SQL运行机器学习算法并训练模型"}
-- {name: "ai", cat: RAG, pkg: false, stars: 5793, desc: "为 PostgreSQL AI 工作流提供辅助函数。"}
-- {name: "ruvector", cat: RAG, pkg: false, stars: 4675, desc: "面向 PostgreSQL 的 SIMD 加速向量类型与索引，提供图计算、求解器、TDA、本地嵌入及 AI SQL 函数。"}
-- {name: "vectorscale", cat: RAG, pkg: true, stars: 3161, desc: "使用DiskANN算法对向量进行高效索引"}
-- {name: "vexdb_lite", cat: RAG, pkg: false, stars: 2320, desc: "跨平台向量数据库插件"}
-- {name: "vectors", cat: RAG, pkg: false, stars: 2191, desc: "用 Rust 编写的 PostgreSQL 向量数据库插件，面向 LLM 场景。"}
-- {name: "gp_sparse_vector", cat: RAG, pkg: false, stars: 1440, desc: "Greenplum家族数据库中的稀疏向量实现"}
-- {name: "jev", cat: RAG, pkg: true, stars: 1298, desc: "通过兼容 Jev 的 API 实现自然语言行过滤、排序和分类"}
+- {name: "vector", cat: RAG, pkg: true, stars: 23873, desc: "向量数据类型和 ivfflat / hnsw 访问方法"}
+- {name: "pg_dist_rag", cat: RAG, pkg: false, stars: 10679, desc: "用于分布式文档与嵌入流水线的 SQL 目录和任务队列"}
+- {name: "pg_deeplake", cat: RAG, pkg: false, stars: 9275, desc: "Deeplake是AI数据运行时，提供无服务器PostgreSQL和多模态数据湖，支持可扩展检索与训练"}
+- {name: "pgml", cat: RAG, pkg: true, stars: 6833, desc: "PostgresML：用SQL运行机器学习算法并训练模型"}
+- {name: "ai", cat: RAG, pkg: false, stars: 5792, desc: "为 PostgreSQL AI 工作流提供辅助函数。"}
+- {name: "ruvector", cat: RAG, pkg: false, stars: 4725, desc: "面向 PostgreSQL 的 SIMD 加速向量类型与索引，提供图计算、求解器、TDA、本地嵌入及 AI SQL 函数。"}
+- {name: "vectorscale", cat: RAG, pkg: true, stars: 3170, desc: "使用DiskANN算法对向量进行高效索引"}
+- {name: "vexdb_lite", cat: RAG, pkg: false, stars: 2318, desc: "跨平台向量数据库插件"}
+- {name: "vectors", cat: RAG, pkg: false, stars: 2189, desc: "用 Rust 编写的 PostgreSQL 向量数据库插件，面向 LLM 场景。"}
+- {name: "gp_sparse_vector", cat: RAG, pkg: false, stars: 1452, desc: "Greenplum家族数据库中的稀疏向量实现"}
+- {name: "jev", cat: RAG, pkg: true, stars: 1323, desc: "通过兼容 Jev 的 API 实现自然语言行过滤、排序和分类"}
 - {name: "lantern_extras", cat: RAG, pkg: false, stars: 896, desc: "处理向量嵌入的便捷函数。"}
 - {name: "vectorize", cat: RAG, pkg: true, stars: 835, desc: "在PostgreSQL中封装RAG向量检索服务"}
-- {name: "gv_index", cat: RAG, pkg: false, stars: 794, desc: "openGauss 基于图的向量索引访问方法"}
-- {name: "ogai", cat: RAG, pkg: false, stars: 794, desc: "OGAI - 开放 Gauss 数据向量化与搜索框架"}
+- {name: "gv_index", cat: RAG, pkg: false, stars: 797, desc: "openGauss 基于图的向量索引访问方法"}
+- {name: "ogai", cat: RAG, pkg: false, stars: 797, desc: "OGAI - 开放 Gauss 数据向量化与搜索框架"}
 - {name: "embedding", cat: RAG, pkg: false, stars: 578, desc: "为 PostgreSQL real[] 向量提供 HNSW 相似度搜索的扩展。"}
 - {name: "madlib", cat: RAG, pkg: false, stars: 476, desc: "开源数据库内分析库"}
-- {name: "pg_gpt", cat: RAG, pkg: false, stars: 456, desc: "将OpenAI API引入PostgreSQL，以用自然语言运行查询的实验性扩展"}
+- {name: "pg_vectorsearch", cat: RAG, pkg: true, stars: 456, desc: "使用 PRISM 索引与 RaBitQ 量化的近似向量检索"}
+- {name: "pg_gpt", cat: RAG, pkg: false, stars: 454, desc: "将OpenAI API引入PostgreSQL，以用自然语言运行查询的实验性扩展"}
 - {name: "hybrid_search", cat: RAG, pkg: false, stars: 443, desc: "为 LangChain 与 Supabase 提供结合 pgvector 和全文检索的混合搜索函数。"}
-- {name: "pg_vectorsearch", cat: RAG, pkg: true, stars: 432, desc: "使用 PRISM 索引与 RaBitQ 量化的近似向量检索"}
 - {name: "pg_similarity", cat: RAG, pkg: true, stars: 402, desc: "提供17种距离度量函数"}
-- {name: "pgcontext", cat: RAG, pkg: true, stars: 266, desc: "在 PostgreSQL 权威数据表上提供向量检索、过滤感知 HNSW 与混合检索。"}
-- {name: "pgcontext_pgvector", cat: RAG, pkg: false, stars: 266, desc: "pgcontext HNSW 索引的可选 pgvector 兼容桥接扩展。"}
+- {name: "pgcontext", cat: RAG, pkg: true, stars: 268, desc: "在 PostgreSQL 权威数据表上提供向量检索、过滤感知 HNSW 与混合检索。"}
+- {name: "pgcontext_pgvector", cat: RAG, pkg: false, stars: 268, desc: "pgcontext HNSW 索引的可选 pgvector 兼容桥接扩展。"}
 - {name: "pgclaw", cat: RAG, pkg: false, stars: 209, desc: "将 LLM 或 OpenClaw 智能体作为 PostgreSQL 值存储，并通过后台工作进程处理受监控的数据行"}
 - {name: "pg_gist_hamming", cat: RAG, pkg: false, stars: 185, desc: "GiST索引常见数据类型支持"}
 - {name: "vptree", cat: RAG, pkg: false, stars: 185, desc: "VP树实现"}
 - {name: "nr_model", cat: RAG, pkg: false, stars: 153, desc: "基于AI的自主数据分析系统"}
-- {name: "goldenmatch_pg", cat: RAG, pkg: false, stars: 135, desc: "GoldenMatch 实体解析函数，用于去重、匹配、评分与黄金记录工作流。"}
-- {name: "smlar", cat: RAG, pkg: true, stars: 130, desc: "高效的相似度搜索函数"}
+- {name: "goldenmatch_pg", cat: RAG, pkg: false, stars: 140, desc: "GoldenMatch 实体解析函数，用于去重、匹配、评分与黄金记录工作流。"}
+- {name: "smlar", cat: RAG, pkg: true, stars: 129, desc: "高效的相似度搜索函数"}
 - {name: "kmeans", cat: RAG, pkg: false, stars: 106, desc: "以 PostgreSQL 用户自定义窗口函数实现 K-means 聚类。"}
 - {name: "pgcortrix", cat: RAG, pkg: false, stars: 101, desc: "通过 SQL 使用 Cortrix 语义搜索和记忆检索"}
 - {name: "rag", cat: RAG, pkg: false, stars: 101, desc: "已弃用的 RAG 辅助扩展，提供文档提取与分块，以及远程嵌入、重排和聊天 API。"}
 - {name: "rag_bge_small_en_v15", cat: RAG, pkg: false, stars: 101, desc: "rag_bge_small_en_v15：在 PostgreSQL 内使用 bge-small-en-v1.5 生成本地向量嵌入"}
 - {name: "rag_jina_reranker_v1_tiny_en", cat: RAG, pkg: false, stars: 101, desc: "在预加载后台工作进程中本地运行 jina-reranker-v1-tiny-en，并提供 SQL 重排分数与距离函数。"}
+- {name: "pg_pinecone", cat: RAG, pkg: false, stars: 73, desc: "在 PostgreSQL 内提供 Pinecone 兼容的向量、全文与远程搜索引擎"}
 - {name: "pgdl", cat: RAG, pkg: false, stars: 64, desc: "用于在 PostgreSQL 数据库内执行深度学习模型推理和向量存储的 C++ 扩展。"}
 - {name: "pg_onnx", cat: RAG, pkg: false, stars: 63, desc: "在 PostgreSQL 中集成 ONNX Runtime，用 SQL 调用机器学习模型进行推理。"}
 - {name: "percolate", cat: RAG, pkg: false, stars: 60, desc: "通过应用角色隔离的 SQL 工作流引擎与智能体记忆模式"}
 - {name: "percolate_parser", cat: RAG, pkg: false, stars: 60, desc: "Percolate 的原生查询、YAML 工作流与图处理函数"}
-- {name: "typesafe", cat: RAG, pkg: false, stars: 58, desc: "在 SQL 中调用 TypeSafe AI 分类与评分服务"}
-- {name: "pg_pinecone", cat: RAG, pkg: false, stars: 57, desc: "在 PostgreSQL 内提供 Pinecone 兼容的向量、全文与远程搜索引擎"}
 - {name: "openai", cat: RAG, pkg: false, stars: 56, desc: "调用兼容 OpenAI HTTP API 的 SQL 客户端函数。"}
 - {name: "neurondb", cat: RAG, pkg: false, stars: 54, desc: "面向 PostgreSQL 的向量检索、机器学习和 RAG 扩展。"}
+- {name: "typesafe", cat: RAG, pkg: false, stars: 53, desc: "在 SQL 中调用 TypeSafe AI 分类与评分服务"}
 - {name: "pg_tiktoken", cat: RAG, pkg: true, stars: 52, desc: "在PostgreSQL中计算OpenAI使用的Token数"}
-- {name: "pase", cat: RAG, pkg: false, stars: 51, desc: "PostgreSQL 超高维近似最近邻搜索扩展。"}
+- {name: "pase", cat: RAG, pkg: false, stars: 51, desc: "高维向量的近似最近邻索引"}
 - {name: "pg_steadytext", cat: RAG, pkg: false, stars: 46, desc: "在 SQL 中调用 SteadyText 生成、嵌入、缓存与提示模板"}
 - {name: "pgedge_vectorizer", cat: RAG, pkg: false, stars: 41, desc: "在 PostgreSQL 中异步分块文本，并通过后台 worker 与 pgvector 生成和维护嵌入向量。"}
 - {name: "pgpu", cat: RAG, pkg: false, stars: 41, desc: "使用 NVIDIA CUDA/cuVS 与 VectorChord 加速 PostgreSQL 向量索引构建。"}
+- {name: "pg_embedder", cat: RAG, pkg: false, stars: 28, desc: "使用 Rust、Candle 与打包模型在数据库后端内执行文本嵌入推理。"}
 - {name: "pgafis", cat: RAG, pkg: false, stars: 28, desc: "为 PostgreSQL 提供自动指纹识别系统（AFIS）支持的扩展。"}
 - {name: "vectorfast", cat: RAG, pkg: false, stars: 28, desc: "为 pgvector 集成 Calico 激活与乐观 HNSW 预取。"}
-- {name: "pg_embedder", cat: RAG, pkg: false, stars: 27, desc: "使用 Rust、Candle 与打包模型在数据库后端内执行文本嵌入推理。"}
 - {name: "tqvector", cat: RAG, pkg: false, stars: 27, desc: "提供量化压缩与距离函数的向量类型"}
 - {name: "pg_ai", cat: RAG, pkg: false, stars: 25, desc: "提供多模态LLM和向量解释SQL函数的PostgreSQL扩展"}
 - {name: "vector_recall", cat: RAG, pkg: false, stars: 23, desc: "在 Greenplum 中创建、训练并查询 Faiss 向量索引。"}
+- {name: "vchord", cat: RAG, pkg: true, stars: 22, desc: "使用Rust重写的高性能向量扩展"}
 - {name: "bitpolar_pg", cat: RAG, pkg: false, stars: 20, desc: "BitPolar：近最优向量量化——3-8位压缩，无需训练，广泛集成"}
+- {name: "pg_sentence_transformer", cat: RAG, pkg: false, stars: 18, desc: "在预加载后台 worker 中运行 Hugging Face sentence-transformer 模型，并为配置的表维护 pgvector 嵌入。"}
 - {name: "pgpyml", cat: RAG, pkg: false, stars: 18, desc: "pgpyml 通过 PL/Python 函数与触发器在 PostgreSQL 内运行 scikit-learn 机器学习模型。"}
-- {name: "pg_sentence_transformer", cat: RAG, pkg: false, stars: 17, desc: "在预加载后台 worker 中运行 Hugging Face sentence-transformer 模型，并为配置的表维护 pgvector 嵌入。"}
 - {name: "tensor_dancer", cat: RAG, pkg: false, stars: 17, desc: "通过 PostgreSQL 文本函数访问本机 Ollama 服务的实验性接口。"}
 - {name: "vector_extra", cat: RAG, pkg: false, stars: 17, desc: "使用 pgvector 与二进制矩阵表示的实验性矩阵向量乘法。"}
 - {name: "pg_turboquant", cat: RAG, pkg: false, stars: 16, desc: "面向 pgvector 的紧凑 TurboQuant 近似最近邻索引访问方法，支持 vector 与 halfvec。"}
+- {name: "avocado", cat: RAG, pkg: false, stars: 14, desc: "AvocadoDB 的 PostgreSQL 扩展，使用 pgvector/pgrx 在数据库内提供面向 AI 代理的确定性上下文编译。"}
 - {name: "maludb_core", cat: RAG, pkg: false, stars: 14, desc: "提供租户模式、向量检索和主体作用域的 PostgreSQL 记忆与知识图谱扩展"}
-- {name: "avocado", cat: RAG, pkg: false, stars: 13, desc: "AvocadoDB 的 PostgreSQL 扩展，使用 pgvector/pgrx 在数据库内提供面向 AI 代理的确定性上下文编译。"}
 - {name: "pg4ml", cat: RAG, pkg: true, stars: 13, desc: "PG4ML是一个机器学习框架"}
-- {name: "vchord", cat: RAG, pkg: true, stars: 11, desc: "使用Rust重写的高性能向量扩展"}
+- {name: "pg_cuvs", cat: RAG, pkg: false, stars: 11, desc: "基于 NVIDIA cuVS 的 GPU 向量检索与 pgvector HNSW 索引构建加速。"}
+- {name: "pgai", cat: RAG, pkg: false, stars: 11, desc: "基于数据库的预测分析，使用LSTM、Prophet、ARIMA和SARIMA模型"}
 - {name: "pg_phash", cat: RAG, pkg: false, stars: 10, desc: "计算以十进制字符串编码的图像感知哈希之间的汉明距离"}
-- {name: "pgai", cat: RAG, pkg: false, stars: 10, desc: "基于数据库的预测分析，使用LSTM、Prophet、ARIMA和SARIMA模型"}
+- {name: "vexec_pgvector", cat: RAG, pkg: false, stars: 10, desc: "为 vexec 批处理执行器声明 pgvector 距离运算内核"}
 - {name: "hnsw", cat: RAG, pkg: false, stars: 9, desc: "为 real 数组提供实验性的内存 HNSW 索引"}
 - {name: "llama_embed", cat: RAG, pkg: false, stars: 9, desc: "用于密集和多向量搜索的llama.cpp嵌入扩展"}
 - {name: "pg_colbert_llama", cat: RAG, pkg: false, stars: 9, desc: "ColBERT嵌入伴侣扩展，用于pgturbohybrid"}
 - {name: "pgturbohybrid", cat: RAG, pkg: false, stars: 9, desc: "基于pgvector的向量和BM25混合搜索"}
 - {name: "pgturbohybrid_experimental", cat: RAG, pkg: false, stars: 9, desc: "pgturbohybrid的实验性稀疏多向量特性"}
+- {name: "postvec", cat: RAG, pkg: false, stars: 9, desc: "自动生成嵌入向量、混合搜索与嵌入模型迁移"}
 - {name: "pg_rvbbit", cat: RAG, pkg: false, stars: 8, desc: "基于可配置的大语言模型的语义SQL运算符，支持缓存、收据及跨多个执行引擎路由。"}
 - {name: "pg_semantic_cache", cat: RAG, pkg: false, stars: 8, desc: "使用 pgvector 嵌入缓存查询结果并检索语义相似结果，支持可配置的淘汰策略。"}
 - {name: "pgmnemo", cat: RAG, pkg: true, stars: 8, desc: "PostgreSQL 单计划多模态智能体记忆扩展"}
 - {name: "sveddy", cat: RAG, pkg: false, stars: 8, desc: "基于低秩矩阵逼近技术的PostgreSQL协同过滤扩展"}
 - {name: "bktree", cat: RAG, pkg: false, stars: 7, desc: "面向 64 位感知哈希和汉明距离搜索的 SP-GiST BK-tree 索引扩展。"}
 - {name: "hamming_distance", cat: RAG, pkg: false, stars: 7, desc: "计算十六进制特征向量字符串汉明距离与相似度的扩展。"}
-- {name: "pg_cuvs", cat: RAG, pkg: false, stars: 7, desc: "由NVIDIA cuVS加速的PostgreSQL GPU向量搜索"}
 - {name: "quria", cat: RAG, pkg: false, stars: 7, desc: "quria：用于 BM25 全文检索与 HNSW 向量搜索的实验性 pgrx 扩展"}
 - {name: "pg_summarize", cat: RAG, pkg: true, stars: 6, desc: "使用LLM对文本字段进行总结"}
 - {name: "rikai", cat: RAG, pkg: false, stars: 5, desc: "机器学习扩展"}
-- {name: "vexec_pgvector", cat: RAG, pkg: false, stars: 5, desc: "为 vexec 批处理执行器声明 pgvector 距离运算内核"}
 - {name: "pg_ask", cat: RAG, pkg: false, stars: 4, desc: "使用 AI 将自然语言请求生成 SQL 的 PostgreSQL 扩展。"}
 - {name: "pg_vector_embedding", cat: RAG, pkg: false, stars: 4, desc: "通过外部 HTTP 服务与后台队列触发生成向量嵌入。"}
 - {name: "tlsh_gist", cat: RAG, pkg: false, stars: 4, desc: "TLSH模糊哈希数据类型、距离操作及相似性搜索的GiST索引"}
@@ -315,7 +316,6 @@
 - {name: "pg_rrf", cat: RAG, pkg: true, stars: 3, desc: "混合检索的倒数排序融合函数"}
 - {name: "pg_synapse_pgrx", cat: RAG, pkg: false, stars: 3, desc: "PostgreSQL原生代理循环运行时"}
 - {name: "pg_tiktoken_c", cat: RAG, pkg: true, stars: 3, desc: "使用 C 实现的 PostgreSQL 高性能 tiktoken BPE 分词扩展"}
-- {name: "postvec", cat: RAG, pkg: false, stars: 3, desc: "自动生成嵌入向量、混合搜索与嵌入模型迁移"}
 - {name: "sparse_vector", cat: RAG, pkg: false, stars: 3, desc: "为稀疏浮点向量提供 C 数据类型、归一化、点积与余弦相似度函数。"}
 - {name: "svs", cat: RAG, pkg: false, stars: 3, desc: "为 pgvector 提供带 LeanVec 与 LVQ 压缩的 SVS Vamana 近似近邻索引。"}
 - {name: "aqua", cat: RAG, pkg: false, stars: 2, desc: "数据库内神经用户定义函数进行机器学习推理"}
@@ -328,6 +328,7 @@
 - {name: "pgembed", cat: RAG, pkg: false, stars: 2, desc: "通过 Ollama、OpenAI 或自定义 HTTP 服务生成向量嵌入"}
 - {name: "pgtoken", cat: RAG, pkg: false, stars: 2, desc: "用于紧凑存储LLM令牌ID的PostgreSQL扩展，一次编码永久检索，O(1)时间复杂度"}
 - {name: "postllm", cat: RAG, pkg: false, stars: 2, desc: "postllm：在 PostgreSQL 内原生调用 OpenAI 兼容及本地大语言模型运行时"}
+- {name: "tsfm", cat: RAG, pkg: false, stars: 2, desc: "使用 Chronos-2 与 Timestral 模型进行本地时间序列预测。"}
 - {name: "vector_chem", cat: RAG, pkg: false, stars: 2, desc: "为二值 pgvector 向量提供 Tanimoto 距离。"}
 - {name: "ai_toolkit", cat: RAG, pkg: false, stars: 1, desc: "在 PostgreSQL 中提供由 AI 驱动的自然语言查询生成、SQL 解释与错误说明工具。"}
 - {name: "fractalsql", cat: RAG, pkg: false, stars: 1, desc: "在 PostgreSQL 中提供向量搜索、库内推理与代理工作流的 C/SQL 基础能力。"}
@@ -417,23 +418,22 @@
 - {name: "rds_embedding", cat: RAG, pkg: false, stars: 0, desc: "阿里云 RDS 文本向量生成与模型调用扩展"}
 - {name: "tencentdb_ai", cat: RAG, pkg: false, stars: 0, desc: "腾讯云数据库扩展，用于调用大模型 API 并构建数据库内 RAG 工作流。"}
 - {name: "trigpoint", cat: RAG, pkg: false, stars: 0, desc: "使用向量草图与校准距离剪枝的向量索引。"}
-- {name: "tsfm", cat: RAG, pkg: false, stars: 0, desc: "使用 Chronos-2 与 Timestral 模型进行本地时间序列预测。"}
-- {name: "tsearch2", cat: FTS, pkg: false, stars: 22748, desc: "Amazon RDS PostgreSQL 10 中已弃用的兼容扩展，为仍使用 8.3 之前 tsearch2 全文检索 API 的应用提供迁移过渡。"}
-- {name: "pg_search", cat: FTS, pkg: true, stars: 9497, desc: "使用 BM25 的 PostgreSQL 全文、分面与混合检索扩展"}
-- {name: "zombodb", cat: FTS, pkg: false, stars: 4716, desc: "将 PostgreSQL 与 Elasticsearch 集成，提供 Elasticsearch 支撑的全文检索与索引能力。"}
-- {name: "pg_textsearch", cat: FTS, pkg: true, stars: 4061, desc: "带有BM25排序的全文搜索扩展"}
-- {name: "zhparser", cat: FTS, pkg: true, stars: 873, desc: "中文分词，全文搜索解析器"}
-- {name: "pgroonga", cat: FTS, pkg: true, stars: 762, desc: "使用Groonga，面向所有语言的高速全文检索平台"}
-- {name: "pgroonga_database", cat: FTS, pkg: true, stars: 762, desc: "清理损坏的 PGroonga 内部数据库文件的恢复辅助扩展"}
+- {name: "tsearch2", cat: FTS, pkg: false, stars: 23008, desc: "Amazon RDS PostgreSQL 10 中已弃用的兼容扩展，为仍使用 8.3 之前 tsearch2 全文检索 API 的应用提供迁移过渡。"}
+- {name: "pg_search", cat: FTS, pkg: true, stars: 9573, desc: "使用 BM25 的 PostgreSQL 全文、分面与混合检索扩展"}
+- {name: "zombodb", cat: FTS, pkg: false, stars: 4714, desc: "将 PostgreSQL 与 Elasticsearch 集成，提供 Elasticsearch 支撑的全文检索与索引能力。"}
+- {name: "pg_textsearch", cat: FTS, pkg: true, stars: 4088, desc: "带有BM25排序的全文搜索扩展"}
+- {name: "zhparser", cat: FTS, pkg: true, stars: 876, desc: "中文分词，全文搜索解析器"}
+- {name: "pgroonga", cat: FTS, pkg: true, stars: 763, desc: "使用Groonga，面向所有语言的高速全文检索平台"}
+- {name: "pgroonga_database", cat: FTS, pkg: true, stars: 763, desc: "清理损坏的 PGroonga 内部数据库文件的恢复辅助扩展"}
 - {name: "acdat", cat: FTS, pkg: true, stars: 663, desc: "在 PostgreSQL 中编译 Aho-Corasick 双数组机，实现精确多模式匹配与替换"}
-- {name: "antfly_postgres", cat: FTS, pkg: false, stars: 480, desc: "提供连接 Antfly 的索引访问方法、搜索函数与行同步。"}
+- {name: "antfly_postgres", cat: FTS, pkg: false, stars: 529, desc: "提供连接 Antfly 的索引访问方法、搜索函数与行同步。"}
 - {name: "pg_jieba", cat: FTS, pkg: true, stars: 427, desc: "基于 cppjieba 的中文全文检索分词器"}
 - {name: "biscuit", cat: FTS, pkg: true, stars: 302, desc: "使用IAM的高性能文本模式匹配"}
 - {name: "pg_biscuit", cat: FTS, pkg: false, stars: 302, desc: "基于位图的PostgreSQL索引"}
-- {name: "psql_bm25s", cat: FTS, pkg: true, stars: 201, desc: "PostgreSQL BM25 系列全文检索扩展，提供原生索引访问方法和 BM25 排序"}
-- {name: "tin", cat: FTS, pkg: true, stars: 164, desc: "用于开发测试的 TIN 兼容文本搜索扩展"}
-- {name: "pg_bigm", cat: FTS, pkg: true, stars: 159, desc: "基于二字组的多语言全文检索扩展"}
-- {name: "pg_bestmatch", cat: FTS, pkg: true, stars: 99, desc: "在数据库内生成BM25稀疏向量"}
+- {name: "psql_bm25s", cat: FTS, pkg: true, stars: 205, desc: "PostgreSQL BM25 系列全文检索扩展，提供原生索引访问方法和 BM25 排序"}
+- {name: "tin", cat: FTS, pkg: true, stars: 170, desc: "用于开发测试的 TIN 兼容文本搜索扩展"}
+- {name: "pg_bigm", cat: FTS, pkg: true, stars: 161, desc: "基于二字组的多语言全文检索扩展"}
+- {name: "pg_bestmatch", cat: FTS, pkg: true, stars: 98, desc: "在数据库内生成BM25稀疏向量"}
 - {name: "hunspell_cs_cz", cat: FTS, pkg: true, stars: 68, desc: "Hunspell捷克语全文检索词典"}
 - {name: "hunspell_de_de", cat: FTS, pkg: true, stars: 68, desc: "Hunspell德语全文检索词典"}
 - {name: "hunspell_en_us", cat: FTS, pkg: true, stars: 68, desc: "Hunspell英语全文检索词典"}
@@ -446,10 +446,10 @@
 - {name: "hunspell_ru_ru_aot", cat: FTS, pkg: true, stars: 68, desc: "Hunspell俄语全文检索词典（来自AOT.ru小组）"}
 - {name: "addressing_dictionary", cat: FTS, pkg: true, stars: 59, desc: "面向地址缩写归一化的全文检索词典与配置"}
 - {name: "sphinx", cat: FTS, pkg: false, stars: 51, desc: "从 PostgreSQL 查询和更新外部 SphinxSearch 服务的 C 连接器。"}
+- {name: "thai_parser", cat: FTS, pkg: false, stars: 42, desc: "为 PostgreSQL 全文检索提供泰语分词解析器和文本搜索配置。"}
 - {name: "pg_cjk_parser", cat: FTS, pkg: true, stars: 41, desc: "基于 PostgreSQL 默认解析器的中日韩二字组全文检索分词器"}
 - {name: "pg_scws", cat: FTS, pkg: false, stars: 41, desc: "基于内置 SCWS 分词库，为 PostgreSQL 全文搜索提供中文解析器和配置。"}
-- {name: "thai_parser", cat: FTS, pkg: false, stars: 41, desc: "为 PostgreSQL 全文检索提供泰语分词解析器和文本搜索配置。"}
-- {name: "kor_search", cat: FTS, pkg: false, stars: 37, desc: "提供韩英文本搜索能力的 PostgreSQL 全文搜索扩展"}
+- {name: "kor_search", cat: FTS, pkg: false, stars: 36, desc: "提供韩英文本搜索能力的 PostgreSQL 全文搜索扩展"}
 - {name: "pg_kazsearch", cat: FTS, pkg: true, stars: 30, desc: "PostgreSQL 哈萨克语全文检索扩展"}
 - {name: "tsvector2", cat: FTS, pkg: false, stars: 27, desc: "PostgreSQL tsvector 的压缩替代类型，移除原始 1 MB 限制，并提供兼容的检索函数、GIN、GiST 及可选 RUM 索引。"}
 - {name: "chamkho_parser", cat: FTS, pkg: false, stars: 26, desc: "使用 Chamkho 分词引擎、从 pg-search-thai 移植而来的 Rust 全文检索解析器。"}
@@ -457,12 +457,12 @@
 - {name: "sphinxlink", cat: FTS, pkg: false, stars: 18, desc: "通过 MySQL 兼容协议从 PostgreSQL 向 SphinxSearch 或 ManticoreSearch 发起查询的 C 扩展。"}
 - {name: "pg_tsparser", cat: FTS, pkg: false, stars: 17, desc: "pg_tsparser：全文搜索相关 PostgreSQL 扩展；上游说明为“Parser for PostgreSQL text search”。"}
 - {name: "tsexample", cat: FTS, pkg: false, stars: 15, desc: "以 C 语言示范自定义全文检索解析器、词典模板、词典和文本检索配置的扩展。"}
+- {name: "bm25_native", cat: FTS, pkg: false, stars: 14, desc: "原生 PostgreSQL BM25/BM25F 排序全文检索索引访问方法。"}
 - {name: "italian_fts", cat: FTS, pkg: false, stars: 14, desc: "意大利语全文检索词典"}
 - {name: "pg_pinyin", cat: FTS, pkg: true, stars: 14, desc: "PostgreSQL 拼音转写与检索辅助扩展"}
 - {name: "dict_voikko", cat: FTS, pkg: false, stars: 12, desc: "使用 Voikko 形态分析的芬兰语 PostgreSQL 全文搜索词典。"}
 - {name: "tsexact", cat: FTS, pkg: false, stars: 12, desc: "为 PostgreSQL 9.5 及更早版本提供精确短语匹配的全文检索辅助函数。"}
 - {name: "vgram", cat: FTS, pkg: true, stars: 12, desc: "用于 LIKE/ILIKE 检索的可变长度字组 GIN 索引与统计信息"}
-- {name: "bm25_native", cat: FTS, pkg: false, stars: 11, desc: "原生 PostgreSQL BM25/BM25F 排序全文检索索引访问方法。"}
 - {name: "fuzzywuzzy", cat: FTS, pkg: false, stars: 11, desc: "fuzzywuzzy：全文搜索相关 PostgreSQL 扩展；上游说明为“fuzzywuzzy ratio for postgres”。"}
 - {name: "tsp_semantic_headline", cat: FTS, pkg: false, stars: 11, desc: "改进 PostgreSQL 全文检索的短语语义高亮，并支持基于预计算列的快速内容回显。"}
 - {name: "shared_ispell", cat: FTS, pkg: false, stars: 10, desc: "把 ispell 词典放入共享内存、降低每会话初始化与内存开销的全文检索模板。"}
@@ -496,10 +496,12 @@
 - {name: "kham_pg", cat: FTS, pkg: false, stars: 2, desc: "泰语全文搜索解析器，支持分词、Soundex、罗马化与命名实体标注"}
 - {name: "pg_cld2", cat: FTS, pkg: false, stars: 2, desc: "在 PostgreSQL 中使用 CLD2 检测文本的自然语言和文字系统。"}
 - {name: "pg_fts_greek", cat: FTS, pkg: false, stars: 2, desc: "Postgres希腊语全文检索改进"}
+- {name: "pg_tokenizer", cat: FTS, pkg: true, stars: 2, desc: "用于全文检索的分词器"}
 - {name: "setrank", cat: FTS, pkg: false, stars: 2, desc: "基于统计表中的文档频率，为 tsvector/tsquery 提供 TF-IDF 与覆盖密度排序函数。"}
 - {name: "similarity", cat: FTS, pkg: false, stars: 2, desc: "使用 fstrcmp 类近似匹配算法计算两个字符串归一化相似度得分的 C 扩展。"}
 - {name: "snowball_ext", cat: FTS, pkg: false, stars: 2, desc: "可扩展的 Snowball 全文检索词典模板，当前提供尼泊尔语词干提取。"}
 - {name: "soundex-type", cat: FTS, pkg: false, stars: 2, desc: "用于语音近似匹配的 Soundex 数据类型。"}
+- {name: "vchord_bm25", cat: FTS, pkg: true, stars: 2, desc: "BM25排序算法"}
 - {name: "albanian_stemmer", cat: FTS, pkg: false, stars: 1, desc: "阿尔巴尼亚语 Snowball 词干词典与全文检索配置。"}
 - {name: "cologne_pg", cat: FTS, pkg: false, stars: 1, desc: "基于 pgrx 的 PostgreSQL Cologne 语音编码函数。"}
 - {name: "content_utils", cat: FTS, pkg: false, stars: 1, desc: "用于新闻内容管理与全文搜索的 PostgreSQL 工具函数。"}
@@ -514,13 +516,11 @@
 - {name: "pg_glot_hybrid", cat: FTS, pkg: false, stars: 1, desc: "结合 BM25、稠密向量与倒数排名融合的检索扩展。"}
 - {name: "pg_kiwi", cat: FTS, pkg: false, stars: 1, desc: "使用 Kiwi 形态分析器实现韩文全文检索"}
 - {name: "pg_textparser", cat: FTS, pkg: false, stars: 1, desc: "pg_textparser：全文搜索相关 PostgreSQL 扩展；上游说明为“Text search parser”。"}
-- {name: "pg_tokenizer", cat: FTS, pkg: true, stars: 1, desc: "用于全文检索的分词器"}
 - {name: "proxquery", cat: FTS, pkg: false, stars: 1, desc: "tsvector全文检索的位置接近谓词"}
 - {name: "soundex-function", cat: FTS, pkg: false, stars: 1, desc: "比较字符串的声音索引函数"}
 - {name: "stomata", cat: FTS, pkg: false, stars: 1, desc: "为 PostgreSQL LIKE 与 ILIKE 模式匹配提供分段自动机索引"}
 - {name: "textsearch_intl", cat: FTS, pkg: true, stars: 1, desc: "结合 ICU 分词、规范化与 n-gram 匹配的多语言全文检索"}
 - {name: "twitter_parser", cat: FTS, pkg: false, stars: 1, desc: "用于 PostgreSQL 全文检索、解析 Twitter 风格话题标签和用户提及的轻量 C 解析器。"}
-- {name: "vchord_bm25", cat: FTS, pkg: true, stars: 1, desc: "BM25排序算法"}
 - {name: "alohadb_search", cat: FTS, pkg: false, stars: 0, desc: "AlohaDB 搜索评分、模糊匹配与地理搜索函数"}
 - {name: "dict_croatian_stem", cat: FTS, pkg: false, stars: 0, desc: "克罗地亚语词干提取词典与全文检索配置"}
 - {name: "dict_maxlen", cat: FTS, pkg: false, stars: 0, desc: "过滤长单词的字典全文搜索模板"}
@@ -537,7 +537,7 @@
 - {name: "pg_bleve", cat: FTS, pkg: false, stars: 0, desc: "将 Bleve 搜索引擎集成到 PostgreSQL 的全文搜索扩展。"}
 - {name: "pg_fts", cat: FTS, pkg: true, stars: 0, desc: "提供 BM25、BM25F 排序与专用倒排索引的全文检索扩展"}
 - {name: "pg_fuzzysearch", cat: FTS, pkg: false, stars: 0, desc: "提供兼容 fuzzysort 的子序列模糊匹配与预处理目标。"}
-- {name: "pg_gse", cat: FTS, pkg: false, stars: 0, desc: "使用 Jieba 分词的中文全文检索解析器"}
+- {name: "pg_gse", cat: FTS, pkg: false, stars: 0, desc: "PostgreSQL 的中文与多语言全文检索分词器"}
 - {name: "pg_intent", cat: FTS, pkg: false, stars: 0, desc: "AlohaDB：基于规则的文档意图分类"}
 - {name: "pg_probablepeople", cat: FTS, pkg: false, stars: 0, desc: "使用 CRF 将个人或组织名称解析为结构化组成部分。"}
 - {name: "pg_sift", cat: FTS, pkg: false, stars: 0, desc: "提供 BM25 全文检索、压缩列索引与列式表访问方法。"}
@@ -547,62 +547,62 @@
 - {name: "pgwarc_lance", cat: FTS, pkg: false, stars: 0, desc: "面向 Web 归档的 BM25 与 Lance 混合检索"}
 - {name: "tag_parser", cat: FTS, pkg: false, stars: 0, desc: "支持分隔符分词的PostgreSQL文本搜索解析器扩展"}
 - {name: "vmatch", cat: FTS, pkg: false, stars: 0, desc: "vmatch：文本模糊匹配扩展，提供相似度函数与 /= 操作符。"}
-- {name: "citus", cat: OLAP, pkg: true, stars: 12849, desc: "将 PostgreSQL 横向扩展为分布式数据库"}
-- {name: "citus_columnar", cat: OLAP, pkg: true, stars: 12849, desc: "Citus 列式存储引擎"}
-- {name: "pg_lakehouse", cat: OLAP, pkg: false, stars: 9497, desc: "ParadeDB 已弃用的 PostgreSQL 数据湖分析查询引擎"}
-- {name: "pg_duckdb", cat: OLAP, pkg: true, stars: 3306, desc: "在PostgreSQL中的嵌入式DuckDB扩展"}
-- {name: "columnar", cat: OLAP, pkg: true, stars: 3041, desc: "开源列式存储扩展"}
-- {name: "pg_partman", cat: OLAP, pkg: true, stars: 2850, desc: "用于按时间或 ID 管理分区表的扩展"}
-- {name: "pipelinedb", cat: OLAP, pkg: false, stars: 2665, desc: "在 PostgreSQL 中运行连续 SQL 查询，实现高吞吐的增量时序聚合"}
+- {name: "citus", cat: OLAP, pkg: true, stars: 12884, desc: "将 PostgreSQL 横向扩展为分布式数据库"}
+- {name: "citus_columnar", cat: OLAP, pkg: true, stars: 12884, desc: "Citus 列式存储引擎"}
+- {name: "pg_lakehouse", cat: OLAP, pkg: false, stars: 9573, desc: "ParadeDB 已弃用的 PostgreSQL 数据湖分析查询引擎"}
+- {name: "pg_duckdb", cat: OLAP, pkg: true, stars: 3321, desc: "在PostgreSQL中的嵌入式DuckDB扩展"}
+- {name: "columnar", cat: OLAP, pkg: true, stars: 3039, desc: "开源列式存储扩展"}
+- {name: "pg_partman", cat: OLAP, pkg: true, stars: 2857, desc: "用于按时间或 ID 管理分区表的扩展"}
+- {name: "pipelinedb", cat: OLAP, pkg: false, stars: 2663, desc: "在 PostgreSQL 中运行连续 SQL 查询，实现高吞吐的增量时序聚合"}
 - {name: "cstore_fdw", cat: OLAP, pkg: false, stars: 1781, desc: "cstore_fdw：为 PostgreSQL 提供列式存储的外部数据包装器。"}
-- {name: "pg_extension_base", cat: OLAP, pkg: true, stars: 1670, desc: "Snowflake 提供的 PostgreSQL 扩展开发基础设施，支持库预加载、扩展生命周期后台工作进程和依赖管理"}
-- {name: "pg_extension_updater", cat: OLAP, pkg: true, stars: 1670, desc: "在数据库启动时自动执行 ALTER EXTENSION UPDATE 的扩展更新器"}
-- {name: "pg_lake", cat: OLAP, pkg: true, stars: 1670, desc: "Snowflake 开源的 PostgreSQL 数据湖与 Iceberg 集成扩展"}
-- {name: "pg_lake_copy", cat: OLAP, pkg: true, stars: 1670, desc: "在 PostgreSQL 与对象存储数据湖文件之间执行 COPY 的扩展"}
-- {name: "pg_lake_engine", cat: OLAP, pkg: true, stars: 1670, desc: "用于数据湖查询的查询引擎"}
-- {name: "pg_lake_iceberg", cat: OLAP, pkg: true, stars: 1670, desc: "PostgreSQL 中的 Iceberg 实现"}
-- {name: "pg_lake_table", cat: OLAP, pkg: true, stars: 1670, desc: "数据湖表和 Iceberg 表"}
-- {name: "pg_map", cat: OLAP, pkg: true, stars: 1670, desc: "pg_lake 内置并依赖的 PostgreSQL Map 数据类型。"}
-- {name: "interconnect", cat: OLAP, pkg: false, stars: 1440, desc: "先进的开源MPP数据库，替代Greenplum Database"}
-- {name: "pg_strom", cat: OLAP, pkg: true, stars: 1409, desc: "使用GPU与NVMe加速大数据处理"}
+- {name: "pg_extension_base", cat: OLAP, pkg: true, stars: 1674, desc: "Snowflake 提供的 PostgreSQL 扩展开发基础设施，支持库预加载、扩展生命周期后台工作进程和依赖管理"}
+- {name: "pg_extension_updater", cat: OLAP, pkg: true, stars: 1674, desc: "在数据库启动时自动执行 ALTER EXTENSION UPDATE 的扩展更新器"}
+- {name: "pg_lake", cat: OLAP, pkg: true, stars: 1674, desc: "Snowflake 开源的 PostgreSQL 数据湖与 Iceberg 集成扩展"}
+- {name: "pg_lake_copy", cat: OLAP, pkg: true, stars: 1674, desc: "在 PostgreSQL 与对象存储数据湖文件之间执行 COPY 的扩展"}
+- {name: "pg_lake_engine", cat: OLAP, pkg: true, stars: 1674, desc: "用于数据湖查询的查询引擎"}
+- {name: "pg_lake_iceberg", cat: OLAP, pkg: true, stars: 1674, desc: "PostgreSQL 中的 Iceberg 实现"}
+- {name: "pg_lake_table", cat: OLAP, pkg: true, stars: 1674, desc: "数据湖表和 Iceberg 表"}
+- {name: "pg_map", cat: OLAP, pkg: true, stars: 1674, desc: "pg_lake 内置并依赖的 PostgreSQL Map 数据类型。"}
+- {name: "interconnect", cat: OLAP, pkg: false, stars: 1452, desc: "先进的开源MPP数据库，替代Greenplum Database"}
+- {name: "pg_strom", cat: OLAP, pkg: true, stars: 1412, desc: "使用GPU与NVMe加速大数据处理"}
 - {name: "pg_shard", cat: OLAP, pkg: false, stars: 1060, desc: "在远程 PostgreSQL 服务器之间分片并复制数据表"}
-- {name: "pg_parquet", cat: OLAP, pkg: true, stars: 695, desc: "在PostgreSQL与本地/S3中的Parquet文件复制数据"}
+- {name: "pg_parquet", cat: OLAP, pkg: true, stars: 697, desc: "在PostgreSQL与本地/S3中的Parquet文件复制数据"}
 - {name: "pg_pathman", cat: OLAP, pkg: false, stars: 587, desc: "pg_pathman：PostgreSQL 分区管理与查询优化工具。"}
 - {name: "pg_analytics", cat: OLAP, pkg: false, stars: 536, desc: "由 DuckDB 驱动的数据分析引擎"}
 - {name: "duckdb_fdw", cat: OLAP, pkg: true, stars: 415, desc: "DuckDB 外部数据源包装器"}
-- {name: "pg_clickhouse", cat: OLAP, pkg: true, stars: 297, desc: "从PostgreSQL中查询ClickHouse的接口"}
-- {name: "pgfdb", cat: OLAP, pkg: false, stars: 228, desc: "使用 FoundationDB 为 PostgreSQL 提供实验性的分布式、容错、水平扩展存储与事务能力。"}
+- {name: "pg_clickhouse", cat: OLAP, pkg: true, stars: 301, desc: "从PostgreSQL中查询ClickHouse的接口"}
+- {name: "pgfdb", cat: OLAP, pkg: false, stars: 229, desc: "使用 FoundationDB 为 PostgreSQL 提供实验性的分布式、容错、水平扩展存储与事务能力。"}
 - {name: "imcs", cat: OLAP, pkg: false, stars: 203, desc: "面向 PostgreSQL 的内存列式存储扩展。"}
 - {name: "plproxy", cat: OLAP, pkg: true, stars: 198, desc: "作为过程语言实现的数据库分区"}
 - {name: "vops", cat: OLAP, pkg: false, stars: 164, desc: "面向 PostgreSQL OLAP 的向量化分块类型、聚合、投影与 FDW"}
+- {name: "pg_ducklake", cat: OLAP, pkg: true, stars: 154, desc: "基于 DuckDB 与 Parquet 的 DuckLake 湖仓一体扩展"}
 - {name: "quack", cat: OLAP, pkg: false, stars: 151, desc: "在 PostgreSQL 中嵌入 DuckDB 的扩展"}
-- {name: "pg_ducklake", cat: OLAP, pkg: true, stars: 150, desc: "基于 DuckDB 与 Parquet 的 DuckLake 湖仓一体扩展"}
 - {name: "falcon", cat: OLAP, pkg: false, stars: 72, desc: "FalconFS，为AI工作负载设计的高性能分布式文件系统"}
-- {name: "coldfront", cat: OLAP, pkg: false, stars: 66, desc: "在 PostgreSQL 分区与可写 Apache Iceberg 表之间提供透明冷热分层"}
-- {name: "pg_sorted_heap", cat: OLAP, pkg: true, stars: 62, desc: "带 zone map 剪枝和内置向量搜索的有序堆表访问方法"}
-- {name: "pgcolumnar", cat: OLAP, pkg: false, stars: 42, desc: "原生列式表访问方法，支持压缩、向量化扫描与 Parquet 工作流。"}
+- {name: "coldfront", cat: OLAP, pkg: false, stars: 67, desc: "在 PostgreSQL 分区与可写 Apache Iceberg 表之间提供透明冷热分层"}
+- {name: "pg_sorted_heap", cat: OLAP, pkg: true, stars: 61, desc: "带 zone map 剪枝和内置向量搜索的有序堆表访问方法"}
+- {name: "pgcolumnar", cat: OLAP, pkg: false, stars: 44, desc: "原生列式表访问方法，支持压缩、向量化扫描与 Parquet 工作流。"}
 - {name: "yezzey", cat: OLAP, pkg: false, stars: 42, desc: "将 Greenplum 和 Cloudberry 追加式表卸载至 S3"}
 - {name: "pg_cryogen", cat: OLAP, pkg: false, stars: 32, desc: "面向 PostgreSQL 12 及更高版本的实验性只追加压缩表访问方法。"}
 - {name: "storage_engine", cat: OLAP, pkg: true, stars: 32, desc: "带向量化执行的 colcompress 与 rowcompress 表访问方法"}
 - {name: "vectorize_engine", cat: OLAP, pkg: false, stars: 29, desc: "通过 CustomScan 与规划器钩子为 PostgreSQL 9.6 提供实验性向量化查询执行。"}
-- {name: "chdb", cat: OLAP, pkg: false, stars: 24, desc: "通过隔离辅助进程从 PostgreSQL 执行 chDB 查询"}
+- {name: "chdb", cat: OLAP, pkg: false, stars: 27, desc: "通过隔离辅助进程从 PostgreSQL 执行 chDB 查询"}
 - {name: "kingres_columnar", cat: OLAP, pkg: false, stars: 17, desc: "面向追加式分析的实验性压缩列式表访问方法。"}
 - {name: "kingres_sketch", cat: OLAP, pkg: false, stars: 17, desc: "可合并的 HyperLogLog、Space-Saving 与 t-digest 聚合。"}
 - {name: "mpartman", cat: OLAP, pkg: false, stars: 17, desc: "现代PostgreSQL分区管理器"}
 - {name: "pg_part", cat: OLAP, pkg: false, stars: 14, desc: "在 pgpart 模式中提供基于继承表的分区创建、合并、挂接、分离和查询函数。"}
+- {name: "pg_orca", cat: OLAP, pkg: true, stars: 13, desc: "PostgreSQL ORCA 查询优化器扩展"}
 - {name: "pg_lip_bloom", cat: OLAP, pkg: false, stars: 12, desc: "用于连接查询前瞻信息传递的研究型布隆过滤函数"}
 - {name: "ppg_fdw", cat: OLAP, pkg: false, stars: 12, desc: "ppg_fdw：面向分片远程 PostgreSQL 服务器的分布式并行查询引擎"}
 - {name: "pg_fusion", cat: OLAP, pkg: false, stars: 10, desc: "使用 Apache DataFusion 执行分析查询的实验性 PostgreSQL 扩展"}
 - {name: "vexec_parquet", cat: OLAP, pkg: false, stars: 10, desc: "通过 Apache Arrow 读写本地和 S3 文件的 Parquet 表访问方法"}
 - {name: "arrow", cat: OLAP, pkg: false, stars: 9, desc: "使用 Arrow 数组的实验性内存表访问方法"}
-- {name: "pg_orca", cat: OLAP, pkg: true, stars: 8, desc: "PostgreSQL ORCA 查询优化器扩展"}
 - {name: "gogudb", cat: OLAP, pkg: false, stars: 7, desc: "通过外部服务器实现分布式哈希与范围分区的 PostgreSQL 扩展。"}
 - {name: "pg_partition", cat: OLAP, pkg: false, stars: 7, desc: "生成并管理基于时间戳的 PostgreSQL 表分区"}
 - {name: "pgiceberg", cat: OLAP, pkg: false, stars: 7, desc: "提供 Apache Iceberg FDW、表访问方法与逻辑解码镜像。"}
+- {name: "tessera_pg", cat: OLAP, pkg: false, stars: 7, desc: "通过规划器钩子和稀疏矩阵乘法实现连接聚合与条目相似度计算。"}
 - {name: "koldstore", cat: OLAP, pkg: false, stars: 6, desc: "将历史行移至Parquet的同时保持原始表完全可查询并支持更新和删除的PostgreSQL分层存储"}
 - {name: "pg_particulous", cat: OLAP, pkg: false, stars: 6, desc: "在原生 PostgreSQL 表与 pg_pathman 分区表之间迁移"}
 - {name: "router", cat: OLAP, pkg: false, stars: 6, desc: "用于在 PostgreSQL 分片之间路由 OLTP 查询的实验性 C 扩展。"}
-- {name: "tessera_pg", cat: OLAP, pkg: false, stars: 6, desc: "通过规划器钩子和稀疏矩阵乘法实现连接聚合与条目相似度计算。"}
 - {name: "dventimi@pg_partition_magician", cat: OLAP, pkg: false, stars: 5, desc: "支持时间、数值、UUIDv7 和编码文本键的纯 SQL 在线范围分区管理器"}
 - {name: "pg_bolt", cat: OLAP, pkg: false, stars: 5, desc: "在显式缓存的 Arrow 表上执行实验性 GPU 分析查询"}
 - {name: "pg_fkpart", cat: OLAP, pkg: true, stars: 5, desc: "按外键实用程序进行表分区的扩展"}
@@ -629,6 +629,7 @@
 - {name: "data_rig", cat: OLAP, pkg: false, stars: 1, desc: "data_rig：提供用于多维 OLAP 的 fact 数据类型和 GiST 索引支持。"}
 - {name: "heapy", cat: OLAP, pkg: false, stars: 1, desc: "Yezzey 使用的表访问方法。"}
 - {name: "mypg_sharding", cat: OLAP, pkg: false, stars: 1, desc: "mypg_sharding：基于 postgres_fdw 的 PostgreSQL 分片工具扩展。"}
+- {name: "pg_mooncake", cat: OLAP, pkg: true, stars: 1, desc: "PostgreSQL列式存储表"}
 - {name: "pg_prttn_tools", cat: OLAP, pkg: false, stars: 1, desc: "提供用于管理基于继承机制的分区表的 PL/pgSQL 工具。"}
 - {name: "pg_xarray", cat: OLAP, pkg: false, stars: 1, desc: "处理分块科学数组的目录和查询层（NetCDF、Zarr、HDF5等）"}
 - {name: "pgrollup", cat: OLAP, pkg: false, stars: 1, desc: "通过增量维护汇总表加速 PostgreSQL 聚合查询。"}
@@ -652,8 +653,7 @@
 - {name: "pg_elephantduck", cat: OLAP, pkg: false, stars: 0, desc: "基于 DuckDB 与 Parquet 存储的 PostgreSQL 列式表访问方法。"}
 - {name: "pg_gftr", cat: OLAP, pkg: false, stars: 0, desc: "面向整数列的实验性 CUDA 排序分组聚合"}
 - {name: "pg_lakekeeper", cat: OLAP, pkg: false, stars: 0, desc: "为 Lakekeeper 的 Iceberg 目录提供只读 SQL 视图。"}
-- {name: "pg_lamina", cat: OLAP, pkg: false, stars: 0, desc: "将堆表离线转换为 PostgreSQL 内的 Parquet，并通过 DataFusion 查询。"}
-- {name: "pg_mooncake", cat: OLAP, pkg: true, stars: 0, desc: "PostgreSQL列式存储表"}
+- {name: "pg_lamina", cat: OLAP, pkg: false, stars: 0, desc: "在 PostgreSQL 内以事务方式存储 Parquet 并通过 DataFusion 分析"}
 - {name: "pg_ocpm", cat: OLAP, pkg: false, stars: 0, desc: "提供面向对象流程挖掘的存储、遍历、聚合与紧凑分析载荷。"}
 - {name: "pg_popyramids_datamarts", cat: OLAP, pkg: false, stars: 0, desc: "在硬编码的 dms 模式中，基于预先存在的 ods 模式创建人口金字塔分析数据集市对象。"}
 - {name: "pg_qi", cat: OLAP, pkg: false, stars: 0, desc: "基于验证证据将查询路由至 pg_duckdb 的实验性扩展"}
@@ -672,100 +672,100 @@
 - {name: "syntradb", cat: OLAP, pkg: false, stars: 0, desc: "提供实验性显式堆表聚合与带版本的分析段。"}
 - {name: "tablefunc", cat: OLAP, pkg: true, stars: 0, desc: "交叉表函数"}
 - {name: "th_dbdm", cat: OLAP, pkg: false, stars: 0, desc: "th dbdm：用于数据库数据管理的Postgres"}
-- {name: "pg_plan_advice", cat: FEAT, pkg: true, stars: 22748, desc: "使用计划建议描述与约束规划器选择"}
-- {name: "pg_stash_advice", cat: FEAT, pkg: true, stars: 22748, desc: "按查询 ID 存储执行计划建议，并在 PostgreSQL 查询规划时自动应用"}
+- {name: "pg_plan_advice", cat: FEAT, pkg: true, stars: 23008, desc: "使用计划建议描述、复现并约束查询执行计划"}
+- {name: "pg_stash_advice", cat: FEAT, pkg: true, stars: 23008, desc: "按查询 ID 存储并自动应用执行计划建议"}
 - {name: "pg_hydradb", cat: FEAT, pkg: false, stars: 13109, desc: "在注册的 PostgreSQL 顶点表与边表上执行事务性图遍历。"}
-- {name: "mage", cat: FEAT, pkg: false, stars: 10659, desc: "云原生分布式SQL数据库YugabyteDB，用于关键业务应用"}
-- {name: "injection_points", cat: FEAT, pkg: false, stars: 5774, desc: "用Rust重写Postgres，通过100%回归测试"}
-- {name: "pgmq", cat: FEAT, pkg: true, stars: 5391, desc: "基于Postgres实现类似AWS SQS/RSMQ的消息队列"}
-- {name: "age", cat: FEAT, pkg: true, stars: 4934, desc: "Apache AGE，图数据库扩展 （Deb可用）"}
-- {name: "orioledb", cat: FEAT, pkg: true, stars: 4306, desc: "OrioleDB，下一代事务处理引擎"}
-- {name: "rdkit", cat: FEAT, pkg: true, stars: 3675, desc: "在PostgreSQL化学领域数据管理功能"}
-- {name: "pg_graphql", cat: FEAT, pkg: true, stars: 3365, desc: "PG内的GraphQL支持"}
-- {name: "polar_vfs", cat: FEAT, pkg: false, stars: 3209, desc: "阿里云开发的基于PostgreSQL的云端数据库"}
-- {name: "pg_durable", cat: FEAT, pkg: true, stars: 2848, desc: "PostgreSQL 内的 SQL 原生持久化工作流编排扩展"}
-- {name: "hypopg", cat: FEAT, pkg: true, stars: 1751, desc: "假设索引，用于创建一个虚拟索引检验执行计划"}
-- {name: "index_advisor", cat: FEAT, pkg: true, stars: 1709, desc: "查询索引建议器"}
-- {name: "pg_lake_benchmark", cat: FEAT, pkg: false, stars: 1670, desc: "为 pg_lake、Iceberg 和普通堆表提供 ClickBench、TPC-H 与 TPC-DS 数据生成及基准查询。"}
-- {name: "omni", cat: FEAT, pkg: true, stars: 1597, desc: "PostgreSQL即平台，Omnigres主扩展与加载器"}
-- {name: "omni_auth", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres 基础会话认证管理模块"}
-- {name: "omni_aws", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres AWS S3 API封装"}
-- {name: "omni_cloudevents", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres CloudEvents 支持"}
-- {name: "omni_containers", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres Docker容器管理模块"}
-- {name: "omni_credentials", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres 应用密钥管理模块"}
-- {name: "omni_csv", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres CSV 工具箱"}
-- {name: "omni_datasets", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres 数据库置备工具"}
-- {name: "omni_email", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres Email 框架"}
-- {name: "omni_http", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres 基本HTTP类型"}
-- {name: "omni_httpc", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres HTTP客户端"}
-- {name: "omni_httpd", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres HTTP服务器"}
-- {name: "omni_id", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres ID身份数据类型"}
-- {name: "omni_json", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres JSON工具箱"}
-- {name: "omni_kube", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres Kubernetes集成模块"}
-- {name: "omni_ledger", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres 金融账本模块"}
-- {name: "omni_manifest", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres 包管理清单模块"}
-- {name: "omni_mimetypes", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres MIME数据类型"}
-- {name: "omni_os", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres 操作系统集成模块"}
-- {name: "omni_polyfill", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres Postgres多态API"}
-- {name: "omni_python", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres 第一类Python支持模块"}
-- {name: "omni_regex", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres PCRE兼容正则表达式模块"}
-- {name: "omni_rest", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres REST API 工具包"}
-- {name: "omni_schema", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres 高级模式管理组件"}
-- {name: "omni_seq", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres 分布式整型序列号"}
-- {name: "omni_service", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres 服务管理器"}
-- {name: "omni_session", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres 会话管理器"}
-- {name: "omni_shmem", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres 共享内存管理"}
-- {name: "omni_sql", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres SQL编程组件"}
-- {name: "omni_sqlite", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres 嵌入的SQLite支持"}
-- {name: "omni_test", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres 测试框架"}
-- {name: "omni_txn", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres 事务管理器模块"}
-- {name: "omni_types", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres 高级数据类型模块"}
-- {name: "omni_var", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres 局部变量模块"}
-- {name: "omni_vfs", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres 虚拟文件系统"}
-- {name: "omni_vfs_types_v1", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres 虚拟文件系统（v1）"}
-- {name: "omni_web", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres Web工具箱"}
-- {name: "omni_worker", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres 通用Worker池"}
-- {name: "omni_xml", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres XML工具包"}
-- {name: "omni_yaml", cat: FEAT, pkg: true, stars: 1597, desc: "Omnigres YAML工具包"}
-- {name: "pg_ivm", cat: FEAT, pkg: true, stars: 1509, desc: "增量维护的物化视图"}
-- {name: "gp_inject_fault", cat: FEAT, pkg: false, stars: 1440, desc: "模拟Greenplum家族数据库故障以进行测试"}
-- {name: "hll", cat: FEAT, pkg: true, stars: 1236, desc: "hyperloglog 数据类型"}
-- {name: "pg_jsonschema", cat: FEAT, pkg: true, stars: 1208, desc: "提供JSON Schema校验能力"}
-- {name: "bundle", cat: FEAT, pkg: false, stars: 1098, desc: "数据版本控制系统"}
-- {name: "documentation", cat: FEAT, pkg: false, stars: 1098, desc: "Aquameta内部文档系统"}
-- {name: "endpoint", cat: FEAT, pkg: false, stars: 1098, desc: "端点扩展"}
-- {name: "event", cat: FEAT, pkg: false, stars: 1098, desc: "发布/订阅数据变更事件跟踪系统"}
-- {name: "ide", cat: FEAT, pkg: false, stars: 1098, desc: "Aquameta集成开发环境"}
-- {name: "semantics", cat: FEAT, pkg: false, stars: 1098, desc: "Aquameta语义扩展"}
-- {name: "widget", cat: FEAT, pkg: false, stars: 1098, desc: "Aquameta小部件框架"}
-- {name: "graph", cat: FEAT, pkg: true, stars: 1083, desc: "PostgreSQL 图查询与遍历扩展"}
+- {name: "mage", cat: FEAT, pkg: false, stars: 10679, desc: "云原生分布式SQL数据库YugabyteDB，用于关键业务应用"}
+- {name: "injection_points", cat: FEAT, pkg: false, stars: 6319, desc: "用Rust重写Postgres，通过100%回归测试"}
+- {name: "pgmq", cat: FEAT, pkg: true, stars: 5422, desc: "基于Postgres实现类似AWS SQS/RSMQ的消息队列"}
+- {name: "age", cat: FEAT, pkg: true, stars: 4958, desc: "Apache AGE，图数据库扩展 （Deb可用）"}
+- {name: "orioledb", cat: FEAT, pkg: true, stars: 4326, desc: "OrioleDB，下一代事务处理引擎"}
+- {name: "rdkit", cat: FEAT, pkg: true, stars: 3712, desc: "在PostgreSQL化学领域数据管理功能"}
+- {name: "pg_graphql", cat: FEAT, pkg: true, stars: 3367, desc: "PG内的GraphQL支持"}
+- {name: "polar_vfs", cat: FEAT, pkg: false, stars: 3213, desc: "PolarDB 共享存储的虚拟文件系统"}
+- {name: "pg_durable", cat: FEAT, pkg: true, stars: 2868, desc: "PostgreSQL 内的 SQL 原生持久化工作流编排扩展"}
+- {name: "hypopg", cat: FEAT, pkg: true, stars: 1762, desc: "假设索引，用于创建一个虚拟索引检验执行计划"}
+- {name: "index_advisor", cat: FEAT, pkg: true, stars: 1710, desc: "查询索引建议器"}
+- {name: "pg_lake_benchmark", cat: FEAT, pkg: false, stars: 1674, desc: "为 pg_lake、Iceberg 和普通堆表提供 ClickBench、TPC-H 与 TPC-DS 数据生成及基准查询。"}
+- {name: "omni", cat: FEAT, pkg: true, stars: 1598, desc: "PostgreSQL即平台，Omnigres主扩展与加载器"}
+- {name: "omni_auth", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres 基础会话认证管理模块"}
+- {name: "omni_aws", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres AWS S3 API封装"}
+- {name: "omni_cloudevents", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres CloudEvents 支持"}
+- {name: "omni_containers", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres Docker容器管理模块"}
+- {name: "omni_credentials", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres 应用密钥管理模块"}
+- {name: "omni_csv", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres CSV 工具箱"}
+- {name: "omni_datasets", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres 数据库置备工具"}
+- {name: "omni_email", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres Email 框架"}
+- {name: "omni_http", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres 基本HTTP类型"}
+- {name: "omni_httpc", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres HTTP客户端"}
+- {name: "omni_httpd", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres HTTP服务器"}
+- {name: "omni_id", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres ID身份数据类型"}
+- {name: "omni_json", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres JSON工具箱"}
+- {name: "omni_kube", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres Kubernetes集成模块"}
+- {name: "omni_ledger", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres 金融账本模块"}
+- {name: "omni_manifest", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres 包管理清单模块"}
+- {name: "omni_mimetypes", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres MIME数据类型"}
+- {name: "omni_os", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres 操作系统集成模块"}
+- {name: "omni_polyfill", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres Postgres多态API"}
+- {name: "omni_python", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres 第一类Python支持模块"}
+- {name: "omni_regex", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres PCRE兼容正则表达式模块"}
+- {name: "omni_rest", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres REST API 工具包"}
+- {name: "omni_schema", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres 高级模式管理组件"}
+- {name: "omni_seq", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres 分布式整型序列号"}
+- {name: "omni_service", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres 服务管理器"}
+- {name: "omni_session", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres 会话管理器"}
+- {name: "omni_shmem", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres 共享内存管理"}
+- {name: "omni_sql", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres SQL编程组件"}
+- {name: "omni_sqlite", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres 嵌入的SQLite支持"}
+- {name: "omni_test", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres 测试框架"}
+- {name: "omni_txn", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres 事务管理器模块"}
+- {name: "omni_types", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres 高级数据类型模块"}
+- {name: "omni_var", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres 局部变量模块"}
+- {name: "omni_vfs", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres 虚拟文件系统"}
+- {name: "omni_vfs_types_v1", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres 虚拟文件系统（v1）"}
+- {name: "omni_web", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres Web工具箱"}
+- {name: "omni_worker", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres 通用Worker池"}
+- {name: "omni_xml", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres XML工具包"}
+- {name: "omni_yaml", cat: FEAT, pkg: true, stars: 1598, desc: "Omnigres YAML工具包"}
+- {name: "pg_ivm", cat: FEAT, pkg: true, stars: 1515, desc: "增量维护的物化视图"}
+- {name: "gp_inject_fault", cat: FEAT, pkg: false, stars: 1452, desc: "模拟Greenplum家族数据库故障以进行测试"}
+- {name: "hll", cat: FEAT, pkg: true, stars: 1235, desc: "hyperloglog 数据类型"}
+- {name: "pg_jsonschema", cat: FEAT, pkg: true, stars: 1212, desc: "提供JSON Schema校验能力"}
+- {name: "bundle", cat: FEAT, pkg: false, stars: 1097, desc: "数据版本控制系统"}
+- {name: "documentation", cat: FEAT, pkg: false, stars: 1097, desc: "Aquameta内部文档系统"}
+- {name: "endpoint", cat: FEAT, pkg: false, stars: 1097, desc: "端点扩展"}
+- {name: "event", cat: FEAT, pkg: false, stars: 1097, desc: "发布/订阅数据变更事件跟踪系统"}
+- {name: "ide", cat: FEAT, pkg: false, stars: 1097, desc: "Aquameta集成开发环境"}
+- {name: "semantics", cat: FEAT, pkg: false, stars: 1097, desc: "Aquameta语义扩展"}
+- {name: "widget", cat: FEAT, pkg: false, stars: 1097, desc: "Aquameta小部件框架"}
+- {name: "graph", cat: FEAT, pkg: true, stars: 1094, desc: "PostgreSQL 图查询与遍历扩展"}
 - {name: "basejump_core", cat: FEAT, pkg: false, stars: 939, desc: "为 Supabase 添加账户、团队、权限和计费支持。"}
-- {name: "pg_hint_plan", cat: FEAT, pkg: true, stars: 928, desc: "添加强制指定执行计划的能力"}
-- {name: "rum", cat: FEAT, pkg: true, stars: 849, desc: "RUM 索引访问方法"}
-- {name: "gms_xmlgen", cat: FEAT, pkg: false, stars: 794, desc: "面向 openGauss、兼容 Oracle 的 SQL 查询结果 XML 生成接口。"}
-- {name: "gms_xmlparser", cat: FEAT, pkg: false, stars: 794, desc: "面向 openGauss、兼容 Oracle 的 XML 解析与文档句柄接口。"}
+- {name: "pg_hint_plan", cat: FEAT, pkg: true, stars: 929, desc: "添加强制指定执行计划的能力"}
+- {name: "rum", cat: FEAT, pkg: true, stars: 850, desc: "RUM 索引访问方法"}
+- {name: "gms_xmlgen", cat: FEAT, pkg: false, stars: 797, desc: "面向 openGauss、兼容 Oracle 的 SQL 查询结果 XML 生成接口。"}
+- {name: "gms_xmlparser", cat: FEAT, pkg: false, stars: 797, desc: "面向 openGauss、兼容 Oracle 的 XML 解析与文档句柄接口。"}
 - {name: "jsquery", cat: FEAT, pkg: true, stars: 710, desc: "用于内省 JSONB 数据类型的查询类型"}
 - {name: "postgres-json-schema", cat: FEAT, pkg: false, stars: 507, desc: "postgres-json-schema 提供纯 PL/pgSQL 函数，按 JSON Schema draft 4 校验 PostgreSQL jsonb 文档，并可用于 CHECK 约束。"}
-- {name: "aqo", cat: FEAT, pkg: false, stars: 502, desc: "aqo：功能增强类 PostgreSQL 扩展；上游说明为“Adaptive query optimization extension using execution statistics to improve cardinality estimation”。"}
-- {name: "pgq", cat: FEAT, pkg: true, stars: 427, desc: "通用队列的PG实现"}
+- {name: "aqo", cat: FEAT, pkg: false, stars: 504, desc: "aqo：功能增强类 PostgreSQL 扩展；上游说明为“Adaptive query optimization extension using execution statistics to improve cardinality estimation”。"}
+- {name: "pgq", cat: FEAT, pkg: true, stars: 428, desc: "通用队列的PG实现"}
 - {name: "onesparse", cat: FEAT, pkg: true, stars: 409, desc: "PostgreSQL 18 的稀疏线性代数与图算法扩展"}
 - {name: "pg_branch", cat: FEAT, pkg: false, stars: 360, desc: "用于快速创建数据库和集群副本的 PostgreSQL 扩展。"}
-- {name: "babelfishpg_unit", cat: FEAT, pkg: false, stars: 338, desc: "从SQL调用Babelfish单元测试的C测试运行器"}
+- {name: "babelfishpg_unit", cat: FEAT, pkg: false, stars: 339, desc: "从SQL调用Babelfish单元测试的C测试运行器"}
 - {name: "imgsmlr", cat: FEAT, pkg: true, stars: 264, desc: "使用Haar小波分析计算图片相似度"}
 - {name: "pg_ai_query", cat: FEAT, pkg: true, stars: 250, desc: "AI驱动的 Postgres SQL 查询生成"}
 - {name: "pg_incremental", cat: FEAT, pkg: true, stars: 232, desc: "增量处理流式事件"}
 - {name: "pg_bao", cat: FEAT, pkg: false, stars: 225, desc: "通过外部模型服务器提供 Bao 学习型查询优化钩子"}
 - {name: "is_jsonb_valid", cat: FEAT, pkg: true, stars: 173, desc: "原生 JSONB 校验，支持 JSON Schema 草案 4 与 7"}
-- {name: "pg_trickle", cat: FEAT, pkg: true, stars: 150, desc: "为 PostgreSQL 18 提供流式表与差分视图维护"}
+- {name: "pg_trickle", cat: FEAT, pkg: true, stars: 153, desc: "为 PostgreSQL 提供流式表与差分视图维护"}
 - {name: "basejump-supabase_test_helpers", cat: FEAT, pkg: false, stars: 133, desc: "一组用于更方便测试 Supabase 项目的 pgTAP 辅助函数。"}
 - {name: "graph_accel", cat: FEAT, pkg: false, stars: 131, desc: "graph_accel：面向 Apache AGE 的内存图遍历加速扩展。"}
 - {name: "pg_plan_advsr", cat: FEAT, pkg: false, stars: 121, desc: "pg_plan_advsr：功能增强类 PostgreSQL 扩展；上游说明为“Automated execution plan tuning extension”。"}
-- {name: "traceheap", cat: FEAT, pkg: false, stars: 109, desc: "提供后端局部回调计数器的教学堆表访问方法。"}
-- {name: "plan_filter", cat: FEAT, pkg: true, stars: 99, desc: "基于计划估算成本的语句与事务负载保护"}
+- {name: "plan_filter", cat: FEAT, pkg: true, stars: 100, desc: "基于计划估算成本的语句与事务负载保护"}
 - {name: "gitgres", cat: FEAT, pkg: false, stars: 95, desc: "在 PostgreSQL 表中存储 Git 对象与引用，并提供 Git 数据查询函数和原生 git_oid 类型。"}
-- {name: "provsql", cat: FEAT, pkg: true, stars: 75, desc: "PostgreSQL 半环溯源、概率与不确定性管理扩展"}
+- {name: "traceheap", cat: FEAT, pkg: false, stars: 92, desc: "提供后端局部回调计数器的教学堆表访问方法。"}
+- {name: "pg_qpubsub", cat: FEAT, pkg: false, stars: 82, desc: "为 Queen 消息队列与消费组提供 SQL 接口的历史扩展"}
+- {name: "provsql", cat: FEAT, pkg: true, stars: 78, desc: "PostgreSQL 半环溯源、概率与不确定性管理扩展"}
 - {name: "pgfsm", cat: FEAT, pkg: false, stars: 71, desc: "pgfsm：通用类 PostgreSQL 扩展；上游说明为“Finite State Machine enforcement with triggers and util functions”。"}
-- {name: "pg_qpubsub", cat: FEAT, pkg: false, stars: 68, desc: "为 Queen 消息队列与消费组提供 SQL 接口的历史扩展"}
 - {name: "pg_simula", cat: FEAT, pkg: false, stars: 55, desc: "向 PostgreSQL 操作注入 WAIT、ERROR、FATAL 或 PANIC 故障"}
 - {name: "pg_idx_advisor", cat: FEAT, pkg: false, stars: 51, desc: "分析查询计划并建议候选索引的 PostgreSQL 扩展，现已停止更新。"}
 - {name: "badapple", cat: FEAT, pkg: false, stars: 50, desc: "在 psql 客户端中播放 Bad Apple!! 动画。"}
@@ -782,12 +782,12 @@
 - {name: "pg_dphyp", cat: FEAT, pkg: false, stars: 27, desc: "用于 PostgreSQL 的预加载式 DPHyp 超图动态规划连接枚举算法。"}
 - {name: "pg_worker_pool", cat: FEAT, pkg: false, stars: 26, desc: "用于执行 SQL 查询的 PostgreSQL 后台工作进程池扩展。"}
 - {name: "pg_ttl_index", cat: FEAT, pkg: true, stars: 24, desc: "基于TTL索引的自动数据过期清理"}
+- {name: "pgrdf", cat: FEAT, pkg: true, stars: 24, desc: "PostgreSQL 内 RDF、SPARQL、SHACL 与 OWL 推理扩展"}
 - {name: "pgsloth", cat: FEAT, pkg: false, stars: 24, desc: "通过执行器钩子将每条查询随机延迟 100 至 9,999 毫秒。"}
 - {name: "pg_kaboom", cat: FEAT, pkg: false, stars: 22, desc: "以有趣且有用的方式在PostgreSQL中触发事件"}
 - {name: "pg_shared_plans", cat: FEAT, pkg: false, stars: 22, desc: "PostgreSQL 共享内存执行计划缓存概念验证扩展"}
 - {name: "pg_statecharts", cat: FEAT, pkg: true, stars: 22, desc: "层次状态机与事务性事件处理"}
 - {name: "pg_statecharts_dev", cat: FEAT, pkg: true, stars: 22, desc: "pg_statecharts 的 SCXML 导入与迁移开发工具"}
-- {name: "pgrdf", cat: FEAT, pkg: true, stars: 22, desc: "PostgreSQL 内 RDF、SPARQL、SHACL 与 OWL 推理扩展"}
 - {name: "pg_message_queue", cat: FEAT, pkg: false, stars: 21, desc: "基于表存储与 LISTEN/NOTIFY 通知的 PostgreSQL 消息队列扩展"}
 - {name: "solverapi", cat: FEAT, pkg: false, stars: 18, desc: "SolveDB：基于PostgreSQL的优化应用数据库系统"}
 - {name: "base36_gist", cat: FEAT, pkg: false, stars: 17, desc: "PostgreSQL base36数据类型输入/输出支持，内部为bigint"}
@@ -797,15 +797,16 @@
 - {name: "hstore_ops", cat: FEAT, pkg: false, stars: 16, desc: "面向 hstore 的替代 GIN 操作符类，侧重更小的索引与更快的包含查询。"}
 - {name: "undam", cat: FEAT, pkg: false, stars: 16, desc: "基于撤销链和原地更新的 PostgreSQL 表访问方法。"}
 - {name: "pg_doc_store", cat: FEAT, pkg: false, stars: 15, desc: "提供基于 JSONB、支持全文检索的文档存储 API。"}
+- {name: "quantum_db", cat: FEAT, pkg: false, stars: 15, desc: "连接本地量子与张量网络研究侧车的 PostgreSQL 规划器桥接模块"}
 - {name: "supa_queue", cat: FEAT, pkg: false, stars: 15, desc: "简单的 PostgreSQL 作业队列：使用 pg_net 异步发送 HTTP 请求，通过 pg_cron 调度处理与失败重试，并从 Supabase Vault 读取端点凭据。"}
+- {name: "pg_disorder", cat: FEAT, pkg: true, stars: 14, desc: "扰动无 ORDER BY 查询的行序以暴露依赖隐式顺序的测试"}
 - {name: "pg_ripple", cat: FEAT, pkg: false, stars: 14, desc: "在 PostgreSQL 18 内提供支持 SPARQL、SHACL、Datalog 推理、联邦查询与图分析的 RDF 知识图谱引擎。"}
 - {name: "postgresconf", cat: FEAT, pkg: false, stars: 14, desc: "演示SQL函数、迭代器、枚举和复合结果的pgrx网络研讨会示例"}
-- {name: "quantum_db", cat: FEAT, pkg: false, stars: 14, desc: "连接本地量子与张量网络研究侧车的 PostgreSQL 规划器桥接模块"}
 - {name: "regionseq", cat: FEAT, pkg: false, stars: 14, desc: "生成带区域标识的分布式 bigint 主键"}
-- {name: "pg_disorder", cat: FEAT, pkg: true, stars: 13, desc: "扰动无 ORDER BY 查询的行序以暴露依赖隐式顺序的测试"}
+- {name: "json_schema_validate", cat: FEAT, pkg: false, stars: 13, desc: "在 PostgreSQL 中按 JSON Schema 验证 JSON/JSONB 数据，并返回布尔结果或错误详情。"}
 - {name: "pg_variables", cat: FEAT, pkg: true, stars: 13, desc: "提供标量、数组和记录类型的会话变量"}
 - {name: "pgchess", cat: FEAT, pkg: false, stars: 13, desc: "国际象棋扩展"}
-- {name: "json_schema_validate", cat: FEAT, pkg: false, stars: 12, desc: "在 PostgreSQL 中按 JSON Schema 验证 JSON/JSONB 数据，并返回布尔结果或错误详情。"}
+- {name: "pg_cardano", cat: FEAT, pkg: true, stars: 12, desc: "Cardano相关工具包：加密函数，地址编解码，区块链处理"}
 - {name: "pg_oltp_bench", cat: FEAT, pkg: false, stars: 12, desc: "用于运行类 sysbench OLTP 测试的辅助函数与 pgbench 脚本。"}
 - {name: "mest", cat: FEAT, pkg: false, stars: 11, desc: "多条目 GiST 与 SP-GiST 索引访问方法"}
 - {name: "schema_triggers", cat: FEAT, pkg: false, stars: 11, desc: "已归档的 C 钩子扩展，为 PostgreSQL 事件触发器增加关系、列及触发器的模式变更事件。"}
@@ -813,11 +814,14 @@
 - {name: "postgres_ci", cat: FEAT, pkg: false, stars: 10, desc: "已停止维护的 Postgres-CI 服务数据库后端，管理用户、项目、构建、钩子、会话与通知。"}
 - {name: "rule_engine_postgre_extensions", cat: FEAT, pkg: false, stars: 10, desc: "基于 Rust/pgrx 的规则引擎扩展，支持 GRL、RETE 与正向/反向链式推理、规则版本库、触发器及可选外部集成。"}
 - {name: "saio", cat: FEAT, pkg: false, stars: 10, desc: "实验性的按会话加载 planner hook，以模拟退火搜索 PostgreSQL 连接顺序并替代 GEQO"}
+- {name: "vexec", cat: FEAT, pkg: false, stars: 10, desc: "通过 PostgreSQL 19 钩子实现向量化查询规划与执行"}
+- {name: "vexec_flight", cat: FEAT, pkg: false, stars: 10, desc: "由 vexec 向量化执行器驱动的 Arrow Flight SQL 端点"}
 - {name: "accel_ext", cat: FEAT, pkg: false, stars: 9, desc: "与GPU、HSM或推理任务重叠的细粒度加速卸载运行时"}
 - {name: "meta_triggers", cat: FEAT, pkg: false, stars: 9, desc: "meta_triggers：通用类 PostgreSQL 扩展；上游说明为“Insert, update and delete triggers for the meta system catalog”。"}
 - {name: "notify_now", cat: FEAT, pkg: false, stars: 9, desc: "使用LISTEN/NOTIFY API从单个SQL查询发送多个响应的PostgreSQL扩展"}
 - {name: "pgweb", cat: FEAT, pkg: false, stars: 9, desc: "简单HTTP服务器，帮助理解Postgres中的MemoryContexts"}
 - {name: "jsonb_apply", cat: FEAT, pkg: false, stars: 8, desc: "递归对 JSONB 字符串值应用文本函数"}
+- {name: "pg_ladybug", cat: FEAT, pkg: false, stars: 8, desc: "通过嵌入式 Ladybug 图引擎对 PostgreSQL 表执行 Cypher 查询。"}
 - {name: "pg_no_seqscan", cat: FEAT, pkg: false, stars: 8, desc: "pg_no_seqscan：通过检查查询计划在开发和 CI 环境中阻止或报告顺序扫描。"}
 - {name: "pgmock", cat: FEAT, pkg: false, stars: 8, desc: "用于 PostgreSQL 单元测试中模拟函数和表依赖的 SQL/PLpgSQL 扩展。"}
 - {name: "fhirpath", cat: FEAT, pkg: false, stars: 7, desc: "fhirpath：为 PostgreSQL 提供 数据类型 for jsonb inspection。"}
@@ -826,44 +830,43 @@
 - {name: "traceam", cat: FEAT, pkg: false, stars: 7, desc: "简单表访问方法，仅打印调用的访问方法及相关函数"}
 - {name: "bztree", cat: FEAT, pkg: false, stars: 6, desc: "BzTree 索引访问方法，为常见 PostgreSQL 标量类型提供等值运算符类。"}
 - {name: "fetchq", cat: FEAT, pkg: false, stars: 6, desc: "启用FetchQ功能的Postgres扩展"}
+- {name: "fmodel_rust_postgres", cat: FEAT, pkg: false, stars: 6, desc: "将 f{model} 事件溯源领域模型作为 pgrx 扩展运行在 PostgreSQL 内。"}
 - {name: "konfigraf", cat: FEAT, pkg: false, stars: 6, desc: "基于Git的应用配置"}
 - {name: "micromanage", cat: FEAT, pkg: false, stars: 6, desc: "用 Protocol Buffers 描述并注入受限 SELECT 执行计划的实验性扩展。"}
 - {name: "norm", cat: FEAT, pkg: false, stars: 6, desc: "用于生成简单 CRUD 函数、逐步替代 ORM 的 PL/pgSQL 扩展。"}
 - {name: "pg_dropbuffers", cat: FEAT, pkg: false, stars: 6, desc: "用于测试的 PostgreSQL 共享缓冲区与操作系统页缓存清理扩展"}
 - {name: "pg_hello", cat: FEAT, pkg: false, stars: 6, desc: "Postgres“Hello world”示例扩展"}
-- {name: "pg_ladybug", cat: FEAT, pkg: false, stars: 6, desc: "通过嵌入式 Ladybug 图引擎对 PostgreSQL 表执行 Cypher 查询。"}
 - {name: "pg_lion", cat: FEAT, pkg: true, stars: 6, desc: "用于过滤、计数与聚合的 Roaring 位图倒排索引"}
 - {name: "pg_lion_citext", cat: FEAT, pkg: true, stars: 6, desc: "为 lion 索引提供大小写不敏感的 citext 运算符类"}
 - {name: "pg_lion_vector", cat: FEAT, pkg: true, stars: 6, desc: "为 pgvector 的 vector 与 halfvec 提供带过滤的近邻索引"}
+- {name: "pg_splitjson", cat: FEAT, pkg: false, stars: 6, desc: "将 JSON 热路径拆分为普通列，并保留 JSONB 业务视图"}
 - {name: "pgmer2", cat: FEAT, pkg: false, stars: 6, desc: "连接 MeritRank 图排名服务的 PostgreSQL 扩展。"}
 - {name: "pgq_coop", cat: FEAT, pkg: false, stars: 6, desc: "通过多个连接协作消费 PgQ 队列"}
 - {name: "pgquerynarrative", cat: FEAT, pkg: false, stars: 6, desc: "通过 SQL 调用外部 PgQueryNarrative 查询调查服务"}
 - {name: "pgwebhook", cat: FEAT, pkg: false, stars: 6, desc: "强大的Webhooks扩展，用于与Supabase Edge Functions交互"}
 - {name: "pqn", cat: FEAT, pkg: false, stars: 6, desc: "通过授权视图与证据台账在数据库内进行受限查询调查"}
+- {name: "csv_tam", cat: FEAT, pkg: false, stars: 5, desc: "PostgreSQL 的 CSV 表访问方法，将表元组以 CSV 格式存入关系文件。"}
 - {name: "ctidscan", cat: FEAT, pkg: false, stars: 5, desc: "使用 Custom Scan Provider API 加速 CTID 范围条件的示例模块。"}
-- {name: "fmodel_rust_postgres", cat: FEAT, pkg: false, stars: 5, desc: "将 f{model} 事件溯源领域模型作为 pgrx 扩展运行在 PostgreSQL 内。"}
 - {name: "ftree", cat: FEAT, pkg: false, stars: 5, desc: "atree扩展，用于PostgreSQL"}
 - {name: "mbus", cat: FEAT, pkg: false, stars: 5, desc: "PostgreSQL的简单消息总线"}
 - {name: "memoryam", cat: FEAT, pkg: false, stars: 5, desc: "内存表AM实现"}
-- {name: "vexec", cat: FEAT, pkg: false, stars: 5, desc: "通过 PostgreSQL 19 钩子实现向量化查询规划与执行"}
-- {name: "vexec_flight", cat: FEAT, pkg: false, stars: 5, desc: "由 vexec 向量化执行器驱动的 Arrow Flight SQL 端点"}
+- {name: "pg_knowledge_base", cat: FEAT, pkg: false, stars: 5, desc: "事务性 RDF 存储、SPARQL 查询与关系表到 RDF 的映射"}
 - {name: "cadfix", cat: FEAT, pkg: false, stars: 4, desc: "JavaScript实现的OCC接口"}
-- {name: "csv_tam", cat: FEAT, pkg: false, stars: 4, desc: "PostgreSQL 的 CSV 表访问方法，将表元组以 CSV 格式存入关系文件。"}
 - {name: "demopgextension", cat: FEAT, pkg: false, stars: 4, desc: "示例Postgres扩展 - pg_cmake"}
 - {name: "implicit_schema", cat: FEAT, pkg: false, stars: 4, desc: "通过事件触发器在缺失 schema 中创建表或视图时自动创建该 schema。"}
 - {name: "index_analyzer", cat: FEAT, pkg: false, stars: 4, desc: "用于评估现有或候选索引并检查外键索引覆盖情况的 PL/pgSQL 函数。"}
-- {name: "pg_knowledge_base", cat: FEAT, pkg: false, stars: 4, desc: "事务性 RDF 存储、SPARQL 查询与关系表到 RDF 的映射"}
 - {name: "pg_raft", cat: FEAT, pkg: false, stars: 4, desc: "实验性的 Raft 节点管理与选主原型。"}
-- {name: "pg_splitjson", cat: FEAT, pkg: false, stars: 4, desc: "将 JSON 热路径拆分为普通列，并保留 JSONB 业务视图"}
 - {name: "pg_validator", cat: FEAT, pkg: false, stars: 4, desc: "使用触发器验证数据的PostgreSQL扩展"}
-- {name: "pgq_node", cat: FEAT, pkg: true, stars: 4, desc: "为级联 PgQ 队列协调节点、订阅者、消费者与水位线"}
+- {name: "pgq_node", cat: FEAT, pkg: true, stars: 4, desc: "为级联 PgQ 队列注册节点并跟踪消费进度"}
 - {name: "ags", cat: FEAT, pkg: false, stars: 3, desc: "基于 GiST 的高级索引访问方法。"}
+- {name: "bloompg", cat: FEAT, pkg: false, stars: 3, desc: "面向 PostgreSQL 18 的规划器钩子扩展，在分析查询重规划前通过自适应 Bloom 过滤器或精确位图传递预过滤等值连接输入。"}
 - {name: "geqo_extension", cat: FEAT, pkg: false, stars: 3, desc: "从 PostgreSQL 中提取的仅加载式遗传查询优化器，通过规划器钩子提供可配置的 GEQO 行为。"}
 - {name: "optpaths", cat: FEAT, pkg: false, stars: 3, desc: "optpaths：通过规划器钩子增加路径并移除自连接的 PostgreSQL 实验性优化扩展。"}
 - {name: "pg_anyfk", cat: FEAT, pkg: false, stars: 3, desc: "通过触发器约束数组元素的外键引用"}
 - {name: "pg_liquid", cat: FEAT, pkg: true, stars: 3, desc: "受 Liquid 启发的 Datalog 图查询扩展"}
 - {name: "pg_mentat", cat: FEAT, pkg: true, stars: 3, desc: "在 PostgreSQL 内提供兼容 Datomic 的数据模型与 Datalog 查询引擎"}
 - {name: "pg_os", cat: FEAT, pkg: false, stars: 3, desc: "直接通过SQL提供操作系统功能，实现进程管理、文件系统操作、IPC和系统监控"}
+- {name: "pg_reactive", cat: FEAT, pkg: false, stars: 3, desc: "通过 LISTEN/NOTIFY 提供 SQL 实时查询订阅与结果增量"}
 - {name: "pg_reflex", cat: FEAT, pkg: false, stars: 3, desc: "基于触发器的增量物化视图维护"}
 - {name: "pg_xclaim", cat: FEAT, pkg: false, stars: 3, desc: "高基数事务范围逻辑声明基础元"}
 - {name: "pgmb", cat: FEAT, pkg: true, stars: 3, desc: "一个简单的PostgreSQL消息代理系统"}
@@ -873,7 +876,6 @@
 - {name: "repeat", cat: FEAT, pkg: false, stars: 3, desc: "比较双重实现SRF的测试仓库"}
 - {name: "session_variables", cat: FEAT, pkg: false, stars: 3, desc: "通过 PostgreSQL 自定义配置参数保存和读取会话级键值的 SQL 函数。"}
 - {name: "append_only_heap", cat: FEAT, pkg: false, stars: 2, desc: "一种 PostgreSQL 表访问方法，通过只追加写入可变长度数据来减少碎片。"}
-- {name: "bloompg", cat: FEAT, pkg: false, stars: 2, desc: "面向 PostgreSQL 18 的规划器钩子扩展，在分析查询重规划前通过自适应 Bloom 过滤器或精确位图传递预过滤等值连接输入。"}
 - {name: "cbtree", cat: FEAT, pkg: false, stars: 2, desc: "cbtree：通用类 PostgreSQL 扩展；上游说明为“counted btree access method”。"}
 - {name: "cpg", cat: FEAT, pkg: false, stars: 2, desc: "关于PostgreSQL黑客日的相对仓库"}
 - {name: "fsm", cat: FEAT, pkg: false, stars: 2, desc: "为应用表提供由触发器强制执行的有限状态机。"}
@@ -886,8 +888,8 @@
 - {name: "npm", cat: FEAT, pkg: false, stars: 2, desc: "跟踪npm包元数据和每日下载次数的模式和表"}
 - {name: "object-store", cat: FEAT, pkg: false, stars: 2, desc: "不可变、内容寻址的 Merkle 树对象存储"}
 - {name: "object-tree", cat: FEAT, pkg: false, stars: 2, desc: "为内容寻址的数据库对象树保存提交与引用历史。"}
+- {name: "overlay_branch", cat: FEAT, pkg: false, stars: 2, desc: "通过 MVCC 增量覆盖实现实验性会话分支。"}
 - {name: "oxgraph_pgrx", cat: FEAT, pkg: false, stars: 2, desc: "通过OxGraph快照在PostgreSQL中进行图遍历"}
-- {name: "pg_cardano", cat: FEAT, pkg: true, stars: 2, desc: "Cardano相关工具包：加密函数，地址编解码，区块链处理"}
 - {name: "pg_eddy", cat: FEAT, pkg: false, stars: 2, desc: "标签图扩展，内置视图"}
 - {name: "pg_fossa", cat: FEAT, pkg: false, stars: 2, desc: "为 FOSSA hasGraph 数据结构与查询提供支持的已归档 SQL 扩展。"}
 - {name: "pg_git", cat: FEAT, pkg: false, stars: 2, desc: "使用 PostgreSQL 原生数据与函数实现类似 Git 的仓库、提交、分支、合并和远程操作。"}
@@ -920,7 +922,6 @@
 - {name: "lsm_idx", cat: FEAT, pkg: false, stars: 1, desc: "基于 PostgreSQL B-tree 内部接口实现的实验性 LSM 风格索引访问方法。"}
 - {name: "metis_pg", cat: FEAT, pkg: false, stars: 1, desc: "使用本地 C 或外部 Java 估计器的工作负载感知基数估计"}
 - {name: "newsfeeds", cat: FEAT, pkg: false, stars: 1, desc: "newsfeeds：用于 gathering news 的 PostgreSQL 扩展。"}
-- {name: "overlay_branch", cat: FEAT, pkg: false, stars: 1, desc: "通过 MVCC 增量覆盖实现实验性会话分支。"}
 - {name: "pg2podg", cat: FEAT, pkg: false, stars: 1, desc: "pg2podg：模拟/游戏类 PostgreSQL 扩展；提供两人、完全信息、确定性游戏的通用工具。"}
 - {name: "pg_ascii_movie", cat: FEAT, pkg: false, stars: 1, desc: "观看ASCII电影的PostgreSQL扩展"}
 - {name: "pg_async", cat: FEAT, pkg: false, stars: 1, desc: "C 扩展，为热备只读副本提供异步 LISTEN/NOTIFY 队列支持。"}
@@ -942,6 +943,7 @@
 - {name: "pg_swarm", cat: FEAT, pkg: false, stars: 1, desc: "通过 SQL 执行函数运行后台任务调度。"}
 - {name: "pg_synthesize_wal", cat: FEAT, pkg: false, stars: 1, desc: "生成不同大小的 PostgreSQL WAL 记录用于开发测试"}
 - {name: "pg_tpch", cat: FEAT, pkg: false, stars: 1, desc: "在 PostgreSQL 内快速创建、装载 TPC-H 数据集并提供 22 条基准查询元数据。"}
+- {name: "pg_warren", cat: FEAT, pkg: true, stars: 1, desc: "基于 PostgreSQL 表的版本化图遍历与图计算"}
 - {name: "pg_warrendex", cat: FEAT, pkg: false, stars: 1, desc: "支持覆盖查询和规划器钩子的有序段索引访问方法"}
 - {name: "pgsmith", cat: FEAT, pkg: false, stars: 1, desc: "在 PostgreSQL 内评估已同步的 Flagsmith 功能开关"}
 - {name: "pgvector_hypo", cat: FEAT, pkg: false, stars: 1, desc: "用于 pgvector 查询规划的会话级假设 IVFFlat 索引"}
@@ -1046,7 +1048,6 @@
 - {name: "pg_py_plan_forwarding", cat: FEAT, pkg: false, stars: 0, desc: "将 PostgreSQL 规划器与执行器数据转发给嵌入式 Python 回调"}
 - {name: "pg_ratelimit", cat: FEAT, pkg: false, stars: 0, desc: "AlohaDB：共享内存限流与会话值存储"}
 - {name: "pg_react", cat: FEAT, pkg: false, stars: 0, desc: "提供持久任务与库内执行结果的响应式 SQL 规则。"}
-- {name: "pg_reactive", cat: FEAT, pkg: false, stars: 0, desc: "通过 LISTEN/NOTIFY 提供 SQL 实时查询订阅与结果增量"}
 - {name: "pg_relay", cat: FEAT, pkg: false, stars: 0, desc: "PostgreSQL持久事件处理器"}
 - {name: "pg_restapi", cat: FEAT, pkg: false, stars: 0, desc: "AlohaDB：实验性的 SQL 与后台 HTTP CRUD 处理器"}
 - {name: "pg_risk", cat: FEAT, pkg: false, stars: 0, desc: "支持审计决策记录的确定性风险规则引擎"}
@@ -1058,7 +1059,6 @@
 - {name: "pg_storage", cat: FEAT, pkg: false, stars: 0, desc: "为 pg_restapi 对象接口提供 AlohaDB 存储元数据、策略与辅助函数"}
 - {name: "pg_tviews", cat: FEAT, pkg: false, stars: 0, desc: "支持自动增量刷新与级联传播的事务性物化视图"}
 - {name: "pg_vx", cat: FEAT, pkg: false, stars: 0, desc: "测试向量化和CustomScanAPI接口的PostgreSQL扩展"}
-- {name: "pg_warren", cat: FEAT, pkg: true, stars: 0, desc: "基于 PostgreSQL 表的版本化图遍历与图计算"}
 - {name: "pg_zen_engine", cat: FEAT, pkg: false, stars: 0, desc: "使用 Zen Engine 在 PostgreSQL 中对 JSONB 数据执行 JSON Decision Model 决策图"}
 - {name: "pgautograph", cat: FEAT, pkg: false, stars: 0, desc: "使用 pgrx 根据外键约束自动生成属性图查询的 PostgreSQL 扩展。"}
 - {name: "pgchem_tigress", cat: FEAT, pkg: false, stars: 0, desc: "传统分子类型、化学指纹、操作符与 GiST 索引扩展。"}
@@ -1093,22 +1093,22 @@
 - {name: "us-states", cat: FEAT, pkg: false, stars: 0, desc: "Postgres大会2026年演示扩展"}
 - {name: "varlena_alignment", cat: FEAT, pkg: false, stars: 0, desc: "基于 pgrx 的 PostgreSQL 测试扩展，用于记录 pgrx set_varsize 辅助函数的 varlena 对齐行为。"}
 - {name: "vg_planner", cat: FEAT, pkg: false, stars: 0, desc: "应用 VitalGraph 生成的连接基数、方法与顺序规划建议。"}
-- {name: "jsonb_plpython2u", cat: LANG, pkg: false, stars: 22748, desc: "历史上的jsonb与不受信PL/Python 2语言之间的转换"}
-- {name: "plpython2u", cat: LANG, pkg: false, stars: 22748, desc: "历史上的不可信PL/Python 2过程语言"}
-- {name: "plpythonu", cat: LANG, pkg: false, stars: 22748, desc: "历史上的不可信PL/Python过程语言"}
-- {name: "omnidb_plugin", cat: LANG, pkg: false, stars: 3280, desc: "在OmniDB中启用PL/pgSQL调试器的PostgreSQL插件"}
-- {name: "plcoffee", cat: LANG, pkg: false, stars: 2057, desc: "基于 PL/v8 运行时编译并执行 CoffeeScript 的 PostgreSQL 过程语言"}
-- {name: "plls", cat: LANG, pkg: false, stars: 2057, desc: "基于 PL/v8 运行时编译并执行 LiveScript 的 PostgreSQL 过程语言"}
-- {name: "plv8", cat: LANG, pkg: true, stars: 2057, desc: "PL/JavaScript (v8) 可信过程程序语言"}
-- {name: "plrust", cat: LANG, pkg: false, stars: 1407, desc: "将 Rust 函数编译为原生代码的 PostgreSQL 过程语言，可选用 postgrestd 提供受信沙箱。"}
-- {name: "pgtap", cat: LANG, pkg: true, stars: 1175, desc: "PostgreSQL单元测试框架"}
-- {name: "plpgsql_check", cat: LANG, pkg: true, stars: 786, desc: "PL/pgSQL 函数的附加校验、性能分析与诊断工具"}
+- {name: "jsonb_plpython2u", cat: LANG, pkg: false, stars: 23008, desc: "历史上的jsonb与不受信PL/Python 2语言之间的转换"}
+- {name: "plpython2u", cat: LANG, pkg: false, stars: 23008, desc: "历史上的不可信PL/Python 2过程语言"}
+- {name: "plpythonu", cat: LANG, pkg: false, stars: 23008, desc: "历史上的不可信PL/Python过程语言"}
+- {name: "omnidb_plugin", cat: LANG, pkg: false, stars: 3277, desc: "在OmniDB中启用PL/pgSQL调试器的PostgreSQL插件"}
+- {name: "plcoffee", cat: LANG, pkg: false, stars: 2062, desc: "基于 PL/v8 运行时编译并执行 CoffeeScript 的 PostgreSQL 过程语言"}
+- {name: "plls", cat: LANG, pkg: false, stars: 2062, desc: "基于 PL/v8 运行时编译并执行 LiveScript 的 PostgreSQL 过程语言"}
+- {name: "plv8", cat: LANG, pkg: true, stars: 2062, desc: "PL/JavaScript (v8) 可信过程程序语言"}
+- {name: "plrust", cat: LANG, pkg: false, stars: 1408, desc: "将 Rust 函数编译为原生代码的 PostgreSQL 过程语言，可选用 postgrestd 提供受信沙箱。"}
+- {name: "pgtap", cat: LANG, pkg: true, stars: 1178, desc: "PostgreSQL单元测试框架"}
+- {name: "plpgsql_check", cat: LANG, pkg: true, stars: 789, desc: "PL/pgSQL 函数的附加校验、性能分析与诊断工具"}
 - {name: "plprql", cat: LANG, pkg: true, stars: 476, desc: "在PostgreSQL使用PRQL——管线式关系查询语言"}
 - {name: "wasm", cat: LANG, pkg: false, stars: 430, desc: "在 PostgreSQL 中运行 WebAssembly 二进制模块"}
 - {name: "pg_tle", cat: LANG, pkg: true, stars: 414, desc: "AWS 可信语言扩展"}
-- {name: "pg_regresql", cat: LANG, pkg: true, stars: 395, desc: "用 pg_class 统计信息替代物理文件大小参与查询规划"}
+- {name: "pg_regresql", cat: LANG, pkg: true, stars: 394, desc: "用 pg_class 统计信息替代物理文件大小参与查询规划"}
 - {name: "pljava", cat: LANG, pkg: true, stars: 270, desc: "Java 程序语言"}
-- {name: "pljs", cat: LANG, pkg: true, stars: 227, desc: "PL/JS 可信过程程序语言"}
+- {name: "pljs", cat: LANG, pkg: true, stars: 230, desc: "PL/JS 可信过程程序语言"}
 - {name: "plsh", cat: LANG, pkg: true, stars: 177, desc: "PL/sh 程序语言"}
 - {name: "pldotnet", cat: LANG, pkg: false, stars: 166, desc: "通过 .NET 为 PostgreSQL 提供 C# 与 F# 过程语言。"}
 - {name: "hstore_pllua", cat: LANG, pkg: true, stars: 161, desc: "Lua 程序语言的Hstore适配扩展"}
@@ -1119,18 +1119,18 @@
 - {name: "pgprolog", cat: LANG, pkg: false, stars: 134, desc: "pgprolog 是一个基于 pgrx、内嵌 Scryer Prolog 的 PostgreSQL Prolog 过程语言处理器。"}
 - {name: "plr", cat: LANG, pkg: true, stars: 129, desc: "从数据库中加载R语言解释器并执行R脚本"}
 - {name: "plprofiler", cat: LANG, pkg: true, stars: 104, desc: "剖析 PL/pgSQL 函数"}
-- {name: "pldbgapi", cat: LANG, pkg: true, stars: 95, desc: "用于调试 PL/pgSQL 函数的服务器端支持"}
+- {name: "pldbgapi", cat: LANG, pkg: true, stars: 97, desc: "用于调试 PL/pgSQL 函数的服务器端支持"}
+- {name: "plmustache", cat: LANG, pkg: false, stars: 57, desc: "通过受信任过程语言在 PostgreSQL 函数中渲染 Mustache 模板。"}
 - {name: "bytea_plphp", cat: LANG, pkg: false, stars: 56, desc: "在 bytea 与 PL/php 二进制安全 PHP 字符串之间转换"}
 - {name: "hstore_plphp", cat: LANG, pkg: false, stars: 56, desc: "在 hstore 与 PL/php 的 PHP 关联数组之间转换"}
 - {name: "jsonb_plphp", cat: LANG, pkg: false, stars: 56, desc: "在 jsonb 与 PL/php 原生 PHP 值之间转换"}
-- {name: "plmustache", cat: LANG, pkg: false, stars: 56, desc: "通过受信任过程语言在 PostgreSQL 函数中渲染 Mustache 模板。"}
 - {name: "plphp", cat: LANG, pkg: true, stars: 56, desc: "将 PHP 8 嵌入 PostgreSQL，提供非可信过程语言"}
 - {name: "plsci", cat: LANG, pkg: false, stars: 49, desc: "Clojure通过SCI处理的PostgreSQL过程语言"}
 - {name: "hstore_plruby", cat: LANG, pkg: true, stars: 36, desc: "在 hstore 与 PL/Ruby 的 Ruby Hash 之间转换"}
 - {name: "jsonb_plruby", cat: LANG, pkg: true, stars: 36, desc: "在 jsonb 与 PL/Ruby 原生 Ruby 数据之间转换"}
 - {name: "ltree_plruby", cat: LANG, pkg: true, stars: 36, desc: "在 ltree 与 PL/Ruby 的 Ruby Array 之间转换"}
 - {name: "plruby", cat: LANG, pkg: true, stars: 36, desc: "将 MRI Ruby 嵌入 PostgreSQL，提供非可信过程语言"}
-- {name: "plx", cat: LANG, pkg: true, stars: 34, desc: "将多种过程语言方言转译为 PL/pgSQL"}
+- {name: "plx", cat: LANG, pkg: true, stars: 35, desc: "将多种过程语言方言转译为 PL/pgSQL"}
 - {name: "plparrot", cat: LANG, pkg: false, stars: 27, desc: "Parrot虚拟机和Rakudo Perl 6作为PostgreSQL过程语言"}
 - {name: "faker", cat: LANG, pkg: true, stars: 24, desc: "插入生成的测试伪造数据，Python库的包装"}
 - {name: "plxslt", cat: LANG, pkg: true, stars: 20, desc: "XSLT 存储过程语言"}
@@ -1139,7 +1139,7 @@
 - {name: "plmruby", cat: LANG, pkg: false, stars: 11, desc: "在嵌入式 mruby 运行时中执行标量、集合返回、内联与触发器函数"}
 - {name: "slowjit", cat: LANG, pkg: false, stars: 11, desc: "演示如何为PostgreSQL实现JIT提供程序"}
 - {name: "lambda", cat: LANG, pkg: false, stars: 10, desc: "Postgres Lambda函数"}
-- {name: "pg_typescript", cat: LANG, pkg: false, stars: 9, desc: "基于 Deno/V8 的 PostgreSQL TypeScript 和 JavaScript 过程语言扩展。"}
+- {name: "pg_typescript", cat: LANG, pkg: false, stars: 10, desc: "基于 Deno/V8 的 PostgreSQL TypeScript 和 JavaScript 过程语言扩展。"}
 - {name: "dbt2", cat: LANG, pkg: true, stars: 8, desc: "OSDL-DBT-2 测试组件"}
 - {name: "erlang_cnode", cat: LANG, pkg: false, stars: 8, desc: "将 PostgreSQL 会话连接到 Erlang 或 Elixir 节点的 C-node 桥接扩展。"}
 - {name: "omnidb_plpgsql_debugger", cat: LANG, pkg: false, stars: 8, desc: "用于在 OmniDB 中启用 PL/pgSQL 调试器的 PostgreSQL 扩展。"}
@@ -1199,23 +1199,23 @@
 - {name: "plts", cat: LANG, pkg: false, stars: 0, desc: "TypeScript 与 JavaScript 过程语言及制品运行时"}
 - {name: "spl_check", cat: LANG, pkg: false, stars: 0, desc: "对 EPAS SPL 与 PL/pgSQL 例程进行静态检查。"}
 - {name: "stopgap", cat: LANG, pkg: false, stars: 0, desc: "基于 PLTS 管理 TypeScript/JavaScript 函数包版本、部署、激活与回滚的 pgrx 扩展。"}
-- {name: "pglite_fusion", cat: TYPE, pkg: true, stars: 833, desc: "在PG表中嵌入SQLite数据库作为数据类型"}
+- {name: "pglite_fusion", cat: TYPE, pkg: true, stars: 834, desc: "在PG表中嵌入SQLite数据库作为数据类型"}
 - {name: "uuid47", cat: TYPE, pkg: false, stars: 749, desc: "以 UUIDv7 存储并通过密钥输出 UUIDv4 外观的类型"}
-- {name: "automerge", cat: TYPE, pkg: false, stars: 648, desc: "Postgres实验性CRDT支持"}
+- {name: "automerge", cat: TYPE, pkg: false, stars: 649, desc: "Postgres实验性CRDT支持"}
 - {name: "zson", cat: TYPE, pkg: false, stars: 570, desc: "基于训练字典压缩、支持透明类型转换与 JSONB 操作符的 JSONB 兼容类型。"}
 - {name: "uint", cat: TYPE, pkg: true, stars: 343, desc: "无符号整型数据类型"}
 - {name: "uri", cat: TYPE, pkg: true, stars: 323, desc: "URI数据类型"}
-- {name: "roaringbitmap", cat: TYPE, pkg: true, stars: 291, desc: "支持RoaringBitmap数据类型"}
+- {name: "roaringbitmap", cat: TYPE, pkg: true, stars: 293, desc: "支持RoaringBitmap数据类型"}
 - {name: "unit", cat: TYPE, pkg: true, stars: 281, desc: "SI 国标单位扩展"}
 - {name: "pg_rational", cat: TYPE, pkg: true, stars: 257, desc: "以两个 32 位整数（分子/分母）表示的精确分数类型"}
 - {name: "pgpdf", cat: TYPE, pkg: true, stars: 228, desc: "PDF数据类型，管理函数与全文检索"}
 - {name: "pgfaceting", cat: TYPE, pkg: true, stars: 184, desc: "使用倒排索引的高速切面查询"}
-- {name: "pg_rrule", cat: TYPE, pkg: true, stars: 176, desc: "日历重复规则RRULE数据类型"}
+- {name: "pg_rrule", cat: TYPE, pkg: true, stars: 177, desc: "日历重复规则RRULE数据类型"}
 - {name: "semver", cat: TYPE, pkg: true, stars: 171, desc: "语义版本号数据类型"}
-- {name: "ip4r", cat: TYPE, pkg: true, stars: 166, desc: "PostgreSQL 的 IPv4/v6 和 IPv4/v6 范围索引类型"}
-- {name: "pgcalendar", cat: TYPE, pkg: true, stars: 141, desc: "为 PostgreSQL 提供循环日程、投影与例外处理的日历扩展"}
+- {name: "ip4r", cat: TYPE, pkg: true, stars: 165, desc: "PostgreSQL 的 IPv4/v6 和 IPv4/v6 范围索引类型"}
+- {name: "pgcalendar", cat: TYPE, pkg: true, stars: 142, desc: "为 PostgreSQL 提供循环日程、投影与例外处理的日历扩展"}
 - {name: "postpic", cat: TYPE, pkg: false, stars: 137, desc: "PostPic 为 PostgreSQL 提供基于 GraphicsMagick 的图像类型、SQL 图像处理与元数据函数，以及导入/导出工具。"}
-- {name: "timestamp9", cat: TYPE, pkg: true, stars: 125, desc: "纳秒分辨率时间戳"}
+- {name: "timestamp9", cat: TYPE, pkg: true, stars: 127, desc: "纳秒分辨率时间戳"}
 - {name: "prefix", cat: TYPE, pkg: true, stars: 106, desc: "前缀范围（prefix_range）数据类型，支持 GiST 前缀匹配"}
 - {name: "pgbson", cat: TYPE, pkg: true, stars: 103, desc: "为 PostgreSQL 提供 BSON 数据类型及访问函数"}
 - {name: "pg_libphonenumber", cat: TYPE, pkg: false, stars: 96, desc: "提供由 Google libphonenumber 支持的紧凑电话号码类型和解析函数。"}
@@ -1226,8 +1226,8 @@
 - {name: "fixeddecimal", cat: TYPE, pkg: false, stars: 36, desc: "fixeddecimal：提供高性能固定精度 decimal 类型的 PostgreSQL 扩展。"}
 - {name: "istore", cat: TYPE, pkg: true, stars: 35, desc: "支持算术、聚合与 GIN 索引的整数键值类型"}
 - {name: "postgres_web3", cat: TYPE, pkg: false, stars: 33, desc: "postgres_web3 为 PostgreSQL 提供面向 Web3 的优化类型与运算符，包括 128/256 位有符号和无符号整数以及 160/256 位十六进制值。"}
-- {name: "pgmp", cat: TYPE, pkg: true, stars: 31, desc: "多精度算术扩展"}
-- {name: "uint128", cat: TYPE, pkg: true, stars: 29, desc: "原生128位无符号整型数据类型"}
+- {name: "pgmp", cat: TYPE, pkg: true, stars: 32, desc: "多精度算术扩展"}
+- {name: "uint128", cat: TYPE, pkg: true, stars: 30, desc: "原生128位无符号整型数据类型"}
 - {name: "tinyint", cat: TYPE, pkg: false, stars: 28, desc: "一字节有符号整数类型，提供算术、类型转换、聚合以及 B-tree、哈希和 GIN 操作符类。"}
 - {name: "pg_sphere", cat: TYPE, pkg: true, stars: 26, desc: "球面对象函数、运算符与索引支持"}
 - {name: "collection", cat: TYPE, pkg: true, stars: 24, desc: "面向高性能 PL/pgSQL 工作流的关联数组数据类型"}
@@ -1242,7 +1242,7 @@
 - {name: "varint", cat: TYPE, pkg: false, stars: 15, desc: "一种节省磁盘空间的有符号和无符号64位整数编码方案"}
 - {name: "libversion", cat: TYPE, pkg: false, stars: 14, desc: "通过 libversion 提供版本字符串比较函数和 versiontext 类型。"}
 - {name: "crockford", cat: TYPE, pkg: false, stars: 13, desc: "提供 Crockford Base32 编码的无符号整数数据类型。"}
-- {name: "iban", cat: TYPE, pkg: true, stars: 12, desc: "为 PostgreSQL 提供 IBAN 数据类型和国际银行账号校验函数。"}
+- {name: "iban", cat: TYPE, pkg: true, stars: 12, desc: "国际银行账号类型，支持格式与校验位验证"}
 - {name: "pair", cat: TYPE, pkg: false, stars: 12, desc: "pair：为 PostgreSQL 提供键值对数据类型。"}
 - {name: "inetrange", cat: TYPE, pkg: false, stars: 11, desc: "面向 PostgreSQL inet 地址的范围类型，支持范围运算符与 GiST 索引。"}
 - {name: "l10n_table_dependent_extension", cat: TYPE, pkg: true, stars: 11, desc: "PostgreSQL l10n 工具包"}
@@ -1253,7 +1253,7 @@
 - {name: "elements", cat: TYPE, pkg: false, stars: 10, desc: "通过 pgrx 将化学元素与同位素元数据暴露为 PostgreSQL 枚举类型。"}
 - {name: "iso_codes", cat: TYPE, pkg: false, stars: 10, desc: "基于 pgrx 的 ISO 国家代码枚举/数据类型扩展，并提供 Rust、Diesel 与 PostgreSQL 集成。"}
 - {name: "media_types", cat: TYPE, pkg: false, stars: 10, desc: "用于 PostgreSQL 的强类型 MIME 媒体类型数据类型。"}
-- {name: "molecular_formulas", cat: TYPE, pkg: false, stars: 10, desc: "分子式解析器和 PostgreSQL 强类型数据类型。"}
+- {name: "molecular_formulas", cat: TYPE, pkg: false, stars: 10, desc: "验证分子式文本并生成元素检索键。"}
 - {name: "pgsql_rrule", cat: TYPE, pkg: false, stars: 10, desc: "pgsql_rrule 提供纯 SQL 的 PostgreSQL 数据类型与函数，用于解析并展开 RFC 5545 重复规则。"}
 - {name: "country", cat: TYPE, pkg: true, stars: 9, desc: "国家代码数据类型，遵循ISO 3166-1标准"}
 - {name: "datalink", cat: TYPE, pkg: false, stars: 9, desc: "实现 SQL/MED DATALINK 数据类型与函数，用于受控访问 PostgreSQL 外部文件"}
@@ -1344,6 +1344,7 @@
 - {name: "pg_iban", cat: TYPE, pkg: false, stars: 1, desc: "提供IBAN数据类型和校验函数的PostgreSQL扩展"}
 - {name: "pg_lexo", cat: TYPE, pkg: true, stars: 1, desc: "用于列表插入与重排的字典序位置类型"}
 - {name: "pg_msgpack", cat: TYPE, pkg: false, stars: 1, desc: "pg_msgpack：提供 MessagePack 数据类型、JSON/bytea 转换和访问操作符的 PostgreSQL 扩展。"}
+- {name: "pg_nanoid", cat: TYPE, pkg: false, stars: 1, desc: "为 PostgreSQL 增加 NanoID 类型及 NanoID 生成函数。"}
 - {name: "pg_nanp", cat: TYPE, pkg: false, stars: 1, desc: "用于校验并统一格式化北美号码规划电话号码的 PostgreSQL 数据类型"}
 - {name: "pg_postal_code_ca", cat: TYPE, pkg: false, stars: 1, desc: "高效校验、规范格式化并支持 B-tree 排序的加拿大邮政编码类型。"}
 - {name: "pg_prob", cat: TYPE, pkg: false, stars: 1, desc: "在 PostgreSQL 中提供概率分布数据类型、概率运算与 Monte Carlo 模拟。"}
@@ -1399,7 +1400,6 @@
 - {name: "pg_french_datatypes", cat: TYPE, pkg: false, stars: 0, desc: "法国中心化数据类型"}
 - {name: "pg_hlc", cat: TYPE, pkg: false, stars: 0, desc: "用Rust实现的与Dart CRDT库兼容的PostgreSQL HLC（混合逻辑时钟）扩展"}
 - {name: "pg_measure", cat: TYPE, pkg: false, stars: 0, desc: "AlohaDB：附带单位、不确定度与溯源信息的测量值"}
-- {name: "pg_nanoid", cat: TYPE, pkg: false, stars: 0, desc: "为 PostgreSQL 增加 NanoID 类型及 NanoID 生成函数。"}
 - {name: "pg_nanotime", cat: TYPE, pkg: true, stars: 0, desc: "纳秒时间戳与固定时长间隔类型"}
 - {name: "pg_ndarray", cat: TYPE, pkg: false, stars: 0, desc: "AlohaDB：分块压缩的多维数组"}
 - {name: "pg_phonenumber", cat: TYPE, pkg: false, stars: 0, desc: "C++ libphonenumber支持的电话类型、等值运算符和区域辅助函数"}
@@ -1409,7 +1409,7 @@
 - {name: "pg_smolid", cat: TYPE, pkg: false, stars: 0, desc: "为 PostgreSQL 添加 smolid 类型及辅助函数的 pgrx 扩展。"}
 - {name: "pg_temporal", cat: TYPE, pkg: false, stars: 0, desc: "为 PostgreSQL 增加 Temporal ZonedDateTime 时间值支持的 pgrx 扩展。"}
 - {name: "phone_number", cat: TYPE, pkg: false, stars: 0, desc: "phone_number 是一个基于 pgrx 的 PostgreSQL 移动电话号码数据类型，并提供随机号码生成函数。"}
-- {name: "postcode", cat: TYPE, pkg: true, stars: 0, desc: "提供紧凑英国邮编及国际 postal_code 类型，支持校验与索引前缀搜索"}
+- {name: "postcode", cat: TYPE, pkg: true, stars: 0, desc: "英国及国际邮编类型，支持格式校验和前缀索引查询"}
 - {name: "postgres_security", cat: TYPE, pkg: false, stars: 0, desc: "定义一个复制 PostgreSQL text 存储与输入输出行为的模式内文本类型"}
 - {name: "ppm", cat: TYPE, pkg: false, stars: 0, desc: "实验性的 PPM 压缩文本数据类型"}
 - {name: "rgb", cat: TYPE, pkg: false, stars: 0, desc: "支持GiST索引的RGB颜色数据类型"}
@@ -1425,28 +1425,28 @@
 - {name: "ulid", cat: TYPE, pkg: false, stars: 0, desc: "内嵌的 pgrx ULID 类型、生成器与转换函数"}
 - {name: "utinyint", cat: TYPE, pkg: false, stars: 0, desc: "为 PostgreSQL 提供 1 字节无符号整数类型，以及与 smallint、integer 和 boolean 的类型转换。"}
 - {name: "xml2", cat: TYPE, pkg: true, stars: 0, desc: "XPath 查询和 XSLT"}
-- {name: "http", cat: UTIL, pkg: true, stars: 1606, desc: "HTTP客户端，允许在数据库内收发HTTP请求 (supabase)"}
-- {name: "gms_compress", cat: UTIL, pkg: false, stars: 794, desc: "面向 RAW 与 BLOB 值的 openGauss 压缩工具"}
+- {name: "http", cat: UTIL, pkg: true, stars: 1608, desc: "HTTP客户端，允许在数据库内收发HTTP请求 (supabase)"}
+- {name: "gms_compress", cat: UTIL, pkg: false, stars: 797, desc: "面向 RAW 与 BLOB 值的 openGauss 压缩工具"}
 - {name: "pgjwt", cat: UTIL, pkg: true, stars: 441, desc: "JSON Web Token API 的PG实现 (supabase)"}
-- {name: "pg_net", cat: UTIL, pkg: true, stars: 376, desc: "用 SQL 进行异步非阻塞HTTP/HTTPS 请求的扩展 (supabase)"}
+- {name: "pg_net", cat: UTIL, pkg: true, stars: 379, desc: "用 SQL 进行异步非阻塞HTTP/HTTPS 请求的扩展 (supabase)"}
 - {name: "compression_test", cat: UTIL, pkg: false, stars: 349, desc: "用于实验 PostgreSQL pglz 压缩的后端工具函数"}
 - {name: "pgmpc", cat: UTIL, pkg: false, stars: 349, desc: "PostgreSQL的mpd客户端"}
 - {name: "pgjq", cat: UTIL, pkg: true, stars: 204, desc: "在Postgres中使用jq查询JSON"}
 - {name: "postgres_protobuf", cat: UTIL, pkg: false, stars: 132, desc: "postgres_protobuf 提供 C++ 函数，用于查询以 bytea 存储的 Protobuf，并在 Protocol Buffers 与其 JSON 表示之间转换。"}
 - {name: "gzip", cat: UTIL, pkg: true, stars: 88, desc: "使用SQL执行Gzip压缩与解压缩"}
-- {name: "pg_curl", cat: UTIL, pkg: true, stars: 71, desc: "封装CURL，执行各种用URL传输数据的操作"}
+- {name: "pg_curl", cat: UTIL, pkg: true, stars: 72, desc: "封装CURL，执行各种用URL传输数据的操作"}
 - {name: "pg_render", cat: UTIL, pkg: true, stars: 66, desc: "使用SQL渲染HTML页面"}
 - {name: "pg_protobuf", cat: UTIL, pkg: true, stars: 64, desc: "提供Protobuf函数支持"}
 - {name: "pg_primal", cat: UTIL, pkg: false, stars: 63, desc: "pg_primal：Primal Nostr 缓存服务器使用的 PostgreSQL 数据库扩展。"}
 - {name: "hashlib", cat: UTIL, pkg: true, stars: 58, desc: "稳定哈希函数包"}
 - {name: "emoji", cat: UTIL, pkg: false, stars: 56, desc: "emoji：为 PostgreSQL 提供 Pure SQL PostgreSQL 扩展 to encode and decode bytea/text as emoji。"}
-- {name: "external_file", cat: UTIL, pkg: true, stars: 52, desc: "通过 PostgreSQL 函数访问服务器端外部文件"}
+- {name: "external_file", cat: UTIL, pkg: true, stars: 53, desc: "通过 PostgreSQL 函数访问服务器端外部文件"}
 - {name: "url_encode", cat: UTIL, pkg: true, stars: 52, desc: "提供URL编码解码函数"}
 - {name: "zstd", cat: UTIL, pkg: true, stars: 43, desc: "ZSTD压缩解压缩函数包"}
 - {name: "texcaller", cat: UTIL, pkg: false, stars: 37, desc: "在 PostgreSQL 中将 TeX 或 LaTeX 源文档转换为 DVI 或 PDF 的函数。"}
 - {name: "icu_ext", cat: UTIL, pkg: true, stars: 35, desc: "访问ICU库提供的函数"}
 - {name: "pg_headerkit", cat: UTIL, pkg: false, stars: 35, desc: "在数据库函数中读取 PostgREST 请求头的 PostgreSQL SQL 函数集合"}
-- {name: "pgproto", cat: UTIL, pkg: true, stars: 33, desc: "原生 Protobuf 解析、修改、索引与 JSON 转换支持"}
+- {name: "pgproto", cat: UTIL, pkg: true, stars: 34, desc: "原生 Protobuf 解析、修改、索引与 JSON 转换支持"}
 - {name: "pgpcre", cat: UTIL, pkg: true, stars: 30, desc: "PCRE/Perl风格的正则表达式支持"}
 - {name: "pg_ibc_0_1", cat: UTIL, pkg: false, stars: 25, desc: "用于解码和处理 IBC 协议数据类型的 PostgreSQL 扩展"}
 - {name: "sparql", cat: UTIL, pkg: true, stars: 23, desc: "使用SQL查询SPARQL数据源"}
@@ -1457,8 +1457,8 @@
 - {name: "pgtier", cat: UTIL, pkg: false, stars: 20, desc: "为实验性 sched_ext 调度器分配 Linux cgroup 层级"}
 - {name: "mumak", cat: UTIL, pkg: false, stars: 19, desc: "mumak：通用类 PostgreSQL 扩展；上游说明为“Cardano CBOR parser”。"}
 - {name: "pgsocket", cat: UTIL, pkg: false, stars: 19, desc: "从 PostgreSQL 函数向 TCP/IP 套接字发送字节，并可读取响应。"}
+- {name: "pg-gvm", cat: UTIL, pkg: false, stars: 17, desc: "为 Greenbone 漏洞管理守护进程提供 PostgreSQL 实用函数。"}
 - {name: "pgqr", cat: UTIL, pkg: true, stars: 17, desc: "从数据库中直接生成QR二维码"}
-- {name: "pg-gvm", cat: UTIL, pkg: false, stars: 16, desc: "为 Greenbone 漏洞管理守护进程提供 PostgreSQL 实用函数。"}
 - {name: "foreign_table_exposer", cat: UTIL, pkg: false, stars: 15, desc: "让基于系统目录发现表的客户端把外部表识别为普通表。"}
 - {name: "pguecc", cat: UTIL, pkg: true, stars: 15, desc: "PostgreSQL的uECC绑定，椭圆曲线加解密函数包"}
 - {name: "hostname", cat: UTIL, pkg: false, stars: 13, desc: "返回 PostgreSQL 服务器的主机名。"}
@@ -1494,6 +1494,7 @@
 - {name: "ddl_historization", cat: UTIL, pkg: true, stars: 4, desc: "用SQL将所有DDL变更写入到数据库表中"}
 - {name: "musicbrainz_collate", cat: UTIL, pkg: false, stars: 4, desc: "musicbrainz_collate：为 PostgreSQL 提供基于 Unicode Collation Algorithm 的排序键函数。"}
 - {name: "pg_mupdf", cat: UTIL, pkg: false, stars: 4, desc: "pg_mupdf：基于 MuPDF 在 PostgreSQL 中将 HTML 转换为 PDF。"}
+- {name: "pg_relation_sql", cat: UTIL, pkg: true, stars: 4, desc: "根据 PostgreSQL 外键生成可内联的关系导航 SQL 函数"}
 - {name: "pg_utility_trigger_functions", cat: UTIL, pkg: false, stars: 4, desc: "辅助触发函数，由作者用于多个PostgreSQL项目"}
 - {name: "pgcurl", cat: UTIL, pkg: false, stars: 4, desc: "pgcurl：数据集成类 PostgreSQL 扩展；上游说明为“Call curl from PostgreSQL”。"}
 - {name: "trunklet", cat: UTIL, pkg: false, stars: 4, desc: "Postgres模板系统。大象不用模板，它们使用trunklet！"}
@@ -1502,7 +1503,6 @@
 - {name: "formatbase", cat: UTIL, pkg: false, stars: 3, desc: "formatbase：函数工具类 PostgreSQL 扩展；上游说明为“C functions to format numbers and parse strings by numeric base”。"}
 - {name: "pg_gnuplot", cat: UTIL, pkg: false, stars: 3, desc: "使用GNUPlot绘制图形的PostgreSQL扩展"}
 - {name: "pg_idna", cat: UTIL, pkg: false, stars: 3, desc: "为 PostgreSQL 提供 WHATWG URL 标准的国际化域名转换函数"}
-- {name: "pg_relation_sql", cat: UTIL, pkg: true, stars: 3, desc: "根据 PostgreSQL 外键生成可内联的关系导航 SQL 函数"}
 - {name: "pg_retry", cat: UTIL, pkg: true, stars: 3, desc: "在临时错误中使用指数退避重试语句"}
 - {name: "pgcompress", cat: UTIL, pkg: false, stars: 3, desc: "pgcompress：提供用于 use with bytea and text 的 Provides deflate and inflate and gzip函数。"}
 - {name: "pglock", cat: UTIL, pkg: true, stars: 3, desc: "在 PostgreSQL 内实现轻量级分布式锁服务"}
@@ -1591,28 +1591,29 @@
 - {name: "snout_net", cat: UTIL, pkg: false, stars: 0, desc: "通过后台工作进程异步发送 PostgreSQL 中排队的 HTTP 请求"}
 - {name: "version_check", cat: UTIL, pkg: false, stars: 0, desc: "检查 PostgreSQL 主版本的专用谓词函数。"}
 - {name: "visualizing_aggregates", cat: UTIL, pkg: false, stars: 0, desc: "实验性的聚合可视化与 CodePen 图表函数"}
-- {name: "pgx_ulid", cat: FUNC, pkg: true, stars: 502, desc: "ULID数据类型与函数"}
-- {name: "pg_uuidv7", cat: FUNC, pkg: true, stars: 428, desc: "UUIDv7 支持"}
+- {name: "varbitx", cat: FUNC, pkg: false, stars: 3213, desc: "位串切片、修改与计数函数"}
+- {name: "pgx_ulid", cat: FUNC, pkg: true, stars: 504, desc: "ULID数据类型与函数"}
+- {name: "pg_uuidv7", cat: FUNC, pkg: true, stars: 429, desc: "UUIDv7 支持"}
 - {name: "pg_idkit", cat: FUNC, pkg: true, stars: 424, desc: "生成各式各样的唯一标识符：UUIDv6, ULID, KSUID"}
 - {name: "uuid_v7", cat: FUNC, pkg: false, stars: 414, desc: "用 PL/Rust 生成及解析带时间戳 UUID v7 的可信语言扩展示例"}
-- {name: "db_assist", cat: FUNC, pkg: false, stars: 386, desc: "提供 hello_db_assist 函数的最小化 pgrx 培训示例扩展。"}
+- {name: "db_assist", cat: FUNC, pkg: false, stars: 385, desc: "提供 hello_db_assist 函数的最小化 pgrx 培训示例扩展。"}
 - {name: "pg_hashids", cat: FUNC, pkg: true, stars: 324, desc: "加盐将整型ID转为短字符串ID"}
 - {name: "sequential_uuids", cat: FUNC, pkg: true, stars: 311, desc: "生成连续生成的UUID"}
 - {name: "topn", cat: FUNC, pkg: true, stars: 249, desc: "top-n JSONB 的类型"}
 - {name: "pg_blkchain", cat: FUNC, pkg: false, stars: 238, desc: "为 PostgreSQL 提供 Bitcoin 区块链解析和辅助函数的 C 扩展。"}
-- {name: "tagext", cat: FUNC, pkg: false, stars: 160, desc: "标签编程示例扩展"}
-- {name: "tofu_worker_clock", cat: FUNC, pkg: false, stars: 151, desc: "为 ToFu 提供共享单调工作租约时钟与服务端纪元"}
+- {name: "tagext", cat: FUNC, pkg: false, stars: 159, desc: "标签编程示例扩展"}
+- {name: "tofu_worker_clock", cat: FUNC, pkg: false, stars: 152, desc: "为 ToFu 提供共享单调工作租约时钟与服务端纪元"}
 - {name: "tuid", cat: FUNC, pkg: false, stars: 114, desc: "tuid数据类型"}
 - {name: "pg_sqids", cat: FUNC, pkg: false, stars: 106, desc: "在 PostgreSQL 中将数字编码为短小且适合 URL 的 Sqids，并支持解码"}
 - {name: "uuidv7-sql", cat: FUNC, pkg: false, stars: 104, desc: "用于生成、解析和转换 UUID v7 的纯 SQL 与 PL/pgSQL 函数。"}
 - {name: "eva_pg", cat: FUNC, pkg: false, stars: 103, desc: "EVA ICS 工业物联网平台的 pgrx PostgreSQL 扩展。"}
-- {name: "snowflake", cat: FUNC, pkg: true, stars: 102, desc: "Snowflake 风格 64 位 ID 生成与序列工具"}
+- {name: "snowflake", cat: FUNC, pkg: true, stars: 103, desc: "Snowflake 风格 64 位 ID 生成与序列工具"}
 - {name: "tdigest", cat: FUNC, pkg: true, stars: 98, desc: "tdigest 聚合函数"}
 - {name: "datasketches", cat: FUNC, pkg: true, stars: 95, desc: "PostgreSQL 近似分析摘要数据结构与聚合函数"}
 - {name: "count_distinct", cat: FUNC, pkg: true, stars: 80, desc: "COUNT(DISTINCT …) 聚合的替代方案"}
-- {name: "uids", cat: FUNC, pkg: false, stars: 76, desc: "为 PostgreSQL 生成 UUIDv6/v7、ULID、KSUID、NanoID、TypeID、CUID2 等多种唯一标识符。"}
-- {name: "gp_array_agg", cat: FUNC, pkg: false, stars: 64, desc: "Greenplum 并行数组聚合扩展"}
-- {name: "gp_percentile_agg", cat: FUNC, pkg: false, stars: 64, desc: "Greenplum 优化器的有序集聚合支持"}
+- {name: "uids", cat: FUNC, pkg: false, stars: 77, desc: "为 PostgreSQL 生成 UUIDv6/v7、ULID、KSUID、NanoID、TypeID、CUID2 等多种唯一标识符。"}
+- {name: "gp_array_agg", cat: FUNC, pkg: false, stars: 65, desc: "Greenplum 并行数组聚合扩展"}
+- {name: "gp_percentile_agg", cat: FUNC, pkg: false, stars: 65, desc: "Greenplum 优化器的有序集聚合支持"}
 - {name: "pg_ulid", cat: FUNC, pkg: false, stars: 61, desc: "通过 C 函数在 PostgreSQL 中生成 ULID 字符串。"}
 - {name: "aggs_for_arrays", cat: FUNC, pkg: true, stars: 50, desc: "计算数组聚合统计值的函数包"}
 - {name: "permuteseq", cat: FUNC, pkg: true, stars: 39, desc: "伪随机数ID置换生成器"}
@@ -1628,9 +1629,9 @@
 - {name: "launchql-faker", cat: FUNC, pkg: false, stars: 32, desc: "历史 SQL 测试数据生成器"}
 - {name: "extra_window_functions", cat: FUNC, pkg: true, stars: 31, desc: "额外的窗口函数"}
 - {name: "pg_xid", cat: FUNC, pkg: false, stars: 31, desc: "pg_xid：提供 xid 与 xid_encoded 函数的 PostgreSQL 扩展。"}
+- {name: "typeid", cat: FUNC, pkg: true, stars: 30, desc: "PG原生TypeID类型与函数"}
 - {name: "financial", cat: FUNC, pkg: true, stars: 29, desc: "金融领域聚合函数"}
 - {name: "pg_csv", cat: FUNC, pkg: true, stars: 29, desc: "灵活的CSV聚合处理函数"}
-- {name: "typeid", cat: FUNC, pkg: true, stars: 29, desc: "PG原生TypeID类型与函数"}
 - {name: "argm", cat: FUNC, pkg: true, stars: 27, desc: "提供 argmax、argmin 与 anyold 聚合函数"}
 - {name: "jsonb_deep_sum", cat: FUNC, pkg: false, stars: 26, desc: "递归相加 JSONB 对象中的数值，并提供 jsonb_deep_sum 聚合函数。"}
 - {name: "range_agg", cat: FUNC, pkg: false, stars: 26, desc: "range_agg：合并相邻或重叠的 PostgreSQL 范围值"}
@@ -1652,10 +1653,10 @@
 - {name: "acoustid", cat: FUNC, pkg: false, stars: 16, desc: "处理AcoustID指纹的PostgreSQL扩展"}
 - {name: "floatvec", cat: FUNC, pkg: true, stars: 16, desc: "数组类型数学运算扩展"}
 - {name: "pg_uuid_next", cat: FUNC, pkg: false, stars: 15, desc: "实现UUID v7和v8草案"}
+- {name: "clocks", cat: FUNC, pkg: false, stars: 12, desc: "CRDV 向量时钟与混合逻辑时钟的 C 辅助函数"}
 - {name: "pg_natural_sort_order", cat: FUNC, pkg: false, stars: 12, desc: "通过 C 语言归一化函数提供可用于索引的自然排序支持。"}
 - {name: "pg_url", cat: FUNC, pkg: false, stars: 12, desc: "实现URL处理方法的PostgreSQL扩展"}
 - {name: "weighted_mean", cat: FUNC, pkg: false, stars: 12, desc: "weighted_mean：提供按权重计算平均值的 PostgreSQL 聚合函数。"}
-- {name: "clocks", cat: FUNC, pkg: false, stars: 11, desc: "CRDV 向量时钟与混合逻辑时钟的 C 辅助函数"}
 - {name: "colors", cat: FUNC, pkg: false, stars: 11, desc: "用于计算 CIE L*a*b* 色彩空间感知色差的 C 函数"}
 - {name: "slugify", cat: FUNC, pkg: false, stars: 11, desc: "从字符串生成各种变体的插件"}
 - {name: "pg_testgen", cat: FUNC, pkg: false, stars: 10, desc: "为 PostgreSQL 开发生成随机整数、字符串及批量测试数据行"}
@@ -1684,6 +1685,7 @@
 - {name: "pg_accumulator", cat: FUNC, pkg: true, stars: 5, desc: "PostgreSQL 中用于余额与周转跟踪的累积寄存器"}
 - {name: "pg_hist", cat: FUNC, pkg: false, stars: 5, desc: "在 PostgreSQL 中快速计算一维或多维的加权与非加权直方图"}
 - {name: "pgfaker", cat: FUNC, pkg: false, stars: 5, desc: "为测试、性能测试和演示数据库生成公司、姓名、邮箱、电话等伪造数据的 pgrx 扩展。"}
+- {name: "pgquant", cat: FUNC, pkg: false, stars: 5, desc: "量化金融收益率、风险、波动率、协方差及因子构建"}
 - {name: "pltoolbox", cat: FUNC, pkg: false, stars: 5, desc: "为 PostgreSQL 存储过程提供字符串、日期、记录与位图集合等 C 工具函数。"}
 - {name: "xicor", cat: FUNC, pkg: true, stars: 5, desc: "在PG中计算XI相关系数"}
 - {name: "binvec", cat: FUNC, pkg: false, stars: 4, desc: "binvec：C 语言二进制向量聚合辅助扩展，将整数的 32 位表示累加到数值数组。"}
@@ -1694,7 +1696,6 @@
 - {name: "kissfft", cat: FUNC, pkg: false, stars: 4, desc: "kissfft：为 PostgreSQL 提供 Fast-Fourier transformer (fft)。"}
 - {name: "pg_ethopic", cat: FUNC, pkg: false, stars: 4, desc: "在 PostgreSQL 中格式化埃塞俄比亚历日期与数字。"}
 - {name: "pg_uuid", cat: FUNC, pkg: false, stars: 4, desc: "生成新UUID版本"}
-- {name: "pgquant", cat: FUNC, pkg: false, stars: 4, desc: "量化金融收益率、风险、波动率、协方差及因子构建"}
 - {name: "unnest_ordinality", cat: FUNC, pkg: false, stars: 4, desc: "将数组展开并为每个元素返回序号位置的旧版函数扩展。"}
 - {name: "vihash", cat: FUNC, pkg: false, stars: 4, desc: "提供版本无关的哈希函数。"}
 - {name: "base62", cat: FUNC, pkg: true, stars: 3, desc: "Base62编码解码扩展"}
@@ -1780,6 +1781,7 @@
 - {name: "pg_calcpi", cat: FUNC, pkg: false, stars: 1, desc: "使用 PL/pgSQL spigot 算法在 PostgreSQL 中计算圆周率数字。"}
 - {name: "pg_currency", cat: FUNC, pkg: false, stars: 1, desc: "币种目录与按日期记录的基准汇率。"}
 - {name: "pg_image", cat: FUNC, pkg: false, stars: 1, desc: "图像元数据、变换、感知哈希与可选 ONNX 推理。"}
+- {name: "pg_num2int_direct_comp", cat: FUNC, pkg: false, stars: 1, desc: "保持索引可用性的 numeric/float 与整数精确比较操作符。"}
 - {name: "pg_open_meteo", cat: FUNC, pkg: false, stars: 1, desc: "与 Open-Meteo 天气数据相关的 Rust/pgrx PostgreSQL 原型扩展。"}
 - {name: "pg_ortools", cat: FUNC, pkg: false, stars: 1, desc: "在 PostgreSQL 中调用 HiGHS MIP/LP 求解器进行约束优化，并支持可选异步执行。"}
 - {name: "pg_py_ext", cat: FUNC, pkg: false, stars: 1, desc: "使用PL/Python3U为PostgreSQL添加数字功能的扩展"}
@@ -1868,7 +1870,6 @@
 - {name: "pg_kalman", cat: FUNC, pkg: false, stars: 0, desc: "PostgreSQL卡尔曼滤波器扩展"}
 - {name: "pg_luhn", cat: FUNC, pkg: false, stars: 0, desc: "提供 Luhn 校验和、有效性验证与校验位生成功能。"}
 - {name: "pg_meritrank", cat: FUNC, pkg: false, stars: 0, desc: "计算并排名Postgres数据库中的Merit"}
-- {name: "pg_num2int_direct_comp", cat: FUNC, pkg: false, stars: 0, desc: "保持索引可用性的 numeric/float 与整数精确比较操作符。"}
 - {name: "pg_pagination", cat: FUNC, pkg: false, stars: 0, desc: "基于游标和偏移量的分页函数及JSON结果支持"}
 - {name: "pg_plpgsql_ext", cat: FUNC, pkg: false, stars: 0, desc: "包含PL/pgSQL函数以减数的PostgreSQL扩展"}
 - {name: "pg_row_hashes", cat: FUNC, pkg: false, stars: 0, desc: "使用 SeaHash 与 FarmHash 变体计算确定性的行指纹、校验值和 XOR 聚合。"}
@@ -1901,40 +1902,39 @@
 - {name: "unaccent", cat: FUNC, pkg: true, stars: 0, desc: "删除重音的文本搜索字典"}
 - {name: "utils", cat: FUNC, pkg: false, stars: 0, desc: "提供整数加法与乘法函数的极简 C 扩展示例。"}
 - {name: "uuid-ossp", cat: FUNC, pkg: true, stars: 0, desc: "生成通用唯一标识符（UUIDs）"}
-- {name: "varbitx", cat: FUNC, pkg: false, stars: 0, desc: "阿里云 ApsaraDB RDS for PostgreSQL 的位图函数扩展，为 varbit 增加切片、批量置位、位置查找和计数操作。"}
 - {name: "vectoragg", cat: FUNC, pkg: false, stars: 0, desc: "浮点数组区间求和、裁剪与降采样函数"}
 - {name: "verhoeff", cat: FUNC, pkg: false, stars: 0, desc: "实现Verhoeff算法的Postgres扩展"}
 - {name: "world", cat: FUNC, pkg: false, stars: 0, desc: "提供多语言 Hello World 问候函数的 pgrx 教程扩展。"}
+- {name: "pg_cron_preload", cat: ADMIN, pkg: false, stars: 3213, desc: "PolarDB 定时任务目录与缓存失效通知"}
 - {name: "polar_advisor", cat: ADMIN, pkg: false, stars: 3213, desc: "管理 PolarDB 维护窗口并筛选需要重建的索引"}
 - {name: "polar_parameter_manager", cat: ADMIN, pkg: false, stars: 3213, desc: "查询 PolarDB 参数配置及强制参数记录"}
 - {name: "polar_proxy_utils", cat: ADMIN, pkg: false, stars: 3213, desc: "保存和查询 PolarDB 代理路由策略"}
 - {name: "polar_resource_manager", cat: ADMIN, pkg: false, stars: 3213, desc: "在内存紧张时通过 PolarDB 后台进程回收会话内存"}
 - {name: "polar_worker", cat: ADMIN, pkg: false, stars: 3213, desc: "提供 PolarDB 后台维护进程和 SQL 压缩率估算"}
-- {name: "pg_cron_preload", cat: ADMIN, pkg: false, stars: 3209, desc: "PolarDB 的 cron 目录与任务缓存失效组件"}
 - {name: "pg_repack", cat: ADMIN, pkg: true, stars: 2326, desc: "在线垃圾清理与表膨胀治理"}
-- {name: "tbase_gts_tools", cat: ADMIN, pkg: false, stars: 1444, desc: "TBase辅助工具，用于检查事务全局时间戳和堆页元组元数据"}
-- {name: "gp_debug_numsegments", cat: ADMIN, pkg: false, stars: 1440, desc: "获取或设置创建表时默认使用的段数"}
-- {name: "gp_distribution_policy", cat: ADMIN, pkg: false, stars: 1440, desc: "检查Greenplum家族集群中的表分布策略"}
-- {name: "gp_toolkit", cat: ADMIN, pkg: false, stars: 1440, desc: "用于管理Greenplum家族数据库的视图和函数"}
-- {name: "reject_partition_fullscan", cat: ADMIN, pkg: false, stars: 1440, desc: "拒绝扫描所有分区而不进行剪裁的查询"}
-- {name: "pgautofailover", cat: ADMIN, pkg: true, stars: 1398, desc: "PG 自动故障迁移"}
-- {name: "pg_squeeze", cat: ADMIN, pkg: true, stars: 704, desc: "从关系中删除未使用空间"}
-- {name: "pgpool_adm", cat: ADMIN, pkg: true, stars: 446, desc: "PGPool 管理函数"}
-- {name: "pgpool_recovery", cat: ADMIN, pkg: true, stars: 446, desc: "PGPool辅助扩展，从v4.3提供的恢复函数"}
-- {name: "pgpool_regclass", cat: ADMIN, pkg: true, stars: 446, desc: "PGPool辅助扩展，RegClass替代"}
+- {name: "gp_debug_numsegments", cat: ADMIN, pkg: false, stars: 1452, desc: "获取或设置创建表时默认使用的段数"}
+- {name: "gp_distribution_policy", cat: ADMIN, pkg: false, stars: 1452, desc: "检查Greenplum家族集群中的表分布策略"}
+- {name: "gp_toolkit", cat: ADMIN, pkg: false, stars: 1452, desc: "用于管理Greenplum家族数据库的视图和函数"}
+- {name: "reject_partition_fullscan", cat: ADMIN, pkg: false, stars: 1452, desc: "拒绝扫描所有分区而不进行剪裁的查询"}
+- {name: "tbase_gts_tools", cat: ADMIN, pkg: false, stars: 1443, desc: "TBase辅助工具，用于检查事务全局时间戳和堆页元组元数据"}
+- {name: "pgautofailover", cat: ADMIN, pkg: true, stars: 1400, desc: "PG 自动故障迁移"}
+- {name: "pg_squeeze", cat: ADMIN, pkg: true, stars: 706, desc: "从关系中删除未使用空间"}
+- {name: "pgpool_adm", cat: ADMIN, pkg: true, stars: 448, desc: "PGPool 管理函数"}
+- {name: "pgpool_recovery", cat: ADMIN, pkg: true, stars: 448, desc: "PGPool辅助扩展，从v4.3提供的恢复函数"}
+- {name: "pgpool_regclass", cat: ADMIN, pkg: true, stars: 448, desc: "PGPool辅助扩展，RegClass替代"}
 - {name: "dbdev", cat: ADMIN, pkg: false, stars: 443, desc: "用于从 database.dev 注册表安装软件包的数据库内客户端。"}
 - {name: "pglinter", cat: ADMIN, pkg: true, stars: 171, desc: "PG数据库规则检查插件"}
 - {name: "pg_dirtyread", cat: ADMIN, pkg: true, stars: 170, desc: "从表中读取尚未垃圾回收的行"}
 - {name: "pg_permissions", cat: ADMIN, pkg: true, stars: 169, desc: "查看对象权限并将其与期望状态进行比较"}
 - {name: "ddlx", cat: ADMIN, pkg: true, stars: 156, desc: "提取数据库对象的DDL"}
-- {name: "safeupdate", cat: ADMIN, pkg: true, stars: 153, desc: "强制在 UPDATE 和 DELETE 时提供 Where 条件"}
-- {name: "pg_hardstorage", cat: ADMIN, pkg: false, stars: 145, desc: "用于查询及写入 pg_hardstorage 备份状态的 SQL 视图和函数"}
+- {name: "safeupdate", cat: ADMIN, pkg: true, stars: 154, desc: "强制在 UPDATE 和 DELETE 时提供 Where 条件"}
+- {name: "pg_hardstorage", cat: ADMIN, pkg: false, stars: 147, desc: "用于查询及写入 pg_hardstorage 备份状态的 SQL 视图和函数"}
 - {name: "pgagent", cat: ADMIN, pkg: true, stars: 124, desc: "PostgreSQL任务调度工具，与PGADMIN配合使用"}
 - {name: "pgfincore", cat: ADMIN, pkg: true, stars: 111, desc: "检查和管理操作系统缓冲区缓存"}
-- {name: "pg_column_tetris", cat: ADMIN, pkg: true, stars: 103, desc: "强制采用最优列对齐顺序，以减少 PostgreSQL 行数据中的填充浪费。"}
+- {name: "pg_column_tetris", cat: ADMIN, pkg: true, stars: 105, desc: "强制采用最优列对齐顺序，以减少 PostgreSQL 行数据中的填充浪费。"}
 - {name: "pg_savior", cat: ADMIN, pkg: true, stars: 100, desc: "拦截无 WHERE 的 UPDATE/DELETE 与高风险 DDL，防止误操作导致数据丢失"}
 - {name: "pg_catcheck", cat: ADMIN, pkg: true, stars: 87, desc: "用于诊断系统目录是否损坏的工具"}
-- {name: "gp_pitr", cat: ADMIN, pkg: false, stars: 64, desc: "Greenplum 分布式恢复点与 WAL 归档辅助扩展"}
+- {name: "gp_pitr", cat: ADMIN, pkg: false, stars: 65, desc: "Greenplum 分布式恢复点与 WAL 归档辅助扩展"}
 - {name: "qos", cat: ADMIN, pkg: true, stars: 64, desc: "PostgreSQL QoS 资源治理扩展（会话与查询限流/隔离）"}
 - {name: "sr_plan", cat: ADMIN, pkg: false, stars: 64, desc: "基于规划器钩子的扩展，可记录、展示并复用执行计划，包括参数化计划模板。"}
 - {name: "pgdd", cat: ADMIN, pkg: true, stars: 56, desc: "库内数据字典，通过标准 SQL 进行数据库内省"}
@@ -1957,7 +1957,6 @@
 - {name: "pg_dtm", cat: ADMIN, pkg: false, stars: 26, desc: "使用共享全局快照的可插拔分布式事务管理器"}
 - {name: "pg_orphaned", cat: ADMIN, pkg: true, stars: 24, desc: "处理孤儿文件的扩展插件"}
 - {name: "pg_query_rewrite", cat: ADMIN, pkg: true, stars: 24, desc: "按预定义规则将指定 SQL 语句转换为另一条 SQL 语句"}
-- {name: "pg_start_sql", cat: ADMIN, pkg: false, stars: 24, desc: "在实例启动时运行SQL语句"}
 - {name: "pgraft", cat: ADMIN, pkg: false, stars: 24, desc: "Raft 共识、主节点选举与复制键值状态"}
 - {name: "prioritize", cat: ADMIN, pkg: true, stars: 22, desc: "获取和设置 PostgreSQL 后端的优先级"}
 - {name: "pg_index_stats", cat: ADMIN, pkg: false, stars: 21, desc: "手动或自动在索引上创建扩展统计信息"}
@@ -1993,11 +1992,12 @@
 - {name: "dbpatch", cat: ADMIN, pkg: false, stars: 6, desc: "PostgreSQL数据库补丁变更管理扩展"}
 - {name: "ddl_versioning", cat: ADMIN, pkg: false, stars: 5, desc: "通过事件触发器记录表、索引、函数和视图等 DDL 对象版本。"}
 - {name: "dont_drop_db", cat: ADMIN, pkg: false, stars: 5, desc: "阻止删除 dont_drop_db.list 参数中列出的数据库。"}
+- {name: "pacman_agent", cat: ADMIN, pkg: false, stars: 5, desc: "PACMAN是Postgres自主集群管理器"}
 - {name: "pg_bofh", cat: ADMIN, pkg: false, stars: 5, desc: "通过 shared_preload_libraries 加载 planner hook，拒绝不带 WHERE 子句的查询。"}
 - {name: "pg_exclusive_backup", cat: ADMIN, pkg: false, stars: 5, desc: "为 PostgreSQL 15 及以上版本提供排他式物理备份兼容函数。"}
+- {name: "pg_start_sql", cat: ADMIN, pkg: false, stars: 5, desc: "在实例启动时运行SQL语句"}
 - {name: "pg_wal_budget", cat: ADMIN, pkg: false, stars: 5, desc: "监控并根据配置预算限制WAL生成的PostgreSQL扩展"}
 - {name: "walreader", cat: ADMIN, pkg: false, stars: 5, desc: "通过 SQL 函数读取并检查 PostgreSQL WAL 记录。"}
-- {name: "pacman_agent", cat: ADMIN, pkg: false, stars: 4, desc: "PACMAN是Postgres自主集群管理器"}
 - {name: "pg_fk_indexer", cat: ADMIN, pkg: false, stars: 4, desc: "为新定义的外键列自动创建索引。"}
 - {name: "pg_query_settings", cat: ADMIN, pkg: false, stars: 4, desc: "根据查询ID动态设置查询参数的模块"}
 - {name: "pgelog", cat: ADMIN, pkg: true, stars: 4, desc: "通过伪自治事务实现扩展日志记录"}
@@ -2026,6 +2026,7 @@
 - {name: "pg_lock_pool", cat: ADMIN, pkg: false, stars: 2, desc: "等待并获取 PostgreSQL 咨询锁池中的可用锁。"}
 - {name: "pg_pageinspect_plus", cat: ADMIN, pkg: false, stars: 2, desc: "解码通过 PostgreSQL pageinspect 获取的堆元组数据"}
 - {name: "pg_promoter", cat: ADMIN, pkg: false, stars: 2, desc: "基于后台工作进程的简化集群模块"}
+- {name: "pg_scalpel", cat: ADMIN, pkg: false, stars: 2, desc: "通过 Janet 在 PostgreSQL 后端中检查与插桩。"}
 - {name: "pg_set_level", cat: ADMIN, pkg: false, stars: 2, desc: "SET语句触发动作"}
 - {name: "pg_toastinspect", cat: ADMIN, pkg: false, stars: 2, desc: "低层检查 TOAST 分块标识、尺寸与存储值。"}
 - {name: "pg_upless", cat: ADMIN, pkg: true, stars: 2, desc: "检测表上的无用UPDATE"}
@@ -2037,6 +2038,7 @@
 - {name: "table_log", cat: ADMIN, pkg: true, stars: 2, desc: "记录某张表的修改日志并做表/行级时间点恢复"}
 - {name: "track_renames", cat: ADMIN, pkg: false, stars: 2, desc: "将 PostgreSQL 对象重命名详情转发给可配置回调函数的事件触发器函数。"}
 - {name: "vacuum_utils", cat: ADMIN, pkg: false, stars: 2, desc: "提供检查 VACUUM/ANALYZE 阈值与活动状态、并执行表维护操作的 SQL 函数。"}
+- {name: "adaptive_autovacuum", cat: ADMIN, pkg: false, stars: 1, desc: "通过维护策略控制全实例自适应自动清理。"}
 - {name: "autofailover", cat: ADMIN, pkg: false, stars: 1, desc: "提供自动故障转移辅助函数的 C 语言 PostgreSQL 扩展，可检查角色和 WAL 状态、执行提升并调整同步复制设置。"}
 - {name: "buffercache_tools", cat: ADMIN, pkg: false, stars: 1, desc: "检查并操作 PostgreSQL 缓冲区缓存中属于关系、分支、数据库和表空间的缓存项。"}
 - {name: "constr_name_unif", cat: ADMIN, pkg: false, stars: 1, desc: "统一 PostgreSQL 基表中各类约束的名称。"}
@@ -2055,19 +2057,17 @@
 - {name: "pg_misc_functions", cat: ADMIN, pkg: false, stars: 1, desc: "用于制造后端错误、PANIC、崩溃与故障切换演练的管理函数。"}
 - {name: "pg_nowhere", cat: ADMIN, pkg: false, stars: 1, desc: "禁止无WHERE子句的UPDATE和DELETE查询"}
 - {name: "pg_outrider", cat: ADMIN, pkg: false, stars: 1, desc: "动态启动后台工作进程，在关系空闲空间低于设定水位时扩展关系。"}
-- {name: "pg_promise_guard", cat: ADMIN, pkg: true, stars: 1, desc: "检查不再实际执行的模式保证与约束状态"}
+- {name: "pg_promise_guard", cat: ADMIN, pkg: true, stars: 1, desc: "从系统目录检查未生效的约束、无效索引和已禁用的触发器"}
 - {name: "pg_recyclebin", cat: ADMIN, pkg: false, stars: 1, desc: "拦截 DROP TABLE 与 TRUNCATE，将可恢复的表数据和元数据保存在回收站模式中。"}
 - {name: "pg_reject_truncate", cat: ADMIN, pkg: false, stars: 1, desc: "通过 ProcessUtility 钩子拒绝 PostgreSQL TRUNCATE 操作。"}
 - {name: "pg_rlimit", cat: ADMIN, pkg: false, stars: 1, desc: "按会话通过 SQL 函数或 GUC 设置、读取进程地址空间资源限制。"}
 - {name: "pg_sats", cat: ADMIN, pkg: false, stars: 1, desc: "使用聪计价余额按角色计量查询，并可选择强制限额。"}
-- {name: "pg_scalpel", cat: ADMIN, pkg: false, stars: 1, desc: "通过 Janet 在 PostgreSQL 后端中检查与插桩。"}
 - {name: "pg_setpriority", cat: ADMIN, pkg: false, stars: 1, desc: "读取或调整 PostgreSQL 进程的 Unix 调度优先级"}
 - {name: "pg_settimeout", cat: ADMIN, pkg: false, stars: 1, desc: "在后台工作进程中执行延迟或周期性 SQL 任务"}
 - {name: "pg_toastutils", cat: ADMIN, pkg: false, stars: 1, desc: "pg_toastutils：统计观测类 PostgreSQL 扩展；上游说明为“TOAST inspection utils for postgres”。"}
 - {name: "pgds", cat: ADMIN, pkg: false, stars: 1, desc: "动态统计"}
 - {name: "plsh_mtb", cat: ADMIN, pkg: false, stars: 1, desc: "plsh_mtb 是一个 PostgreSQL 多租户备份控制器，使用 PL/SH 调用随扩展安装的 Korn Shell 命令。"}
 - {name: "showenv", cat: ADMIN, pkg: false, stars: 1, desc: "显示后端环境变量"}
-- {name: "adaptive_autovacuum", cat: ADMIN, pkg: false, stars: 0, desc: "通过维护策略控制全实例自适应自动清理。"}
 - {name: "adminpack", cat: ADMIN, pkg: true, stars: 0, desc: "PostgreSQL 管理函数集合"}
 - {name: "alohadb_cron", cat: ADMIN, pkg: false, stars: 0, desc: "在 AlohaDB 中按 cron 表达式调度 SQL 任务"}
 - {name: "alohadb_pool", cat: ADMIN, pkg: false, stars: 0, desc: "AlohaDB内置连接池"}
@@ -2147,37 +2147,37 @@
 - {name: "toast", cat: ADMIN, pkg: false, stars: 0, desc: "教程7 TOAST"}
 - {name: "tuplock", cat: ADMIN, pkg: false, stars: 0, desc: "使用布尔属性加锁元组（行）"}
 - {name: "x5fix", cat: ADMIN, pkg: false, stars: 0, desc: "用于修复 Greenplum 持久化文件空间目录与共享内存状态的底层辅助扩展。"}
-- {name: "neon", cat: STAT, pkg: false, stars: 23311, desc: "用于 Neon Postgres 计算节点的 Neon 专用统计信息与本地文件缓存指标扩展。"}
+- {name: "neon", cat: STAT, pkg: false, stars: 23446, desc: "用于 Neon Postgres 计算节点的 Neon 专用统计信息与本地文件缓存指标扩展。"}
 - {name: "edb_stat_statements", cat: STAT, pkg: false, stars: 14187, desc: "跟踪 Gel（EdgeDB）查询的规划和执行统计。"}
-- {name: "pglz_inspect", cat: STAT, pkg: false, stars: 4826, desc: "采样列值以估算 PGLZ 压缩效果"}
+- {name: "pglz_inspect", cat: STAT, pkg: false, stars: 4838, desc: "采样列值以估算 PGLZ 压缩效果"}
 - {name: "polar_feature_utils", cat: STAT, pkg: false, stars: 3213, desc: "读取 PolarDB 内核的功能使用计数"}
 - {name: "polar_io_stat", cat: STAT, pkg: false, stars: 3213, desc: "通过 PolarDB 文件系统钩子采集 I/O 耗时"}
 - {name: "polar_monitor", cat: STAT, pkg: false, stars: 3213, desc: "通过 SQL 查询 PolarDB 缓冲区、存储与 WAL 统计"}
 - {name: "polar_monitor_preload", cat: STAT, pkg: false, stars: 3213, desc: "采集 PolarDB 后端内存、锁和网络统计"}
 - {name: "polar_smgrperf", cat: STAT, pkg: false, stars: 3213, desc: "对 PolarDB 存储管理器的块操作进行基准测试"}
-- {name: "polar_stat_sql", cat: STAT, pkg: false, stars: 3209, desc: "在 PolarDB PostgreSQL 11 中采集查询级内核、计划节点与等待统计"}
+- {name: "polar_stat_sql", cat: STAT, pkg: false, stars: 3211, desc: "在 PolarDB PostgreSQL 11 中采集查询级内核、计划节点与等待统计"}
 - {name: "pg_stat_monitor", cat: STAT, pkg: true, stars: 593, desc: "提供查询聚合统计、客户端信息、执行计划详细信息和直方图"}
-- {name: "pg_tracing", cat: STAT, pkg: true, stars: 406, desc: "PostgreSQL分布式Tracing"}
+- {name: "pg_tracing", cat: STAT, pkg: true, stars: 409, desc: "PostgreSQL分布式Tracing"}
 - {name: "pg_rusage", cat: STAT, pkg: true, stars: 349, desc: "通过显式重置与输出调用测量当前后端的 CPU 消耗"}
 - {name: "pg_statvfs", cat: STAT, pkg: true, stars: 349, desc: "通过 statvfs 查询服务器文件系统容量与 inode 统计"}
-- {name: "pg_qualstats", cat: STAT, pkg: true, stars: 345, desc: "收集有关 quals 的统计信息的扩展"}
+- {name: "pg_qualstats", cat: STAT, pkg: true, stars: 344, desc: "收集有关 quals 的统计信息的扩展"}
 - {name: "pgpi", cat: STAT, pkg: false, stars: 340, desc: "记录查询计划并试验外部基数估计"}
 - {name: "pg_profile", cat: STAT, pkg: true, stars: 316, desc: "PostgreSQL 数据库负载记录与AWR报表工具"}
-- {name: "pg_stat_kcache", cat: STAT, pkg: true, stars: 279, desc: "内核统计信息收集"}
+- {name: "pg_stat_kcache", cat: STAT, pkg: true, stars: 280, desc: "内核统计信息收集"}
 - {name: "pg_netstat", cat: STAT, pkg: false, stars: 259, desc: "网络流量监控工具"}
 - {name: "pg_prometheus", cat: STAT, pkg: false, stars: 217, desc: "为 PostgreSQL 提供 Prometheus 指标样本类型与存储辅助对象，项目现已归档。"}
 - {name: "pg_show_plans", cat: STAT, pkg: true, stars: 209, desc: "打印所有当前正在运行查询的执行计划"}
 - {name: "pgsentinel", cat: STAT, pkg: true, stars: 192, desc: "活跃会话历史"}
-- {name: "system_stats", cat: STAT, pkg: true, stars: 184, desc: "PostgreSQL 的系统统计函数"}
-- {name: "pg_wait_sampling", cat: STAT, pkg: true, stars: 180, desc: "基于采样的等待事件统计"}
+- {name: "system_stats", cat: STAT, pkg: true, stars: 183, desc: "PostgreSQL 的系统统计函数"}
+- {name: "pg_wait_sampling", cat: STAT, pkg: true, stars: 181, desc: "基于采样的等待事件统计"}
 - {name: "pg_query_state", cat: STAT, pkg: false, stars: 160, desc: "监控正在执行的 PostgreSQL 查询并输出类似 EXPLAIN ANALYZE 的实时进度与计划状态。"}
 - {name: "opm_core", cat: STAT, pkg: false, stars: 146, desc: "OPM套件的核心模块"}
 - {name: "pg_stat_ch", cat: STAT, pkg: true, stars: 129, desc: "将 PostgreSQL 查询遥测实时导出到 ClickHouse"}
 - {name: "pg_turret", cat: STAT, pkg: false, stars: 122, desc: "基于 pgrx 的 PostgreSQL 日志捕获与实时导出扩展，可通过后台工作进程发送到 HTTP、Kafka、Sentry 等目标。"}
 - {name: "pg_statviz", cat: STAT, pkg: true, stars: 112, desc: "采集 PostgreSQL 统计快照，用于时序分析与可视化"}
 - {name: "pgmonitor", cat: STAT, pkg: true, stars: 93, desc: "面向外部采集器的指标视图与后台刷新工作进程"}
-- {name: "gg_tables_tracking", cat: STAT, pkg: false, stars: 90, desc: "为 Greengage 监控与维护提供关系尺寸变更跟踪。"}
-- {name: "gg_wait_sampling", cat: STAT, pkg: false, stars: 90, desc: "为 Greengage 提供带历史记录和查询归因的等待事件采样。"}
+- {name: "gg_tables_tracking", cat: STAT, pkg: false, stars: 91, desc: "为 Greengage 监控与维护提供关系尺寸变更跟踪。"}
+- {name: "gg_wait_sampling", cat: STAT, pkg: false, stars: 91, desc: "为 Greengage 提供带历史记录和查询归因的等待事件采样。"}
 - {name: "pgfr_analyze", cat: STAT, pkg: true, stars: 82, desc: "pgfr_record 采集数据的报告与性能分析函数"}
 - {name: "pgfr_record", cat: STAT, pkg: true, stars: 82, desc: "基于 pg_cron 的服务端 PostgreSQL 性能飞行记录器"}
 - {name: "bg_mon", cat: STAT, pkg: false, stars: 75, desc: "bg_mon：统计观测类 PostgreSQL 扩展；上游说明为“Background worker for monitoring PostgreSQL”。"}
@@ -2185,8 +2185,8 @@
 - {name: "pg_store_plans", cat: STAT, pkg: true, stars: 70, desc: "跟踪所有执行的 SQL 语句的计划统计信息"}
 - {name: "pg_track_settings", cat: STAT, pkg: true, stars: 55, desc: "跟踪设置更改"}
 - {name: "pgnodemx", cat: STAT, pkg: true, stars: 54, desc: "使用SQL查询获取操作系统指标"}
-- {name: "dsef", cat: STAT, pkg: false, stars: 52, desc: "DiffStats和ExplainFull：第三方帮助和支持的详细SQL报告"}
 - {name: "pg_stat_plans", cat: STAT, pkg: true, stars: 52, desc: "跟踪查询计划级别的调用次数、执行时间与示例 EXPLAIN 文本。"}
+- {name: "dsef", cat: STAT, pkg: false, stars: 51, desc: "DiffStats和ExplainFull：第三方帮助和支持的详细SQL报告"}
 - {name: "promscale", cat: STAT, pkg: false, stars: 37, desc: "废弃的Promscale支持表、类型和函数"}
 - {name: "bgw_replstatus", cat: STAT, pkg: true, stars: 34, desc: "用于汇报本机主从状态的后台工作进程"}
 - {name: "pg_track_optimizer", cat: STAT, pkg: true, stars: 34, desc: "跟踪规划器决策与实际执行的差距"}
@@ -2224,10 +2224,10 @@
 - {name: "generic_plan", cat: STAT, pkg: false, stars: 11, desc: "为带参数 SQL 语句生成不依赖参数值的通用执行计划。"}
 - {name: "log_functions", cat: STAT, pkg: false, stars: 10, desc: "函数日志模块"}
 - {name: "memstat", cat: STAT, pkg: false, stars: 10, desc: "memstat：统计观测类 PostgreSQL 扩展；报告本地与实例后端内存上下文统计。"}
-- {name: "pg_lockwatch", cat: STAT, pkg: false, stars: 10, desc: "采样阻塞链并评估锁竞争风险"}
 - {name: "pg_stat_sql_plans", cat: STAT, pkg: false, stars: 10, desc: "pg_stat_sql_plans：按规范化 SQL 查询和执行计划 ID 跟踪执行统计信息。"}
 - {name: "pg_subxact_counters", cat: STAT, pkg: false, stars: 10, desc: "pg_subxact_counters：提供 PostgreSQL 子事务活动的全局计数器。"}
 - {name: "config_log", cat: STAT, pkg: false, stars: 9, desc: "config_log：统计观测类 PostgreSQL 扩展；上游说明为“custom background worker process to log changes to postgresql.conf to a table”。"}
+- {name: "pg_lockwatch", cat: STAT, pkg: false, stars: 9, desc: "采样阻塞链并评估锁竞争风险"}
 - {name: "pg_octopus", cat: STAT, pkg: false, stars: 9, desc: "运行后台工作进程，周期性连接已配置的 PostgreSQL 节点并记录健康状态。"}
 - {name: "pg_stat_insights", cat: STAT, pkg: false, stars: 9, desc: "提供查询规划与执行统计，以及复制、索引、趋势和争用分析。"}
 - {name: "query_recorder", cat: STAT, pkg: false, stars: 9, desc: "query_recorder：将已执行 SQL 查询记录到轮转文件，供后续分析或重放"}
@@ -2292,7 +2292,7 @@
 - {name: "pathprobe", cat: STAT, pkg: false, stars: 1, desc: "规划器感知SQL代理的PostgreSQL计划路径探测扩展"}
 - {name: "pg_dbsm", cat: STAT, pkg: false, stars: 1, desc: "pg_dbsm：统计观测类 PostgreSQL 扩展；上游说明为“track database size”。"}
 - {name: "pg_mem_counters", cat: STAT, pkg: false, stars: 1, desc: "在 PostgreSQL 共享内存中维护命名计数器的累计值与每分钟请求数。"}
-- {name: "pg_plan_guard", cat: STAT, pkg: true, stars: 1, desc: "检测 PostgreSQL 19 查询计划相对已认可计划建议基线的漂移"}
+- {name: "pg_plan_guard", cat: STAT, pkg: true, stars: 1, desc: "捕获 PostgreSQL 查询计划基线并检测计划变化"}
 - {name: "pg_query_plan", cat: STAT, pkg: false, stars: 1, desc: "查看运行中后端的查询计划和实时行数"}
 - {name: "pg_sessions", cat: STAT, pkg: false, stars: 1, desc: "在共享内存中跟踪会话级 SQL 执行指标及可选的 Linux 进程资源统计。"}
 - {name: "pg_stat_errors", cat: STAT, pkg: false, stars: 1, desc: "提供集群级错误类别计数与有界近期错误样本。"}
@@ -2375,19 +2375,19 @@
 - {name: "tencentdb_system_stat", cat: STAT, pkg: false, stars: 0, desc: "用于暴露 PostgreSQL 各进程 CPU 与内存使用情况的 TencentDB 监控扩展。"}
 - {name: "tencentdb_wal_stat", cat: STAT, pkg: false, stars: 0, desc: "腾讯云数据库专有 WAL 诊断扩展：扫描近期 WAL 文件，按数据库、模式与关系归因记录数、字节数、资源管理器类型和全页镜像。"}
 - {name: "vacuum_statistics", cat: STAT, pkg: false, stars: 0, desc: "在共享内存中记录 VACUUM 的表、数据库与索引统计。"}
-- {name: "anon_func", cat: SEC, pkg: false, stars: 3370, desc: "封装差分隐私算法的 PostgreSQL 聚合函数。"}
+- {name: "anon_func", cat: SEC, pkg: false, stars: 3380, desc: "封装差分隐私算法的 PostgreSQL 聚合函数。"}
 - {name: "polar_tde_utils", cat: SEC, pkg: false, stars: 3213, desc: "查看和校验 PolarDB 透明加密的密钥管理文件"}
-- {name: "polar_audit", cat: SEC, pkg: false, stars: 3209, desc: "PolarDB 语句与对象审计日志"}
-- {name: "pgaudit", cat: SEC, pkg: true, stars: 1722, desc: "提供审计功能"}
-- {name: "supabase_custom_claims", cat: SEC, pkg: false, stars: 676, desc: "使用Supabase实现自定义声明的方法"}
+- {name: "polar_audit", cat: SEC, pkg: false, stars: 3211, desc: "PolarDB 语句与对象审计日志"}
+- {name: "pgaudit", cat: SEC, pkg: true, stars: 1734, desc: "提供审计功能"}
+- {name: "supabase_custom_claims", cat: SEC, pkg: false, stars: 678, desc: "使用Supabase实现自定义声明的方法"}
 - {name: "supa_audit", cat: SEC, pkg: false, stars: 670, desc: "基于触发器记录表变更历史，以稳定 UUID 标识记录并保存 JSONB 行版本。"}
 - {name: "cedarling_pg", cat: SEC, pkg: false, stars: 657, desc: "与Cedarling授权决策集成的PostgreSQL，包括JWT感知检查和RLS辅助函数"}
-- {name: "pgsodium", cat: SEC, pkg: true, stars: 617, desc: "libsodium 加密函数、密钥管理与透明列加密"}
+- {name: "pgsodium", cat: SEC, pkg: true, stars: 619, desc: "libsodium 加密函数、密钥管理与透明列加密"}
 - {name: "pgaudit_zig", cat: SEC, pkg: false, stars: 584, desc: "pgzx 的 Zig 执行器审计日志示例"}
-- {name: "pgmemento", cat: SEC, pkg: true, stars: 415, desc: "基于事务日志的审计追踪、模式版本管理与数据恢复"}
+- {name: "pgmemento", cat: SEC, pkg: true, stars: 417, desc: "基于事务日志的审计追踪、模式版本管理与数据恢复"}
 - {name: "anon", cat: SEC, pkg: true, stars: 295, desc: "数据匿名化处理工具"}
-- {name: "supabase_vault", cat: SEC, pkg: true, stars: 236, desc: "在 Vault 中存储加密凭证的扩展 (supabase)"}
-- {name: "pg_tde", cat: SEC, pkg: true, stars: 233, desc: "Percona 透明加密存储引擎"}
+- {name: "supabase_vault", cat: SEC, pkg: true, stars: 240, desc: "在 Vault 中存储加密凭证的扩展 (supabase)"}
+- {name: "pg_tde", cat: SEC, pkg: true, stars: 234, desc: "Percona 透明加密存储引擎"}
 - {name: "pg_jobmon", cat: SEC, pkg: true, stars: 202, desc: "记录和监控函数"}
 - {name: "sql_firewall", cat: SEC, pkg: false, stars: 175, desc: "按用户与解析树指纹建立集群级查询白名单防火墙，提供学习、强制、宽松及禁用模式。"}
 - {name: "launchql-base32", cat: SEC, pkg: false, stars: 118, desc: "使用 SQL 和 PL/pgSQL 实现的 Base32 编码与解码函数"}
@@ -2396,14 +2396,14 @@
 - {name: "credcheck", cat: SEC, pkg: true, stars: 86, desc: "明文凭证检查器"}
 - {name: "pg_enquo", cat: SEC, pkg: false, stars: 80, desc: "为 PostgreSQL 提供可加密查询的数据类型与操作"}
 - {name: "set_user", cat: SEC, pkg: true, stars: 78, desc: "增加了日志记录的 SET ROLE"}
-- {name: "pg_session_jwt", cat: SEC, pkg: true, stars: 71, desc: "使用JWT进行会话认证"}
-- {name: "pg_credereum", cat: SEC, pkg: false, stars: 63, desc: "通过区块链式事务块提供可进行密码学验证的数据库审计能力。"}
+- {name: "pg_session_jwt", cat: SEC, pkg: true, stars: 72, desc: "使用JWT进行会话认证"}
+- {name: "pg_credereum", cat: SEC, pkg: false, stars: 62, desc: "通过区块链式事务块提供可进行密码学验证的数据库审计能力。"}
 - {name: "keyhippo", cat: SEC, pkg: false, stars: 60, desc: "为 PostgreSQL/Supabase 提供 API Key、RBAC 与 RLS 集成的 SQL 扩展"}
-- {name: "libx509pq", cat: SEC, pkg: true, stars: 55, desc: "通过 OpenSSL 解析与检查 X.509 证书"}
+- {name: "libx509pq", cat: SEC, pkg: true, stars: 56, desc: "通过 OpenSSL 解析与检查 X.509 证书"}
 - {name: "pg-audit-json", cat: SEC, pkg: false, stars: 47, desc: "基于触发器与递归 JSONB 差异的行变更审计"}
-- {name: "pg_oidc_validator", cat: SEC, pkg: true, stars: 42, desc: "PostgreSQL 18 OAuth 与 OIDC 令牌验证模块"}
+- {name: "pg_oidc_validator", cat: SEC, pkg: true, stars: 43, desc: "PostgreSQL 18 OAuth 与 OIDC 令牌验证模块"}
+- {name: "pg_dregg", cat: SEC, pkg: false, stars: 40, desc: "为行级安全提供实验性对象能力授权函数。"}
 - {name: "pg_roast", cat: SEC, pkg: true, stars: 40, desc: "覆盖模式设计、安全配置、运行健康与查询行为的数据库审计器"}
-- {name: "pg_dregg", cat: SEC, pkg: false, stars: 39, desc: "为行级安全提供实验性对象能力授权函数。"}
 - {name: "signed_vault", cat: SEC, pkg: false, stars: 38, desc: "通过签名会话设置保存应用身份的历史 RLS 示例"}
 - {name: "table_vault", cat: SEC, pkg: false, stars: 38, desc: "通过私有会话表保存应用身份的历史 RLS 示例"}
 - {name: "logerrors", cat: SEC, pkg: true, stars: 37, desc: "用于收集日志文件中消息统计信息的函数"}
@@ -2427,10 +2427,10 @@
 - {name: "pgsmcrypto", cat: SEC, pkg: true, stars: 17, desc: "为PostgreSQL提供商密算法支持：SM2,SM3,SM4"}
 - {name: "pgspeck", cat: SEC, pkg: false, stars: 17, desc: "使用 Speck 对称密码对 32 位与 48 位整数块进行加密和解密"}
 - {name: "open_pg_tde", cat: SEC, pkg: false, stars: 15, desc: "面向上游 PostgreSQL 的透明数据加密扩展，使用 tde_heap 访问方法加密表、索引、TOAST、WAL 与临时文件。"}
-- {name: "pg_vault_tde", cat: SEC, pkg: true, stars: 14, desc: "通过自定义表与索引访问方法为 PostgreSQL 提供透明数据加密"}
+- {name: "pg_vault_tde", cat: SEC, pkg: true, stars: 15, desc: "通过自定义表与索引访问方法为 PostgreSQL 提供透明数据加密"}
+- {name: "pg_cel", cat: SEC, pkg: false, stars: 14, desc: "纯PostgreSQL实现的Google Zanzibar / OpenFGA授权模型"}
 - {name: "pgpm-jwt-claims", cat: SEC, pkg: false, stars: 14, desc: "Agentic DB - 为你的代理提供智能"}
 - {name: "webauthn", cat: SEC, pkg: false, stars: 14, desc: "用纯 SQL 在 PostgreSQL 中实现 WebAuthn 凭据注册与断言验证。"}
-- {name: "pg_cel", cat: SEC, pkg: false, stars: 13, desc: "纯PostgreSQL实现的Google Zanzibar / OpenFGA授权模型"}
 - {name: "sslutils", cat: SEC, pkg: true, stars: 13, desc: "使用SQL管理SSL证书"}
 - {name: "pg_enigma", cat: SEC, pkg: true, stars: 12, desc: "PostgreSQL 加密数据类型"}
 - {name: "veil2", cat: SEC, pkg: false, stars: 12, desc: "提供虚拟私有数据库的基础实现"}
@@ -2450,9 +2450,9 @@
 - {name: "roleman", cat: SEC, pkg: false, stars: 6, desc: "为 PostgreSQL 提供参数化角色与权限管理函数的扩展。"}
 - {name: "accumulo_access_pg", cat: SEC, pkg: false, stars: 5, desc: "用于在 PostgreSQL 中解析和评估 Accumulo 访问表达式，可用于行级安全策略。"}
 - {name: "blake2b", cat: SEC, pkg: false, stars: 5, desc: "用于快速安全哈希的PostgreSQL扩展"}
-- {name: "oidc_validator", cat: SEC, pkg: true, stars: 5, desc: "使用 Rust 与 pgrx 编写的 PostgreSQL 18 OIDC Bearer 令牌验证模块"}
+- {name: "oidc_validator", cat: SEC, pkg: true, stars: 5, desc: "用于 PostgreSQL OAuth 认证的 OIDC Bearer 令牌验证模块"}
 - {name: "password_profile", cat: SEC, pkg: false, stars: 5, desc: "高级密码安全与策略实施"}
-- {name: "pg_kpart", cat: SEC, pkg: true, stars: 5, desc: "拒绝未使用分区键的全分区扫描查询"}
+- {name: "pg_kpart", cat: SEC, pkg: true, stars: 5, desc: "防止全分区扫描并限制创建分区的时间窗口"}
 - {name: "pgx-s3sign", cat: SEC, pkg: false, stars: 5, desc: "快速签名S3请求"}
 - {name: "pgx_permission_sync", cat: SEC, pkg: false, stars: 5, desc: "通过 dblink 同步权限 DDL，提供漂移检测与经审查的校正。"}
 - {name: "uniphant", cat: SEC, pkg: false, stars: 5, desc: "以 PostgreSQL 为中心、集成 WebAuthn、PostgREST 与基于角色访问控制的认证授权演示扩展。"}
@@ -2472,6 +2472,7 @@
 - {name: "pg_dbo_timestamp", cat: SEC, pkg: false, stars: 3, desc: "记录数据库结构变更时间及执行者的 PostgreSQL 扩展。"}
 - {name: "pg_multitenant", cat: SEC, pkg: false, stars: 3, desc: "pg_multitenant：基于 PostgreSQL 行级安全策略的共享 Schema 多租户辅助函数。"}
 - {name: "postgrest_auth", cat: SEC, pkg: false, stars: 3, desc: "尚未实现任何数据库对象的 PostgREST 认证占位扩展"}
+- {name: "supasession", cat: SEC, pkg: false, stars: 3, desc: "Supabase高级会话管理"}
 - {name: "verisql", cat: SEC, pkg: false, stars: 3, desc: "AI生成SQL审计级验证网关——捕获错误查询，保持可追溯审计记录，验证迁移等价性。零LLM令牌检查占90%"}
 - {name: "auth", cat: SEC, pkg: false, stars: 2, desc: "批量管理角色与表权限"}
 - {name: "cairn_pgx", cat: SEC, pkg: false, stars: 2, desc: "数据库内验证网关——COSE Sign1/Ed25519事件验证（Spike 0002）"}
@@ -2494,7 +2495,6 @@
 - {name: "pgpm-encrypted-secrets-table", cat: SEC, pkg: false, stars: 2, desc: "PGPM 秘密值的存储表与散列触发器"}
 - {name: "pgpm-totp", cat: SEC, pkg: false, stars: 2, desc: "在 PostgreSQL 内生成与校验基于时间的一次性口令。"}
 - {name: "pgsqlauditengine", cat: SEC, pkg: false, stars: 2, desc: "通过内嵌规则和审计 REST API 执行 SQL 规范检查"}
-- {name: "supasession", cat: SEC, pkg: false, stars: 2, desc: "Supabase高级会话管理"}
 - {name: "supatype_mask", cat: SEC, pkg: false, stars: 2, desc: "在规划器中按条件屏蔽列读取并拒绝写入"}
 - {name: "table_guard", cat: SEC, pkg: false, stars: 2, desc: "可配置地阻止 DROP、TRUNCATE 与无条件整表 DELETE。"}
 - {name: "tablelog", cat: SEC, pkg: false, stars: 2, desc: "基于触发器的审计与变更数据捕获扩展：把 INSERT、UPDATE、DELETE 的行前后镜像写入集中日志表，并可生成回放 SQL。"}
@@ -2602,19 +2602,19 @@
 - {name: "supabase_auth_apikey", cat: SEC, pkg: false, stars: 0, desc: "用于 Supabase Auth 的 API Key 创建、删除、校验与权限检查扩展。"}
 - {name: "tencentdb_pwdcheck", cat: SEC, pkg: false, stars: 0, desc: "在服务器启动时加载、用于强制执行高强度密码策略的 TencentDB 扩展。"}
 - {name: "tencentdb_superuser", cat: SEC, pkg: false, stars: 0, desc: "提供托管 pg_tencentdb_superuser 角色及其权限的 TencentDB 管理扩展。"}
-- {name: "gp_exttable_fdw", cat: FDW, pkg: false, stars: 1440, desc: "面向 Greenplum 系数据库的外部表数据包装器。"}
-- {name: "filesystem", cat: FDW, pkg: false, stars: 1098, desc: "文件系统外部数据包装器"}
-- {name: "wrappers", cat: FDW, pkg: true, stars: 900, desc: "Supabase提供的外部数据源包装器捆绑包"}
-- {name: "dist_fdw", cat: FDW, pkg: false, stars: 794, desc: "openGauss 批量导入外部文件的外部数据包装器"}
-- {name: "mot_fdw", cat: FDW, pkg: false, stars: 794, desc: "openGauss 内存优化表引擎的 FDW 适配器"}
+- {name: "gp_exttable_fdw", cat: FDW, pkg: false, stars: 1452, desc: "面向 Greenplum 系数据库的外部表数据包装器。"}
+- {name: "filesystem", cat: FDW, pkg: false, stars: 1097, desc: "文件系统外部数据包装器"}
+- {name: "wrappers", cat: FDW, pkg: true, stars: 903, desc: "Supabase提供的外部数据源包装器捆绑包"}
+- {name: "dist_fdw", cat: FDW, pkg: false, stars: 797, desc: "openGauss 批量导入外部文件的外部数据包装器"}
+- {name: "mot_fdw", cat: FDW, pkg: false, stars: 797, desc: "openGauss 内存优化表引擎的 FDW 适配器"}
 - {name: "mysql_fdw", cat: FDW, pkg: true, stars: 600, desc: "MySQL外部数据包装器"}
 - {name: "oracle_fdw", cat: FDW, pkg: true, stars: 553, desc: "提供对Oracle的外部数据源包装器"}
 - {name: "redis_fdw", cat: FDW, pkg: true, stars: 534, desc: "查询外部Redis数据源"}
-- {name: "tds_fdw", cat: FDW, pkg: true, stars: 437, desc: "TDS 数据库（Sybase/SQL Server）外部数据包装器"}
+- {name: "tds_fdw", cat: FDW, pkg: true, stars: 439, desc: "TDS 数据库（Sybase/SQL Server）外部数据包装器"}
 - {name: "parquet_fdw", cat: FDW, pkg: false, stars: 387, desc: "parquet_fdw：用于读取 Apache Parquet 文件的 PostgreSQL 外部数据包装器。"}
 - {name: "mongo_fdw", cat: FDW, pkg: true, stars: 343, desc: "MongoDB 外部数据包装器"}
 - {name: "clickhouse_fdw", cat: FDW, pkg: false, stars: 275, desc: "用于在 PostgreSQL 中访问 ClickHouse 的外部数据包装器。"}
-- {name: "sqlite_fdw", cat: FDW, pkg: true, stars: 264, desc: "SQLite 外部数据包装器"}
+- {name: "sqlite_fdw", cat: FDW, pkg: true, stars: 265, desc: "SQLite 外部数据包装器"}
 - {name: "parquet_s3_fdw", cat: FDW, pkg: false, stars: 242, desc: "用于从 PostgreSQL 访问本地文件系统和 Amazon S3 上 Parquet 文件的外部数据包装器。"}
 - {name: "steampipe_postgres_aws", cat: FDW, pkg: false, stars: 232, desc: "将实时 AWS API 映射为 PostgreSQL 外部表的 Steampipe AWS 原生 FDW。"}
 - {name: "clickhousedb_fdw", cat: FDW, pkg: false, stars: 207, desc: "ClickHouse 外部数据包装器，支持 SELECT/INSERT，以及聚合与连接下推。"}
@@ -2623,19 +2623,19 @@
 - {name: "aws_s3", cat: FDW, pkg: true, stars: 178, desc: "从 S3 导入导出数据（兼容 RDS aws_s3 扩展）"}
 - {name: "holycorn", cat: FDW, pkg: false, stars: 165, desc: "holycorn：基于 Ruby 的 PostgreSQL 外部数据包装器提供器。"}
 - {name: "hdfs_fdw", cat: FDW, pkg: true, stars: 141, desc: "hdfs 外部数据包装器"}
-- {name: "kv_fdw", cat: FDW, pkg: false, stars: 132, desc: "kv_fdw：用于访问或集成 key-value storage backed by RocksDB/VidarDB 的 PostgreSQL 外部数据包装器。"}
+- {name: "kv_fdw", cat: FDW, pkg: false, stars: 133, desc: "kv_fdw：用于访问或集成 key-value storage backed by RocksDB/VidarDB 的 PostgreSQL 外部数据包装器。"}
 - {name: "www_fdw", cat: FDW, pkg: false, stars: 126, desc: "从 PostgreSQL 访问 Web 服务的外部数据包装器。"}
 - {name: "multicorn", cat: FDW, pkg: true, stars: 118, desc: "用Python编写自定义的外部数据源包装器"}
 - {name: "pxf", cat: FDW, pkg: false, stars: 114, desc: "Greenplum历史扩展，通过PXF访问非管理数据"}
-- {name: "kafka_fdw", cat: FDW, pkg: true, stars: 112, desc: "Kafka外部数据源包装器"}
+- {name: "kafka_fdw", cat: FDW, pkg: true, stars: 111, desc: "Kafka外部数据源包装器"}
 - {name: "json_fdw", cat: FDW, pkg: false, stars: 110, desc: "用于访问本地及远程 JSON 文档的 PostgreSQL 外部数据包装器。"}
-- {name: "steampipe_postgres_fdw", cat: FDW, pkg: false, stars: 85, desc: "零ETL外部数据包装器，将云服务和API调用映射到PostgreSQL外部表"}
+- {name: "steampipe_postgres_fdw", cat: FDW, pkg: false, stars: 86, desc: "零ETL外部数据包装器，将云服务和API调用映射到PostgreSQL外部表"}
 - {name: "jdbc_fdw", cat: FDW, pkg: true, stars: 79, desc: "访问JDBC可访问的任何外部数据源"}
 - {name: "twitter_fdw", cat: FDW, pkg: false, stars: 73, desc: "面向已退役的免认证 Twitter Search API 的旧版外部数据包装器。"}
 - {name: "s3_fdw", cat: FDW, pkg: false, stars: 70, desc: "通过 PostgreSQL COPY 格式读取 Amazon S3 文件的外部数据包装器。"}
 - {name: "influxdb_fdw", cat: FDW, pkg: false, stars: 62, desc: "用于从 PostgreSQL 查询 InfluxDB 的外部数据包装器。"}
 - {name: "neo4j-fdw", cat: FDW, pkg: false, stars: 58, desc: "基于 Multicorn、用于访问 Neo4j 并执行 Cypher 查询的 PostgreSQL 外部数据包装器。"}
-- {name: "pg_kalam", cat: FDW, pkg: false, stars: 56, desc: "KalamDB PostgreSQL 扩展，提供面向 KalamDB 的 FDW/SQL 接入层。"}
+- {name: "pg_kalam", cat: FDW, pkg: false, stars: 57, desc: "KalamDB PostgreSQL 扩展，提供面向 KalamDB 的 FDW/SQL 接入层。"}
 - {name: "dump_fdw", cat: FDW, pkg: false, stars: 54, desc: "直接查询 PostgreSQL 自定义格式转储文件中数据行的外部数据包装器"}
 - {name: "prometheus_fdw", cat: FDW, pkg: false, stars: 50, desc: "prometheus_fdw 是一个 Rust/pgrx 外部数据包装器，可通过 PostgreSQL 外部表查询 Prometheus 指标。"}
 - {name: "git_fdw", cat: FDW, pkg: false, stars: 49, desc: "git_fdw：用于访问或集成 外部数据源 的 PostgreSQL 外部数据包装器。"}
@@ -2763,38 +2763,37 @@
 - {name: "ts_fdw", cat: FDW, pkg: false, stars: 0, desc: "通过 PostgreSQL 外表访问仅追加的时序存储"}
 - {name: "yesno_pg", cat: FDW, pkg: false, stars: 0, desc: "将 yesnodb 的外部数据、索引和表访问方法引入 PostgreSQL"}
 - {name: "zipfile-fdw", cat: FDW, pkg: false, stars: 0, desc: "ZIP文件访问的外部数据包装器原型"}
-- {name: "documentdb", cat: SIM, pkg: true, stars: 3555, desc: "微软DocumentDB的API层"}
-- {name: "documentdb_core", cat: SIM, pkg: true, stars: 3555, desc: "微软DocumentDB的核心API层实现"}
-- {name: "documentdb_distributed", cat: SIM, pkg: false, stars: 3555, desc: "DocumentDB多节点模式的API层"}
-- {name: "documentdb_extended_rum", cat: SIM, pkg: true, stars: 3555, desc: "DocumentDB扩展RUM索引访问方法"}
-- {name: "pg_documentdb_gw_host", cat: SIM, pkg: false, stars: 3555, desc: "通过 PostgreSQL 后台工作进程运行 DocumentDB 协议网关。"}
-- {name: "gb18030_2022", cat: SIM, pkg: true, stars: 1078, desc: "支持 GB18030-2022 与 UTF-8 编码转换"}
-- {name: "ivorysql_ora", cat: SIM, pkg: true, stars: 1078, desc: "Oracle 兼容扩展"}
-- {name: "ora_btree_gin", cat: SIM, pkg: true, stars: 1078, desc: "Oracle 数据类型 GIN 索引支持"}
-- {name: "ora_btree_gist", cat: SIM, pkg: true, stars: 1078, desc: "Oracle 数据类型 GiST 索引支持"}
-- {name: "pg_get_functiondef", cat: SIM, pkg: true, stars: 1078, desc: "获取函数定义"}
-- {name: "plisql", cat: SIM, pkg: true, stars: 1078, desc: "PL/iSQL 过程语言"}
-- {name: "gms_raw", cat: SIM, pkg: false, stars: 794, desc: "处理PL/SQL应用程序的原始类型数据"}
-- {name: "gms_tcp", cat: SIM, pkg: false, stars: 794, desc: "提供PL/SQL中的TCP/IP客户端访问功能"}
-- {name: "oraplsql", cat: SIM, pkg: false, stars: 669, desc: "OpenTenBase兼容的Oracle兼容过程SQL语言"}
+- {name: "documentdb", cat: SIM, pkg: true, stars: 3595, desc: "微软DocumentDB的API层"}
+- {name: "documentdb_core", cat: SIM, pkg: true, stars: 3595, desc: "微软DocumentDB的核心API层实现"}
+- {name: "documentdb_distributed", cat: SIM, pkg: false, stars: 3595, desc: "DocumentDB多节点模式的API层"}
+- {name: "documentdb_extended_rum", cat: SIM, pkg: true, stars: 3595, desc: "DocumentDB扩展RUM索引访问方法"}
+- {name: "pg_documentdb_gw_host", cat: SIM, pkg: false, stars: 3595, desc: "通过 PostgreSQL 后台工作进程运行 DocumentDB 协议网关。"}
+- {name: "oraplsql", cat: SIM, pkg: false, stars: 1096, desc: "OpenTenBase兼容的Oracle兼容过程SQL语言"}
+- {name: "gb18030_2022", cat: SIM, pkg: true, stars: 1080, desc: "支持 GB18030-2022 与 UTF-8 编码转换"}
+- {name: "ivorysql_ora", cat: SIM, pkg: true, stars: 1080, desc: "Oracle 兼容扩展"}
+- {name: "ora_btree_gin", cat: SIM, pkg: true, stars: 1080, desc: "Oracle 数据类型 GIN 索引支持"}
+- {name: "ora_btree_gist", cat: SIM, pkg: true, stars: 1080, desc: "Oracle 数据类型 GiST 索引支持"}
+- {name: "pg_get_functiondef", cat: SIM, pkg: true, stars: 1080, desc: "获取函数定义"}
+- {name: "plisql", cat: SIM, pkg: true, stars: 1080, desc: "PL/iSQL 过程语言"}
+- {name: "gms_raw", cat: SIM, pkg: false, stars: 797, desc: "处理PL/SQL应用程序的原始类型数据"}
+- {name: "gms_tcp", cat: SIM, pkg: false, stars: 797, desc: "提供PL/SQL中的TCP/IP客户端访问功能"}
 - {name: "orafce", cat: SIM, pkg: true, stars: 551, desc: "模拟 Oracle RDBMS 的一部分函数和包的函数和运算符"}
-- {name: "kafgres", cat: SIM, pkg: true, stars: 429, desc: "在 PostgreSQL 中运行 Kafka 协议消息代理"}
-- {name: "aux_mysql", cat: SIM, pkg: true, stars: 418, desc: "MySQL兼容辅助扩展模块"}
-- {name: "babelfishpg_common", cat: SIM, pkg: true, stars: 338, desc: "SQL Server 数据类型兼容扩展"}
-- {name: "babelfishpg_money", cat: SIM, pkg: true, stars: 338, desc: "SQL Server 货币数据类型兼容扩展"}
-- {name: "babelfishpg_tds", cat: SIM, pkg: true, stars: 338, desc: "SQL Server TDS线缆协议兼容扩展"}
-- {name: "babelfishpg_tsql", cat: SIM, pkg: true, stars: 338, desc: "SQL Server SQL语法兼容性扩展"}
+- {name: "kafgres", cat: SIM, pkg: true, stars: 434, desc: "在 PostgreSQL 中运行 Kafka 协议消息代理"}
+- {name: "babelfishpg_common", cat: SIM, pkg: true, stars: 339, desc: "SQL Server 数据类型兼容扩展"}
+- {name: "babelfishpg_money", cat: SIM, pkg: true, stars: 339, desc: "SQL Server 货币数据类型兼容扩展"}
+- {name: "babelfishpg_tds", cat: SIM, pkg: true, stars: 339, desc: "SQL Server TDS线缆协议兼容扩展"}
+- {name: "babelfishpg_tsql", cat: SIM, pkg: true, stars: 339, desc: "SQL Server SQL语法兼容性扩展"}
 - {name: "pgmemcache", cat: SIM, pkg: true, stars: 175, desc: "为PG提供memcached兼容接口"}
 - {name: "pgtt", cat: SIM, pkg: true, stars: 100, desc: "类似Oracle的全局临时表功能"}
 - {name: "pg_statement_rollback", cat: SIM, pkg: true, stars: 57, desc: "在服务端提供类似Oracle/DB2的语句级回滚能力"}
-- {name: "pg_dbms_job", cat: SIM, pkg: true, stars: 43, desc: "添加 Oracle DBMS_JOB 兼容性支持的扩展"}
+- {name: "pg_dbms_job", cat: SIM, pkg: true, stars: 44, desc: "添加 Oracle DBMS_JOB 兼容性支持的扩展"}
 - {name: "mysqlcompat", cat: SIM, pkg: false, stars: 39, desc: "为 PostgreSQL 迁移提供 MySQL 兼容函数、聚合、操作符与类型转换。"}
 - {name: "spat", cat: SIM, pkg: false, stars: 30, desc: "在PG中嵌入Redis风格的内存数据库"}
-- {name: "pgs3", cat: SIM, pkg: true, stars: 24, desc: "在 PostgreSQL 内实现的 S3 兼容对象存储端点"}
+- {name: "pgs3", cat: SIM, pkg: true, stars: 23, desc: "在 PostgreSQL 内实现的 S3 兼容对象存储端点"}
 - {name: "pgtt_rsl", cat: SIM, pkg: false, stars: 18, desc: "使用非日志表、行级安全、视图与清理后台进程提供 Oracle/DB2 风格的全局临时表"}
 - {name: "monq", cat: SIM, pkg: false, stars: 17, desc: "monq：为 PostgreSQL jsonb 数据提供类似 MongoDB 的查询支持。"}
 - {name: "pg_dbms_errlog", cat: SIM, pkg: true, stars: 17, desc: "模仿 Oracle DBMS_ERRLOG 模块来记录特定表的DML错误"}
-- {name: "omni_git", cat: SIM, pkg: false, stars: 13, desc: "存储Git仓库并提供git智能HTTP协议的PostgreSQL扩展"}
+- {name: "omni_git", cat: SIM, pkg: false, stars: 14, desc: "存储Git仓库并提供git智能HTTP协议的PostgreSQL扩展"}
 - {name: "pg_dbms_metadata", cat: SIM, pkg: true, stars: 13, desc: "添加 Oracle DBMS_METADATA 兼容性支持的扩展"}
 - {name: "session_variable", cat: SIM, pkg: true, stars: 13, desc: "Oracle兼容的会话变量/常量操作函数"}
 - {name: "plpgsql_wrap", cat: SIM, pkg: true, stars: 11, desc: "Oracle WRAP 等价的 PL/pgSQL 语言处理器，以 AES-256-GCM 加密存储过程源码。"}
@@ -2806,6 +2805,7 @@
 - {name: "simsom_clock", cat: SIM, pkg: false, stars: 5, desc: "为 SimSoM 仿真提供共享的有序逻辑时间戳"}
 - {name: "pg_sysdatetime", cat: SIM, pkg: false, stars: 4, desc: "提供 SQL Server 风格的高精度系统时间函数，主要用于旧版 Windows 上的 PostgreSQL。"}
 - {name: "pg_synonym", cat: SIM, pkg: true, stars: 2, desc: "随目标 DDL 同步的表与视图别名。"}
+- {name: "aux_mysql", cat: SIM, pkg: true, stars: 1, desc: "MySQL兼容辅助扩展模块"}
 - {name: "orafce_mail", cat: SIM, pkg: false, stars: 1, desc: "utl mail和DBMS MAIL包的实现"}
 - {name: "pgfirestore", cat: SIM, pkg: false, stars: 1, desc: "在 PostgreSQL 中实现 Firestore 数据模型、fsvalue 类型和集合/集合组查询语义的 pgrx 扩展。"}
 - {name: "iif", cat: SIM, pkg: false, stars: 0, desc: "添加iif函数兼容性"}
@@ -2819,49 +2819,49 @@
 - {name: "pg_someone", cat: SIM, pkg: false, stars: 0, desc: "会话提示与可选的娱乐性查询钩子"}
 - {name: "pgkv", cat: SIM, pkg: false, stars: 0, desc: "基于 JSONB 与 PL/pgSQL 的 PostgreSQL 类 Redis 键值存储扩展"}
 - {name: "shark", cat: SIM, pkg: false, stars: 0, desc: "D语言兼容扩展"}
-- {name: "yb_xcluster_ddl_replication", cat: ETL, pkg: false, stars: 10659, desc: "YugabyteDB xCluster 自动 DDL 捕获与回放记录"}
+- {name: "yb_xcluster_ddl_replication", cat: ETL, pkg: false, stars: 10679, desc: "YugabyteDB xCluster 自动 DDL 捕获与回放记录"}
 - {name: "repmgr", cat: ETL, pkg: true, stars: 1720, desc: "PostgreSQL复制管理组件"}
-- {name: "wal2json", cat: ETL, pkg: true, stars: 1518, desc: "用逻辑解码捕获 JSON 格式的 CDC 变更"}
+- {name: "wal2json", cat: ETL, pkg: true, stars: 1519, desc: "用逻辑解码捕获 JSON 格式的 CDC 变更"}
 - {name: "pglogical", cat: ETL, pkg: true, stars: 1244, desc: "PostgreSQL逻辑复制：三方扩展实现"}
 - {name: "pglogical_origin", cat: ETL, pkg: true, stars: 1244, desc: "用于从 Postgres 9.4 升级时的兼容性虚拟扩展"}
 - {name: "pgactive", cat: ETL, pkg: true, stars: 1111, desc: "PostgreSQL多主逻辑复制"}
-- {name: "spock", cat: ETL, pkg: true, stars: 764, desc: "PostgreSQL 多主逻辑复制扩展"}
+- {name: "spock", cat: ETL, pkg: true, stars: 770, desc: "PostgreSQL 多主逻辑复制扩展"}
 - {name: "cloudsync", cat: ETL, pkg: false, stars: 616, desc: "在 PostgreSQL 表与离线 SQLite 客户端之间进行 CRDT 同步"}
-- {name: "pg_bulkload", cat: ETL, pkg: true, stars: 495, desc: "向 PostgreSQL 中高速加载数据"}
+- {name: "pg_bulkload", cat: ETL, pkg: true, stars: 497, desc: "向 PostgreSQL 中高速加载数据"}
 - {name: "decoder_raw", cat: ETL, pkg: true, stars: 349, desc: "逻辑复制解码输出插件：RAW SQL格式"}
 - {name: "pg_paxos", cat: ETL, pkg: false, stars: 310, desc: "为 PostgreSQL 提供 Paxos 分布式共识函数和基于 Paxos 的表复制。"}
 - {name: "pgcapture", cat: ETL, pkg: false, stars: 285, desc: "Netflix DBLog的可扩展实现，用于PostgreSQL"}
 - {name: "decoderbufs", cat: ETL, pkg: true, stars: 260, desc: "将WAL逻辑解码为ProtocolBuffer协议的消息"}
-- {name: "amqp", cat: ETL, pkg: false, stars: 215, desc: "允许 PostgreSQL 语句向 AMQP 消息代理发布消息。"}
-- {name: "gfs", cat: ETL, pkg: false, stars: 163, desc: "基于按需读取复制的GFS存储：一种表访问方法，缺失行在读取时从源获取并在本地写入"}
+- {name: "amqp", cat: ETL, pkg: false, stars: 218, desc: "允许 PostgreSQL 语句向 AMQP 消息代理发布消息。"}
+- {name: "gfs", cat: ETL, pkg: false, stars: 165, desc: "利用规划器钩子与外部表实现 PostgreSQL 按需读取克隆。"}
 - {name: "ora_migrator", cat: ETL, pkg: false, stars: 122, desc: "ora_migrator：用于将 Oracle 数据库迁移到 PostgreSQL 的工具。"}
 - {name: "synchdb", cat: ETL, pkg: false, stars: 114, desc: "通过 C/Java 混合模块，将 MySQL、SQL Server、Oracle 与 OpenLog Replicator 数据直接以 CDC 方式复制到 PostgreSQL。"}
 - {name: "kafka", cat: ETL, pkg: false, stars: 112, desc: "从 PostgreSQL 事务中向 Apache Kafka 异步发送消息的预加载扩展。"}
-- {name: "pg_failover_slots", cat: ETL, pkg: true, stars: 108, desc: "在Failover过程中保留复制槽"}
+- {name: "pg_failover_slots", cat: ETL, pkg: true, stars: 110, desc: "在Failover过程中保留复制槽"}
 - {name: "metagration", cat: ETL, pkg: false, stars: 102, desc: "使用Postgres进行迁移"}
 - {name: "pgl_ddl_deploy", cat: ETL, pkg: true, stars: 99, desc: "使用 pglogical 执行自动 DDL 部署"}
 - {name: "mimeo", cat: ETL, pkg: true, stars: 79, desc: "在PostgreSQL实例间进行表级复制"}
-- {name: "pg_duckpipe", cat: ETL, pkg: false, stars: 76, desc: "将堆表的变更数据实时同步到 DuckLake 列式表"}
+- {name: "pg_duckpipe", cat: ETL, pkg: false, stars: 77, desc: "将堆表的变更数据实时同步到 DuckLake 列式表"}
 - {name: "pg_turso", cat: ETL, pkg: false, stars: 75, desc: "将数据复制到Turso的Postgres插件"}
 - {name: "jsoncdc", cat: ETL, pkg: false, stars: 62, desc: "将 PostgreSQL 逻辑解码变更流转换为逐行 JSON 的 Rust 输出插件。"}
 - {name: "pipeline_kafka", cat: ETL, pkg: false, stars: 62, desc: "为 PipelineDB 集成 Kafka，提供后台消费、消息生产、偏移量与延迟监控"}
 - {name: "lolor", cat: ETL, pkg: true, stars: 51, desc: "让 PostgreSQL 大对象兼容逻辑复制的扩展"}
 - {name: "pg_tm_aux", cat: ETL, pkg: false, stars: 50, desc: "数据传输辅助功能"}
 - {name: "pgclone", cat: ETL, pkg: true, stars: 45, desc: "在不同环境间克隆 PostgreSQL 数据库、模式、表和函数"}
-- {name: "pgnats", cat: ETL, pkg: false, stars: 42, desc: "集成 NATS 消息系统，提供发布、订阅、JetStream、键值与对象存储 SQL API。"}
+- {name: "pgnats", cat: ETL, pkg: false, stars: 43, desc: "集成 NATS 消息系统，提供发布、订阅、JetStream、键值与对象存储 SQL API。"}
 - {name: "cigration", cat: ETL, pkg: false, stars: 28, desc: "在线迁移与再平衡 Citus 共置分片，用于集群扩容、缩容及 Worker 节点替换。"}
 - {name: "db_migrator", cat: ETL, pkg: true, stars: 28, desc: "使用FDW从其他DBMS迁移到PostgreSQL"}
-- {name: "chdb_hook", cat: ETL, pkg: false, stars: 24, desc: "利用 chDB URL 能力扩展 COPY 与 CREATE TABLE 的无 SQL 对象钩子模块"}
+- {name: "chdb_hook", cat: ETL, pkg: false, stars: 27, desc: "利用 chDB URL 扩展 COPY 与 CREATE TABLE，提供可选 SQL 包装层"}
 - {name: "influx", cat: ETL, pkg: false, stars: 19, desc: "接收 InfluxDB 行协议的实验性 UDP 监听器。"}
 - {name: "pg_zlog", cat: ETL, pkg: false, stars: 19, desc: "pg_zlog：数据集成类 PostgreSQL 扩展；上游说明为“Logical table replication using Ceph and ZLog”。"}
 - {name: "wal2mongo", cat: ETL, pkg: true, stars: 18, desc: "使用逻辑解码捕获MongoDB JSON格式的CDC变更"}
 - {name: "pg_migrate", cat: ETL, pkg: false, stars: 17, desc: "避免长时间锁定的PostgreSQL表迁移"}
 - {name: "advcopy", cat: ETL, pkg: false, stars: 13, desc: "用于在 PostgreSQL 与 S3 之间导入导出数据的 PL/Python 扩展。"}
 - {name: "pgcmp", cat: ETL, pkg: false, stars: 12, desc: "pg_comparator 的支撑扩展，为 PostgreSQL 数据比对提供校验和与类型转换函数。"}
+- {name: "pgmqtt", cat: ETL, pkg: true, stars: 12, desc: "PostgreSQL 的 CDC 到 MQTT 代理扩展"}
 - {name: "logical_ddl", cat: ETL, pkg: true, stars: 11, desc: "在 PostgreSQL 逻辑复制中复制受支持的 DDL 变更"}
 - {name: "pg_fact_loader", cat: ETL, pkg: true, stars: 11, desc: "在 Postgres 中构建事实表"}
 - {name: "pg_fasttransfer", cat: ETL, pkg: false, stars: 11, desc: "从 SQL 函数调用 FastTransfer 工具，在 PostgreSQL 数据库之间高速传输数据。"}
-- {name: "pgmqtt", cat: ETL, pkg: true, stars: 11, desc: "PostgreSQL 的 CDC 到 MQTT 代理扩展"}
 - {name: "data2pg", cat: ETL, pkg: false, stars: 10, desc: "通过外部数据包装器发现、复制和比较非PostgreSQL数据库内容的迁移框架"}
 - {name: "pipeline_kinesis", cat: ETL, pkg: false, stars: 10, desc: "通过动态后台进程将 Amazon Kinesis 流消费到 PipelineDB 流中，并持久化分片位置"}
 - {name: "replisome", cat: ETL, pkg: false, stars: 9, desc: "通过逻辑解码将 PostgreSQL 行变更以 JSON 流输出，并提供 Python 消费框架。"}

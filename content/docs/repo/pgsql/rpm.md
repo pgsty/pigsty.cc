@@ -6,7 +6,574 @@ icon: fa-brands fa-redhat
 categories: [参考]
 ---
 
-## 2026-11-10
+## 2026-12-09
+
+| 名称                 |   旧版本    |     新版本     | 备注                                                                     |
+| :------------------- | :---------: | :------------: | :----------------------------------------------------------------------- |
+| babelfish-17         |   5.7.0-1   |    5.7.0-2     | PG17.11，EL9/10                                                          |
+| babelfish-18         |   6.2.0-2   |    6.2.0-3     | PG18.6，EL9/10                                                           |
+| babelfish-19         |      -      | 7.0.0~alpha1-1 | PG19.0，PGSTY 移植预览版，EL9/10                                         |
+| edtf_postgres        |    2.0.0    |     2.0.1      | PG15–19，EL8 的 PG15–18 从 1.3.2 升级                                    |
+| ivorysql-15          |      -      |     2.3-1      | PG15.3，含 PL/iSQL 和 orafce 3.18，EL9/10                                |
+| ivorysql-16          |      -      |     3.4-1      | PG16.4，EL9/10                                                           |
+| ivorysql-17          |      -      |     4.6-1      | PG17.6，EL9/10                                                           |
+| ivorysql-18          |    5.6-1    |     5.6-2      | PG18.6，EL9/10                                                           |
+| ivorysql-18-contrib  |    5.6-3    |     5.6-4      | 内含 pgvector 1.0.0，EL8 包修订 2 → 3                                    |
+| ivorysql-19          |    6.0-1    |     6.0-2      | PG19.0，EL9/10                                                           |
+| jsquery              |      -      |     1.2-1      | EL9/10 新增 PG19，上游提交 f43eabd                                       |
+| mimus-19             |      -      |    19.0.1-1    | PG19.0，EL9/10                                                           |
+| mimus-19-contrib     |      -      |    19.0.1-1    | PG19.0 配套模块，EL9/10                                                  |
+| mimus-19-devel       |      -      |    19.0.1-1    | PG19.0 头文件与 SDK，EL9/10                                              |
+| mimus-19-vector      |      -      |    1.0.0-1     | Mimus 19 首个独立 pgvector 包，EL9/10                                    |
+| mobilitydb           |    1.3.2    |     1.3.3      | PG15–19（EL8 最高 PG18），mobilitydb_datagen 缺少 1.3.2 → 1.3.3 升级 SQL |
+| openhalodb-19        |  19.0.0-1   |    19.0.0-2    | PG19.0，EL9/10                                                           |
+| orioledb-16          |  1.10.3-1   |    1.10.3-2    | PG16.15，EL9/10                                                          |
+| orioledb-17          |  1.10.3-1   |    1.10.3-2    | PG17.11，EL9/10                                                          |
+| orioledb-18          |  1.10.3-1   |    1.10.3-2    | PG18.6，EL9/10                                                           |
+| pg_agent_gate        |    0.4.4    |     0.4.5      | PG18–19（EL8 最高 PG18）                                                 |
+| pg_ash               |     1.2     |      2.0       | SQL 扩展名为 `ash`，改为 noarch 包                                       |
+| pg_cardano           |    1.2.1    |     1.2.3      | PG15–19（EL8 最高 PG18）                                                 |
+| pg_failover_slots    |      -      |    1.2.1-2     | EL9/10 新增 PG19，PR 68 适配复制槽 API                                   |
+| pg_fts               |   1.18.5    |     1.18.6     | PG17–19（EL8 最高 PG18）                                                 |
+| pg_grammar_guard     |   0.4.10    |     0.5.0      | PG15–19（EL8 最高 PG18）                                                 |
+| pg_living_assertions |   0.5.11    |     0.5.12     | PG15–19（EL8 最高 PG18）                                                 |
+| pg_local_cache       |    3.1.0    |     3.1.1      | PG15–19（EL8 最高 PG18）                                                 |
+| pg_plan_guard        |   1.1.12    |     1.2.0      | PG19                                                                     |
+| pg_promise_guard     |   0.2.11    |     0.2.12     | PG15–19（EL8 最高 PG18）                                                 |
+| pg_search            |   0.27.1    |     0.28.0     | EL9/10 新增 PG19，EL8 从 0.26.6 升级                                     |
+| pg_tre               |    4.6.6    |     4.6.7      | PG17–19（EL8 最高 PG18）                                                 |
+| pg_turbovec          |   2.17.0    |     2.17.1     | PG15–19（EL8 最高 PG18）                                                 |
+| pgedge-19            |      -      |     19.0-1     | PG19.0，pgEdge 5.0.15，EL9/10                                            |
+| pgtde-18             |   18.7-1    |     18.7-3     | Percona 18.7.1，EL8 仍为 18.6，包修订 1 → 2                              |
+| pgtde-18-contrib     |   18.7-1    |     18.7-3     | 内含 pgvector 1.0.0，EL8 仍为 18.6，包修订 1 → 2                         |
+| pgtde-19             |   19.0-1    |     19.0-3     | PG19.0，Percona 19.0.1，EL9/10                                           |
+| pgtde-19-contrib     |   19.0-1    |     19.0-3     | Percona 19.0.1，内含 pgvector 1.0.0，EL9/10                              |
+| pllua                |      -      |    2.0.12-1    | EL9/10 新增 PG19，含 plluau 和两项 hstore 转换                           |
+| plprofiler           |      -      |    4.2.5-1     | EL9/10 新增 PG19，含上游共享内存修复                                     |
+| polardb-17           | 17.12.1.0-1 |  17.12.1.0-2   | PG17.12，EL9/10                                                          |
+| redis_fdw            |    2.0.0    |     3.0.0      | SQL 2.1，EL8 从 2.0 快照升级                                             |
+| valkey               |    9.2.1    |     9.2.2      | EL9 aarch64 服务包，valkey-devel 覆盖 EL9 双架构                         |
+{.wide .expand}
+
+## 2026-12-05
+
+| 名称                | 旧版本 | 新版本 | 备注                                                                                                              |
+| :------------------ | :----: | :----: | :---------------------------------------------------------------------------------------------------------------- |
+| citus               | 14.3.0 | 15.0.0 | PG15 13.5.0 → 13.6.0，PG16 14.3.0 → 14.4.1，PG17–19 15.0.0。citus 和 citus_columnar 缺少 14.3-1 → 15.0-1 升级 SQL |
+| fsm_core            | 1.2.0  | 1.4.0  | PG15–19（EL8 最高 PG18），改用 AGPL-3.0-only，支持从 1.2.0 原位升级                                               |
+| groonga             | 16.1.5 | 16.1.8 | 配套 Arrow 25.0.1 和 MeCab                                                                                        |
+| haproxy             | 3.4.8  | 3.4.9  | 修复 HTTP/3 崩溃和 HTTP/2 连接泄漏，OpenSSL 兼容构建须在 `global` 配置 `limited-quic` 才能开启 QUIC               |
+| ivorysql-18-contrib |  5.6   |  5.6   | 内嵌 PGroonga 4.0.9 使用 Groonga 16.1.8 重建，EL8 包修订 2，EL9/10 包修订 3                                       |
+| ivorysql-19         |   -    |  6.0   | PG19.0 内核和私有 libpq 安装至 /usr/ivory-19，PG18 保留 5.6                                                       |
+| pg_anon             | 3.3.2  | 3.4.0  | PG15–19（EL8 最高 PG18），按上游 3.4 升级指南重建 anon                                                            |
+| pg_cardano          | 1.2.0  | 1.2.1  | PG15–19（EL8 最高 PG18），支持原位 SQL 升级                                                                       |
+| pg_fts              | 1.18.1 | 1.18.5 | PG17–19（EL8 最高 PG18），从 1.18.1 起的四段 SQL 升级保留索引                                                     |
+| pg_lake             | 3.7.3  | 3.7.4  | EL9/10，PG16–19，含八个扩展和 pgduck_server，可读 3.7.3 的 Parquet 文件                                           |
+| pg_nanotime         | 0.3.0  | 0.4.0  | PG17–19（EL8 最高 PG18），升级保留纳秒精度                                                                        |
+| pg_pinyin           | 0.0.9  | 0.0.10 | pgrx 0.20.1，最低 PG 版本为 15.20、16.16、17.12、18.7、19.0                                                       |
+| pg_stat_ch          | 0.4.2  | 0.4.3  | EL9/10，PG16–19，SQL 0.4，修复错误事件采集和队列锁崩溃                                                            |
+| pg_strict           | 1.0.5  | 1.1.0  | PG15–19（EL8 最高 PG18），缺少从 1.0.5 升级的 SQL                                                                 |
+| pg_turbovec         | 2.16.4 | 2.17.0 | PG15–19（EL8 最高 PG18），支持索引过滤列，从 2.16.4 升级保留索引                                                  |
+| pgroonga            | 4.1.0  | 4.1.0  | 使用 Groonga 16.1.8 重建，EL9 包修订 5，EL8/10 包修订 3                                                           |
+| pgx_ulid            | 0.2.3  | 0.3.1  | PG15–19（EL8 最高 PG18），0.3.1 补齐从 0.2.3 和 0.3.0 升级的 SQL                                                  |
+| pldebugger          |  1.10  |  1.11  | 补齐 PG19，PG15–18 由 PGDG 提供                                                                                   |
+| pljs                | 1.0.5  | 1.0.6  | PG15–19（EL8 最高 PG18），修复 QuickJS 的 Unicode 规范化                                                          |
+| provsql             | 1.14.0 | 1.14.1 | PG15–19（EL8 最高 PG18），依赖 uuid-ossp                                                                          |
+| timescaledb         | 2.32.1 | 2.32.2 | TSL 最低要求 PG16.16、17.12 或 18.7，PG15 保留 2.28.3                                                             |
+| timescaledb_toolkit | 1.29.0 | 1.30.0 | PG16–19（EL8 最高 PG18），支持从 1.29.0 原位升级                                                                  |
+{.wide .expand}
+
+## 2026-11-28
+
+| 名称                 |    旧版本    |    新版本    | 备注                                                                              |
+| :------------------- | :----------: | :----------: | :-------------------------------------------------------------------------------- |
+| babelfish-18         | 6.2.0-1PGSTY | 6.2.0-2PGSTY | TDS 支持 PG18 默认 TLS 组，EL8 重启前须从 `ssl_tls13_ciphers` 移除 TLS 1.2 套件   |
+| duckdb_fdw_14        |      -       |      -       | EL9/10 因缺少依赖下架                                                             |
+| iban                 |      -       |    1.2.0     | PG15–18，支持校验和验证的 IBAN 类型                                               |
+| ivorysql-18-contrib  |  5.6-1PGSTY  |  5.6-2PGSTY  | PostGIS raster 链接 GDAL 3.13                                                     |
+| jev                  |    0.2.1     |    0.2.1     | 补齐 EL8、EL9、EL10 双架构 PG18 软件包                                            |
+| pg_agent_gate        |    0.4.3     |    0.4.4     | PG18–19                                                                           |
+| pg_grammar_guard     |    0.4.9     |    0.4.10    | PG15–19                                                                           |
+| pg_lake              |    3.7.1     |    3.7.3     | PG16–19                                                                           |
+| pg_later             |    0.4.0     |    0.5.0     | PG15–19。EL9/10 的 PG13 包因缺少依赖下架                                          |
+| pg_living_assertions |    0.5.10    |    0.5.11    | PG15–19                                                                           |
+| pg_parquet           |    0.6.1     |    0.6.2     | PG15–19                                                                           |
+| pg_plan_guard        |      -       |    1.1.12    | PG19，通过 pg_plan_advice 监测查询计划漂移                                        |
+| pg_promise_guard     |      -       |    0.2.11    | PG15–19，检查数据库约束及声明的保证                                               |
+| pg_render            |    0.1.3     |    0.1.4     | PG15–19                                                                           |
+| pg_schedoc_13        |      -       |      -       | EL9/10 因缺少依赖下架                                                             |
+| pg_strom             |  6.1-1PGSTY  |  6.1-2PGSTY  | PG15–18，EL9/10 x86_64，依赖 CUDA 13.1 和 Arrow 23。EL10 的 PG14 包因缺少依赖下架 |
+| pg_tzf               |    0.3.1     |    0.4.0     | PG15–19                                                                           |
+| pg_uint128           |    1.3.0     |    1.4.0     | PG15–19                                                                           |
+| pg_variables         |      -       | 1.2.5-2PGSTY | 新增 PG19                                                                         |
+| pgbson               | 2.2.0-1PGSTY | 2.2.0-2PGSTY | PG15–18，EL9 使用 libbson 1，EL10 使用 libbson 2。EL10 的 PG14 包因缺少依赖下架   |
+| pgedge-17            | 17.12-2PGSTY | 17.12-3PGSTY | 兼容 lolor_17、snowflake_17、spock_17 包名                                        |
+| pgelog               | 1.0.2-1PGSTY | 1.0.2-2PGSTY | 使用 pg_variables_19 重建 PG19 noarch 包                                          |
+| pgq_node             |      -       |     3.5      | PG15–19，依赖相同 PG 主版本的 PGDG pgq 包                                         |
+| pgs3                 |    0.1.1     |    0.1.2     | PG17–19                                                                           |
+| postcode             |      -       |    2.1.1     | PG15–19，英国邮编类型，支持索引和前缀查询                                         |
+| preprepare           |     0.9      |     0.10     | PG15–19，EL9/10                                                                   |
+| rdkit                |   202609.2   |   202609.3   | PG15–18。EL9/10 的 PG14 包因缺少依赖下架                                          |
+| timescaledb_toolkit  |    1.28.0    |    1.29.0    | PG16–19                                                                           |
+| valkey               |    9.2.0     |    9.2.1     | 独立服务                                                                          |
+{.wide .expand}
+
+## 2026-11-25 {.update date="2026-11-25"}
+
+11 月 12–25 日的清点采用 11 月 10 日和 25 日两批签名索引。6 个 YUM 平台按包名和客户端架构计数，新增 1,282 项，撤出 5,461 项，其中 5,457 项是旧的独立 llvmjit 子包。已有候选包中，版本排序升高 2,065 项、降低 3,076 项，另有 1,672 项版本相同而摘要改变。排序降低的候选中，有 2,796 项仅将修订标识从 PIGSTY 改为 PGSTY。
+
+`vchord_bm25` 和 `pg_tokenizer` 在 EL8 的 PG15–18 从 1.1.0 升至 1.3.0，在 EL9/10 的 PG15–19 从 1.2.0 升至 1.3.0。两个包均只声明 PG 大版本依赖。`vchord` 1.5.0 覆盖 EL9/10 的 PG15–19，SQL 升级经 1.4.0。
+
+PGDG 表示主供方，补包指 Pigsty 填补 PGDG 缺口。仅标 pgrx 0.20.1 的条目覆盖 PG15–19。
+
+| 名称                      |             旧版本             |     新版本     | 说明                                |
+| :------------------------ | :----------------------------: | :------------: | :---------------------------------- |
+| acdat                     |             0.1.1              |     0.1.1      | +PG19                               |
+| address_standardizer      |             3.7.0              |     3.7.0      | +PG19，PGDG                         |
+| addressing_dictionary     |              1.1               |      1.1       | +PG19                               |
+| age                       |            1.8.0-1             |    1.8.0-2     | PG18，位码并入主包                  |
+| aggs_for_arrays           |             1.3.3              |     1.3.3      | +PG19                               |
+| aggs_for_vecs             |             1.4.1              |     1.4.1      | PG19 numeric 运算                   |
+| argm                      |             1.1.1              |     1.1.1      | +PG19                               |
+| asn1oid                   |             1.6-2              |     1.6-3      | +PG19，位码并入主包                 |
+| aws_s3                    |             0.0.1              |     0.0.1      | +PG19                               |
+| block_copy_command        |            0.1.5-1             |    0.1.5-4     | pgrx 0.20.1                         |
+| cat_tools                 |             0.4.0              |     0.4.0      | +PG19                               |
+| cgal54                    |             5.4.2              |     5.4.2      | 停用 EL8 配方目标                   |
+| chkpass                   |              1.0               |      1.0       | +PG19                               |
+| citus                     |             14.3.0             |     14.3.0     | PG16–18，同版包摘要变化             |
+| codesystem                |             0.2.1              |     0.2.1      | PG19 C11 编译                       |
+| colnames                  |             1.7.1              |     1.7.1      | +PG19                               |
+| column_encrypt            |              4.0               |      4.0       | +PG19                               |
+| containerd.io             |            2.4.2-3             |    2.4.2-4     |                                     |
+| count_distinct            |             3.0.2              |     3.0.2      | +PG19，PGDG                         |
+| credcheck                 |              6.0               |      6.0       | +PG19，PGDG                         |
+| cri-dockerd               |             0.3.14             |     0.3.26     | x86_64，更新 EL8，新增 EL9          |
+| cron_utils                |             0.1.0              |     0.1.0      | +PG19                               |
+| cryptint                  |             1.0.0              |     1.0.0      | +PG19                               |
+| data_historization        |             1.1.0              |     1.1.0      | +PG19                               |
+| datasketches              |             1.7.0              |     1.7.0      | +PG19，C++14 编译                   |
+| db2fce                    |             0.0.17             |     0.0.17     | +PG19                               |
+| db_migrator               |             1.0.0              |     1.0.0      | +PG19                               |
+| dbt2                      |             0.62.0             |     0.62.0     | PG17–19 配方，EL 由 PGDG 供包       |
+| ddl_historization         |             1.0.0              |     1.0.0      | +PG19                               |
+| ddlx                      |              0.31              |      0.32      | +PG19，DDL 排除内部触发器           |
+| ddsketch                  |             1.0.1              |     1.0.1      | +PG19                               |
+| decoder_raw               |              1.0               |      1.0       | +PG19                               |
+| decoderbufs               |             3.7.0              |     3.7.1      | PG19 需登记逻辑解码插件             |
+| docker-buildx-plugin      |             0.38.1             |     0.39.1     |                                     |
+| docker-ce                 |             29.9.2             |     29.9.3     |                                     |
+| docker-ce-cli             |             29.9.2             |     29.9.3     |                                     |
+| docker-ce-rootless-extras |             29.9.2             |     29.9.3     |                                     |
+| docker-compose-plugin     |             5.7.0              |     5.7.2      |                                     |
+| documentdb                |              1.0               |      1.2       | PG16–19，PG15 仅扩展                |
+| duckdb_fdw                |            2.0.2-1             |    2.0.2-2     | PG15–19，随 DuckDB 2.0.1 重建       |
+| edtf_postgres             |             1.3.2              |     1.3.5      | pgrx 0.20.1                         |
+| emaj                      |             5.0.1              |     5.0.1      | +PG19，PGDG                         |
+| encsearch                 |            0.1.1-1             |    0.1.1-2     | pgrx 0.20.1                         |
+| etcd_fdw                  |             0.0.1              |     0.0.1      | pgrx 0.20.1                         |
+| external_file             |              1.2               |      1.2       | +PG19                               |
+| fbsql                     |             0.1.0              |     0.1.0      | PG16–19                             |
+| firebird_fdw              |             1.4.2              |     1.4.2      | +PG19                               |
+| first_last_agg            |             0.1.4              |     0.1.4      | +PG19                               |
+| floatfile                 |             1.3.1              |     1.3.1      | +PG19                               |
+| floatvec                  |             1.1.1              |     1.1.1      | +PG19                               |
+| fsm_core                  |             1.1.0              |     1.2.0      | +PG19，依赖 pg_cron                 |
+| gdal38                    |             3.8.5              |     3.8.5      | 停用 EL8 配方目标                   |
+| geoip                     |             0.4.0              |     0.4.0      | +PG19                               |
+| graphblas                 |             10.5.2             |     10.5.3     | LAGraph、OneSparse 依赖库           |
+| h3                        |             4.5.0              |     4.5.0      | PG17–19                             |
+| haproxy                   |             3.4.7              |     3.4.8      |                                     |
+| hashtypes                 |             0.1.5              |     0.1.5      | PG19 变长数据接口                   |
+| hdr_histogram             |             1.0.0              |     1.0.0      | +PG19                               |
+| hunspell_*                |              1.0               |      1.0       | 10 种词典 +PG19                     |
+| hydra                     |            1.1.2-1             |    1.1.2-2     | PG15–16，位码并入主包               |
+| icu_ext                   |             1.11.0             |     1.11.0     | +PG19，PGDG                         |
+| imgsmlr                   |              1.0               |      1.0       | +PG19                               |
+| index_advisor             |             0.2.1              |     0.2.1      | +PG19                               |
+| is_jsonb_valid            |             0.1.4              |     0.1.4      | +PG19                               |
+| istore                    |             0.1.12             |     0.1.12     | +PG19                               |
+| jdbc_fdw                  |             0.5.0              |     0.5.0      | PG19 兼容补丁                       |
+| jev                       |             0.2.1              |     0.2.1      | PG15–17，+PG19                      |
+| jsonschema                |            0.1.11-1            |    0.1.11-2    | pgrx 0.20.1                         |
+| kafgres                   |             0.3.2              |     0.3.3      | PG15–19，适配 PG19 逻辑解码         |
+| kafka_fdw                 |             0.0.3              |     0.0.3      | PG19 tuplestore 接口                |
+| keepalived                |            2.4.3-1             |    2.4.3-3     | EL9.9/10.3，PGDG 修订 3             |
+| lagraph                   |             1.2.2              |     1.2.2      | 随 GraphBLAS 10.5.3 重建            |
+| lead                      |            1.0.6-1             |    1.0.6-2     | PG17–19，适配 PG19 规划器钩子       |
+| libduckdb                 |             1.5.5              |     1.5.6      | 等上游调试符号，暂缓发布            |
+| libpgfeutils15            |             15.19              |     15.20      | 更新前端静态库                      |
+| libpgfeutils16            |             16.15              |     16.16      | 更新前端静态库                      |
+| libpgfeutils17            |             17.11              |     17.12      | 更新前端静态库                      |
+| libpgfeutils18            |              18.6              |      18.7      | 更新前端静态库                      |
+| libx509pq                 |              1.3               |      1.3       | +PG19                               |
+| log_fdw                   |              1.5               |      1.5       | +PG19                               |
+| logical_ddl               |             0.1.0              |     0.1.0      | PG19 兼容补丁                       |
+| login_hook                |              1.9               |      1.9       | +PG19                               |
+| lolor                     |             1.2.3              |     1.2.3      | 随 pgEdge 15–18 重建                |
+| lower_quantile            |             1.0.3              |     1.0.3      | +PG19                               |
+| macavity                  |             0.2.0              |     0.2.0      | PG19 服务端头文件                   |
+| md5hash                   |             1.0.1              |     1.0.1      | +PG19                               |
+| mimeo                     |             1.5.1              |     1.5.1      | +PG19                               |
+| mobilitydb                |             1.3.1              |     1.3.2      | +PG19，保留几何校验                 |
+| mongo_fdw                 |             5.5.3              |     5.5.3      | +PG19，libmongoc 2 兼容旧 EJSON     |
+| nginx                     |             1.31.8             |    1.31.10     | 主线版                              |
+| nginx-module-acme         |          1.31.8+0.4.1          | 1.31.10+0.4.2  | 匹配 NGINX 构建                     |
+| nominatim_fdw             |              2.3               |      2.3       | +PG19，PGDG                         |
+| numeral                   |             1.3-6              |     1.3-7      | +PG19，位码并入主包                 |
+| oai_fdw                   |             1.16.0             |     1.16.0     | +PG19                               |
+| omni_*                    | 20250120 / 20250507 / 20251108 |    20260212    | PG15–18，PG19 等待反解析器移植      |
+| omnisketch                |             1.0.2              |     1.0.2      | PG19 服务端头文件                   |
+| onesparse                 |             1.0.0              |     1.0.0      | GraphBLAS 10.5.3、LAGraph 1.2.2     |
+| online_advisor            |              1.0               |      1.0       | PG15–18，PG19 暂缓                  |
+| openhalodb-18             |              18.6              |     18.6.1     | 仅配方，含 aux_mysql 1.9            |
+| openhalodb-19             |               -                |     19.0.0     | EL9/10，含 aux_mysql 2.0            |
+| pagevis                   |              0.1               |      0.1       | +PG19                               |
+| parray_gin                |             1.5.0              |     1.5.0      | +PG19                               |
+| passwordcheck_cracklib    |             3.2.1              |     3.2.1      | +PG19                               |
+| passwordpolicy            |             2.0.6              |     2.0.6      | +PG19，PGDG                         |
+| pdu                       |           3.0.25.12            |   3.0.25.12    | PG15–18，PG19 暂缓                  |
+| percona-telemetry-agent   |             1.0.3              |       -        | 撤包                                |
+| periods                   |             1.2.3              |     1.2.3      | +PG19                               |
+| permuteseq                |             1.2.2              |     1.2.2      | PG19 元组头文件                     |
+| pg4ml                     |              2.0               |      2.0       | +PG19                               |
+| pg_accumulator            |             1.2.0              |     1.2.0      | +PG19                               |
+| pg_acl                    |             1.0.4              |     1.0.4      | +PG19                               |
+| pg_adhoc                  |              19.0              |      19.0      | PG18–19 工具，PG19 静态链接         |
+| pg_agent_gate             |             0.4.1              |     0.4.3      | PG18–19，pgrx 0.20.1                |
+| pg_ai_query               |             0.1.1              |     0.1.1      | 修复 EL9/10 的 PG19 构建            |
+| pg_anon                   |            3.3.2-1             |    3.3.2-2     | PG15–19，脱敏前信任 anon            |
+| pg_arraymath              |              1.1               |      1.1       | PG19 兼容补丁                       |
+| pg_ash                    |              1.5               |      1.5       | PG19 仅配方，PG14–18 为 1.2         |
+| pg_auditor                |              0.3               |      0.3       | +PG19                               |
+| pg_auth_mon               |              5.0               |      5.0       | +PG19，PGDG                         |
+| pg_background             |             2.0.4              |     2.0.5      | +PG19，PGDG，报告登记 PID 前退出    |
+| pg_base36                 |             1.1.1              |     1.1.1      | +PG19                               |
+| pg_base58                 |            0.0.1-2             |    0.0.1-5     | pgrx 0.20.1                         |
+| pg_base62                 |             0.0.1              |     0.0.1      | +PG19                               |
+| pg_bestmatch              |            0.0.2-1             |    0.0.2-4     | pgrx 0.20.1                         |
+| pg_bigm                   |              1.2               |      1.2       | PG15–19，11 月 18 日版，PGDG        |
+| pg_bikram_sambat          |             0.1.0              |     0.1.0      | +PG19                               |
+| pg_biscuit                |             3.1.0              |     3.1.1      | PG16–19，按上游清单安装 SQL         |
+| pg_bulkload               |             3.1.23             |     3.1.23     | PG15–18，PG19 暂缓                  |
+| pg_byteamagic             |             0.2.4              |     0.2.4      | +PG19                               |
+| pg_bzip                   |             1.0.0              |     1.0.0      | PG19 变长属性头文件                 |
+| pg_cardano                |            1.2.0-1             |    1.2.0-4     | pgrx 0.20.1                         |
+| pg_cheat_funcs            |              1.0               |      1.0       | PG15–18，PG19 暂缓                  |
+| pg_checksums              |              1.4               |      1.4       | +PG19，PGDG                         |
+| pg_circuit                |             0.1.0              |     0.1.0      | PG16–18，同版包摘要变化             |
+| pg_cjk_parser             |             0.1.0              |     0.1.0      | PG15–18，PG19 暂缓                  |
+| pg_clickhouse             |             0.11.1             |     0.11.1     | +PG19                               |
+| pg_column_tetris          |             0.1.0              |     0.1.0      | +PG19                               |
+| pg_command_fw             |            0.1.0-1             |    0.1.0-4     | pgrx 0.20.1                         |
+| pg_convert                |            0.1.0-1             |    0.1.0-4     | pgrx 0.20.1                         |
+| pg_cooldown               |              0.1               |      0.1       | +PG19                               |
+| pg_country                |             0.0.4              |     0.0.4      | +PG19                               |
+| pg_crash                  |              0.3               |      0.3       | +PG19                               |
+| pg_csv                    |             1.0.2              |     1.0.2      | +PG19，PGDG                         |
+| pg_curl                   |             2.5.0              |     2.5.0      | +PG19                               |
+| pg_currency               |             0.0.6              |     0.0.6      | +PG19                               |
+| pg_datasentinel           |              1.0               |      1.0       | PG15–18，PG19 测试失败              |
+| pg_dbms_metadata          |             1.0.0              |     1.1.0      | PG15/18/19，PGDG，枚举与重载 DDL    |
+| pg_describe               |             1.0.0              |     1.0.0      | PG19 tuplestore 接口                |
+| pg_dirtyread              |              2.8               |      2.8       | +PG19                               |
+| pg_disorder               |             0.1.0              |     0.1.0      | PG19 兼容补丁                       |
+| pg_dispatch               |             0.1.5              |     0.1.5      | EL9/10 双架构 +PG19                 |
+| pg_drop_events            |             0.1.0              |     0.1.0      | +PG19                               |
+| pg_duckdb                 |             1.2.0              |     1.2.2      | DuckDB 2.0.1，可从 1.2.1 升级       |
+| pg_ducklake               |            1.0.3-1             |    1.0.3-2     | PG15–18，修复源码包构建             |
+| pg_durable                |            0.2.9-1             |    0.2.9-2     | pgrx 0.20.1                         |
+| pg_duration               |             1.0.2              |     1.0.2      | PG17–19                             |
+| pg_ecdsa                  |              1.0               |      1.0       | +PG19                               |
+| pg_emailaddr              |              0-3               |      0-4       | +PG19，位码并入主包                 |
+| pg_enigma                 |            0.5.0-1             |    0.5.0-4     | pgrx 0.20.1                         |
+| pg_envvar                 |             1.0.1              |     1.0.1      | +PG19                               |
+| pg_eviltransform          |             0.0.7              |     0.0.8      | pgrx 0.20.1                         |
+| pg_explain_ui             |            0.0.2-4             |    0.0.2-5     | pgrx 0.20.1                         |
+| pg_extra_time             |             2.1.0              |     2.1.0      | +PG19，PGDG                         |
+| pg_fact_loader            |               -                |     2.0.1      | EL9/10 PG15–19，noarch 补包         |
+| pg_failover_slots         |             1.2.1              |     1.2.1      | PG15–18，PG19 槽切换超时            |
+| pg_filedump               |              19.0              |      19.0      | 双架构同版本换包                    |
+| pg_financial              |             1.0.1              |     1.0.1      | +PG19                               |
+| pg_fio                    |              1.0               |      1.0       | +PG19                               |
+| pg_flight_recorder        |             2.32.1             |     2.32.1     | +PG19                               |
+| pg_fsql                   |             1.1.0              |     1.1.0      | +PG19                               |
+| pg_fts                    |             1.16.0             |     1.18.0     | 修复 BM25 统计与断言版自动清理崩溃  |
+| pg_geohash                |             1.0-4              |     1.0-5      | +PG19，位码并入主包                 |
+| pg_grammar_guard          |             0.4.9              |     0.4.9      | +PG19                               |
+| pg_graphql                |            1.6.3-1             |    1.6.3-2     | pgrx 0.20.1                         |
+| pg_gzip                   |             1.1.1              |     1.1.1      | +PG19，PGDG                         |
+| pg_hashids                |              1.3               |      1.3       | +PG19                               |
+| pg_hashlib                |              1.1               |      1.1       | +PG19                               |
+| pg_html5_email_address    |             1.2.3              |     1.2.3      | +PG19                               |
+| pg_http                   |             1.7.2              |     1.7.2      | +PG19，PGDG                         |
+| pg_icu_parser             |             1.0.0              |     1.0.0      | +PG19                               |
+| pg_idkit                  |            0.4.0-1             |    0.4.0-4     | pgrx 0.20.1                         |
+| pg_improv                 |            0.14.0-1            |    0.14.0-2    | pgrx 0.20.1                         |
+| pg_incremental            |             1.6.1              |     1.6.1      | PG16–19                             |
+| pg_integrity_checksums    |             2.2.0              |     2.9.1      | +PG19，PG17+ 流式校验               |
+| pg_isok                   |             1.4.1              |     1.4.1      | +PG19                               |
+| pg_ivm                    |              1.17              |      1.17      | +PG19，PGDG                         |
+| pg_jieba                  |             2.0.1              |     2.0.1      | +PG19                               |
+| pg_json_diff              |              1.0               |      1.0       | +PG19                               |
+| pg_jsonschema             |             0.3.4              |     0.3.4      | pgrx 0.20.1                         |
+| pg_kazsearch              |            2.3.0-1             |    2.3.0-2     | PG16–19，pgrx 0.20.1                |
+| pg_kpart                  |              1.0               |      1.0       | PG19 规划器钩子                     |
+| pg_kv                     |            0.1.0-1             |    0.1.0-2     | pgrx 0.20.1                         |
+| pg_lake                   |             3.6.0              |     3.7.0      | PG16–19，8 个扩展共用运行库         |
+| pg_later                  |            0.4.0-1             |    0.4.0-5     | pgrx 0.20.1                         |
+| pg_lease                  |             0.1.0              |     0.1.0      | +PG19                               |
+| pg_lexo                   |            0.6.1-1             |    0.6.1-2     | PG16–19，pgrx 0.20.1                |
+| pg_lion                   |             0.3.0              |     0.3.0      | PG16–19                             |
+| pg_liquid                 |             0.1.7              |     0.1.7      | +PG19                               |
+| pg_living_assertions      |             0.5.10             |     0.5.10     | +PG19                               |
+| pg_local_cache            |             3.1.0              |     3.1.0      | PG19 兼容补丁                       |
+| pg_math                   |             1.1.0              |     1.1.0      | +PG19                               |
+| pg_mentat                 |             1.20.0             |     1.22.0     | pgrx 0.20.1                         |
+| pg_meta                   |             0.4.0              |     0.4.0      | +PG19                               |
+| pg_mockable               |             1.1.0              |     1.1.0      | +PG19                               |
+| pg_money                  |            0.3.0-1             |    0.3.0-2     | pgrx 0.20.1                         |
+| pg_mooncake               |             0.3.0              |     0.3.4      | pg_duckdb ≥ 1.2.1，scanner 0.0.5    |
+| pg_nanotime               |             0.3.0              |     0.3.0      | PG19 元组头文件                     |
+| pg_net                    |         0.20.5 / 0.9.2         | 0.20.5 / 0.9.2 | +PG19，EL9 0.9.2，EL10 0.20.5       |
+| pg_noset                  |             0.3.0              |     0.3.0      | +PG19                               |
+| pg_oidc_validator_rust    |            0.1.0-2             |    0.1.0-3     | PG18–19，pgrx 0.20.1                |
+| pg_opencc                 |             0.1.0              |     0.1.0      | +PG19                               |
+| pg_orca                   |             1.0.0              |     1.1.0      | PG18–19，修正 Xerces 与优化器       |
+| pg_orphaned               |              1.0               |      1.0       | +PG19                               |
+| pg_parquet                |             0.5.1              |     0.6.1      | pgrx 0.20.1                         |
+| pg_partman                |             5.5.0              |     5.5.1      | +PG19，修复分区锁等待               |
+| pg_pathcheck              |             0.9.1              |     0.9.1      | PG17–18，改用 PGSTY 标识            |
+| pg_permissions            |             1.4.1              |      1.6       | +PG19，权限视图纳入 PUBLIC          |
+| pg_pinyin                 |             0.0.8              |     0.0.9      | pgrx 0.20.1                         |
+| pg_plan_filter            |             1.0.0              |     1.0.0      | PG19 规划器钩子                     |
+| pg_policy                 |             0.1.0              |     0.1.0      | +PG19                               |
+| pg_polyline               |            0.0.1-1             |    0.0.1-5     | pgrx 0.20.1                         |
+| pg_prefix                 |             1.2.11             |     1.2.11     | +PG19，PGDG                         |
+| pg_profile                |              4.16              |      4.16      | +PG19，PGDG                         |
+| pg_projection             |             1.0.0              |     1.0.0      | +PG19                               |
+| pg_protobuf               |              1.0               |      1.0       | +PG19                               |
+| pg_qos                    |             1.1.0              |     1.1.0      | PG19 兼容补丁                       |
+| pg_query_rewrite          |             0.0.5              |     0.0.5      | PG15–18，PG19 暂缓                  |
+| pg_random                 |             2.0.0              |     2.0.0      | +PG19                               |
+| pg_rational               |             0.0.3              |     0.0.3      | +PG19                               |
+| pg_readme                 |             0.7.1              |     0.7.1      | +PG19，PGDG                         |
+| pg_readonly               |             1.0.6              |     1.0.6      | +PG19，PGDG                         |
+| pg_redis_pubsub           |             0.0.1              |     0.0.1      | +PG19                               |
+| pg_regresql               |             2.1.0              |     2.2.1      | PG15–19，恢复统计，PG19 钩子        |
+| pg_relation_sql           |             0.2.2              |     0.2.2      | +PG19                               |
+| pg_relusage               |             1.0.2              |     1.0.2      | +PG19                               |
+| pg_render                 |            0.1.3-1             |    0.1.3-4     | pgrx 0.20.1                         |
+| pg_retry                  |             1.0.0              |     1.0.0      | PG17–19                             |
+| pg_rewrite                |              2.2               |      2.2       | +PG19，PGDG                         |
+| pg_roaringbitmap          |             1.3.0              |     1.3.0      | +PG19，PGDG                         |
+| pg_roast                  |              1.0               |      1.0       | +PG19                               |
+| pg_rrf                    |            0.0.3-1             |    0.0.3-4     | pgrx 0.20.1                         |
+| pg_rrule                  |             0.3.0              |     0.3.0      | +PG19                               |
+| pg_rusage                 |              1.0               |      1.0       | +PG19                               |
+| pg_savior                 |             0.1.0              |     0.1.0      | PG19 兼容补丁                       |
+| pg_schedoc                |             0.0.2              |     0.0.2      | +PG19                               |
+| pg_search                 |             0.26.6             |     0.27.0     | PG15–18，pgrx 0.20.1                |
+| pg_semver                 |             0.42.0             |     0.43.0     | +PG19，PGDG，升级前校验 SemVer      |
+| pg_session_jwt            |            0.5.0-1             |    0.5.0-3     | pgrx 0.20.1                         |
+| pg_similarity             |              1.0               |      1.0       | PG19 8 位类型                       |
+| pg_slug_gen               |             1.0.0              |     1.0.0      | +PG19                               |
+| pg_smtp_client            |            0.2.1-1             |    0.2.1-4     | pgrx 0.20.1                         |
+| pg_snakeoil               |              1.4               |      1.4       | +PG19，PGDG                         |
+| pg_sorted_heap            |             0.14.0             |     0.14.0     | PG16–18，PG19 暂缓                  |
+| pg_sqlog                  |              1.7               |      1.7       | +PG19                               |
+| pg_stat_backtrace         |             1.0.0              |     1.0.0      | +PG19                               |
+| pg_stat_ch                |             0.4.0              |     0.4.2      | PG16–19，静态库调试信息             |
+| pg_stat_monitor           |             2.4.0              |     2.4.1      | 补 PG18–19，按需生成计划文本        |
+| pg_stat_plans             |             2.1.1              |     2.1.1      | PG16–19                             |
+| pg_stat_tcpinfo           |              1.1               |      1.1       | +PG19，PGDG                         |
+| pg_statecharts            |             0.1.0              |     0.1.0      | PG16–19                             |
+| pg_statement_rollback     |              1.6               |      1.6       | PG19 兼容补丁                       |
+| pg_statkit                |            1.1.0-1             |    1.1.0-2     | pgrx 0.20.1                         |
+| pg_statvfs                |              1.0               |      1.0       | +PG19                               |
+| pg_statviz                |             1.2.1              |     1.2.1      | +PG19                               |
+| pg_stl                    |             1.0.0              |     1.0.0      | PG19 元组头文件                     |
+| pg_store_plans            |              1.10              |      1.10      | PG15–18，PG19 暂缓                  |
+| pg_strict                 |            1.0.5-1             |    1.0.5-4     | pgrx 0.20.1                         |
+| pg_strom                  |              3.5               |      3.5       | 停用 PG14，EL10 x86_64 保留 3.5     |
+| pg_summarize              |            0.0.1-6             |    0.0.1-7     | pgrx 0.20.1                         |
+| pg_synonym                |             1.0.0              |     1.0.0      | +PG19                               |
+| pg_table_range            |            0.1.2-1             |    0.1.2-2     | PG16–19，pgrx 0.20.1                |
+| pg_task                   |             3.0.0              |     3.0.0      | +PG19                               |
+| pg_text_semver            |             1.2.1              |     1.2.1      | +PG19                               |
+| pg_textsearch             |             1.5.1              |     1.5.1      | PG19 常量上限头文件                 |
+| pg_tiktoken               |             0.0.1              |     0.0.1      | pgrx 0.20.1                         |
+| pg_tiktoken_c             |              1.1               |      1.1       | +PG19                               |
+| pg_timeseries             |             0.2.1              |     0.2.1      | +PG19                               |
+| pg_tle                    |             1.5.3              |     1.5.3      | +PG19，PGDG                         |
+| pg_tokenizer              |             1.1.0              |     1.3.0      | 缓存提速，原生 tsvector             |
+| pg_tracing                |             0.1.3              |     0.1.3      | PG15–18，PG19 暂缓                  |
+| pg_track_optimizer        |             0.9.2              |     0.9.2      | PG17–18，PG19 暂缓                  |
+| pg_tre                    |             4.6.2              |     4.6.5      | PG17–19，PGXN 源含 TRE、Lime        |
+| pg_trickle                |           0.108.3-1            |   0.108.3-2    | PG18–19，pgrx 0.20.1                |
+| pg_try_cast               |             1.0.0              |     1.0.0      | PG16–19                             |
+| pg_ttl_index              |             3.0.0              |     3.0.0      | +PG19                               |
+| pg_turbovec               |             2.15.0             |     2.16.3     | pgrx 0.20.1                         |
+| pg_typeid                 |            0.4.1-1             |    0.4.1-2     | pgrx 0.20.1                         |
+| pg_tzf                    |            0.3.1-1             |    0.3.1-2     | pgrx 0.20.1                         |
+| pg_uint128                |             1.2.0              |     1.3.0      | +PG19，修复运算符交换子             |
+| pg_upless                 |             0.0.3              |     0.0.3      | +PG19                               |
+| pg_uri                    |           1.20251029           |   1.20251029   | +PG19，PGDG                         |
+| pg_utl_smtp               |              2.0               |      2.0       | +PG19，PGDG                         |
+| pg_uuid_v8                |             1.1.0              |     1.1.0      | +PG19                               |
+| pg_variables              |            1.2.5-1             |    1.2.5-2     | PG15–18，修复记录复制和 EL8 宏      |
+| pg_vault                  |             0.3.2              |     0.3.2      | +PG19                               |
+| pg_vault_tde              |             1.7.2              |     1.7.2      | EL9/10 同版本换包                   |
+| pg_vectorize              |            0.27.1-1            |    0.27.1-2    | pgrx 0.20.1                         |
+| pg_vectorsearch           |             0.1.0              |     0.2.0      | PG18–19，无版本号库名               |
+| pg_wait_sampling          |             1.1.11             |     1.1.11     | +PG19，PGDG                         |
+| pg_warren                 |            0.8.0-1             |    0.8.0-2     | pgrx 0.20.1                         |
+| pg_weighted_statistics    |             1.0.0              |     1.0.0      | +PG19                               |
+| pg_when                   |             0.1.10             |     0.1.11     | pgrx 0.20.1                         |
+| pg_xenophile              |             0.8.3              |     0.8.3      | +PG19                               |
+| pg_xxhash                 |             0.0.1              |     0.0.1      | +PG19                               |
+| pg_zstd                   |             1.1.2              |     1.1.2      | +PG19                               |
+| pgactive                  |             2.1.9              |     2.1.10     | +PG19，需 11 月 PG 安全更新         |
+| pgaudit                   |         1.6.3 / 1.7.1          |     1.7.2      | 停用 PG14，PG16–19 由 PGDG 供包     |
+| pgautofailover            |              2.2               |      2.2       | PG18，PG19 暂缓                     |
+| pgbson                    |             2.2.0              |     2.2.0      | +PG19，PGDG                         |
+| pgcalendar                |             1.1.0              |     1.1.0      | EL9/10 双架构 +PG19                 |
+| pgclone                   |             4.4.2              |     4.9.0      | +PG19，升级前重启 PG                |
+| pgcollection              |             2.1.3              |     2.1.3      | +PG19                               |
+| pgcopydb                  |              0.18              |      0.18      | +PG19，静态前端库                   |
+| pgcozy                    |              1.0               |      1.0       | +PG19                               |
+| pgcryptokey               |              0.85              |      0.85      | +PG19                               |
+| pgdd                      |            0.6.1-1             |    0.6.1-4     | pgrx 0.20.1                         |
+| pgedge-15                 |             15.19              |     15.20      | LLVM JIT，保留 EL10 调试行号        |
+| pgedge-16                 |             16.15              |     16.16      | LLVM JIT，保留 EL10 调试行号        |
+| pgedge-17                 |             17.11              |     17.12      | LLVM JIT，保留 EL10 调试行号        |
+| pgedge-18                 |              18.6              |      18.7      | LLVM JIT，保留 EL10 调试行号        |
+| pgelog                    |             1.0.2              |     1.0.2      | EL9/10 双架构 +PG19                 |
+| pgexporter_ext            |             0.2.5              |     0.2.5      | +PG19，PGDG                         |
+| pgextwlist                |              1.20              |      1.20      | +PG19，PGDG                         |
+| pgfaceting                |             0.2.0              |     0.2.0      | +PG19，PGDG                         |
+| pgfincore                 |             1.4.0              |     1.4.0      | +PG19，PGDG                         |
+| pggraph                   |            1.2.1-1             |    1.2.1-2     | pgrx 0.20.1                         |
+| pghydro                   |              6.6               |      6.6       | +PG19                               |
+| pgjq                      |             0.1.0              |     0.1.0      | PG15–17，PG19 暂缓                  |
+| pgjwt                     |             0.2.0              |     0.2.0      | +PG19                               |
+| pgl_ddl_deploy            |             2.2.1              |     2.2.1      | +PG19，PGDG                         |
+| pglinter                  |            2.0.0-1             |    2.0.0-3     | pgrx 0.20.1                         |
+| pglite_fusion             |             0.0.7              |     0.0.8      | pgrx 0.20.1                         |
+| pglock                    |             1.0.0              |     1.0.0      | EL9/10 双架构 +PG19                 |
+| pglogical_ticker          |             1.4.1              |     1.4.1      | PG15–17，+PG19                      |
+| pgmb                      |             1.0.0              |     1.0.0      | +PG19                               |
+| pgmemcache                |             2.3.0              |     2.3.0      | PG15/19 配方，EL 由 PGDG 供包       |
+| pgmemento                 |             0.7.4              |     0.7.4      | +PG19                               |
+| pgmeminfo                 |             1.0.1              |     1.0.1      | +PG19                               |
+| pgml                      |             2.10.0             |     2.10.0     | 停用 PG14，保留 PG15–17             |
+| pgmnemo                   |             0.21.0             |     0.21.0     | PG17–19                             |
+| pgmonitor                 |             2.2.0              |     2.2.0      | +PG19                               |
+| pgmp                      |             1.0.6              |     1.0.6      | +PG19                               |
+| pgmq                      |             1.13.1             |     1.13.2     | +PG19，PGDG                         |
+| pgmqtt                    |            0.5.1-1             |    0.5.1-2     | pgrx 0.20.1                         |
+| pgnodemx                  |             2.0.1              |     2.0.1      | PG19 tuplestore 接口                |
+| pgpcre                    |           0.20190509           |   0.20190509   | EL9 +PG19，PCRE1                    |
+| pgpdf                     |             0.1.0              |     0.1.0      | PG19 Datum 指针                     |
+| pgproto                   |             0.5.0              |     0.5.0      | +PG19                               |
+| pgq                       |             3.5.2              |     3.5.2      | +PG19，PGDG                         |
+| pgqr                      |              1.0               |      1.0       | +PG19                               |
+| pgrdf                     |            0.6.40-1            |    0.6.40-2    | pgrx 0.20.1                         |
+| pgroonga                  |             4.1.0              |     4.1.0      | +PG19                               |
+| pgs3                      |            0.1.1-1             |    0.1.1-2     | PG17–19，pgrx 0.20.1                |
+| pgsentinel                |             1.5.2              |     1.5.2      | +PG19，PGDG                         |
+| pgsmcrypto                |            0.1.1-1             |    0.1.1-4     | pgrx 0.20.1                         |
+| pgsodium                  |             3.1.11             |     3.1.11     | +PG19，PGDG                         |
+| pgsparql                  |              1.0               |      1.0       | +PG19                               |
+| pgsphere                  |             1.5.2              |     1.5.2      | +PG19                               |
+| pgspider_ext              |             1.3.0              |     1.3.0      | PG19 兼容补丁                       |
+| pgsql_tweaks              |             1.1.0              |     1.1.0      | +PG19，PGDG                         |
+| pgsqlmock                 |             1.0.1              |     1.0.1      | +PG19                               |
+| pgtde-18                  |              18.6              |      18.7      | Percona 18.7.1，pg_tde 2.2.2        |
+| pgtde-18-contrib          |              18.6              |      18.7      | pgvector、wal2json、set_user        |
+| pgtde-19                  |               -                |      19.0      | Percona 19.0.1，pg_tde 2.3.0        |
+| pgtde-19-contrib          |               -                |      19.0      | PostGIS 3.7.0，地址标准化、TIGER    |
+| pgtelemetry               |              1.7               |      1.7       | +PG19                               |
+| pgtt                      |              4.6               |      4.6       | +PG19，PGDG                         |
+| pguint                    |           1.20260630           |   1.20260630   | +PG19                               |
+| pgunit                    |              7.10              |      7.10      | +PG19，PGDG                         |
+| pgvector                  |             0.8.7              |     0.8.7      | +PG19，PGDG                         |
+| pgvectorscale             |             0.9.1              |     0.9.1      | 停用 PG14，保留 PG15–18             |
+| pgwasm                    |            0.1.0-1             |    0.1.0-2     | pgrx 0.20.1                         |
+| pgx_ulid                  |            0.2.3-1             |    0.2.3-4     | pgrx 0.20.1                         |
+| pgxicor                   |             0.1.1              |     0.1.1      | PG19 兼容补丁                       |
+| pldebugger                |              1.10              |      1.10      | PG19 兼容补丁                       |
+| pljs                      |             1.0.5              |     1.0.5      | PG15–18，PG19 暂缓                  |
+| pllua                     |             2.0.12             |     2.0.12     | PG15–18，PG19 暂缓                  |
+| plpgsql_check             |            2.10.16             |     2.11.0     | +PG19，PGDG                         |
+| plphp                     |              2.6               |      2.6       | EL9/10 +PG19，嵌入 PHP ≥ 8.1        |
+| plproxy                   |             2.12.0             |     2.12.0     | +PG19，PGDG                         |
+| plprql                    |            18.0.2-1            |    18.0.2-2    | pgrx 0.20.1                         |
+| plr                       |            8.4.8.10            |    8.4.8.11    | +PG19，PGDG                         |
+| plruby                    |             2.5.0              |     2.5.0      | PG15–18，PG19 暂缓                  |
+| plv8                      |            3.2.5-1             |    3.2.5-2     | PG15–19，保留 V8 调试符号           |
+| plx                       |             2.0.1              |     3.1.0      | PG15–19，新增 Lua、C# 方言          |
+| pointcloud                |             1.2.5              |     1.2.5      | PG19 兼容补丁                       |
+| postbis                   |              1.0               |      1.0       | +PG19                               |
+| postgis                   |             3.7.0              |     3.7.0      | PG15–18 配方，PG19 由 PGDG 供包     |
+| postgis_tiger_geocoder    |             2025.2             |     2025.2     | PG16–19                             |
+| powa                      |             5.3.0              |     5.3.0      | +PG19，PGDG                         |
+| preprepare                |             0.9-2              |     0.9-3      | +PG19，位码并入主包                 |
+| proj96                    |             9.6.2              |     9.6.2      | 停用 EL8 配方目标                   |
+| provsql                   |             1.13.1             |     1.14.0     | +PG19 溯源查询                      |
+| psql_bm25s                |             0.4.14             |     0.4.14     | PG19 兼容补丁                       |
+| q3c                       |             2.0.6              |     2.0.6      | +PG19，PGDG                         |
+| qdgc                      |             0.1.0              |     0.1.0      | PG15–19，PGXN 纯 SQL 版             |
+| quantile                  |             1.1.8              |     1.1.8      | +PG19                               |
+| rdf_fdw                   |             3.1.0              |     3.1.0      | +PG19                               |
+| rdkit                     |            202609.2            |    202609.2    | PG15–18 数据库扩展                  |
+| re2                       |             0.4.1              |     0.4.1      | PG16–19                             |
+| redis                     |             7.2.17             |     7.2.17     | 服务端与开发包摘要变化              |
+| redis_fdw                 |              2.0               |      2.0       | +PG19                               |
+| repmgr                    |             5.5.1              |     5.5.1      | PG19 C11 编译                       |
+| rum                       |             1.3.15             |     1.3.15     | PG19 兼容补丁                       |
+| safeupdate                |              1.7               |      1.7       | +PG19，PGDG                         |
+| scws                      |             1.2.3              |     1.2.3      | 改用 PGSTY 标识                     |
+| sequential_uuids          |             1.0.3              |     1.0.3      | +PG19                               |
+| session_variable          |              3.6               |      3.6       | +PG19                               |
+| shacrypt                  |              1.1               |      1.1       | +PG19                               |
+| smlar                     |             1.0-2              |     1.0-3      | +PG19，位码并入主包                 |
+| snowflake                 |             2.6.0              |     2.6.1      | 随 pgEdge 15–18 提供                |
+| spock                     |             5.0.13             |     5.0.14     | 随 pgEdge 15–18 提供                |
+| sqlite_fdw                |             2.5.0              |     2.5.0      | PG19 兼容补丁                       |
+| sslutils                  |             1.4.1              |     1.4.2      | PG15–19，修复 SQL 与权限            |
+| stannum                   |            0.1.0-1             |    0.1.0-2     | PG17–18，pgrx 0.20.1                |
+| storage_engine            |             2.4.0              |     2.4.0      | +PG19                               |
+| supautils                 |             4.0.0              |     4.0.1      | +PG19                               |
+| system_stats              |              4.1               |      4.1       | +PG19，PGDG                         |
+| table_log                 |             0.6.4              |     0.6.4      | +PG19                               |
+| table_version             |             1.11.1             |     1.11.1     | +PG19，noarch 脚本包                |
+| temporal_tables           |             1.2.2              |     1.2.2      | PG19 哈希表分配器                   |
+| textsearch_intl           |             1.0.1              |     1.0.1      | +PG19                               |
+| timescaledb               |             2.31.0             |     2.32.1     | 需 PG16.16+/17.12+/18.7+，PG19 暂缓 |
+| timescaledb_toolkit       |             1.27.0             |     1.28.0     | PG16–19，pgrx 0.20.1                |
+| timestamp9                |             1.4.0              |     1.4.0      | +PG19，PGDG                         |
+| toastinfo                 |              1.7               |      1.7       | +PG19                               |
+| topn                      |             2.7.1              |     2.7.1      | +PG19，PGDG                         |
+| ulak                      |             0.2.0              |     0.3.0      | PG19 numeric，EL8 回退 curl 调用    |
+| url_encode                |             1.2.5              |     1.2.5      | +PG19                               |
+| valkey                    |             9.1.3              |     9.1.4      | 移除 EL8 ARM64 补丁                 |
+| vasco                     |             0.1.0              |     0.1.0      | PG19 元组头文件                     |
+| vchord                    |             1.3.0              |     1.5.0      | EL8 保留 1.3.0                      |
+| vchord_bm25               |             1.1.0              |     1.3.0      | 保留格式 4 索引                     |
+| vgram                     |              1.0               |      1.0       | PG19 兼容补丁                       |
+| wal2mongo                 |             1.0.7              |     1.0.7      | PG19 兼容补丁                       |
+| wrappers                  |            0.6.4-1             |    0.6.4-2     | PG15–19，修复 x86_64 CityHash       |
+| zhparser                  |              2.3               |      2.3       | PG19 系统缓存头文件                 |
+{.package-changelog .wide .expand}
+
+在 Debian 13 x86_64 上，PG17.11 分别预加载这三个搜索扩展均缺少 `heap_datum_check`，PG17.12 联合查询通过。
+
+PG19 的 `decoderbufs` 需设置 `output_plugin_libraries=decoderbufs`。PG15–19 的 `pg_mooncake` 0.3.4 支持从 0.3.0–0.3.3 直接升级。
+
+`pgtde-18-contrib` 包含 pgvector 0.8.7、wal2json 2.7 与 set_user 4.3.0。
+
+## 2026-11-10 {.update date="2026-11-10"}
 
 | 名称                   | 旧版本       | 新版本       | 说明                                         |
 | :--------------------- | :----------- | :----------- | :------------------------------------------- |
@@ -31,7 +598,7 @@ categories: [参考]
 | vchord_bm25            | 1.0.0        | 1.1.0        | PG14-18；原生 tsvector                       |
 {.wide .expand}
 
-## 2026-11-05
+## 2026-11-05 {.update date="2026-11-05"}
 
 | 名称                      | 旧版本           | 新版本                      | 说明                                                                 |
 |:--------------------------|:-----------------|:----------------------------|:---------------------------------------------------------------------|
@@ -82,7 +649,7 @@ categories: [参考]
 {.wide .expand}
 
 
-## 2026-10-31
+## 2026-10-31 {.update date="2026-10-31"}
 
 | 名称                    | 旧版本           | 新版本           | 说明                                                     |
 |:------------------------|:-----------------|:-----------------|:---------------------------------------------------------|
@@ -100,7 +667,7 @@ categories: [参考]
 
 
 
-## 2026-10-29
+## 2026-10-29 {.update date="2026-10-29"}
 
 | 名称                   | 旧版本        | 新版本       | 备注                                        |
 |:-----------------------|:--------------|:-------------|:--------------------------------------------|
@@ -119,7 +686,7 @@ categories: [参考]
 
 
 
-## 2026-10-24
+## 2026-10-24 {.update date="2026-10-24"}
 
 | 名称                    | 旧版本           | 新版本           | 备注                                             |
 |:------------------------|:-----------------|:-----------------|:-------------------------------------------------|
@@ -166,7 +733,7 @@ categories: [参考]
 
 
 
-## 2026-10-15
+## 2026-10-15 {.update date="2026-10-15"}
 
 | 名称                    | 旧版本           | 新版本               | 备注                                                           |
 |:------------------------|:-----------------|:---------------------|:---------------------------------------------------------------|
@@ -193,7 +760,7 @@ categories: [参考]
 
 
 
-## 2026-10-11
+## 2026-10-11 {.update date="2026-10-11"}
 
 | 名称                    | 旧版本          | 新版本          | 备注                                              |
 |:------------------------|:----------------|:----------------|:--------------------------------------------------|
@@ -221,7 +788,7 @@ categories: [参考]
 
 
 
-## 2026-10-06
+## 2026-10-06 {.update date="2026-10-06"}
 
 | 名称                   | 旧版本              | 新版本       | 备注                                                                            |
 |:-----------------------|:--------------------|:-------------|:--------------------------------------------------------------------------------|
@@ -304,7 +871,7 @@ categories: [参考]
 
 
 
-## 2026-09-24
+## 2026-09-24 {.update date="2026-09-24"}
 
 | 名称                 | 旧版本 | 新版本  | 备注                               |
 |:---------------------|:-------|:--------|:-----------------------------------|
@@ -345,7 +912,7 @@ categories: [参考]
 
 
 
-## 2026-08-14
+## 2026-08-14 {.update date="2026-08-14"}
 
 | 名称              | 旧版本 | 新版本 | 备注                                                               |
 |:------------------|:-------|:-------|:-------------------------------------------------------------------|
@@ -368,7 +935,7 @@ categories: [参考]
 
 
 
-## 2026-08-12
+## 2026-08-12 {.update date="2026-08-12"}
 
 | 名称           | 旧版本            | 新版本           | 备注                                                  |
 |:---------------|:------------------|:-----------------|:------------------------------------------------------|
@@ -405,7 +972,7 @@ categories: [参考]
 
 
 
-## 2026-07-30
+## 2026-07-30 {.update date="2026-07-30"}
 
 | 扩展名           | 旧版本     | 新版本     | 备注                                                            |
 |:-----------------|:-----------|:-----------|:----------------------------------------------------------------|
@@ -436,7 +1003,7 @@ categories: [参考]
 
 
 
-## 2026-07-24
+## 2026-07-24 {.update date="2026-07-24"}
 
 本批次记录 2026-07-07 至 2026-07-24 期间的扩展变化，包括新增扩展、版本升级、Rust/pgrx 重构建，以及软件包矩阵缺口修复。版本未变化的条目表示打包或覆盖范围发生变化；包版本与 SQL 扩展版本不同时，仅在必要处注明。
 
@@ -609,7 +1176,7 @@ categories: [参考]
 
 
 
-## 2026-07-07
+## 2026-07-07 {.update date="2026-07-07"}
 
 | 包名              | 旧版本     | 新版本     | 备注                |
 |:------------------|:-----------|:-----------|:--------------------|
@@ -634,7 +1201,7 @@ categories: [参考]
 
 
 
-## 2026-07-01
+## 2026-07-01 {.update date="2026-07-01"}
 
 | 包名          | 旧版本   | 新版本  | 备注                        |
 |:--------------|:---------|:--------|:----------------------------|
@@ -652,7 +1219,7 @@ categories: [参考]
 
 
 
-## 2026-06-18
+## 2026-06-18 {.update date="2026-06-18"}
 
 更新 Rust 扩展 pgrx 版本到 0.18.1
 
@@ -692,7 +1259,7 @@ categories: [参考]
 
 
 
-## 2026-06-12
+## 2026-06-12 {.update date="2026-06-12"}
 
 补充了 Ubuntu 26.04 Resolute 的大部分扩展内核包
 
@@ -729,7 +1296,7 @@ categories: [参考]
 
 
 
-## 2026-05-15
+## 2026-05-15 {.update date="2026-05-15"}
 
 | 包名           | 旧版本 | 新版本 | 备注                                      |
 |:---------------|:-------|:-------|:------------------------------------------|
@@ -745,7 +1312,7 @@ categories: [参考]
 
 
 
-## 2026-05-01
+## 2026-05-01 {.update date="2026-05-01"}
 
 | 包名             | 旧版本 | 新版本 | 备注                                                  |
 |:-----------------|:-------|:-------|:------------------------------------------------------|
@@ -762,7 +1329,7 @@ categories: [参考]
 
 
 
-## 2026-04-25
+## 2026-04-25 {.update date="2026-04-25"}
 
 | 包名           | 旧版本 | 新版本 | 备注                        |
 |:---------------|:-------|:-------|:----------------------------|
@@ -783,7 +1350,7 @@ categories: [参考]
 
 
 
-## 2026-04-19
+## 2026-04-19 {.update date="2026-04-19"}
 
 | 包名              | 旧版本 | 新版本  | 备注                                           |
 |:------------------|:-------|:--------|:-----------------------------------------------|
@@ -808,7 +1375,7 @@ categories: [参考]
 
 
 
-## 2026-04-14
+## 2026-04-14 {.update date="2026-04-14"}
 
 | 包名               | 旧版本 | 新版本   | 备注                                       |
 |:-------------------|:-------|:---------|:-------------------------------------------|
@@ -872,7 +1439,7 @@ categories: [参考]
 
 
 
-## 2026-03-21
+## 2026-03-21 {.update date="2026-03-21"}
 
 | 包名               | 旧版本  | 新版本    | 备注       |
 |:-------------------|:--------|:----------|:-----------|
@@ -889,7 +1456,7 @@ categories: [参考]
 
 
 
-## 2026-03-05
+## 2026-03-05 {.update date="2026-03-05"}
 
 | 包名             | 旧版本 | 新版本  | 备注                          |
 |:-----------------|:-------|:--------|:------------------------------|
@@ -905,7 +1472,7 @@ categories: [参考]
 
 
 
-## 2026-02-27
+## 2026-02-27 {.update date="2026-02-27"}
 
 | 包名              | 旧版本   | 新版本   | 备注                         |
 |:------------------|:---------|:---------|:-----------------------------|
@@ -930,7 +1497,7 @@ categories: [参考]
 
 
 
-## 2026-02-12
+## 2026-02-12 {.update date="2026-02-12"}
 
 | 名称               | 旧版本       | 新版本       | 备注                     |
 |:-------------------|:-------------|:-------------|:-------------------------|
@@ -968,7 +1535,7 @@ categories: [参考]
 
 
 
-## 2026-01-25
+## 2026-01-25 {.update date="2026-01-25"}
 
 | 名称          | 旧版本         | 新版本         | 备注             |
 |:--------------|:---------------|:---------------|:-----------------|
@@ -982,7 +1549,7 @@ categories: [参考]
 
 
 
-## 2026-01-16
+## 2026-01-16 {.update date="2026-01-16"}
 
 | 名称                    | 旧版本 | 新版本 | 备注                |
 |-------------------------|--------|--------|---------------------|
@@ -1011,7 +1578,7 @@ categories: [参考]
 
 
 
-## 2025-12-25
+## 2025-12-25 {.update date="2025-12-25"}
 
 | 名称            | 旧版本   | 新版本   | 备注 |
 |-----------------|----------|----------|------|
@@ -1025,7 +1592,7 @@ categories: [参考]
 
 
 
-## 2025-12-16
+## 2025-12-16 {.update date="2025-12-16"}
 
 | 名称                                                            | 旧版本    | 新版本    | 备注           |
 |-----------------------------------------------------------------|-----------|-----------|----------------|
@@ -1050,7 +1617,7 @@ categories: [参考]
 
 
 
-## 2025-11-20
+## 2025-11-20 {.update date="2025-11-20"}
 
 | 名称                     | 旧版本   | 新版本   | 备注                       |
 |--------------------------|----------|----------|----------------------------|
@@ -1077,7 +1644,7 @@ categories: [参考]
 
 
 
-## 2025-11-10
+## 2025-11-10 {.update date="2025-11-10"}
 
 为几乎所有扩展添加 PostgreSQL 18 支持
 
@@ -1242,7 +1809,7 @@ categories: [参考]
 
 
 
-## 2025-09-04
+## 2025-09-04 {.update date="2025-09-04"}
 
 | 名称          | 旧版本    | 新版本    | 备注                   |
 |---------------|-----------|-----------|------------------------|
@@ -1276,7 +1843,7 @@ categories: [参考]
 
 
 
-## 2025-07-24
+## 2025-07-24 {.update date="2025-07-24"}
 
 | 名称                    | 旧版本       | 新版本       | 备注                           |
 |-------------------------|--------------|--------------|--------------------------------|
@@ -1295,7 +1862,7 @@ categories: [参考]
 
 
 
-## 2025-06-24
+## 2025-06-24 {.update date="2025-06-24"}
 
 | 名称          | 旧版本    | 新版本                                                                   | 备注           |
 |---------------|-----------|--------------------------------------------------------------------------|----------------|
@@ -1309,7 +1876,7 @@ categories: [参考]
 
 
 
-## 2025-05-26
+## 2025-05-26 {.update date="2025-05-26"}
 
 | 名称           | 旧版本     | 新版本                                                    | 备注 |
 |----------------|------------|-----------------------------------------------------------|------|
@@ -1325,7 +1892,7 @@ categories: [参考]
 
 
 
-## 2025-05-22
+## 2025-05-22 {.update date="2025-05-22"}
 
 | 名称           | 旧版本 | 新版本                                                                                   | 备注 |
 |----------------|--------|------------------------------------------------------------------------------------------|------|
@@ -1343,7 +1910,7 @@ categories: [参考]
 
 
 
-## 2025-05-07
+## 2025-05-07 {.update date="2025-05-07"}
 
 | 名称                  | 旧版本 | 新版本                                                                                             | 备注 |
 |-----------------------|--------|----------------------------------------------------------------------------------------------------|------|
@@ -1372,7 +1939,7 @@ categories: [参考]
 
 
 
-## 2025-03-20
+## 2025-03-20 {.update date="2025-03-20"}
 
 | 名称                | 旧版本  | 新版本   | 备注 |
 |---------------------|---------|----------|------|
@@ -1404,7 +1971,7 @@ categories: [参考]
 
 
 
-## 2024-10-16
+## 2024-10-16 {.update date="2024-10-16"}
 
 | 名称              | 旧版本 | 新版本    | 备注           |
 |-------------------|--------|-----------|----------------|
