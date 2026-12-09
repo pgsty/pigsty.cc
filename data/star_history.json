@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-13",
+  "updated_at": "2026-12-08",
   "baseline_date": "2026-07-01",
   "archive_asset": "/img/pigsty/star-history.webp",
   "provenance": {
@@ -13,9 +13,9 @@
       "label": "CloudNativePG",
       "color": "#f3db53",
       "baseline": 8899,
-      "current": 9584,
-      "growth": 685,
-      "growth_pct": 7.7,
+      "current": 9717,
+      "growth": 818,
+      "growth_pct": 9.19,
       "history_method": "archived-chart-sample+snapshots",
       "history": [
         ["2022-05-01", 30],
@@ -81,7 +81,8 @@
         ["2026-10-28", 9496],
         ["2026-11-09", 9563],
         ["2026-11-10", 9568],
-        ["2026-11-13", 9584]
+        ["2026-11-13", 9584],
+        ["2026-12-08", 9717]
       ]
     },
     {
@@ -89,9 +90,9 @@
       "label": "Pigsty",
       "color": "#dd4526",
       "baseline": 5195,
-      "current": 5936,
-      "growth": 741,
-      "growth_pct": 14.26,
+      "current": 5989,
+      "growth": 794,
+      "growth_pct": 15.28,
       "history_method": "github-starred-at+snapshots",
       "history": [
         ["2020-10-01", 0],
@@ -177,7 +178,8 @@
         ["2026-10-28", 5870],
         ["2026-11-09", 5917],
         ["2026-11-10", 5925],
-        ["2026-11-13", 5936]
+        ["2026-11-13", 5936],
+        ["2026-12-08", 5989]
       ]
     },
     {
@@ -185,9 +187,9 @@
       "label": "Zalando Postgres Operator",
       "color": "#ed84b5",
       "baseline": 5192,
-      "current": 5273,
-      "growth": 81,
-      "growth_pct": 1.56,
+      "current": 5274,
+      "growth": 82,
+      "growth_pct": 1.58,
       "history_method": "archived-chart-sample+snapshots",
       "history": [
         ["2017-06-01", 10],
@@ -312,7 +314,8 @@
         ["2026-10-28", 5266],
         ["2026-11-09", 5272],
         ["2026-11-10", 5272],
-        ["2026-11-13", 5273]
+        ["2026-11-13", 5273],
+        ["2026-12-08", 5274]
       ]
     },
     {
@@ -320,9 +323,9 @@
       "label": "Stolon",
       "color": "#49b74d",
       "baseline": 4821,
-      "current": 4828,
-      "growth": 7,
-      "growth_pct": 0.15,
+      "current": 4831,
+      "growth": 10,
+      "growth_pct": 0.21,
       "history_method": "archived-chart-sample+snapshots",
       "history": [
         ["2015-11-01", 80],
@@ -461,7 +464,8 @@
         ["2026-10-28", 4826],
         ["2026-11-09", 4828],
         ["2026-11-10", 4828],
-        ["2026-11-13", 4828]
+        ["2026-11-13", 4828],
+        ["2026-12-08", 4831]
       ]
     },
     {
@@ -469,9 +473,9 @@
       "label": "Crunchy PGO",
       "color": "#9179c0",
       "baseline": 4428,
-      "current": 4457,
-      "growth": 29,
-      "growth_pct": 0.65,
+      "current": 4458,
+      "growth": 30,
+      "growth_pct": 0.68,
       "history_method": "archived-chart-sample+snapshots",
       "history": [
         ["2017-03-01", 0],
@@ -599,7 +603,8 @@
         ["2026-10-28", 4456],
         ["2026-11-09", 4458],
         ["2026-11-10", 4458],
-        ["2026-11-13", 4457]
+        ["2026-11-13", 4457],
+        ["2026-12-08", 4458]
       ]
     },
     {
@@ -607,9 +612,9 @@
       "label": "Autobase",
       "color": "#26a3dd",
       "baseline": 4282,
-      "current": 4435,
-      "growth": 153,
-      "growth_pct": 3.57,
+      "current": 4457,
+      "growth": 175,
+      "growth_pct": 4.09,
       "history_method": "archived-chart-sample+snapshots",
       "history": [
         ["2019-07-01", 10],
@@ -709,7 +714,8 @@
         ["2026-10-28", 4426],
         ["2026-11-09", 4434],
         ["2026-11-10", 4435],
-        ["2026-11-13", 4435]
+        ["2026-11-13", 4435],
+        ["2026-12-08", 4457]
       ]
     },
     {
@@ -717,9 +723,9 @@
       "label": "KubeBlocks",
       "color": "#8e6d5a",
       "baseline": 3069,
-      "current": 3167,
-      "growth": 98,
-      "growth_pct": 3.19,
+      "current": 3177,
+      "growth": 108,
+      "growth_pct": 3.52,
       "history_method": "archived-chart-sample+snapshots",
       "history": [
         ["2022-09-01", 0],
@@ -781,7 +787,8 @@
         ["2026-10-28", 3156],
         ["2026-11-09", 3166],
         ["2026-11-10", 3167],
-        ["2026-11-13", 3167]
+        ["2026-11-13", 3167],
+        ["2026-12-08", 3177]
       ]
     },
     {
@@ -789,9 +796,9 @@
       "label": "StackGres",
       "color": "#f19838",
       "baseline": 1411,
-      "current": 1446,
-      "growth": 35,
-      "growth_pct": 2.48,
+      "current": 1448,
+      "growth": 37,
+      "growth_pct": 2.62,
       "history_method": "archived-chart-sample+snapshots",
       "history": [
         ["2020-07-01", 10],
@@ -879,7 +886,8 @@
         ["2026-10-28", 1443],
         ["2026-11-09", 1445],
         ["2026-11-10", 1446],
-        ["2026-11-13", 1446]
+        ["2026-11-13", 1446],
+        ["2026-12-08", 1448]
       ]
     }
   ]
