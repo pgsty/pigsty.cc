@@ -200,14 +200,14 @@ apt install -y postgresql-15-pg-vectorize   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pg_cron, vectorize';
+shared_preload_libraries = 'pg_cron, vectorize'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION vectorize CASCADE;  -- 依赖: pg_cron, pgmq, vector
+CREATE EXTENSION "vectorize" CASCADE;  -- 依赖: pg_cron, pgmq, vector
 ```
 
 

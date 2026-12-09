@@ -164,14 +164,14 @@ apt install -y postgresql-16-pg-sorted-heap   # PG 16
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pg_sorted_heap';
+shared_preload_libraries = 'pg_sorted_heap'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_sorted_heap;
+CREATE EXTENSION "pg_sorted_heap";
 ```
 
 

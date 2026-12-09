@@ -200,7 +200,7 @@ apt install -y postgresql-15-pg-smtp-client   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_smtp_client;
+CREATE EXTENSION "pg_smtp_client";
 ```
 
 

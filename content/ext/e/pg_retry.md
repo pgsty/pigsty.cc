@@ -159,7 +159,7 @@ apt install -y postgresql-17-retry   # PG 17
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_retry;
+CREATE EXTENSION "pg_retry";
 ```
 
 

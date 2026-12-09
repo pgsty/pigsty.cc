@@ -50,10 +50,10 @@ weight: 7310
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 6.0 11 | AVAIL PGDG 6.0 12 | AVAIL PGDG 6.0 15 | AVAIL PGDG 6.0 20 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 6.0 11 | AVAIL PGDG 6.0 12 | AVAIL PGDG 6.0 15 | AVAIL PGDG 6.0 20 |
-| el9.x86_64 | AVAIL PGDG 6.0 1 | AVAIL PGDG 6.0 1 | AVAIL PGDG 6.0 1 | AVAIL PGDG 6.0 1 | AVAIL PGDG 6.0 1 |
-| el9.aarch64 | AVAIL PGDG 6.0 1 | AVAIL PGDG 6.0 1 | AVAIL PGDG 6.0 1 | AVAIL PGDG 6.0 1 | AVAIL PGDG 6.0 1 |
-| el10.x86_64 | AVAIL PGDG 6.0 1 | AVAIL PGDG 6.0 1 | AVAIL PGDG 6.0 1 | AVAIL PGDG 6.0 1 | AVAIL PGDG 6.0 1 |
-| el10.aarch64 | AVAIL PGDG 6.0 1 | AVAIL PGDG 6.0 17 | AVAIL PGDG 6.0 17 | AVAIL PGDG 6.0 17 | AVAIL PGDG 6.0 17 |
+| el9.x86_64 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 19 | AVAIL PGDG 6.0 20 | AVAIL PGDG 6.0 23 | AVAIL PGDG 6.0 28 |
+| el9.aarch64 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 19 | AVAIL PGDG 6.0 20 | AVAIL PGDG 6.0 23 | AVAIL PGDG 6.0 28 |
+| el10.x86_64 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 18 | AVAIL PGDG 6.0 18 | AVAIL PGDG 6.0 18 | AVAIL PGDG 6.0 18 |
+| el10.aarch64 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 19 | AVAIL PGDG 6.0 19 | AVAIL PGDG 6.0 19 | AVAIL PGDG 6.0 19 |
 | d12.x86_64 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 3 |
 | d12.aarch64 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 3 |
 | d13.x86_64 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 3 |
@@ -65,9 +65,17 @@ weight: 7310
 | u26.x86_64 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 3 |
 | u26.aarch64 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 3 | AVAIL PGDG 6.0 3 |
 @ el9.x86_64 19 credcheck_19 credcheck_19-6.0-2PGDG.rhel9.9.x86_64.rpm pgdg 6.0 54.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/credcheck_19-6.0-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 credcheck_19 credcheck_19-6.0-2PGDG.rhel9.8.x86_64.rpm pgdg 6.0 54.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/credcheck_19-6.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 credcheck_19 credcheck_19-6.0-2PGDG.rhel9.7.x86_64.rpm pgdg 6.0 54.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/credcheck_19-6.0-2PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 credcheck_19 credcheck_19-6.0-2PGDG.rhel9.9.aarch64.rpm pgdg 6.0 53.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/credcheck_19-6.0-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 credcheck_19 credcheck_19-6.0-2PGDG.rhel9.8.aarch64.rpm pgdg 6.0 53.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/credcheck_19-6.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 credcheck_19 credcheck_19-6.0-2PGDG.rhel9.7.aarch64.rpm pgdg 6.0 53.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/credcheck_19-6.0-2PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 credcheck_19 credcheck_19-6.0-2PGDG.rhel10.3.x86_64.rpm pgdg 6.0 55.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/credcheck_19-6.0-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 credcheck_19 credcheck_19-6.0-2PGDG.rhel10.2.x86_64.rpm pgdg 6.0 55.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/credcheck_19-6.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 credcheck_19 credcheck_19-6.0-2PGDG.rhel10.1.x86_64.rpm pgdg 6.0 55.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/credcheck_19-6.0-2PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 credcheck_19 credcheck_19-6.0-2PGDG.rhel10.3.aarch64.rpm pgdg 6.0 54.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/credcheck_19-6.0-2PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 credcheck_19 credcheck_19-6.0-2PGDG.rhel10.2.aarch64.rpm pgdg 6.0 54.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/credcheck_19-6.0-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 credcheck_19 credcheck_19-6.0-2PGDG.rhel10.1.aarch64.rpm pgdg 6.0 54.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/credcheck_19-6.0-2PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-credcheck postgresql-19-credcheck_6.0-2.pgdg12+1_amd64.deb pgdg 6.0 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/c/credcheck/postgresql-19-credcheck_6.0-2.pgdg12+1_amd64.deb
 @ d12.x86_64 19 postgresql-19-credcheck postgresql-19-credcheck_6.0-1.pgdg12+2_amd64.deb pgdg 6.0 106.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/c/credcheck/postgresql-19-credcheck_6.0-1.pgdg12+2_amd64.deb
 @ d12.x86_64 19 postgresql-19-credcheck postgresql-19-credcheck_6.0-1.pgdg12+1_amd64.deb pgdg 6.0 106.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/c/credcheck/postgresql-19-credcheck_6.0-1.pgdg12+1_amd64.deb
@@ -121,11 +129,66 @@ weight: 7310
 @ el8.aarch64 18 credcheck_18 credcheck_18-4.1-1PGDG.rhel8.aarch64.rpm pgdg 4.1 38.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/credcheck_18-4.1-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 18 credcheck_18 credcheck_18-3.0-2PGDG.rhel8.aarch64.rpm pgdg 3.0 35.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/credcheck_18-3.0-2PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 18 credcheck_18 credcheck_18-6.0-2PGDG.rhel9.9.x86_64.rpm pgdg 6.0 54.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/credcheck_18-6.0-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 credcheck_18 credcheck_18-6.0-2PGDG.rhel9.8.x86_64.rpm pgdg 6.0 54.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/credcheck_18-6.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 credcheck_18 credcheck_18-6.0-2PGDG.rhel9.7.x86_64.rpm pgdg 6.0 54.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/credcheck_18-6.0-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 credcheck_18 credcheck_18-6.0-1PGDG.rhel9.8.x86_64.rpm pgdg 6.0 54.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/credcheck_18-6.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 credcheck_18 credcheck_18-6.0-1PGDG.rhel9.7.x86_64.rpm pgdg 6.0 54.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/credcheck_18-6.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 credcheck_18 credcheck_18-4.7-1PGDG.rhel9.8.x86_64.rpm pgdg 4.7 41.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/credcheck_18-4.7-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 credcheck_18 credcheck_18-4.7-1PGDG.rhel9.7.x86_64.rpm pgdg 4.7 41.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/credcheck_18-4.7-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 credcheck_18 credcheck_18-4.7-1PGDG.rhel9.6.x86_64.rpm pgdg 4.7 41.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/credcheck_18-4.7-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 18 credcheck_18 credcheck_18-4.6-1PGDG.rhel9.7.x86_64.rpm pgdg 4.6 40.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/credcheck_18-4.6-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 credcheck_18 credcheck_18-4.6-1PGDG.rhel9.6.x86_64.rpm pgdg 4.6 41.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/credcheck_18-4.6-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 18 credcheck_18 credcheck_18-4.5-1PGDG.rhel9.7.x86_64.rpm pgdg 4.5 40.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/credcheck_18-4.5-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 credcheck_18 credcheck_18-4.5-1PGDG.rhel9.6.x86_64.rpm pgdg 4.5 40.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/credcheck_18-4.5-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 18 credcheck_18 credcheck_18-4.4-1PGDG.rhel9.7.x86_64.rpm pgdg 4.4 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/credcheck_18-4.4-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 credcheck_18 credcheck_18-4.4-1PGDG.rhel9.6.x86_64.rpm pgdg 4.4 40.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/credcheck_18-4.4-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 18 credcheck_18 credcheck_18-4.3-1PGDG.rhel9.7.x86_64.rpm pgdg 4.3 40.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/credcheck_18-4.3-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 credcheck_18 credcheck_18-4.3-1PGDG.rhel9.6.x86_64.rpm pgdg 4.3 40.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/credcheck_18-4.3-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 18 credcheck_18 credcheck_18-4.2-1PGDG.rhel9.x86_64.rpm pgdg 4.2 39.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/credcheck_18-4.2-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 18 credcheck_18 credcheck_18-4.1-1PGDG.rhel9.x86_64.rpm pgdg 4.1 39.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/credcheck_18-4.1-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 18 credcheck_18 credcheck_18-3.0-2PGDG.rhel9.x86_64.rpm pgdg 3.0 35.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/credcheck_18-3.0-2PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 18 credcheck_18 credcheck_18-6.0-2PGDG.rhel9.9.aarch64.rpm pgdg 6.0 53.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/credcheck_18-6.0-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 credcheck_18 credcheck_18-6.0-2PGDG.rhel9.8.aarch64.rpm pgdg 6.0 53.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/credcheck_18-6.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 credcheck_18 credcheck_18-6.0-2PGDG.rhel9.7.aarch64.rpm pgdg 6.0 53.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/credcheck_18-6.0-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 credcheck_18 credcheck_18-6.0-1PGDG.rhel9.8.aarch64.rpm pgdg 6.0 53.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/credcheck_18-6.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 credcheck_18 credcheck_18-6.0-1PGDG.rhel9.7.aarch64.rpm pgdg 6.0 53.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/credcheck_18-6.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 credcheck_18 credcheck_18-4.7-1PGDG.rhel9.8.aarch64.rpm pgdg 4.7 40.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/credcheck_18-4.7-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 credcheck_18 credcheck_18-4.7-1PGDG.rhel9.7.aarch64.rpm pgdg 4.7 40.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/credcheck_18-4.7-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 credcheck_18 credcheck_18-4.7-1PGDG.rhel9.6.aarch64.rpm pgdg 4.7 40.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/credcheck_18-4.7-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 18 credcheck_18 credcheck_18-4.6-1PGDG.rhel9.7.aarch64.rpm pgdg 4.6 40.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/credcheck_18-4.6-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 credcheck_18 credcheck_18-4.6-1PGDG.rhel9.6.aarch64.rpm pgdg 4.6 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/credcheck_18-4.6-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 18 credcheck_18 credcheck_18-4.5-1PGDG.rhel9.7.aarch64.rpm pgdg 4.5 40.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/credcheck_18-4.5-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 credcheck_18 credcheck_18-4.5-1PGDG.rhel9.6.aarch64.rpm pgdg 4.5 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/credcheck_18-4.5-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 18 credcheck_18 credcheck_18-4.4-1PGDG.rhel9.7.aarch64.rpm pgdg 4.4 39.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/credcheck_18-4.4-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 credcheck_18 credcheck_18-4.4-1PGDG.rhel9.6.aarch64.rpm pgdg 4.4 39.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/credcheck_18-4.4-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 18 credcheck_18 credcheck_18-4.3-1PGDG.rhel9.7.aarch64.rpm pgdg 4.3 39.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/credcheck_18-4.3-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 credcheck_18 credcheck_18-4.3-1PGDG.rhel9.6.aarch64.rpm pgdg 4.3 39.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/credcheck_18-4.3-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 18 credcheck_18 credcheck_18-4.2-1PGDG.rhel9.aarch64.rpm pgdg 4.2 39.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/credcheck_18-4.2-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 18 credcheck_18 credcheck_18-4.1-1PGDG.rhel9.aarch64.rpm pgdg 4.1 38.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/credcheck_18-4.1-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 18 credcheck_18 credcheck_18-3.0-2PGDG.rhel9.aarch64.rpm pgdg 3.0 35.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/credcheck_18-3.0-2PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 18 credcheck_18 credcheck_18-6.0-2PGDG.rhel10.3.x86_64.rpm pgdg 6.0 55.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/credcheck_18-6.0-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 credcheck_18 credcheck_18-6.0-2PGDG.rhel10.2.x86_64.rpm pgdg 6.0 55.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/credcheck_18-6.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 credcheck_18 credcheck_18-6.0-2PGDG.rhel10.1.x86_64.rpm pgdg 6.0 55.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/credcheck_18-6.0-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 credcheck_18 credcheck_18-6.0-1PGDG.rhel10.2.x86_64.rpm pgdg 6.0 54.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/credcheck_18-6.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 credcheck_18 credcheck_18-6.0-1PGDG.rhel10.1.x86_64.rpm pgdg 6.0 54.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/credcheck_18-6.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 credcheck_18 credcheck_18-4.7-1PGDG.rhel10.2.x86_64.rpm pgdg 4.7 41.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/credcheck_18-4.7-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 credcheck_18 credcheck_18-4.7-1PGDG.rhel10.1.x86_64.rpm pgdg 4.7 41.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/credcheck_18-4.7-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 credcheck_18 credcheck_18-4.7-1PGDG.rhel10.0.x86_64.rpm pgdg 4.7 42.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/credcheck_18-4.7-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 18 credcheck_18 credcheck_18-4.6-1PGDG.rhel10.0.x86_64.rpm pgdg 4.6 41.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/credcheck_18-4.6-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 18 credcheck_18 credcheck_18-4.5-1PGDG.rhel10.1.x86_64.rpm pgdg 4.5 41.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/credcheck_18-4.5-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 credcheck_18 credcheck_18-4.5-1PGDG.rhel10.0.x86_64.rpm pgdg 4.5 41.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/credcheck_18-4.5-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 18 credcheck_18 credcheck_18-4.4-1PGDG.rhel10.1.x86_64.rpm pgdg 4.4 40.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/credcheck_18-4.4-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 credcheck_18 credcheck_18-4.4-1PGDG.rhel10.0.x86_64.rpm pgdg 4.4 40.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/credcheck_18-4.4-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 18 credcheck_18 credcheck_18-4.3-1PGDG.rhel10.1.x86_64.rpm pgdg 4.3 40.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/credcheck_18-4.3-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 credcheck_18 credcheck_18-4.3-1PGDG.rhel10.0.x86_64.rpm pgdg 4.3 40.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/credcheck_18-4.3-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 18 credcheck_18 credcheck_18-4.2-1PGDG.rhel10.x86_64.rpm pgdg 4.2 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/credcheck_18-4.2-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 18 credcheck_18 credcheck_18-4.1-1PGDG.rhel10.x86_64.rpm pgdg 4.1 39.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/credcheck_18-4.1-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 18 credcheck_18 credcheck_18-3.0-2PGDG.rhel10.x86_64.rpm pgdg 3.0 36.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/credcheck_18-3.0-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 18 credcheck_18 credcheck_18-6.0-2PGDG.rhel10.3.aarch64.rpm pgdg 6.0 54.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/credcheck_18-6.0-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 credcheck_18 credcheck_18-6.0-2PGDG.rhel10.2.aarch64.rpm pgdg 6.0 54.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/credcheck_18-6.0-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 credcheck_18 credcheck_18-6.0-2PGDG.rhel10.1.aarch64.rpm pgdg 6.0 54.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/credcheck_18-6.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 credcheck_18 credcheck_18-6.0-1PGDG.rhel10.2.aarch64.rpm pgdg 6.0 53.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/credcheck_18-6.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 credcheck_18 credcheck_18-6.0-1PGDG.rhel10.1.aarch64.rpm pgdg 6.0 53.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/credcheck_18-6.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 credcheck_18 credcheck_18-4.7-1PGDG.rhel10.2.aarch64.rpm pgdg 4.7 41.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/credcheck_18-4.7-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 credcheck_18 credcheck_18-4.7-1PGDG.rhel10.1.aarch64.rpm pgdg 4.7 41.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/credcheck_18-4.7-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 credcheck_18 credcheck_18-4.7-1PGDG.rhel10.0.aarch64.rpm pgdg 4.7 41.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/credcheck_18-4.7-1PGDG.rhel10.0.aarch64.rpm
@@ -195,11 +258,68 @@ weight: 7310
 @ el8.aarch64 17 credcheck_17 credcheck_17-3.0-1PGDG.rhel8.aarch64.rpm pgdg 3.0 35.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/credcheck_17-3.0-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 17 credcheck_17 credcheck_17-2.8-1PGDG.rhel8.aarch64.rpm pgdg 2.8 34.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/credcheck_17-2.8-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 credcheck_17 credcheck_17-6.0-2PGDG.rhel9.9.x86_64.rpm pgdg 6.0 54.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/credcheck_17-6.0-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 credcheck_17 credcheck_17-6.0-2PGDG.rhel9.8.x86_64.rpm pgdg 6.0 54.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/credcheck_17-6.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 credcheck_17 credcheck_17-6.0-2PGDG.rhel9.7.x86_64.rpm pgdg 6.0 54.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/credcheck_17-6.0-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 credcheck_17 credcheck_17-6.0-1PGDG.rhel9.8.x86_64.rpm pgdg 6.0 54.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/credcheck_17-6.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 credcheck_17 credcheck_17-6.0-1PGDG.rhel9.7.x86_64.rpm pgdg 6.0 54.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/credcheck_17-6.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 credcheck_17 credcheck_17-4.7-1PGDG.rhel9.8.x86_64.rpm pgdg 4.7 41.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/credcheck_17-4.7-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 credcheck_17 credcheck_17-4.7-1PGDG.rhel9.7.x86_64.rpm pgdg 4.7 41.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/credcheck_17-4.7-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 credcheck_17 credcheck_17-4.7-1PGDG.rhel9.6.x86_64.rpm pgdg 4.7 41.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/credcheck_17-4.7-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 17 credcheck_17 credcheck_17-4.6-1PGDG.rhel9.7.x86_64.rpm pgdg 4.6 40.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/credcheck_17-4.6-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 credcheck_17 credcheck_17-4.6-1PGDG.rhel9.6.x86_64.rpm pgdg 4.6 41.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/credcheck_17-4.6-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 17 credcheck_17 credcheck_17-4.5-1PGDG.rhel9.7.x86_64.rpm pgdg 4.5 40.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/credcheck_17-4.5-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 credcheck_17 credcheck_17-4.5-1PGDG.rhel9.6.x86_64.rpm pgdg 4.5 41.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/credcheck_17-4.5-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 17 credcheck_17 credcheck_17-4.4-1PGDG.rhel9.7.x86_64.rpm pgdg 4.4 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/credcheck_17-4.4-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 credcheck_17 credcheck_17-4.4-1PGDG.rhel9.6.x86_64.rpm pgdg 4.4 40.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/credcheck_17-4.4-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 17 credcheck_17 credcheck_17-4.3-1PGDG.rhel9.7.x86_64.rpm pgdg 4.3 40.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/credcheck_17-4.3-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 credcheck_17 credcheck_17-4.3-1PGDG.rhel9.6.x86_64.rpm pgdg 4.3 40.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/credcheck_17-4.3-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 17 credcheck_17 credcheck_17-4.2-1PGDG.rhel9.x86_64.rpm pgdg 4.2 39.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/credcheck_17-4.2-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 17 credcheck_17 credcheck_17-4.1-1PGDG.rhel9.x86_64.rpm pgdg 4.1 39.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/credcheck_17-4.1-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 17 credcheck_17 credcheck_17-3.0-1PGDG.rhel9.x86_64.rpm pgdg 3.0 35.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/credcheck_17-3.0-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 17 credcheck_17 credcheck_17-2.8-1PGDG.rhel9.x86_64.rpm pgdg 2.8 35.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/credcheck_17-2.8-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 credcheck_17 credcheck_17-6.0-2PGDG.rhel9.9.aarch64.rpm pgdg 6.0 53.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/credcheck_17-6.0-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 credcheck_17 credcheck_17-6.0-2PGDG.rhel9.8.aarch64.rpm pgdg 6.0 53.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/credcheck_17-6.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 credcheck_17 credcheck_17-6.0-2PGDG.rhel9.7.aarch64.rpm pgdg 6.0 53.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/credcheck_17-6.0-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 credcheck_17 credcheck_17-6.0-1PGDG.rhel9.8.aarch64.rpm pgdg 6.0 53.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/credcheck_17-6.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 credcheck_17 credcheck_17-6.0-1PGDG.rhel9.7.aarch64.rpm pgdg 6.0 53.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/credcheck_17-6.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 credcheck_17 credcheck_17-4.7-1PGDG.rhel9.8.aarch64.rpm pgdg 4.7 40.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/credcheck_17-4.7-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 credcheck_17 credcheck_17-4.7-1PGDG.rhel9.7.aarch64.rpm pgdg 4.7 40.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/credcheck_17-4.7-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 credcheck_17 credcheck_17-4.7-1PGDG.rhel9.6.aarch64.rpm pgdg 4.7 40.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/credcheck_17-4.7-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 17 credcheck_17 credcheck_17-4.6-1PGDG.rhel9.7.aarch64.rpm pgdg 4.6 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/credcheck_17-4.6-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 credcheck_17 credcheck_17-4.6-1PGDG.rhel9.6.aarch64.rpm pgdg 4.6 40.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/credcheck_17-4.6-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 17 credcheck_17 credcheck_17-4.5-1PGDG.rhel9.7.aarch64.rpm pgdg 4.5 40.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/credcheck_17-4.5-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 credcheck_17 credcheck_17-4.5-1PGDG.rhel9.6.aarch64.rpm pgdg 4.5 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/credcheck_17-4.5-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 17 credcheck_17 credcheck_17-4.4-1PGDG.rhel9.7.aarch64.rpm pgdg 4.4 40.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/credcheck_17-4.4-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 credcheck_17 credcheck_17-4.4-1PGDG.rhel9.6.aarch64.rpm pgdg 4.4 40.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/credcheck_17-4.4-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 17 credcheck_17 credcheck_17-4.3-1PGDG.rhel9.7.aarch64.rpm pgdg 4.3 39.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/credcheck_17-4.3-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 credcheck_17 credcheck_17-4.3-1PGDG.rhel9.6.aarch64.rpm pgdg 4.3 39.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/credcheck_17-4.3-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 17 credcheck_17 credcheck_17-4.2-1PGDG.rhel9.aarch64.rpm pgdg 4.2 39.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/credcheck_17-4.2-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 17 credcheck_17 credcheck_17-4.1-1PGDG.rhel9.aarch64.rpm pgdg 4.1 38.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/credcheck_17-4.1-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 17 credcheck_17 credcheck_17-3.0-1PGDG.rhel9.aarch64.rpm pgdg 3.0 35.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/credcheck_17-3.0-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 17 credcheck_17 credcheck_17-2.8-1PGDG.rhel9.aarch64.rpm pgdg 2.8 35.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/credcheck_17-2.8-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 credcheck_17 credcheck_17-6.0-2PGDG.rhel10.3.x86_64.rpm pgdg 6.0 55.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/credcheck_17-6.0-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 credcheck_17 credcheck_17-6.0-2PGDG.rhel10.2.x86_64.rpm pgdg 6.0 55.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/credcheck_17-6.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 credcheck_17 credcheck_17-6.0-2PGDG.rhel10.1.x86_64.rpm pgdg 6.0 55.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/credcheck_17-6.0-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 credcheck_17 credcheck_17-6.0-1PGDG.rhel10.2.x86_64.rpm pgdg 6.0 54.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/credcheck_17-6.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 credcheck_17 credcheck_17-6.0-1PGDG.rhel10.1.x86_64.rpm pgdg 6.0 54.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/credcheck_17-6.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 credcheck_17 credcheck_17-4.7-1PGDG.rhel10.2.x86_64.rpm pgdg 4.7 41.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/credcheck_17-4.7-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 credcheck_17 credcheck_17-4.7-1PGDG.rhel10.1.x86_64.rpm pgdg 4.7 41.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/credcheck_17-4.7-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 credcheck_17 credcheck_17-4.7-1PGDG.rhel10.0.x86_64.rpm pgdg 4.7 42.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/credcheck_17-4.7-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 17 credcheck_17 credcheck_17-4.6-1PGDG.rhel10.0.x86_64.rpm pgdg 4.6 41.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/credcheck_17-4.6-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 17 credcheck_17 credcheck_17-4.5-1PGDG.rhel10.1.x86_64.rpm pgdg 4.5 41.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/credcheck_17-4.5-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 credcheck_17 credcheck_17-4.5-1PGDG.rhel10.0.x86_64.rpm pgdg 4.5 41.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/credcheck_17-4.5-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 17 credcheck_17 credcheck_17-4.4-1PGDG.rhel10.1.x86_64.rpm pgdg 4.4 40.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/credcheck_17-4.4-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 credcheck_17 credcheck_17-4.4-1PGDG.rhel10.0.x86_64.rpm pgdg 4.4 41.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/credcheck_17-4.4-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 17 credcheck_17 credcheck_17-4.3-1PGDG.rhel10.1.x86_64.rpm pgdg 4.3 40.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/credcheck_17-4.3-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 credcheck_17 credcheck_17-4.3-1PGDG.rhel10.0.x86_64.rpm pgdg 4.3 40.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/credcheck_17-4.3-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 17 credcheck_17 credcheck_17-4.2-1PGDG.rhel10.x86_64.rpm pgdg 4.2 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/credcheck_17-4.2-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 17 credcheck_17 credcheck_17-4.1-1PGDG.rhel10.x86_64.rpm pgdg 4.1 39.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/credcheck_17-4.1-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 17 credcheck_17 credcheck_17-3.0-2PGDG.rhel10.x86_64.rpm pgdg 3.0 36.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/credcheck_17-3.0-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 credcheck_17 credcheck_17-6.0-2PGDG.rhel10.3.aarch64.rpm pgdg 6.0 54.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/credcheck_17-6.0-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 credcheck_17 credcheck_17-6.0-2PGDG.rhel10.2.aarch64.rpm pgdg 6.0 54.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/credcheck_17-6.0-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 credcheck_17 credcheck_17-6.0-2PGDG.rhel10.1.aarch64.rpm pgdg 6.0 54.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/credcheck_17-6.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 credcheck_17 credcheck_17-6.0-1PGDG.rhel10.2.aarch64.rpm pgdg 6.0 53.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/credcheck_17-6.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 credcheck_17 credcheck_17-6.0-1PGDG.rhel10.1.aarch64.rpm pgdg 6.0 53.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/credcheck_17-6.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 credcheck_17 credcheck_17-4.7-1PGDG.rhel10.2.aarch64.rpm pgdg 4.7 41.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/credcheck_17-4.7-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 credcheck_17 credcheck_17-4.7-1PGDG.rhel10.1.aarch64.rpm pgdg 4.7 41.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/credcheck_17-4.7-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 credcheck_17 credcheck_17-4.7-1PGDG.rhel10.0.aarch64.rpm pgdg 4.7 41.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/credcheck_17-4.7-1PGDG.rhel10.0.aarch64.rpm
@@ -275,11 +395,74 @@ weight: 7310
 @ el8.aarch64 16 credcheck_16 credcheck_16-2.2-1PGDG.rhel8.aarch64.rpm pgdg 2.2 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/credcheck_16-2.2-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 16 credcheck_16 credcheck_16-2.1-1PGDG.rhel8.aarch64.rpm pgdg 2.1 31.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/credcheck_16-2.1-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 credcheck_16 credcheck_16-6.0-2PGDG.rhel9.9.x86_64.rpm pgdg 6.0 54.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-6.0-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 credcheck_16 credcheck_16-6.0-2PGDG.rhel9.8.x86_64.rpm pgdg 6.0 54.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-6.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 credcheck_16 credcheck_16-6.0-2PGDG.rhel9.7.x86_64.rpm pgdg 6.0 54.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-6.0-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 credcheck_16 credcheck_16-6.0-1PGDG.rhel9.8.x86_64.rpm pgdg 6.0 54.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-6.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 credcheck_16 credcheck_16-6.0-1PGDG.rhel9.7.x86_64.rpm pgdg 6.0 54.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-6.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 credcheck_16 credcheck_16-4.7-1PGDG.rhel9.8.x86_64.rpm pgdg 4.7 41.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-4.7-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 credcheck_16 credcheck_16-4.7-1PGDG.rhel9.7.x86_64.rpm pgdg 4.7 41.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-4.7-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 credcheck_16 credcheck_16-4.7-1PGDG.rhel9.6.x86_64.rpm pgdg 4.7 41.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-4.7-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 16 credcheck_16 credcheck_16-4.6-1PGDG.rhel9.7.x86_64.rpm pgdg 4.6 40.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-4.6-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 credcheck_16 credcheck_16-4.6-1PGDG.rhel9.6.x86_64.rpm pgdg 4.6 41.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-4.6-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 16 credcheck_16 credcheck_16-4.5-1PGDG.rhel9.7.x86_64.rpm pgdg 4.5 40.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-4.5-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 credcheck_16 credcheck_16-4.5-1PGDG.rhel9.6.x86_64.rpm pgdg 4.5 41.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-4.5-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 16 credcheck_16 credcheck_16-4.4-1PGDG.rhel9.7.x86_64.rpm pgdg 4.4 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-4.4-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 credcheck_16 credcheck_16-4.4-1PGDG.rhel9.6.x86_64.rpm pgdg 4.4 40.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-4.4-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 16 credcheck_16 credcheck_16-4.3-1PGDG.rhel9.7.x86_64.rpm pgdg 4.3 40.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-4.3-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 credcheck_16 credcheck_16-4.3-1PGDG.rhel9.6.x86_64.rpm pgdg 4.3 40.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-4.3-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 16 credcheck_16 credcheck_16-4.2-1PGDG.rhel9.x86_64.rpm pgdg 4.2 39.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-4.2-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 credcheck_16 credcheck_16-4.1-1PGDG.rhel9.x86_64.rpm pgdg 4.1 39.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-4.1-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 credcheck_16 credcheck_16-3.0-1PGDG.rhel9.x86_64.rpm pgdg 3.0 36.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-3.0-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 credcheck_16 credcheck_16-2.7-1PGDG.rhel9.x86_64.rpm pgdg 2.7 35.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-2.7-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 credcheck_16 credcheck_16-2.6-1PGDG.rhel9.x86_64.rpm pgdg 2.6 34.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-2.6-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 credcheck_16 credcheck_16-2.2-1PGDG.rhel9.x86_64.rpm pgdg 2.2 33.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-2.2-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 credcheck_16 credcheck_16-2.1-1PGDG.rhel9.x86_64.rpm pgdg 2.1 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/credcheck_16-2.1-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 credcheck_16 credcheck_16-6.0-2PGDG.rhel9.9.aarch64.rpm pgdg 6.0 53.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-6.0-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 credcheck_16 credcheck_16-6.0-2PGDG.rhel9.8.aarch64.rpm pgdg 6.0 53.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-6.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 credcheck_16 credcheck_16-6.0-2PGDG.rhel9.7.aarch64.rpm pgdg 6.0 53.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-6.0-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 credcheck_16 credcheck_16-6.0-1PGDG.rhel9.8.aarch64.rpm pgdg 6.0 53.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-6.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 credcheck_16 credcheck_16-6.0-1PGDG.rhel9.7.aarch64.rpm pgdg 6.0 53.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-6.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 credcheck_16 credcheck_16-4.7-1PGDG.rhel9.8.aarch64.rpm pgdg 4.7 40.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-4.7-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 credcheck_16 credcheck_16-4.7-1PGDG.rhel9.7.aarch64.rpm pgdg 4.7 40.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-4.7-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 credcheck_16 credcheck_16-4.7-1PGDG.rhel9.6.aarch64.rpm pgdg 4.7 40.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-4.7-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 16 credcheck_16 credcheck_16-4.6-1PGDG.rhel9.7.aarch64.rpm pgdg 4.6 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-4.6-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 credcheck_16 credcheck_16-4.6-1PGDG.rhel9.6.aarch64.rpm pgdg 4.6 40.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-4.6-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 16 credcheck_16 credcheck_16-4.5-1PGDG.rhel9.7.aarch64.rpm pgdg 4.5 40.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-4.5-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 credcheck_16 credcheck_16-4.5-1PGDG.rhel9.6.aarch64.rpm pgdg 4.5 40.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-4.5-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 16 credcheck_16 credcheck_16-4.4-1PGDG.rhel9.7.aarch64.rpm pgdg 4.4 40.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-4.4-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 credcheck_16 credcheck_16-4.4-1PGDG.rhel9.6.aarch64.rpm pgdg 4.4 39.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-4.4-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 16 credcheck_16 credcheck_16-4.3-1PGDG.rhel9.7.aarch64.rpm pgdg 4.3 39.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-4.3-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 credcheck_16 credcheck_16-4.3-1PGDG.rhel9.6.aarch64.rpm pgdg 4.3 39.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-4.3-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 16 credcheck_16 credcheck_16-4.2-1PGDG.rhel9.aarch64.rpm pgdg 4.2 39.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-4.2-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 credcheck_16 credcheck_16-4.1-1PGDG.rhel9.aarch64.rpm pgdg 4.1 38.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-4.1-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 credcheck_16 credcheck_16-3.0-1PGDG.rhel9.aarch64.rpm pgdg 3.0 35.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-3.0-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 credcheck_16 credcheck_16-2.7-1PGDG.rhel9.aarch64.rpm pgdg 2.7 34.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-2.7-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 credcheck_16 credcheck_16-2.6-1PGDG.rhel9.aarch64.rpm pgdg 2.6 34.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-2.6-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 credcheck_16 credcheck_16-2.2-1PGDG.rhel9.aarch64.rpm pgdg 2.2 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-2.2-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 credcheck_16 credcheck_16-2.1-1PGDG.rhel9.aarch64.rpm pgdg 2.1 31.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/credcheck_16-2.1-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 credcheck_16 credcheck_16-6.0-2PGDG.rhel10.3.x86_64.rpm pgdg 6.0 55.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/credcheck_16-6.0-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 credcheck_16 credcheck_16-6.0-2PGDG.rhel10.2.x86_64.rpm pgdg 6.0 55.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/credcheck_16-6.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 credcheck_16 credcheck_16-6.0-2PGDG.rhel10.1.x86_64.rpm pgdg 6.0 55.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/credcheck_16-6.0-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 credcheck_16 credcheck_16-6.0-1PGDG.rhel10.2.x86_64.rpm pgdg 6.0 54.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/credcheck_16-6.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 credcheck_16 credcheck_16-6.0-1PGDG.rhel10.1.x86_64.rpm pgdg 6.0 54.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/credcheck_16-6.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 credcheck_16 credcheck_16-4.7-1PGDG.rhel10.2.x86_64.rpm pgdg 4.7 41.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/credcheck_16-4.7-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 credcheck_16 credcheck_16-4.7-1PGDG.rhel10.1.x86_64.rpm pgdg 4.7 41.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/credcheck_16-4.7-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 credcheck_16 credcheck_16-4.7-1PGDG.rhel10.0.x86_64.rpm pgdg 4.7 42.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/credcheck_16-4.7-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 16 credcheck_16 credcheck_16-4.6-1PGDG.rhel10.0.x86_64.rpm pgdg 4.6 41.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/credcheck_16-4.6-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 16 credcheck_16 credcheck_16-4.5-1PGDG.rhel10.1.x86_64.rpm pgdg 4.5 41.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/credcheck_16-4.5-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 credcheck_16 credcheck_16-4.5-1PGDG.rhel10.0.x86_64.rpm pgdg 4.5 41.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/credcheck_16-4.5-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 16 credcheck_16 credcheck_16-4.4-1PGDG.rhel10.1.x86_64.rpm pgdg 4.4 40.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/credcheck_16-4.4-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 credcheck_16 credcheck_16-4.4-1PGDG.rhel10.0.x86_64.rpm pgdg 4.4 41.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/credcheck_16-4.4-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 16 credcheck_16 credcheck_16-4.3-1PGDG.rhel10.1.x86_64.rpm pgdg 4.3 40.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/credcheck_16-4.3-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 credcheck_16 credcheck_16-4.3-1PGDG.rhel10.0.x86_64.rpm pgdg 4.3 40.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/credcheck_16-4.3-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 16 credcheck_16 credcheck_16-4.2-1PGDG.rhel10.x86_64.rpm pgdg 4.2 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/credcheck_16-4.2-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 16 credcheck_16 credcheck_16-4.1-1PGDG.rhel10.x86_64.rpm pgdg 4.1 39.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/credcheck_16-4.1-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 16 credcheck_16 credcheck_16-3.0-2PGDG.rhel10.x86_64.rpm pgdg 3.0 36.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/credcheck_16-3.0-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 credcheck_16 credcheck_16-6.0-2PGDG.rhel10.3.aarch64.rpm pgdg 6.0 54.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/credcheck_16-6.0-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 credcheck_16 credcheck_16-6.0-2PGDG.rhel10.2.aarch64.rpm pgdg 6.0 54.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/credcheck_16-6.0-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 credcheck_16 credcheck_16-6.0-2PGDG.rhel10.1.aarch64.rpm pgdg 6.0 54.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/credcheck_16-6.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 credcheck_16 credcheck_16-6.0-1PGDG.rhel10.2.aarch64.rpm pgdg 6.0 53.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/credcheck_16-6.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 credcheck_16 credcheck_16-6.0-1PGDG.rhel10.1.aarch64.rpm pgdg 6.0 53.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/credcheck_16-6.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 credcheck_16 credcheck_16-4.7-1PGDG.rhel10.2.aarch64.rpm pgdg 4.7 41.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/credcheck_16-4.7-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 credcheck_16 credcheck_16-4.7-1PGDG.rhel10.1.aarch64.rpm pgdg 4.7 41.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/credcheck_16-4.7-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 credcheck_16 credcheck_16-4.7-1PGDG.rhel10.0.aarch64.rpm pgdg 4.7 41.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/credcheck_16-4.7-1PGDG.rhel10.0.aarch64.rpm
@@ -365,11 +548,84 @@ weight: 7310
 @ el8.aarch64 15 credcheck_15 credcheck_15-0.2.0-3.rhel8.aarch64.rpm pgdg 0.2.0 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/credcheck_15-0.2.0-3.rhel8.aarch64.rpm
 @ el8.aarch64 15 credcheck_15 credcheck_15-0.2.0-1.rhel8.aarch64.rpm pgdg 0.2.0 34.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/credcheck_15-0.2.0-1.rhel8.aarch64.rpm
 @ el9.x86_64 15 credcheck_15 credcheck_15-6.0-2PGDG.rhel9.9.x86_64.rpm pgdg 6.0 54.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-6.0-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-6.0-2PGDG.rhel9.8.x86_64.rpm pgdg 6.0 54.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-6.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-6.0-2PGDG.rhel9.7.x86_64.rpm pgdg 6.0 54.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-6.0-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-6.0-1PGDG.rhel9.8.x86_64.rpm pgdg 6.0 54.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-6.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-6.0-1PGDG.rhel9.7.x86_64.rpm pgdg 6.0 54.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-6.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-4.7-1PGDG.rhel9.8.x86_64.rpm pgdg 4.7 41.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-4.7-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-4.7-1PGDG.rhel9.7.x86_64.rpm pgdg 4.7 41.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-4.7-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-4.7-1PGDG.rhel9.6.x86_64.rpm pgdg 4.7 41.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-4.7-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-4.6-1PGDG.rhel9.7.x86_64.rpm pgdg 4.6 40.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-4.6-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-4.6-1PGDG.rhel9.6.x86_64.rpm pgdg 4.6 41.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-4.6-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-4.5-1PGDG.rhel9.7.x86_64.rpm pgdg 4.5 40.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-4.5-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-4.5-1PGDG.rhel9.6.x86_64.rpm pgdg 4.5 41.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-4.5-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-4.4-1PGDG.rhel9.7.x86_64.rpm pgdg 4.4 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-4.4-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-4.4-1PGDG.rhel9.6.x86_64.rpm pgdg 4.4 40.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-4.4-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-4.3-1PGDG.rhel9.7.x86_64.rpm pgdg 4.3 40.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-4.3-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-4.3-1PGDG.rhel9.6.x86_64.rpm pgdg 4.3 40.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-4.3-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-4.2-1PGDG.rhel9.x86_64.rpm pgdg 4.2 39.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-4.2-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-4.1-1PGDG.rhel9.x86_64.rpm pgdg 4.1 39.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-4.1-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-3.0-1PGDG.rhel9.x86_64.rpm pgdg 3.0 36.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-3.0-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-2.7-1PGDG.rhel9.x86_64.rpm pgdg 2.7 35.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-2.7-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-2.6-1PGDG.rhel9.x86_64.rpm pgdg 2.6 34.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-2.6-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-2.2-1PGDG.rhel9.x86_64.rpm pgdg 2.2 33.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-2.2-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-2.1-1PGDG.rhel9.x86_64.rpm pgdg 2.1 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-2.1-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-2.0-1.rhel9.x86_64.rpm pgdg 2.0 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-2.0-1.rhel9.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-1.2-1.rhel9.x86_64.rpm pgdg 1.2 28.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-1.2-1.rhel9.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-1.0-1.rhel9.x86_64.rpm pgdg 1.0 27.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-1.0-1.rhel9.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-0.2.0-3.rhel9.x86_64.rpm pgdg 0.2.0 18.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-0.2.0-3.rhel9.x86_64.rpm
+@ el9.x86_64 15 credcheck_15 credcheck_15-0.2.0-1.rhel9.x86_64.rpm pgdg 0.2.0 35.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/credcheck_15-0.2.0-1.rhel9.x86_64.rpm
 @ el9.aarch64 15 credcheck_15 credcheck_15-6.0-2PGDG.rhel9.9.aarch64.rpm pgdg 6.0 53.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-6.0-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-6.0-2PGDG.rhel9.8.aarch64.rpm pgdg 6.0 53.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-6.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-6.0-2PGDG.rhel9.7.aarch64.rpm pgdg 6.0 53.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-6.0-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-6.0-1PGDG.rhel9.8.aarch64.rpm pgdg 6.0 53.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-6.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-6.0-1PGDG.rhel9.7.aarch64.rpm pgdg 6.0 53.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-6.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-4.7-1PGDG.rhel9.8.aarch64.rpm pgdg 4.7 40.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-4.7-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-4.7-1PGDG.rhel9.7.aarch64.rpm pgdg 4.7 40.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-4.7-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-4.7-1PGDG.rhel9.6.aarch64.rpm pgdg 4.7 40.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-4.7-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-4.6-1PGDG.rhel9.7.aarch64.rpm pgdg 4.6 40.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-4.6-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-4.6-1PGDG.rhel9.6.aarch64.rpm pgdg 4.6 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-4.6-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-4.5-1PGDG.rhel9.7.aarch64.rpm pgdg 4.5 40.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-4.5-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-4.5-1PGDG.rhel9.6.aarch64.rpm pgdg 4.5 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-4.5-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-4.4-1PGDG.rhel9.7.aarch64.rpm pgdg 4.4 39.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-4.4-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-4.4-1PGDG.rhel9.6.aarch64.rpm pgdg 4.4 39.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-4.4-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-4.3-1PGDG.rhel9.7.aarch64.rpm pgdg 4.3 39.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-4.3-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-4.3-1PGDG.rhel9.6.aarch64.rpm pgdg 4.3 39.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-4.3-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-4.2-1PGDG.rhel9.aarch64.rpm pgdg 4.2 38.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-4.2-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-4.1-1PGDG.rhel9.aarch64.rpm pgdg 4.1 38.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-4.1-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-3.0-1PGDG.rhel9.aarch64.rpm pgdg 3.0 35.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-3.0-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-2.7-1PGDG.rhel9.aarch64.rpm pgdg 2.7 34.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-2.7-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-2.6-1PGDG.rhel9.aarch64.rpm pgdg 2.6 34.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-2.6-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-2.2-1PGDG.rhel9.aarch64.rpm pgdg 2.2 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-2.2-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-2.1-1PGDG.rhel9.aarch64.rpm pgdg 2.1 31.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-2.1-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-2.0-1.rhel9.aarch64.rpm pgdg 2.0 30.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-2.0-1.rhel9.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-1.2-1.rhel9.aarch64.rpm pgdg 1.2 27.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-1.2-1.rhel9.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-1.0-1.rhel9.aarch64.rpm pgdg 1.0 26.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-1.0-1.rhel9.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-0.2.0-3.rhel9.aarch64.rpm pgdg 0.2.0 18.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-0.2.0-3.rhel9.aarch64.rpm
+@ el9.aarch64 15 credcheck_15 credcheck_15-0.2.0-1.rhel9.aarch64.rpm pgdg 0.2.0 35.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/credcheck_15-0.2.0-1.rhel9.aarch64.rpm
 @ el10.x86_64 15 credcheck_15 credcheck_15-6.0-2PGDG.rhel10.3.x86_64.rpm pgdg 6.0 55.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/credcheck_15-6.0-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 credcheck_15 credcheck_15-6.0-2PGDG.rhel10.2.x86_64.rpm pgdg 6.0 55.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/credcheck_15-6.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 credcheck_15 credcheck_15-6.0-2PGDG.rhel10.1.x86_64.rpm pgdg 6.0 55.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/credcheck_15-6.0-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 credcheck_15 credcheck_15-6.0-1PGDG.rhel10.2.x86_64.rpm pgdg 6.0 54.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/credcheck_15-6.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 credcheck_15 credcheck_15-6.0-1PGDG.rhel10.1.x86_64.rpm pgdg 6.0 54.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/credcheck_15-6.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 credcheck_15 credcheck_15-4.7-1PGDG.rhel10.2.x86_64.rpm pgdg 4.7 41.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/credcheck_15-4.7-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 credcheck_15 credcheck_15-4.7-1PGDG.rhel10.1.x86_64.rpm pgdg 4.7 41.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/credcheck_15-4.7-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 credcheck_15 credcheck_15-4.7-1PGDG.rhel10.0.x86_64.rpm pgdg 4.7 42.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/credcheck_15-4.7-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 15 credcheck_15 credcheck_15-4.6-1PGDG.rhel10.0.x86_64.rpm pgdg 4.6 41.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/credcheck_15-4.6-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 15 credcheck_15 credcheck_15-4.5-1PGDG.rhel10.1.x86_64.rpm pgdg 4.5 41.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/credcheck_15-4.5-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 credcheck_15 credcheck_15-4.5-1PGDG.rhel10.0.x86_64.rpm pgdg 4.5 41.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/credcheck_15-4.5-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 15 credcheck_15 credcheck_15-4.4-1PGDG.rhel10.1.x86_64.rpm pgdg 4.4 40.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/credcheck_15-4.4-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 credcheck_15 credcheck_15-4.4-1PGDG.rhel10.0.x86_64.rpm pgdg 4.4 41.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/credcheck_15-4.4-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 15 credcheck_15 credcheck_15-4.3-1PGDG.rhel10.1.x86_64.rpm pgdg 4.3 40.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/credcheck_15-4.3-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 credcheck_15 credcheck_15-4.3-1PGDG.rhel10.0.x86_64.rpm pgdg 4.3 40.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/credcheck_15-4.3-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 15 credcheck_15 credcheck_15-4.2-1PGDG.rhel10.x86_64.rpm pgdg 4.2 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/credcheck_15-4.2-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 15 credcheck_15 credcheck_15-4.1-1PGDG.rhel10.x86_64.rpm pgdg 4.1 39.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/credcheck_15-4.1-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 15 credcheck_15 credcheck_15-3.0-2PGDG.rhel10.x86_64.rpm pgdg 3.0 36.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/credcheck_15-3.0-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 credcheck_15 credcheck_15-6.0-2PGDG.rhel10.3.aarch64.rpm pgdg 6.0 54.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/credcheck_15-6.0-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 credcheck_15 credcheck_15-6.0-2PGDG.rhel10.2.aarch64.rpm pgdg 6.0 54.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/credcheck_15-6.0-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 credcheck_15 credcheck_15-6.0-2PGDG.rhel10.1.aarch64.rpm pgdg 6.0 54.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/credcheck_15-6.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 credcheck_15 credcheck_15-6.0-1PGDG.rhel10.2.aarch64.rpm pgdg 6.0 53.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/credcheck_15-6.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 credcheck_15 credcheck_15-6.0-1PGDG.rhel10.1.aarch64.rpm pgdg 6.0 53.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/credcheck_15-6.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 credcheck_15 credcheck_15-4.7-1PGDG.rhel10.2.aarch64.rpm pgdg 4.7 41.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/credcheck_15-4.7-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 credcheck_15 credcheck_15-4.7-1PGDG.rhel10.1.aarch64.rpm pgdg 4.7 41.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/credcheck_15-4.7-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 credcheck_15 credcheck_15-4.7-1PGDG.rhel10.0.aarch64.rpm pgdg 4.7 41.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/credcheck_15-4.7-1PGDG.rhel10.0.aarch64.rpm
@@ -467,14 +723,14 @@ apt install -y postgresql-15-credcheck   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'credcheck';
+shared_preload_libraries = 'credcheck'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION credcheck;
+CREATE EXTENSION "credcheck";
 ```
 
 ## 用法

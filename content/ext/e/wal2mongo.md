@@ -52,10 +52,10 @@ weight: 9640
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PGDG 1.0.7 2 | AVAIL PGDG 1.0.7 2 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PGDG 1.0.7 2 | AVAIL PGDG 1.0.7 2 |
-| el9.x86_64 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PGDG 1.0.7 1 | AVAIL PGDG 1.0.7 1 |
-| el9.aarch64 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PGDG 1.0.7 1 | AVAIL PGDG 1.0.7 1 |
-| el10.x86_64 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PGDG 1.0.7 1 | AVAIL PGDG 1.0.7 1 |
-| el10.aarch64 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PGDG 1.0.7 4 | AVAIL PGDG 1.0.7 4 |
+| el9.x86_64 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PGDG 1.0.7 5 | AVAIL PGDG 1.0.7 5 |
+| el9.aarch64 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PGDG 1.0.7 5 | AVAIL PGDG 1.0.7 5 |
+| el10.x86_64 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PGDG 1.0.7 5 | AVAIL PGDG 1.0.7 5 |
+| el10.aarch64 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PGDG 1.0.7 5 | AVAIL PGDG 1.0.7 5 |
 | d12.x86_64 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 |
 | d12.aarch64 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 |
 | d13.x86_64 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 |
@@ -117,10 +117,23 @@ weight: 9640
 @ el8.aarch64 16 wal2mongo_16 wal2mongo_16-1.0.7-8PGDG.rhel8.10.aarch64.rpm pgdg 1.0.7 21.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/wal2mongo_16-1.0.7-8PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 wal2mongo_16 wal2mongo_16-1.0.7-1PGDG.rhel8.aarch64.rpm pgdg 1.0.7 20.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/wal2mongo_16-1.0.7-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 wal2mongo_16 wal2mongo_16-1.0.7-8PGDG.rhel9.9.x86_64.rpm pgdg 1.0.7 20.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/wal2mongo_16-1.0.7-8PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 wal2mongo_16 wal2mongo_16-1.0.7-8PGDG.rhel9.8.x86_64.rpm pgdg 1.0.7 20.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/wal2mongo_16-1.0.7-8PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 wal2mongo_16 wal2mongo_16-1.0.7-8PGDG.rhel9.7.x86_64.rpm pgdg 1.0.7 20.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/wal2mongo_16-1.0.7-8PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 wal2mongo_16 wal2mongo_16-1.0.7-5PGDG.rhel9.8.x86_64.rpm pgdg 1.0.7 20.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/wal2mongo_16-1.0.7-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 wal2mongo_16 wal2mongo_16-1.0.7-1PGDG.rhel9.x86_64.rpm pgdg 1.0.7 20.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/wal2mongo_16-1.0.7-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 wal2mongo_16 wal2mongo_16-1.0.7-8PGDG.rhel9.9.aarch64.rpm pgdg 1.0.7 20.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/wal2mongo_16-1.0.7-8PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 wal2mongo_16 wal2mongo_16-1.0.7-8PGDG.rhel9.8.aarch64.rpm pgdg 1.0.7 20.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/wal2mongo_16-1.0.7-8PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 wal2mongo_16 wal2mongo_16-1.0.7-8PGDG.rhel9.7.aarch64.rpm pgdg 1.0.7 20.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/wal2mongo_16-1.0.7-8PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 wal2mongo_16 wal2mongo_16-1.0.7-5PGDG.rhel9.8.aarch64.rpm pgdg 1.0.7 19.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/wal2mongo_16-1.0.7-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 wal2mongo_16 wal2mongo_16-1.0.7-1PGDG.rhel9.aarch64.rpm pgdg 1.0.7 19.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/wal2mongo_16-1.0.7-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 wal2mongo_16 wal2mongo_16-1.0.7-8PGDG.rhel10.3.x86_64.rpm pgdg 1.0.7 21.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/wal2mongo_16-1.0.7-8PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 wal2mongo_16 wal2mongo_16-1.0.7-8PGDG.rhel10.2.x86_64.rpm pgdg 1.0.7 21.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/wal2mongo_16-1.0.7-8PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 wal2mongo_16 wal2mongo_16-1.0.7-8PGDG.rhel10.1.x86_64.rpm pgdg 1.0.7 21.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/wal2mongo_16-1.0.7-8PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 wal2mongo_16 wal2mongo_16-1.0.7-5PGDG.rhel10.2.x86_64.rpm pgdg 1.0.7 20.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/wal2mongo_16-1.0.7-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 wal2mongo_16 wal2mongo_16-1.0.7-3PGDG.rhel10.x86_64.rpm pgdg 1.0.7 20.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/wal2mongo_16-1.0.7-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 wal2mongo_16 wal2mongo_16-1.0.7-8PGDG.rhel10.3.aarch64.rpm pgdg 1.0.7 20.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/wal2mongo_16-1.0.7-8PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 wal2mongo_16 wal2mongo_16-1.0.7-8PGDG.rhel10.2.aarch64.rpm pgdg 1.0.7 20.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/wal2mongo_16-1.0.7-8PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 wal2mongo_16 wal2mongo_16-1.0.7-8PGDG.rhel10.1.aarch64.rpm pgdg 1.0.7 20.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/wal2mongo_16-1.0.7-8PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 wal2mongo_16 wal2mongo_16-1.0.7-5PGDG.rhel10.2.aarch64.rpm pgdg 1.0.7 20.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/wal2mongo_16-1.0.7-5PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 wal2mongo_16 wal2mongo_16-1.0.7-3PGDG.rhel10.aarch64.rpm pgdg 1.0.7 20.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/wal2mongo_16-1.0.7-3PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 16 postgresql-16-wal2mongo postgresql-16-wal2mongo_1.0.7-1PGSTY~bookworm_amd64.deb pigsty 1.0.7 34.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/w/wal2mongo/postgresql-16-wal2mongo_1.0.7-1PGSTY~bookworm_amd64.deb
@@ -138,10 +151,23 @@ weight: 9640
 @ el8.aarch64 15 wal2mongo_15 wal2mongo_15-1.0.7-8PGDG.rhel8.10.aarch64.rpm pgdg 1.0.7 20.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/wal2mongo_15-1.0.7-8PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 wal2mongo_15 wal2mongo_15-1.0.7-1PGDG.rhel8.aarch64.rpm pgdg 1.0.7 19.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/wal2mongo_15-1.0.7-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 15 wal2mongo_15 wal2mongo_15-1.0.7-8PGDG.rhel9.9.x86_64.rpm pgdg 1.0.7 20.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/wal2mongo_15-1.0.7-8PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 wal2mongo_15 wal2mongo_15-1.0.7-8PGDG.rhel9.8.x86_64.rpm pgdg 1.0.7 20.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/wal2mongo_15-1.0.7-8PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 wal2mongo_15 wal2mongo_15-1.0.7-8PGDG.rhel9.7.x86_64.rpm pgdg 1.0.7 20.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/wal2mongo_15-1.0.7-8PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 wal2mongo_15 wal2mongo_15-1.0.7-5PGDG.rhel9.8.x86_64.rpm pgdg 1.0.7 20.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/wal2mongo_15-1.0.7-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 wal2mongo_15 wal2mongo_15-1.0.7-1PGDG.rhel9.x86_64.rpm pgdg 1.0.7 20.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/wal2mongo_15-1.0.7-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 15 wal2mongo_15 wal2mongo_15-1.0.7-8PGDG.rhel9.9.aarch64.rpm pgdg 1.0.7 20.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/wal2mongo_15-1.0.7-8PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 wal2mongo_15 wal2mongo_15-1.0.7-8PGDG.rhel9.8.aarch64.rpm pgdg 1.0.7 20.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/wal2mongo_15-1.0.7-8PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 wal2mongo_15 wal2mongo_15-1.0.7-8PGDG.rhel9.7.aarch64.rpm pgdg 1.0.7 20.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/wal2mongo_15-1.0.7-8PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 wal2mongo_15 wal2mongo_15-1.0.7-5PGDG.rhel9.8.aarch64.rpm pgdg 1.0.7 19.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/wal2mongo_15-1.0.7-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 wal2mongo_15 wal2mongo_15-1.0.7-1PGDG.rhel9.aarch64.rpm pgdg 1.0.7 19.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/wal2mongo_15-1.0.7-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 15 wal2mongo_15 wal2mongo_15-1.0.7-8PGDG.rhel10.3.x86_64.rpm pgdg 1.0.7 20.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/wal2mongo_15-1.0.7-8PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 wal2mongo_15 wal2mongo_15-1.0.7-8PGDG.rhel10.2.x86_64.rpm pgdg 1.0.7 20.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/wal2mongo_15-1.0.7-8PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 wal2mongo_15 wal2mongo_15-1.0.7-8PGDG.rhel10.1.x86_64.rpm pgdg 1.0.7 20.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/wal2mongo_15-1.0.7-8PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 wal2mongo_15 wal2mongo_15-1.0.7-5PGDG.rhel10.2.x86_64.rpm pgdg 1.0.7 20.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/wal2mongo_15-1.0.7-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 wal2mongo_15 wal2mongo_15-1.0.7-3PGDG.rhel10.x86_64.rpm pgdg 1.0.7 20.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/wal2mongo_15-1.0.7-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 wal2mongo_15 wal2mongo_15-1.0.7-8PGDG.rhel10.3.aarch64.rpm pgdg 1.0.7 20.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/wal2mongo_15-1.0.7-8PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 wal2mongo_15 wal2mongo_15-1.0.7-8PGDG.rhel10.2.aarch64.rpm pgdg 1.0.7 20.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/wal2mongo_15-1.0.7-8PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 wal2mongo_15 wal2mongo_15-1.0.7-8PGDG.rhel10.1.aarch64.rpm pgdg 1.0.7 20.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/wal2mongo_15-1.0.7-8PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 wal2mongo_15 wal2mongo_15-1.0.7-5PGDG.rhel10.2.aarch64.rpm pgdg 1.0.7 20.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/wal2mongo_15-1.0.7-5PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 wal2mongo_15 wal2mongo_15-1.0.7-3PGDG.rhel10.aarch64.rpm pgdg 1.0.7 20.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/wal2mongo_15-1.0.7-3PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 15 postgresql-15-wal2mongo postgresql-15-wal2mongo_1.0.7-1PGSTY~bookworm_amd64.deb pigsty 1.0.7 34.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/w/wal2mongo/postgresql-15-wal2mongo_1.0.7-1PGSTY~bookworm_amd64.deb

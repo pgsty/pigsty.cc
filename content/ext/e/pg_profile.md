@@ -55,10 +55,10 @@ weight: 6000
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 4.16 6 | AVAIL PGDG 4.16 8 | AVAIL PGDG 4.16 10 | AVAIL PGDG 4.16 10 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 4.16 6 | AVAIL PGDG 4.16 8 | AVAIL PGDG 4.16 10 | AVAIL PGDG 4.16 10 |
-| el9.x86_64 | AVAIL PGDG 4.16 1 | AVAIL PGDG 4.16 2 | AVAIL PGDG 4.16 2 | AVAIL PGDG 4.16 2 | AVAIL PGDG 4.16 2 |
-| el9.aarch64 | AVAIL PGDG 4.16 1 | AVAIL PGDG 4.16 2 | AVAIL PGDG 4.16 2 | AVAIL PGDG 4.16 2 | AVAIL PGDG 4.16 2 |
-| el10.x86_64 | AVAIL PGDG 4.16 1 | AVAIL PGDG 4.16 2 | AVAIL PGDG 4.16 2 | AVAIL PGDG 4.16 2 | AVAIL PGDG 4.16 2 |
-| el10.aarch64 | AVAIL PGDG 4.16 1 | AVAIL PGDG 4.16 8 | AVAIL PGDG 4.16 9 | AVAIL PGDG 4.16 9 | AVAIL PGDG 4.16 9 |
+| el9.x86_64 | AVAIL PGDG 4.16 3 | AVAIL PGDG 4.16 11 | AVAIL PGDG 4.16 13 | AVAIL PGDG 4.16 15 | AVAIL PGDG 4.16 15 |
+| el9.aarch64 | AVAIL PGDG 4.16 3 | AVAIL PGDG 4.16 11 | AVAIL PGDG 4.16 13 | AVAIL PGDG 4.16 15 | AVAIL PGDG 4.16 15 |
+| el10.x86_64 | AVAIL PGDG 4.16 3 | AVAIL PGDG 4.16 11 | AVAIL PGDG 4.16 12 | AVAIL PGDG 4.16 12 | AVAIL PGDG 4.16 12 |
+| el10.aarch64 | AVAIL PGDG 4.16 3 | AVAIL PGDG 4.16 11 | AVAIL PGDG 4.16 12 | AVAIL PGDG 4.16 12 | AVAIL PGDG 4.16 12 |
 | d12.x86_64 | AVAIL PIGSTY 4.16 1 | AVAIL PIGSTY 4.16 1 | AVAIL PIGSTY 4.16 1 | AVAIL PIGSTY 4.16 1 | AVAIL PIGSTY 4.16 1 |
 | d12.aarch64 | AVAIL PIGSTY 4.16 1 | AVAIL PIGSTY 4.16 1 | AVAIL PIGSTY 4.16 1 | AVAIL PIGSTY 4.16 1 | AVAIL PIGSTY 4.16 1 |
 | d13.x86_64 | AVAIL PIGSTY 4.16 1 | AVAIL PIGSTY 4.16 1 | AVAIL PIGSTY 4.16 1 | AVAIL PIGSTY 4.16 1 | AVAIL PIGSTY 4.16 1 |
@@ -70,9 +70,17 @@ weight: 6000
 | u26.x86_64 | AVAIL PIGSTY 4.16 1 | AVAIL PIGSTY 4.16 1 | AVAIL PIGSTY 4.16 1 | AVAIL PIGSTY 4.16 1 | AVAIL PIGSTY 4.16 1 |
 | u26.aarch64 | AVAIL PIGSTY 4.16 1 | AVAIL PIGSTY 4.16 1 | AVAIL PIGSTY 4.16 1 | AVAIL PIGSTY 4.16 1 | AVAIL PIGSTY 4.16 1 |
 @ el9.x86_64 19 pg_profile_19 pg_profile_19-4.16-2PGDG.rhel9.9.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_profile_19-4.16-2PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 19 pg_profile_19 pg_profile_19-4.16-2PGDG.rhel9.8.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_profile_19-4.16-2PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 19 pg_profile_19 pg_profile_19-4.16-2PGDG.rhel9.7.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_profile_19-4.16-2PGDG.rhel9.7.noarch.rpm
 @ el9.aarch64 19 pg_profile_19 pg_profile_19-4.16-2PGDG.rhel9.9.noarch.rpm pgdg 4.16 202.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_profile_19-4.16-2PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 19 pg_profile_19 pg_profile_19-4.16-2PGDG.rhel9.8.noarch.rpm pgdg 4.16 202.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_profile_19-4.16-2PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 19 pg_profile_19 pg_profile_19-4.16-2PGDG.rhel9.7.noarch.rpm pgdg 4.16 202.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_profile_19-4.16-2PGDG.rhel9.7.noarch.rpm
 @ el10.x86_64 19 pg_profile_19 pg_profile_19-4.16-2PGDG.rhel10.3.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_profile_19-4.16-2PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 19 pg_profile_19 pg_profile_19-4.16-2PGDG.rhel10.2.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_profile_19-4.16-2PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 19 pg_profile_19 pg_profile_19-4.16-2PGDG.rhel10.1.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_profile_19-4.16-2PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 19 pg_profile_19 pg_profile_19-4.16-2PGDG.rhel10.3.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_profile_19-4.16-2PGDG.rhel10.3.noarch.rpm
+@ el10.aarch64 19 pg_profile_19 pg_profile_19-4.16-2PGDG.rhel10.2.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_profile_19-4.16-2PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 19 pg_profile_19 pg_profile_19-4.16-2PGDG.rhel10.1.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_profile_19-4.16-2PGDG.rhel10.1.noarch.rpm
 @ d12.x86_64 19 postgresql-19-pg-profile postgresql-19-pg-profile_4.16-1PGSTY~bookworm_all.deb pigsty 4.16 199.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-profile/postgresql-19-pg-profile_4.16-1PGSTY~bookworm_all.deb
 @ d12.aarch64 19 postgresql-19-pg-profile postgresql-19-pg-profile_4.16-1PGSTY~bookworm_all.deb pigsty 4.16 199.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-profile/postgresql-19-pg-profile_4.16-1PGSTY~bookworm_all.deb
 @ d13.x86_64 19 postgresql-19-pg-profile postgresql-19-pg-profile_4.16-1PGSTY~trixie_all.deb pigsty 4.16 198.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-profile/postgresql-19-pg-profile_4.16-1PGSTY~trixie_all.deb
@@ -96,16 +104,46 @@ weight: 6000
 @ el8.aarch64 18 pg_profile_18 pg_profile_18-4.11-1PGDG.rhel8.noarch.rpm pgdg 4.11 214.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_profile_18-4.11-1PGDG.rhel8.noarch.rpm
 @ el8.aarch64 18 pg_profile_18 pg_profile_18-4.10-1PGDG.rhel8.noarch.rpm pgdg 4.10 214.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_profile_18-4.10-1PGDG.rhel8.noarch.rpm
 @ el9.x86_64 18 pg_profile_18 pg_profile_18-4.16-2PGDG.rhel9.9.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_profile_18-4.16-2PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 18 pg_profile_18 pg_profile_18-4.16-2PGDG.rhel9.8.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_profile_18-4.16-2PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 18 pg_profile_18 pg_profile_18-4.16-2PGDG.rhel9.7.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_profile_18-4.16-2PGDG.rhel9.7.noarch.rpm
 @ el9.x86_64 18 pg_profile_18 pg_profile_18-4.16-1PGSTY.el9.noarch.rpm pigsty 4.16 223.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_profile_18-4.16-1PGSTY.el9.noarch.rpm
+@ el9.x86_64 18 pg_profile_18 pg_profile_18-4.16-1PGDG.rhel9.8.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_profile_18-4.16-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 18 pg_profile_18 pg_profile_18-4.16-1PGDG.rhel9.7.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_profile_18-4.16-1PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 18 pg_profile_18 pg_profile_18-4.15-1PGDG.rhel9.8.noarch.rpm pgdg 4.15 201.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_profile_18-4.15-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 18 pg_profile_18 pg_profile_18-4.15-1PGDG.rhel9.7.noarch.rpm pgdg 4.15 201.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_profile_18-4.15-1PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 18 pg_profile_18 pg_profile_18-4.11-1PGDG.rhel9.8.noarch.rpm pgdg 4.11 198.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_profile_18-4.11-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 18 pg_profile_18 pg_profile_18-4.11-1PGDG.rhel9.noarch.rpm pgdg 4.11 197.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_profile_18-4.11-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 18 pg_profile_18 pg_profile_18-4.10-1PGDG.rhel9.noarch.rpm pgdg 4.10 196.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_profile_18-4.10-1PGDG.rhel9.noarch.rpm
 @ el9.aarch64 18 pg_profile_18 pg_profile_18-4.16-2PGDG.rhel9.9.noarch.rpm pgdg 4.16 202.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_profile_18-4.16-2PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 18 pg_profile_18 pg_profile_18-4.16-2PGDG.rhel9.8.noarch.rpm pgdg 4.16 202.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_profile_18-4.16-2PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 18 pg_profile_18 pg_profile_18-4.16-2PGDG.rhel9.7.noarch.rpm pgdg 4.16 202.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_profile_18-4.16-2PGDG.rhel9.7.noarch.rpm
 @ el9.aarch64 18 pg_profile_18 pg_profile_18-4.16-1PGSTY.el9.noarch.rpm pigsty 4.16 223.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_profile_18-4.16-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 18 pg_profile_18 pg_profile_18-4.16-1PGDG.rhel9.8.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_profile_18-4.16-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 18 pg_profile_18 pg_profile_18-4.16-1PGDG.rhel9.7.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_profile_18-4.16-1PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 18 pg_profile_18 pg_profile_18-4.15-1PGDG.rhel9.8.noarch.rpm pgdg 4.15 201.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_profile_18-4.15-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 18 pg_profile_18 pg_profile_18-4.15-1PGDG.rhel9.7.noarch.rpm pgdg 4.15 201.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_profile_18-4.15-1PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 18 pg_profile_18 pg_profile_18-4.11-1PGDG.rhel9.8.noarch.rpm pgdg 4.11 198.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_profile_18-4.11-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 18 pg_profile_18 pg_profile_18-4.11-1PGDG.rhel9.noarch.rpm pgdg 4.11 196.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_profile_18-4.11-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 18 pg_profile_18 pg_profile_18-4.10-1PGDG.rhel9.noarch.rpm pgdg 4.10 196.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_profile_18-4.10-1PGDG.rhel9.noarch.rpm
 @ el10.x86_64 18 pg_profile_18 pg_profile_18-4.16-2PGDG.rhel10.3.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_profile_18-4.16-2PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 18 pg_profile_18 pg_profile_18-4.16-2PGDG.rhel10.2.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_profile_18-4.16-2PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 18 pg_profile_18 pg_profile_18-4.16-2PGDG.rhel10.1.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_profile_18-4.16-2PGDG.rhel10.1.noarch.rpm
 @ el10.x86_64 18 pg_profile_18 pg_profile_18-4.16-1PGSTY.el10.noarch.rpm pigsty 4.16 223.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_profile_18-4.16-1PGSTY.el10.noarch.rpm
+@ el10.x86_64 18 pg_profile_18 pg_profile_18-4.16-1PGDG.rhel10.2.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_profile_18-4.16-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 18 pg_profile_18 pg_profile_18-4.16-1PGDG.rhel10.1.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_profile_18-4.16-1PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 18 pg_profile_18 pg_profile_18-4.15-1PGDG.rhel10.2.noarch.rpm pgdg 4.15 201.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_profile_18-4.15-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 18 pg_profile_18 pg_profile_18-4.15-1PGDG.rhel10.1.noarch.rpm pgdg 4.15 201.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_profile_18-4.15-1PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 18 pg_profile_18 pg_profile_18-4.11-1PGDG.rhel10.2.noarch.rpm pgdg 4.11 198.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_profile_18-4.11-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 18 pg_profile_18 pg_profile_18-4.11-1PGDG.rhel10.noarch.rpm pgdg 4.11 197.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_profile_18-4.11-1PGDG.rhel10.noarch.rpm
+@ el10.x86_64 18 pg_profile_18 pg_profile_18-4.10-1PGDG.rhel10.noarch.rpm pgdg 4.10 197.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_profile_18-4.10-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 18 pg_profile_18 pg_profile_18-4.16-2PGDG.rhel10.3.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_profile_18-4.16-2PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 18 pg_profile_18 pg_profile_18-4.16-2PGDG.rhel10.2.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_profile_18-4.16-2PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 18 pg_profile_18 pg_profile_18-4.16-2PGDG.rhel10.1.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_profile_18-4.16-2PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 18 pg_profile_18 pg_profile_18-4.16-1PGSTY.el10.noarch.rpm pigsty 4.16 223.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_profile_18-4.16-1PGSTY.el10.noarch.rpm
 @ el10.aarch64 18 pg_profile_18 pg_profile_18-4.16-1PGDG.rhel10.2.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_profile_18-4.16-1PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 18 pg_profile_18 pg_profile_18-4.16-1PGDG.rhel10.1.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_profile_18-4.16-1PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 18 pg_profile_18 pg_profile_18-4.15-1PGDG.rhel10.2.noarch.rpm pgdg 4.15 201.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_profile_18-4.15-1PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 18 pg_profile_18 pg_profile_18-4.15-1PGDG.rhel10.1.noarch.rpm pgdg 4.15 201.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_profile_18-4.15-1PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 18 pg_profile_18 pg_profile_18-4.11-1PGDG.rhel10.2.noarch.rpm pgdg 4.11 198.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_profile_18-4.11-1PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 18 pg_profile_18 pg_profile_18-4.11-1PGDG.rhel10.noarch.rpm pgdg 4.11 197.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_profile_18-4.11-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 18 pg_profile_18 pg_profile_18-4.10-1PGDG.rhel10.noarch.rpm pgdg 4.10 197.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_profile_18-4.10-1PGDG.rhel10.noarch.rpm
@@ -136,16 +174,51 @@ weight: 6000
 @ el8.aarch64 17 pg_profile_17 pg_profile_17-4.8-1PGDG.rhel8.noarch.rpm pgdg 4.8 130.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_profile_17-4.8-1PGDG.rhel8.noarch.rpm
 @ el8.aarch64 17 pg_profile_17 pg_profile_17-4.7-1PGDG.rhel8.noarch.rpm pgdg 4.7 130.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_profile_17-4.7-1PGDG.rhel8.noarch.rpm
 @ el9.x86_64 17 pg_profile_17 pg_profile_17-4.16-2PGDG.rhel9.9.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_profile_17-4.16-2PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 17 pg_profile_17 pg_profile_17-4.16-2PGDG.rhel9.8.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_profile_17-4.16-2PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 17 pg_profile_17 pg_profile_17-4.16-2PGDG.rhel9.7.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_profile_17-4.16-2PGDG.rhel9.7.noarch.rpm
 @ el9.x86_64 17 pg_profile_17 pg_profile_17-4.16-1PGSTY.el9.noarch.rpm pigsty 4.16 223.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_profile_17-4.16-1PGSTY.el9.noarch.rpm
+@ el9.x86_64 17 pg_profile_17 pg_profile_17-4.16-1PGDG.rhel9.8.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_profile_17-4.16-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 17 pg_profile_17 pg_profile_17-4.16-1PGDG.rhel9.7.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_profile_17-4.16-1PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 17 pg_profile_17 pg_profile_17-4.15-1PGDG.rhel9.8.noarch.rpm pgdg 4.15 201.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_profile_17-4.15-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 17 pg_profile_17 pg_profile_17-4.15-1PGDG.rhel9.7.noarch.rpm pgdg 4.15 201.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_profile_17-4.15-1PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 17 pg_profile_17 pg_profile_17-4.11-1PGDG.rhel9.8.noarch.rpm pgdg 4.11 198.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_profile_17-4.11-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 17 pg_profile_17 pg_profile_17-4.11-1PGDG.rhel9.noarch.rpm pgdg 4.11 197.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_profile_17-4.11-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 17 pg_profile_17 pg_profile_17-4.10-1PGDG.rhel9.noarch.rpm pgdg 4.10 196.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_profile_17-4.10-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 17 pg_profile_17 pg_profile_17-4.8-1PGDG.rhel9.noarch.rpm pgdg 4.8 117.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_profile_17-4.8-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 17 pg_profile_17 pg_profile_17-4.7-1PGDG.rhel9.noarch.rpm pgdg 4.7 115.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_profile_17-4.7-1PGDG.rhel9.noarch.rpm
 @ el9.aarch64 17 pg_profile_17 pg_profile_17-4.16-2PGDG.rhel9.9.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_profile_17-4.16-2PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 17 pg_profile_17 pg_profile_17-4.16-2PGDG.rhel9.8.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_profile_17-4.16-2PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 17 pg_profile_17 pg_profile_17-4.16-2PGDG.rhel9.7.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_profile_17-4.16-2PGDG.rhel9.7.noarch.rpm
 @ el9.aarch64 17 pg_profile_17 pg_profile_17-4.16-1PGSTY.el9.noarch.rpm pigsty 4.16 223.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_profile_17-4.16-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 17 pg_profile_17 pg_profile_17-4.16-1PGDG.rhel9.8.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_profile_17-4.16-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 17 pg_profile_17 pg_profile_17-4.16-1PGDG.rhel9.7.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_profile_17-4.16-1PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 17 pg_profile_17 pg_profile_17-4.15-1PGDG.rhel9.8.noarch.rpm pgdg 4.15 201.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_profile_17-4.15-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 17 pg_profile_17 pg_profile_17-4.15-1PGDG.rhel9.7.noarch.rpm pgdg 4.15 201.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_profile_17-4.15-1PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 17 pg_profile_17 pg_profile_17-4.11-1PGDG.rhel9.8.noarch.rpm pgdg 4.11 198.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_profile_17-4.11-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 17 pg_profile_17 pg_profile_17-4.11-1PGDG.rhel9.noarch.rpm pgdg 4.11 196.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_profile_17-4.11-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 17 pg_profile_17 pg_profile_17-4.10-1PGDG.rhel9.noarch.rpm pgdg 4.10 196.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_profile_17-4.10-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 17 pg_profile_17 pg_profile_17-4.8-1PGDG.rhel9.noarch.rpm pgdg 4.8 117.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_profile_17-4.8-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 17 pg_profile_17 pg_profile_17-4.7-1PGDG.rhel9.noarch.rpm pgdg 4.7 115.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_profile_17-4.7-1PGDG.rhel9.noarch.rpm
 @ el10.x86_64 17 pg_profile_17 pg_profile_17-4.16-2PGDG.rhel10.3.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_profile_17-4.16-2PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 17 pg_profile_17 pg_profile_17-4.16-2PGDG.rhel10.2.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_profile_17-4.16-2PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 17 pg_profile_17 pg_profile_17-4.16-2PGDG.rhel10.1.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_profile_17-4.16-2PGDG.rhel10.1.noarch.rpm
 @ el10.x86_64 17 pg_profile_17 pg_profile_17-4.16-1PGSTY.el10.noarch.rpm pigsty 4.16 223.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_profile_17-4.16-1PGSTY.el10.noarch.rpm
+@ el10.x86_64 17 pg_profile_17 pg_profile_17-4.16-1PGDG.rhel10.2.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_profile_17-4.16-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 17 pg_profile_17 pg_profile_17-4.16-1PGDG.rhel10.1.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_profile_17-4.16-1PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 17 pg_profile_17 pg_profile_17-4.15-1PGDG.rhel10.2.noarch.rpm pgdg 4.15 201.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_profile_17-4.15-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 17 pg_profile_17 pg_profile_17-4.15-1PGDG.rhel10.1.noarch.rpm pgdg 4.15 201.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_profile_17-4.15-1PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 17 pg_profile_17 pg_profile_17-4.11-1PGDG.rhel10.2.noarch.rpm pgdg 4.11 198.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_profile_17-4.11-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 17 pg_profile_17 pg_profile_17-4.11-1PGDG.rhel10.noarch.rpm pgdg 4.11 197.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_profile_17-4.11-1PGDG.rhel10.noarch.rpm
+@ el10.x86_64 17 pg_profile_17 pg_profile_17-4.10-1PGDG.rhel10.noarch.rpm pgdg 4.10 197.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_profile_17-4.10-1PGDG.rhel10.noarch.rpm
+@ el10.x86_64 17 pg_profile_17 pg_profile_17-4.8-1PGDG.rhel10.noarch.rpm pgdg 4.8 117.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_profile_17-4.8-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 17 pg_profile_17 pg_profile_17-4.16-2PGDG.rhel10.3.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_profile_17-4.16-2PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 17 pg_profile_17 pg_profile_17-4.16-2PGDG.rhel10.2.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_profile_17-4.16-2PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 17 pg_profile_17 pg_profile_17-4.16-2PGDG.rhel10.1.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_profile_17-4.16-2PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 17 pg_profile_17 pg_profile_17-4.16-1PGSTY.el10.noarch.rpm pigsty 4.16 223.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_profile_17-4.16-1PGSTY.el10.noarch.rpm
 @ el10.aarch64 17 pg_profile_17 pg_profile_17-4.16-1PGDG.rhel10.2.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_profile_17-4.16-1PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 17 pg_profile_17 pg_profile_17-4.16-1PGDG.rhel10.1.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_profile_17-4.16-1PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 17 pg_profile_17 pg_profile_17-4.15-1PGDG.rhel10.2.noarch.rpm pgdg 4.15 201.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_profile_17-4.15-1PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 17 pg_profile_17 pg_profile_17-4.15-1PGDG.rhel10.1.noarch.rpm pgdg 4.15 201.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_profile_17-4.15-1PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 17 pg_profile_17 pg_profile_17-4.11-1PGDG.rhel10.2.noarch.rpm pgdg 4.11 198.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_profile_17-4.11-1PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 17 pg_profile_17 pg_profile_17-4.11-1PGDG.rhel10.noarch.rpm pgdg 4.11 197.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_profile_17-4.11-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 17 pg_profile_17 pg_profile_17-4.10-1PGDG.rhel10.noarch.rpm pgdg 4.10 197.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_profile_17-4.10-1PGDG.rhel10.noarch.rpm
@@ -181,16 +254,55 @@ weight: 6000
 @ el8.aarch64 16 pg_profile_16 pg_profile_16-4.6-1PGDG.rhel8.noarch.rpm pgdg 4.6 119.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_profile_16-4.6-1PGDG.rhel8.noarch.rpm
 @ el8.aarch64 16 pg_profile_16 pg_profile_16-4.4-1PGDG.rhel8.noarch.rpm pgdg 4.4 109.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_profile_16-4.4-1PGDG.rhel8.noarch.rpm
 @ el9.x86_64 16 pg_profile_16 pg_profile_16-4.16-2PGDG.rhel9.9.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_profile_16-4.16-2PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 16 pg_profile_16 pg_profile_16-4.16-2PGDG.rhel9.8.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_profile_16-4.16-2PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 16 pg_profile_16 pg_profile_16-4.16-2PGDG.rhel9.7.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_profile_16-4.16-2PGDG.rhel9.7.noarch.rpm
 @ el9.x86_64 16 pg_profile_16 pg_profile_16-4.16-1PGSTY.el9.noarch.rpm pigsty 4.16 223.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_profile_16-4.16-1PGSTY.el9.noarch.rpm
+@ el9.x86_64 16 pg_profile_16 pg_profile_16-4.16-1PGDG.rhel9.8.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_profile_16-4.16-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 16 pg_profile_16 pg_profile_16-4.16-1PGDG.rhel9.7.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_profile_16-4.16-1PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 16 pg_profile_16 pg_profile_16-4.15-1PGDG.rhel9.8.noarch.rpm pgdg 4.15 201.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_profile_16-4.15-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 16 pg_profile_16 pg_profile_16-4.15-1PGDG.rhel9.7.noarch.rpm pgdg 4.15 201.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_profile_16-4.15-1PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 16 pg_profile_16 pg_profile_16-4.11-1PGDG.rhel9.8.noarch.rpm pgdg 4.11 198.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_profile_16-4.11-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 16 pg_profile_16 pg_profile_16-4.11-1PGDG.rhel9.noarch.rpm pgdg 4.11 197.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_profile_16-4.11-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 16 pg_profile_16 pg_profile_16-4.10-1PGDG.rhel9.noarch.rpm pgdg 4.10 196.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_profile_16-4.10-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 16 pg_profile_16 pg_profile_16-4.8-1PGDG.rhel9.noarch.rpm pgdg 4.8 117.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_profile_16-4.8-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 16 pg_profile_16 pg_profile_16-4.7-1PGDG.rhel9.noarch.rpm pgdg 4.7 115.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_profile_16-4.7-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 16 pg_profile_16 pg_profile_16-4.6-1PGDG.rhel9.noarch.rpm pgdg 4.6 107.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_profile_16-4.6-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 16 pg_profile_16 pg_profile_16-4.4-1PGDG.rhel9.noarch.rpm pgdg 4.4 99.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_profile_16-4.4-1PGDG.rhel9.noarch.rpm
 @ el9.aarch64 16 pg_profile_16 pg_profile_16-4.16-2PGDG.rhel9.9.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_profile_16-4.16-2PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 16 pg_profile_16 pg_profile_16-4.16-2PGDG.rhel9.8.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_profile_16-4.16-2PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 16 pg_profile_16 pg_profile_16-4.16-2PGDG.rhel9.7.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_profile_16-4.16-2PGDG.rhel9.7.noarch.rpm
 @ el9.aarch64 16 pg_profile_16 pg_profile_16-4.16-1PGSTY.el9.noarch.rpm pigsty 4.16 223.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_profile_16-4.16-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 16 pg_profile_16 pg_profile_16-4.16-1PGDG.rhel9.8.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_profile_16-4.16-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 16 pg_profile_16 pg_profile_16-4.16-1PGDG.rhel9.7.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_profile_16-4.16-1PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 16 pg_profile_16 pg_profile_16-4.15-1PGDG.rhel9.8.noarch.rpm pgdg 4.15 201.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_profile_16-4.15-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 16 pg_profile_16 pg_profile_16-4.15-1PGDG.rhel9.7.noarch.rpm pgdg 4.15 201.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_profile_16-4.15-1PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 16 pg_profile_16 pg_profile_16-4.11-1PGDG.rhel9.8.noarch.rpm pgdg 4.11 198.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_profile_16-4.11-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 16 pg_profile_16 pg_profile_16-4.11-1PGDG.rhel9.noarch.rpm pgdg 4.11 196.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_profile_16-4.11-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 16 pg_profile_16 pg_profile_16-4.10-1PGDG.rhel9.noarch.rpm pgdg 4.10 196.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_profile_16-4.10-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 16 pg_profile_16 pg_profile_16-4.8-1PGDG.rhel9.noarch.rpm pgdg 4.8 117.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_profile_16-4.8-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 16 pg_profile_16 pg_profile_16-4.7-1PGDG.rhel9.noarch.rpm pgdg 4.7 115.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_profile_16-4.7-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 16 pg_profile_16 pg_profile_16-4.6-1PGDG.rhel9.noarch.rpm pgdg 4.6 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_profile_16-4.6-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 16 pg_profile_16 pg_profile_16-4.4-1PGDG.rhel9.noarch.rpm pgdg 4.4 99.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_profile_16-4.4-1PGDG.rhel9.noarch.rpm
 @ el10.x86_64 16 pg_profile_16 pg_profile_16-4.16-2PGDG.rhel10.3.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_profile_16-4.16-2PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 16 pg_profile_16 pg_profile_16-4.16-2PGDG.rhel10.2.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_profile_16-4.16-2PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 16 pg_profile_16 pg_profile_16-4.16-2PGDG.rhel10.1.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_profile_16-4.16-2PGDG.rhel10.1.noarch.rpm
 @ el10.x86_64 16 pg_profile_16 pg_profile_16-4.16-1PGSTY.el10.noarch.rpm pigsty 4.16 223.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_profile_16-4.16-1PGSTY.el10.noarch.rpm
+@ el10.x86_64 16 pg_profile_16 pg_profile_16-4.16-1PGDG.rhel10.2.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_profile_16-4.16-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 16 pg_profile_16 pg_profile_16-4.16-1PGDG.rhel10.1.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_profile_16-4.16-1PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 16 pg_profile_16 pg_profile_16-4.15-1PGDG.rhel10.2.noarch.rpm pgdg 4.15 201.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_profile_16-4.15-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 16 pg_profile_16 pg_profile_16-4.15-1PGDG.rhel10.1.noarch.rpm pgdg 4.15 201.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_profile_16-4.15-1PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 16 pg_profile_16 pg_profile_16-4.11-1PGDG.rhel10.2.noarch.rpm pgdg 4.11 198.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_profile_16-4.11-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 16 pg_profile_16 pg_profile_16-4.11-1PGDG.rhel10.noarch.rpm pgdg 4.11 197.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_profile_16-4.11-1PGDG.rhel10.noarch.rpm
+@ el10.x86_64 16 pg_profile_16 pg_profile_16-4.10-1PGDG.rhel10.noarch.rpm pgdg 4.10 197.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_profile_16-4.10-1PGDG.rhel10.noarch.rpm
+@ el10.x86_64 16 pg_profile_16 pg_profile_16-4.8-1PGDG.rhel10.noarch.rpm pgdg 4.8 117.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_profile_16-4.8-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 16 pg_profile_16 pg_profile_16-4.16-2PGDG.rhel10.3.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_profile_16-4.16-2PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 16 pg_profile_16 pg_profile_16-4.16-2PGDG.rhel10.2.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_profile_16-4.16-2PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 16 pg_profile_16 pg_profile_16-4.16-2PGDG.rhel10.1.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_profile_16-4.16-2PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 16 pg_profile_16 pg_profile_16-4.16-1PGSTY.el10.noarch.rpm pigsty 4.16 223.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_profile_16-4.16-1PGSTY.el10.noarch.rpm
 @ el10.aarch64 16 pg_profile_16 pg_profile_16-4.16-1PGDG.rhel10.2.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_profile_16-4.16-1PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 16 pg_profile_16 pg_profile_16-4.16-1PGDG.rhel10.1.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_profile_16-4.16-1PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 16 pg_profile_16 pg_profile_16-4.15-1PGDG.rhel10.2.noarch.rpm pgdg 4.15 201.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_profile_16-4.15-1PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 16 pg_profile_16 pg_profile_16-4.15-1PGDG.rhel10.1.noarch.rpm pgdg 4.15 201.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_profile_16-4.15-1PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 16 pg_profile_16 pg_profile_16-4.11-1PGDG.rhel10.2.noarch.rpm pgdg 4.11 198.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_profile_16-4.11-1PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 16 pg_profile_16 pg_profile_16-4.11-1PGDG.rhel10.noarch.rpm pgdg 4.11 197.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_profile_16-4.11-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 16 pg_profile_16 pg_profile_16-4.10-1PGDG.rhel10.noarch.rpm pgdg 4.10 197.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_profile_16-4.10-1PGDG.rhel10.noarch.rpm
@@ -226,16 +338,55 @@ weight: 6000
 @ el8.aarch64 15 pg_profile_15 pg_profile_15-4.6-1PGDG.rhel8.noarch.rpm pgdg 4.6 119.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_profile_15-4.6-1PGDG.rhel8.noarch.rpm
 @ el8.aarch64 15 pg_profile_15 pg_profile_15-4.4-1PGDG.rhel8.noarch.rpm pgdg 4.4 109.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_profile_15-4.4-1PGDG.rhel8.noarch.rpm
 @ el9.x86_64 15 pg_profile_15 pg_profile_15-4.16-2PGDG.rhel9.9.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_profile_15-4.16-2PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 15 pg_profile_15 pg_profile_15-4.16-2PGDG.rhel9.8.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_profile_15-4.16-2PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 15 pg_profile_15 pg_profile_15-4.16-2PGDG.rhel9.7.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_profile_15-4.16-2PGDG.rhel9.7.noarch.rpm
 @ el9.x86_64 15 pg_profile_15 pg_profile_15-4.16-1PGSTY.el9.noarch.rpm pigsty 4.16 223.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_profile_15-4.16-1PGSTY.el9.noarch.rpm
+@ el9.x86_64 15 pg_profile_15 pg_profile_15-4.16-1PGDG.rhel9.8.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_profile_15-4.16-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 15 pg_profile_15 pg_profile_15-4.16-1PGDG.rhel9.7.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_profile_15-4.16-1PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 15 pg_profile_15 pg_profile_15-4.15-1PGDG.rhel9.8.noarch.rpm pgdg 4.15 201.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_profile_15-4.15-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 15 pg_profile_15 pg_profile_15-4.15-1PGDG.rhel9.7.noarch.rpm pgdg 4.15 201.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_profile_15-4.15-1PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 15 pg_profile_15 pg_profile_15-4.11-1PGDG.rhel9.8.noarch.rpm pgdg 4.11 198.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_profile_15-4.11-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 15 pg_profile_15 pg_profile_15-4.11-1PGDG.rhel9.noarch.rpm pgdg 4.11 197.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_profile_15-4.11-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 15 pg_profile_15 pg_profile_15-4.10-1PGDG.rhel9.noarch.rpm pgdg 4.10 196.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_profile_15-4.10-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 15 pg_profile_15 pg_profile_15-4.8-1PGDG.rhel9.noarch.rpm pgdg 4.8 117.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_profile_15-4.8-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 15 pg_profile_15 pg_profile_15-4.7-1PGDG.rhel9.noarch.rpm pgdg 4.7 115.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_profile_15-4.7-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 15 pg_profile_15 pg_profile_15-4.6-1PGDG.rhel9.noarch.rpm pgdg 4.6 107.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_profile_15-4.6-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 15 pg_profile_15 pg_profile_15-4.4-1PGDG.rhel9.noarch.rpm pgdg 4.4 99.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_profile_15-4.4-1PGDG.rhel9.noarch.rpm
 @ el9.aarch64 15 pg_profile_15 pg_profile_15-4.16-2PGDG.rhel9.9.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_profile_15-4.16-2PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 15 pg_profile_15 pg_profile_15-4.16-2PGDG.rhel9.8.noarch.rpm pgdg 4.16 202.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_profile_15-4.16-2PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 15 pg_profile_15 pg_profile_15-4.16-2PGDG.rhel9.7.noarch.rpm pgdg 4.16 202.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_profile_15-4.16-2PGDG.rhel9.7.noarch.rpm
 @ el9.aarch64 15 pg_profile_15 pg_profile_15-4.16-1PGSTY.el9.noarch.rpm pigsty 4.16 223.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_profile_15-4.16-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 15 pg_profile_15 pg_profile_15-4.16-1PGDG.rhel9.8.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_profile_15-4.16-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 15 pg_profile_15 pg_profile_15-4.16-1PGDG.rhel9.7.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_profile_15-4.16-1PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 15 pg_profile_15 pg_profile_15-4.15-1PGDG.rhel9.8.noarch.rpm pgdg 4.15 201.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_profile_15-4.15-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 15 pg_profile_15 pg_profile_15-4.15-1PGDG.rhel9.7.noarch.rpm pgdg 4.15 201.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_profile_15-4.15-1PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 15 pg_profile_15 pg_profile_15-4.11-1PGDG.rhel9.8.noarch.rpm pgdg 4.11 198.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_profile_15-4.11-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 15 pg_profile_15 pg_profile_15-4.11-1PGDG.rhel9.noarch.rpm pgdg 4.11 196.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_profile_15-4.11-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 15 pg_profile_15 pg_profile_15-4.10-1PGDG.rhel9.noarch.rpm pgdg 4.10 196.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_profile_15-4.10-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 15 pg_profile_15 pg_profile_15-4.8-1PGDG.rhel9.noarch.rpm pgdg 4.8 117.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_profile_15-4.8-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 15 pg_profile_15 pg_profile_15-4.7-1PGDG.rhel9.noarch.rpm pgdg 4.7 115.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_profile_15-4.7-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 15 pg_profile_15 pg_profile_15-4.6-1PGDG.rhel9.noarch.rpm pgdg 4.6 107.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_profile_15-4.6-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 15 pg_profile_15 pg_profile_15-4.4-1PGDG.rhel9.noarch.rpm pgdg 4.4 99.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_profile_15-4.4-1PGDG.rhel9.noarch.rpm
 @ el10.x86_64 15 pg_profile_15 pg_profile_15-4.16-2PGDG.rhel10.3.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_profile_15-4.16-2PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 15 pg_profile_15 pg_profile_15-4.16-2PGDG.rhel10.2.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_profile_15-4.16-2PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 15 pg_profile_15 pg_profile_15-4.16-2PGDG.rhel10.1.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_profile_15-4.16-2PGDG.rhel10.1.noarch.rpm
 @ el10.x86_64 15 pg_profile_15 pg_profile_15-4.16-1PGSTY.el10.noarch.rpm pigsty 4.16 223.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_profile_15-4.16-1PGSTY.el10.noarch.rpm
+@ el10.x86_64 15 pg_profile_15 pg_profile_15-4.16-1PGDG.rhel10.2.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_profile_15-4.16-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 15 pg_profile_15 pg_profile_15-4.16-1PGDG.rhel10.1.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_profile_15-4.16-1PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 15 pg_profile_15 pg_profile_15-4.15-1PGDG.rhel10.2.noarch.rpm pgdg 4.15 201.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_profile_15-4.15-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 15 pg_profile_15 pg_profile_15-4.15-1PGDG.rhel10.1.noarch.rpm pgdg 4.15 201.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_profile_15-4.15-1PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 15 pg_profile_15 pg_profile_15-4.11-1PGDG.rhel10.2.noarch.rpm pgdg 4.11 198.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_profile_15-4.11-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 15 pg_profile_15 pg_profile_15-4.11-1PGDG.rhel10.noarch.rpm pgdg 4.11 197.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_profile_15-4.11-1PGDG.rhel10.noarch.rpm
+@ el10.x86_64 15 pg_profile_15 pg_profile_15-4.10-1PGDG.rhel10.noarch.rpm pgdg 4.10 197.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_profile_15-4.10-1PGDG.rhel10.noarch.rpm
+@ el10.x86_64 15 pg_profile_15 pg_profile_15-4.8-1PGDG.rhel10.noarch.rpm pgdg 4.8 117.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_profile_15-4.8-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 15 pg_profile_15 pg_profile_15-4.16-2PGDG.rhel10.3.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_profile_15-4.16-2PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 15 pg_profile_15 pg_profile_15-4.16-2PGDG.rhel10.2.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_profile_15-4.16-2PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 15 pg_profile_15 pg_profile_15-4.16-2PGDG.rhel10.1.noarch.rpm pgdg 4.16 202.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_profile_15-4.16-2PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 15 pg_profile_15 pg_profile_15-4.16-1PGSTY.el10.noarch.rpm pigsty 4.16 223.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_profile_15-4.16-1PGSTY.el10.noarch.rpm
 @ el10.aarch64 15 pg_profile_15 pg_profile_15-4.16-1PGDG.rhel10.2.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_profile_15-4.16-1PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 15 pg_profile_15 pg_profile_15-4.16-1PGDG.rhel10.1.noarch.rpm pgdg 4.16 203.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_profile_15-4.16-1PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 15 pg_profile_15 pg_profile_15-4.15-1PGDG.rhel10.2.noarch.rpm pgdg 4.15 201.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_profile_15-4.15-1PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 15 pg_profile_15 pg_profile_15-4.15-1PGDG.rhel10.1.noarch.rpm pgdg 4.15 201.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_profile_15-4.15-1PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 15 pg_profile_15 pg_profile_15-4.11-1PGDG.rhel10.2.noarch.rpm pgdg 4.11 198.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_profile_15-4.11-1PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 15 pg_profile_15 pg_profile_15-4.11-1PGDG.rhel10.noarch.rpm pgdg 4.11 197.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_profile_15-4.11-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 15 pg_profile_15 pg_profile_15-4.10-1PGDG.rhel10.noarch.rpm pgdg 4.10 197.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_profile_15-4.10-1PGDG.rhel10.noarch.rpm
@@ -303,7 +454,7 @@ apt install -y postgresql-15-pg-profile   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_profile CASCADE;  -- 依赖: dblink, plpgsql
+CREATE EXTENSION "pg_profile" CASCADE;  -- 依赖: dblink, plpgsql
 ```
 
 

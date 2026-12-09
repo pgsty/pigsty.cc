@@ -200,14 +200,14 @@ apt install -y postgresql-15-pgclone   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pgclone';
+shared_preload_libraries = 'pgclone'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pgclone;
+CREATE EXTENSION "pgclone";
 ```
 
 ## 用法

@@ -50,7 +50,7 @@ weight: 3290
 > **提示**：这是 PostgreSQL 内核自带的 contrib 扩展
 
 ```sql
-CREATE EXTENSION plpython3u;
+CREATE EXTENSION "plpython3u";
 ```
 
 

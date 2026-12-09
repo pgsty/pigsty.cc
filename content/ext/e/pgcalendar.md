@@ -200,7 +200,7 @@ apt install -y postgresql-15-pgcalendar   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pgcalendar;
+CREATE EXTENSION "pgcalendar";
 ```
 
 

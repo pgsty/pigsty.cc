@@ -200,7 +200,7 @@ apt install -y postgresql-15-wrappers   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION wrappers;
+CREATE EXTENSION "wrappers";
 ```
 
 ## 用法

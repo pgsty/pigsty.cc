@@ -11,10 +11,10 @@ weight: 2200
     <div class="ext-card__title">aiyou178/pg_pinyin</div>
     <div class="ext-card__desc">https://github.com/aiyou178/pg_pinyin</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_pinyin-0.0.9.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_pinyin-0.0.10.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">pg_pinyin-0.0.9.tar.gz</div>
-    <div class="ext-card__desc">pg_pinyin-0.0.9.tar.gz</div>
+    <div class="ext-card__title">pg_pinyin-0.0.10.tar.gz</div>
+    <div class="ext-card__desc">pg_pinyin-0.0.10.tar.gz</div>
   </a>
 </div>
 
@@ -25,7 +25,7 @@ weight: 2200
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`pg_pinyin`**](/ext/e/pg_pinyin) | `0.0.9` | <a class="ext-badge ext-badge--cate fts" href="/ext/cate/fts">FTS</a> | <a class="ext-badge ext-badge--license mit" href="/ext/license#mit">MIT</a> | <a class="ext-badge ext-badge--lang rust" href="/ext/language#rust">Rust</a> |
+| [**`pg_pinyin`**](/ext/e/pg_pinyin) | `0.0.10` | <a class="ext-badge ext-badge--cate fts" href="/ext/cate/fts">FTS</a> | <a class="ext-badge ext-badge--license mit" href="/ext/license#mit">MIT</a> | <a class="ext-badge ext-badge--lang rust" href="/ext/language#rust">Rust</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -45,108 +45,108 @@ weight: 2200
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.0.9` | {{< pgvers "19,18,17,16,15" >}} | `pg_pinyin` | - |
-| [**RPM**](/ext/rpm#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.0.9` | {{< pgvers "19,18,17,16,15" >}} | `pg_pinyin_$v` | - |
-| [**DEB**](/ext/deb#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.0.9` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pinyin` | - |
+| [**EXT**](/ext/list#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.0.10` | {{< pgvers "19,18,17,16,15" >}} | `pg_pinyin` | - |
+| [**RPM**](/ext/rpm#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.0.10` | {{< pgvers "19,18,17,16,15" >}} | `pg_pinyin_$v` | - |
+| [**DEB**](/ext/deb#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.0.10` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pinyin` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
 | **OS / PG** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.0.8 1 | AVAIL PIGSTY 0.0.8 1 | AVAIL PIGSTY 0.0.8 1 | AVAIL PIGSTY 0.0.8 1 |
-| el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.0.8 1 | AVAIL PIGSTY 0.0.8 1 | AVAIL PIGSTY 0.0.8 1 | AVAIL PIGSTY 0.0.8 1 |
-| el9.x86_64 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 |
-| el9.aarch64 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 |
-| el10.x86_64 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 |
-| el10.aarch64 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 |
-| d12.x86_64 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 |
-| d12.aarch64 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 |
-| d13.x86_64 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 |
-| d13.aarch64 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 |
-| u22.x86_64 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 |
-| u22.aarch64 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 |
-| u24.x86_64 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 |
-| u24.aarch64 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 |
-| u26.x86_64 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 |
-| u26.aarch64 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 | AVAIL PIGSTY 0.0.9 1 |
-@ el9.x86_64 19 pg_pinyin_19 pg_pinyin_19-0.0.9-1PGSTY.el9.x86_64.rpm pigsty 0.0.9 3.9MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_pinyin_19-0.0.9-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 19 pg_pinyin_19 pg_pinyin_19-0.0.9-1PGSTY.el9.aarch64.rpm pigsty 0.0.9 3.8MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_pinyin_19-0.0.9-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 19 pg_pinyin_19 pg_pinyin_19-0.0.9-1PGSTY.el10.x86_64.rpm pigsty 0.0.9 3.9MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_pinyin_19-0.0.9-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 19 pg_pinyin_19 pg_pinyin_19-0.0.9-1PGSTY.el10.aarch64.rpm pigsty 0.0.9 3.8MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_pinyin_19-0.0.9-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 19 postgresql-19-pinyin postgresql-19-pinyin_0.0.9-1PGSTY~bookworm_amd64.deb pigsty 0.0.9 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-pinyin/postgresql-19-pinyin_0.0.9-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 19 postgresql-19-pinyin postgresql-19-pinyin_0.0.9-1PGSTY~bookworm_arm64.deb pigsty 0.0.9 2.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-pinyin/postgresql-19-pinyin_0.0.9-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 19 postgresql-19-pinyin postgresql-19-pinyin_0.0.9-1PGSTY~trixie_amd64.deb pigsty 0.0.9 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-pinyin/postgresql-19-pinyin_0.0.9-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 19 postgresql-19-pinyin postgresql-19-pinyin_0.0.9-1PGSTY~trixie_arm64.deb pigsty 0.0.9 2.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-pinyin/postgresql-19-pinyin_0.0.9-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 19 postgresql-19-pinyin postgresql-19-pinyin_0.0.9-1PGSTY~jammy_amd64.deb pigsty 0.0.9 3.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-pinyin/postgresql-19-pinyin_0.0.9-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 19 postgresql-19-pinyin postgresql-19-pinyin_0.0.9-1PGSTY~jammy_arm64.deb pigsty 0.0.9 2.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-pinyin/postgresql-19-pinyin_0.0.9-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 19 postgresql-19-pinyin postgresql-19-pinyin_0.0.9-1PGSTY~noble_amd64.deb pigsty 0.0.9 3.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-pinyin/postgresql-19-pinyin_0.0.9-1PGSTY~noble_amd64.deb
-@ u24.aarch64 19 postgresql-19-pinyin postgresql-19-pinyin_0.0.9-1PGSTY~noble_arm64.deb pigsty 0.0.9 2.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-pinyin/postgresql-19-pinyin_0.0.9-1PGSTY~noble_arm64.deb
-@ u26.x86_64 19 postgresql-19-pinyin postgresql-19-pinyin_0.0.9-1PGSTY~resolute_amd64.deb pigsty 0.0.9 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-pinyin/postgresql-19-pinyin_0.0.9-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 19 postgresql-19-pinyin postgresql-19-pinyin_0.0.9-1PGSTY~resolute_arm64.deb pigsty 0.0.9 2.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-pinyin/postgresql-19-pinyin_0.0.9-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 18 pg_pinyin_18 pg_pinyin_18-0.0.8-1PGSTY.el8.x86_64.rpm pigsty 0.0.8 2.9MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_pinyin_18-0.0.8-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 18 pg_pinyin_18 pg_pinyin_18-0.0.8-1PGSTY.el8.aarch64.rpm pigsty 0.0.8 2.7MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_pinyin_18-0.0.8-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_pinyin_18 pg_pinyin_18-0.0.9-1PGSTY.el9.x86_64.rpm pigsty 0.0.9 3.9MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_pinyin_18-0.0.9-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_pinyin_18 pg_pinyin_18-0.0.9-1PGSTY.el9.aarch64.rpm pigsty 0.0.9 3.8MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_pinyin_18-0.0.9-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_pinyin_18 pg_pinyin_18-0.0.9-1PGSTY.el10.x86_64.rpm pigsty 0.0.9 3.9MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_pinyin_18-0.0.9-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_pinyin_18 pg_pinyin_18-0.0.9-1PGSTY.el10.aarch64.rpm pigsty 0.0.9 3.8MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_pinyin_18-0.0.9-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pinyin postgresql-18-pinyin_0.0.9-1PGSTY~bookworm_amd64.deb pigsty 0.0.9 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-pinyin/postgresql-18-pinyin_0.0.9-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pinyin postgresql-18-pinyin_0.0.9-1PGSTY~bookworm_arm64.deb pigsty 0.0.9 2.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-pinyin/postgresql-18-pinyin_0.0.9-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pinyin postgresql-18-pinyin_0.0.9-1PGSTY~trixie_amd64.deb pigsty 0.0.9 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-pinyin/postgresql-18-pinyin_0.0.9-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pinyin postgresql-18-pinyin_0.0.9-1PGSTY~trixie_arm64.deb pigsty 0.0.9 2.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-pinyin/postgresql-18-pinyin_0.0.9-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pinyin postgresql-18-pinyin_0.0.9-1PGSTY~jammy_amd64.deb pigsty 0.0.9 3.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-pinyin/postgresql-18-pinyin_0.0.9-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pinyin postgresql-18-pinyin_0.0.9-1PGSTY~jammy_arm64.deb pigsty 0.0.9 2.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-pinyin/postgresql-18-pinyin_0.0.9-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pinyin postgresql-18-pinyin_0.0.9-1PGSTY~noble_amd64.deb pigsty 0.0.9 3.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-pinyin/postgresql-18-pinyin_0.0.9-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pinyin postgresql-18-pinyin_0.0.9-1PGSTY~noble_arm64.deb pigsty 0.0.9 2.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-pinyin/postgresql-18-pinyin_0.0.9-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pinyin postgresql-18-pinyin_0.0.9-1PGSTY~resolute_amd64.deb pigsty 0.0.9 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-pinyin/postgresql-18-pinyin_0.0.9-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pinyin postgresql-18-pinyin_0.0.9-1PGSTY~resolute_arm64.deb pigsty 0.0.9 2.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-pinyin/postgresql-18-pinyin_0.0.9-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 17 pg_pinyin_17 pg_pinyin_17-0.0.8-1PGSTY.el8.x86_64.rpm pigsty 0.0.8 2.9MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_pinyin_17-0.0.8-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 17 pg_pinyin_17 pg_pinyin_17-0.0.8-1PGSTY.el8.aarch64.rpm pigsty 0.0.8 2.7MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_pinyin_17-0.0.8-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_pinyin_17 pg_pinyin_17-0.0.9-1PGSTY.el9.x86_64.rpm pigsty 0.0.9 3.9MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_pinyin_17-0.0.9-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_pinyin_17 pg_pinyin_17-0.0.9-1PGSTY.el9.aarch64.rpm pigsty 0.0.9 3.8MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_pinyin_17-0.0.9-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_pinyin_17 pg_pinyin_17-0.0.9-1PGSTY.el10.x86_64.rpm pigsty 0.0.9 3.9MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_pinyin_17-0.0.9-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_pinyin_17 pg_pinyin_17-0.0.9-1PGSTY.el10.aarch64.rpm pigsty 0.0.9 3.8MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_pinyin_17-0.0.9-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pinyin postgresql-17-pinyin_0.0.9-1PGSTY~bookworm_amd64.deb pigsty 0.0.9 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-pinyin/postgresql-17-pinyin_0.0.9-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pinyin postgresql-17-pinyin_0.0.9-1PGSTY~bookworm_arm64.deb pigsty 0.0.9 2.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-pinyin/postgresql-17-pinyin_0.0.9-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pinyin postgresql-17-pinyin_0.0.9-1PGSTY~trixie_amd64.deb pigsty 0.0.9 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-pinyin/postgresql-17-pinyin_0.0.9-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pinyin postgresql-17-pinyin_0.0.9-1PGSTY~trixie_arm64.deb pigsty 0.0.9 2.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-pinyin/postgresql-17-pinyin_0.0.9-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pinyin postgresql-17-pinyin_0.0.9-1PGSTY~jammy_amd64.deb pigsty 0.0.9 3.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-pinyin/postgresql-17-pinyin_0.0.9-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pinyin postgresql-17-pinyin_0.0.9-1PGSTY~jammy_arm64.deb pigsty 0.0.9 2.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-pinyin/postgresql-17-pinyin_0.0.9-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pinyin postgresql-17-pinyin_0.0.9-1PGSTY~noble_amd64.deb pigsty 0.0.9 3.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-pinyin/postgresql-17-pinyin_0.0.9-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pinyin postgresql-17-pinyin_0.0.9-1PGSTY~noble_arm64.deb pigsty 0.0.9 2.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-pinyin/postgresql-17-pinyin_0.0.9-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pinyin postgresql-17-pinyin_0.0.9-1PGSTY~resolute_amd64.deb pigsty 0.0.9 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-pinyin/postgresql-17-pinyin_0.0.9-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pinyin postgresql-17-pinyin_0.0.9-1PGSTY~resolute_arm64.deb pigsty 0.0.9 2.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-pinyin/postgresql-17-pinyin_0.0.9-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 16 pg_pinyin_16 pg_pinyin_16-0.0.8-1PGSTY.el8.x86_64.rpm pigsty 0.0.8 2.9MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_pinyin_16-0.0.8-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 16 pg_pinyin_16 pg_pinyin_16-0.0.8-1PGSTY.el8.aarch64.rpm pigsty 0.0.8 2.7MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_pinyin_16-0.0.8-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_pinyin_16 pg_pinyin_16-0.0.9-1PGSTY.el9.x86_64.rpm pigsty 0.0.9 3.9MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_pinyin_16-0.0.9-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_pinyin_16 pg_pinyin_16-0.0.9-1PGSTY.el9.aarch64.rpm pigsty 0.0.9 3.8MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_pinyin_16-0.0.9-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_pinyin_16 pg_pinyin_16-0.0.9-1PGSTY.el10.x86_64.rpm pigsty 0.0.9 3.9MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_pinyin_16-0.0.9-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_pinyin_16 pg_pinyin_16-0.0.9-1PGSTY.el10.aarch64.rpm pigsty 0.0.9 3.8MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_pinyin_16-0.0.9-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pinyin postgresql-16-pinyin_0.0.9-1PGSTY~bookworm_amd64.deb pigsty 0.0.9 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-pinyin/postgresql-16-pinyin_0.0.9-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pinyin postgresql-16-pinyin_0.0.9-1PGSTY~bookworm_arm64.deb pigsty 0.0.9 2.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-pinyin/postgresql-16-pinyin_0.0.9-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pinyin postgresql-16-pinyin_0.0.9-1PGSTY~trixie_amd64.deb pigsty 0.0.9 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-pinyin/postgresql-16-pinyin_0.0.9-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pinyin postgresql-16-pinyin_0.0.9-1PGSTY~trixie_arm64.deb pigsty 0.0.9 2.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-pinyin/postgresql-16-pinyin_0.0.9-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pinyin postgresql-16-pinyin_0.0.9-1PGSTY~jammy_amd64.deb pigsty 0.0.9 3.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-pinyin/postgresql-16-pinyin_0.0.9-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pinyin postgresql-16-pinyin_0.0.9-1PGSTY~jammy_arm64.deb pigsty 0.0.9 2.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-pinyin/postgresql-16-pinyin_0.0.9-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pinyin postgresql-16-pinyin_0.0.9-1PGSTY~noble_amd64.deb pigsty 0.0.9 3.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-pinyin/postgresql-16-pinyin_0.0.9-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pinyin postgresql-16-pinyin_0.0.9-1PGSTY~noble_arm64.deb pigsty 0.0.9 2.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-pinyin/postgresql-16-pinyin_0.0.9-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pinyin postgresql-16-pinyin_0.0.9-1PGSTY~resolute_amd64.deb pigsty 0.0.9 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-pinyin/postgresql-16-pinyin_0.0.9-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pinyin postgresql-16-pinyin_0.0.9-1PGSTY~resolute_arm64.deb pigsty 0.0.9 2.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-pinyin/postgresql-16-pinyin_0.0.9-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 15 pg_pinyin_15 pg_pinyin_15-0.0.8-1PGSTY.el8.x86_64.rpm pigsty 0.0.8 2.9MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_pinyin_15-0.0.8-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 15 pg_pinyin_15 pg_pinyin_15-0.0.8-1PGSTY.el8.aarch64.rpm pigsty 0.0.8 2.7MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_pinyin_15-0.0.8-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_pinyin_15 pg_pinyin_15-0.0.9-1PGSTY.el9.x86_64.rpm pigsty 0.0.9 3.9MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_pinyin_15-0.0.9-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_pinyin_15 pg_pinyin_15-0.0.9-1PGSTY.el9.aarch64.rpm pigsty 0.0.9 3.8MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_pinyin_15-0.0.9-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_pinyin_15 pg_pinyin_15-0.0.9-1PGSTY.el10.x86_64.rpm pigsty 0.0.9 3.9MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_pinyin_15-0.0.9-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_pinyin_15 pg_pinyin_15-0.0.9-1PGSTY.el10.aarch64.rpm pigsty 0.0.9 3.8MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_pinyin_15-0.0.9-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pinyin postgresql-15-pinyin_0.0.9-1PGSTY~bookworm_amd64.deb pigsty 0.0.9 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-pinyin/postgresql-15-pinyin_0.0.9-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pinyin postgresql-15-pinyin_0.0.9-1PGSTY~bookworm_arm64.deb pigsty 0.0.9 2.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-pinyin/postgresql-15-pinyin_0.0.9-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pinyin postgresql-15-pinyin_0.0.9-1PGSTY~trixie_amd64.deb pigsty 0.0.9 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-pinyin/postgresql-15-pinyin_0.0.9-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pinyin postgresql-15-pinyin_0.0.9-1PGSTY~trixie_arm64.deb pigsty 0.0.9 2.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-pinyin/postgresql-15-pinyin_0.0.9-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pinyin postgresql-15-pinyin_0.0.9-1PGSTY~jammy_amd64.deb pigsty 0.0.9 3.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-pinyin/postgresql-15-pinyin_0.0.9-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pinyin postgresql-15-pinyin_0.0.9-1PGSTY~jammy_arm64.deb pigsty 0.0.9 2.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-pinyin/postgresql-15-pinyin_0.0.9-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pinyin postgresql-15-pinyin_0.0.9-1PGSTY~noble_amd64.deb pigsty 0.0.9 2.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-pinyin/postgresql-15-pinyin_0.0.9-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pinyin postgresql-15-pinyin_0.0.9-1PGSTY~noble_arm64.deb pigsty 0.0.9 2.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-pinyin/postgresql-15-pinyin_0.0.9-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pinyin postgresql-15-pinyin_0.0.9-1PGSTY~resolute_amd64.deb pigsty 0.0.9 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-pinyin/postgresql-15-pinyin_0.0.9-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pinyin postgresql-15-pinyin_0.0.9-1PGSTY~resolute_arm64.deb pigsty 0.0.9 2.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-pinyin/postgresql-15-pinyin_0.0.9-1PGSTY~resolute_arm64.deb
+| el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 |
+| el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 |
+@ el9.x86_64 19 pg_pinyin_19 pg_pinyin_19-0.0.10-1PGSTY.el9.x86_64.rpm pigsty 0.0.10 3.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_pinyin_19-0.0.10-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_pinyin_19 pg_pinyin_19-0.0.10-1PGSTY.el9.aarch64.rpm pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_pinyin_19-0.0.10-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_pinyin_19 pg_pinyin_19-0.0.10-1PGSTY.el10.x86_64.rpm pigsty 0.0.10 3.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_pinyin_19-0.0.10-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_pinyin_19 pg_pinyin_19-0.0.10-1PGSTY.el10.aarch64.rpm pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_pinyin_19-0.0.10-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pinyin postgresql-19-pinyin_0.0.10-1PGSTY~bookworm_amd64.deb pigsty 0.0.10 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-pinyin/postgresql-19-pinyin_0.0.10-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pinyin postgresql-19-pinyin_0.0.10-1PGSTY~bookworm_arm64.deb pigsty 0.0.10 2.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-pinyin/postgresql-19-pinyin_0.0.10-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pinyin postgresql-19-pinyin_0.0.10-1PGSTY~trixie_amd64.deb pigsty 0.0.10 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-pinyin/postgresql-19-pinyin_0.0.10-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pinyin postgresql-19-pinyin_0.0.10-1PGSTY~trixie_arm64.deb pigsty 0.0.10 2.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-pinyin/postgresql-19-pinyin_0.0.10-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pinyin postgresql-19-pinyin_0.0.10-1PGSTY~jammy_amd64.deb pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-pinyin/postgresql-19-pinyin_0.0.10-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pinyin postgresql-19-pinyin_0.0.10-1PGSTY~jammy_arm64.deb pigsty 0.0.10 2.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-pinyin/postgresql-19-pinyin_0.0.10-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pinyin postgresql-19-pinyin_0.0.10-1PGSTY~noble_amd64.deb pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-pinyin/postgresql-19-pinyin_0.0.10-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pinyin postgresql-19-pinyin_0.0.10-1PGSTY~noble_arm64.deb pigsty 0.0.10 2.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-pinyin/postgresql-19-pinyin_0.0.10-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pinyin postgresql-19-pinyin_0.0.10-1PGSTY~resolute_amd64.deb pigsty 0.0.10 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-pinyin/postgresql-19-pinyin_0.0.10-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pinyin postgresql-19-pinyin_0.0.10-1PGSTY~resolute_arm64.deb pigsty 0.0.10 2.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-pinyin/postgresql-19-pinyin_0.0.10-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 18 pg_pinyin_18 pg_pinyin_18-0.0.10-1PGSTY.el8.x86_64.rpm pigsty 0.0.10 3.2MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_pinyin_18-0.0.10-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 18 pg_pinyin_18 pg_pinyin_18-0.0.10-1PGSTY.el8.aarch64.rpm pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_pinyin_18-0.0.10-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 18 pg_pinyin_18 pg_pinyin_18-0.0.10-1PGSTY.el9.x86_64.rpm pigsty 0.0.10 3.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_pinyin_18-0.0.10-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_pinyin_18 pg_pinyin_18-0.0.10-1PGSTY.el9.aarch64.rpm pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_pinyin_18-0.0.10-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_pinyin_18 pg_pinyin_18-0.0.10-1PGSTY.el10.x86_64.rpm pigsty 0.0.10 3.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_pinyin_18-0.0.10-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_pinyin_18 pg_pinyin_18-0.0.10-1PGSTY.el10.aarch64.rpm pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_pinyin_18-0.0.10-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pinyin postgresql-18-pinyin_0.0.10-1PGSTY~bookworm_amd64.deb pigsty 0.0.10 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-pinyin/postgresql-18-pinyin_0.0.10-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pinyin postgresql-18-pinyin_0.0.10-1PGSTY~bookworm_arm64.deb pigsty 0.0.10 2.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-pinyin/postgresql-18-pinyin_0.0.10-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pinyin postgresql-18-pinyin_0.0.10-1PGSTY~trixie_amd64.deb pigsty 0.0.10 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-pinyin/postgresql-18-pinyin_0.0.10-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pinyin postgresql-18-pinyin_0.0.10-1PGSTY~trixie_arm64.deb pigsty 0.0.10 2.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-pinyin/postgresql-18-pinyin_0.0.10-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pinyin postgresql-18-pinyin_0.0.10-1PGSTY~jammy_amd64.deb pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-pinyin/postgresql-18-pinyin_0.0.10-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pinyin postgresql-18-pinyin_0.0.10-1PGSTY~jammy_arm64.deb pigsty 0.0.10 2.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-pinyin/postgresql-18-pinyin_0.0.10-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pinyin postgresql-18-pinyin_0.0.10-1PGSTY~noble_amd64.deb pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-pinyin/postgresql-18-pinyin_0.0.10-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pinyin postgresql-18-pinyin_0.0.10-1PGSTY~noble_arm64.deb pigsty 0.0.10 2.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-pinyin/postgresql-18-pinyin_0.0.10-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pinyin postgresql-18-pinyin_0.0.10-1PGSTY~resolute_amd64.deb pigsty 0.0.10 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-pinyin/postgresql-18-pinyin_0.0.10-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pinyin postgresql-18-pinyin_0.0.10-1PGSTY~resolute_arm64.deb pigsty 0.0.10 2.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-pinyin/postgresql-18-pinyin_0.0.10-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 17 pg_pinyin_17 pg_pinyin_17-0.0.10-1PGSTY.el8.x86_64.rpm pigsty 0.0.10 3.2MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_pinyin_17-0.0.10-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 17 pg_pinyin_17 pg_pinyin_17-0.0.10-1PGSTY.el8.aarch64.rpm pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_pinyin_17-0.0.10-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 17 pg_pinyin_17 pg_pinyin_17-0.0.10-1PGSTY.el9.x86_64.rpm pigsty 0.0.10 3.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_pinyin_17-0.0.10-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_pinyin_17 pg_pinyin_17-0.0.10-1PGSTY.el9.aarch64.rpm pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_pinyin_17-0.0.10-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_pinyin_17 pg_pinyin_17-0.0.10-1PGSTY.el10.x86_64.rpm pigsty 0.0.10 3.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_pinyin_17-0.0.10-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_pinyin_17 pg_pinyin_17-0.0.10-1PGSTY.el10.aarch64.rpm pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_pinyin_17-0.0.10-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pinyin postgresql-17-pinyin_0.0.10-1PGSTY~bookworm_amd64.deb pigsty 0.0.10 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-pinyin/postgresql-17-pinyin_0.0.10-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pinyin postgresql-17-pinyin_0.0.10-1PGSTY~bookworm_arm64.deb pigsty 0.0.10 2.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-pinyin/postgresql-17-pinyin_0.0.10-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pinyin postgresql-17-pinyin_0.0.10-1PGSTY~trixie_amd64.deb pigsty 0.0.10 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-pinyin/postgresql-17-pinyin_0.0.10-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pinyin postgresql-17-pinyin_0.0.10-1PGSTY~trixie_arm64.deb pigsty 0.0.10 2.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-pinyin/postgresql-17-pinyin_0.0.10-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pinyin postgresql-17-pinyin_0.0.10-1PGSTY~jammy_amd64.deb pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-pinyin/postgresql-17-pinyin_0.0.10-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pinyin postgresql-17-pinyin_0.0.10-1PGSTY~jammy_arm64.deb pigsty 0.0.10 2.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-pinyin/postgresql-17-pinyin_0.0.10-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pinyin postgresql-17-pinyin_0.0.10-1PGSTY~noble_amd64.deb pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-pinyin/postgresql-17-pinyin_0.0.10-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pinyin postgresql-17-pinyin_0.0.10-1PGSTY~noble_arm64.deb pigsty 0.0.10 2.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-pinyin/postgresql-17-pinyin_0.0.10-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pinyin postgresql-17-pinyin_0.0.10-1PGSTY~resolute_amd64.deb pigsty 0.0.10 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-pinyin/postgresql-17-pinyin_0.0.10-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pinyin postgresql-17-pinyin_0.0.10-1PGSTY~resolute_arm64.deb pigsty 0.0.10 2.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-pinyin/postgresql-17-pinyin_0.0.10-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 16 pg_pinyin_16 pg_pinyin_16-0.0.10-1PGSTY.el8.x86_64.rpm pigsty 0.0.10 3.2MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_pinyin_16-0.0.10-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 16 pg_pinyin_16 pg_pinyin_16-0.0.10-1PGSTY.el8.aarch64.rpm pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_pinyin_16-0.0.10-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 16 pg_pinyin_16 pg_pinyin_16-0.0.10-1PGSTY.el9.x86_64.rpm pigsty 0.0.10 3.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_pinyin_16-0.0.10-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_pinyin_16 pg_pinyin_16-0.0.10-1PGSTY.el9.aarch64.rpm pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_pinyin_16-0.0.10-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_pinyin_16 pg_pinyin_16-0.0.10-1PGSTY.el10.x86_64.rpm pigsty 0.0.10 3.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_pinyin_16-0.0.10-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_pinyin_16 pg_pinyin_16-0.0.10-1PGSTY.el10.aarch64.rpm pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_pinyin_16-0.0.10-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pinyin postgresql-16-pinyin_0.0.10-1PGSTY~bookworm_amd64.deb pigsty 0.0.10 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-pinyin/postgresql-16-pinyin_0.0.10-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pinyin postgresql-16-pinyin_0.0.10-1PGSTY~bookworm_arm64.deb pigsty 0.0.10 2.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-pinyin/postgresql-16-pinyin_0.0.10-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pinyin postgresql-16-pinyin_0.0.10-1PGSTY~trixie_amd64.deb pigsty 0.0.10 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-pinyin/postgresql-16-pinyin_0.0.10-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pinyin postgresql-16-pinyin_0.0.10-1PGSTY~trixie_arm64.deb pigsty 0.0.10 2.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-pinyin/postgresql-16-pinyin_0.0.10-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pinyin postgresql-16-pinyin_0.0.10-1PGSTY~jammy_amd64.deb pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-pinyin/postgresql-16-pinyin_0.0.10-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pinyin postgresql-16-pinyin_0.0.10-1PGSTY~jammy_arm64.deb pigsty 0.0.10 2.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-pinyin/postgresql-16-pinyin_0.0.10-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pinyin postgresql-16-pinyin_0.0.10-1PGSTY~noble_amd64.deb pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-pinyin/postgresql-16-pinyin_0.0.10-1PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pinyin postgresql-16-pinyin_0.0.10-1PGSTY~noble_arm64.deb pigsty 0.0.10 2.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-pinyin/postgresql-16-pinyin_0.0.10-1PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pinyin postgresql-16-pinyin_0.0.10-1PGSTY~resolute_amd64.deb pigsty 0.0.10 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-pinyin/postgresql-16-pinyin_0.0.10-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pinyin postgresql-16-pinyin_0.0.10-1PGSTY~resolute_arm64.deb pigsty 0.0.10 2.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-pinyin/postgresql-16-pinyin_0.0.10-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 15 pg_pinyin_15 pg_pinyin_15-0.0.10-1PGSTY.el8.x86_64.rpm pigsty 0.0.10 3.2MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_pinyin_15-0.0.10-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 15 pg_pinyin_15 pg_pinyin_15-0.0.10-1PGSTY.el8.aarch64.rpm pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_pinyin_15-0.0.10-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 15 pg_pinyin_15 pg_pinyin_15-0.0.10-1PGSTY.el9.x86_64.rpm pigsty 0.0.10 3.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_pinyin_15-0.0.10-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_pinyin_15 pg_pinyin_15-0.0.10-1PGSTY.el9.aarch64.rpm pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_pinyin_15-0.0.10-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_pinyin_15 pg_pinyin_15-0.0.10-1PGSTY.el10.x86_64.rpm pigsty 0.0.10 3.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_pinyin_15-0.0.10-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_pinyin_15 pg_pinyin_15-0.0.10-1PGSTY.el10.aarch64.rpm pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_pinyin_15-0.0.10-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pinyin postgresql-15-pinyin_0.0.10-1PGSTY~bookworm_amd64.deb pigsty 0.0.10 2.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-pinyin/postgresql-15-pinyin_0.0.10-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pinyin postgresql-15-pinyin_0.0.10-1PGSTY~bookworm_arm64.deb pigsty 0.0.10 2.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-pinyin/postgresql-15-pinyin_0.0.10-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pinyin postgresql-15-pinyin_0.0.10-1PGSTY~trixie_amd64.deb pigsty 0.0.10 2.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-pinyin/postgresql-15-pinyin_0.0.10-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pinyin postgresql-15-pinyin_0.0.10-1PGSTY~trixie_arm64.deb pigsty 0.0.10 2.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-pinyin/postgresql-15-pinyin_0.0.10-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pinyin postgresql-15-pinyin_0.0.10-1PGSTY~jammy_amd64.deb pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-pinyin/postgresql-15-pinyin_0.0.10-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pinyin postgresql-15-pinyin_0.0.10-1PGSTY~jammy_arm64.deb pigsty 0.0.10 2.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-pinyin/postgresql-15-pinyin_0.0.10-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pinyin postgresql-15-pinyin_0.0.10-1PGSTY~noble_amd64.deb pigsty 0.0.10 3.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-pinyin/postgresql-15-pinyin_0.0.10-1PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pinyin postgresql-15-pinyin_0.0.10-1PGSTY~noble_arm64.deb pigsty 0.0.10 2.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-pinyin/postgresql-15-pinyin_0.0.10-1PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pinyin postgresql-15-pinyin_0.0.10-1PGSTY~resolute_amd64.deb pigsty 0.0.10 2.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-pinyin/postgresql-15-pinyin_0.0.10-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pinyin postgresql-15-pinyin_0.0.10-1PGSTY~resolute_arm64.deb pigsty 0.0.10 2.8MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-pinyin/postgresql-15-pinyin_0.0.10-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -200,12 +200,16 @@ apt install -y postgresql-15-pinyin   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_pinyin;
+CREATE EXTENSION "pg_pinyin";
 ```
 
 ## 用法
 
 来源：
+
+- [v0.0.10](https://github.com/aiyou178/pg_pinyin/releases/tag/v0.0.10)
+- [readme.md](https://github.com/aiyou178/pg_pinyin/blob/v0.0.10/readme.md)
+- [pg_pinyin--0.0.9--0.0.10.sql](https://github.com/aiyou178/pg_pinyin/blob/v0.0.10/pg_pinyin--0.0.9--0.0.10.sql)
 
 - [Upstream source](https://github.com/aiyou178/pg_pinyin/releases/tag/v0.0.9)
 - [Upstream source](https://github.com/aiyou178/pg_pinyin/blob/v0.0.9/readme.md)
@@ -219,7 +223,7 @@ CREATE EXTENSION pg_pinyin;
 
 pg_pinyin 对中文文本进行拉丁化，并提供分词器和查询辅助工具，适用于搜索应用。使用 pg_pinyin 可以创建稳定的拼音搜索键、分汉字文本或扩展拼音输入为 pg_search 正则表达式查询。
 
-0.0.8 修复了并行拼音转换、分词器转换及后缀词典查询中的只读 SPI 调用。该版本使用 pgrx 0.19.3，支持 PostgreSQL 14-18 和 PostgreSQL 19 beta4。随版本提供的 0.0.7 到 0.0.8 迁移脚本不修改 SQL 对象，运行时修复位于共享库中。安装新版本扩展文件后，执行 ALTER EXTENSION pg_pinyin UPDATE TO '0.0.8'。Pigsty 包元数据单独维护。
+0.0.10 支持 PostgreSQL 15–19。安装对应主版本的库后，再应用随包 SQL 升级脚本。
 
 ### 创建扩展
 
@@ -277,8 +281,16 @@ pg_pinyin 对中文文本进行拉丁化，并提供分词器和查询辅助工�
 
 ### 0.0.9 查询模式与批量输入
 
-当前版本要求兼容 pgrx 0.20.0 的服务端与头文件：PostgreSQL 15.20、16.16、17.12 或 18.7 及其后续小版本。移除 PostgreSQL 14 支持，19 RC2 仍属实验性。替换库后重新连接，并执行 ALTER EXTENSION pg_pinyin UPDATE TO '0.0.9'。本段取代旧兼容性说明。
+0.0.9 使用 pgrx 0.20.0，引入本节所述查询模式和批处理接口。当时 PostgreSQL 19 仍为候选版本。
 
 显式撇号可保留 xi'an 等音节边界。pinyin_regex_phrase_mode 增加可选的 full、initials、autocomplete 与 auto 模式；pinyin_phrase 为纯音节字段提供精确原生词项/短语查询。应根据字段编码与用户意图选择模式。pg_search 仍是可选集成，使用其功能时须具备原生短语 API。
 
 pinyin_word_romanize_batch(text[]) 接受独立的纯文本文档，支持 NULL 与可选后缀。导入可采用文档中的 COPY 暂存/批处理流程。内置 Rust 模式解析器无需运行时 SPI，具有 immutable 与 parallel safe 属性；这不意味着依赖词典的所有转写函数都有相同契约。既有默认行为保留，显式模式中的无效输入会报错，不会静默截断后搜索前缀。
+
+### 0.0.10 解析与兼容性
+
+0.0.10 新增 PostgreSQL 19 GA 支持，最低小版本为 15.20、16.16、17.12、18.7 和 19.0，源码构建使用 pgrx 0.20.1。核心扩展不依赖 pg_search；本版的 pg_search 集成单独在 PostgreSQL 18 与 pg_search 0.27.0 上验证。
+
+最长优先解析在存在完整音节序列时可以回溯：tuikuanguize 会解析为 tui kuan gui ze。显式空格、撇号和声调边界仍约束解析。词典查找缓存现在遵循快照与命令状态，并正确处理保存点回滚、词典刷新和后缀表变化。分词器类型转换缓存遵循角色与权限变化，包括返回 SQL NULL 的转换。
+
+安装匹配文件后重新连接，执行 `ALTER EXTENSION pg_pinyin UPDATE TO '0.0.10'`。迁移保留现有词典和已存储的生成列值，不会追溯重算搜索键。独立 SQL 后端用户需更新 sql/pinyin.sql 和 sql/word.sql。应测试现有搜索输入，并按实际需要显式重建派生键。

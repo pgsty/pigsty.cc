@@ -39,7 +39,7 @@ weight: 5040
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#admin) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `1.9.6` | {{< pgvers "19,18,17,16,15" >}} | `pg_squeeze` | - |
 | [**RPM**](/ext/rpm#admin) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `1.9.6` | {{< pgvers "19,18,17,16,15" >}} | `pg_squeeze_$v` | - |
-| [**DEB**](/ext/deb#admin) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `1.9.4` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-squeeze` | - |
+| [**DEB**](/ext/deb#admin) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `1.9.6` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-squeeze` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -47,10 +47,10 @@ weight: 5040
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.9.6 5 | AVAIL PGDG 1.9.6 8 | AVAIL PGDG 1.9.6 9 | AVAIL PGDG 1.9.6 10 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.9.6 5 | AVAIL PGDG 1.9.6 8 | AVAIL PGDG 1.9.6 9 | AVAIL PGDG 1.9.6 10 |
-| el9.x86_64 | AVAIL PGDG 1.9.6 1 | AVAIL PGDG 1.9.6 2 | AVAIL PGDG 1.9.6 2 | AVAIL PGDG 1.9.6 2 | AVAIL PGDG 1.9.6 2 |
-| el9.aarch64 | AVAIL PGDG 1.9.6 1 | AVAIL PGDG 1.9.6 2 | AVAIL PGDG 1.9.6 2 | AVAIL PGDG 1.9.6 2 | AVAIL PGDG 1.9.6 2 |
-| el10.x86_64 | AVAIL PGDG 1.9.6 1 | AVAIL PGDG 1.9.6 2 | AVAIL PGDG 1.9.6 2 | AVAIL PGDG 1.9.6 2 | AVAIL PGDG 1.9.6 2 |
-| el10.aarch64 | AVAIL PGDG 1.9.6 1 | AVAIL PGDG 1.9.6 9 | AVAIL PGDG 1.9.6 10 | AVAIL PGDG 1.9.6 10 | AVAIL PGDG 1.9.6 10 |
+| el9.x86_64 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 13 | AVAIL PGDG 1.9.6 16 | AVAIL PGDG 1.9.6 17 | AVAIL PGDG 1.9.6 18 |
+| el9.aarch64 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 13 | AVAIL PGDG 1.9.6 16 | AVAIL PGDG 1.9.6 17 | AVAIL PGDG 1.9.6 18 |
+| el10.x86_64 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 13 | AVAIL PGDG 1.9.6 14 | AVAIL PGDG 1.9.6 14 | AVAIL PGDG 1.9.6 14 |
+| el10.aarch64 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 13 | AVAIL PGDG 1.9.6 14 | AVAIL PGDG 1.9.6 14 | AVAIL PGDG 1.9.6 14 |
 | d12.x86_64 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 3 |
 | d12.aarch64 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 3 |
 | d13.x86_64 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 3 |
@@ -62,9 +62,17 @@ weight: 5040
 | u26.x86_64 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 3 |
 | u26.aarch64 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 3 | AVAIL PGDG 1.9.6 3 |
 @ el9.x86_64 19 pg_squeeze_19 pg_squeeze_19-1.9.6-1PGDG.rhel9.9.x86_64.rpm pgdg 1.9.6 59.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_squeeze_19-1.9.6-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 pg_squeeze_19 pg_squeeze_19-1.9.6-1PGDG.rhel9.8.x86_64.rpm pgdg 1.9.6 59.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_squeeze_19-1.9.6-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 pg_squeeze_19 pg_squeeze_19-1.9.6-1PGDG.rhel9.7.x86_64.rpm pgdg 1.9.6 59.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_squeeze_19-1.9.6-1PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 pg_squeeze_19 pg_squeeze_19-1.9.6-1PGDG.rhel9.9.aarch64.rpm pgdg 1.9.6 57.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_squeeze_19-1.9.6-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 pg_squeeze_19 pg_squeeze_19-1.9.6-1PGDG.rhel9.8.aarch64.rpm pgdg 1.9.6 57.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_squeeze_19-1.9.6-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 pg_squeeze_19 pg_squeeze_19-1.9.6-1PGDG.rhel9.7.aarch64.rpm pgdg 1.9.6 57.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_squeeze_19-1.9.6-1PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 pg_squeeze_19 pg_squeeze_19-1.9.6-1PGDG.rhel10.3.x86_64.rpm pgdg 1.9.6 59.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_squeeze_19-1.9.6-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 pg_squeeze_19 pg_squeeze_19-1.9.6-1PGDG.rhel10.2.x86_64.rpm pgdg 1.9.6 59.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_squeeze_19-1.9.6-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 pg_squeeze_19 pg_squeeze_19-1.9.6-1PGDG.rhel10.1.x86_64.rpm pgdg 1.9.6 59.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_squeeze_19-1.9.6-1PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 pg_squeeze_19 pg_squeeze_19-1.9.6-1PGDG.rhel10.3.aarch64.rpm pgdg 1.9.6 57.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_squeeze_19-1.9.6-1PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 pg_squeeze_19 pg_squeeze_19-1.9.6-1PGDG.rhel10.2.aarch64.rpm pgdg 1.9.6 57.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_squeeze_19-1.9.6-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 pg_squeeze_19 pg_squeeze_19-1.9.6-1PGDG.rhel10.1.aarch64.rpm pgdg 1.9.6 57.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_squeeze_19-1.9.6-1PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-squeeze postgresql-19-squeeze_1.9.6-1.pgdg12+1_amd64.deb pgdg 1.9.6 117.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-squeeze/postgresql-19-squeeze_1.9.6-1.pgdg12+1_amd64.deb
 @ d12.x86_64 19 postgresql-19-squeeze postgresql-19-squeeze_1.9.4-2.pgdg12+3_amd64.deb pgdg 1.9.4 116.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-squeeze/postgresql-19-squeeze_1.9.4-2.pgdg12+3_amd64.deb
 @ d12.x86_64 19 postgresql-19-squeeze postgresql-19-squeeze_1.9.4-2.pgdg12+2_amd64.deb pgdg 1.9.4 116.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-squeeze/postgresql-19-squeeze_1.9.4-2.pgdg12+2_amd64.deb
@@ -106,15 +114,52 @@ weight: 5040
 @ el8.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.2-1PGDG.rhel8.10.aarch64.rpm pgdg 1.9.2 55.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_squeeze_18-1.9.2-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.1-1PGDG.rhel8.aarch64.rpm pgdg 1.9.1 54.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_squeeze_18-1.9.1-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.6-1PGDG.rhel9.9.x86_64.rpm pgdg 1.9.6 59.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_squeeze_18-1.9.6-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.6-1PGDG.rhel9.8.x86_64.rpm pgdg 1.9.6 59.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_squeeze_18-1.9.6-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.6-1PGDG.rhel9.7.x86_64.rpm pgdg 1.9.6 59.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_squeeze_18-1.9.6-1PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.4-5PGDG.rhel9.9.x86_64.rpm pgdg 1.9.4 58.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_squeeze_18-1.9.4-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.4-5PGDG.rhel9.8.x86_64.rpm pgdg 1.9.4 58.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_squeeze_18-1.9.4-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.4-5PGDG.rhel9.7.x86_64.rpm pgdg 1.9.4 58.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_squeeze_18-1.9.4-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.4-1PGDG.rhel9.8.x86_64.rpm pgdg 1.9.4 57.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_squeeze_18-1.9.4-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.4-1PGDG.rhel9.7.x86_64.rpm pgdg 1.9.4 57.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_squeeze_18-1.9.4-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.2-1PGDG.rhel9.8.x86_64.rpm pgdg 1.9.2 57.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_squeeze_18-1.9.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.2-1PGDG.rhel9.7.x86_64.rpm pgdg 1.9.2 56.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_squeeze_18-1.9.2-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.2-1PGDG.rhel9.6.x86_64.rpm pgdg 1.9.2 57.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_squeeze_18-1.9.2-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.1-3PGDG.rhel9.8.x86_64.rpm pgdg 1.9.1 56.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_squeeze_18-1.9.1-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.1-1PGDG.rhel9.x86_64.rpm pgdg 1.9.1 56.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_squeeze_18-1.9.1-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.6-1PGDG.rhel9.9.aarch64.rpm pgdg 1.9.6 57.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_squeeze_18-1.9.6-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.6-1PGDG.rhel9.8.aarch64.rpm pgdg 1.9.6 57.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_squeeze_18-1.9.6-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.6-1PGDG.rhel9.7.aarch64.rpm pgdg 1.9.6 57.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_squeeze_18-1.9.6-1PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.4-5PGDG.rhel9.9.aarch64.rpm pgdg 1.9.4 56.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_squeeze_18-1.9.4-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.4-5PGDG.rhel9.8.aarch64.rpm pgdg 1.9.4 56.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_squeeze_18-1.9.4-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.4-5PGDG.rhel9.7.aarch64.rpm pgdg 1.9.4 56.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_squeeze_18-1.9.4-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.4-1PGDG.rhel9.8.aarch64.rpm pgdg 1.9.4 55.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_squeeze_18-1.9.4-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.4-1PGDG.rhel9.7.aarch64.rpm pgdg 1.9.4 55.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_squeeze_18-1.9.4-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.2-1PGDG.rhel9.8.aarch64.rpm pgdg 1.9.2 55.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_squeeze_18-1.9.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.2-1PGDG.rhel9.7.aarch64.rpm pgdg 1.9.2 55.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_squeeze_18-1.9.2-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.2-1PGDG.rhel9.6.aarch64.rpm pgdg 1.9.2 55.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_squeeze_18-1.9.2-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.1-3PGDG.rhel9.8.aarch64.rpm pgdg 1.9.1 54.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_squeeze_18-1.9.1-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.1-1PGDG.rhel9.aarch64.rpm pgdg 1.9.1 54.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_squeeze_18-1.9.1-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.6-1PGDG.rhel10.3.x86_64.rpm pgdg 1.9.6 59.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_squeeze_18-1.9.6-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.6-1PGDG.rhel10.2.x86_64.rpm pgdg 1.9.6 59.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_squeeze_18-1.9.6-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.6-1PGDG.rhel10.1.x86_64.rpm pgdg 1.9.6 59.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_squeeze_18-1.9.6-1PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.4-5PGDG.rhel10.3.x86_64.rpm pgdg 1.9.4 58.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_squeeze_18-1.9.4-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.4-5PGDG.rhel10.2.x86_64.rpm pgdg 1.9.4 58.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_squeeze_18-1.9.4-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.4-5PGDG.rhel10.1.x86_64.rpm pgdg 1.9.4 58.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_squeeze_18-1.9.4-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.4-1PGDG.rhel10.2.x86_64.rpm pgdg 1.9.4 57.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_squeeze_18-1.9.4-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.4-1PGDG.rhel10.1.x86_64.rpm pgdg 1.9.4 57.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_squeeze_18-1.9.4-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.2-1PGDG.rhel10.2.x86_64.rpm pgdg 1.9.2 57.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_squeeze_18-1.9.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.2-1PGDG.rhel10.1.x86_64.rpm pgdg 1.9.2 57.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_squeeze_18-1.9.2-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.2-1PGDG.rhel10.0.x86_64.rpm pgdg 1.9.2 57.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_squeeze_18-1.9.2-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.1-3PGDG.rhel10.2.x86_64.rpm pgdg 1.9.1 57.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_squeeze_18-1.9.1-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_squeeze_18 pg_squeeze_18-1.9.1-1PGDG.rhel10.x86_64.rpm pgdg 1.9.1 57.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_squeeze_18-1.9.1-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.6-1PGDG.rhel10.3.aarch64.rpm pgdg 1.9.6 57.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_squeeze_18-1.9.6-1PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.6-1PGDG.rhel10.2.aarch64.rpm pgdg 1.9.6 57.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_squeeze_18-1.9.6-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.6-1PGDG.rhel10.1.aarch64.rpm pgdg 1.9.6 57.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_squeeze_18-1.9.6-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.4-5PGDG.rhel10.3.aarch64.rpm pgdg 1.9.4 56.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_squeeze_18-1.9.4-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.4-5PGDG.rhel10.2.aarch64.rpm pgdg 1.9.4 57.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_squeeze_18-1.9.4-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.4-5PGDG.rhel10.1.aarch64.rpm pgdg 1.9.4 56.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_squeeze_18-1.9.4-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.4-1PGDG.rhel10.2.aarch64.rpm pgdg 1.9.4 56.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_squeeze_18-1.9.4-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.4-1PGDG.rhel10.1.aarch64.rpm pgdg 1.9.4 56.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_squeeze_18-1.9.4-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.2-1PGDG.rhel10.2.aarch64.rpm pgdg 1.9.2 55.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_squeeze_18-1.9.2-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.2-1PGDG.rhel10.1.aarch64.rpm pgdg 1.9.2 55.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_squeeze_18-1.9.2-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_squeeze_18 pg_squeeze_18-1.9.2-1PGDG.rhel10.0.aarch64.rpm pgdg 1.9.2 55.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_squeeze_18-1.9.2-1PGDG.rhel10.0.aarch64.rpm
@@ -167,15 +212,59 @@ weight: 5040
 @ el8.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.7.0-2PGDG.rhel8.aarch64.rpm pgdg 1.7.0 53.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_squeeze_17-1.7.0-2PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.7.0-1PGDG.rhel8.aarch64.rpm pgdg 1.7.0 53.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_squeeze_17-1.7.0-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.6-1PGDG.rhel9.9.x86_64.rpm pgdg 1.9.6 59.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_squeeze_17-1.9.6-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.6-1PGDG.rhel9.8.x86_64.rpm pgdg 1.9.6 59.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_squeeze_17-1.9.6-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.6-1PGDG.rhel9.7.x86_64.rpm pgdg 1.9.6 59.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_squeeze_17-1.9.6-1PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.4-5PGDG.rhel9.9.x86_64.rpm pgdg 1.9.4 58.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_squeeze_17-1.9.4-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.4-5PGDG.rhel9.8.x86_64.rpm pgdg 1.9.4 58.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_squeeze_17-1.9.4-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.4-5PGDG.rhel9.7.x86_64.rpm pgdg 1.9.4 58.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_squeeze_17-1.9.4-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.4-1PGDG.rhel9.8.x86_64.rpm pgdg 1.9.4 57.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_squeeze_17-1.9.4-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.4-1PGDG.rhel9.7.x86_64.rpm pgdg 1.9.4 57.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_squeeze_17-1.9.4-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.2-1PGDG.rhel9.8.x86_64.rpm pgdg 1.9.2 57.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_squeeze_17-1.9.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.2-1PGDG.rhel9.7.x86_64.rpm pgdg 1.9.2 57.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_squeeze_17-1.9.2-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.2-1PGDG.rhel9.6.x86_64.rpm pgdg 1.9.2 57.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_squeeze_17-1.9.2-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.1-3PGDG.rhel9.8.x86_64.rpm pgdg 1.9.1 56.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_squeeze_17-1.9.1-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.1-1PGDG.rhel9.x86_64.rpm pgdg 1.9.1 56.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_squeeze_17-1.9.1-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.8.0-1PGDG.rhel9.x86_64.rpm pgdg 1.8.0 56.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_squeeze_17-1.8.0-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.7.0-2PGDG.rhel9.x86_64.rpm pgdg 1.7.0 55.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_squeeze_17-1.7.0-2PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.7.0-1PGDG.rhel9.x86_64.rpm pgdg 1.7.0 56.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_squeeze_17-1.7.0-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.6-1PGDG.rhel9.9.aarch64.rpm pgdg 1.9.6 57.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_squeeze_17-1.9.6-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.6-1PGDG.rhel9.8.aarch64.rpm pgdg 1.9.6 57.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_squeeze_17-1.9.6-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.6-1PGDG.rhel9.7.aarch64.rpm pgdg 1.9.6 57.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_squeeze_17-1.9.6-1PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.4-5PGDG.rhel9.9.aarch64.rpm pgdg 1.9.4 56.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_squeeze_17-1.9.4-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.4-5PGDG.rhel9.8.aarch64.rpm pgdg 1.9.4 56.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_squeeze_17-1.9.4-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.4-5PGDG.rhel9.7.aarch64.rpm pgdg 1.9.4 56.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_squeeze_17-1.9.4-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.4-1PGDG.rhel9.8.aarch64.rpm pgdg 1.9.4 55.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_squeeze_17-1.9.4-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.4-1PGDG.rhel9.7.aarch64.rpm pgdg 1.9.4 55.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_squeeze_17-1.9.4-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.2-1PGDG.rhel9.8.aarch64.rpm pgdg 1.9.2 55.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_squeeze_17-1.9.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.2-1PGDG.rhel9.7.aarch64.rpm pgdg 1.9.2 55.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_squeeze_17-1.9.2-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.2-1PGDG.rhel9.6.aarch64.rpm pgdg 1.9.2 55.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_squeeze_17-1.9.2-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.1-3PGDG.rhel9.8.aarch64.rpm pgdg 1.9.1 55.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_squeeze_17-1.9.1-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.1-1PGDG.rhel9.aarch64.rpm pgdg 1.9.1 54.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_squeeze_17-1.9.1-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.8.0-1PGDG.rhel9.aarch64.rpm pgdg 1.8.0 54.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_squeeze_17-1.8.0-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.7.0-2PGDG.rhel9.aarch64.rpm pgdg 1.7.0 54.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_squeeze_17-1.7.0-2PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.7.0-1PGDG.rhel9.aarch64.rpm pgdg 1.7.0 54.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_squeeze_17-1.7.0-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.6-1PGDG.rhel10.3.x86_64.rpm pgdg 1.9.6 59.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_squeeze_17-1.9.6-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.6-1PGDG.rhel10.2.x86_64.rpm pgdg 1.9.6 59.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_squeeze_17-1.9.6-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.6-1PGDG.rhel10.1.x86_64.rpm pgdg 1.9.6 59.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_squeeze_17-1.9.6-1PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.4-5PGDG.rhel10.3.x86_64.rpm pgdg 1.9.4 58.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_squeeze_17-1.9.4-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.4-5PGDG.rhel10.2.x86_64.rpm pgdg 1.9.4 58.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_squeeze_17-1.9.4-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.4-5PGDG.rhel10.1.x86_64.rpm pgdg 1.9.4 58.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_squeeze_17-1.9.4-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.4-1PGDG.rhel10.2.x86_64.rpm pgdg 1.9.4 57.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_squeeze_17-1.9.4-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.4-1PGDG.rhel10.1.x86_64.rpm pgdg 1.9.4 57.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_squeeze_17-1.9.4-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.2-1PGDG.rhel10.2.x86_64.rpm pgdg 1.9.2 57.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_squeeze_17-1.9.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.2-1PGDG.rhel10.1.x86_64.rpm pgdg 1.9.2 57.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_squeeze_17-1.9.2-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.2-1PGDG.rhel10.0.x86_64.rpm pgdg 1.9.2 57.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_squeeze_17-1.9.2-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.1-3PGDG.rhel10.2.x86_64.rpm pgdg 1.9.1 57.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_squeeze_17-1.9.1-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.9.1-1PGDG.rhel10.x86_64.rpm pgdg 1.9.1 57.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_squeeze_17-1.9.1-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 17 pg_squeeze_17 pg_squeeze_17-1.8.0-1PGDG.rhel10.x86_64.rpm pgdg 1.8.0 56.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_squeeze_17-1.8.0-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.6-1PGDG.rhel10.3.aarch64.rpm pgdg 1.9.6 57.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_squeeze_17-1.9.6-1PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.6-1PGDG.rhel10.2.aarch64.rpm pgdg 1.9.6 57.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_squeeze_17-1.9.6-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.6-1PGDG.rhel10.1.aarch64.rpm pgdg 1.9.6 57.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_squeeze_17-1.9.6-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.4-5PGDG.rhel10.3.aarch64.rpm pgdg 1.9.4 57.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_squeeze_17-1.9.4-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.4-5PGDG.rhel10.2.aarch64.rpm pgdg 1.9.4 57.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_squeeze_17-1.9.4-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.4-5PGDG.rhel10.1.aarch64.rpm pgdg 1.9.4 57.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_squeeze_17-1.9.4-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.4-1PGDG.rhel10.2.aarch64.rpm pgdg 1.9.4 56.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_squeeze_17-1.9.4-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.4-1PGDG.rhel10.1.aarch64.rpm pgdg 1.9.4 56.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_squeeze_17-1.9.4-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.2-1PGDG.rhel10.2.aarch64.rpm pgdg 1.9.2 55.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_squeeze_17-1.9.2-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.2-1PGDG.rhel10.1.aarch64.rpm pgdg 1.9.2 55.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_squeeze_17-1.9.2-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_squeeze_17 pg_squeeze_17-1.9.2-1PGDG.rhel10.0.aarch64.rpm pgdg 1.9.2 55.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_squeeze_17-1.9.2-1PGDG.rhel10.0.aarch64.rpm
@@ -231,15 +320,61 @@ weight: 5040
 @ el8.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.6.2-1PGDG.rhel8.aarch64.rpm pgdg 1.6.2 50.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_squeeze_16-1.6.2-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.6.1-1PGDG.rhel8.aarch64.rpm pgdg 1.6.1 50.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_squeeze_16-1.6.1-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.6-1PGDG.rhel9.9.x86_64.rpm pgdg 1.9.6 59.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_squeeze_16-1.9.6-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.6-1PGDG.rhel9.8.x86_64.rpm pgdg 1.9.6 59.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_squeeze_16-1.9.6-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.6-1PGDG.rhel9.7.x86_64.rpm pgdg 1.9.6 59.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_squeeze_16-1.9.6-1PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.4-5PGDG.rhel9.9.x86_64.rpm pgdg 1.9.4 58.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_squeeze_16-1.9.4-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.4-5PGDG.rhel9.8.x86_64.rpm pgdg 1.9.4 58.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_squeeze_16-1.9.4-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.4-5PGDG.rhel9.7.x86_64.rpm pgdg 1.9.4 58.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_squeeze_16-1.9.4-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.4-1PGDG.rhel9.8.x86_64.rpm pgdg 1.9.4 57.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_squeeze_16-1.9.4-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.4-1PGDG.rhel9.7.x86_64.rpm pgdg 1.9.4 57.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_squeeze_16-1.9.4-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.2-1PGDG.rhel9.8.x86_64.rpm pgdg 1.9.2 57.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_squeeze_16-1.9.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.2-1PGDG.rhel9.7.x86_64.rpm pgdg 1.9.2 56.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_squeeze_16-1.9.2-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.2-1PGDG.rhel9.6.x86_64.rpm pgdg 1.9.2 57.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_squeeze_16-1.9.2-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.1-3PGDG.rhel9.8.x86_64.rpm pgdg 1.9.1 56.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_squeeze_16-1.9.1-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.1-1PGDG.rhel9.x86_64.rpm pgdg 1.9.1 56.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_squeeze_16-1.9.1-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.8.0-1PGDG.rhel9.x86_64.rpm pgdg 1.8.0 56.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_squeeze_16-1.8.0-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.7.0-1PGDG.rhel9.x86_64.rpm pgdg 1.7.0 55.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_squeeze_16-1.7.0-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.6.2-1PGDG.rhel9.x86_64.rpm pgdg 1.6.2 52.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_squeeze_16-1.6.2-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.6.1-1PGDG.rhel9.x86_64.rpm pgdg 1.6.1 52.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_squeeze_16-1.6.1-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.6-1PGDG.rhel9.9.aarch64.rpm pgdg 1.9.6 57.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_squeeze_16-1.9.6-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.6-1PGDG.rhel9.8.aarch64.rpm pgdg 1.9.6 57.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_squeeze_16-1.9.6-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.6-1PGDG.rhel9.7.aarch64.rpm pgdg 1.9.6 57.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_squeeze_16-1.9.6-1PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.4-5PGDG.rhel9.9.aarch64.rpm pgdg 1.9.4 56.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_squeeze_16-1.9.4-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.4-5PGDG.rhel9.8.aarch64.rpm pgdg 1.9.4 56.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_squeeze_16-1.9.4-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.4-5PGDG.rhel9.7.aarch64.rpm pgdg 1.9.4 56.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_squeeze_16-1.9.4-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.4-1PGDG.rhel9.8.aarch64.rpm pgdg 1.9.4 55.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_squeeze_16-1.9.4-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.4-1PGDG.rhel9.7.aarch64.rpm pgdg 1.9.4 55.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_squeeze_16-1.9.4-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.2-1PGDG.rhel9.8.aarch64.rpm pgdg 1.9.2 55.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_squeeze_16-1.9.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.2-1PGDG.rhel9.7.aarch64.rpm pgdg 1.9.2 55.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_squeeze_16-1.9.2-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.2-1PGDG.rhel9.6.aarch64.rpm pgdg 1.9.2 55.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_squeeze_16-1.9.2-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.1-3PGDG.rhel9.8.aarch64.rpm pgdg 1.9.1 55.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_squeeze_16-1.9.1-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.1-1PGDG.rhel9.aarch64.rpm pgdg 1.9.1 54.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_squeeze_16-1.9.1-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.8.0-1PGDG.rhel9.aarch64.rpm pgdg 1.8.0 54.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_squeeze_16-1.8.0-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.7.0-1PGDG.rhel9.aarch64.rpm pgdg 1.7.0 54.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_squeeze_16-1.7.0-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.6.2-1PGDG.rhel9.aarch64.rpm pgdg 1.6.2 50.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_squeeze_16-1.6.2-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.6.1-1PGDG.rhel9.aarch64.rpm pgdg 1.6.1 50.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_squeeze_16-1.6.1-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.6-1PGDG.rhel10.3.x86_64.rpm pgdg 1.9.6 59.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_squeeze_16-1.9.6-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.6-1PGDG.rhel10.2.x86_64.rpm pgdg 1.9.6 59.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_squeeze_16-1.9.6-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.6-1PGDG.rhel10.1.x86_64.rpm pgdg 1.9.6 59.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_squeeze_16-1.9.6-1PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.4-5PGDG.rhel10.3.x86_64.rpm pgdg 1.9.4 58.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_squeeze_16-1.9.4-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.4-5PGDG.rhel10.2.x86_64.rpm pgdg 1.9.4 58.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_squeeze_16-1.9.4-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.4-5PGDG.rhel10.1.x86_64.rpm pgdg 1.9.4 58.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_squeeze_16-1.9.4-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.4-1PGDG.rhel10.2.x86_64.rpm pgdg 1.9.4 57.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_squeeze_16-1.9.4-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.4-1PGDG.rhel10.1.x86_64.rpm pgdg 1.9.4 57.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_squeeze_16-1.9.4-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.2-1PGDG.rhel10.2.x86_64.rpm pgdg 1.9.2 57.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_squeeze_16-1.9.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.2-1PGDG.rhel10.1.x86_64.rpm pgdg 1.9.2 57.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_squeeze_16-1.9.2-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.2-1PGDG.rhel10.0.x86_64.rpm pgdg 1.9.2 57.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_squeeze_16-1.9.2-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.1-3PGDG.rhel10.2.x86_64.rpm pgdg 1.9.1 57.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_squeeze_16-1.9.1-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.9.1-1PGDG.rhel10.x86_64.rpm pgdg 1.9.1 57.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_squeeze_16-1.9.1-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 16 pg_squeeze_16 pg_squeeze_16-1.8.0-1PGDG.rhel10.x86_64.rpm pgdg 1.8.0 56.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_squeeze_16-1.8.0-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.6-1PGDG.rhel10.3.aarch64.rpm pgdg 1.9.6 57.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_squeeze_16-1.9.6-1PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.6-1PGDG.rhel10.2.aarch64.rpm pgdg 1.9.6 57.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_squeeze_16-1.9.6-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.6-1PGDG.rhel10.1.aarch64.rpm pgdg 1.9.6 57.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_squeeze_16-1.9.6-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.4-5PGDG.rhel10.3.aarch64.rpm pgdg 1.9.4 56.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_squeeze_16-1.9.4-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.4-5PGDG.rhel10.2.aarch64.rpm pgdg 1.9.4 56.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_squeeze_16-1.9.4-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.4-5PGDG.rhel10.1.aarch64.rpm pgdg 1.9.4 56.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_squeeze_16-1.9.4-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.4-1PGDG.rhel10.2.aarch64.rpm pgdg 1.9.4 56.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_squeeze_16-1.9.4-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.4-1PGDG.rhel10.1.aarch64.rpm pgdg 1.9.4 56.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_squeeze_16-1.9.4-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.2-1PGDG.rhel10.2.aarch64.rpm pgdg 1.9.2 55.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_squeeze_16-1.9.2-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.2-1PGDG.rhel10.1.aarch64.rpm pgdg 1.9.2 55.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_squeeze_16-1.9.2-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_squeeze_16 pg_squeeze_16-1.9.2-1PGDG.rhel10.0.aarch64.rpm pgdg 1.9.2 55.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_squeeze_16-1.9.2-1PGDG.rhel10.0.aarch64.rpm
@@ -297,15 +432,63 @@ weight: 5040
 @ el8.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.6.1-1PGDG.rhel8.aarch64.rpm pgdg 1.6.1 50.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_squeeze_15-1.6.1-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.5.0-1.rhel8.aarch64.rpm pgdg 1.5.0 43.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_squeeze_15-1.5.0-1.rhel8.aarch64.rpm
 @ el9.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.6-1PGDG.rhel9.9.x86_64.rpm pgdg 1.9.6 59.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_squeeze_15-1.9.6-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.6-1PGDG.rhel9.8.x86_64.rpm pgdg 1.9.6 59.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_squeeze_15-1.9.6-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.6-1PGDG.rhel9.7.x86_64.rpm pgdg 1.9.6 59.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_squeeze_15-1.9.6-1PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.4-5PGDG.rhel9.9.x86_64.rpm pgdg 1.9.4 58.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_squeeze_15-1.9.4-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.4-5PGDG.rhel9.8.x86_64.rpm pgdg 1.9.4 58.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_squeeze_15-1.9.4-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.4-5PGDG.rhel9.7.x86_64.rpm pgdg 1.9.4 58.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_squeeze_15-1.9.4-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.4-1PGDG.rhel9.8.x86_64.rpm pgdg 1.9.4 58.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_squeeze_15-1.9.4-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.4-1PGDG.rhel9.7.x86_64.rpm pgdg 1.9.4 57.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_squeeze_15-1.9.4-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.2-1PGDG.rhel9.8.x86_64.rpm pgdg 1.9.2 57.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_squeeze_15-1.9.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.2-1PGDG.rhel9.7.x86_64.rpm pgdg 1.9.2 57.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_squeeze_15-1.9.2-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.2-1PGDG.rhel9.6.x86_64.rpm pgdg 1.9.2 57.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_squeeze_15-1.9.2-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.1-3PGDG.rhel9.8.x86_64.rpm pgdg 1.9.1 57.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_squeeze_15-1.9.1-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.1-1PGDG.rhel9.x86_64.rpm pgdg 1.9.1 56.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_squeeze_15-1.9.1-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.8.0-1PGDG.rhel9.x86_64.rpm pgdg 1.8.0 56.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_squeeze_15-1.8.0-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.7.0-1PGDG.rhel9.x86_64.rpm pgdg 1.7.0 56.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_squeeze_15-1.7.0-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.6.2-1PGDG.rhel9.x86_64.rpm pgdg 1.6.2 52.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_squeeze_15-1.6.2-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.6.1-1PGDG.rhel9.x86_64.rpm pgdg 1.6.1 52.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_squeeze_15-1.6.1-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.5.0-1.rhel9.x86_64.rpm pgdg 1.5.0 46.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_squeeze_15-1.5.0-1.rhel9.x86_64.rpm
 @ el9.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.6-1PGDG.rhel9.9.aarch64.rpm pgdg 1.9.6 57.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_squeeze_15-1.9.6-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.6-1PGDG.rhel9.8.aarch64.rpm pgdg 1.9.6 57.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_squeeze_15-1.9.6-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.6-1PGDG.rhel9.7.aarch64.rpm pgdg 1.9.6 57.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_squeeze_15-1.9.6-1PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.4-5PGDG.rhel9.9.aarch64.rpm pgdg 1.9.4 56.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_squeeze_15-1.9.4-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.4-5PGDG.rhel9.8.aarch64.rpm pgdg 1.9.4 56.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_squeeze_15-1.9.4-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.4-5PGDG.rhel9.7.aarch64.rpm pgdg 1.9.4 56.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_squeeze_15-1.9.4-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.4-1PGDG.rhel9.8.aarch64.rpm pgdg 1.9.4 55.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_squeeze_15-1.9.4-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.4-1PGDG.rhel9.7.aarch64.rpm pgdg 1.9.4 55.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_squeeze_15-1.9.4-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.2-1PGDG.rhel9.8.aarch64.rpm pgdg 1.9.2 55.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_squeeze_15-1.9.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.2-1PGDG.rhel9.7.aarch64.rpm pgdg 1.9.2 55.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_squeeze_15-1.9.2-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.2-1PGDG.rhel9.6.aarch64.rpm pgdg 1.9.2 55.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_squeeze_15-1.9.2-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.1-3PGDG.rhel9.8.aarch64.rpm pgdg 1.9.1 55.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_squeeze_15-1.9.1-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.1-1PGDG.rhel9.aarch64.rpm pgdg 1.9.1 54.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_squeeze_15-1.9.1-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.8.0-1PGDG.rhel9.aarch64.rpm pgdg 1.8.0 54.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_squeeze_15-1.8.0-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.7.0-1PGDG.rhel9.aarch64.rpm pgdg 1.7.0 54.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_squeeze_15-1.7.0-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.6.2-1PGDG.rhel9.aarch64.rpm pgdg 1.6.2 50.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_squeeze_15-1.6.2-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.6.1-1PGDG.rhel9.aarch64.rpm pgdg 1.6.1 50.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_squeeze_15-1.6.1-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.5.0-1.rhel9.aarch64.rpm pgdg 1.5.0 44.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_squeeze_15-1.5.0-1.rhel9.aarch64.rpm
 @ el10.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.6-1PGDG.rhel10.3.x86_64.rpm pgdg 1.9.6 60.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_squeeze_15-1.9.6-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.6-1PGDG.rhel10.2.x86_64.rpm pgdg 1.9.6 60.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_squeeze_15-1.9.6-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.6-1PGDG.rhel10.1.x86_64.rpm pgdg 1.9.6 60.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_squeeze_15-1.9.6-1PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.4-5PGDG.rhel10.3.x86_64.rpm pgdg 1.9.4 59.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_squeeze_15-1.9.4-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.4-5PGDG.rhel10.2.x86_64.rpm pgdg 1.9.4 59.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_squeeze_15-1.9.4-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.4-5PGDG.rhel10.1.x86_64.rpm pgdg 1.9.4 59.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_squeeze_15-1.9.4-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.4-1PGDG.rhel10.2.x86_64.rpm pgdg 1.9.4 58.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_squeeze_15-1.9.4-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.4-1PGDG.rhel10.1.x86_64.rpm pgdg 1.9.4 58.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_squeeze_15-1.9.4-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.2-1PGDG.rhel10.2.x86_64.rpm pgdg 1.9.2 57.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_squeeze_15-1.9.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.2-1PGDG.rhel10.1.x86_64.rpm pgdg 1.9.2 57.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_squeeze_15-1.9.2-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.2-1PGDG.rhel10.0.x86_64.rpm pgdg 1.9.2 58.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_squeeze_15-1.9.2-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.1-3PGDG.rhel10.2.x86_64.rpm pgdg 1.9.1 57.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_squeeze_15-1.9.1-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.9.1-1PGDG.rhel10.x86_64.rpm pgdg 1.9.1 57.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_squeeze_15-1.9.1-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 15 pg_squeeze_15 pg_squeeze_15-1.8.0-1PGDG.rhel10.x86_64.rpm pgdg 1.8.0 57.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_squeeze_15-1.8.0-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.6-1PGDG.rhel10.3.aarch64.rpm pgdg 1.9.6 58.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_squeeze_15-1.9.6-1PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.6-1PGDG.rhel10.2.aarch64.rpm pgdg 1.9.6 58.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_squeeze_15-1.9.6-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.6-1PGDG.rhel10.1.aarch64.rpm pgdg 1.9.6 58.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_squeeze_15-1.9.6-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.4-5PGDG.rhel10.3.aarch64.rpm pgdg 1.9.4 57.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_squeeze_15-1.9.4-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.4-5PGDG.rhel10.2.aarch64.rpm pgdg 1.9.4 57.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_squeeze_15-1.9.4-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.4-5PGDG.rhel10.1.aarch64.rpm pgdg 1.9.4 57.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_squeeze_15-1.9.4-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.4-1PGDG.rhel10.2.aarch64.rpm pgdg 1.9.4 56.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_squeeze_15-1.9.4-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.4-1PGDG.rhel10.1.aarch64.rpm pgdg 1.9.4 56.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_squeeze_15-1.9.4-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.2-1PGDG.rhel10.2.aarch64.rpm pgdg 1.9.2 56.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_squeeze_15-1.9.2-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.2-1PGDG.rhel10.1.aarch64.rpm pgdg 1.9.2 56.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_squeeze_15-1.9.2-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_squeeze_15 pg_squeeze_15-1.9.2-1PGDG.rhel10.0.aarch64.rpm pgdg 1.9.2 56.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_squeeze_15-1.9.2-1PGDG.rhel10.0.aarch64.rpm
@@ -387,14 +570,14 @@ apt install -y postgresql-15-squeeze   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pg_squeeze';
+shared_preload_libraries = 'pg_squeeze'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_squeeze;
+CREATE EXTENSION "pg_squeeze";
 ```
 
 ## 用法

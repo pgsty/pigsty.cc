@@ -183,7 +183,7 @@ apt install -y postgresql-16-pg-statecharts   # PG 16
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_statecharts CASCADE;  -- 依赖: ltree
+CREATE EXTENSION "pg_statecharts" CASCADE;  -- 依赖: ltree
 ```
 
 ## 用法

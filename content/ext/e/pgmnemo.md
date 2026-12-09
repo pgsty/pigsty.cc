@@ -200,7 +200,7 @@ apt install -y postgresql-15-pgmnemo   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pgmnemo CASCADE;  -- 依赖: vector
+CREATE EXTENSION "pgmnemo" CASCADE;  -- 依赖: vector
 ```
 
 ## 用法

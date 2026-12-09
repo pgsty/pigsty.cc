@@ -55,10 +55,10 @@ weight: 4770
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 |
-| el9.x86_64 | AVAIL PGDG 1.0.2 1 | AVAIL PGDG 1.0.2 1 | AVAIL PGDG 1.0.2 1 | AVAIL PGDG 1.0.2 1 | AVAIL PGDG 1.0.2 1 |
-| el9.aarch64 | AVAIL PGDG 1.0.2 1 | AVAIL PGDG 1.0.2 1 | AVAIL PGDG 1.0.2 1 | AVAIL PGDG 1.0.2 1 | AVAIL PGDG 1.0.2 1 |
-| el10.x86_64 | AVAIL PGDG 1.0.2 1 | AVAIL PGDG 1.0.2 1 | AVAIL PGDG 1.0.2 1 | AVAIL PGDG 1.0.2 1 | AVAIL PGDG 1.0.2 1 |
-| el10.aarch64 | AVAIL PGDG 1.0.2 1 | AVAIL PGDG 1.0.2 5 | AVAIL PGDG 1.0.2 5 | AVAIL PGDG 1.0.2 5 | AVAIL PGDG 1.0.2 5 |
+| el9.x86_64 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 7 | AVAIL PGDG 1.0.2 7 | AVAIL PGDG 1.0.2 7 | AVAIL PGDG 1.0.2 7 |
+| el9.aarch64 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 7 | AVAIL PGDG 1.0.2 7 | AVAIL PGDG 1.0.2 7 | AVAIL PGDG 1.0.2 7 |
+| el10.x86_64 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 7 | AVAIL PGDG 1.0.2 7 | AVAIL PGDG 1.0.2 7 | AVAIL PGDG 1.0.2 7 |
+| el10.aarch64 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 7 | AVAIL PGDG 1.0.2 7 | AVAIL PGDG 1.0.2 7 | AVAIL PGDG 1.0.2 7 |
 | d12.x86_64 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 |
 | d12.aarch64 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 |
 | d13.x86_64 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 |
@@ -70,9 +70,17 @@ weight: 4770
 | u26.x86_64 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 |
 | u26.aarch64 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 | AVAIL PGDG 1.0.2 3 |
 @ el9.x86_64 19 pg_csv_19 pg_csv_19-1.0.2-3PGDG.rhel9.9.x86_64.rpm pgdg 1.0.2 15.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_csv_19-1.0.2-3PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 pg_csv_19 pg_csv_19-1.0.2-3PGDG.rhel9.8.x86_64.rpm pgdg 1.0.2 15.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_csv_19-1.0.2-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 pg_csv_19 pg_csv_19-1.0.2-3PGDG.rhel9.7.x86_64.rpm pgdg 1.0.2 15.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_csv_19-1.0.2-3PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 pg_csv_19 pg_csv_19-1.0.2-3PGDG.rhel9.9.aarch64.rpm pgdg 1.0.2 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_csv_19-1.0.2-3PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 pg_csv_19 pg_csv_19-1.0.2-3PGDG.rhel9.8.aarch64.rpm pgdg 1.0.2 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_csv_19-1.0.2-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 pg_csv_19 pg_csv_19-1.0.2-3PGDG.rhel9.7.aarch64.rpm pgdg 1.0.2 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_csv_19-1.0.2-3PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 pg_csv_19 pg_csv_19-1.0.2-3PGDG.rhel10.3.x86_64.rpm pgdg 1.0.2 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_csv_19-1.0.2-3PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 pg_csv_19 pg_csv_19-1.0.2-3PGDG.rhel10.2.x86_64.rpm pgdg 1.0.2 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_csv_19-1.0.2-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 pg_csv_19 pg_csv_19-1.0.2-3PGDG.rhel10.1.x86_64.rpm pgdg 1.0.2 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_csv_19-1.0.2-3PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 pg_csv_19 pg_csv_19-1.0.2-3PGDG.rhel10.3.aarch64.rpm pgdg 1.0.2 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_csv_19-1.0.2-3PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 pg_csv_19 pg_csv_19-1.0.2-3PGDG.rhel10.2.aarch64.rpm pgdg 1.0.2 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_csv_19-1.0.2-3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 pg_csv_19 pg_csv_19-1.0.2-3PGDG.rhel10.1.aarch64.rpm pgdg 1.0.2 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_csv_19-1.0.2-3PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-pg-csv postgresql-19-pg-csv_1.0.2-2.pgdg12+1_amd64.deb pgdg 1.0.2 17.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-2.pgdg12+1_amd64.deb
 @ d12.x86_64 19 postgresql-19-pg-csv postgresql-19-pg-csv_1.0.2-1.pgdg12+2_amd64.deb pgdg 1.0.2 17.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-1.pgdg12+2_amd64.deb
 @ d12.x86_64 19 postgresql-19-pg-csv postgresql-19-pg-csv_1.0.2-1.pgdg12+1_amd64.deb pgdg 1.0.2 17.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-1.pgdg12+1_amd64.deb
@@ -110,11 +118,31 @@ weight: 4770
 @ el8.aarch64 18 pg_csv_18 pg_csv_18-1.0.2-1PGDG.rhel8.10.aarch64.rpm pgdg 1.0.2 15.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_csv_18-1.0.2-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pg_csv_18 pg_csv_18-1.0.1-1PGDG.rhel8.aarch64.rpm pgdg 1.0.1 14.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_csv_18-1.0.1-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 18 pg_csv_18 pg_csv_18-1.0.2-3PGDG.rhel9.9.x86_64.rpm pgdg 1.0.2 15.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_csv_18-1.0.2-3PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pg_csv_18 pg_csv_18-1.0.2-3PGDG.rhel9.8.x86_64.rpm pgdg 1.0.2 15.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_csv_18-1.0.2-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_csv_18 pg_csv_18-1.0.2-3PGDG.rhel9.7.x86_64.rpm pgdg 1.0.2 15.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_csv_18-1.0.2-3PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_csv_18 pg_csv_18-1.0.2-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0.2 14.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_csv_18-1.0.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_csv_18 pg_csv_18-1.0.2-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0.2 14.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_csv_18-1.0.2-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_csv_18 pg_csv_18-1.0.1-3PGDG.rhel9.8.x86_64.rpm pgdg 1.0.1 14.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_csv_18-1.0.1-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_csv_18 pg_csv_18-1.0.1-1PGDG.rhel9.x86_64.rpm pgdg 1.0.1 14.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_csv_18-1.0.1-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 18 pg_csv_18 pg_csv_18-1.0.2-3PGDG.rhel9.9.aarch64.rpm pgdg 1.0.2 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_csv_18-1.0.2-3PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pg_csv_18 pg_csv_18-1.0.2-3PGDG.rhel9.8.aarch64.rpm pgdg 1.0.2 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_csv_18-1.0.2-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_csv_18 pg_csv_18-1.0.2-3PGDG.rhel9.7.aarch64.rpm pgdg 1.0.2 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_csv_18-1.0.2-3PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_csv_18 pg_csv_18-1.0.2-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0.2 14.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_csv_18-1.0.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_csv_18 pg_csv_18-1.0.2-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0.2 14.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_csv_18-1.0.2-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_csv_18 pg_csv_18-1.0.1-3PGDG.rhel9.8.aarch64.rpm pgdg 1.0.1 14.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_csv_18-1.0.1-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_csv_18 pg_csv_18-1.0.1-1PGDG.rhel9.aarch64.rpm pgdg 1.0.1 13.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_csv_18-1.0.1-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 18 pg_csv_18 pg_csv_18-1.0.2-3PGDG.rhel10.3.x86_64.rpm pgdg 1.0.2 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_csv_18-1.0.2-3PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pg_csv_18 pg_csv_18-1.0.2-3PGDG.rhel10.2.x86_64.rpm pgdg 1.0.2 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_csv_18-1.0.2-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_csv_18 pg_csv_18-1.0.2-3PGDG.rhel10.1.x86_64.rpm pgdg 1.0.2 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_csv_18-1.0.2-3PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_csv_18 pg_csv_18-1.0.2-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0.2 15.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_csv_18-1.0.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_csv_18 pg_csv_18-1.0.2-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0.2 15.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_csv_18-1.0.2-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_csv_18 pg_csv_18-1.0.1-3PGDG.rhel10.2.x86_64.rpm pgdg 1.0.1 14.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_csv_18-1.0.1-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_csv_18 pg_csv_18-1.0.1-1PGDG.rhel10.x86_64.rpm pgdg 1.0.1 14.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_csv_18-1.0.1-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 18 pg_csv_18 pg_csv_18-1.0.2-3PGDG.rhel10.3.aarch64.rpm pgdg 1.0.2 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_csv_18-1.0.2-3PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pg_csv_18 pg_csv_18-1.0.2-3PGDG.rhel10.2.aarch64.rpm pgdg 1.0.2 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_csv_18-1.0.2-3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_csv_18 pg_csv_18-1.0.2-3PGDG.rhel10.1.aarch64.rpm pgdg 1.0.2 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_csv_18-1.0.2-3PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_csv_18 pg_csv_18-1.0.2-1PGDG.rhel10.2.aarch64.rpm pgdg 1.0.2 15.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_csv_18-1.0.2-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_csv_18 pg_csv_18-1.0.2-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0.2 15.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_csv_18-1.0.2-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_csv_18 pg_csv_18-1.0.1-3PGDG.rhel10.2.aarch64.rpm pgdg 1.0.1 14.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_csv_18-1.0.1-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pg_csv_18 pg_csv_18-1.0.1-1PGDG.rhel10.aarch64.rpm pgdg 1.0.1 14.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_csv_18-1.0.1-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 18 postgresql-18-pg-csv postgresql-18-pg-csv_1.0.2-2.pgdg12+1_amd64.deb pgdg 1.0.2 17.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-2.pgdg12+1_amd64.deb
@@ -154,11 +182,31 @@ weight: 4770
 @ el8.aarch64 17 pg_csv_17 pg_csv_17-1.0.2-1PGDG.rhel8.10.aarch64.rpm pgdg 1.0.2 15.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_csv_17-1.0.2-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 pg_csv_17 pg_csv_17-1.0.1-1PGDG.rhel8.aarch64.rpm pgdg 1.0.1 14.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_csv_17-1.0.1-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 pg_csv_17 pg_csv_17-1.0.2-3PGDG.rhel9.9.x86_64.rpm pgdg 1.0.2 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_csv_17-1.0.2-3PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pg_csv_17 pg_csv_17-1.0.2-3PGDG.rhel9.8.x86_64.rpm pgdg 1.0.2 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_csv_17-1.0.2-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_csv_17 pg_csv_17-1.0.2-3PGDG.rhel9.7.x86_64.rpm pgdg 1.0.2 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_csv_17-1.0.2-3PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_csv_17 pg_csv_17-1.0.2-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0.2 14.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_csv_17-1.0.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_csv_17 pg_csv_17-1.0.2-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0.2 14.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_csv_17-1.0.2-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_csv_17 pg_csv_17-1.0.1-3PGDG.rhel9.8.x86_64.rpm pgdg 1.0.1 14.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_csv_17-1.0.1-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_csv_17 pg_csv_17-1.0.1-1PGDG.rhel9.x86_64.rpm pgdg 1.0.1 14.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_csv_17-1.0.1-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 pg_csv_17 pg_csv_17-1.0.2-3PGDG.rhel9.9.aarch64.rpm pgdg 1.0.2 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_csv_17-1.0.2-3PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pg_csv_17 pg_csv_17-1.0.2-3PGDG.rhel9.8.aarch64.rpm pgdg 1.0.2 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_csv_17-1.0.2-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_csv_17 pg_csv_17-1.0.2-3PGDG.rhel9.7.aarch64.rpm pgdg 1.0.2 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_csv_17-1.0.2-3PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_csv_17 pg_csv_17-1.0.2-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0.2 14.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_csv_17-1.0.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_csv_17 pg_csv_17-1.0.2-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0.2 14.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_csv_17-1.0.2-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_csv_17 pg_csv_17-1.0.1-3PGDG.rhel9.8.aarch64.rpm pgdg 1.0.1 14.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_csv_17-1.0.1-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_csv_17 pg_csv_17-1.0.1-1PGDG.rhel9.aarch64.rpm pgdg 1.0.1 13.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_csv_17-1.0.1-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 pg_csv_17 pg_csv_17-1.0.2-3PGDG.rhel10.3.x86_64.rpm pgdg 1.0.2 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_csv_17-1.0.2-3PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pg_csv_17 pg_csv_17-1.0.2-3PGDG.rhel10.2.x86_64.rpm pgdg 1.0.2 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_csv_17-1.0.2-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_csv_17 pg_csv_17-1.0.2-3PGDG.rhel10.1.x86_64.rpm pgdg 1.0.2 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_csv_17-1.0.2-3PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_csv_17 pg_csv_17-1.0.2-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0.2 15.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_csv_17-1.0.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_csv_17 pg_csv_17-1.0.2-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0.2 15.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_csv_17-1.0.2-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_csv_17 pg_csv_17-1.0.1-3PGDG.rhel10.2.x86_64.rpm pgdg 1.0.1 14.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_csv_17-1.0.1-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_csv_17 pg_csv_17-1.0.1-1PGDG.rhel10.x86_64.rpm pgdg 1.0.1 14.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_csv_17-1.0.1-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 pg_csv_17 pg_csv_17-1.0.2-3PGDG.rhel10.3.aarch64.rpm pgdg 1.0.2 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_csv_17-1.0.2-3PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pg_csv_17 pg_csv_17-1.0.2-3PGDG.rhel10.2.aarch64.rpm pgdg 1.0.2 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_csv_17-1.0.2-3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_csv_17 pg_csv_17-1.0.2-3PGDG.rhel10.1.aarch64.rpm pgdg 1.0.2 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_csv_17-1.0.2-3PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_csv_17 pg_csv_17-1.0.2-1PGDG.rhel10.2.aarch64.rpm pgdg 1.0.2 15.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_csv_17-1.0.2-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_csv_17 pg_csv_17-1.0.2-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0.2 15.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_csv_17-1.0.2-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_csv_17 pg_csv_17-1.0.1-3PGDG.rhel10.2.aarch64.rpm pgdg 1.0.1 14.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_csv_17-1.0.1-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pg_csv_17 pg_csv_17-1.0.1-1PGDG.rhel10.aarch64.rpm pgdg 1.0.1 14.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_csv_17-1.0.1-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 17 postgresql-17-pg-csv postgresql-17-pg-csv_1.0.2-2.pgdg12+1_amd64.deb pgdg 1.0.2 17.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-2.pgdg12+1_amd64.deb
@@ -198,11 +246,31 @@ weight: 4770
 @ el8.aarch64 16 pg_csv_16 pg_csv_16-1.0.2-1PGDG.rhel8.10.aarch64.rpm pgdg 1.0.2 15.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_csv_16-1.0.2-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 pg_csv_16 pg_csv_16-1.0.1-1PGDG.rhel8.aarch64.rpm pgdg 1.0.1 14.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_csv_16-1.0.1-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 pg_csv_16 pg_csv_16-1.0.2-3PGDG.rhel9.9.x86_64.rpm pgdg 1.0.2 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_csv_16-1.0.2-3PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pg_csv_16 pg_csv_16-1.0.2-3PGDG.rhel9.8.x86_64.rpm pgdg 1.0.2 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_csv_16-1.0.2-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_csv_16 pg_csv_16-1.0.2-3PGDG.rhel9.7.x86_64.rpm pgdg 1.0.2 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_csv_16-1.0.2-3PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_csv_16 pg_csv_16-1.0.2-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0.2 14.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_csv_16-1.0.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_csv_16 pg_csv_16-1.0.2-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0.2 14.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_csv_16-1.0.2-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_csv_16 pg_csv_16-1.0.1-3PGDG.rhel9.8.x86_64.rpm pgdg 1.0.1 14.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_csv_16-1.0.1-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_csv_16 pg_csv_16-1.0.1-1PGDG.rhel9.x86_64.rpm pgdg 1.0.1 14.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_csv_16-1.0.1-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 pg_csv_16 pg_csv_16-1.0.2-3PGDG.rhel9.9.aarch64.rpm pgdg 1.0.2 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_csv_16-1.0.2-3PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pg_csv_16 pg_csv_16-1.0.2-3PGDG.rhel9.8.aarch64.rpm pgdg 1.0.2 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_csv_16-1.0.2-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_csv_16 pg_csv_16-1.0.2-3PGDG.rhel9.7.aarch64.rpm pgdg 1.0.2 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_csv_16-1.0.2-3PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_csv_16 pg_csv_16-1.0.2-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0.2 14.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_csv_16-1.0.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_csv_16 pg_csv_16-1.0.2-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0.2 14.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_csv_16-1.0.2-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_csv_16 pg_csv_16-1.0.1-3PGDG.rhel9.8.aarch64.rpm pgdg 1.0.1 14.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_csv_16-1.0.1-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_csv_16 pg_csv_16-1.0.1-1PGDG.rhel9.aarch64.rpm pgdg 1.0.1 13.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_csv_16-1.0.1-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 pg_csv_16 pg_csv_16-1.0.2-3PGDG.rhel10.3.x86_64.rpm pgdg 1.0.2 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_csv_16-1.0.2-3PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pg_csv_16 pg_csv_16-1.0.2-3PGDG.rhel10.2.x86_64.rpm pgdg 1.0.2 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_csv_16-1.0.2-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_csv_16 pg_csv_16-1.0.2-3PGDG.rhel10.1.x86_64.rpm pgdg 1.0.2 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_csv_16-1.0.2-3PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_csv_16 pg_csv_16-1.0.2-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0.2 15.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_csv_16-1.0.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_csv_16 pg_csv_16-1.0.2-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0.2 15.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_csv_16-1.0.2-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_csv_16 pg_csv_16-1.0.1-3PGDG.rhel10.2.x86_64.rpm pgdg 1.0.1 14.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_csv_16-1.0.1-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_csv_16 pg_csv_16-1.0.1-1PGDG.rhel10.x86_64.rpm pgdg 1.0.1 14.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_csv_16-1.0.1-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 pg_csv_16 pg_csv_16-1.0.2-3PGDG.rhel10.3.aarch64.rpm pgdg 1.0.2 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_csv_16-1.0.2-3PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pg_csv_16 pg_csv_16-1.0.2-3PGDG.rhel10.2.aarch64.rpm pgdg 1.0.2 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_csv_16-1.0.2-3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_csv_16 pg_csv_16-1.0.2-3PGDG.rhel10.1.aarch64.rpm pgdg 1.0.2 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_csv_16-1.0.2-3PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_csv_16 pg_csv_16-1.0.2-1PGDG.rhel10.2.aarch64.rpm pgdg 1.0.2 15.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_csv_16-1.0.2-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_csv_16 pg_csv_16-1.0.2-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0.2 15.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_csv_16-1.0.2-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_csv_16 pg_csv_16-1.0.1-3PGDG.rhel10.2.aarch64.rpm pgdg 1.0.1 14.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_csv_16-1.0.1-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pg_csv_16 pg_csv_16-1.0.1-1PGDG.rhel10.aarch64.rpm pgdg 1.0.1 14.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_csv_16-1.0.1-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 16 postgresql-16-pg-csv postgresql-16-pg-csv_1.0.2-2.pgdg12+1_amd64.deb pgdg 1.0.2 17.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-2.pgdg12+1_amd64.deb
@@ -242,11 +310,31 @@ weight: 4770
 @ el8.aarch64 15 pg_csv_15 pg_csv_15-1.0.2-1PGDG.rhel8.10.aarch64.rpm pgdg 1.0.2 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_csv_15-1.0.2-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 pg_csv_15 pg_csv_15-1.0.1-1PGDG.rhel8.aarch64.rpm pgdg 1.0.1 14.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_csv_15-1.0.1-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 15 pg_csv_15 pg_csv_15-1.0.2-3PGDG.rhel9.9.x86_64.rpm pgdg 1.0.2 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_csv_15-1.0.2-3PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pg_csv_15 pg_csv_15-1.0.2-3PGDG.rhel9.8.x86_64.rpm pgdg 1.0.2 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_csv_15-1.0.2-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_csv_15 pg_csv_15-1.0.2-3PGDG.rhel9.7.x86_64.rpm pgdg 1.0.2 15.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_csv_15-1.0.2-3PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_csv_15 pg_csv_15-1.0.2-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0.2 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_csv_15-1.0.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_csv_15 pg_csv_15-1.0.2-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0.2 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_csv_15-1.0.2-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_csv_15 pg_csv_15-1.0.1-3PGDG.rhel9.8.x86_64.rpm pgdg 1.0.1 14.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_csv_15-1.0.1-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_csv_15 pg_csv_15-1.0.1-1PGDG.rhel9.x86_64.rpm pgdg 1.0.1 14.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_csv_15-1.0.1-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 15 pg_csv_15 pg_csv_15-1.0.2-3PGDG.rhel9.9.aarch64.rpm pgdg 1.0.2 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_csv_15-1.0.2-3PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pg_csv_15 pg_csv_15-1.0.2-3PGDG.rhel9.8.aarch64.rpm pgdg 1.0.2 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_csv_15-1.0.2-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_csv_15 pg_csv_15-1.0.2-3PGDG.rhel9.7.aarch64.rpm pgdg 1.0.2 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_csv_15-1.0.2-3PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_csv_15 pg_csv_15-1.0.2-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0.2 15.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_csv_15-1.0.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_csv_15 pg_csv_15-1.0.2-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0.2 15.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_csv_15-1.0.2-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_csv_15 pg_csv_15-1.0.1-3PGDG.rhel9.8.aarch64.rpm pgdg 1.0.1 14.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_csv_15-1.0.1-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_csv_15 pg_csv_15-1.0.1-1PGDG.rhel9.aarch64.rpm pgdg 1.0.1 14.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_csv_15-1.0.1-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 15 pg_csv_15 pg_csv_15-1.0.2-3PGDG.rhel10.3.x86_64.rpm pgdg 1.0.2 15.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_csv_15-1.0.2-3PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pg_csv_15 pg_csv_15-1.0.2-3PGDG.rhel10.2.x86_64.rpm pgdg 1.0.2 15.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_csv_15-1.0.2-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_csv_15 pg_csv_15-1.0.2-3PGDG.rhel10.1.x86_64.rpm pgdg 1.0.2 15.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_csv_15-1.0.2-3PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_csv_15 pg_csv_15-1.0.2-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0.2 15.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_csv_15-1.0.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_csv_15 pg_csv_15-1.0.2-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0.2 15.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_csv_15-1.0.2-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_csv_15 pg_csv_15-1.0.1-3PGDG.rhel10.2.x86_64.rpm pgdg 1.0.1 14.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_csv_15-1.0.1-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_csv_15 pg_csv_15-1.0.1-1PGDG.rhel10.x86_64.rpm pgdg 1.0.1 14.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_csv_15-1.0.1-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 pg_csv_15 pg_csv_15-1.0.2-3PGDG.rhel10.3.aarch64.rpm pgdg 1.0.2 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_csv_15-1.0.2-3PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pg_csv_15 pg_csv_15-1.0.2-3PGDG.rhel10.2.aarch64.rpm pgdg 1.0.2 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_csv_15-1.0.2-3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_csv_15 pg_csv_15-1.0.2-3PGDG.rhel10.1.aarch64.rpm pgdg 1.0.2 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_csv_15-1.0.2-3PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_csv_15 pg_csv_15-1.0.2-1PGDG.rhel10.2.aarch64.rpm pgdg 1.0.2 15.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_csv_15-1.0.2-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_csv_15 pg_csv_15-1.0.2-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0.2 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_csv_15-1.0.2-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_csv_15 pg_csv_15-1.0.1-3PGDG.rhel10.2.aarch64.rpm pgdg 1.0.1 14.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_csv_15-1.0.1-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pg_csv_15 pg_csv_15-1.0.1-1PGDG.rhel10.aarch64.rpm pgdg 1.0.1 15.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_csv_15-1.0.1-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 15 postgresql-15-pg-csv postgresql-15-pg-csv_1.0.2-2.pgdg12+1_amd64.deb pgdg 1.0.2 17.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-2.pgdg12+1_amd64.deb
@@ -283,10 +371,10 @@ weight: 4770
 
 ## 构建
 
-您可以使用 `pig build` 命令构建 `pg_csv` 扩展的 RPM / DEB 包：
+您可以使用 `pig build` 命令构建 `pg_csv` 扩展的 RPM 包：
 
 ```bash
-pig build pkg pg_csv         # 构建 RPM / DEB 包
+pig build pkg pg_csv         # 构建 RPM 包
 ```
 
 
@@ -332,7 +420,7 @@ apt install -y postgresql-15-pg-csv   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_csv;
+CREATE EXTENSION "pg_csv";
 ```
 
 

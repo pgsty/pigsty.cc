@@ -67,6 +67,84 @@ weight: 3671
 | u24.aarch64 | AVAIL PIGSTY 0.8.3 1 | AVAIL PIGSTY 0.8.3 1 | AVAIL PIGSTY 0.8.3 1 | AVAIL PIGSTY 0.8.3 1 | AVAIL PIGSTY 0.8.3 1 |
 | u26.x86_64 | AVAIL PIGSTY 0.8.3 1 | AVAIL PIGSTY 0.8.3 1 | AVAIL PIGSTY 0.8.3 1 | AVAIL PIGSTY 0.8.3 1 | AVAIL PIGSTY 0.8.3 1 |
 | u26.aarch64 | AVAIL PIGSTY 0.8.3 1 | AVAIL PIGSTY 0.8.3 1 | AVAIL PIGSTY 0.8.3 1 | AVAIL PIGSTY 0.8.3 1 | AVAIL PIGSTY 0.8.3 1 |
+@ el9.x86_64 19 pg_xenophile_19 pg_xenophile_19-0.8.3-1PGSTY.el9.noarch.rpm pigsty 0.8.3 47.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_xenophile_19-0.8.3-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 19 pg_xenophile_19 pg_xenophile_19-0.8.3-1PGSTY.el9.noarch.rpm pigsty 0.8.3 47.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_xenophile_19-0.8.3-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 19 pg_xenophile_19 pg_xenophile_19-0.8.3-1PGSTY.el10.noarch.rpm pigsty 0.8.3 47.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_xenophile_19-0.8.3-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 19 pg_xenophile_19 pg_xenophile_19-0.8.3-1PGSTY.el10.noarch.rpm pigsty 0.8.3 47.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_xenophile_19-0.8.3-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 19 postgresql-19-pg-xenophile postgresql-19-pg-xenophile_0.8.3-1PGSTY~bookworm_all.deb pigsty 0.8.3 46.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-xenophile/postgresql-19-pg-xenophile_0.8.3-1PGSTY~bookworm_all.deb
+@ d12.aarch64 19 postgresql-19-pg-xenophile postgresql-19-pg-xenophile_0.8.3-1PGSTY~bookworm_all.deb pigsty 0.8.3 46.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-xenophile/postgresql-19-pg-xenophile_0.8.3-1PGSTY~bookworm_all.deb
+@ d13.x86_64 19 postgresql-19-pg-xenophile postgresql-19-pg-xenophile_0.8.3-1PGSTY~trixie_all.deb pigsty 0.8.3 46.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-xenophile/postgresql-19-pg-xenophile_0.8.3-1PGSTY~trixie_all.deb
+@ d13.aarch64 19 postgresql-19-pg-xenophile postgresql-19-pg-xenophile_0.8.3-1PGSTY~trixie_all.deb pigsty 0.8.3 46.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-xenophile/postgresql-19-pg-xenophile_0.8.3-1PGSTY~trixie_all.deb
+@ u22.x86_64 19 postgresql-19-pg-xenophile postgresql-19-pg-xenophile_0.8.3-1PGSTY~jammy_all.deb pigsty 0.8.3 48.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-xenophile/postgresql-19-pg-xenophile_0.8.3-1PGSTY~jammy_all.deb
+@ u22.aarch64 19 postgresql-19-pg-xenophile postgresql-19-pg-xenophile_0.8.3-1PGSTY~jammy_all.deb pigsty 0.8.3 48.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-xenophile/postgresql-19-pg-xenophile_0.8.3-1PGSTY~jammy_all.deb
+@ u24.x86_64 19 postgresql-19-pg-xenophile postgresql-19-pg-xenophile_0.8.3-1PGSTY~noble_all.deb pigsty 0.8.3 48.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-xenophile/postgresql-19-pg-xenophile_0.8.3-1PGSTY~noble_all.deb
+@ u24.aarch64 19 postgresql-19-pg-xenophile postgresql-19-pg-xenophile_0.8.3-1PGSTY~noble_all.deb pigsty 0.8.3 48.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-xenophile/postgresql-19-pg-xenophile_0.8.3-1PGSTY~noble_all.deb
+@ u26.x86_64 19 postgresql-19-pg-xenophile postgresql-19-pg-xenophile_0.8.3-1PGSTY~resolute_all.deb pigsty 0.8.3 48.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-xenophile/postgresql-19-pg-xenophile_0.8.3-1PGSTY~resolute_all.deb
+@ u26.aarch64 19 postgresql-19-pg-xenophile postgresql-19-pg-xenophile_0.8.3-1PGSTY~resolute_all.deb pigsty 0.8.3 48.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-xenophile/postgresql-19-pg-xenophile_0.8.3-1PGSTY~resolute_all.deb
+@ el8.x86_64 18 pg_xenophile_18 pg_xenophile_18-0.8.3-1PGSTY.el8.noarch.rpm pigsty 0.8.3 49.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_xenophile_18-0.8.3-1PGSTY.el8.noarch.rpm
+@ el8.aarch64 18 pg_xenophile_18 pg_xenophile_18-0.8.3-1PGSTY.el8.noarch.rpm pigsty 0.8.3 49.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_xenophile_18-0.8.3-1PGSTY.el8.noarch.rpm
+@ el9.x86_64 18 pg_xenophile_18 pg_xenophile_18-0.8.3-1PGSTY.el9.noarch.rpm pigsty 0.8.3 47.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_xenophile_18-0.8.3-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 18 pg_xenophile_18 pg_xenophile_18-0.8.3-1PGSTY.el9.noarch.rpm pigsty 0.8.3 47.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_xenophile_18-0.8.3-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 18 pg_xenophile_18 pg_xenophile_18-0.8.3-1PGSTY.el10.noarch.rpm pigsty 0.8.3 47.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_xenophile_18-0.8.3-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 18 pg_xenophile_18 pg_xenophile_18-0.8.3-1PGSTY.el10.noarch.rpm pigsty 0.8.3 47.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_xenophile_18-0.8.3-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 18 postgresql-18-pg-xenophile postgresql-18-pg-xenophile_0.8.3-1PGSTY~bookworm_all.deb pigsty 0.8.3 46.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-xenophile/postgresql-18-pg-xenophile_0.8.3-1PGSTY~bookworm_all.deb
+@ d12.aarch64 18 postgresql-18-pg-xenophile postgresql-18-pg-xenophile_0.8.3-1PGSTY~bookworm_all.deb pigsty 0.8.3 46.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-xenophile/postgresql-18-pg-xenophile_0.8.3-1PGSTY~bookworm_all.deb
+@ d13.x86_64 18 postgresql-18-pg-xenophile postgresql-18-pg-xenophile_0.8.3-1PGSTY~trixie_all.deb pigsty 0.8.3 46.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-xenophile/postgresql-18-pg-xenophile_0.8.3-1PGSTY~trixie_all.deb
+@ d13.aarch64 18 postgresql-18-pg-xenophile postgresql-18-pg-xenophile_0.8.3-1PGSTY~trixie_all.deb pigsty 0.8.3 46.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-xenophile/postgresql-18-pg-xenophile_0.8.3-1PGSTY~trixie_all.deb
+@ u22.x86_64 18 postgresql-18-pg-xenophile postgresql-18-pg-xenophile_0.8.3-1PGSTY~jammy_all.deb pigsty 0.8.3 48.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-xenophile/postgresql-18-pg-xenophile_0.8.3-1PGSTY~jammy_all.deb
+@ u22.aarch64 18 postgresql-18-pg-xenophile postgresql-18-pg-xenophile_0.8.3-1PGSTY~jammy_all.deb pigsty 0.8.3 48.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-xenophile/postgresql-18-pg-xenophile_0.8.3-1PGSTY~jammy_all.deb
+@ u24.x86_64 18 postgresql-18-pg-xenophile postgresql-18-pg-xenophile_0.8.3-1PGSTY~noble_all.deb pigsty 0.8.3 48.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-xenophile/postgresql-18-pg-xenophile_0.8.3-1PGSTY~noble_all.deb
+@ u24.aarch64 18 postgresql-18-pg-xenophile postgresql-18-pg-xenophile_0.8.3-1PGSTY~noble_all.deb pigsty 0.8.3 48.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-xenophile/postgresql-18-pg-xenophile_0.8.3-1PGSTY~noble_all.deb
+@ u26.x86_64 18 postgresql-18-pg-xenophile postgresql-18-pg-xenophile_0.8.3-1PGSTY~resolute_all.deb pigsty 0.8.3 48.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-xenophile/postgresql-18-pg-xenophile_0.8.3-1PGSTY~resolute_all.deb
+@ u26.aarch64 18 postgresql-18-pg-xenophile postgresql-18-pg-xenophile_0.8.3-1PGSTY~resolute_all.deb pigsty 0.8.3 48.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-xenophile/postgresql-18-pg-xenophile_0.8.3-1PGSTY~resolute_all.deb
+@ el8.x86_64 17 pg_xenophile_17 pg_xenophile_17-0.8.3-1PGSTY.el8.noarch.rpm pigsty 0.8.3 49.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_xenophile_17-0.8.3-1PGSTY.el8.noarch.rpm
+@ el8.aarch64 17 pg_xenophile_17 pg_xenophile_17-0.8.3-1PGSTY.el8.noarch.rpm pigsty 0.8.3 49.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_xenophile_17-0.8.3-1PGSTY.el8.noarch.rpm
+@ el9.x86_64 17 pg_xenophile_17 pg_xenophile_17-0.8.3-1PGSTY.el9.noarch.rpm pigsty 0.8.3 47.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_xenophile_17-0.8.3-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 17 pg_xenophile_17 pg_xenophile_17-0.8.3-1PGSTY.el9.noarch.rpm pigsty 0.8.3 47.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_xenophile_17-0.8.3-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 17 pg_xenophile_17 pg_xenophile_17-0.8.3-1PGSTY.el10.noarch.rpm pigsty 0.8.3 47.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_xenophile_17-0.8.3-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 17 pg_xenophile_17 pg_xenophile_17-0.8.3-1PGSTY.el10.noarch.rpm pigsty 0.8.3 47.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_xenophile_17-0.8.3-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 17 postgresql-17-pg-xenophile postgresql-17-pg-xenophile_0.8.3-1PGSTY~bookworm_all.deb pigsty 0.8.3 46.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-xenophile/postgresql-17-pg-xenophile_0.8.3-1PGSTY~bookworm_all.deb
+@ d12.aarch64 17 postgresql-17-pg-xenophile postgresql-17-pg-xenophile_0.8.3-1PGSTY~bookworm_all.deb pigsty 0.8.3 46.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-xenophile/postgresql-17-pg-xenophile_0.8.3-1PGSTY~bookworm_all.deb
+@ d13.x86_64 17 postgresql-17-pg-xenophile postgresql-17-pg-xenophile_0.8.3-1PGSTY~trixie_all.deb pigsty 0.8.3 46.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-xenophile/postgresql-17-pg-xenophile_0.8.3-1PGSTY~trixie_all.deb
+@ d13.aarch64 17 postgresql-17-pg-xenophile postgresql-17-pg-xenophile_0.8.3-1PGSTY~trixie_all.deb pigsty 0.8.3 46.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-xenophile/postgresql-17-pg-xenophile_0.8.3-1PGSTY~trixie_all.deb
+@ u22.x86_64 17 postgresql-17-pg-xenophile postgresql-17-pg-xenophile_0.8.3-1PGSTY~jammy_all.deb pigsty 0.8.3 48.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-xenophile/postgresql-17-pg-xenophile_0.8.3-1PGSTY~jammy_all.deb
+@ u22.aarch64 17 postgresql-17-pg-xenophile postgresql-17-pg-xenophile_0.8.3-1PGSTY~jammy_all.deb pigsty 0.8.3 48.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-xenophile/postgresql-17-pg-xenophile_0.8.3-1PGSTY~jammy_all.deb
+@ u24.x86_64 17 postgresql-17-pg-xenophile postgresql-17-pg-xenophile_0.8.3-1PGSTY~noble_all.deb pigsty 0.8.3 48.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-xenophile/postgresql-17-pg-xenophile_0.8.3-1PGSTY~noble_all.deb
+@ u24.aarch64 17 postgresql-17-pg-xenophile postgresql-17-pg-xenophile_0.8.3-1PGSTY~noble_all.deb pigsty 0.8.3 48.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-xenophile/postgresql-17-pg-xenophile_0.8.3-1PGSTY~noble_all.deb
+@ u26.x86_64 17 postgresql-17-pg-xenophile postgresql-17-pg-xenophile_0.8.3-1PGSTY~resolute_all.deb pigsty 0.8.3 48.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-xenophile/postgresql-17-pg-xenophile_0.8.3-1PGSTY~resolute_all.deb
+@ u26.aarch64 17 postgresql-17-pg-xenophile postgresql-17-pg-xenophile_0.8.3-1PGSTY~resolute_all.deb pigsty 0.8.3 48.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-xenophile/postgresql-17-pg-xenophile_0.8.3-1PGSTY~resolute_all.deb
+@ el8.x86_64 16 pg_xenophile_16 pg_xenophile_16-0.8.3-1PGSTY.el8.noarch.rpm pigsty 0.8.3 49.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_xenophile_16-0.8.3-1PGSTY.el8.noarch.rpm
+@ el8.aarch64 16 pg_xenophile_16 pg_xenophile_16-0.8.3-1PGSTY.el8.noarch.rpm pigsty 0.8.3 49.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_xenophile_16-0.8.3-1PGSTY.el8.noarch.rpm
+@ el9.x86_64 16 pg_xenophile_16 pg_xenophile_16-0.8.3-1PGSTY.el9.noarch.rpm pigsty 0.8.3 47.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_xenophile_16-0.8.3-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 16 pg_xenophile_16 pg_xenophile_16-0.8.3-1PGSTY.el9.noarch.rpm pigsty 0.8.3 47.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_xenophile_16-0.8.3-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 16 pg_xenophile_16 pg_xenophile_16-0.8.3-1PGSTY.el10.noarch.rpm pigsty 0.8.3 47.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_xenophile_16-0.8.3-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 16 pg_xenophile_16 pg_xenophile_16-0.8.3-1PGSTY.el10.noarch.rpm pigsty 0.8.3 47.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_xenophile_16-0.8.3-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 16 postgresql-16-pg-xenophile postgresql-16-pg-xenophile_0.8.3-1PGSTY~bookworm_all.deb pigsty 0.8.3 46.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-xenophile/postgresql-16-pg-xenophile_0.8.3-1PGSTY~bookworm_all.deb
+@ d12.aarch64 16 postgresql-16-pg-xenophile postgresql-16-pg-xenophile_0.8.3-1PGSTY~bookworm_all.deb pigsty 0.8.3 46.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-xenophile/postgresql-16-pg-xenophile_0.8.3-1PGSTY~bookworm_all.deb
+@ d13.x86_64 16 postgresql-16-pg-xenophile postgresql-16-pg-xenophile_0.8.3-1PGSTY~trixie_all.deb pigsty 0.8.3 46.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-xenophile/postgresql-16-pg-xenophile_0.8.3-1PGSTY~trixie_all.deb
+@ d13.aarch64 16 postgresql-16-pg-xenophile postgresql-16-pg-xenophile_0.8.3-1PGSTY~trixie_all.deb pigsty 0.8.3 46.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-xenophile/postgresql-16-pg-xenophile_0.8.3-1PGSTY~trixie_all.deb
+@ u22.x86_64 16 postgresql-16-pg-xenophile postgresql-16-pg-xenophile_0.8.3-1PGSTY~jammy_all.deb pigsty 0.8.3 48.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-xenophile/postgresql-16-pg-xenophile_0.8.3-1PGSTY~jammy_all.deb
+@ u22.aarch64 16 postgresql-16-pg-xenophile postgresql-16-pg-xenophile_0.8.3-1PGSTY~jammy_all.deb pigsty 0.8.3 48.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-xenophile/postgresql-16-pg-xenophile_0.8.3-1PGSTY~jammy_all.deb
+@ u24.x86_64 16 postgresql-16-pg-xenophile postgresql-16-pg-xenophile_0.8.3-1PGSTY~noble_all.deb pigsty 0.8.3 48.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-xenophile/postgresql-16-pg-xenophile_0.8.3-1PGSTY~noble_all.deb
+@ u24.aarch64 16 postgresql-16-pg-xenophile postgresql-16-pg-xenophile_0.8.3-1PGSTY~noble_all.deb pigsty 0.8.3 48.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-xenophile/postgresql-16-pg-xenophile_0.8.3-1PGSTY~noble_all.deb
+@ u26.x86_64 16 postgresql-16-pg-xenophile postgresql-16-pg-xenophile_0.8.3-1PGSTY~resolute_all.deb pigsty 0.8.3 48.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-xenophile/postgresql-16-pg-xenophile_0.8.3-1PGSTY~resolute_all.deb
+@ u26.aarch64 16 postgresql-16-pg-xenophile postgresql-16-pg-xenophile_0.8.3-1PGSTY~resolute_all.deb pigsty 0.8.3 48.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-xenophile/postgresql-16-pg-xenophile_0.8.3-1PGSTY~resolute_all.deb
+@ el8.x86_64 15 pg_xenophile_15 pg_xenophile_15-0.8.3-1PGSTY.el8.noarch.rpm pigsty 0.8.3 49.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_xenophile_15-0.8.3-1PGSTY.el8.noarch.rpm
+@ el8.aarch64 15 pg_xenophile_15 pg_xenophile_15-0.8.3-1PGSTY.el8.noarch.rpm pigsty 0.8.3 49.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_xenophile_15-0.8.3-1PGSTY.el8.noarch.rpm
+@ el9.x86_64 15 pg_xenophile_15 pg_xenophile_15-0.8.3-1PGSTY.el9.noarch.rpm pigsty 0.8.3 47.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_xenophile_15-0.8.3-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 15 pg_xenophile_15 pg_xenophile_15-0.8.3-1PGSTY.el9.noarch.rpm pigsty 0.8.3 47.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_xenophile_15-0.8.3-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 15 pg_xenophile_15 pg_xenophile_15-0.8.3-1PGSTY.el10.noarch.rpm pigsty 0.8.3 47.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_xenophile_15-0.8.3-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 15 pg_xenophile_15 pg_xenophile_15-0.8.3-1PGSTY.el10.noarch.rpm pigsty 0.8.3 47.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_xenophile_15-0.8.3-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 15 postgresql-15-pg-xenophile postgresql-15-pg-xenophile_0.8.3-1PGSTY~bookworm_all.deb pigsty 0.8.3 46.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-xenophile/postgresql-15-pg-xenophile_0.8.3-1PGSTY~bookworm_all.deb
+@ d12.aarch64 15 postgresql-15-pg-xenophile postgresql-15-pg-xenophile_0.8.3-1PGSTY~bookworm_all.deb pigsty 0.8.3 46.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-xenophile/postgresql-15-pg-xenophile_0.8.3-1PGSTY~bookworm_all.deb
+@ d13.x86_64 15 postgresql-15-pg-xenophile postgresql-15-pg-xenophile_0.8.3-1PGSTY~trixie_all.deb pigsty 0.8.3 46.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-xenophile/postgresql-15-pg-xenophile_0.8.3-1PGSTY~trixie_all.deb
+@ d13.aarch64 15 postgresql-15-pg-xenophile postgresql-15-pg-xenophile_0.8.3-1PGSTY~trixie_all.deb pigsty 0.8.3 46.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-xenophile/postgresql-15-pg-xenophile_0.8.3-1PGSTY~trixie_all.deb
+@ u22.x86_64 15 postgresql-15-pg-xenophile postgresql-15-pg-xenophile_0.8.3-1PGSTY~jammy_all.deb pigsty 0.8.3 48.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-xenophile/postgresql-15-pg-xenophile_0.8.3-1PGSTY~jammy_all.deb
+@ u22.aarch64 15 postgresql-15-pg-xenophile postgresql-15-pg-xenophile_0.8.3-1PGSTY~jammy_all.deb pigsty 0.8.3 48.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-xenophile/postgresql-15-pg-xenophile_0.8.3-1PGSTY~jammy_all.deb
+@ u24.x86_64 15 postgresql-15-pg-xenophile postgresql-15-pg-xenophile_0.8.3-1PGSTY~noble_all.deb pigsty 0.8.3 48.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-xenophile/postgresql-15-pg-xenophile_0.8.3-1PGSTY~noble_all.deb
+@ u24.aarch64 15 postgresql-15-pg-xenophile postgresql-15-pg-xenophile_0.8.3-1PGSTY~noble_all.deb pigsty 0.8.3 48.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-xenophile/postgresql-15-pg-xenophile_0.8.3-1PGSTY~noble_all.deb
+@ u26.x86_64 15 postgresql-15-pg-xenophile postgresql-15-pg-xenophile_0.8.3-1PGSTY~resolute_all.deb pigsty 0.8.3 48.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-xenophile/postgresql-15-pg-xenophile_0.8.3-1PGSTY~resolute_all.deb
+@ u26.aarch64 15 postgresql-15-pg-xenophile postgresql-15-pg-xenophile_0.8.3-1PGSTY~resolute_all.deb pigsty 0.8.3 48.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-xenophile/postgresql-15-pg-xenophile_0.8.3-1PGSTY~resolute_all.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -120,7 +198,7 @@ apt install -y postgresql-15-pg-xenophile   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION l10n_table_dependent_extension CASCADE;  -- 依赖: pg_xenophile
+CREATE EXTENSION "l10n_table_dependent_extension" CASCADE;  -- 依赖: pg_xenophile
 ```
 
 

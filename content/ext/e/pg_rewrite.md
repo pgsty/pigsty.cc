@@ -55,10 +55,10 @@ weight: 5020
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 2.2 5 | AVAIL PGDG 2.2 5 | AVAIL PGDG 2.2 6 | AVAIL PGDG 2.2 6 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 2.2 5 | AVAIL PGDG 2.2 5 | AVAIL PGDG 2.2 6 | AVAIL PGDG 2.2 6 |
-| el9.x86_64 | AVAIL PGDG 2.2 1 | AVAIL PGDG 2.2 2 | AVAIL PGDG 2.2 2 | AVAIL PGDG 2.2 2 | AVAIL PGDG 2.2 2 |
-| el9.aarch64 | AVAIL PGDG 2.2 1 | AVAIL PGDG 2.2 2 | AVAIL PGDG 2.2 2 | AVAIL PGDG 2.2 2 | AVAIL PGDG 2.2 2 |
-| el10.x86_64 | AVAIL PGDG 2.2 1 | AVAIL PGDG 2.2 2 | AVAIL PGDG 2.2 2 | AVAIL PGDG 2.2 2 | AVAIL PGDG 2.2 2 |
-| el10.aarch64 | AVAIL PGDG 2.2 1 | AVAIL PGDG 2.2 8 | AVAIL PGDG 2.2 8 | AVAIL PGDG 2.2 9 | AVAIL PGDG 2.2 9 |
+| el9.x86_64 | AVAIL PGDG 2.2 3 | AVAIL PGDG 2.2 10 | AVAIL PGDG 2.2 10 | AVAIL PGDG 2.2 11 | AVAIL PGDG 2.2 11 |
+| el9.aarch64 | AVAIL PGDG 2.2 3 | AVAIL PGDG 2.2 10 | AVAIL PGDG 2.2 10 | AVAIL PGDG 2.2 11 | AVAIL PGDG 2.2 11 |
+| el10.x86_64 | AVAIL PGDG 2.2 3 | AVAIL PGDG 2.2 10 | AVAIL PGDG 2.2 10 | AVAIL PGDG 2.2 11 | AVAIL PGDG 2.2 11 |
+| el10.aarch64 | AVAIL PGDG 2.2 3 | AVAIL PGDG 2.2 10 | AVAIL PGDG 2.2 10 | AVAIL PGDG 2.2 11 | AVAIL PGDG 2.2 11 |
 | d12.x86_64 | AVAIL PGDG 2.2 3 | AVAIL PGDG 2.2 4 | AVAIL PGDG 2.2 4 | AVAIL PGDG 2.2 4 | AVAIL PGDG 2.2 4 |
 | d12.aarch64 | AVAIL PGDG 2.2 3 | AVAIL PGDG 2.2 4 | AVAIL PGDG 2.2 4 | AVAIL PGDG 2.2 4 | AVAIL PGDG 2.2 4 |
 | d13.x86_64 | AVAIL PGDG 2.2 3 | AVAIL PGDG 2.2 4 | AVAIL PGDG 2.2 4 | AVAIL PGDG 2.2 4 | AVAIL PGDG 2.2 4 |
@@ -70,9 +70,17 @@ weight: 5020
 | u26.x86_64 | AVAIL PGDG 2.2 3 | AVAIL PGDG 2.2 4 | AVAIL PGDG 2.2 4 | AVAIL PGDG 2.2 4 | AVAIL PGDG 2.2 4 |
 | u26.aarch64 | AVAIL PGDG 2.2 3 | AVAIL PGDG 2.2 4 | AVAIL PGDG 2.2 4 | AVAIL PGDG 2.2 4 | AVAIL PGDG 2.2 4 |
 @ el9.x86_64 19 pg_rewrite_19 pg_rewrite_19-2.2-5PGDG.rhel9.9.x86_64.rpm pgdg 2.2 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_rewrite_19-2.2-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 pg_rewrite_19 pg_rewrite_19-2.2-5PGDG.rhel9.8.x86_64.rpm pgdg 2.2 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_rewrite_19-2.2-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 pg_rewrite_19 pg_rewrite_19-2.2-5PGDG.rhel9.7.x86_64.rpm pgdg 2.2 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_rewrite_19-2.2-5PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 pg_rewrite_19 pg_rewrite_19-2.2-5PGDG.rhel9.9.aarch64.rpm pgdg 2.2 38.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_rewrite_19-2.2-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 pg_rewrite_19 pg_rewrite_19-2.2-5PGDG.rhel9.8.aarch64.rpm pgdg 2.2 38.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_rewrite_19-2.2-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 pg_rewrite_19 pg_rewrite_19-2.2-5PGDG.rhel9.7.aarch64.rpm pgdg 2.2 38.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_rewrite_19-2.2-5PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 pg_rewrite_19 pg_rewrite_19-2.2-5PGDG.rhel10.3.x86_64.rpm pgdg 2.2 40.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_rewrite_19-2.2-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 pg_rewrite_19 pg_rewrite_19-2.2-5PGDG.rhel10.2.x86_64.rpm pgdg 2.2 40.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_rewrite_19-2.2-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 pg_rewrite_19 pg_rewrite_19-2.2-5PGDG.rhel10.1.x86_64.rpm pgdg 2.2 40.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_rewrite_19-2.2-5PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 pg_rewrite_19 pg_rewrite_19-2.2-5PGDG.rhel10.3.aarch64.rpm pgdg 2.2 38.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_rewrite_19-2.2-5PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 pg_rewrite_19 pg_rewrite_19-2.2-5PGDG.rhel10.2.aarch64.rpm pgdg 2.2 38.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_rewrite_19-2.2-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 pg_rewrite_19 pg_rewrite_19-2.2-5PGDG.rhel10.1.aarch64.rpm pgdg 2.2 38.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_rewrite_19-2.2-5PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-pg-rewrite postgresql-19-pg-rewrite_2.2-3.pgdg12+1_amd64.deb pgdg 2.2 76.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-rewrite/postgresql-19-pg-rewrite_2.2-3.pgdg12+1_amd64.deb
 @ d12.x86_64 19 postgresql-19-pg-rewrite postgresql-19-pg-rewrite_2.2-2.pgdg12+2_amd64.deb pgdg 2.2 76.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-rewrite/postgresql-19-pg-rewrite_2.2-2.pgdg12+2_amd64.deb
 @ d12.x86_64 19 postgresql-19-pg-rewrite postgresql-19-pg-rewrite_2.2-2.pgdg12+1_amd64.deb pgdg 2.2 76.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-rewrite/postgresql-19-pg-rewrite_2.2-2.pgdg12+1_amd64.deb
@@ -114,14 +122,40 @@ weight: 5020
 @ el8.aarch64 18 pg_rewrite_18 pg_rewrite_18-2.1.0-1PGDG.rhel8.10.aarch64.rpm pgdg 2.1.0 36.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_rewrite_18-2.1.0-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pg_rewrite_18 pg_rewrite_18-2.0.0-1PGDG.rhel8.aarch64.rpm pgdg 2.0.0 35.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_rewrite_18-2.0.0-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 18 pg_rewrite_18 pg_rewrite_18-2.2-5PGDG.rhel9.9.x86_64.rpm pgdg 2.2 40.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_rewrite_18-2.2-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pg_rewrite_18 pg_rewrite_18-2.2-5PGDG.rhel9.8.x86_64.rpm pgdg 2.2 40.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_rewrite_18-2.2-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_rewrite_18 pg_rewrite_18-2.2-5PGDG.rhel9.7.x86_64.rpm pgdg 2.2 40.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_rewrite_18-2.2-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_rewrite_18 pg_rewrite_18-2.2-4PGDG.rhel9.8.x86_64.rpm pgdg 2.2 39.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_rewrite_18-2.2-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_rewrite_18 pg_rewrite_18-2.2-4PGDG.rhel9.7.x86_64.rpm pgdg 2.2 39.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_rewrite_18-2.2-4PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 18 pg_rewrite_18 pg_rewrite_18-2.2-1PIGSTY.el9.x86_64.rpm pigsty 2.2 39.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_rewrite_18-2.2-1PIGSTY.el9.x86_64.rpm
+@ el9.x86_64 18 pg_rewrite_18 pg_rewrite_18-2.1.0-1PGDG.rhel9.8.x86_64.rpm pgdg 2.1.0 38.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_rewrite_18-2.1.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_rewrite_18 pg_rewrite_18-2.1.0-1PGDG.rhel9.7.x86_64.rpm pgdg 2.1.0 38.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_rewrite_18-2.1.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_rewrite_18 pg_rewrite_18-2.1.0-1PGDG.rhel9.6.x86_64.rpm pgdg 2.1.0 38.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_rewrite_18-2.1.0-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 18 pg_rewrite_18 pg_rewrite_18-2.0.0-1PGDG.rhel9.x86_64.rpm pgdg 2.0.0 38.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_rewrite_18-2.0.0-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 18 pg_rewrite_18 pg_rewrite_18-2.2-5PGDG.rhel9.9.aarch64.rpm pgdg 2.2 38.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_rewrite_18-2.2-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pg_rewrite_18 pg_rewrite_18-2.2-5PGDG.rhel9.8.aarch64.rpm pgdg 2.2 38.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_rewrite_18-2.2-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_rewrite_18 pg_rewrite_18-2.2-5PGDG.rhel9.7.aarch64.rpm pgdg 2.2 38.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_rewrite_18-2.2-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_rewrite_18 pg_rewrite_18-2.2-4PGDG.rhel9.8.aarch64.rpm pgdg 2.2 38.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_rewrite_18-2.2-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_rewrite_18 pg_rewrite_18-2.2-4PGDG.rhel9.7.aarch64.rpm pgdg 2.2 38.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_rewrite_18-2.2-4PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 18 pg_rewrite_18 pg_rewrite_18-2.2-1PIGSTY.el9.aarch64.rpm pigsty 2.2 38.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_rewrite_18-2.2-1PIGSTY.el9.aarch64.rpm
+@ el9.aarch64 18 pg_rewrite_18 pg_rewrite_18-2.1.0-1PGDG.rhel9.8.aarch64.rpm pgdg 2.1.0 37.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_rewrite_18-2.1.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_rewrite_18 pg_rewrite_18-2.1.0-1PGDG.rhel9.7.aarch64.rpm pgdg 2.1.0 37.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_rewrite_18-2.1.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_rewrite_18 pg_rewrite_18-2.1.0-1PGDG.rhel9.6.aarch64.rpm pgdg 2.1.0 37.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_rewrite_18-2.1.0-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 18 pg_rewrite_18 pg_rewrite_18-2.0.0-1PGDG.rhel9.aarch64.rpm pgdg 2.0.0 36.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_rewrite_18-2.0.0-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 18 pg_rewrite_18 pg_rewrite_18-2.2-5PGDG.rhel10.3.x86_64.rpm pgdg 2.2 40.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_rewrite_18-2.2-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pg_rewrite_18 pg_rewrite_18-2.2-5PGDG.rhel10.2.x86_64.rpm pgdg 2.2 40.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_rewrite_18-2.2-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_rewrite_18 pg_rewrite_18-2.2-5PGDG.rhel10.1.x86_64.rpm pgdg 2.2 40.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_rewrite_18-2.2-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_rewrite_18 pg_rewrite_18-2.2-4PGDG.rhel10.2.x86_64.rpm pgdg 2.2 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_rewrite_18-2.2-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_rewrite_18 pg_rewrite_18-2.2-4PGDG.rhel10.1.x86_64.rpm pgdg 2.2 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_rewrite_18-2.2-4PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 18 pg_rewrite_18 pg_rewrite_18-2.2-1PIGSTY.el10.x86_64.rpm pigsty 2.2 40.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_rewrite_18-2.2-1PIGSTY.el10.x86_64.rpm
+@ el10.x86_64 18 pg_rewrite_18 pg_rewrite_18-2.1.0-1PGDG.rhel10.2.x86_64.rpm pgdg 2.1.0 39.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_rewrite_18-2.1.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_rewrite_18 pg_rewrite_18-2.1.0-1PGDG.rhel10.1.x86_64.rpm pgdg 2.1.0 39.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_rewrite_18-2.1.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_rewrite_18 pg_rewrite_18-2.1.0-1PGDG.rhel10.0.x86_64.rpm pgdg 2.1.0 39.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_rewrite_18-2.1.0-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 18 pg_rewrite_18 pg_rewrite_18-2.0.0-1PGDG.rhel10.x86_64.rpm pgdg 2.0.0 39.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_rewrite_18-2.0.0-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 18 pg_rewrite_18 pg_rewrite_18-2.2-5PGDG.rhel10.3.aarch64.rpm pgdg 2.2 38.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_rewrite_18-2.2-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pg_rewrite_18 pg_rewrite_18-2.2-5PGDG.rhel10.2.aarch64.rpm pgdg 2.2 38.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_rewrite_18-2.2-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_rewrite_18 pg_rewrite_18-2.2-5PGDG.rhel10.1.aarch64.rpm pgdg 2.2 38.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_rewrite_18-2.2-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_rewrite_18 pg_rewrite_18-2.2-4PGDG.rhel10.2.aarch64.rpm pgdg 2.2 38.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_rewrite_18-2.2-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_rewrite_18 pg_rewrite_18-2.2-4PGDG.rhel10.1.aarch64.rpm pgdg 2.2 38.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_rewrite_18-2.2-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_rewrite_18 pg_rewrite_18-2.2-1PIGSTY.el10.aarch64.rpm pigsty 2.2 38.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_rewrite_18-2.2-1PIGSTY.el10.aarch64.rpm
 @ el10.aarch64 18 pg_rewrite_18 pg_rewrite_18-2.1.0-1PGDG.rhel10.2.aarch64.rpm pgdg 2.1.0 37.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_rewrite_18-2.1.0-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pg_rewrite_18 pg_rewrite_18-2.1.0-1PGDG.rhel10.1.aarch64.rpm pgdg 2.1.0 37.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_rewrite_18-2.1.0-1PGDG.rhel10.1.aarch64.rpm
@@ -178,14 +212,40 @@ weight: 5020
 @ el8.aarch64 17 pg_rewrite_17 pg_rewrite_17-2.1.0-1PGDG.rhel8.10.aarch64.rpm pgdg 2.1.0 35.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_rewrite_17-2.1.0-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 pg_rewrite_17 pg_rewrite_17-2.0.0-1PGDG.rhel8.aarch64.rpm pgdg 2.0.0 35.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_rewrite_17-2.0.0-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 pg_rewrite_17 pg_rewrite_17-2.2-5PGDG.rhel9.9.x86_64.rpm pgdg 2.2 39.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_rewrite_17-2.2-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pg_rewrite_17 pg_rewrite_17-2.2-5PGDG.rhel9.8.x86_64.rpm pgdg 2.2 39.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_rewrite_17-2.2-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_rewrite_17 pg_rewrite_17-2.2-5PGDG.rhel9.7.x86_64.rpm pgdg 2.2 39.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_rewrite_17-2.2-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_rewrite_17 pg_rewrite_17-2.2-4PGDG.rhel9.8.x86_64.rpm pgdg 2.2 39.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_rewrite_17-2.2-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_rewrite_17 pg_rewrite_17-2.2-4PGDG.rhel9.7.x86_64.rpm pgdg 2.2 39.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_rewrite_17-2.2-4PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 17 pg_rewrite_17 pg_rewrite_17-2.2-1PIGSTY.el9.x86_64.rpm pigsty 2.2 39.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_rewrite_17-2.2-1PIGSTY.el9.x86_64.rpm
+@ el9.x86_64 17 pg_rewrite_17 pg_rewrite_17-2.1.0-1PGDG.rhel9.8.x86_64.rpm pgdg 2.1.0 38.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_rewrite_17-2.1.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_rewrite_17 pg_rewrite_17-2.1.0-1PGDG.rhel9.7.x86_64.rpm pgdg 2.1.0 38.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_rewrite_17-2.1.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_rewrite_17 pg_rewrite_17-2.1.0-1PGDG.rhel9.6.x86_64.rpm pgdg 2.1.0 38.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_rewrite_17-2.1.0-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 17 pg_rewrite_17 pg_rewrite_17-2.0.0-1PGDG.rhel9.x86_64.rpm pgdg 2.0.0 37.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_rewrite_17-2.0.0-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 pg_rewrite_17 pg_rewrite_17-2.2-5PGDG.rhel9.9.aarch64.rpm pgdg 2.2 38.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_rewrite_17-2.2-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pg_rewrite_17 pg_rewrite_17-2.2-5PGDG.rhel9.8.aarch64.rpm pgdg 2.2 38.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_rewrite_17-2.2-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_rewrite_17 pg_rewrite_17-2.2-5PGDG.rhel9.7.aarch64.rpm pgdg 2.2 38.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_rewrite_17-2.2-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_rewrite_17 pg_rewrite_17-2.2-4PGDG.rhel9.8.aarch64.rpm pgdg 2.2 37.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_rewrite_17-2.2-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_rewrite_17 pg_rewrite_17-2.2-4PGDG.rhel9.7.aarch64.rpm pgdg 2.2 37.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_rewrite_17-2.2-4PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 17 pg_rewrite_17 pg_rewrite_17-2.2-1PIGSTY.el9.aarch64.rpm pigsty 2.2 37.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_rewrite_17-2.2-1PIGSTY.el9.aarch64.rpm
+@ el9.aarch64 17 pg_rewrite_17 pg_rewrite_17-2.1.0-1PGDG.rhel9.8.aarch64.rpm pgdg 2.1.0 36.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_rewrite_17-2.1.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_rewrite_17 pg_rewrite_17-2.1.0-1PGDG.rhel9.7.aarch64.rpm pgdg 2.1.0 36.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_rewrite_17-2.1.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_rewrite_17 pg_rewrite_17-2.1.0-1PGDG.rhel9.6.aarch64.rpm pgdg 2.1.0 37.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_rewrite_17-2.1.0-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 17 pg_rewrite_17 pg_rewrite_17-2.0.0-1PGDG.rhel9.aarch64.rpm pgdg 2.0.0 36.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_rewrite_17-2.0.0-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 pg_rewrite_17 pg_rewrite_17-2.2-5PGDG.rhel10.3.x86_64.rpm pgdg 2.2 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_rewrite_17-2.2-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pg_rewrite_17 pg_rewrite_17-2.2-5PGDG.rhel10.2.x86_64.rpm pgdg 2.2 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_rewrite_17-2.2-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_rewrite_17 pg_rewrite_17-2.2-5PGDG.rhel10.1.x86_64.rpm pgdg 2.2 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_rewrite_17-2.2-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_rewrite_17 pg_rewrite_17-2.2-4PGDG.rhel10.2.x86_64.rpm pgdg 2.2 40.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_rewrite_17-2.2-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_rewrite_17 pg_rewrite_17-2.2-4PGDG.rhel10.1.x86_64.rpm pgdg 2.2 39.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_rewrite_17-2.2-4PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 17 pg_rewrite_17 pg_rewrite_17-2.2-1PIGSTY.el10.x86_64.rpm pigsty 2.2 40.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_rewrite_17-2.2-1PIGSTY.el10.x86_64.rpm
+@ el10.x86_64 17 pg_rewrite_17 pg_rewrite_17-2.1.0-1PGDG.rhel10.2.x86_64.rpm pgdg 2.1.0 39.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_rewrite_17-2.1.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_rewrite_17 pg_rewrite_17-2.1.0-1PGDG.rhel10.1.x86_64.rpm pgdg 2.1.0 39.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_rewrite_17-2.1.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_rewrite_17 pg_rewrite_17-2.1.0-1PGDG.rhel10.0.x86_64.rpm pgdg 2.1.0 39.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_rewrite_17-2.1.0-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 17 pg_rewrite_17 pg_rewrite_17-2.0.0-1PGDG.rhel10.x86_64.rpm pgdg 2.0.0 38.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_rewrite_17-2.0.0-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 pg_rewrite_17 pg_rewrite_17-2.2-5PGDG.rhel10.3.aarch64.rpm pgdg 2.2 38.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_rewrite_17-2.2-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pg_rewrite_17 pg_rewrite_17-2.2-5PGDG.rhel10.2.aarch64.rpm pgdg 2.2 38.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_rewrite_17-2.2-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_rewrite_17 pg_rewrite_17-2.2-5PGDG.rhel10.1.aarch64.rpm pgdg 2.2 38.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_rewrite_17-2.2-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_rewrite_17 pg_rewrite_17-2.2-4PGDG.rhel10.2.aarch64.rpm pgdg 2.2 38.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_rewrite_17-2.2-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_rewrite_17 pg_rewrite_17-2.2-4PGDG.rhel10.1.aarch64.rpm pgdg 2.2 38.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_rewrite_17-2.2-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_rewrite_17 pg_rewrite_17-2.2-1PIGSTY.el10.aarch64.rpm pigsty 2.2 38.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_rewrite_17-2.2-1PIGSTY.el10.aarch64.rpm
 @ el10.aarch64 17 pg_rewrite_17 pg_rewrite_17-2.1.0-1PGDG.rhel10.2.aarch64.rpm pgdg 2.1.0 37.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_rewrite_17-2.1.0-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pg_rewrite_17 pg_rewrite_17-2.1.0-1PGDG.rhel10.1.aarch64.rpm pgdg 2.1.0 37.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_rewrite_17-2.1.0-1PGDG.rhel10.1.aarch64.rpm
@@ -244,14 +304,43 @@ weight: 5020
 @ el8.aarch64 16 pg_rewrite_16 pg_rewrite_16-2.0.0-1PGDG.rhel8.aarch64.rpm pgdg 2.0.0 35.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_rewrite_16-2.0.0-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 16 pg_rewrite_16 pg_rewrite_16-1.1.0-1PGDG.rhel8.aarch64.rpm pgdg 1.1.0 34.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_rewrite_16-1.1.0-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 pg_rewrite_16 pg_rewrite_16-2.2-5PGDG.rhel9.9.x86_64.rpm pgdg 2.2 39.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_rewrite_16-2.2-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pg_rewrite_16 pg_rewrite_16-2.2-5PGDG.rhel9.8.x86_64.rpm pgdg 2.2 39.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_rewrite_16-2.2-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_rewrite_16 pg_rewrite_16-2.2-5PGDG.rhel9.7.x86_64.rpm pgdg 2.2 39.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_rewrite_16-2.2-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_rewrite_16 pg_rewrite_16-2.2-4PGDG.rhel9.8.x86_64.rpm pgdg 2.2 39.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_rewrite_16-2.2-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_rewrite_16 pg_rewrite_16-2.2-4PGDG.rhel9.7.x86_64.rpm pgdg 2.2 39.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_rewrite_16-2.2-4PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 16 pg_rewrite_16 pg_rewrite_16-2.2-1PIGSTY.el9.x86_64.rpm pigsty 2.2 39.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_rewrite_16-2.2-1PIGSTY.el9.x86_64.rpm
+@ el9.x86_64 16 pg_rewrite_16 pg_rewrite_16-2.1.0-1PGDG.rhel9.8.x86_64.rpm pgdg 2.1.0 38.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_rewrite_16-2.1.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_rewrite_16 pg_rewrite_16-2.1.0-1PGDG.rhel9.7.x86_64.rpm pgdg 2.1.0 38.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_rewrite_16-2.1.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_rewrite_16 pg_rewrite_16-2.1.0-1PGDG.rhel9.6.x86_64.rpm pgdg 2.1.0 38.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_rewrite_16-2.1.0-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 16 pg_rewrite_16 pg_rewrite_16-2.0.0-1PGDG.rhel9.x86_64.rpm pgdg 2.0.0 37.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_rewrite_16-2.0.0-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pg_rewrite_16 pg_rewrite_16-1.1.0-1PGDG.rhel9.x86_64.rpm pgdg 1.1.0 36.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_rewrite_16-1.1.0-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 pg_rewrite_16 pg_rewrite_16-2.2-5PGDG.rhel9.9.aarch64.rpm pgdg 2.2 38.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_rewrite_16-2.2-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pg_rewrite_16 pg_rewrite_16-2.2-5PGDG.rhel9.8.aarch64.rpm pgdg 2.2 38.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_rewrite_16-2.2-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_rewrite_16 pg_rewrite_16-2.2-5PGDG.rhel9.7.aarch64.rpm pgdg 2.2 38.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_rewrite_16-2.2-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_rewrite_16 pg_rewrite_16-2.2-4PGDG.rhel9.8.aarch64.rpm pgdg 2.2 37.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_rewrite_16-2.2-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_rewrite_16 pg_rewrite_16-2.2-4PGDG.rhel9.7.aarch64.rpm pgdg 2.2 37.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_rewrite_16-2.2-4PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 16 pg_rewrite_16 pg_rewrite_16-2.2-1PIGSTY.el9.aarch64.rpm pigsty 2.2 37.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_rewrite_16-2.2-1PIGSTY.el9.aarch64.rpm
+@ el9.aarch64 16 pg_rewrite_16 pg_rewrite_16-2.1.0-1PGDG.rhel9.8.aarch64.rpm pgdg 2.1.0 37.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_rewrite_16-2.1.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_rewrite_16 pg_rewrite_16-2.1.0-1PGDG.rhel9.7.aarch64.rpm pgdg 2.1.0 36.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_rewrite_16-2.1.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_rewrite_16 pg_rewrite_16-2.1.0-1PGDG.rhel9.6.aarch64.rpm pgdg 2.1.0 37.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_rewrite_16-2.1.0-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 16 pg_rewrite_16 pg_rewrite_16-2.0.0-1PGDG.rhel9.aarch64.rpm pgdg 2.0.0 36.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_rewrite_16-2.0.0-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pg_rewrite_16 pg_rewrite_16-1.1.0-1PGDG.rhel9.aarch64.rpm pgdg 1.1.0 34.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_rewrite_16-1.1.0-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 pg_rewrite_16 pg_rewrite_16-2.2-5PGDG.rhel10.3.x86_64.rpm pgdg 2.2 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_rewrite_16-2.2-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pg_rewrite_16 pg_rewrite_16-2.2-5PGDG.rhel10.2.x86_64.rpm pgdg 2.2 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_rewrite_16-2.2-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_rewrite_16 pg_rewrite_16-2.2-5PGDG.rhel10.1.x86_64.rpm pgdg 2.2 40.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_rewrite_16-2.2-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_rewrite_16 pg_rewrite_16-2.2-4PGDG.rhel10.2.x86_64.rpm pgdg 2.2 40.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_rewrite_16-2.2-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_rewrite_16 pg_rewrite_16-2.2-4PGDG.rhel10.1.x86_64.rpm pgdg 2.2 39.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_rewrite_16-2.2-4PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 16 pg_rewrite_16 pg_rewrite_16-2.2-1PIGSTY.el10.x86_64.rpm pigsty 2.2 40.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_rewrite_16-2.2-1PIGSTY.el10.x86_64.rpm
+@ el10.x86_64 16 pg_rewrite_16 pg_rewrite_16-2.1.0-1PGDG.rhel10.2.x86_64.rpm pgdg 2.1.0 39.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_rewrite_16-2.1.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_rewrite_16 pg_rewrite_16-2.1.0-1PGDG.rhel10.1.x86_64.rpm pgdg 2.1.0 39.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_rewrite_16-2.1.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_rewrite_16 pg_rewrite_16-2.1.0-1PGDG.rhel10.0.x86_64.rpm pgdg 2.1.0 39.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_rewrite_16-2.1.0-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 16 pg_rewrite_16 pg_rewrite_16-2.0.0-1PGDG.rhel10.x86_64.rpm pgdg 2.0.0 38.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_rewrite_16-2.0.0-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 16 pg_rewrite_16 pg_rewrite_16-1.1.0-1PGDG.rhel10.x86_64.rpm pgdg 1.1.0 37.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_rewrite_16-1.1.0-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 pg_rewrite_16 pg_rewrite_16-2.2-5PGDG.rhel10.3.aarch64.rpm pgdg 2.2 38.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_rewrite_16-2.2-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pg_rewrite_16 pg_rewrite_16-2.2-5PGDG.rhel10.2.aarch64.rpm pgdg 2.2 38.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_rewrite_16-2.2-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_rewrite_16 pg_rewrite_16-2.2-5PGDG.rhel10.1.aarch64.rpm pgdg 2.2 38.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_rewrite_16-2.2-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_rewrite_16 pg_rewrite_16-2.2-4PGDG.rhel10.2.aarch64.rpm pgdg 2.2 38.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_rewrite_16-2.2-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_rewrite_16 pg_rewrite_16-2.2-4PGDG.rhel10.1.aarch64.rpm pgdg 2.2 38.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_rewrite_16-2.2-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_rewrite_16 pg_rewrite_16-2.2-1PIGSTY.el10.aarch64.rpm pigsty 2.2 38.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_rewrite_16-2.2-1PIGSTY.el10.aarch64.rpm
 @ el10.aarch64 16 pg_rewrite_16 pg_rewrite_16-2.1.0-1PGDG.rhel10.2.aarch64.rpm pgdg 2.1.0 37.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_rewrite_16-2.1.0-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pg_rewrite_16 pg_rewrite_16-2.1.0-1PGDG.rhel10.1.aarch64.rpm pgdg 2.1.0 37.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_rewrite_16-2.1.0-1PGDG.rhel10.1.aarch64.rpm
@@ -311,14 +400,43 @@ weight: 5020
 @ el8.aarch64 15 pg_rewrite_15 pg_rewrite_15-2.0.0-1PGDG.rhel8.aarch64.rpm pgdg 2.0.0 35.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_rewrite_15-2.0.0-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 15 pg_rewrite_15 pg_rewrite_15-1.1.0-1PGDG.rhel8.aarch64.rpm pgdg 1.1.0 34.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_rewrite_15-1.1.0-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 15 pg_rewrite_15 pg_rewrite_15-2.2-5PGDG.rhel9.9.x86_64.rpm pgdg 2.2 39.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_rewrite_15-2.2-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pg_rewrite_15 pg_rewrite_15-2.2-5PGDG.rhel9.8.x86_64.rpm pgdg 2.2 39.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_rewrite_15-2.2-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_rewrite_15 pg_rewrite_15-2.2-5PGDG.rhel9.7.x86_64.rpm pgdg 2.2 39.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_rewrite_15-2.2-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_rewrite_15 pg_rewrite_15-2.2-4PGDG.rhel9.8.x86_64.rpm pgdg 2.2 39.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_rewrite_15-2.2-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_rewrite_15 pg_rewrite_15-2.2-4PGDG.rhel9.7.x86_64.rpm pgdg 2.2 39.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_rewrite_15-2.2-4PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 15 pg_rewrite_15 pg_rewrite_15-2.2-1PIGSTY.el9.x86_64.rpm pigsty 2.2 39.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_rewrite_15-2.2-1PIGSTY.el9.x86_64.rpm
+@ el9.x86_64 15 pg_rewrite_15 pg_rewrite_15-2.1.0-1PGDG.rhel9.8.x86_64.rpm pgdg 2.1.0 38.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_rewrite_15-2.1.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_rewrite_15 pg_rewrite_15-2.1.0-1PGDG.rhel9.7.x86_64.rpm pgdg 2.1.0 38.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_rewrite_15-2.1.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_rewrite_15 pg_rewrite_15-2.1.0-1PGDG.rhel9.6.x86_64.rpm pgdg 2.1.0 38.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_rewrite_15-2.1.0-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 15 pg_rewrite_15 pg_rewrite_15-2.0.0-1PGDG.rhel9.x86_64.rpm pgdg 2.0.0 38.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_rewrite_15-2.0.0-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_rewrite_15 pg_rewrite_15-1.1.0-1PGDG.rhel9.x86_64.rpm pgdg 1.1.0 36.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_rewrite_15-1.1.0-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 15 pg_rewrite_15 pg_rewrite_15-2.2-5PGDG.rhel9.9.aarch64.rpm pgdg 2.2 38.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_rewrite_15-2.2-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pg_rewrite_15 pg_rewrite_15-2.2-5PGDG.rhel9.8.aarch64.rpm pgdg 2.2 38.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_rewrite_15-2.2-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_rewrite_15 pg_rewrite_15-2.2-5PGDG.rhel9.7.aarch64.rpm pgdg 2.2 38.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_rewrite_15-2.2-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_rewrite_15 pg_rewrite_15-2.2-4PGDG.rhel9.8.aarch64.rpm pgdg 2.2 37.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_rewrite_15-2.2-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_rewrite_15 pg_rewrite_15-2.2-4PGDG.rhel9.7.aarch64.rpm pgdg 2.2 37.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_rewrite_15-2.2-4PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 15 pg_rewrite_15 pg_rewrite_15-2.2-1PIGSTY.el9.aarch64.rpm pigsty 2.2 37.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_rewrite_15-2.2-1PIGSTY.el9.aarch64.rpm
+@ el9.aarch64 15 pg_rewrite_15 pg_rewrite_15-2.1.0-1PGDG.rhel9.8.aarch64.rpm pgdg 2.1.0 36.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_rewrite_15-2.1.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_rewrite_15 pg_rewrite_15-2.1.0-1PGDG.rhel9.7.aarch64.rpm pgdg 2.1.0 36.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_rewrite_15-2.1.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_rewrite_15 pg_rewrite_15-2.1.0-1PGDG.rhel9.6.aarch64.rpm pgdg 2.1.0 37.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_rewrite_15-2.1.0-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 15 pg_rewrite_15 pg_rewrite_15-2.0.0-1PGDG.rhel9.aarch64.rpm pgdg 2.0.0 36.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_rewrite_15-2.0.0-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_rewrite_15 pg_rewrite_15-1.1.0-1PGDG.rhel9.aarch64.rpm pgdg 1.1.0 34.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_rewrite_15-1.1.0-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 15 pg_rewrite_15 pg_rewrite_15-2.2-5PGDG.rhel10.3.x86_64.rpm pgdg 2.2 40.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_rewrite_15-2.2-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pg_rewrite_15 pg_rewrite_15-2.2-5PGDG.rhel10.2.x86_64.rpm pgdg 2.2 40.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_rewrite_15-2.2-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_rewrite_15 pg_rewrite_15-2.2-5PGDG.rhel10.1.x86_64.rpm pgdg 2.2 40.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_rewrite_15-2.2-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_rewrite_15 pg_rewrite_15-2.2-4PGDG.rhel10.2.x86_64.rpm pgdg 2.2 39.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_rewrite_15-2.2-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_rewrite_15 pg_rewrite_15-2.2-4PGDG.rhel10.1.x86_64.rpm pgdg 2.2 39.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_rewrite_15-2.2-4PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 15 pg_rewrite_15 pg_rewrite_15-2.2-1PIGSTY.el10.x86_64.rpm pigsty 2.2 39.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_rewrite_15-2.2-1PIGSTY.el10.x86_64.rpm
+@ el10.x86_64 15 pg_rewrite_15 pg_rewrite_15-2.1.0-1PGDG.rhel10.2.x86_64.rpm pgdg 2.1.0 38.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_rewrite_15-2.1.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_rewrite_15 pg_rewrite_15-2.1.0-1PGDG.rhel10.1.x86_64.rpm pgdg 2.1.0 38.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_rewrite_15-2.1.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_rewrite_15 pg_rewrite_15-2.1.0-1PGDG.rhel10.0.x86_64.rpm pgdg 2.1.0 39.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_rewrite_15-2.1.0-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 15 pg_rewrite_15 pg_rewrite_15-2.0.0-1PGDG.rhel10.x86_64.rpm pgdg 2.0.0 38.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_rewrite_15-2.0.0-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 15 pg_rewrite_15 pg_rewrite_15-1.1.0-1PGDG.rhel10.x86_64.rpm pgdg 1.1.0 37.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_rewrite_15-1.1.0-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 pg_rewrite_15 pg_rewrite_15-2.2-5PGDG.rhel10.3.aarch64.rpm pgdg 2.2 38.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_rewrite_15-2.2-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pg_rewrite_15 pg_rewrite_15-2.2-5PGDG.rhel10.2.aarch64.rpm pgdg 2.2 38.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_rewrite_15-2.2-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_rewrite_15 pg_rewrite_15-2.2-5PGDG.rhel10.1.aarch64.rpm pgdg 2.2 38.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_rewrite_15-2.2-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_rewrite_15 pg_rewrite_15-2.2-4PGDG.rhel10.2.aarch64.rpm pgdg 2.2 38.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_rewrite_15-2.2-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_rewrite_15 pg_rewrite_15-2.2-4PGDG.rhel10.1.aarch64.rpm pgdg 2.2 38.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_rewrite_15-2.2-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_rewrite_15 pg_rewrite_15-2.2-1PIGSTY.el10.aarch64.rpm pigsty 2.2 38.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_rewrite_15-2.2-1PIGSTY.el10.aarch64.rpm
 @ el10.aarch64 15 pg_rewrite_15 pg_rewrite_15-2.1.0-1PGDG.rhel10.2.aarch64.rpm pgdg 2.1.0 37.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_rewrite_15-2.1.0-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pg_rewrite_15 pg_rewrite_15-2.1.0-1PGDG.rhel10.1.aarch64.rpm pgdg 2.1.0 37.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_rewrite_15-2.1.0-1PGDG.rhel10.1.aarch64.rpm
@@ -418,14 +536,14 @@ apt install -y postgresql-15-pg-rewrite   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pg_rewrite';
+shared_preload_libraries = 'pg_rewrite'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_rewrite;
+CREATE EXTENSION "pg_rewrite";
 ```
 
 ## 用法

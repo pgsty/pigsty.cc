@@ -11,10 +11,10 @@ weight: 1650
     <div class="ext-card__title">MobilityDB/MobilityDB</div>
     <div class="ext-card__desc">https://github.com/MobilityDB/MobilityDB</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/mobilitydb-1.3.2.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/mobilitydb-1.3.3.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">mobilitydb-1.3.2.tar.gz</div>
-    <div class="ext-card__desc">mobilitydb-1.3.2.tar.gz</div>
+    <div class="ext-card__title">mobilitydb-1.3.3.tar.gz</div>
+    <div class="ext-card__desc">mobilitydb-1.3.3.tar.gz</div>
   </a>
 </div>
 
@@ -25,7 +25,7 @@ weight: 1650
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`mobilitydb`**](/ext/e/mobilitydb) | `1.3.2` | <a class="ext-badge ext-badge--cate gis" href="/ext/cate/gis">GIS</a> | <a class="ext-badge ext-badge--license postgresql" href="/ext/license#postgresql">PostgreSQL</a> | <a class="ext-badge ext-badge--lang c" href="/ext/language#c">C</a> |
+| [**`mobilitydb`**](/ext/e/mobilitydb) | `1.3.3` | <a class="ext-badge ext-badge--cate gis" href="/ext/cate/gis">GIS</a> | <a class="ext-badge ext-badge--license postgresql" href="/ext/license#postgresql">PostgreSQL</a> | <a class="ext-badge ext-badge--lang c" href="/ext/language#c">C</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -47,208 +47,208 @@ weight: 1650
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#gis) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.3.2` | {{< pgvers "19,18,17,16,15" >}} | `mobilitydb` | `postgis` |
-| [**RPM**](/ext/rpm#gis) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.3.2` | {{< pgvers "19,18,17,16,15" >}} | `mobilitydb_$v` | `postgis37_$v` |
-| [**DEB**](/ext/deb#gis) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.3.2` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-mobilitydb` | `postgresql-$v-postgis-3` |
+| [**EXT**](/ext/list#gis) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.3.3` | {{< pgvers "19,18,17,16,15" >}} | `mobilitydb` | `postgis` |
+| [**RPM**](/ext/rpm#gis) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.3.3` | {{< pgvers "19,18,17,16,15" >}} | `mobilitydb_$v` | `postgis37_$v` |
+| [**DEB**](/ext/deb#gis) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.3.3` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-mobilitydb` | `postgresql-$v-postgis-3` |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
 | **OS / PG** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 |
-| el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 |
-| el9.x86_64 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 |
-| el9.aarch64 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 |
-| el10.x86_64 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 |
-| el10.aarch64 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 |
-| d12.x86_64 | AVAIL PIGSTY 1.3.2 1 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 |
-| d12.aarch64 | AVAIL PIGSTY 1.3.2 1 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 |
-| d13.x86_64 | AVAIL PIGSTY 1.3.2 1 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 |
-| d13.aarch64 | AVAIL PIGSTY 1.3.2 1 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 |
-| u22.x86_64 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 2 | AVAIL PIGSTY 1.3.2 2 | AVAIL PIGSTY 1.3.2 2 |
-| u22.aarch64 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 1 | AVAIL PIGSTY 1.3.2 2 | AVAIL PIGSTY 1.3.2 2 | AVAIL PIGSTY 1.3.2 2 |
-| u24.x86_64 | AVAIL PIGSTY 1.3.2 1 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 |
-| u24.aarch64 | AVAIL PIGSTY 1.3.2 1 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 |
-| u26.x86_64 | AVAIL PIGSTY 1.3.2 1 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 |
-| u26.aarch64 | AVAIL PIGSTY 1.3.2 1 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 | AVAIL PGDG 1.3.2 4 |
-@ el9.x86_64 19 mobilitydb_19 mobilitydb_19-1.3.2-1PGSTY.el9.x86_64.rpm pigsty 1.3.2 692.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/mobilitydb_19-1.3.2-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 19 mobilitydb_19 mobilitydb_19-1.3.2-1PGSTY.el9.aarch64.rpm pigsty 1.3.2 677.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/mobilitydb_19-1.3.2-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 19 mobilitydb_19 mobilitydb_19-1.3.2-1PGSTY.el10.x86_64.rpm pigsty 1.3.2 707.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/mobilitydb_19-1.3.2-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 19 mobilitydb_19 mobilitydb_19-1.3.2-1PGSTY.el10.aarch64.rpm pigsty 1.3.2 683.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/mobilitydb_19-1.3.2-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 19 postgresql-19-mobilitydb postgresql-19-mobilitydb_1.3.2-1PGSTY~bookworm_amd64.deb pigsty 1.3.2 716.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/mobilitydb/postgresql-19-mobilitydb_1.3.2-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 19 postgresql-19-mobilitydb postgresql-19-mobilitydb_1.3.2-1PGSTY~bookworm_arm64.deb pigsty 1.3.2 648.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/mobilitydb/postgresql-19-mobilitydb_1.3.2-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 19 postgresql-19-mobilitydb postgresql-19-mobilitydb_1.3.2-1PGSTY~trixie_amd64.deb pigsty 1.3.2 717.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/mobilitydb/postgresql-19-mobilitydb_1.3.2-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 19 postgresql-19-mobilitydb postgresql-19-mobilitydb_1.3.2-1PGSTY~trixie_arm64.deb pigsty 1.3.2 658.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/mobilitydb/postgresql-19-mobilitydb_1.3.2-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 19 postgresql-19-mobilitydb postgresql-19-mobilitydb_1.3.2-1PGSTY~jammy_amd64.deb pigsty 1.3.2 667.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/mobilitydb/postgresql-19-mobilitydb_1.3.2-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 19 postgresql-19-mobilitydb postgresql-19-mobilitydb_1.3.2-1PGSTY~jammy_arm64.deb pigsty 1.3.2 657.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/mobilitydb/postgresql-19-mobilitydb_1.3.2-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 19 postgresql-19-mobilitydb postgresql-19-mobilitydb_1.3.2-1PGSTY~noble_amd64.deb pigsty 1.3.2 664.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/mobilitydb/postgresql-19-mobilitydb_1.3.2-1PGSTY~noble_amd64.deb
-@ u24.aarch64 19 postgresql-19-mobilitydb postgresql-19-mobilitydb_1.3.2-1PGSTY~noble_arm64.deb pigsty 1.3.2 661.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/mobilitydb/postgresql-19-mobilitydb_1.3.2-1PGSTY~noble_arm64.deb
-@ u26.x86_64 19 postgresql-19-mobilitydb postgresql-19-mobilitydb_1.3.2-1PGSTY~resolute_amd64.deb pigsty 1.3.2 661.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/mobilitydb/postgresql-19-mobilitydb_1.3.2-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 19 postgresql-19-mobilitydb postgresql-19-mobilitydb_1.3.2-1PGSTY~resolute_arm64.deb pigsty 1.3.2 650.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/mobilitydb/postgresql-19-mobilitydb_1.3.2-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 18 mobilitydb_18 mobilitydb_18-1.3.2-1PGSTY.el8.x86_64.rpm pigsty 1.3.2 790.4KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/mobilitydb_18-1.3.2-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 18 mobilitydb_18 mobilitydb_18-1.3.2-1PGSTY.el8.aarch64.rpm pigsty 1.3.2 737.9KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/mobilitydb_18-1.3.2-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 mobilitydb_18 mobilitydb_18-1.3.2-1PGSTY.el9.x86_64.rpm pigsty 1.3.2 691.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/mobilitydb_18-1.3.2-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 mobilitydb_18 mobilitydb_18-1.3.2-1PGSTY.el9.aarch64.rpm pigsty 1.3.2 676.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/mobilitydb_18-1.3.2-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 mobilitydb_18 mobilitydb_18-1.3.2-1PGSTY.el10.x86_64.rpm pigsty 1.3.2 708.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/mobilitydb_18-1.3.2-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 mobilitydb_18 mobilitydb_18-1.3.2-1PGSTY.el10.aarch64.rpm pigsty 1.3.2 682.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/mobilitydb_18-1.3.2-1PGSTY.el10.aarch64.rpm
+| el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 |
+| el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 |
+| el9.x86_64 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 |
+| el9.aarch64 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 |
+| el10.x86_64 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 |
+| el10.aarch64 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 |
+| d12.x86_64 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 |
+| d12.aarch64 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 |
+| d13.x86_64 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 |
+| d13.aarch64 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 |
+| u22.x86_64 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 2 | AVAIL PIGSTY 1.3.3 2 | AVAIL PIGSTY 1.3.3 2 |
+| u22.aarch64 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 2 | AVAIL PIGSTY 1.3.3 2 | AVAIL PIGSTY 1.3.3 2 |
+| u24.x86_64 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 |
+| u24.aarch64 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 |
+| u26.x86_64 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 |
+| u26.aarch64 | AVAIL PIGSTY 1.3.3 1 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 | AVAIL PIGSTY 1.3.3 4 |
+@ el9.x86_64 19 mobilitydb_19 mobilitydb_19-1.3.3-1PGSTY.el9.x86_64.rpm pigsty 1.3.3 692.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/mobilitydb_19-1.3.3-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 mobilitydb_19 mobilitydb_19-1.3.3-1PGSTY.el9.aarch64.rpm pigsty 1.3.3 677.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/mobilitydb_19-1.3.3-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 mobilitydb_19 mobilitydb_19-1.3.3-1PGSTY.el10.x86_64.rpm pigsty 1.3.3 709.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/mobilitydb_19-1.3.3-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 mobilitydb_19 mobilitydb_19-1.3.3-1PGSTY.el10.aarch64.rpm pigsty 1.3.3 683.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/mobilitydb_19-1.3.3-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-mobilitydb postgresql-19-mobilitydb_1.3.3-1PGSTY~bookworm_amd64.deb pigsty 1.3.3 716.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/mobilitydb/postgresql-19-mobilitydb_1.3.3-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-mobilitydb postgresql-19-mobilitydb_1.3.3-1PGSTY~bookworm_arm64.deb pigsty 1.3.3 650.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/mobilitydb/postgresql-19-mobilitydb_1.3.3-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-mobilitydb postgresql-19-mobilitydb_1.3.3-1PGSTY~trixie_amd64.deb pigsty 1.3.3 718.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/mobilitydb/postgresql-19-mobilitydb_1.3.3-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-mobilitydb postgresql-19-mobilitydb_1.3.3-1PGSTY~trixie_arm64.deb pigsty 1.3.3 658.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/mobilitydb/postgresql-19-mobilitydb_1.3.3-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-mobilitydb postgresql-19-mobilitydb_1.3.3-1PGSTY~jammy_amd64.deb pigsty 1.3.3 668.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/mobilitydb/postgresql-19-mobilitydb_1.3.3-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-mobilitydb postgresql-19-mobilitydb_1.3.3-1PGSTY~jammy_arm64.deb pigsty 1.3.3 656.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/mobilitydb/postgresql-19-mobilitydb_1.3.3-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-mobilitydb postgresql-19-mobilitydb_1.3.3-1PGSTY~noble_amd64.deb pigsty 1.3.3 665.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/mobilitydb/postgresql-19-mobilitydb_1.3.3-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-mobilitydb postgresql-19-mobilitydb_1.3.3-1PGSTY~noble_arm64.deb pigsty 1.3.3 661.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/mobilitydb/postgresql-19-mobilitydb_1.3.3-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-mobilitydb postgresql-19-mobilitydb_1.3.3-1PGSTY~resolute_amd64.deb pigsty 1.3.3 663.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/mobilitydb/postgresql-19-mobilitydb_1.3.3-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-mobilitydb postgresql-19-mobilitydb_1.3.3-1PGSTY~resolute_arm64.deb pigsty 1.3.3 650.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/mobilitydb/postgresql-19-mobilitydb_1.3.3-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 18 mobilitydb_18 mobilitydb_18-1.3.3-1PGSTY.el8.x86_64.rpm pigsty 1.3.3 791.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/mobilitydb_18-1.3.3-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 18 mobilitydb_18 mobilitydb_18-1.3.3-1PGSTY.el8.aarch64.rpm pigsty 1.3.3 738.7KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/mobilitydb_18-1.3.3-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 18 mobilitydb_18 mobilitydb_18-1.3.3-1PGSTY.el9.x86_64.rpm pigsty 1.3.3 692.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/mobilitydb_18-1.3.3-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 mobilitydb_18 mobilitydb_18-1.3.3-1PGSTY.el9.aarch64.rpm pigsty 1.3.3 677.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/mobilitydb_18-1.3.3-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 mobilitydb_18 mobilitydb_18-1.3.3-1PGSTY.el10.x86_64.rpm pigsty 1.3.3 709.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/mobilitydb_18-1.3.3-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 mobilitydb_18 mobilitydb_18-1.3.3-1PGSTY.el10.aarch64.rpm pigsty 1.3.3 683.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/mobilitydb_18-1.3.3-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.3-1PGSTY~bookworm_amd64.deb pigsty 1.3.3 716.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.3-1PGSTY~bookworm_amd64.deb
 @ d12.x86_64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.2-1.pgdg12+1_amd64.deb pgdg 1.3.2 716.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.2-1.pgdg12+1_amd64.deb
-@ d12.x86_64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.2-1PGSTY~bookworm_amd64.deb pigsty 1.3.2 715.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.2-1PGSTY~bookworm_amd64.deb
 @ d12.x86_64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.1-2.pgdg12+1_amd64.deb pgdg 1.3.1 717.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.1-2.pgdg12+1_amd64.deb
 @ d12.x86_64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.1-1.pgdg12+1_amd64.deb pgdg 1.3.1 714.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.1-1.pgdg12+1_amd64.deb
+@ d12.aarch64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.3-1PGSTY~bookworm_arm64.deb pigsty 1.3.3 649.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.3-1PGSTY~bookworm_arm64.deb
 @ d12.aarch64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.2-1.pgdg12+1_arm64.deb pgdg 1.3.2 650.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.2-1.pgdg12+1_arm64.deb
-@ d12.aarch64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.2-1PGSTY~bookworm_arm64.deb pigsty 1.3.2 649.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.2-1PGSTY~bookworm_arm64.deb
 @ d12.aarch64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.1-2.pgdg12+1_arm64.deb pgdg 1.3.1 649.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.1-2.pgdg12+1_arm64.deb
 @ d12.aarch64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.1-1.pgdg12+1_arm64.deb pgdg 1.3.1 648.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.1-1.pgdg12+1_arm64.deb
+@ d13.x86_64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.3-1PGSTY~trixie_amd64.deb pigsty 1.3.3 717.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.3-1PGSTY~trixie_amd64.deb
 @ d13.x86_64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.2-1.pgdg13+1_amd64.deb pgdg 1.3.2 717.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.2-1.pgdg13+1_amd64.deb
-@ d13.x86_64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.2-1PGSTY~trixie_amd64.deb pigsty 1.3.2 717.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.2-1PGSTY~trixie_amd64.deb
 @ d13.x86_64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.1-2.pgdg13+1_amd64.deb pgdg 1.3.1 718.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.1-2.pgdg13+1_amd64.deb
 @ d13.x86_64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.1-1.pgdg13+1_amd64.deb pgdg 1.3.1 717.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.1-1.pgdg13+1_amd64.deb
+@ d13.aarch64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.3-1PGSTY~trixie_arm64.deb pigsty 1.3.3 659.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.3-1PGSTY~trixie_arm64.deb
 @ d13.aarch64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.2-1.pgdg13+1_arm64.deb pgdg 1.3.2 660.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.2-1.pgdg13+1_arm64.deb
-@ d13.aarch64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.2-1PGSTY~trixie_arm64.deb pigsty 1.3.2 659.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.2-1PGSTY~trixie_arm64.deb
 @ d13.aarch64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.1-2.pgdg13+1_arm64.deb pgdg 1.3.1 660.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.1-2.pgdg13+1_arm64.deb
 @ d13.aarch64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.1-1.pgdg13+1_arm64.deb pgdg 1.3.1 658.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.1-1.pgdg13+1_arm64.deb
-@ u22.x86_64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.2-1PGSTY~jammy_amd64.deb pigsty 1.3.2 668.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.2-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.2-1PGSTY~jammy_arm64.deb pigsty 1.3.2 656.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.2-1PGSTY~jammy_arm64.deb
+@ u22.x86_64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.3-1PGSTY~jammy_amd64.deb pigsty 1.3.3 667.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.3-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.3-1PGSTY~jammy_arm64.deb pigsty 1.3.3 656.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.3-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.3-1PGSTY~noble_amd64.deb pigsty 1.3.3 665.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.3-1PGSTY~noble_amd64.deb
 @ u24.x86_64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.2-1.pgdg24.04+1_amd64.deb pgdg 1.3.2 619.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.2-1.pgdg24.04+1_amd64.deb
-@ u24.x86_64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.2-1PGSTY~noble_amd64.deb pigsty 1.3.2 664.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.2-1PGSTY~noble_amd64.deb
 @ u24.x86_64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.1-2.pgdg24.04+1_amd64.deb pgdg 1.3.1 619.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.1-2.pgdg24.04+1_amd64.deb
 @ u24.x86_64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.1-1.pgdg24.04+1_amd64.deb pgdg 1.3.1 619.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.1-1.pgdg24.04+1_amd64.deb
+@ u24.aarch64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.3-1PGSTY~noble_arm64.deb pigsty 1.3.3 663.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.3-1PGSTY~noble_arm64.deb
 @ u24.aarch64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.2-1.pgdg24.04+1_arm64.deb pgdg 1.3.2 582.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.2-1.pgdg24.04+1_arm64.deb
-@ u24.aarch64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.2-1PGSTY~noble_arm64.deb pigsty 1.3.2 661.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.2-1PGSTY~noble_arm64.deb
 @ u24.aarch64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.1-2.pgdg24.04+1_arm64.deb pgdg 1.3.1 581.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.1-2.pgdg24.04+1_arm64.deb
 @ u24.aarch64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.1-1.pgdg24.04+1_arm64.deb pgdg 1.3.1 581.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.1-1.pgdg24.04+1_arm64.deb
+@ u26.x86_64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.3-1PGSTY~resolute_amd64.deb pigsty 1.3.3 662.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.3-1PGSTY~resolute_amd64.deb
 @ u26.x86_64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.2-1.pgdg26.04+1_amd64.deb pgdg 1.3.2 624.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.2-1.pgdg26.04+1_amd64.deb
-@ u26.x86_64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.2-1PGSTY~resolute_amd64.deb pigsty 1.3.2 661.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.2-1PGSTY~resolute_amd64.deb
 @ u26.x86_64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.1-2.pgdg26.04+1_amd64.deb pgdg 1.3.1 624.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.1-2.pgdg26.04+1_amd64.deb
 @ u26.x86_64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.1-1.pgdg26.04+1_amd64.deb pgdg 1.3.1 623.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.1-1.pgdg26.04+1_amd64.deb
+@ u26.aarch64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.3-1PGSTY~resolute_arm64.deb pigsty 1.3.3 650.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.3-1PGSTY~resolute_arm64.deb
 @ u26.aarch64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.2-1.pgdg26.04+1_arm64.deb pgdg 1.3.2 582.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.2-1.pgdg26.04+1_arm64.deb
-@ u26.aarch64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.2-1PGSTY~resolute_arm64.deb pigsty 1.3.2 649.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.2-1PGSTY~resolute_arm64.deb
 @ u26.aarch64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.1-2.pgdg26.04+1_arm64.deb pgdg 1.3.1 581.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.1-2.pgdg26.04+1_arm64.deb
 @ u26.aarch64 18 postgresql-18-mobilitydb postgresql-18-mobilitydb_1.3.1-1.pgdg26.04+1_arm64.deb pgdg 1.3.1 581.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-18-mobilitydb_1.3.1-1.pgdg26.04+1_arm64.deb
-@ el8.x86_64 17 mobilitydb_17 mobilitydb_17-1.3.2-1PGSTY.el8.x86_64.rpm pigsty 1.3.2 790.3KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/mobilitydb_17-1.3.2-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 17 mobilitydb_17 mobilitydb_17-1.3.2-1PGSTY.el8.aarch64.rpm pigsty 1.3.2 738.0KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/mobilitydb_17-1.3.2-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 mobilitydb_17 mobilitydb_17-1.3.2-1PGSTY.el9.x86_64.rpm pigsty 1.3.2 691.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/mobilitydb_17-1.3.2-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 mobilitydb_17 mobilitydb_17-1.3.2-1PGSTY.el9.aarch64.rpm pigsty 1.3.2 676.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/mobilitydb_17-1.3.2-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 mobilitydb_17 mobilitydb_17-1.3.2-1PGSTY.el10.x86_64.rpm pigsty 1.3.2 708.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/mobilitydb_17-1.3.2-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 mobilitydb_17 mobilitydb_17-1.3.2-1PGSTY.el10.aarch64.rpm pigsty 1.3.2 683.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/mobilitydb_17-1.3.2-1PGSTY.el10.aarch64.rpm
+@ el8.x86_64 17 mobilitydb_17 mobilitydb_17-1.3.3-1PGSTY.el8.x86_64.rpm pigsty 1.3.3 790.9KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/mobilitydb_17-1.3.3-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 17 mobilitydb_17 mobilitydb_17-1.3.3-1PGSTY.el8.aarch64.rpm pigsty 1.3.3 738.9KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/mobilitydb_17-1.3.3-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 17 mobilitydb_17 mobilitydb_17-1.3.3-1PGSTY.el9.x86_64.rpm pigsty 1.3.3 692.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/mobilitydb_17-1.3.3-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 mobilitydb_17 mobilitydb_17-1.3.3-1PGSTY.el9.aarch64.rpm pigsty 1.3.3 677.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/mobilitydb_17-1.3.3-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 mobilitydb_17 mobilitydb_17-1.3.3-1PGSTY.el10.x86_64.rpm pigsty 1.3.3 708.9KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/mobilitydb_17-1.3.3-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 mobilitydb_17 mobilitydb_17-1.3.3-1PGSTY.el10.aarch64.rpm pigsty 1.3.3 683.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/mobilitydb_17-1.3.3-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.3-1PGSTY~bookworm_amd64.deb pigsty 1.3.3 716.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.3-1PGSTY~bookworm_amd64.deb
 @ d12.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.2-1.pgdg12+1_amd64.deb pgdg 1.3.2 716.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.2-1.pgdg12+1_amd64.deb
-@ d12.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.2-1PGSTY~bookworm_amd64.deb pigsty 1.3.2 716.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.2-1PGSTY~bookworm_amd64.deb
 @ d12.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.1-2.pgdg12+1_amd64.deb pgdg 1.3.1 716.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.1-2.pgdg12+1_amd64.deb
 @ d12.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.1-1.pgdg12+1_amd64.deb pgdg 1.3.1 716.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.1-1.pgdg12+1_amd64.deb
+@ d12.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.3-1PGSTY~bookworm_arm64.deb pigsty 1.3.3 649.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.3-1PGSTY~bookworm_arm64.deb
 @ d12.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.2-1.pgdg12+1_arm64.deb pgdg 1.3.2 649.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.2-1.pgdg12+1_arm64.deb
-@ d12.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.2-1PGSTY~bookworm_arm64.deb pigsty 1.3.2 649.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.2-1PGSTY~bookworm_arm64.deb
 @ d12.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.1-2.pgdg12+1_arm64.deb pgdg 1.3.1 649.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.1-2.pgdg12+1_arm64.deb
 @ d12.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.1-1.pgdg12+1_arm64.deb pgdg 1.3.1 649.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.1-1.pgdg12+1_arm64.deb
+@ d13.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.3-1PGSTY~trixie_amd64.deb pigsty 1.3.3 718.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.3-1PGSTY~trixie_amd64.deb
 @ d13.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.2-1.pgdg13+1_amd64.deb pgdg 1.3.2 717.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.2-1.pgdg13+1_amd64.deb
-@ d13.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.2-1PGSTY~trixie_amd64.deb pigsty 1.3.2 717.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.2-1PGSTY~trixie_amd64.deb
 @ d13.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.1-2.pgdg13+1_amd64.deb pgdg 1.3.1 716.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.1-2.pgdg13+1_amd64.deb
 @ d13.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.1-1.pgdg13+1_amd64.deb pgdg 1.3.1 716.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.1-1.pgdg13+1_amd64.deb
+@ d13.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.3-1PGSTY~trixie_arm64.deb pigsty 1.3.3 659.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.3-1PGSTY~trixie_arm64.deb
 @ d13.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.2-1.pgdg13+1_arm64.deb pgdg 1.3.2 660.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.2-1.pgdg13+1_arm64.deb
-@ d13.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.2-1PGSTY~trixie_arm64.deb pigsty 1.3.2 658.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.2-1PGSTY~trixie_arm64.deb
 @ d13.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.1-2.pgdg13+1_arm64.deb pgdg 1.3.1 659.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.1-2.pgdg13+1_arm64.deb
 @ d13.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.1-1.pgdg13+1_arm64.deb pgdg 1.3.1 658.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.1-1.pgdg13+1_arm64.deb
-@ u22.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.2-1PGSTY~jammy_amd64.deb pigsty 1.3.2 666.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.2-1PGSTY~jammy_amd64.deb
+@ u22.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.3-1PGSTY~jammy_amd64.deb pigsty 1.3.3 667.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.3-1PGSTY~jammy_amd64.deb
 @ u22.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.2.0-2.pgdg22.04+1_amd64.deb pgdg 1.2.0 574.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.2.0-2.pgdg22.04+1_amd64.deb
-@ u22.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.2-1PGSTY~jammy_arm64.deb pigsty 1.3.2 660.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.2-1PGSTY~jammy_arm64.deb
+@ u22.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.3-1PGSTY~jammy_arm64.deb pigsty 1.3.3 656.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.3-1PGSTY~jammy_arm64.deb
 @ u22.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.2.0-2.pgdg22.04+1_arm64.deb pgdg 1.2.0 535.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.2.0-2.pgdg22.04+1_arm64.deb
+@ u24.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.3-1PGSTY~noble_amd64.deb pigsty 1.3.3 665.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.3-1PGSTY~noble_amd64.deb
 @ u24.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.2-1.pgdg24.04+1_amd64.deb pgdg 1.3.2 619.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.2-1.pgdg24.04+1_amd64.deb
-@ u24.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.2-1PGSTY~noble_amd64.deb pigsty 1.3.2 666.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.2-1PGSTY~noble_amd64.deb
 @ u24.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.1-2.pgdg24.04+1_amd64.deb pgdg 1.3.1 619.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.1-2.pgdg24.04+1_amd64.deb
 @ u24.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.1-1.pgdg24.04+1_amd64.deb pgdg 1.3.1 619.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.1-1.pgdg24.04+1_amd64.deb
+@ u24.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.3-1PGSTY~noble_arm64.deb pigsty 1.3.3 662.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.3-1PGSTY~noble_arm64.deb
 @ u24.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.2-1.pgdg24.04+1_arm64.deb pgdg 1.3.2 581.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.2-1.pgdg24.04+1_arm64.deb
-@ u24.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.2-1PGSTY~noble_arm64.deb pigsty 1.3.2 661.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.2-1PGSTY~noble_arm64.deb
 @ u24.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.1-2.pgdg24.04+1_arm64.deb pgdg 1.3.1 581.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.1-2.pgdg24.04+1_arm64.deb
 @ u24.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.1-1.pgdg24.04+1_arm64.deb pgdg 1.3.1 581.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.1-1.pgdg24.04+1_arm64.deb
+@ u26.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.3-1PGSTY~resolute_amd64.deb pigsty 1.3.3 662.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.3-1PGSTY~resolute_amd64.deb
 @ u26.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.2-1.pgdg26.04+1_amd64.deb pgdg 1.3.2 623.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.2-1.pgdg26.04+1_amd64.deb
-@ u26.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.2-1PGSTY~resolute_amd64.deb pigsty 1.3.2 661.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.2-1PGSTY~resolute_amd64.deb
 @ u26.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.1-2.pgdg26.04+1_amd64.deb pgdg 1.3.1 624.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.1-2.pgdg26.04+1_amd64.deb
 @ u26.x86_64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.1-1.pgdg26.04+1_amd64.deb pgdg 1.3.1 623.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.1-1.pgdg26.04+1_amd64.deb
+@ u26.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.3-1PGSTY~resolute_arm64.deb pigsty 1.3.3 650.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.3-1PGSTY~resolute_arm64.deb
 @ u26.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.2-1.pgdg26.04+1_arm64.deb pgdg 1.3.2 581.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.2-1.pgdg26.04+1_arm64.deb
-@ u26.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.2-1PGSTY~resolute_arm64.deb pigsty 1.3.2 649.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.2-1PGSTY~resolute_arm64.deb
 @ u26.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.1-2.pgdg26.04+1_arm64.deb pgdg 1.3.1 581.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.1-2.pgdg26.04+1_arm64.deb
 @ u26.aarch64 17 postgresql-17-mobilitydb postgresql-17-mobilitydb_1.3.1-1.pgdg26.04+1_arm64.deb pgdg 1.3.1 581.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-17-mobilitydb_1.3.1-1.pgdg26.04+1_arm64.deb
-@ el8.x86_64 16 mobilitydb_16 mobilitydb_16-1.3.2-1PGSTY.el8.x86_64.rpm pigsty 1.3.2 790.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/mobilitydb_16-1.3.2-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 16 mobilitydb_16 mobilitydb_16-1.3.2-1PGSTY.el8.aarch64.rpm pigsty 1.3.2 738.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/mobilitydb_16-1.3.2-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 mobilitydb_16 mobilitydb_16-1.3.2-1PGSTY.el9.x86_64.rpm pigsty 1.3.2 691.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/mobilitydb_16-1.3.2-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 mobilitydb_16 mobilitydb_16-1.3.2-1PGSTY.el9.aarch64.rpm pigsty 1.3.2 676.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/mobilitydb_16-1.3.2-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 mobilitydb_16 mobilitydb_16-1.3.2-1PGSTY.el10.x86_64.rpm pigsty 1.3.2 708.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/mobilitydb_16-1.3.2-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 mobilitydb_16 mobilitydb_16-1.3.2-1PGSTY.el10.aarch64.rpm pigsty 1.3.2 682.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/mobilitydb_16-1.3.2-1PGSTY.el10.aarch64.rpm
+@ el8.x86_64 16 mobilitydb_16 mobilitydb_16-1.3.3-1PGSTY.el8.x86_64.rpm pigsty 1.3.3 790.9KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/mobilitydb_16-1.3.3-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 16 mobilitydb_16 mobilitydb_16-1.3.3-1PGSTY.el8.aarch64.rpm pigsty 1.3.3 738.8KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/mobilitydb_16-1.3.3-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 16 mobilitydb_16 mobilitydb_16-1.3.3-1PGSTY.el9.x86_64.rpm pigsty 1.3.3 692.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/mobilitydb_16-1.3.3-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 mobilitydb_16 mobilitydb_16-1.3.3-1PGSTY.el9.aarch64.rpm pigsty 1.3.3 677.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/mobilitydb_16-1.3.3-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 mobilitydb_16 mobilitydb_16-1.3.3-1PGSTY.el10.x86_64.rpm pigsty 1.3.3 708.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/mobilitydb_16-1.3.3-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 mobilitydb_16 mobilitydb_16-1.3.3-1PGSTY.el10.aarch64.rpm pigsty 1.3.3 683.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/mobilitydb_16-1.3.3-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.3-1PGSTY~bookworm_amd64.deb pigsty 1.3.3 716.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.3-1PGSTY~bookworm_amd64.deb
 @ d12.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.2-1.pgdg12+1_amd64.deb pgdg 1.3.2 717.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.2-1.pgdg12+1_amd64.deb
-@ d12.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.2-1PGSTY~bookworm_amd64.deb pigsty 1.3.2 715.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.2-1PGSTY~bookworm_amd64.deb
 @ d12.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.1-2.pgdg12+1_amd64.deb pgdg 1.3.1 716.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.1-2.pgdg12+1_amd64.deb
 @ d12.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.1-1.pgdg12+1_amd64.deb pgdg 1.3.1 715.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.1-1.pgdg12+1_amd64.deb
+@ d12.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.3-1PGSTY~bookworm_arm64.deb pigsty 1.3.3 648.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.3-1PGSTY~bookworm_arm64.deb
 @ d12.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.2-1.pgdg12+1_arm64.deb pgdg 1.3.2 649.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.2-1.pgdg12+1_arm64.deb
-@ d12.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.2-1PGSTY~bookworm_arm64.deb pigsty 1.3.2 649.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.2-1PGSTY~bookworm_arm64.deb
 @ d12.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.1-2.pgdg12+1_arm64.deb pgdg 1.3.1 649.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.1-2.pgdg12+1_arm64.deb
 @ d12.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.1-1.pgdg12+1_arm64.deb pgdg 1.3.1 648.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.1-1.pgdg12+1_arm64.deb
+@ d13.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.3-1PGSTY~trixie_amd64.deb pigsty 1.3.3 715.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.3-1PGSTY~trixie_amd64.deb
 @ d13.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.2-1.pgdg13+1_amd64.deb pgdg 1.3.2 718.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.2-1.pgdg13+1_amd64.deb
-@ d13.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.2-1PGSTY~trixie_amd64.deb pigsty 1.3.2 716.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.2-1PGSTY~trixie_amd64.deb
 @ d13.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.1-2.pgdg13+1_amd64.deb pgdg 1.3.1 716.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.1-2.pgdg13+1_amd64.deb
 @ d13.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.1-1.pgdg13+1_amd64.deb pgdg 1.3.1 716.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.1-1.pgdg13+1_amd64.deb
+@ d13.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.3-1PGSTY~trixie_arm64.deb pigsty 1.3.3 658.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.3-1PGSTY~trixie_arm64.deb
 @ d13.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.2-1.pgdg13+1_arm64.deb pgdg 1.3.2 660.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.2-1.pgdg13+1_arm64.deb
-@ d13.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.2-1PGSTY~trixie_arm64.deb pigsty 1.3.2 659.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.2-1PGSTY~trixie_arm64.deb
 @ d13.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.1-2.pgdg13+1_arm64.deb pgdg 1.3.1 660.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.1-2.pgdg13+1_arm64.deb
 @ d13.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.1-1.pgdg13+1_arm64.deb pgdg 1.3.1 659.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.1-1.pgdg13+1_arm64.deb
-@ u22.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.2-1PGSTY~jammy_amd64.deb pigsty 1.3.2 667.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.2-1PGSTY~jammy_amd64.deb
+@ u22.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.3-1PGSTY~jammy_amd64.deb pigsty 1.3.3 667.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.3-1PGSTY~jammy_amd64.deb
 @ u22.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.2.0-2.pgdg22.04+1_amd64.deb pgdg 1.2.0 574.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.2.0-2.pgdg22.04+1_amd64.deb
-@ u22.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.2-1PGSTY~jammy_arm64.deb pigsty 1.3.2 657.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.2-1PGSTY~jammy_arm64.deb
+@ u22.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.3-1PGSTY~jammy_arm64.deb pigsty 1.3.3 656.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.3-1PGSTY~jammy_arm64.deb
 @ u22.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.2.0-2.pgdg22.04+1_arm64.deb pgdg 1.2.0 535.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.2.0-2.pgdg22.04+1_arm64.deb
+@ u24.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.3-1PGSTY~noble_amd64.deb pigsty 1.3.3 665.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.3-1PGSTY~noble_amd64.deb
 @ u24.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.2-1.pgdg24.04+1_amd64.deb pgdg 1.3.2 619.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.2-1.pgdg24.04+1_amd64.deb
-@ u24.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.2-1PGSTY~noble_amd64.deb pigsty 1.3.2 664.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.2-1PGSTY~noble_amd64.deb
 @ u24.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.1-2.pgdg24.04+1_amd64.deb pgdg 1.3.1 619.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.1-2.pgdg24.04+1_amd64.deb
 @ u24.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.1-1.pgdg24.04+1_amd64.deb pgdg 1.3.1 618.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.1-1.pgdg24.04+1_amd64.deb
+@ u24.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.3-1PGSTY~noble_arm64.deb pigsty 1.3.3 662.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.3-1PGSTY~noble_arm64.deb
 @ u24.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.2-1.pgdg24.04+1_arm64.deb pgdg 1.3.2 581.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.2-1.pgdg24.04+1_arm64.deb
-@ u24.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.2-1PGSTY~noble_arm64.deb pigsty 1.3.2 661.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.2-1PGSTY~noble_arm64.deb
 @ u24.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.1-2.pgdg24.04+1_arm64.deb pgdg 1.3.1 581.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.1-2.pgdg24.04+1_arm64.deb
 @ u24.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.1-1.pgdg24.04+1_arm64.deb pgdg 1.3.1 581.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.1-1.pgdg24.04+1_arm64.deb
+@ u26.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.3-1PGSTY~resolute_amd64.deb pigsty 1.3.3 663.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.3-1PGSTY~resolute_amd64.deb
 @ u26.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.2-1.pgdg26.04+1_amd64.deb pgdg 1.3.2 623.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.2-1.pgdg26.04+1_amd64.deb
-@ u26.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.2-1PGSTY~resolute_amd64.deb pigsty 1.3.2 661.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.2-1PGSTY~resolute_amd64.deb
 @ u26.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.1-2.pgdg26.04+1_amd64.deb pgdg 1.3.1 622.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.1-2.pgdg26.04+1_amd64.deb
 @ u26.x86_64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.1-1.pgdg26.04+1_amd64.deb pgdg 1.3.1 623.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.1-1.pgdg26.04+1_amd64.deb
+@ u26.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.3-1PGSTY~resolute_arm64.deb pigsty 1.3.3 650.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.3-1PGSTY~resolute_arm64.deb
 @ u26.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.2-1.pgdg26.04+1_arm64.deb pgdg 1.3.2 581.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.2-1.pgdg26.04+1_arm64.deb
-@ u26.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.2-1PGSTY~resolute_arm64.deb pigsty 1.3.2 649.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.2-1PGSTY~resolute_arm64.deb
 @ u26.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.1-2.pgdg26.04+1_arm64.deb pgdg 1.3.1 581.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.1-2.pgdg26.04+1_arm64.deb
 @ u26.aarch64 16 postgresql-16-mobilitydb postgresql-16-mobilitydb_1.3.1-1.pgdg26.04+1_arm64.deb pgdg 1.3.1 582.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-16-mobilitydb_1.3.1-1.pgdg26.04+1_arm64.deb
-@ el8.x86_64 15 mobilitydb_15 mobilitydb_15-1.3.2-1PGSTY.el8.x86_64.rpm pigsty 1.3.2 789.7KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/mobilitydb_15-1.3.2-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 15 mobilitydb_15 mobilitydb_15-1.3.2-1PGSTY.el8.aarch64.rpm pigsty 1.3.2 737.9KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/mobilitydb_15-1.3.2-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 mobilitydb_15 mobilitydb_15-1.3.2-1PGSTY.el9.x86_64.rpm pigsty 1.3.2 691.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/mobilitydb_15-1.3.2-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 mobilitydb_15 mobilitydb_15-1.3.2-1PGSTY.el9.aarch64.rpm pigsty 1.3.2 676.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/mobilitydb_15-1.3.2-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 mobilitydb_15 mobilitydb_15-1.3.2-1PGSTY.el10.x86_64.rpm pigsty 1.3.2 707.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/mobilitydb_15-1.3.2-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 mobilitydb_15 mobilitydb_15-1.3.2-1PGSTY.el10.aarch64.rpm pigsty 1.3.2 682.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/mobilitydb_15-1.3.2-1PGSTY.el10.aarch64.rpm
+@ el8.x86_64 15 mobilitydb_15 mobilitydb_15-1.3.3-1PGSTY.el8.x86_64.rpm pigsty 1.3.3 790.4KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/mobilitydb_15-1.3.3-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 15 mobilitydb_15 mobilitydb_15-1.3.3-1PGSTY.el8.aarch64.rpm pigsty 1.3.3 738.4KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/mobilitydb_15-1.3.3-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 15 mobilitydb_15 mobilitydb_15-1.3.3-1PGSTY.el9.x86_64.rpm pigsty 1.3.3 691.9KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/mobilitydb_15-1.3.3-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 mobilitydb_15 mobilitydb_15-1.3.3-1PGSTY.el9.aarch64.rpm pigsty 1.3.3 677.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/mobilitydb_15-1.3.3-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 mobilitydb_15 mobilitydb_15-1.3.3-1PGSTY.el10.x86_64.rpm pigsty 1.3.3 707.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/mobilitydb_15-1.3.3-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 mobilitydb_15 mobilitydb_15-1.3.3-1PGSTY.el10.aarch64.rpm pigsty 1.3.3 683.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/mobilitydb_15-1.3.3-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.3-1PGSTY~bookworm_amd64.deb pigsty 1.3.3 716.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.3-1PGSTY~bookworm_amd64.deb
 @ d12.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.2-1.pgdg12+1_amd64.deb pgdg 1.3.2 716.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.2-1.pgdg12+1_amd64.deb
-@ d12.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.2-1PGSTY~bookworm_amd64.deb pigsty 1.3.2 715.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.2-1PGSTY~bookworm_amd64.deb
 @ d12.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.1-2.pgdg12+1_amd64.deb pgdg 1.3.1 716.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.1-2.pgdg12+1_amd64.deb
 @ d12.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.1-1.pgdg12+1_amd64.deb pgdg 1.3.1 715.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.1-1.pgdg12+1_amd64.deb
+@ d12.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.3-1PGSTY~bookworm_arm64.deb pigsty 1.3.3 648.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.3-1PGSTY~bookworm_arm64.deb
 @ d12.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.2-1.pgdg12+1_arm64.deb pgdg 1.3.2 649.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.2-1.pgdg12+1_arm64.deb
-@ d12.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.2-1PGSTY~bookworm_arm64.deb pigsty 1.3.2 648.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.2-1PGSTY~bookworm_arm64.deb
 @ d12.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.1-2.pgdg12+1_arm64.deb pgdg 1.3.1 649.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.1-2.pgdg12+1_arm64.deb
 @ d12.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.1-1.pgdg12+1_arm64.deb pgdg 1.3.1 648.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.1-1.pgdg12+1_arm64.deb
+@ d13.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.3-1PGSTY~trixie_amd64.deb pigsty 1.3.3 717.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.3-1PGSTY~trixie_amd64.deb
 @ d13.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.2-1.pgdg13+1_amd64.deb pgdg 1.3.2 717.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.2-1.pgdg13+1_amd64.deb
-@ d13.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.2-1PGSTY~trixie_amd64.deb pigsty 1.3.2 716.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.2-1PGSTY~trixie_amd64.deb
 @ d13.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.1-2.pgdg13+1_amd64.deb pgdg 1.3.1 717.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.1-2.pgdg13+1_amd64.deb
 @ d13.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.1-1.pgdg13+1_amd64.deb pgdg 1.3.1 717.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.1-1.pgdg13+1_amd64.deb
+@ d13.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.3-1PGSTY~trixie_arm64.deb pigsty 1.3.3 659.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.3-1PGSTY~trixie_arm64.deb
 @ d13.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.2-1.pgdg13+1_arm64.deb pgdg 1.3.2 659.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.2-1.pgdg13+1_arm64.deb
-@ d13.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.2-1PGSTY~trixie_arm64.deb pigsty 1.3.2 659.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.2-1PGSTY~trixie_arm64.deb
 @ d13.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.1-2.pgdg13+1_arm64.deb pgdg 1.3.1 659.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.1-2.pgdg13+1_arm64.deb
 @ d13.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.1-1.pgdg13+1_arm64.deb pgdg 1.3.1 659.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.1-1.pgdg13+1_arm64.deb
-@ u22.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.2-1PGSTY~jammy_amd64.deb pigsty 1.3.2 667.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.2-1PGSTY~jammy_amd64.deb
+@ u22.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.3-1PGSTY~jammy_amd64.deb pigsty 1.3.3 667.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.3-1PGSTY~jammy_amd64.deb
 @ u22.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.2.0-2.pgdg22.04+1_amd64.deb pgdg 1.2.0 573.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.2.0-2.pgdg22.04+1_amd64.deb
-@ u22.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.2-1PGSTY~jammy_arm64.deb pigsty 1.3.2 662.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.2-1PGSTY~jammy_arm64.deb
+@ u22.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.3-1PGSTY~jammy_arm64.deb pigsty 1.3.3 656.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.3-1PGSTY~jammy_arm64.deb
 @ u22.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.2.0-2.pgdg22.04+1_arm64.deb pgdg 1.2.0 536.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.2.0-2.pgdg22.04+1_arm64.deb
+@ u24.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.3-1PGSTY~noble_amd64.deb pigsty 1.3.3 663.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.3-1PGSTY~noble_amd64.deb
 @ u24.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.2-1.pgdg24.04+1_amd64.deb pgdg 1.3.2 619.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.2-1.pgdg24.04+1_amd64.deb
-@ u24.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.2-1PGSTY~noble_amd64.deb pigsty 1.3.2 664.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.2-1PGSTY~noble_amd64.deb
 @ u24.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.1-2.pgdg24.04+1_amd64.deb pgdg 1.3.1 618.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.1-2.pgdg24.04+1_amd64.deb
 @ u24.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.1-1.pgdg24.04+1_amd64.deb pgdg 1.3.1 618.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.1-1.pgdg24.04+1_amd64.deb
+@ u24.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.3-1PGSTY~noble_arm64.deb pigsty 1.3.3 653.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.3-1PGSTY~noble_arm64.deb
 @ u24.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.2-1.pgdg24.04+1_arm64.deb pgdg 1.3.2 582.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.2-1.pgdg24.04+1_arm64.deb
-@ u24.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.2-1PGSTY~noble_arm64.deb pigsty 1.3.2 662.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.2-1PGSTY~noble_arm64.deb
 @ u24.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.1-2.pgdg24.04+1_arm64.deb pgdg 1.3.1 581.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.1-2.pgdg24.04+1_arm64.deb
 @ u24.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.1-1.pgdg24.04+1_arm64.deb pgdg 1.3.1 581.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.1-1.pgdg24.04+1_arm64.deb
+@ u26.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.3-1PGSTY~resolute_amd64.deb pigsty 1.3.3 661.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.3-1PGSTY~resolute_amd64.deb
 @ u26.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.2-1.pgdg26.04+1_amd64.deb pgdg 1.3.2 623.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.2-1.pgdg26.04+1_amd64.deb
-@ u26.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.2-1PGSTY~resolute_amd64.deb pigsty 1.3.2 661.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.2-1PGSTY~resolute_amd64.deb
 @ u26.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.1-2.pgdg26.04+1_amd64.deb pgdg 1.3.1 622.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.1-2.pgdg26.04+1_amd64.deb
 @ u26.x86_64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.1-1.pgdg26.04+1_amd64.deb pgdg 1.3.1 622.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.1-1.pgdg26.04+1_amd64.deb
+@ u26.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.3-1PGSTY~resolute_arm64.deb pigsty 1.3.3 650.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.3-1PGSTY~resolute_arm64.deb
 @ u26.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.2-1.pgdg26.04+1_arm64.deb pgdg 1.3.2 584.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.2-1.pgdg26.04+1_arm64.deb
-@ u26.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.2-1PGSTY~resolute_arm64.deb pigsty 1.3.2 649.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.2-1PGSTY~resolute_arm64.deb
 @ u26.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.1-2.pgdg26.04+1_arm64.deb pgdg 1.3.1 581.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.1-2.pgdg26.04+1_arm64.deb
 @ u26.aarch64 15 postgresql-15-mobilitydb postgresql-15-mobilitydb_1.3.1-1.pgdg26.04+1_arm64.deb pgdg 1.3.1 581.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/m/mobilitydb/postgresql-15-mobilitydb_1.3.1-1.pgdg26.04+1_arm64.deb
 {{< /pgext_matrix >}}
@@ -304,19 +304,22 @@ apt install -y postgresql-15-mobilitydb   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'postgis-3';
+shared_preload_libraries = 'postgis-3'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION mobilitydb CASCADE;  -- 依赖: postgis
+CREATE EXTENSION "mobilitydb" CASCADE;  -- 依赖: postgis
 ```
 
 ## 用法
 
 来源：
+
+- [1.3.3 release](https://github.com/MobilityDB/MobilityDB/releases/tag/v1.3.3)
+- [mobilitydb--1.3.2--1.3.3.sql](https://github.com/MobilityDB/MobilityDB/blob/8c8e047114e05baccdcfadf00e08d42b45347a7f/mobilitydb/sql/mobilitydb--1.3.2--1.3.3.sql)
 
 - [1.3.2 发布说明](https://github.com/MobilityDB/MobilityDB/releases/tag/v1.3.2)
 - [1.3.1 至 1.3.2 SQL 迁移](https://github.com/MobilityDB/MobilityDB/blob/v1.3.2/mobilitydb/sql/mobilitydb--1.3.1--1.3.2.sql)
@@ -327,7 +330,7 @@ CREATE EXTENSION mobilitydb CASCADE;  -- 依赖: postgis
 - [1.3.1 发布与升级说明](https://github.com/MobilityDB/MobilityDB/releases/tag/v1.3.1)
 - [1.3.0 至 1.3.1 SQL 迁移](https://github.com/MobilityDB/MobilityDB/blob/v1.3.1/mobilitydb/sql/mobilitydb--1.3.0--1.3.1.sql)
 
-`mobilitydb` 1.3.2 为 PostgreSQL 与 PostGIS 增加时态值和移动对象轨迹，可存储随时间变化的属性、还原指定时刻的位置，并为时空边界建立索引。1.3.2 修正了日期跨度集合的求交结果，并修复在 PostgreSQL 18.7 及同期小版本上的扩展安装问题。
+`mobilitydb` 1.3.3 为 PostgreSQL 与 PostGIS 增加时态值和移动对象轨迹，可存储随时间变化的属性、还原指定时刻的位置，并为时空边界建立索引。1.3.2 修正了日期跨度集合的求交结果，并修复在 PostgreSQL 18.7 及同期小版本上的扩展安装问题。
 
 ### 启用扩展
 
@@ -394,10 +397,12 @@ WHERE trip && stbox(
 
 ### 升级与安全边界
 
+1.3.3 修复 PostgreSQL 19 编译、时态聚合合并时未释放的内存、GiST 排除约束检查，以及位姿 x 坐标最大值计算。SQL 接口与 1.3.2 相同，所提供的升级脚本只推进扩展版本。
+
 安装新动态库与 SQL 文件后，在每个数据库执行更新：
 
 ```sql
-ALTER EXTENSION mobilitydb UPDATE TO '1.3.2';
+ALTER EXTENSION mobilitydb UPDATE TO '1.3.3';
 SELECT extversion FROM pg_extension WHERE extname = 'mobilitydb';
 ```
 

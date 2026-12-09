@@ -49,7 +49,7 @@ weight: 5980
 > **提示**：这是 PostgreSQL 内核自带的 contrib 扩展
 
 ```sql
-CREATE EXTENSION amcheck;
+CREATE EXTENSION "amcheck";
 ```
 
 

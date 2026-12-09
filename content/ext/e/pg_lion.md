@@ -184,7 +184,7 @@ apt install -y postgresql-16-pg-lion   # PG 16
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_lion;
+CREATE EXTENSION "pg_lion";
 ```
 
 ## 用法

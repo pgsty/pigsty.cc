@@ -106,6 +106,70 @@ weight: 2958
 | u24.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 20260212 1 | AVAIL PIGSTY 20260212 1 | AVAIL PIGSTY 20260212 1 | AVAIL PIGSTY 20260212 1 |
 | u26.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 20260212 1 | AVAIL PIGSTY 20260212 1 | AVAIL PIGSTY 20260212 1 | AVAIL PIGSTY 20260212 1 |
 | u26.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 20260212 1 | AVAIL PIGSTY 20260212 1 | AVAIL PIGSTY 20260212 1 | AVAIL PIGSTY 20260212 1 |
+@ el8.x86_64 18 omnigres_18 omnigres_18-20260212-1PGSTY.el8.x86_64.rpm pigsty 20260212 3.9MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/omnigres_18-20260212-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 18 omnigres_18 omnigres_18-20260212-1PGSTY.el8.aarch64.rpm pigsty 20260212 3.6MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/omnigres_18-20260212-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 18 omnigres_18 omnigres_18-20260212-1PGSTY.el9.x86_64.rpm pigsty 20260212 3.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/omnigres_18-20260212-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 omnigres_18 omnigres_18-20260212-1PGSTY.el9.aarch64.rpm pigsty 20260212 3.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/omnigres_18-20260212-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 omnigres_18 omnigres_18-20260212-1PGSTY.el10.x86_64.rpm pigsty 20260212 3.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/omnigres_18-20260212-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 omnigres_18 omnigres_18-20260212-1PGSTY.el10.aarch64.rpm pigsty 20260212 3.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/omnigres_18-20260212-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-omnigres postgresql-18-omnigres_20260212-1PGSTY~bookworm_amd64.deb pigsty 20260212 2.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/o/omnigres/postgresql-18-omnigres_20260212-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-omnigres postgresql-18-omnigres_20260212-1PGSTY~bookworm_arm64.deb pigsty 20260212 2.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/o/omnigres/postgresql-18-omnigres_20260212-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-omnigres postgresql-18-omnigres_20260212-1PGSTY~trixie_amd64.deb pigsty 20260212 2.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/o/omnigres/postgresql-18-omnigres_20260212-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-omnigres postgresql-18-omnigres_20260212-1PGSTY~trixie_arm64.deb pigsty 20260212 2.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/o/omnigres/postgresql-18-omnigres_20260212-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-omnigres postgresql-18-omnigres_20260212-1PGSTY~jammy_amd64.deb pigsty 20260212 2.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/o/omnigres/postgresql-18-omnigres_20260212-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-omnigres postgresql-18-omnigres_20260212-1PGSTY~jammy_arm64.deb pigsty 20260212 2.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/o/omnigres/postgresql-18-omnigres_20260212-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-omnigres postgresql-18-omnigres_20260212-1PGSTY~noble_amd64.deb pigsty 20260212 3.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/o/omnigres/postgresql-18-omnigres_20260212-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-omnigres postgresql-18-omnigres_20260212-1PGSTY~noble_arm64.deb pigsty 20260212 2.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/o/omnigres/postgresql-18-omnigres_20260212-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-omnigres postgresql-18-omnigres_20260212-1PGSTY~resolute_amd64.deb pigsty 20260212 3.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/o/omnigres/postgresql-18-omnigres_20260212-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-omnigres postgresql-18-omnigres_20260212-1PGSTY~resolute_arm64.deb pigsty 20260212 3.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/o/omnigres/postgresql-18-omnigres_20260212-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 17 omnigres_17 omnigres_17-20260212-1PGSTY.el8.x86_64.rpm pigsty 20260212 3.9MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/omnigres_17-20260212-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 17 omnigres_17 omnigres_17-20260212-1PGSTY.el8.aarch64.rpm pigsty 20260212 3.6MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/omnigres_17-20260212-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 17 omnigres_17 omnigres_17-20260212-1PGSTY.el9.x86_64.rpm pigsty 20260212 3.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/omnigres_17-20260212-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 omnigres_17 omnigres_17-20260212-1PGSTY.el9.aarch64.rpm pigsty 20260212 3.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/omnigres_17-20260212-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 omnigres_17 omnigres_17-20260212-1PGSTY.el10.x86_64.rpm pigsty 20260212 3.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/omnigres_17-20260212-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 omnigres_17 omnigres_17-20260212-1PGSTY.el10.aarch64.rpm pigsty 20260212 3.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/omnigres_17-20260212-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-omnigres postgresql-17-omnigres_20260212-1PGSTY~bookworm_amd64.deb pigsty 20260212 2.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/o/omnigres/postgresql-17-omnigres_20260212-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-omnigres postgresql-17-omnigres_20260212-1PGSTY~bookworm_arm64.deb pigsty 20260212 2.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/o/omnigres/postgresql-17-omnigres_20260212-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-omnigres postgresql-17-omnigres_20260212-1PGSTY~trixie_amd64.deb pigsty 20260212 2.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/o/omnigres/postgresql-17-omnigres_20260212-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-omnigres postgresql-17-omnigres_20260212-1PGSTY~trixie_arm64.deb pigsty 20260212 2.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/o/omnigres/postgresql-17-omnigres_20260212-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-omnigres postgresql-17-omnigres_20260212-1PGSTY~jammy_amd64.deb pigsty 20260212 2.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/o/omnigres/postgresql-17-omnigres_20260212-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-omnigres postgresql-17-omnigres_20260212-1PGSTY~jammy_arm64.deb pigsty 20260212 2.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/o/omnigres/postgresql-17-omnigres_20260212-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-omnigres postgresql-17-omnigres_20260212-1PGSTY~noble_amd64.deb pigsty 20260212 3.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/o/omnigres/postgresql-17-omnigres_20260212-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-omnigres postgresql-17-omnigres_20260212-1PGSTY~noble_arm64.deb pigsty 20260212 2.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/o/omnigres/postgresql-17-omnigres_20260212-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-omnigres postgresql-17-omnigres_20260212-1PGSTY~resolute_amd64.deb pigsty 20260212 3.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/o/omnigres/postgresql-17-omnigres_20260212-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-omnigres postgresql-17-omnigres_20260212-1PGSTY~resolute_arm64.deb pigsty 20260212 3.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/o/omnigres/postgresql-17-omnigres_20260212-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 16 omnigres_16 omnigres_16-20260212-1PGSTY.el8.x86_64.rpm pigsty 20260212 3.9MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/omnigres_16-20260212-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 16 omnigres_16 omnigres_16-20260212-1PGSTY.el8.aarch64.rpm pigsty 20260212 3.6MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/omnigres_16-20260212-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 16 omnigres_16 omnigres_16-20260212-1PGSTY.el9.x86_64.rpm pigsty 20260212 3.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/omnigres_16-20260212-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 omnigres_16 omnigres_16-20260212-1PGSTY.el9.aarch64.rpm pigsty 20260212 3.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/omnigres_16-20260212-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 omnigres_16 omnigres_16-20260212-1PGSTY.el10.x86_64.rpm pigsty 20260212 3.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/omnigres_16-20260212-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 omnigres_16 omnigres_16-20260212-1PGSTY.el10.aarch64.rpm pigsty 20260212 3.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/omnigres_16-20260212-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-omnigres postgresql-16-omnigres_20260212-1PGSTY~bookworm_amd64.deb pigsty 20260212 2.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/o/omnigres/postgresql-16-omnigres_20260212-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-omnigres postgresql-16-omnigres_20260212-1PGSTY~bookworm_arm64.deb pigsty 20260212 2.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/o/omnigres/postgresql-16-omnigres_20260212-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-omnigres postgresql-16-omnigres_20260212-1PGSTY~trixie_amd64.deb pigsty 20260212 2.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/o/omnigres/postgresql-16-omnigres_20260212-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-omnigres postgresql-16-omnigres_20260212-1PGSTY~trixie_arm64.deb pigsty 20260212 2.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/o/omnigres/postgresql-16-omnigres_20260212-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-omnigres postgresql-16-omnigres_20260212-1PGSTY~jammy_amd64.deb pigsty 20260212 2.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/o/omnigres/postgresql-16-omnigres_20260212-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-omnigres postgresql-16-omnigres_20260212-1PGSTY~jammy_arm64.deb pigsty 20260212 2.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/o/omnigres/postgresql-16-omnigres_20260212-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-omnigres postgresql-16-omnigres_20260212-1PGSTY~noble_amd64.deb pigsty 20260212 3.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/o/omnigres/postgresql-16-omnigres_20260212-1PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-omnigres postgresql-16-omnigres_20260212-1PGSTY~noble_arm64.deb pigsty 20260212 2.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/o/omnigres/postgresql-16-omnigres_20260212-1PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-omnigres postgresql-16-omnigres_20260212-1PGSTY~resolute_amd64.deb pigsty 20260212 3.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/o/omnigres/postgresql-16-omnigres_20260212-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-omnigres postgresql-16-omnigres_20260212-1PGSTY~resolute_arm64.deb pigsty 20260212 3.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/o/omnigres/postgresql-16-omnigres_20260212-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 15 omnigres_15 omnigres_15-20260212-1PGSTY.el8.x86_64.rpm pigsty 20260212 3.9MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/omnigres_15-20260212-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 15 omnigres_15 omnigres_15-20260212-1PGSTY.el8.aarch64.rpm pigsty 20260212 3.6MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/omnigres_15-20260212-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 15 omnigres_15 omnigres_15-20260212-1PGSTY.el9.x86_64.rpm pigsty 20260212 3.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/omnigres_15-20260212-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 omnigres_15 omnigres_15-20260212-1PGSTY.el9.aarch64.rpm pigsty 20260212 3.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/omnigres_15-20260212-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 omnigres_15 omnigres_15-20260212-1PGSTY.el10.x86_64.rpm pigsty 20260212 3.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/omnigres_15-20260212-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 omnigres_15 omnigres_15-20260212-1PGSTY.el10.aarch64.rpm pigsty 20260212 3.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/omnigres_15-20260212-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-omnigres postgresql-15-omnigres_20260212-1PGSTY~bookworm_amd64.deb pigsty 20260212 2.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/o/omnigres/postgresql-15-omnigres_20260212-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-omnigres postgresql-15-omnigres_20260212-1PGSTY~bookworm_arm64.deb pigsty 20260212 2.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/o/omnigres/postgresql-15-omnigres_20260212-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-omnigres postgresql-15-omnigres_20260212-1PGSTY~trixie_amd64.deb pigsty 20260212 2.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/o/omnigres/postgresql-15-omnigres_20260212-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-omnigres postgresql-15-omnigres_20260212-1PGSTY~trixie_arm64.deb pigsty 20260212 2.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/o/omnigres/postgresql-15-omnigres_20260212-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-omnigres postgresql-15-omnigres_20260212-1PGSTY~jammy_amd64.deb pigsty 20260212 2.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/o/omnigres/postgresql-15-omnigres_20260212-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-omnigres postgresql-15-omnigres_20260212-1PGSTY~jammy_arm64.deb pigsty 20260212 2.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/o/omnigres/postgresql-15-omnigres_20260212-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-omnigres postgresql-15-omnigres_20260212-1PGSTY~noble_amd64.deb pigsty 20260212 3.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/o/omnigres/postgresql-15-omnigres_20260212-1PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-omnigres postgresql-15-omnigres_20260212-1PGSTY~noble_arm64.deb pigsty 20260212 2.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/o/omnigres/postgresql-15-omnigres_20260212-1PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-omnigres postgresql-15-omnigres_20260212-1PGSTY~resolute_amd64.deb pigsty 20260212 3.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/o/omnigres/postgresql-15-omnigres_20260212-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-omnigres postgresql-15-omnigres_20260212-1PGSTY~resolute_arm64.deb pigsty 20260212 3.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/o/omnigres/postgresql-15-omnigres_20260212-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -156,7 +220,7 @@ apt install -y postgresql-15-omnigres   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION omni_os;
+CREATE EXTENSION "omni_os";
 ```
 
 

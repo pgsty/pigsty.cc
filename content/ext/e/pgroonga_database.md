@@ -39,7 +39,7 @@ weight: 2111
 {.ext-table .ext-table--rel}
 
 
-> Bundled with PGroonga 4.1.0; EL9 4PGSTY needs groonga-libs >=16.1.5-1PGSTY.el9; EL8/10 use 2PGSTY.
+> Bundled with PGroonga. PG15-19 packages require Groonga >=16.1.8 (Debian 12: >=16.0.5).
 
 
 ## 版本
@@ -70,6 +70,84 @@ weight: 2111
 | u24.aarch64 | AVAIL PIGSTY 4.1.0 1 | AVAIL PIGSTY 4.1.0 1 | AVAIL PIGSTY 4.1.0 1 | AVAIL PIGSTY 4.1.0 1 | AVAIL PIGSTY 4.1.0 1 |
 | u26.x86_64 | AVAIL PIGSTY 4.1.0 1 | AVAIL PIGSTY 4.1.0 1 | AVAIL PIGSTY 4.1.0 1 | AVAIL PIGSTY 4.1.0 1 | AVAIL PIGSTY 4.1.0 1 |
 | u26.aarch64 | AVAIL PIGSTY 4.1.0 1 | AVAIL PIGSTY 4.1.0 1 | AVAIL PIGSTY 4.1.0 1 | AVAIL PIGSTY 4.1.0 1 | AVAIL PIGSTY 4.1.0 1 |
+@ el9.x86_64 19 pgroonga_19 pgroonga_19-4.1.0-5PGSTY.el9.x86_64.rpm pigsty 4.1.0 248.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgroonga_19-4.1.0-5PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pgroonga_19 pgroonga_19-4.1.0-5PGSTY.el9.aarch64.rpm pigsty 4.1.0 240.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgroonga_19-4.1.0-5PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pgroonga_19 pgroonga_19-4.1.0-3PGSTY.el10.x86_64.rpm pigsty 4.1.0 250.9KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgroonga_19-4.1.0-3PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pgroonga_19 pgroonga_19-4.1.0-3PGSTY.el10.aarch64.rpm pigsty 4.1.0 240.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgroonga_19-4.1.0-3PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pgroonga postgresql-19-pgroonga_4.1.0-1PGSTY~bookworm_amd64.deb pigsty 4.1.0 181.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgroonga/postgresql-19-pgroonga_4.1.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pgroonga postgresql-19-pgroonga_4.1.0-1PGSTY~bookworm_arm64.deb pigsty 4.1.0 163.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgroonga/postgresql-19-pgroonga_4.1.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pgroonga postgresql-19-pgroonga_4.1.0-2PGSTY~trixie_amd64.deb pigsty 4.1.0 183.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgroonga/postgresql-19-pgroonga_4.1.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pgroonga postgresql-19-pgroonga_4.1.0-2PGSTY~trixie_arm64.deb pigsty 4.1.0 164.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgroonga/postgresql-19-pgroonga_4.1.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pgroonga postgresql-19-pgroonga_4.1.0-2PGSTY~jammy_amd64.deb pigsty 4.1.0 198.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgroonga/postgresql-19-pgroonga_4.1.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pgroonga postgresql-19-pgroonga_4.1.0-2PGSTY~jammy_arm64.deb pigsty 4.1.0 190.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgroonga/postgresql-19-pgroonga_4.1.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pgroonga postgresql-19-pgroonga_4.1.0-2PGSTY~noble_amd64.deb pigsty 4.1.0 192.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgroonga/postgresql-19-pgroonga_4.1.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pgroonga postgresql-19-pgroonga_4.1.0-2PGSTY~noble_arm64.deb pigsty 4.1.0 185.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgroonga/postgresql-19-pgroonga_4.1.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pgroonga postgresql-19-pgroonga_4.1.0-2PGSTY~resolute_amd64.deb pigsty 4.1.0 194.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgroonga/postgresql-19-pgroonga_4.1.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pgroonga postgresql-19-pgroonga_4.1.0-2PGSTY~resolute_arm64.deb pigsty 4.1.0 184.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgroonga/postgresql-19-pgroonga_4.1.0-2PGSTY~resolute_arm64.deb
+@ el8.x86_64 18 pgroonga_18 pgroonga_18-4.1.0-3PGSTY.el8.x86_64.rpm pigsty 4.1.0 247.9KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgroonga_18-4.1.0-3PGSTY.el8.x86_64.rpm
+@ el8.aarch64 18 pgroonga_18 pgroonga_18-4.1.0-3PGSTY.el8.aarch64.rpm pigsty 4.1.0 226.5KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgroonga_18-4.1.0-3PGSTY.el8.aarch64.rpm
+@ el9.x86_64 18 pgroonga_18 pgroonga_18-4.1.0-5PGSTY.el9.x86_64.rpm pigsty 4.1.0 247.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgroonga_18-4.1.0-5PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pgroonga_18 pgroonga_18-4.1.0-5PGSTY.el9.aarch64.rpm pigsty 4.1.0 240.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgroonga_18-4.1.0-5PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pgroonga_18 pgroonga_18-4.1.0-3PGSTY.el10.x86_64.rpm pigsty 4.1.0 250.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgroonga_18-4.1.0-3PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pgroonga_18 pgroonga_18-4.1.0-3PGSTY.el10.aarch64.rpm pigsty 4.1.0 241.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgroonga_18-4.1.0-3PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pgroonga postgresql-18-pgroonga_4.1.0-1PGSTY~bookworm_amd64.deb pigsty 4.1.0 182.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgroonga/postgresql-18-pgroonga_4.1.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pgroonga postgresql-18-pgroonga_4.1.0-1PGSTY~bookworm_arm64.deb pigsty 4.1.0 163.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgroonga/postgresql-18-pgroonga_4.1.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pgroonga postgresql-18-pgroonga_4.1.0-2PGSTY~trixie_amd64.deb pigsty 4.1.0 182.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgroonga/postgresql-18-pgroonga_4.1.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pgroonga postgresql-18-pgroonga_4.1.0-2PGSTY~trixie_arm64.deb pigsty 4.1.0 164.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgroonga/postgresql-18-pgroonga_4.1.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pgroonga postgresql-18-pgroonga_4.1.0-2PGSTY~jammy_amd64.deb pigsty 4.1.0 197.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgroonga/postgresql-18-pgroonga_4.1.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pgroonga postgresql-18-pgroonga_4.1.0-2PGSTY~jammy_arm64.deb pigsty 4.1.0 190.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgroonga/postgresql-18-pgroonga_4.1.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pgroonga postgresql-18-pgroonga_4.1.0-2PGSTY~noble_amd64.deb pigsty 4.1.0 192.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgroonga/postgresql-18-pgroonga_4.1.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pgroonga postgresql-18-pgroonga_4.1.0-2PGSTY~noble_arm64.deb pigsty 4.1.0 186.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgroonga/postgresql-18-pgroonga_4.1.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pgroonga postgresql-18-pgroonga_4.1.0-2PGSTY~resolute_amd64.deb pigsty 4.1.0 194.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgroonga/postgresql-18-pgroonga_4.1.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pgroonga postgresql-18-pgroonga_4.1.0-2PGSTY~resolute_arm64.deb pigsty 4.1.0 184.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgroonga/postgresql-18-pgroonga_4.1.0-2PGSTY~resolute_arm64.deb
+@ el8.x86_64 17 pgroonga_17 pgroonga_17-4.1.0-3PGSTY.el8.x86_64.rpm pigsty 4.1.0 248.0KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgroonga_17-4.1.0-3PGSTY.el8.x86_64.rpm
+@ el8.aarch64 17 pgroonga_17 pgroonga_17-4.1.0-3PGSTY.el8.aarch64.rpm pigsty 4.1.0 226.5KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgroonga_17-4.1.0-3PGSTY.el8.aarch64.rpm
+@ el9.x86_64 17 pgroonga_17 pgroonga_17-4.1.0-5PGSTY.el9.x86_64.rpm pigsty 4.1.0 247.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgroonga_17-4.1.0-5PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pgroonga_17 pgroonga_17-4.1.0-5PGSTY.el9.aarch64.rpm pigsty 4.1.0 239.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgroonga_17-4.1.0-5PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pgroonga_17 pgroonga_17-4.1.0-3PGSTY.el10.x86_64.rpm pigsty 4.1.0 250.9KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgroonga_17-4.1.0-3PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pgroonga_17 pgroonga_17-4.1.0-3PGSTY.el10.aarch64.rpm pigsty 4.1.0 241.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgroonga_17-4.1.0-3PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pgroonga postgresql-17-pgroonga_4.1.0-1PGSTY~bookworm_amd64.deb pigsty 4.1.0 181.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgroonga/postgresql-17-pgroonga_4.1.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pgroonga postgresql-17-pgroonga_4.1.0-1PGSTY~bookworm_arm64.deb pigsty 4.1.0 163.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgroonga/postgresql-17-pgroonga_4.1.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pgroonga postgresql-17-pgroonga_4.1.0-2PGSTY~trixie_amd64.deb pigsty 4.1.0 182.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgroonga/postgresql-17-pgroonga_4.1.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pgroonga postgresql-17-pgroonga_4.1.0-2PGSTY~trixie_arm64.deb pigsty 4.1.0 164.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgroonga/postgresql-17-pgroonga_4.1.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pgroonga postgresql-17-pgroonga_4.1.0-2PGSTY~jammy_amd64.deb pigsty 4.1.0 197.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgroonga/postgresql-17-pgroonga_4.1.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pgroonga postgresql-17-pgroonga_4.1.0-2PGSTY~jammy_arm64.deb pigsty 4.1.0 190.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgroonga/postgresql-17-pgroonga_4.1.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pgroonga postgresql-17-pgroonga_4.1.0-2PGSTY~noble_amd64.deb pigsty 4.1.0 191.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgroonga/postgresql-17-pgroonga_4.1.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pgroonga postgresql-17-pgroonga_4.1.0-2PGSTY~noble_arm64.deb pigsty 4.1.0 185.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgroonga/postgresql-17-pgroonga_4.1.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pgroonga postgresql-17-pgroonga_4.1.0-2PGSTY~resolute_amd64.deb pigsty 4.1.0 194.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgroonga/postgresql-17-pgroonga_4.1.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pgroonga postgresql-17-pgroonga_4.1.0-2PGSTY~resolute_arm64.deb pigsty 4.1.0 184.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgroonga/postgresql-17-pgroonga_4.1.0-2PGSTY~resolute_arm64.deb
+@ el8.x86_64 16 pgroonga_16 pgroonga_16-4.1.0-3PGSTY.el8.x86_64.rpm pigsty 4.1.0 245.8KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgroonga_16-4.1.0-3PGSTY.el8.x86_64.rpm
+@ el8.aarch64 16 pgroonga_16 pgroonga_16-4.1.0-3PGSTY.el8.aarch64.rpm pigsty 4.1.0 224.7KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgroonga_16-4.1.0-3PGSTY.el8.aarch64.rpm
+@ el9.x86_64 16 pgroonga_16 pgroonga_16-4.1.0-5PGSTY.el9.x86_64.rpm pigsty 4.1.0 245.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgroonga_16-4.1.0-5PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pgroonga_16 pgroonga_16-4.1.0-5PGSTY.el9.aarch64.rpm pigsty 4.1.0 238.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgroonga_16-4.1.0-5PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pgroonga_16 pgroonga_16-4.1.0-3PGSTY.el10.x86_64.rpm pigsty 4.1.0 248.4KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgroonga_16-4.1.0-3PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pgroonga_16 pgroonga_16-4.1.0-3PGSTY.el10.aarch64.rpm pigsty 4.1.0 239.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgroonga_16-4.1.0-3PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pgroonga postgresql-16-pgroonga_4.1.0-1PGSTY~bookworm_amd64.deb pigsty 4.1.0 179.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgroonga/postgresql-16-pgroonga_4.1.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pgroonga postgresql-16-pgroonga_4.1.0-1PGSTY~bookworm_arm64.deb pigsty 4.1.0 161.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgroonga/postgresql-16-pgroonga_4.1.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pgroonga postgresql-16-pgroonga_4.1.0-2PGSTY~trixie_amd64.deb pigsty 4.1.0 180.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgroonga/postgresql-16-pgroonga_4.1.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pgroonga postgresql-16-pgroonga_4.1.0-2PGSTY~trixie_arm64.deb pigsty 4.1.0 162.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgroonga/postgresql-16-pgroonga_4.1.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pgroonga postgresql-16-pgroonga_4.1.0-2PGSTY~jammy_amd64.deb pigsty 4.1.0 195.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgroonga/postgresql-16-pgroonga_4.1.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pgroonga postgresql-16-pgroonga_4.1.0-2PGSTY~jammy_arm64.deb pigsty 4.1.0 188.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgroonga/postgresql-16-pgroonga_4.1.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pgroonga postgresql-16-pgroonga_4.1.0-2PGSTY~noble_amd64.deb pigsty 4.1.0 190.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgroonga/postgresql-16-pgroonga_4.1.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pgroonga postgresql-16-pgroonga_4.1.0-2PGSTY~noble_arm64.deb pigsty 4.1.0 183.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgroonga/postgresql-16-pgroonga_4.1.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pgroonga postgresql-16-pgroonga_4.1.0-2PGSTY~resolute_amd64.deb pigsty 4.1.0 191.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgroonga/postgresql-16-pgroonga_4.1.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pgroonga postgresql-16-pgroonga_4.1.0-2PGSTY~resolute_arm64.deb pigsty 4.1.0 182.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgroonga/postgresql-16-pgroonga_4.1.0-2PGSTY~resolute_arm64.deb
+@ el8.x86_64 15 pgroonga_15 pgroonga_15-4.1.0-3PGSTY.el8.x86_64.rpm pigsty 4.1.0 245.8KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgroonga_15-4.1.0-3PGSTY.el8.x86_64.rpm
+@ el8.aarch64 15 pgroonga_15 pgroonga_15-4.1.0-3PGSTY.el8.aarch64.rpm pigsty 4.1.0 224.5KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgroonga_15-4.1.0-3PGSTY.el8.aarch64.rpm
+@ el9.x86_64 15 pgroonga_15 pgroonga_15-4.1.0-5PGSTY.el9.x86_64.rpm pigsty 4.1.0 244.9KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgroonga_15-4.1.0-5PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pgroonga_15 pgroonga_15-4.1.0-5PGSTY.el9.aarch64.rpm pigsty 4.1.0 237.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgroonga_15-4.1.0-5PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pgroonga_15 pgroonga_15-4.1.0-3PGSTY.el10.x86_64.rpm pigsty 4.1.0 248.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgroonga_15-4.1.0-3PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pgroonga_15 pgroonga_15-4.1.0-3PGSTY.el10.aarch64.rpm pigsty 4.1.0 238.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgroonga_15-4.1.0-3PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pgroonga postgresql-15-pgroonga_4.1.0-1PGSTY~bookworm_amd64.deb pigsty 4.1.0 179.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgroonga/postgresql-15-pgroonga_4.1.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pgroonga postgresql-15-pgroonga_4.1.0-1PGSTY~bookworm_arm64.deb pigsty 4.1.0 161.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgroonga/postgresql-15-pgroonga_4.1.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pgroonga postgresql-15-pgroonga_4.1.0-2PGSTY~trixie_amd64.deb pigsty 4.1.0 180.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgroonga/postgresql-15-pgroonga_4.1.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pgroonga postgresql-15-pgroonga_4.1.0-2PGSTY~trixie_arm64.deb pigsty 4.1.0 162.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgroonga/postgresql-15-pgroonga_4.1.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pgroonga postgresql-15-pgroonga_4.1.0-2PGSTY~jammy_amd64.deb pigsty 4.1.0 194.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgroonga/postgresql-15-pgroonga_4.1.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pgroonga postgresql-15-pgroonga_4.1.0-2PGSTY~jammy_arm64.deb pigsty 4.1.0 187.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgroonga/postgresql-15-pgroonga_4.1.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pgroonga postgresql-15-pgroonga_4.1.0-2PGSTY~noble_amd64.deb pigsty 4.1.0 189.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgroonga/postgresql-15-pgroonga_4.1.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pgroonga postgresql-15-pgroonga_4.1.0-2PGSTY~noble_arm64.deb pigsty 4.1.0 183.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgroonga/postgresql-15-pgroonga_4.1.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pgroonga postgresql-15-pgroonga_4.1.0-2PGSTY~resolute_amd64.deb pigsty 4.1.0 191.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgroonga/postgresql-15-pgroonga_4.1.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pgroonga postgresql-15-pgroonga_4.1.0-2PGSTY~resolute_arm64.deb pigsty 4.1.0 182.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgroonga/postgresql-15-pgroonga_4.1.0-2PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -123,7 +201,7 @@ apt install -y postgresql-15-pgroonga   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pgroonga_database;
+CREATE EXTENSION "pgroonga_database";
 ```
 
 ## 用法

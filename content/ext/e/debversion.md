@@ -247,7 +247,7 @@ apt install -y postgresql-15-debversion   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION debversion;
+CREATE EXTENSION "debversion";
 ```
 
 

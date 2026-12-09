@@ -143,7 +143,7 @@ apt install -y postgresql-18-vectorsearch   # PG 18
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_vectorsearch;
+CREATE EXTENSION "pg_vectorsearch";
 ```
 
 ## 用法

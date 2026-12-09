@@ -55,10 +55,10 @@ weight: 6410
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.5.2 5 | AVAIL PGDG 1.5.2 6 | AVAIL PGDG 1.5.2 6 | AVAIL PGDG 1.5.2 6 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.5.2 5 | AVAIL PGDG 1.5.2 6 | AVAIL PGDG 1.5.2 6 | AVAIL PGDG 1.5.2 6 |
-| el9.x86_64 | AVAIL PGDG 1.5.2 1 | AVAIL PGDG 1.5.2 1 | AVAIL PGDG 1.5.2 1 | AVAIL PGDG 1.5.2 1 | AVAIL PGDG 1.5.2 1 |
-| el9.aarch64 | AVAIL PGDG 1.5.2 1 | AVAIL PGDG 1.5.2 1 | AVAIL PGDG 1.5.2 1 | AVAIL PGDG 1.5.2 1 | AVAIL PGDG 1.5.2 1 |
-| el10.x86_64 | AVAIL PGDG 1.5.2 1 | AVAIL PGDG 1.5.2 1 | AVAIL PGDG 1.5.2 1 | AVAIL PGDG 1.5.2 1 | AVAIL PGDG 1.5.2 1 |
-| el10.aarch64 | AVAIL PGDG 1.5.2 1 | AVAIL PGDG 1.5.2 9 | AVAIL PGDG 1.5.2 10 | AVAIL PGDG 1.5.2 10 | AVAIL PGDG 1.5.2 10 |
+| el9.x86_64 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 12 | AVAIL PGDG 1.5.2 13 | AVAIL PGDG 1.5.2 13 | AVAIL PGDG 1.5.2 13 |
+| el9.aarch64 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 12 | AVAIL PGDG 1.5.2 13 | AVAIL PGDG 1.5.2 13 | AVAIL PGDG 1.5.2 13 |
+| el10.x86_64 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 12 | AVAIL PGDG 1.5.2 13 | AVAIL PGDG 1.5.2 13 | AVAIL PGDG 1.5.2 13 |
+| el10.aarch64 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 12 | AVAIL PGDG 1.5.2 13 | AVAIL PGDG 1.5.2 13 | AVAIL PGDG 1.5.2 13 |
 | d12.x86_64 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 |
 | d12.aarch64 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 |
 | d13.x86_64 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 |
@@ -70,9 +70,17 @@ weight: 6410
 | u26.x86_64 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 |
 | u26.aarch64 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 | AVAIL PGDG 1.5.2 3 |
 @ el9.x86_64 19 pgsentinel_19 pgsentinel_19-1.5.2-2PGDG.rhel9.9.x86_64.rpm pgdg 1.5.2 28.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgsentinel_19-1.5.2-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 pgsentinel_19 pgsentinel_19-1.5.2-2PGDG.rhel9.8.x86_64.rpm pgdg 1.5.2 28.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgsentinel_19-1.5.2-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 pgsentinel_19 pgsentinel_19-1.5.2-2PGDG.rhel9.7.x86_64.rpm pgdg 1.5.2 28.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgsentinel_19-1.5.2-2PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 pgsentinel_19 pgsentinel_19-1.5.2-2PGDG.rhel9.9.aarch64.rpm pgdg 1.5.2 27.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgsentinel_19-1.5.2-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 pgsentinel_19 pgsentinel_19-1.5.2-2PGDG.rhel9.8.aarch64.rpm pgdg 1.5.2 27.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgsentinel_19-1.5.2-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 pgsentinel_19 pgsentinel_19-1.5.2-2PGDG.rhel9.7.aarch64.rpm pgdg 1.5.2 27.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgsentinel_19-1.5.2-2PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 pgsentinel_19 pgsentinel_19-1.5.2-2PGDG.rhel10.3.x86_64.rpm pgdg 1.5.2 28.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgsentinel_19-1.5.2-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 pgsentinel_19 pgsentinel_19-1.5.2-2PGDG.rhel10.2.x86_64.rpm pgdg 1.5.2 28.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgsentinel_19-1.5.2-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 pgsentinel_19 pgsentinel_19-1.5.2-2PGDG.rhel10.1.x86_64.rpm pgdg 1.5.2 28.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgsentinel_19-1.5.2-2PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 pgsentinel_19 pgsentinel_19-1.5.2-2PGDG.rhel10.3.aarch64.rpm pgdg 1.5.2 27.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgsentinel_19-1.5.2-2PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 pgsentinel_19 pgsentinel_19-1.5.2-2PGDG.rhel10.2.aarch64.rpm pgdg 1.5.2 27.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgsentinel_19-1.5.2-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 pgsentinel_19 pgsentinel_19-1.5.2-2PGDG.rhel10.1.aarch64.rpm pgdg 1.5.2 27.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgsentinel_19-1.5.2-2PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-pgsentinel postgresql-19-pgsentinel_1.5.2-2.pgdg12+1_amd64.deb pgdg 1.5.2 49.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsentinel/postgresql-19-pgsentinel_1.5.2-2.pgdg12+1_amd64.deb
 @ d12.x86_64 19 postgresql-19-pgsentinel postgresql-19-pgsentinel_1.5.2-1.pgdg12+2_amd64.deb pgdg 1.5.2 49.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsentinel/postgresql-19-pgsentinel_1.5.2-1.pgdg12+2_amd64.deb
 @ d12.x86_64 19 postgresql-19-pgsentinel postgresql-19-pgsentinel_1.5.2-1.pgdg12+1_amd64.deb pgdg 1.5.2 49.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsentinel/postgresql-19-pgsentinel_1.5.2-1.pgdg12+1_amd64.deb
@@ -114,12 +122,48 @@ weight: 6410
 @ el8.aarch64 18 pgsentinel_18 pgsentinel_18-1.4.0-1PGDG.rhel8.10.aarch64.rpm pgdg 1.4.0 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgsentinel_18-1.4.0-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pgsentinel_18 pgsentinel_18-1.3.1-1PGDG.rhel8.10.aarch64.rpm pgdg 1.3.1 23.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgsentinel_18-1.3.1-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 18 pgsentinel_18 pgsentinel_18-1.5.2-2PGDG.rhel9.9.x86_64.rpm pgdg 1.5.2 28.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsentinel_18-1.5.2-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pgsentinel_18 pgsentinel_18-1.5.2-2PGDG.rhel9.8.x86_64.rpm pgdg 1.5.2 28.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsentinel_18-1.5.2-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pgsentinel_18 pgsentinel_18-1.5.2-2PGDG.rhel9.7.x86_64.rpm pgdg 1.5.2 28.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsentinel_18-1.5.2-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pgsentinel_18 pgsentinel_18-1.5.2-1PGDG.rhel9.8.x86_64.rpm pgdg 1.5.2 28.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsentinel_18-1.5.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pgsentinel_18 pgsentinel_18-1.5.2-1PGDG.rhel9.7.x86_64.rpm pgdg 1.5.2 28.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsentinel_18-1.5.2-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pgsentinel_18 pgsentinel_18-1.5.1-1PGDG.rhel9.8.x86_64.rpm pgdg 1.5.1 26.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsentinel_18-1.5.1-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pgsentinel_18 pgsentinel_18-1.5.1-1PGDG.rhel9.7.x86_64.rpm pgdg 1.5.1 26.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsentinel_18-1.5.1-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pgsentinel_18 pgsentinel_18-1.4.1-1PGDG.rhel9.8.x86_64.rpm pgdg 1.4.1 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsentinel_18-1.4.1-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pgsentinel_18 pgsentinel_18-1.4.0-1PGDG.rhel9.7.x86_64.rpm pgdg 1.4.0 25.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsentinel_18-1.4.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pgsentinel_18 pgsentinel_18-1.4.0-1PGDG.rhel9.6.x86_64.rpm pgdg 1.4.0 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsentinel_18-1.4.0-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 18 pgsentinel_18 pgsentinel_18-1.3.1-1PGDG.rhel9.7.x86_64.rpm pgdg 1.3.1 24.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsentinel_18-1.3.1-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pgsentinel_18 pgsentinel_18-1.3.1-1PGDG.rhel9.6.x86_64.rpm pgdg 1.3.1 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsentinel_18-1.3.1-1PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 18 pgsentinel_18 pgsentinel_18-1.5.2-2PGDG.rhel9.9.aarch64.rpm pgdg 1.5.2 27.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsentinel_18-1.5.2-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pgsentinel_18 pgsentinel_18-1.5.2-2PGDG.rhel9.8.aarch64.rpm pgdg 1.5.2 27.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsentinel_18-1.5.2-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pgsentinel_18 pgsentinel_18-1.5.2-2PGDG.rhel9.7.aarch64.rpm pgdg 1.5.2 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsentinel_18-1.5.2-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pgsentinel_18 pgsentinel_18-1.5.2-1PGDG.rhel9.8.aarch64.rpm pgdg 1.5.2 27.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsentinel_18-1.5.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pgsentinel_18 pgsentinel_18-1.5.2-1PGDG.rhel9.7.aarch64.rpm pgdg 1.5.2 27.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsentinel_18-1.5.2-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pgsentinel_18 pgsentinel_18-1.5.1-1PGDG.rhel9.8.aarch64.rpm pgdg 1.5.1 26.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsentinel_18-1.5.1-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pgsentinel_18 pgsentinel_18-1.5.1-1PGDG.rhel9.7.aarch64.rpm pgdg 1.5.1 26.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsentinel_18-1.5.1-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pgsentinel_18 pgsentinel_18-1.4.1-1PGDG.rhel9.8.aarch64.rpm pgdg 1.4.1 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsentinel_18-1.4.1-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pgsentinel_18 pgsentinel_18-1.4.0-1PGDG.rhel9.7.aarch64.rpm pgdg 1.4.0 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsentinel_18-1.4.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pgsentinel_18 pgsentinel_18-1.4.0-1PGDG.rhel9.6.aarch64.rpm pgdg 1.4.0 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsentinel_18-1.4.0-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 18 pgsentinel_18 pgsentinel_18-1.3.1-1PGDG.rhel9.7.aarch64.rpm pgdg 1.3.1 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsentinel_18-1.3.1-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pgsentinel_18 pgsentinel_18-1.3.1-1PGDG.rhel9.6.aarch64.rpm pgdg 1.3.1 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsentinel_18-1.3.1-1PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 18 pgsentinel_18 pgsentinel_18-1.5.2-2PGDG.rhel10.3.x86_64.rpm pgdg 1.5.2 28.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsentinel_18-1.5.2-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pgsentinel_18 pgsentinel_18-1.5.2-2PGDG.rhel10.2.x86_64.rpm pgdg 1.5.2 28.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsentinel_18-1.5.2-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgsentinel_18 pgsentinel_18-1.5.2-2PGDG.rhel10.1.x86_64.rpm pgdg 1.5.2 28.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsentinel_18-1.5.2-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pgsentinel_18 pgsentinel_18-1.5.2-1PGDG.rhel10.2.x86_64.rpm pgdg 1.5.2 28.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsentinel_18-1.5.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgsentinel_18 pgsentinel_18-1.5.2-1PGDG.rhel10.1.x86_64.rpm pgdg 1.5.2 28.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsentinel_18-1.5.2-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pgsentinel_18 pgsentinel_18-1.5.1-1PGDG.rhel10.2.x86_64.rpm pgdg 1.5.1 27.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsentinel_18-1.5.1-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgsentinel_18 pgsentinel_18-1.5.1-1PGDG.rhel10.1.x86_64.rpm pgdg 1.5.1 27.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsentinel_18-1.5.1-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pgsentinel_18 pgsentinel_18-1.4.1-1PGDG.rhel10.2.x86_64.rpm pgdg 1.4.1 25.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsentinel_18-1.4.1-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgsentinel_18 pgsentinel_18-1.4.0-1PGDG.rhel10.1.x86_64.rpm pgdg 1.4.0 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsentinel_18-1.4.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pgsentinel_18 pgsentinel_18-1.4.0-1PGDG.rhel10.0.x86_64.rpm pgdg 1.4.0 25.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsentinel_18-1.4.0-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 18 pgsentinel_18 pgsentinel_18-1.3.1-1PGDG.rhel10.1.x86_64.rpm pgdg 1.3.1 24.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsentinel_18-1.3.1-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pgsentinel_18 pgsentinel_18-1.3.1-1PGDG.rhel10.0.x86_64.rpm pgdg 1.3.1 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsentinel_18-1.3.1-1PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 18 pgsentinel_18 pgsentinel_18-1.5.2-2PGDG.rhel10.3.aarch64.rpm pgdg 1.5.2 28.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsentinel_18-1.5.2-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pgsentinel_18 pgsentinel_18-1.5.2-2PGDG.rhel10.2.aarch64.rpm pgdg 1.5.2 28.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsentinel_18-1.5.2-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pgsentinel_18 pgsentinel_18-1.5.2-2PGDG.rhel10.1.aarch64.rpm pgdg 1.5.2 27.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsentinel_18-1.5.2-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pgsentinel_18 pgsentinel_18-1.5.2-1PGDG.rhel10.2.aarch64.rpm pgdg 1.5.2 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsentinel_18-1.5.2-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pgsentinel_18 pgsentinel_18-1.5.2-1PGDG.rhel10.1.aarch64.rpm pgdg 1.5.2 27.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsentinel_18-1.5.2-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pgsentinel_18 pgsentinel_18-1.5.1-1PGDG.rhel10.2.aarch64.rpm pgdg 1.5.1 26.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsentinel_18-1.5.1-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pgsentinel_18 pgsentinel_18-1.5.1-1PGDG.rhel10.1.aarch64.rpm pgdg 1.5.1 26.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsentinel_18-1.5.1-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pgsentinel_18 pgsentinel_18-1.4.1-1PGDG.rhel10.2.aarch64.rpm pgdg 1.4.1 24.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsentinel_18-1.4.1-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pgsentinel_18 pgsentinel_18-1.4.0-1PGDG.rhel10.1.aarch64.rpm pgdg 1.4.0 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsentinel_18-1.4.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pgsentinel_18 pgsentinel_18-1.4.0-1PGDG.rhel10.0.aarch64.rpm pgdg 1.4.0 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsentinel_18-1.4.0-1PGDG.rhel10.0.aarch64.rpm
@@ -168,12 +212,51 @@ weight: 6410
 @ el8.aarch64 17 pgsentinel_17 pgsentinel_17-1.3.1-1PGDG.rhel8.10.aarch64.rpm pgdg 1.3.1 23.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgsentinel_17-1.3.1-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 pgsentinel_17 pgsentinel_17-1.2.0-1PGDG.rhel8.aarch64.rpm pgdg 1.2.0 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgsentinel_17-1.2.0-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 pgsentinel_17 pgsentinel_17-1.5.2-2PGDG.rhel9.9.x86_64.rpm pgdg 1.5.2 28.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsentinel_17-1.5.2-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pgsentinel_17 pgsentinel_17-1.5.2-2PGDG.rhel9.8.x86_64.rpm pgdg 1.5.2 28.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsentinel_17-1.5.2-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pgsentinel_17 pgsentinel_17-1.5.2-2PGDG.rhel9.7.x86_64.rpm pgdg 1.5.2 28.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsentinel_17-1.5.2-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pgsentinel_17 pgsentinel_17-1.5.2-1PGDG.rhel9.8.x86_64.rpm pgdg 1.5.2 28.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsentinel_17-1.5.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pgsentinel_17 pgsentinel_17-1.5.2-1PGDG.rhel9.7.x86_64.rpm pgdg 1.5.2 28.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsentinel_17-1.5.2-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pgsentinel_17 pgsentinel_17-1.5.1-1PGDG.rhel9.8.x86_64.rpm pgdg 1.5.1 26.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsentinel_17-1.5.1-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pgsentinel_17 pgsentinel_17-1.5.1-1PGDG.rhel9.7.x86_64.rpm pgdg 1.5.1 26.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsentinel_17-1.5.1-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pgsentinel_17 pgsentinel_17-1.4.1-1PGDG.rhel9.8.x86_64.rpm pgdg 1.4.1 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsentinel_17-1.4.1-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pgsentinel_17 pgsentinel_17-1.4.0-1PGDG.rhel9.7.x86_64.rpm pgdg 1.4.0 25.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsentinel_17-1.4.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pgsentinel_17 pgsentinel_17-1.4.0-1PGDG.rhel9.6.x86_64.rpm pgdg 1.4.0 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsentinel_17-1.4.0-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 17 pgsentinel_17 pgsentinel_17-1.3.1-1PGDG.rhel9.7.x86_64.rpm pgdg 1.3.1 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsentinel_17-1.3.1-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pgsentinel_17 pgsentinel_17-1.3.1-1PGDG.rhel9.6.x86_64.rpm pgdg 1.3.1 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsentinel_17-1.3.1-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 17 pgsentinel_17 pgsentinel_17-1.2.0-1PGDG.rhel9.x86_64.rpm pgdg 1.2.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsentinel_17-1.2.0-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 pgsentinel_17 pgsentinel_17-1.5.2-2PGDG.rhel9.9.aarch64.rpm pgdg 1.5.2 27.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsentinel_17-1.5.2-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pgsentinel_17 pgsentinel_17-1.5.2-2PGDG.rhel9.8.aarch64.rpm pgdg 1.5.2 27.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsentinel_17-1.5.2-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pgsentinel_17 pgsentinel_17-1.5.2-2PGDG.rhel9.7.aarch64.rpm pgdg 1.5.2 27.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsentinel_17-1.5.2-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pgsentinel_17 pgsentinel_17-1.5.2-1PGDG.rhel9.8.aarch64.rpm pgdg 1.5.2 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsentinel_17-1.5.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pgsentinel_17 pgsentinel_17-1.5.2-1PGDG.rhel9.7.aarch64.rpm pgdg 1.5.2 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsentinel_17-1.5.2-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pgsentinel_17 pgsentinel_17-1.5.1-1PGDG.rhel9.8.aarch64.rpm pgdg 1.5.1 26.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsentinel_17-1.5.1-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pgsentinel_17 pgsentinel_17-1.5.1-1PGDG.rhel9.7.aarch64.rpm pgdg 1.5.1 26.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsentinel_17-1.5.1-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pgsentinel_17 pgsentinel_17-1.4.1-1PGDG.rhel9.8.aarch64.rpm pgdg 1.4.1 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsentinel_17-1.4.1-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pgsentinel_17 pgsentinel_17-1.4.0-1PGDG.rhel9.7.aarch64.rpm pgdg 1.4.0 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsentinel_17-1.4.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pgsentinel_17 pgsentinel_17-1.4.0-1PGDG.rhel9.6.aarch64.rpm pgdg 1.4.0 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsentinel_17-1.4.0-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 17 pgsentinel_17 pgsentinel_17-1.3.1-1PGDG.rhel9.7.aarch64.rpm pgdg 1.3.1 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsentinel_17-1.3.1-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pgsentinel_17 pgsentinel_17-1.3.1-1PGDG.rhel9.6.aarch64.rpm pgdg 1.3.1 24.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsentinel_17-1.3.1-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 17 pgsentinel_17 pgsentinel_17-1.2.0-1PGDG.rhel9.aarch64.rpm pgdg 1.2.0 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsentinel_17-1.2.0-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 pgsentinel_17 pgsentinel_17-1.5.2-2PGDG.rhel10.3.x86_64.rpm pgdg 1.5.2 28.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsentinel_17-1.5.2-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pgsentinel_17 pgsentinel_17-1.5.2-2PGDG.rhel10.2.x86_64.rpm pgdg 1.5.2 28.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsentinel_17-1.5.2-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgsentinel_17 pgsentinel_17-1.5.2-2PGDG.rhel10.1.x86_64.rpm pgdg 1.5.2 28.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsentinel_17-1.5.2-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pgsentinel_17 pgsentinel_17-1.5.2-1PGDG.rhel10.2.x86_64.rpm pgdg 1.5.2 28.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsentinel_17-1.5.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgsentinel_17 pgsentinel_17-1.5.2-1PGDG.rhel10.1.x86_64.rpm pgdg 1.5.2 28.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsentinel_17-1.5.2-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pgsentinel_17 pgsentinel_17-1.5.1-1PGDG.rhel10.2.x86_64.rpm pgdg 1.5.1 27.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsentinel_17-1.5.1-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgsentinel_17 pgsentinel_17-1.5.1-1PGDG.rhel10.1.x86_64.rpm pgdg 1.5.1 27.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsentinel_17-1.5.1-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pgsentinel_17 pgsentinel_17-1.4.1-1PGDG.rhel10.2.x86_64.rpm pgdg 1.4.1 25.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsentinel_17-1.4.1-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgsentinel_17 pgsentinel_17-1.4.0-1PGDG.rhel10.1.x86_64.rpm pgdg 1.4.0 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsentinel_17-1.4.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pgsentinel_17 pgsentinel_17-1.4.0-1PGDG.rhel10.0.x86_64.rpm pgdg 1.4.0 25.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsentinel_17-1.4.0-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 17 pgsentinel_17 pgsentinel_17-1.3.1-1PGDG.rhel10.1.x86_64.rpm pgdg 1.3.1 24.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsentinel_17-1.3.1-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pgsentinel_17 pgsentinel_17-1.3.1-1PGDG.rhel10.0.x86_64.rpm pgdg 1.3.1 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsentinel_17-1.3.1-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 17 pgsentinel_17 pgsentinel_17-1.2.0-1PGDG.rhel10.x86_64.rpm pgdg 1.2.0 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsentinel_17-1.2.0-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 pgsentinel_17 pgsentinel_17-1.5.2-2PGDG.rhel10.3.aarch64.rpm pgdg 1.5.2 28.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsentinel_17-1.5.2-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pgsentinel_17 pgsentinel_17-1.5.2-2PGDG.rhel10.2.aarch64.rpm pgdg 1.5.2 28.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsentinel_17-1.5.2-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pgsentinel_17 pgsentinel_17-1.5.2-2PGDG.rhel10.1.aarch64.rpm pgdg 1.5.2 28.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsentinel_17-1.5.2-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pgsentinel_17 pgsentinel_17-1.5.2-1PGDG.rhel10.2.aarch64.rpm pgdg 1.5.2 27.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsentinel_17-1.5.2-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pgsentinel_17 pgsentinel_17-1.5.2-1PGDG.rhel10.1.aarch64.rpm pgdg 1.5.2 27.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsentinel_17-1.5.2-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pgsentinel_17 pgsentinel_17-1.5.1-1PGDG.rhel10.2.aarch64.rpm pgdg 1.5.1 26.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsentinel_17-1.5.1-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pgsentinel_17 pgsentinel_17-1.5.1-1PGDG.rhel10.1.aarch64.rpm pgdg 1.5.1 26.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsentinel_17-1.5.1-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pgsentinel_17 pgsentinel_17-1.4.1-1PGDG.rhel10.2.aarch64.rpm pgdg 1.4.1 24.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsentinel_17-1.4.1-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pgsentinel_17 pgsentinel_17-1.4.0-1PGDG.rhel10.1.aarch64.rpm pgdg 1.4.0 24.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsentinel_17-1.4.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pgsentinel_17 pgsentinel_17-1.4.0-1PGDG.rhel10.0.aarch64.rpm pgdg 1.4.0 24.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsentinel_17-1.4.0-1PGDG.rhel10.0.aarch64.rpm
@@ -223,12 +306,51 @@ weight: 6410
 @ el8.aarch64 16 pgsentinel_16 pgsentinel_16-1.3.1-1PGDG.rhel8.10.aarch64.rpm pgdg 1.3.1 23.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgsentinel_16-1.3.1-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 pgsentinel_16 pgsentinel_16-1.2.0-1PGDG.rhel8.aarch64.rpm pgdg 1.2.0 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgsentinel_16-1.2.0-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 pgsentinel_16 pgsentinel_16-1.5.2-2PGDG.rhel9.9.x86_64.rpm pgdg 1.5.2 28.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsentinel_16-1.5.2-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pgsentinel_16 pgsentinel_16-1.5.2-2PGDG.rhel9.8.x86_64.rpm pgdg 1.5.2 28.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsentinel_16-1.5.2-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pgsentinel_16 pgsentinel_16-1.5.2-2PGDG.rhel9.7.x86_64.rpm pgdg 1.5.2 28.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsentinel_16-1.5.2-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pgsentinel_16 pgsentinel_16-1.5.2-1PGDG.rhel9.8.x86_64.rpm pgdg 1.5.2 28.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsentinel_16-1.5.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pgsentinel_16 pgsentinel_16-1.5.2-1PGDG.rhel9.7.x86_64.rpm pgdg 1.5.2 28.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsentinel_16-1.5.2-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pgsentinel_16 pgsentinel_16-1.5.1-1PGDG.rhel9.8.x86_64.rpm pgdg 1.5.1 26.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsentinel_16-1.5.1-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pgsentinel_16 pgsentinel_16-1.5.1-1PGDG.rhel9.7.x86_64.rpm pgdg 1.5.1 26.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsentinel_16-1.5.1-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pgsentinel_16 pgsentinel_16-1.4.1-1PGDG.rhel9.8.x86_64.rpm pgdg 1.4.1 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsentinel_16-1.4.1-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pgsentinel_16 pgsentinel_16-1.4.0-1PGDG.rhel9.7.x86_64.rpm pgdg 1.4.0 25.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsentinel_16-1.4.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pgsentinel_16 pgsentinel_16-1.4.0-1PGDG.rhel9.6.x86_64.rpm pgdg 1.4.0 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsentinel_16-1.4.0-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 16 pgsentinel_16 pgsentinel_16-1.3.1-1PGDG.rhel9.7.x86_64.rpm pgdg 1.3.1 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsentinel_16-1.3.1-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pgsentinel_16 pgsentinel_16-1.3.1-1PGDG.rhel9.6.x86_64.rpm pgdg 1.3.1 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsentinel_16-1.3.1-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 16 pgsentinel_16 pgsentinel_16-1.2.0-1PGDG.rhel9.x86_64.rpm pgdg 1.2.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsentinel_16-1.2.0-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 pgsentinel_16 pgsentinel_16-1.5.2-2PGDG.rhel9.9.aarch64.rpm pgdg 1.5.2 27.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsentinel_16-1.5.2-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pgsentinel_16 pgsentinel_16-1.5.2-2PGDG.rhel9.8.aarch64.rpm pgdg 1.5.2 27.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsentinel_16-1.5.2-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pgsentinel_16 pgsentinel_16-1.5.2-2PGDG.rhel9.7.aarch64.rpm pgdg 1.5.2 27.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsentinel_16-1.5.2-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pgsentinel_16 pgsentinel_16-1.5.2-1PGDG.rhel9.8.aarch64.rpm pgdg 1.5.2 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsentinel_16-1.5.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pgsentinel_16 pgsentinel_16-1.5.2-1PGDG.rhel9.7.aarch64.rpm pgdg 1.5.2 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsentinel_16-1.5.2-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pgsentinel_16 pgsentinel_16-1.5.1-1PGDG.rhel9.8.aarch64.rpm pgdg 1.5.1 26.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsentinel_16-1.5.1-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pgsentinel_16 pgsentinel_16-1.5.1-1PGDG.rhel9.7.aarch64.rpm pgdg 1.5.1 26.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsentinel_16-1.5.1-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pgsentinel_16 pgsentinel_16-1.4.1-1PGDG.rhel9.8.aarch64.rpm pgdg 1.4.1 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsentinel_16-1.4.1-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pgsentinel_16 pgsentinel_16-1.4.0-1PGDG.rhel9.7.aarch64.rpm pgdg 1.4.0 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsentinel_16-1.4.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pgsentinel_16 pgsentinel_16-1.4.0-1PGDG.rhel9.6.aarch64.rpm pgdg 1.4.0 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsentinel_16-1.4.0-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 16 pgsentinel_16 pgsentinel_16-1.3.1-1PGDG.rhel9.7.aarch64.rpm pgdg 1.3.1 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsentinel_16-1.3.1-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pgsentinel_16 pgsentinel_16-1.3.1-1PGDG.rhel9.6.aarch64.rpm pgdg 1.3.1 24.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsentinel_16-1.3.1-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 16 pgsentinel_16 pgsentinel_16-1.2.0-1PGDG.rhel9.aarch64.rpm pgdg 1.2.0 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsentinel_16-1.2.0-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 pgsentinel_16 pgsentinel_16-1.5.2-2PGDG.rhel10.3.x86_64.rpm pgdg 1.5.2 28.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsentinel_16-1.5.2-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pgsentinel_16 pgsentinel_16-1.5.2-2PGDG.rhel10.2.x86_64.rpm pgdg 1.5.2 28.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsentinel_16-1.5.2-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgsentinel_16 pgsentinel_16-1.5.2-2PGDG.rhel10.1.x86_64.rpm pgdg 1.5.2 28.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsentinel_16-1.5.2-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pgsentinel_16 pgsentinel_16-1.5.2-1PGDG.rhel10.2.x86_64.rpm pgdg 1.5.2 28.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsentinel_16-1.5.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgsentinel_16 pgsentinel_16-1.5.2-1PGDG.rhel10.1.x86_64.rpm pgdg 1.5.2 28.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsentinel_16-1.5.2-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pgsentinel_16 pgsentinel_16-1.5.1-1PGDG.rhel10.2.x86_64.rpm pgdg 1.5.1 27.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsentinel_16-1.5.1-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgsentinel_16 pgsentinel_16-1.5.1-1PGDG.rhel10.1.x86_64.rpm pgdg 1.5.1 27.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsentinel_16-1.5.1-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pgsentinel_16 pgsentinel_16-1.4.1-1PGDG.rhel10.2.x86_64.rpm pgdg 1.4.1 25.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsentinel_16-1.4.1-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgsentinel_16 pgsentinel_16-1.4.0-1PGDG.rhel10.1.x86_64.rpm pgdg 1.4.0 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsentinel_16-1.4.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pgsentinel_16 pgsentinel_16-1.4.0-1PGDG.rhel10.0.x86_64.rpm pgdg 1.4.0 25.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsentinel_16-1.4.0-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 16 pgsentinel_16 pgsentinel_16-1.3.1-1PGDG.rhel10.1.x86_64.rpm pgdg 1.3.1 24.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsentinel_16-1.3.1-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pgsentinel_16 pgsentinel_16-1.3.1-1PGDG.rhel10.0.x86_64.rpm pgdg 1.3.1 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsentinel_16-1.3.1-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 16 pgsentinel_16 pgsentinel_16-1.2.0-1PGDG.rhel10.x86_64.rpm pgdg 1.2.0 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsentinel_16-1.2.0-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 pgsentinel_16 pgsentinel_16-1.5.2-2PGDG.rhel10.3.aarch64.rpm pgdg 1.5.2 28.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsentinel_16-1.5.2-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pgsentinel_16 pgsentinel_16-1.5.2-2PGDG.rhel10.2.aarch64.rpm pgdg 1.5.2 28.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsentinel_16-1.5.2-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pgsentinel_16 pgsentinel_16-1.5.2-2PGDG.rhel10.1.aarch64.rpm pgdg 1.5.2 28.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsentinel_16-1.5.2-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pgsentinel_16 pgsentinel_16-1.5.2-1PGDG.rhel10.2.aarch64.rpm pgdg 1.5.2 27.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsentinel_16-1.5.2-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pgsentinel_16 pgsentinel_16-1.5.2-1PGDG.rhel10.1.aarch64.rpm pgdg 1.5.2 27.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsentinel_16-1.5.2-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pgsentinel_16 pgsentinel_16-1.5.1-1PGDG.rhel10.2.aarch64.rpm pgdg 1.5.1 26.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsentinel_16-1.5.1-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pgsentinel_16 pgsentinel_16-1.5.1-1PGDG.rhel10.1.aarch64.rpm pgdg 1.5.1 26.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsentinel_16-1.5.1-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pgsentinel_16 pgsentinel_16-1.4.1-1PGDG.rhel10.2.aarch64.rpm pgdg 1.4.1 24.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsentinel_16-1.4.1-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pgsentinel_16 pgsentinel_16-1.4.0-1PGDG.rhel10.1.aarch64.rpm pgdg 1.4.0 24.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsentinel_16-1.4.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pgsentinel_16 pgsentinel_16-1.4.0-1PGDG.rhel10.0.aarch64.rpm pgdg 1.4.0 24.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsentinel_16-1.4.0-1PGDG.rhel10.0.aarch64.rpm
@@ -278,12 +400,51 @@ weight: 6410
 @ el8.aarch64 15 pgsentinel_15 pgsentinel_15-1.3.1-1PGDG.rhel8.10.aarch64.rpm pgdg 1.3.1 23.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgsentinel_15-1.3.1-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 pgsentinel_15 pgsentinel_15-1.2.0-1PGDG.rhel8.aarch64.rpm pgdg 1.2.0 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgsentinel_15-1.2.0-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 15 pgsentinel_15 pgsentinel_15-1.5.2-2PGDG.rhel9.9.x86_64.rpm pgdg 1.5.2 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsentinel_15-1.5.2-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pgsentinel_15 pgsentinel_15-1.5.2-2PGDG.rhel9.8.x86_64.rpm pgdg 1.5.2 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsentinel_15-1.5.2-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pgsentinel_15 pgsentinel_15-1.5.2-2PGDG.rhel9.7.x86_64.rpm pgdg 1.5.2 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsentinel_15-1.5.2-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pgsentinel_15 pgsentinel_15-1.5.2-1PGDG.rhel9.8.x86_64.rpm pgdg 1.5.2 28.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsentinel_15-1.5.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pgsentinel_15 pgsentinel_15-1.5.2-1PGDG.rhel9.7.x86_64.rpm pgdg 1.5.2 28.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsentinel_15-1.5.2-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pgsentinel_15 pgsentinel_15-1.5.1-1PGDG.rhel9.8.x86_64.rpm pgdg 1.5.1 27.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsentinel_15-1.5.1-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pgsentinel_15 pgsentinel_15-1.5.1-1PGDG.rhel9.7.x86_64.rpm pgdg 1.5.1 27.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsentinel_15-1.5.1-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pgsentinel_15 pgsentinel_15-1.4.1-1PGDG.rhel9.8.x86_64.rpm pgdg 1.4.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsentinel_15-1.4.1-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pgsentinel_15 pgsentinel_15-1.4.0-1PGDG.rhel9.7.x86_64.rpm pgdg 1.4.0 25.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsentinel_15-1.4.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pgsentinel_15 pgsentinel_15-1.4.0-1PGDG.rhel9.6.x86_64.rpm pgdg 1.4.0 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsentinel_15-1.4.0-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 15 pgsentinel_15 pgsentinel_15-1.3.1-1PGDG.rhel9.7.x86_64.rpm pgdg 1.3.1 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsentinel_15-1.3.1-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pgsentinel_15 pgsentinel_15-1.3.1-1PGDG.rhel9.6.x86_64.rpm pgdg 1.3.1 24.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsentinel_15-1.3.1-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 15 pgsentinel_15 pgsentinel_15-1.2.0-1PGDG.rhel9.x86_64.rpm pgdg 1.2.0 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsentinel_15-1.2.0-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 15 pgsentinel_15 pgsentinel_15-1.5.2-2PGDG.rhel9.9.aarch64.rpm pgdg 1.5.2 27.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsentinel_15-1.5.2-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pgsentinel_15 pgsentinel_15-1.5.2-2PGDG.rhel9.8.aarch64.rpm pgdg 1.5.2 27.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsentinel_15-1.5.2-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pgsentinel_15 pgsentinel_15-1.5.2-2PGDG.rhel9.7.aarch64.rpm pgdg 1.5.2 27.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsentinel_15-1.5.2-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pgsentinel_15 pgsentinel_15-1.5.2-1PGDG.rhel9.8.aarch64.rpm pgdg 1.5.2 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsentinel_15-1.5.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pgsentinel_15 pgsentinel_15-1.5.2-1PGDG.rhel9.7.aarch64.rpm pgdg 1.5.2 27.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsentinel_15-1.5.2-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pgsentinel_15 pgsentinel_15-1.5.1-1PGDG.rhel9.8.aarch64.rpm pgdg 1.5.1 26.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsentinel_15-1.5.1-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pgsentinel_15 pgsentinel_15-1.5.1-1PGDG.rhel9.7.aarch64.rpm pgdg 1.5.1 26.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsentinel_15-1.5.1-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pgsentinel_15 pgsentinel_15-1.4.1-1PGDG.rhel9.8.aarch64.rpm pgdg 1.4.1 24.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsentinel_15-1.4.1-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pgsentinel_15 pgsentinel_15-1.4.0-1PGDG.rhel9.7.aarch64.rpm pgdg 1.4.0 24.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsentinel_15-1.4.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pgsentinel_15 pgsentinel_15-1.4.0-1PGDG.rhel9.6.aarch64.rpm pgdg 1.4.0 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsentinel_15-1.4.0-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 15 pgsentinel_15 pgsentinel_15-1.3.1-1PGDG.rhel9.7.aarch64.rpm pgdg 1.3.1 24.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsentinel_15-1.3.1-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pgsentinel_15 pgsentinel_15-1.3.1-1PGDG.rhel9.6.aarch64.rpm pgdg 1.3.1 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsentinel_15-1.3.1-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 15 pgsentinel_15 pgsentinel_15-1.2.0-1PGDG.rhel9.aarch64.rpm pgdg 1.2.0 23.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsentinel_15-1.2.0-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 15 pgsentinel_15 pgsentinel_15-1.5.2-2PGDG.rhel10.3.x86_64.rpm pgdg 1.5.2 28.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsentinel_15-1.5.2-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pgsentinel_15 pgsentinel_15-1.5.2-2PGDG.rhel10.2.x86_64.rpm pgdg 1.5.2 28.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsentinel_15-1.5.2-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgsentinel_15 pgsentinel_15-1.5.2-2PGDG.rhel10.1.x86_64.rpm pgdg 1.5.2 28.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsentinel_15-1.5.2-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pgsentinel_15 pgsentinel_15-1.5.2-1PGDG.rhel10.2.x86_64.rpm pgdg 1.5.2 28.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsentinel_15-1.5.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgsentinel_15 pgsentinel_15-1.5.2-1PGDG.rhel10.1.x86_64.rpm pgdg 1.5.2 28.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsentinel_15-1.5.2-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pgsentinel_15 pgsentinel_15-1.5.1-1PGDG.rhel10.2.x86_64.rpm pgdg 1.5.1 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsentinel_15-1.5.1-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgsentinel_15 pgsentinel_15-1.5.1-1PGDG.rhel10.1.x86_64.rpm pgdg 1.5.1 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsentinel_15-1.5.1-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pgsentinel_15 pgsentinel_15-1.4.1-1PGDG.rhel10.2.x86_64.rpm pgdg 1.4.1 26.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsentinel_15-1.4.1-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgsentinel_15 pgsentinel_15-1.4.0-1PGDG.rhel10.1.x86_64.rpm pgdg 1.4.0 25.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsentinel_15-1.4.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pgsentinel_15 pgsentinel_15-1.4.0-1PGDG.rhel10.0.x86_64.rpm pgdg 1.4.0 26.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsentinel_15-1.4.0-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 15 pgsentinel_15 pgsentinel_15-1.3.1-1PGDG.rhel10.1.x86_64.rpm pgdg 1.3.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsentinel_15-1.3.1-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pgsentinel_15 pgsentinel_15-1.3.1-1PGDG.rhel10.0.x86_64.rpm pgdg 1.3.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsentinel_15-1.3.1-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 15 pgsentinel_15 pgsentinel_15-1.2.0-1PGDG.rhel10.x86_64.rpm pgdg 1.2.0 24.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsentinel_15-1.2.0-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 pgsentinel_15 pgsentinel_15-1.5.2-2PGDG.rhel10.3.aarch64.rpm pgdg 1.5.2 28.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsentinel_15-1.5.2-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pgsentinel_15 pgsentinel_15-1.5.2-2PGDG.rhel10.2.aarch64.rpm pgdg 1.5.2 28.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsentinel_15-1.5.2-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pgsentinel_15 pgsentinel_15-1.5.2-2PGDG.rhel10.1.aarch64.rpm pgdg 1.5.2 28.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsentinel_15-1.5.2-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pgsentinel_15 pgsentinel_15-1.5.2-1PGDG.rhel10.2.aarch64.rpm pgdg 1.5.2 28.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsentinel_15-1.5.2-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pgsentinel_15 pgsentinel_15-1.5.2-1PGDG.rhel10.1.aarch64.rpm pgdg 1.5.2 28.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsentinel_15-1.5.2-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pgsentinel_15 pgsentinel_15-1.5.1-1PGDG.rhel10.2.aarch64.rpm pgdg 1.5.1 26.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsentinel_15-1.5.1-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pgsentinel_15 pgsentinel_15-1.5.1-1PGDG.rhel10.1.aarch64.rpm pgdg 1.5.1 26.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsentinel_15-1.5.1-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pgsentinel_15 pgsentinel_15-1.4.1-1PGDG.rhel10.2.aarch64.rpm pgdg 1.4.1 24.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsentinel_15-1.4.1-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pgsentinel_15 pgsentinel_15-1.4.0-1PGDG.rhel10.1.aarch64.rpm pgdg 1.4.0 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsentinel_15-1.4.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pgsentinel_15 pgsentinel_15-1.4.0-1PGDG.rhel10.0.aarch64.rpm pgdg 1.4.0 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsentinel_15-1.4.0-1PGDG.rhel10.0.aarch64.rpm
@@ -373,14 +534,14 @@ apt install -y postgresql-15-pgsentinel   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pgsentinel';
+shared_preload_libraries = 'pgsentinel'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pgsentinel;
+CREATE EXTENSION "pgsentinel";
 ```
 
 ## 用法

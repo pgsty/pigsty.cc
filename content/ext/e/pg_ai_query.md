@@ -169,7 +169,7 @@ apt install -y postgresql-15-ai-query   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_ai_query;
+CREATE EXTENSION "pg_ai_query";
 ```
 
 

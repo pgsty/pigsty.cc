@@ -72,6 +72,70 @@ weight: 3162
 | u24.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 |
 | u26.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 |
 | u26.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 |
+@ el8.x86_64 18 plruby_18 plruby_18-2.5.0-1PGSTY.el8.x86_64.rpm pigsty 2.5.0 138.8KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/plruby_18-2.5.0-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 18 plruby_18 plruby_18-2.5.0-1PGSTY.el8.aarch64.rpm pigsty 2.5.0 136.2KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/plruby_18-2.5.0-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 18 plruby_18 plruby_18-2.5.0-1PGSTY.el9.x86_64.rpm pigsty 2.5.0 145.9KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/plruby_18-2.5.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 plruby_18 plruby_18-2.5.0-1PGSTY.el9.aarch64.rpm pigsty 2.5.0 143.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/plruby_18-2.5.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 plruby_18 plruby_18-2.5.0-1PGSTY.el10.x86_64.rpm pigsty 2.5.0 140.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/plruby_18-2.5.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 plruby_18 plruby_18-2.5.0-1PGSTY.el10.aarch64.rpm pigsty 2.5.0 139.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/plruby_18-2.5.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-plruby postgresql-18-plruby_2.5.0-1PGSTY~bookworm_amd64.deb pigsty 2.5.0 124.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/plruby/postgresql-18-plruby_2.5.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-plruby postgresql-18-plruby_2.5.0-1PGSTY~bookworm_arm64.deb pigsty 2.5.0 122.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/plruby/postgresql-18-plruby_2.5.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-plruby postgresql-18-plruby_2.5.0-1PGSTY~trixie_amd64.deb pigsty 2.5.0 121.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/plruby/postgresql-18-plruby_2.5.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-plruby postgresql-18-plruby_2.5.0-1PGSTY~trixie_arm64.deb pigsty 2.5.0 119.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/plruby/postgresql-18-plruby_2.5.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-plruby postgresql-18-plruby_2.5.0-1PGSTY~jammy_amd64.deb pigsty 2.5.0 136.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/plruby/postgresql-18-plruby_2.5.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-plruby postgresql-18-plruby_2.5.0-1PGSTY~jammy_arm64.deb pigsty 2.5.0 134.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/plruby/postgresql-18-plruby_2.5.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-plruby postgresql-18-plruby_2.5.0-1PGSTY~noble_amd64.deb pigsty 2.5.0 129.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/plruby/postgresql-18-plruby_2.5.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-plruby postgresql-18-plruby_2.5.0-1PGSTY~noble_arm64.deb pigsty 2.5.0 128.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/plruby/postgresql-18-plruby_2.5.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-plruby postgresql-18-plruby_2.5.0-1PGSTY~resolute_amd64.deb pigsty 2.5.0 126.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/plruby/postgresql-18-plruby_2.5.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-plruby postgresql-18-plruby_2.5.0-1PGSTY~resolute_arm64.deb pigsty 2.5.0 124.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/plruby/postgresql-18-plruby_2.5.0-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 17 plruby_17 plruby_17-2.5.0-1PGSTY.el8.x86_64.rpm pigsty 2.5.0 138.6KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/plruby_17-2.5.0-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 17 plruby_17 plruby_17-2.5.0-1PGSTY.el8.aarch64.rpm pigsty 2.5.0 136.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/plruby_17-2.5.0-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 17 plruby_17 plruby_17-2.5.0-1PGSTY.el9.x86_64.rpm pigsty 2.5.0 145.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/plruby_17-2.5.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 plruby_17 plruby_17-2.5.0-1PGSTY.el9.aarch64.rpm pigsty 2.5.0 143.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/plruby_17-2.5.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 plruby_17 plruby_17-2.5.0-1PGSTY.el10.x86_64.rpm pigsty 2.5.0 140.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/plruby_17-2.5.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 plruby_17 plruby_17-2.5.0-1PGSTY.el10.aarch64.rpm pigsty 2.5.0 138.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/plruby_17-2.5.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-plruby postgresql-17-plruby_2.5.0-1PGSTY~bookworm_amd64.deb pigsty 2.5.0 124.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/plruby/postgresql-17-plruby_2.5.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-plruby postgresql-17-plruby_2.5.0-1PGSTY~bookworm_arm64.deb pigsty 2.5.0 121.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/plruby/postgresql-17-plruby_2.5.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-plruby postgresql-17-plruby_2.5.0-1PGSTY~trixie_amd64.deb pigsty 2.5.0 121.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/plruby/postgresql-17-plruby_2.5.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-plruby postgresql-17-plruby_2.5.0-1PGSTY~trixie_arm64.deb pigsty 2.5.0 119.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/plruby/postgresql-17-plruby_2.5.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-plruby postgresql-17-plruby_2.5.0-1PGSTY~jammy_amd64.deb pigsty 2.5.0 154.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/plruby/postgresql-17-plruby_2.5.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-plruby postgresql-17-plruby_2.5.0-1PGSTY~jammy_arm64.deb pigsty 2.5.0 151.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/plruby/postgresql-17-plruby_2.5.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-plruby postgresql-17-plruby_2.5.0-1PGSTY~noble_amd64.deb pigsty 2.5.0 129.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/plruby/postgresql-17-plruby_2.5.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-plruby postgresql-17-plruby_2.5.0-1PGSTY~noble_arm64.deb pigsty 2.5.0 127.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/plruby/postgresql-17-plruby_2.5.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-plruby postgresql-17-plruby_2.5.0-1PGSTY~resolute_amd64.deb pigsty 2.5.0 125.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/plruby/postgresql-17-plruby_2.5.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-plruby postgresql-17-plruby_2.5.0-1PGSTY~resolute_arm64.deb pigsty 2.5.0 124.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/plruby/postgresql-17-plruby_2.5.0-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 16 plruby_16 plruby_16-2.5.0-1PGSTY.el8.x86_64.rpm pigsty 2.5.0 138.5KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/plruby_16-2.5.0-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 16 plruby_16 plruby_16-2.5.0-1PGSTY.el8.aarch64.rpm pigsty 2.5.0 136.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/plruby_16-2.5.0-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 16 plruby_16 plruby_16-2.5.0-1PGSTY.el9.x86_64.rpm pigsty 2.5.0 145.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/plruby_16-2.5.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 plruby_16 plruby_16-2.5.0-1PGSTY.el9.aarch64.rpm pigsty 2.5.0 143.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/plruby_16-2.5.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 plruby_16 plruby_16-2.5.0-1PGSTY.el10.x86_64.rpm pigsty 2.5.0 140.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/plruby_16-2.5.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 plruby_16 plruby_16-2.5.0-1PGSTY.el10.aarch64.rpm pigsty 2.5.0 139.0KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/plruby_16-2.5.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-plruby postgresql-16-plruby_2.5.0-1PGSTY~bookworm_amd64.deb pigsty 2.5.0 124.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/plruby/postgresql-16-plruby_2.5.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-plruby postgresql-16-plruby_2.5.0-1PGSTY~bookworm_arm64.deb pigsty 2.5.0 122.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/plruby/postgresql-16-plruby_2.5.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-plruby postgresql-16-plruby_2.5.0-1PGSTY~trixie_amd64.deb pigsty 2.5.0 121.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/plruby/postgresql-16-plruby_2.5.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-plruby postgresql-16-plruby_2.5.0-1PGSTY~trixie_arm64.deb pigsty 2.5.0 119.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/plruby/postgresql-16-plruby_2.5.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-plruby postgresql-16-plruby_2.5.0-1PGSTY~jammy_amd64.deb pigsty 2.5.0 153.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/plruby/postgresql-16-plruby_2.5.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-plruby postgresql-16-plruby_2.5.0-1PGSTY~jammy_arm64.deb pigsty 2.5.0 150.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/plruby/postgresql-16-plruby_2.5.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-plruby postgresql-16-plruby_2.5.0-1PGSTY~noble_amd64.deb pigsty 2.5.0 129.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/plruby/postgresql-16-plruby_2.5.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-plruby postgresql-16-plruby_2.5.0-1PGSTY~noble_arm64.deb pigsty 2.5.0 127.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/plruby/postgresql-16-plruby_2.5.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-plruby postgresql-16-plruby_2.5.0-1PGSTY~resolute_amd64.deb pigsty 2.5.0 125.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/plruby/postgresql-16-plruby_2.5.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-plruby postgresql-16-plruby_2.5.0-1PGSTY~resolute_arm64.deb pigsty 2.5.0 124.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/plruby/postgresql-16-plruby_2.5.0-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 15 plruby_15 plruby_15-2.5.0-1PGSTY.el8.x86_64.rpm pigsty 2.5.0 138.3KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/plruby_15-2.5.0-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 15 plruby_15 plruby_15-2.5.0-1PGSTY.el8.aarch64.rpm pigsty 2.5.0 135.9KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/plruby_15-2.5.0-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 15 plruby_15 plruby_15-2.5.0-1PGSTY.el9.x86_64.rpm pigsty 2.5.0 145.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/plruby_15-2.5.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 plruby_15 plruby_15-2.5.0-1PGSTY.el9.aarch64.rpm pigsty 2.5.0 144.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/plruby_15-2.5.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 plruby_15 plruby_15-2.5.0-1PGSTY.el10.x86_64.rpm pigsty 2.5.0 140.4KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/plruby_15-2.5.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 plruby_15 plruby_15-2.5.0-1PGSTY.el10.aarch64.rpm pigsty 2.5.0 139.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/plruby_15-2.5.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-plruby postgresql-15-plruby_2.5.0-1PGSTY~bookworm_amd64.deb pigsty 2.5.0 124.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/plruby/postgresql-15-plruby_2.5.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-plruby postgresql-15-plruby_2.5.0-1PGSTY~bookworm_arm64.deb pigsty 2.5.0 122.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/plruby/postgresql-15-plruby_2.5.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-plruby postgresql-15-plruby_2.5.0-1PGSTY~trixie_amd64.deb pigsty 2.5.0 121.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/plruby/postgresql-15-plruby_2.5.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-plruby postgresql-15-plruby_2.5.0-1PGSTY~trixie_arm64.deb pigsty 2.5.0 118.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/plruby/postgresql-15-plruby_2.5.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-plruby postgresql-15-plruby_2.5.0-1PGSTY~jammy_amd64.deb pigsty 2.5.0 153.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/plruby/postgresql-15-plruby_2.5.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-plruby postgresql-15-plruby_2.5.0-1PGSTY~jammy_arm64.deb pigsty 2.5.0 151.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/plruby/postgresql-15-plruby_2.5.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-plruby postgresql-15-plruby_2.5.0-1PGSTY~noble_amd64.deb pigsty 2.5.0 129.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/plruby/postgresql-15-plruby_2.5.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-plruby postgresql-15-plruby_2.5.0-1PGSTY~noble_arm64.deb pigsty 2.5.0 128.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/plruby/postgresql-15-plruby_2.5.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-plruby postgresql-15-plruby_2.5.0-1PGSTY~resolute_amd64.deb pigsty 2.5.0 126.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/plruby/postgresql-15-plruby_2.5.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-plruby postgresql-15-plruby_2.5.0-1PGSTY~resolute_arm64.deb pigsty 2.5.0 125.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/plruby/postgresql-15-plruby_2.5.0-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -122,7 +186,7 @@ apt install -y postgresql-15-plruby   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION hstore_plruby CASCADE;  -- 依赖: hstore, plruby
+CREATE EXTENSION "hstore_plruby" CASCADE;  -- 依赖: hstore, plruby
 ```
 
 ## 用法

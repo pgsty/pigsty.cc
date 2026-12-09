@@ -200,7 +200,7 @@ apt install -y postgresql-15-pg-money   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_money;
+CREATE EXTENSION "pg_money";
 ```
 
 ## 用法

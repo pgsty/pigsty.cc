@@ -207,7 +207,7 @@ apt install -y postgresql-15-pghydro   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pghydro CASCADE;  -- 依赖: plpgsql, postgis
+CREATE EXTENSION "pghydro" CASCADE;  -- 依赖: plpgsql, postgis
 ```
 
 

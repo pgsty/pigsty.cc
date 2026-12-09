@@ -52,10 +52,10 @@ weight: 1820
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PGDG 0.9.1 3 | AVAIL PGDG 0.9.1 3 | AVAIL PGDG 0.9.1 3 | AVAIL PGDG 0.9.1 3 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PGDG 0.9.1 3 | AVAIL PGDG 0.9.1 3 | AVAIL PGDG 0.9.1 3 | AVAIL PGDG 0.9.1 3 |
-| el9.x86_64 | N/A PIGSTY - 0 | AVAIL PGDG 0.9.1 2 | AVAIL PGDG 0.9.1 2 | AVAIL PGDG 0.9.1 2 | AVAIL PGDG 0.9.1 2 |
-| el9.aarch64 | N/A PIGSTY - 0 | AVAIL PGDG 0.9.1 2 | AVAIL PGDG 0.9.1 2 | AVAIL PGDG 0.9.1 2 | AVAIL PGDG 0.9.1 2 |
-| el10.x86_64 | N/A PIGSTY - 0 | AVAIL PGDG 0.9.1 2 | AVAIL PGDG 0.9.1 2 | AVAIL PGDG 0.9.1 2 | AVAIL PGDG 0.9.1 2 |
-| el10.aarch64 | N/A PIGSTY - 0 | AVAIL PGDG 0.9.1 4 | AVAIL PGDG 0.9.1 4 | AVAIL PGDG 0.9.1 4 | AVAIL PGDG 0.9.1 4 |
+| el9.x86_64 | N/A PIGSTY - 0 | AVAIL PGDG 0.9.1 6 | AVAIL PGDG 0.9.1 6 | AVAIL PGDG 0.9.1 6 | AVAIL PGDG 0.9.1 6 |
+| el9.aarch64 | N/A PIGSTY - 0 | AVAIL PGDG 0.9.1 6 | AVAIL PGDG 0.9.1 6 | AVAIL PGDG 0.9.1 6 | AVAIL PGDG 0.9.1 6 |
+| el10.x86_64 | N/A PIGSTY - 0 | AVAIL PGDG 0.9.1 6 | AVAIL PGDG 0.9.1 6 | AVAIL PGDG 0.9.1 6 | AVAIL PGDG 0.9.1 6 |
+| el10.aarch64 | N/A PIGSTY - 0 | AVAIL PGDG 0.9.1 6 | AVAIL PGDG 0.9.1 6 | AVAIL PGDG 0.9.1 6 | AVAIL PGDG 0.9.1 6 |
 | d12.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.9.1 1 | AVAIL PIGSTY 0.9.1 1 | AVAIL PIGSTY 0.9.1 1 | AVAIL PIGSTY 0.9.1 1 |
 | d12.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.9.1 1 | AVAIL PIGSTY 0.9.1 1 | AVAIL PIGSTY 0.9.1 1 | AVAIL PIGSTY 0.9.1 1 |
 | d13.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.9.1 1 | AVAIL PIGSTY 0.9.1 1 | AVAIL PIGSTY 0.9.1 1 | AVAIL PIGSTY 0.9.1 1 |
@@ -73,15 +73,29 @@ weight: 1820
 @ el8.aarch64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-1PGSTY.el8.aarch64.rpm pigsty 0.9.1 919.5KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgvectorscale_18-0.9.1-1PGSTY.el8.aarch64.rpm
 @ el8.aarch64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-1PGDG.rhel8.10.aarch64.rpm pgdg 0.9.1 388.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgvectorscale_18-0.9.1-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-2PGDG.rhel9.9.x86_64.rpm pgdg 0.9.1 469.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgvectorscale_18-0.9.1-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-2PGDG.rhel9.8.x86_64.rpm pgdg 0.9.1 460.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgvectorscale_18-0.9.1-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-2PGDG.rhel9.7.x86_64.rpm pgdg 0.9.1 456.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgvectorscale_18-0.9.1-2PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-1PGSTY.el9.x86_64.rpm pigsty 0.9.1 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgvectorscale_18-0.9.1-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-1PGDG.rhel9.8.x86_64.rpm pgdg 0.9.1 460.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgvectorscale_18-0.9.1-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-1PGDG.rhel9.7.x86_64.rpm pgdg 0.9.1 456.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgvectorscale_18-0.9.1-1PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-2PGDG.rhel9.9.aarch64.rpm pgdg 0.9.1 420.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgvectorscale_18-0.9.1-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-2PGDG.rhel9.8.aarch64.rpm pgdg 0.9.1 416.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgvectorscale_18-0.9.1-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-2PGDG.rhel9.7.aarch64.rpm pgdg 0.9.1 414.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgvectorscale_18-0.9.1-2PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-1PGSTY.el9.aarch64.rpm pigsty 0.9.1 987.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgvectorscale_18-0.9.1-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-1PGDG.rhel9.8.aarch64.rpm pgdg 0.9.1 416.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgvectorscale_18-0.9.1-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-1PGDG.rhel9.7.aarch64.rpm pgdg 0.9.1 414.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgvectorscale_18-0.9.1-1PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-2PGDG.rhel10.3.x86_64.rpm pgdg 0.9.1 467.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgvectorscale_18-0.9.1-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-2PGDG.rhel10.2.x86_64.rpm pgdg 0.9.1 459.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgvectorscale_18-0.9.1-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-2PGDG.rhel10.1.x86_64.rpm pgdg 0.9.1 455.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgvectorscale_18-0.9.1-2PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-1PGSTY.el10.x86_64.rpm pigsty 0.9.1 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgvectorscale_18-0.9.1-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-1PGDG.rhel10.2.x86_64.rpm pgdg 0.9.1 459.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgvectorscale_18-0.9.1-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-1PGDG.rhel10.1.x86_64.rpm pgdg 0.9.1 455.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgvectorscale_18-0.9.1-1PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-2PGDG.rhel10.3.aarch64.rpm pgdg 0.9.1 420.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgvectorscale_18-0.9.1-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-2PGDG.rhel10.2.aarch64.rpm pgdg 0.9.1 416.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgvectorscale_18-0.9.1-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-2PGDG.rhel10.1.aarch64.rpm pgdg 0.9.1 414.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgvectorscale_18-0.9.1-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-1PGSTY.el10.aarch64.rpm pigsty 0.9.1 967.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgvectorscale_18-0.9.1-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-1PGDG.rhel10.2.aarch64.rpm pgdg 0.9.1 416.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgvectorscale_18-0.9.1-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pgvectorscale_18 pgvectorscale_18-0.9.1-1PGDG.rhel10.1.aarch64.rpm pgdg 0.9.1 414.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgvectorscale_18-0.9.1-1PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 18 postgresql-18-pgvectorscale postgresql-18-pgvectorscale_0.9.1-1PGSTY~bookworm_amd64.deb pigsty 0.9.1 903.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgvectorscale/postgresql-18-pgvectorscale_0.9.1-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 18 postgresql-18-pgvectorscale postgresql-18-pgvectorscale_0.9.1-1PGSTY~bookworm_arm64.deb pigsty 0.9.1 743.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgvectorscale/postgresql-18-pgvectorscale_0.9.1-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 18 postgresql-18-pgvectorscale postgresql-18-pgvectorscale_0.9.1-1PGSTY~trixie_amd64.deb pigsty 0.9.1 903.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgvectorscale/postgresql-18-pgvectorscale_0.9.1-1PGSTY~trixie_amd64.deb
@@ -99,15 +113,29 @@ weight: 1820
 @ el8.aarch64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-1PGSTY.el8.aarch64.rpm pigsty 0.9.1 916.9KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgvectorscale_17-0.9.1-1PGSTY.el8.aarch64.rpm
 @ el8.aarch64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-1PGDG.rhel8.10.aarch64.rpm pgdg 0.9.1 388.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgvectorscale_17-0.9.1-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-2PGDG.rhel9.9.x86_64.rpm pgdg 0.9.1 468.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgvectorscale_17-0.9.1-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-2PGDG.rhel9.8.x86_64.rpm pgdg 0.9.1 461.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgvectorscale_17-0.9.1-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-2PGDG.rhel9.7.x86_64.rpm pgdg 0.9.1 456.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgvectorscale_17-0.9.1-2PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-1PGSTY.el9.x86_64.rpm pigsty 0.9.1 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgvectorscale_17-0.9.1-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-1PGDG.rhel9.8.x86_64.rpm pgdg 0.9.1 461.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgvectorscale_17-0.9.1-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-1PGDG.rhel9.7.x86_64.rpm pgdg 0.9.1 456.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgvectorscale_17-0.9.1-1PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-2PGDG.rhel9.9.aarch64.rpm pgdg 0.9.1 420.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgvectorscale_17-0.9.1-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-2PGDG.rhel9.8.aarch64.rpm pgdg 0.9.1 416.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgvectorscale_17-0.9.1-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-2PGDG.rhel9.7.aarch64.rpm pgdg 0.9.1 414.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgvectorscale_17-0.9.1-2PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-1PGSTY.el9.aarch64.rpm pigsty 0.9.1 983.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgvectorscale_17-0.9.1-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-1PGDG.rhel9.8.aarch64.rpm pgdg 0.9.1 415.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgvectorscale_17-0.9.1-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-1PGDG.rhel9.7.aarch64.rpm pgdg 0.9.1 413.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgvectorscale_17-0.9.1-1PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-2PGDG.rhel10.3.x86_64.rpm pgdg 0.9.1 467.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgvectorscale_17-0.9.1-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-2PGDG.rhel10.2.x86_64.rpm pgdg 0.9.1 459.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgvectorscale_17-0.9.1-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-2PGDG.rhel10.1.x86_64.rpm pgdg 0.9.1 455.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgvectorscale_17-0.9.1-2PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-1PGSTY.el10.x86_64.rpm pigsty 0.9.1 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgvectorscale_17-0.9.1-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-1PGDG.rhel10.2.x86_64.rpm pgdg 0.9.1 458.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgvectorscale_17-0.9.1-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-1PGDG.rhel10.1.x86_64.rpm pgdg 0.9.1 455.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgvectorscale_17-0.9.1-1PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-2PGDG.rhel10.3.aarch64.rpm pgdg 0.9.1 420.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgvectorscale_17-0.9.1-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-2PGDG.rhel10.2.aarch64.rpm pgdg 0.9.1 415.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgvectorscale_17-0.9.1-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-2PGDG.rhel10.1.aarch64.rpm pgdg 0.9.1 413.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgvectorscale_17-0.9.1-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-1PGSTY.el10.aarch64.rpm pigsty 0.9.1 966.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgvectorscale_17-0.9.1-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-1PGDG.rhel10.2.aarch64.rpm pgdg 0.9.1 415.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgvectorscale_17-0.9.1-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pgvectorscale_17 pgvectorscale_17-0.9.1-1PGDG.rhel10.1.aarch64.rpm pgdg 0.9.1 413.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgvectorscale_17-0.9.1-1PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 17 postgresql-17-pgvectorscale postgresql-17-pgvectorscale_0.9.1-1PGSTY~bookworm_amd64.deb pigsty 0.9.1 902.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgvectorscale/postgresql-17-pgvectorscale_0.9.1-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 17 postgresql-17-pgvectorscale postgresql-17-pgvectorscale_0.9.1-1PGSTY~bookworm_arm64.deb pigsty 0.9.1 742.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgvectorscale/postgresql-17-pgvectorscale_0.9.1-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 17 postgresql-17-pgvectorscale postgresql-17-pgvectorscale_0.9.1-1PGSTY~trixie_amd64.deb pigsty 0.9.1 901.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgvectorscale/postgresql-17-pgvectorscale_0.9.1-1PGSTY~trixie_amd64.deb
@@ -125,15 +153,29 @@ weight: 1820
 @ el8.aarch64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-1PGSTY.el8.aarch64.rpm pigsty 0.9.1 915.3KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgvectorscale_16-0.9.1-1PGSTY.el8.aarch64.rpm
 @ el8.aarch64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-1PGDG.rhel8.10.aarch64.rpm pgdg 0.9.1 389.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgvectorscale_16-0.9.1-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-2PGDG.rhel9.9.x86_64.rpm pgdg 0.9.1 468.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgvectorscale_16-0.9.1-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-2PGDG.rhel9.8.x86_64.rpm pgdg 0.9.1 460.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgvectorscale_16-0.9.1-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-2PGDG.rhel9.7.x86_64.rpm pgdg 0.9.1 456.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgvectorscale_16-0.9.1-2PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-1PGSTY.el9.x86_64.rpm pigsty 0.9.1 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgvectorscale_16-0.9.1-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-1PGDG.rhel9.8.x86_64.rpm pgdg 0.9.1 460.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgvectorscale_16-0.9.1-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-1PGDG.rhel9.7.x86_64.rpm pgdg 0.9.1 456.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgvectorscale_16-0.9.1-1PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-2PGDG.rhel9.9.aarch64.rpm pgdg 0.9.1 420.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgvectorscale_16-0.9.1-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-2PGDG.rhel9.8.aarch64.rpm pgdg 0.9.1 415.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgvectorscale_16-0.9.1-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-2PGDG.rhel9.7.aarch64.rpm pgdg 0.9.1 414.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgvectorscale_16-0.9.1-2PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-1PGSTY.el9.aarch64.rpm pigsty 0.9.1 982.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgvectorscale_16-0.9.1-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-1PGDG.rhel9.8.aarch64.rpm pgdg 0.9.1 415.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgvectorscale_16-0.9.1-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-1PGDG.rhel9.7.aarch64.rpm pgdg 0.9.1 413.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgvectorscale_16-0.9.1-1PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-2PGDG.rhel10.3.x86_64.rpm pgdg 0.9.1 467.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgvectorscale_16-0.9.1-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-2PGDG.rhel10.2.x86_64.rpm pgdg 0.9.1 459.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgvectorscale_16-0.9.1-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-2PGDG.rhel10.1.x86_64.rpm pgdg 0.9.1 455.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgvectorscale_16-0.9.1-2PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-1PGSTY.el10.x86_64.rpm pigsty 0.9.1 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgvectorscale_16-0.9.1-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-1PGDG.rhel10.2.x86_64.rpm pgdg 0.9.1 459.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgvectorscale_16-0.9.1-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-1PGDG.rhel10.1.x86_64.rpm pgdg 0.9.1 455.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgvectorscale_16-0.9.1-1PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-2PGDG.rhel10.3.aarch64.rpm pgdg 0.9.1 420.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgvectorscale_16-0.9.1-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-2PGDG.rhel10.2.aarch64.rpm pgdg 0.9.1 416.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgvectorscale_16-0.9.1-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-2PGDG.rhel10.1.aarch64.rpm pgdg 0.9.1 413.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgvectorscale_16-0.9.1-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-1PGSTY.el10.aarch64.rpm pigsty 0.9.1 966.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgvectorscale_16-0.9.1-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-1PGDG.rhel10.2.aarch64.rpm pgdg 0.9.1 416.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgvectorscale_16-0.9.1-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pgvectorscale_16 pgvectorscale_16-0.9.1-1PGDG.rhel10.1.aarch64.rpm pgdg 0.9.1 413.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgvectorscale_16-0.9.1-1PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 16 postgresql-16-pgvectorscale postgresql-16-pgvectorscale_0.9.1-1PGSTY~bookworm_amd64.deb pigsty 0.9.1 900.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgvectorscale/postgresql-16-pgvectorscale_0.9.1-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 16 postgresql-16-pgvectorscale postgresql-16-pgvectorscale_0.9.1-1PGSTY~bookworm_arm64.deb pigsty 0.9.1 740.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgvectorscale/postgresql-16-pgvectorscale_0.9.1-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 16 postgresql-16-pgvectorscale postgresql-16-pgvectorscale_0.9.1-1PGSTY~trixie_amd64.deb pigsty 0.9.1 900.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgvectorscale/postgresql-16-pgvectorscale_0.9.1-1PGSTY~trixie_amd64.deb
@@ -151,15 +193,29 @@ weight: 1820
 @ el8.aarch64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-1PGSTY.el8.aarch64.rpm pigsty 0.9.1 906.9KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgvectorscale_15-0.9.1-1PGSTY.el8.aarch64.rpm
 @ el8.aarch64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-1PGDG.rhel8.10.aarch64.rpm pgdg 0.9.1 388.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgvectorscale_15-0.9.1-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-2PGDG.rhel9.9.x86_64.rpm pgdg 0.9.1 468.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgvectorscale_15-0.9.1-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-2PGDG.rhel9.8.x86_64.rpm pgdg 0.9.1 461.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgvectorscale_15-0.9.1-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-2PGDG.rhel9.7.x86_64.rpm pgdg 0.9.1 456.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgvectorscale_15-0.9.1-2PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-1PGSTY.el9.x86_64.rpm pigsty 0.9.1 1.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgvectorscale_15-0.9.1-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-1PGDG.rhel9.8.x86_64.rpm pgdg 0.9.1 461.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgvectorscale_15-0.9.1-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-1PGDG.rhel9.7.x86_64.rpm pgdg 0.9.1 456.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgvectorscale_15-0.9.1-1PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-2PGDG.rhel9.9.aarch64.rpm pgdg 0.9.1 420.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgvectorscale_15-0.9.1-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-2PGDG.rhel9.8.aarch64.rpm pgdg 0.9.1 416.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgvectorscale_15-0.9.1-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-2PGDG.rhel9.7.aarch64.rpm pgdg 0.9.1 414.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgvectorscale_15-0.9.1-2PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-1PGSTY.el9.aarch64.rpm pigsty 0.9.1 973.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgvectorscale_15-0.9.1-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-1PGDG.rhel9.8.aarch64.rpm pgdg 0.9.1 416.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgvectorscale_15-0.9.1-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-1PGDG.rhel9.7.aarch64.rpm pgdg 0.9.1 413.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgvectorscale_15-0.9.1-1PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-2PGDG.rhel10.3.x86_64.rpm pgdg 0.9.1 466.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgvectorscale_15-0.9.1-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-2PGDG.rhel10.2.x86_64.rpm pgdg 0.9.1 459.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgvectorscale_15-0.9.1-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-2PGDG.rhel10.1.x86_64.rpm pgdg 0.9.1 454.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgvectorscale_15-0.9.1-2PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-1PGSTY.el10.x86_64.rpm pigsty 0.9.1 1.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgvectorscale_15-0.9.1-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-1PGDG.rhel10.2.x86_64.rpm pgdg 0.9.1 459.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgvectorscale_15-0.9.1-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-1PGDG.rhel10.1.x86_64.rpm pgdg 0.9.1 454.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgvectorscale_15-0.9.1-1PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-2PGDG.rhel10.3.aarch64.rpm pgdg 0.9.1 420.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgvectorscale_15-0.9.1-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-2PGDG.rhel10.2.aarch64.rpm pgdg 0.9.1 416.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgvectorscale_15-0.9.1-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-2PGDG.rhel10.1.aarch64.rpm pgdg 0.9.1 413.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgvectorscale_15-0.9.1-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-1PGSTY.el10.aarch64.rpm pigsty 0.9.1 961.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgvectorscale_15-0.9.1-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-1PGDG.rhel10.2.aarch64.rpm pgdg 0.9.1 415.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgvectorscale_15-0.9.1-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pgvectorscale_15 pgvectorscale_15-0.9.1-1PGDG.rhel10.1.aarch64.rpm pgdg 0.9.1 413.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgvectorscale_15-0.9.1-1PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 15 postgresql-15-pgvectorscale postgresql-15-pgvectorscale_0.9.1-1PGSTY~bookworm_amd64.deb pigsty 0.9.1 895.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgvectorscale/postgresql-15-pgvectorscale_0.9.1-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 15 postgresql-15-pgvectorscale postgresql-15-pgvectorscale_0.9.1-1PGSTY~bookworm_arm64.deb pigsty 0.9.1 736.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgvectorscale/postgresql-15-pgvectorscale_0.9.1-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 15 postgresql-15-pgvectorscale postgresql-15-pgvectorscale_0.9.1-1PGSTY~trixie_amd64.deb pigsty 0.9.1 895.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgvectorscale/postgresql-15-pgvectorscale_0.9.1-1PGSTY~trixie_amd64.deb
@@ -220,7 +276,7 @@ apt install -y postgresql-15-pgvectorscale   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION vectorscale CASCADE;  -- 依赖: vector
+CREATE EXTENSION "vectorscale" CASCADE;  -- 依赖: vector
 ```
 
 ## 用法

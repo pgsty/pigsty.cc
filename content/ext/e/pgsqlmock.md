@@ -200,7 +200,7 @@ apt install -y postgresql-15-pgsqlmock   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pgsqlmock CASCADE;  -- 依赖: plpgsql, pgtap
+CREATE EXTENSION "pgsqlmock" CASCADE;  -- 依赖: plpgsql, pgtap
 ```
 
 ## 用法

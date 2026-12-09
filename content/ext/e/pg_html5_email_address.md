@@ -197,7 +197,7 @@ apt install -y postgresql-15-pg-html5-email-address   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_html5_email_address;
+CREATE EXTENSION "pg_html5_email_address";
 ```
 
 

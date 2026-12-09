@@ -162,14 +162,14 @@ apt install -y postgresql-17-pgs3   # PG 17
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pgs3';
+shared_preload_libraries = 'pgs3'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pgs3;
+CREATE EXTENSION "pgs3";
 ```
 
 ## 用法

@@ -38,7 +38,7 @@ weight: 1080
 {.ext-table .ext-table--rel}
 
 
-> Headless scheduled SQL worker; preload pg_task. PG14-18.
+> Preload worker without a control file.
 
 
 ## 版本
@@ -55,10 +55,10 @@ weight: 1080
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 3 | AVAIL PIGSTY 3.0.0 3 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 3 | AVAIL PIGSTY 3.0.0 3 |
-| el9.x86_64 | AVAIL PIGSTY 3.0.0 1 | AVAIL PGDG 3.0.0 2 | AVAIL PGDG 3.0.0 2 | AVAIL PGDG 3.0.0 2 | AVAIL PGDG 3.0.0 2 |
-| el9.aarch64 | AVAIL PIGSTY 3.0.0 1 | AVAIL PGDG 3.0.0 2 | AVAIL PGDG 3.0.0 2 | AVAIL PGDG 3.0.0 2 | AVAIL PGDG 3.0.0 2 |
-| el10.x86_64 | AVAIL PIGSTY 3.0.0 1 | AVAIL PGDG 3.0.0 2 | AVAIL PGDG 3.0.0 2 | AVAIL PGDG 3.0.0 2 | AVAIL PGDG 3.0.0 2 |
-| el10.aarch64 | AVAIL PIGSTY 3.0.0 1 | AVAIL PGDG 3.0.0 5 | AVAIL PGDG 3.0.0 5 | AVAIL PGDG 3.0.0 5 | AVAIL PGDG 3.0.0 5 |
+| el9.x86_64 | AVAIL PIGSTY 3.0.0 1 | AVAIL PGDG 3.0.0 7 | AVAIL PGDG 3.0.0 7 | AVAIL PGDG 3.0.0 8 | AVAIL PGDG 3.0.0 8 |
+| el9.aarch64 | AVAIL PIGSTY 3.0.0 1 | AVAIL PGDG 3.0.0 7 | AVAIL PGDG 3.0.0 7 | AVAIL PGDG 3.0.0 8 | AVAIL PGDG 3.0.0 8 |
+| el10.x86_64 | AVAIL PIGSTY 3.0.0 1 | AVAIL PGDG 3.0.0 7 | AVAIL PGDG 3.0.0 7 | AVAIL PGDG 3.0.0 7 | AVAIL PGDG 3.0.0 7 |
+| el10.aarch64 | AVAIL PIGSTY 3.0.0 1 | AVAIL PGDG 3.0.0 7 | AVAIL PGDG 3.0.0 7 | AVAIL PGDG 3.0.0 7 | AVAIL PGDG 3.0.0 7 |
 | d12.x86_64 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 |
 | d12.aarch64 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 |
 | d13.x86_64 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 |
@@ -88,15 +88,32 @@ weight: 1080
 @ el8.aarch64 18 pg_task_18 pg_task_18-3.0.0-1PGSTY.el8.aarch64.rpm pigsty 3.0.0 184.8KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_task_18-3.0.0-1PGSTY.el8.aarch64.rpm
 @ el8.aarch64 18 pg_task_18 pg_task_18-2.1.7-3PGDG.rhel8.aarch64.rpm pgdg 2.1.7 63.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_task_18-2.1.7-3PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 18 pg_task_18 pg_task_18-3.0.0-3PGDG.rhel9.9.x86_64.rpm pgdg 3.0.0 73.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_task_18-3.0.0-3PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pg_task_18 pg_task_18-3.0.0-3PGDG.rhel9.8.x86_64.rpm pgdg 3.0.0 74.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_task_18-3.0.0-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_task_18 pg_task_18-3.0.0-3PGDG.rhel9.7.x86_64.rpm pgdg 3.0.0 73.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_task_18-3.0.0-3PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 18 pg_task_18 pg_task_18-3.0.0-1PGSTY.el9.x86_64.rpm pigsty 3.0.0 192.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_task_18-3.0.0-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 18 pg_task_18 pg_task_18-3.0.0-1PGDG.rhel9.8.x86_64.rpm pgdg 3.0.0 73.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_task_18-3.0.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_task_18 pg_task_18-3.0.0-1PGDG.rhel9.7.x86_64.rpm pgdg 3.0.0 73.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_task_18-3.0.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_task_18 pg_task_18-2.1.7-3PGDG.rhel9.x86_64.rpm pgdg 2.1.7 63.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_task_18-2.1.7-3PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 18 pg_task_18 pg_task_18-3.0.0-3PGDG.rhel9.9.aarch64.rpm pgdg 3.0.0 72.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_task_18-3.0.0-3PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pg_task_18 pg_task_18-3.0.0-3PGDG.rhel9.8.aarch64.rpm pgdg 3.0.0 72.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_task_18-3.0.0-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_task_18 pg_task_18-3.0.0-3PGDG.rhel9.7.aarch64.rpm pgdg 3.0.0 72.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_task_18-3.0.0-3PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 18 pg_task_18 pg_task_18-3.0.0-1PGSTY.el9.aarch64.rpm pigsty 3.0.0 189.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_task_18-3.0.0-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 18 pg_task_18 pg_task_18-3.0.0-1PGDG.rhel9.8.aarch64.rpm pgdg 3.0.0 71.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_task_18-3.0.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_task_18 pg_task_18-3.0.0-1PGDG.rhel9.7.aarch64.rpm pgdg 3.0.0 71.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_task_18-3.0.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_task_18 pg_task_18-2.1.7-3PGDG.rhel9.aarch64.rpm pgdg 2.1.7 54.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_task_18-2.1.7-3PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 18 pg_task_18 pg_task_18-3.0.0-3PGDG.rhel10.3.x86_64.rpm pgdg 3.0.0 74.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_task_18-3.0.0-3PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pg_task_18 pg_task_18-3.0.0-3PGDG.rhel10.2.x86_64.rpm pgdg 3.0.0 74.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_task_18-3.0.0-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_task_18 pg_task_18-3.0.0-3PGDG.rhel10.1.x86_64.rpm pgdg 3.0.0 74.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_task_18-3.0.0-3PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 18 pg_task_18 pg_task_18-3.0.0-1PGSTY.el10.x86_64.rpm pigsty 3.0.0 192.9KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_task_18-3.0.0-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 18 pg_task_18 pg_task_18-3.0.0-1PGDG.rhel10.2.x86_64.rpm pgdg 3.0.0 73.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_task_18-3.0.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_task_18 pg_task_18-3.0.0-1PGDG.rhel10.1.x86_64.rpm pgdg 3.0.0 73.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_task_18-3.0.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_task_18 pg_task_18-2.1.7-3PGDG.rhel10.x86_64.rpm pgdg 2.1.7 59.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_task_18-2.1.7-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 18 pg_task_18 pg_task_18-3.0.0-3PGDG.rhel10.3.aarch64.rpm pgdg 3.0.0 72.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_task_18-3.0.0-3PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pg_task_18 pg_task_18-3.0.0-3PGDG.rhel10.2.aarch64.rpm pgdg 3.0.0 72.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_task_18-3.0.0-3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_task_18 pg_task_18-3.0.0-3PGDG.rhel10.1.aarch64.rpm pgdg 3.0.0 72.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_task_18-3.0.0-3PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_task_18 pg_task_18-3.0.0-1PGSTY.el10.aarch64.rpm pigsty 3.0.0 190.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_task_18-3.0.0-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 18 pg_task_18 pg_task_18-3.0.0-1PGDG.rhel10.2.aarch64.rpm pgdg 3.0.0 71.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_task_18-3.0.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_task_18 pg_task_18-3.0.0-1PGDG.rhel10.1.aarch64.rpm pgdg 3.0.0 71.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_task_18-3.0.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_task_18 pg_task_18-2.1.7-3PGDG.rhel10.aarch64.rpm pgdg 2.1.7 56.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_task_18-2.1.7-3PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 18 postgresql-18-pg-task postgresql-18-pg-task_3.0.0-1PGSTY~bookworm_amd64.deb pigsty 3.0.0 158.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-task/postgresql-18-pg-task_3.0.0-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 18 postgresql-18-pg-task postgresql-18-pg-task_3.0.0-1PGSTY~bookworm_arm64.deb pigsty 3.0.0 153.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-task/postgresql-18-pg-task_3.0.0-1PGSTY~bookworm_arm64.deb
@@ -113,15 +130,32 @@ weight: 1080
 @ el8.aarch64 17 pg_task_17 pg_task_17-3.0.0-1PGSTY.el8.aarch64.rpm pigsty 3.0.0 184.8KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_task_17-3.0.0-1PGSTY.el8.aarch64.rpm
 @ el8.aarch64 17 pg_task_17 pg_task_17-2.1.7-1PGDG.rhel8.aarch64.rpm pgdg 2.1.7 63.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_task_17-2.1.7-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 pg_task_17 pg_task_17-3.0.0-3PGDG.rhel9.9.x86_64.rpm pgdg 3.0.0 73.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_task_17-3.0.0-3PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pg_task_17 pg_task_17-3.0.0-3PGDG.rhel9.8.x86_64.rpm pgdg 3.0.0 73.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_task_17-3.0.0-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_task_17 pg_task_17-3.0.0-3PGDG.rhel9.7.x86_64.rpm pgdg 3.0.0 73.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_task_17-3.0.0-3PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 17 pg_task_17 pg_task_17-3.0.0-1PGSTY.el9.x86_64.rpm pigsty 3.0.0 191.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_task_17-3.0.0-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 17 pg_task_17 pg_task_17-3.0.0-1PGDG.rhel9.8.x86_64.rpm pgdg 3.0.0 73.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_task_17-3.0.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_task_17 pg_task_17-3.0.0-1PGDG.rhel9.7.x86_64.rpm pgdg 3.0.0 73.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_task_17-3.0.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_task_17 pg_task_17-2.1.7-1PGDG.rhel9.x86_64.rpm pgdg 2.1.7 63.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_task_17-2.1.7-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 pg_task_17 pg_task_17-3.0.0-3PGDG.rhel9.9.aarch64.rpm pgdg 3.0.0 72.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_task_17-3.0.0-3PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pg_task_17 pg_task_17-3.0.0-3PGDG.rhel9.8.aarch64.rpm pgdg 3.0.0 72.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_task_17-3.0.0-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_task_17 pg_task_17-3.0.0-3PGDG.rhel9.7.aarch64.rpm pgdg 3.0.0 72.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_task_17-3.0.0-3PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 17 pg_task_17 pg_task_17-3.0.0-1PGSTY.el9.aarch64.rpm pigsty 3.0.0 189.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_task_17-3.0.0-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 17 pg_task_17 pg_task_17-3.0.0-1PGDG.rhel9.8.aarch64.rpm pgdg 3.0.0 71.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_task_17-3.0.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_task_17 pg_task_17-3.0.0-1PGDG.rhel9.7.aarch64.rpm pgdg 3.0.0 71.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_task_17-3.0.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_task_17 pg_task_17-2.1.7-1PGDG.rhel9.aarch64.rpm pgdg 2.1.7 54.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_task_17-2.1.7-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 pg_task_17 pg_task_17-3.0.0-3PGDG.rhel10.3.x86_64.rpm pgdg 3.0.0 74.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_task_17-3.0.0-3PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pg_task_17 pg_task_17-3.0.0-3PGDG.rhel10.2.x86_64.rpm pgdg 3.0.0 74.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_task_17-3.0.0-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_task_17 pg_task_17-3.0.0-3PGDG.rhel10.1.x86_64.rpm pgdg 3.0.0 74.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_task_17-3.0.0-3PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 17 pg_task_17 pg_task_17-3.0.0-1PGSTY.el10.x86_64.rpm pigsty 3.0.0 192.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_task_17-3.0.0-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 17 pg_task_17 pg_task_17-3.0.0-1PGDG.rhel10.2.x86_64.rpm pgdg 3.0.0 73.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_task_17-3.0.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_task_17 pg_task_17-3.0.0-1PGDG.rhel10.1.x86_64.rpm pgdg 3.0.0 73.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_task_17-3.0.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_task_17 pg_task_17-2.1.7-3PGDG.rhel10.x86_64.rpm pgdg 2.1.7 59.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_task_17-2.1.7-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 pg_task_17 pg_task_17-3.0.0-3PGDG.rhel10.3.aarch64.rpm pgdg 3.0.0 72.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_task_17-3.0.0-3PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pg_task_17 pg_task_17-3.0.0-3PGDG.rhel10.2.aarch64.rpm pgdg 3.0.0 72.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_task_17-3.0.0-3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_task_17 pg_task_17-3.0.0-3PGDG.rhel10.1.aarch64.rpm pgdg 3.0.0 72.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_task_17-3.0.0-3PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_task_17 pg_task_17-3.0.0-1PGSTY.el10.aarch64.rpm pigsty 3.0.0 189.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_task_17-3.0.0-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 17 pg_task_17 pg_task_17-3.0.0-1PGDG.rhel10.2.aarch64.rpm pgdg 3.0.0 71.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_task_17-3.0.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_task_17 pg_task_17-3.0.0-1PGDG.rhel10.1.aarch64.rpm pgdg 3.0.0 71.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_task_17-3.0.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_task_17 pg_task_17-2.1.7-3PGDG.rhel10.aarch64.rpm pgdg 2.1.7 56.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_task_17-2.1.7-3PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 17 postgresql-17-pg-task postgresql-17-pg-task_3.0.0-1PGSTY~bookworm_amd64.deb pigsty 3.0.0 157.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-task/postgresql-17-pg-task_3.0.0-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 17 postgresql-17-pg-task postgresql-17-pg-task_3.0.0-1PGSTY~bookworm_arm64.deb pigsty 3.0.0 153.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-task/postgresql-17-pg-task_3.0.0-1PGSTY~bookworm_arm64.deb
@@ -140,15 +174,34 @@ weight: 1080
 @ el8.aarch64 16 pg_task_16 pg_task_16-2.1.7-1PGDG.rhel8.aarch64.rpm pgdg 2.1.7 63.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_task_16-2.1.7-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 16 pg_task_16 pg_task_16-2.1.5-1PGDG.rhel8.aarch64.rpm pgdg 2.1.5 63.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_task_16-2.1.5-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 pg_task_16 pg_task_16-3.0.0-3PGDG.rhel9.9.x86_64.rpm pgdg 3.0.0 73.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_task_16-3.0.0-3PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pg_task_16 pg_task_16-3.0.0-3PGDG.rhel9.8.x86_64.rpm pgdg 3.0.0 73.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_task_16-3.0.0-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_task_16 pg_task_16-3.0.0-3PGDG.rhel9.7.x86_64.rpm pgdg 3.0.0 73.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_task_16-3.0.0-3PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 16 pg_task_16 pg_task_16-3.0.0-1PGSTY.el9.x86_64.rpm pigsty 3.0.0 191.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_task_16-3.0.0-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 16 pg_task_16 pg_task_16-3.0.0-1PGDG.rhel9.8.x86_64.rpm pgdg 3.0.0 73.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_task_16-3.0.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_task_16 pg_task_16-3.0.0-1PGDG.rhel9.7.x86_64.rpm pgdg 3.0.0 73.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_task_16-3.0.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_task_16 pg_task_16-2.1.7-1PGDG.rhel9.x86_64.rpm pgdg 2.1.7 62.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_task_16-2.1.7-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pg_task_16 pg_task_16-2.1.5-1PGDG.rhel9.x86_64.rpm pgdg 2.1.5 62.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_task_16-2.1.5-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 pg_task_16 pg_task_16-3.0.0-3PGDG.rhel9.9.aarch64.rpm pgdg 3.0.0 72.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_task_16-3.0.0-3PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pg_task_16 pg_task_16-3.0.0-3PGDG.rhel9.8.aarch64.rpm pgdg 3.0.0 72.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_task_16-3.0.0-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_task_16 pg_task_16-3.0.0-3PGDG.rhel9.7.aarch64.rpm pgdg 3.0.0 72.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_task_16-3.0.0-3PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 16 pg_task_16 pg_task_16-3.0.0-1PGSTY.el9.aarch64.rpm pigsty 3.0.0 189.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_task_16-3.0.0-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 16 pg_task_16 pg_task_16-3.0.0-1PGDG.rhel9.8.aarch64.rpm pgdg 3.0.0 71.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_task_16-3.0.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_task_16 pg_task_16-3.0.0-1PGDG.rhel9.7.aarch64.rpm pgdg 3.0.0 71.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_task_16-3.0.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_task_16 pg_task_16-2.1.7-1PGDG.rhel9.aarch64.rpm pgdg 2.1.7 53.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_task_16-2.1.7-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pg_task_16 pg_task_16-2.1.5-1PGDG.rhel9.aarch64.rpm pgdg 2.1.5 53.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_task_16-2.1.5-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 pg_task_16 pg_task_16-3.0.0-3PGDG.rhel10.3.x86_64.rpm pgdg 3.0.0 74.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_task_16-3.0.0-3PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pg_task_16 pg_task_16-3.0.0-3PGDG.rhel10.2.x86_64.rpm pgdg 3.0.0 74.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_task_16-3.0.0-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_task_16 pg_task_16-3.0.0-3PGDG.rhel10.1.x86_64.rpm pgdg 3.0.0 74.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_task_16-3.0.0-3PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 16 pg_task_16 pg_task_16-3.0.0-1PGSTY.el10.x86_64.rpm pigsty 3.0.0 192.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_task_16-3.0.0-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 16 pg_task_16 pg_task_16-3.0.0-1PGDG.rhel10.2.x86_64.rpm pgdg 3.0.0 73.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_task_16-3.0.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_task_16 pg_task_16-3.0.0-1PGDG.rhel10.1.x86_64.rpm pgdg 3.0.0 73.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_task_16-3.0.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_task_16 pg_task_16-2.1.7-3PGDG.rhel10.x86_64.rpm pgdg 2.1.7 58.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_task_16-2.1.7-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 pg_task_16 pg_task_16-3.0.0-3PGDG.rhel10.3.aarch64.rpm pgdg 3.0.0 72.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_task_16-3.0.0-3PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pg_task_16 pg_task_16-3.0.0-3PGDG.rhel10.2.aarch64.rpm pgdg 3.0.0 72.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_task_16-3.0.0-3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_task_16 pg_task_16-3.0.0-3PGDG.rhel10.1.aarch64.rpm pgdg 3.0.0 72.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_task_16-3.0.0-3PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_task_16 pg_task_16-3.0.0-1PGSTY.el10.aarch64.rpm pigsty 3.0.0 189.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_task_16-3.0.0-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 16 pg_task_16 pg_task_16-3.0.0-1PGDG.rhel10.2.aarch64.rpm pgdg 3.0.0 71.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_task_16-3.0.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_task_16 pg_task_16-3.0.0-1PGDG.rhel10.1.aarch64.rpm pgdg 3.0.0 71.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_task_16-3.0.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_task_16 pg_task_16-2.1.7-3PGDG.rhel10.aarch64.rpm pgdg 2.1.7 55.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_task_16-2.1.7-3PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 16 postgresql-16-pg-task postgresql-16-pg-task_3.0.0-1PGSTY~bookworm_amd64.deb pigsty 3.0.0 157.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-task/postgresql-16-pg-task_3.0.0-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 16 postgresql-16-pg-task postgresql-16-pg-task_3.0.0-1PGSTY~bookworm_arm64.deb pigsty 3.0.0 153.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-task/postgresql-16-pg-task_3.0.0-1PGSTY~bookworm_arm64.deb
@@ -167,15 +220,34 @@ weight: 1080
 @ el8.aarch64 15 pg_task_15 pg_task_15-2.1.7-1PGDG.rhel8.aarch64.rpm pgdg 2.1.7 64.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_task_15-2.1.7-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 15 pg_task_15 pg_task_15-2.1.5-1PGDG.rhel8.aarch64.rpm pgdg 2.1.5 63.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_task_15-2.1.5-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 15 pg_task_15 pg_task_15-3.0.0-3PGDG.rhel9.9.x86_64.rpm pgdg 3.0.0 75.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_task_15-3.0.0-3PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pg_task_15 pg_task_15-3.0.0-3PGDG.rhel9.8.x86_64.rpm pgdg 3.0.0 75.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_task_15-3.0.0-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_task_15 pg_task_15-3.0.0-3PGDG.rhel9.7.x86_64.rpm pgdg 3.0.0 75.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_task_15-3.0.0-3PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 15 pg_task_15 pg_task_15-3.0.0-1PGSTY.el9.x86_64.rpm pigsty 3.0.0 193.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_task_15-3.0.0-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 15 pg_task_15 pg_task_15-3.0.0-1PGDG.rhel9.8.x86_64.rpm pgdg 3.0.0 74.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_task_15-3.0.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_task_15 pg_task_15-3.0.0-1PGDG.rhel9.7.x86_64.rpm pgdg 3.0.0 74.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_task_15-3.0.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_task_15 pg_task_15-2.1.7-1PGDG.rhel9.x86_64.rpm pgdg 2.1.7 75.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_task_15-2.1.7-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_task_15 pg_task_15-2.1.5-1PGDG.rhel9.x86_64.rpm pgdg 2.1.5 75.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_task_15-2.1.5-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 15 pg_task_15 pg_task_15-3.0.0-3PGDG.rhel9.9.aarch64.rpm pgdg 3.0.0 73.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_task_15-3.0.0-3PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pg_task_15 pg_task_15-3.0.0-3PGDG.rhel9.8.aarch64.rpm pgdg 3.0.0 73.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_task_15-3.0.0-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_task_15 pg_task_15-3.0.0-3PGDG.rhel9.7.aarch64.rpm pgdg 3.0.0 73.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_task_15-3.0.0-3PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 15 pg_task_15 pg_task_15-3.0.0-1PGSTY.el9.aarch64.rpm pigsty 3.0.0 190.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_task_15-3.0.0-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 15 pg_task_15 pg_task_15-3.0.0-1PGDG.rhel9.8.aarch64.rpm pgdg 3.0.0 73.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_task_15-3.0.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_task_15 pg_task_15-3.0.0-1PGDG.rhel9.7.aarch64.rpm pgdg 3.0.0 72.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_task_15-3.0.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_task_15 pg_task_15-2.1.7-1PGDG.rhel9.aarch64.rpm pgdg 2.1.7 68.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_task_15-2.1.7-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_task_15 pg_task_15-2.1.5-1PGDG.rhel9.aarch64.rpm pgdg 2.1.5 68.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_task_15-2.1.5-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 15 pg_task_15 pg_task_15-3.0.0-3PGDG.rhel10.3.x86_64.rpm pgdg 3.0.0 75.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_task_15-3.0.0-3PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pg_task_15 pg_task_15-3.0.0-3PGDG.rhel10.2.x86_64.rpm pgdg 3.0.0 75.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_task_15-3.0.0-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_task_15 pg_task_15-3.0.0-3PGDG.rhel10.1.x86_64.rpm pgdg 3.0.0 75.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_task_15-3.0.0-3PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 15 pg_task_15 pg_task_15-3.0.0-1PGSTY.el10.x86_64.rpm pigsty 3.0.0 194.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_task_15-3.0.0-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 15 pg_task_15 pg_task_15-3.0.0-1PGDG.rhel10.2.x86_64.rpm pgdg 3.0.0 75.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_task_15-3.0.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_task_15 pg_task_15-3.0.0-1PGDG.rhel10.1.x86_64.rpm pgdg 3.0.0 75.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_task_15-3.0.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_task_15 pg_task_15-2.1.7-3PGDG.rhel10.x86_64.rpm pgdg 2.1.7 72.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_task_15-2.1.7-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 pg_task_15 pg_task_15-3.0.0-3PGDG.rhel10.3.aarch64.rpm pgdg 3.0.0 73.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_task_15-3.0.0-3PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pg_task_15 pg_task_15-3.0.0-3PGDG.rhel10.2.aarch64.rpm pgdg 3.0.0 73.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_task_15-3.0.0-3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_task_15 pg_task_15-3.0.0-3PGDG.rhel10.1.aarch64.rpm pgdg 3.0.0 73.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_task_15-3.0.0-3PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_task_15 pg_task_15-3.0.0-1PGSTY.el10.aarch64.rpm pigsty 3.0.0 191.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_task_15-3.0.0-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 15 pg_task_15 pg_task_15-3.0.0-1PGDG.rhel10.2.aarch64.rpm pgdg 3.0.0 73.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_task_15-3.0.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_task_15 pg_task_15-3.0.0-1PGDG.rhel10.1.aarch64.rpm pgdg 3.0.0 73.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_task_15-3.0.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_task_15 pg_task_15-2.1.7-3PGDG.rhel10.aarch64.rpm pgdg 2.1.7 69.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_task_15-2.1.7-3PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 15 postgresql-15-pg-task postgresql-15-pg-task_3.0.0-1PGSTY~bookworm_amd64.deb pigsty 3.0.0 159.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-task/postgresql-15-pg-task_3.0.0-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 15 postgresql-15-pg-task postgresql-15-pg-task_3.0.0-1PGSTY~bookworm_arm64.deb pigsty 3.0.0 153.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-task/postgresql-15-pg-task_3.0.0-1PGSTY~bookworm_arm64.deb
@@ -240,27 +312,23 @@ apt install -y postgresql-15-pg-task   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pg_task';
+shared_preload_libraries = 'pg_task'
 ```
-
-
-
 
 
 ## 用法
 
-> 来源：[pg_task upstream README](https://github.com/RekGRpth/pg_task)、[PGXN pg_task](https://pgxn.org/dist/pg_task/)。
+来源：
+
+- [3.0.0 使用说明](https://api.pgxn.org/src/pg_task/pg_task-3.0.0/README.md)
+- [3.0.0 发行元数据](https://api.pgxn.org/dist/pg_task/3.0.0/META.json)
 
 `pg_task` 是一个后台工作进程调度器，用于在计划时间异步执行 SQL。上游文档说明它支持 PostgreSQL、Greenplum 和 Greengage。
 
-在服务器启动时启用 worker，然后在拥有任务表的数据库中创建扩展：
+将 `pg_task` 加入已有的 `shared_preload_libraries` 配置并重启 PostgreSQL。后台进程在首次连接时创建所需的模式和任务表。
 
 ```conf
 shared_preload_libraries = 'pg_task'
-```
-
-```sql
-CREATE EXTENSION pg_task;
 ```
 
 ### 调度任务
@@ -284,8 +352,8 @@ INSERT INTO task (repeat, input) VALUES ('5 min', 'SELECT now()');
 INSERT INTO task (input) VALUES ('SELECT 1/0');
 
 -- Limit concurrent tasks in a group.
--- max = 1 means one task at a time for this group.
-INSERT INTO task ("group", max, input) VALUES ('billing', 1, 'SELECT refresh_billing_cache()');
+-- max = 0 runs one task at a time in this group.
+INSERT INTO task ("group", max, input) VALUES ('billing', 0, 'SELECT refresh_billing_cache()');
 
 -- Run SQL on a remote database
 INSERT INTO task (input, remote) VALUES ('SELECT now()', 'user=user host=host');
@@ -309,9 +377,9 @@ INSERT INTO task (input, remote) VALUES ('SELECT now()', 'user=user host=host');
 | repeat | interval | 0 sec | 自动重复间隔 |
 | timeout | interval | 0 sec | 任务运行允许的时间 |
 | count | int | 0 | worker 退出前的最大任务数 |
-| max | int | 0 | 分组内最大并发任务数；负值表示任务之间的暂停毫秒数 |
+| max | int | 0 | 组内可额外并发的任务数。0 表示串行，负值指定任务间隔毫秒数 |
 | pid | int | | 执行任务的进程 ID |
-| state | enum | PLAN | PLAN、TAKE、WORK、DONE、STOP |
+| state | enum | PLAN | PLAN、GONE、TAKE、WORK、DONE、FAIL、STOP |
 | delete | bool | true | 当 output 和 error 为空时自动删除 |
 | drift | bool | false | 根据 stop 时间计算下一次重复 |
 | header | bool | true | 在输出中显示列标题 |
@@ -335,7 +403,7 @@ INSERT INTO task (input, remote) VALUES ('SELECT now()', 'user=user host=host');
 | pg_task.count | int | 0 | worker 退出前默认最多执行的任务数 |
 | pg_task.fetch | int | 100 | 一次抓取的任务行数 |
 | pg_task.limit | int | 1000 | 一次处理的任务行限制 |
-| pg_task.max | int | 0 | 分组内默认最大并发任务数 |
+| pg_task.max | int | 0 | 组内默认可额外并发的任务数 |
 | pg_task.run | int | 2147483647 | work 中最多同时执行的任务数 |
 | pg_task.sleep | int | 1000 | 每 N 毫秒检查一次任务 |
 | pg_task.active | interval | 1 hour | 计划时间后任务仍可执行的活跃时段 |
@@ -360,4 +428,4 @@ pg_task.json = '[{"data":"database1"},{"data":"database2","user":"username2"},{"
 
 如果指定的数据库、用户、schema 或表不存在，`pg_task` 会创建它们。
 
-本地元数据将该包标记为 `headless`，因此它依赖 `shared_preload_libraries`，而不是纯 SQL 的用户侧安装路径。把它用于关键作业前，请在目标 PostgreSQL 版本上验证后台调度行为。
+本地任务以插入该行的数据库角色执行。按此分配任务表的写权限，并限制可读取远端连接参数的角色。

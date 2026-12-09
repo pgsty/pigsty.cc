@@ -110,7 +110,7 @@ dnf install -y informix_fdw_15       # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION informix_fdw;
+CREATE EXTENSION "informix_fdw";
 ```
 
 

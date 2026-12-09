@@ -200,14 +200,14 @@ apt install -y postgresql-15-pg-tokenizer   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pg_tokenizer';
+shared_preload_libraries = 'pg_tokenizer'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_tokenizer;
+CREATE EXTENSION "pg_tokenizer";
 ```
 
 ## 用法

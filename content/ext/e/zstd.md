@@ -200,7 +200,7 @@ apt install -y postgresql-15-zstd   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION zstd;
+CREATE EXTENSION "zstd";
 ```
 
 

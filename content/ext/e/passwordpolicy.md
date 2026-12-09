@@ -55,10 +55,10 @@ weight: 7040
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 2.0.6 3 | AVAIL PGDG 2.0.6 3 | AVAIL PGDG 2.0.6 3 | AVAIL PGDG 2.0.6 3 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 2.0.6 3 | AVAIL PGDG 2.0.6 3 | AVAIL PGDG 2.0.6 3 | AVAIL PGDG 2.0.6 3 |
-| el9.x86_64 | AVAIL PGDG 2.0.6 1 | AVAIL PGDG 2.0.6 1 | AVAIL PGDG 2.0.6 1 | AVAIL PGDG 2.0.6 1 | AVAIL PGDG 2.0.6 1 |
-| el9.aarch64 | AVAIL PGDG 2.0.6 1 | AVAIL PGDG 2.0.6 1 | AVAIL PGDG 2.0.6 1 | AVAIL PGDG 2.0.6 1 | AVAIL PGDG 2.0.6 1 |
-| el10.x86_64 | AVAIL PGDG 2.0.6 1 | AVAIL PGDG 2.0.6 1 | AVAIL PGDG 2.0.6 1 | AVAIL PGDG 2.0.6 1 | AVAIL PGDG 2.0.6 1 |
-| el10.aarch64 | AVAIL PGDG 2.0.6 1 | AVAIL PGDG 2.0.6 6 | AVAIL PGDG 2.0.6 6 | AVAIL PGDG 2.0.6 6 | AVAIL PGDG 2.0.6 6 |
+| el9.x86_64 | AVAIL PGDG 2.0.6 3 | AVAIL PGDG 2.0.6 8 | AVAIL PGDG 2.0.6 8 | AVAIL PGDG 2.0.6 8 | AVAIL PGDG 2.0.6 8 |
+| el9.aarch64 | AVAIL PGDG 2.0.6 3 | AVAIL PGDG 2.0.6 8 | AVAIL PGDG 2.0.6 8 | AVAIL PGDG 2.0.6 8 | AVAIL PGDG 2.0.6 8 |
+| el10.x86_64 | AVAIL PGDG 2.0.6 3 | AVAIL PGDG 2.0.6 8 | AVAIL PGDG 2.0.6 8 | AVAIL PGDG 2.0.6 8 | AVAIL PGDG 2.0.6 8 |
+| el10.aarch64 | AVAIL PGDG 2.0.6 3 | AVAIL PGDG 2.0.6 8 | AVAIL PGDG 2.0.6 8 | AVAIL PGDG 2.0.6 8 | AVAIL PGDG 2.0.6 8 |
 | d12.x86_64 | AVAIL PIGSTY 2.0.6 1 | AVAIL PIGSTY 2.0.6 1 | AVAIL PIGSTY 2.0.6 1 | AVAIL PIGSTY 2.0.6 1 | AVAIL PIGSTY 2.0.6 1 |
 | d12.aarch64 | AVAIL PIGSTY 2.0.6 1 | AVAIL PIGSTY 2.0.6 1 | AVAIL PIGSTY 2.0.6 1 | AVAIL PIGSTY 2.0.6 1 | AVAIL PIGSTY 2.0.6 1 |
 | d13.x86_64 | AVAIL PIGSTY 2.0.6 1 | AVAIL PIGSTY 2.0.6 1 | AVAIL PIGSTY 2.0.6 1 | AVAIL PIGSTY 2.0.6 1 | AVAIL PIGSTY 2.0.6 1 |
@@ -70,9 +70,17 @@ weight: 7040
 | u26.x86_64 | AVAIL PIGSTY 2.0.6 1 | AVAIL PIGSTY 2.0.6 1 | AVAIL PIGSTY 2.0.6 1 | AVAIL PIGSTY 2.0.6 1 | AVAIL PIGSTY 2.0.6 1 |
 | u26.aarch64 | AVAIL PIGSTY 2.0.6 1 | AVAIL PIGSTY 2.0.6 1 | AVAIL PIGSTY 2.0.6 1 | AVAIL PIGSTY 2.0.6 1 | AVAIL PIGSTY 2.0.6 1 |
 @ el9.x86_64 19 passwordpolicy_19 passwordpolicy_19-2.0.6-7PGDG.rhel9.9.x86_64.rpm pgdg 2.0.6 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/passwordpolicy_19-2.0.6-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 passwordpolicy_19 passwordpolicy_19-2.0.6-7PGDG.rhel9.8.x86_64.rpm pgdg 2.0.6 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/passwordpolicy_19-2.0.6-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 passwordpolicy_19 passwordpolicy_19-2.0.6-7PGDG.rhel9.7.x86_64.rpm pgdg 2.0.6 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/passwordpolicy_19-2.0.6-7PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 passwordpolicy_19 passwordpolicy_19-2.0.6-7PGDG.rhel9.9.aarch64.rpm pgdg 2.0.6 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/passwordpolicy_19-2.0.6-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 passwordpolicy_19 passwordpolicy_19-2.0.6-7PGDG.rhel9.8.aarch64.rpm pgdg 2.0.6 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/passwordpolicy_19-2.0.6-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 passwordpolicy_19 passwordpolicy_19-2.0.6-7PGDG.rhel9.7.aarch64.rpm pgdg 2.0.6 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/passwordpolicy_19-2.0.6-7PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 passwordpolicy_19 passwordpolicy_19-2.0.6-7PGDG.rhel10.3.x86_64.rpm pgdg 2.0.6 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/passwordpolicy_19-2.0.6-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 passwordpolicy_19 passwordpolicy_19-2.0.6-7PGDG.rhel10.2.x86_64.rpm pgdg 2.0.6 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/passwordpolicy_19-2.0.6-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 passwordpolicy_19 passwordpolicy_19-2.0.6-7PGDG.rhel10.1.x86_64.rpm pgdg 2.0.6 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/passwordpolicy_19-2.0.6-7PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 passwordpolicy_19 passwordpolicy_19-2.0.6-7PGDG.rhel10.3.aarch64.rpm pgdg 2.0.6 30.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/passwordpolicy_19-2.0.6-7PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 passwordpolicy_19 passwordpolicy_19-2.0.6-7PGDG.rhel10.2.aarch64.rpm pgdg 2.0.6 30.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/passwordpolicy_19-2.0.6-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 passwordpolicy_19 passwordpolicy_19-2.0.6-7PGDG.rhel10.1.aarch64.rpm pgdg 2.0.6 30.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/passwordpolicy_19-2.0.6-7PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-passwordpolicy postgresql-19-passwordpolicy_2.0.6-1PGSTY~bookworm_amd64.deb pigsty 2.0.6 53.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/passwordpolicy/postgresql-19-passwordpolicy_2.0.6-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 19 postgresql-19-passwordpolicy postgresql-19-passwordpolicy_2.0.6-1PGSTY~bookworm_arm64.deb pigsty 2.0.6 53.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/passwordpolicy/postgresql-19-passwordpolicy_2.0.6-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 19 postgresql-19-passwordpolicy postgresql-19-passwordpolicy_2.0.6-1PGSTY~trixie_amd64.deb pigsty 2.0.6 53.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/passwordpolicy/postgresql-19-passwordpolicy_2.0.6-1PGSTY~trixie_amd64.deb
@@ -90,11 +98,34 @@ weight: 7040
 @ el8.aarch64 18 passwordpolicy_18 passwordpolicy_18-2.0.6-4PGDG.rhel8.10.aarch64.rpm pgdg 2.0.6 28.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/passwordpolicy_18-2.0.6-4PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 passwordpolicy_18 passwordpolicy_18-2.0.5-1PGDG.rhel8.10.aarch64.rpm pgdg 2.0.5 27.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/passwordpolicy_18-2.0.5-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 18 passwordpolicy_18 passwordpolicy_18-2.0.6-7PGDG.rhel9.9.x86_64.rpm pgdg 2.0.6 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/passwordpolicy_18-2.0.6-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 passwordpolicy_18 passwordpolicy_18-2.0.6-7PGDG.rhel9.8.x86_64.rpm pgdg 2.0.6 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/passwordpolicy_18-2.0.6-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 passwordpolicy_18 passwordpolicy_18-2.0.6-7PGDG.rhel9.7.x86_64.rpm pgdg 2.0.6 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/passwordpolicy_18-2.0.6-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 passwordpolicy_18 passwordpolicy_18-2.0.6-4PGDG.rhel9.8.x86_64.rpm pgdg 2.0.6 28.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/passwordpolicy_18-2.0.6-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 passwordpolicy_18 passwordpolicy_18-2.0.6-4PGDG.rhel9.7.x86_64.rpm pgdg 2.0.6 28.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/passwordpolicy_18-2.0.6-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 passwordpolicy_18 passwordpolicy_18-2.0.5-1PGDG.rhel9.8.x86_64.rpm pgdg 2.0.5 27.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/passwordpolicy_18-2.0.5-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 passwordpolicy_18 passwordpolicy_18-2.0.5-1PGDG.rhel9.7.x86_64.rpm pgdg 2.0.5 27.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/passwordpolicy_18-2.0.5-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 passwordpolicy_18 passwordpolicy_18-2.0.5-1PGDG.rhel9.6.x86_64.rpm pgdg 2.0.5 27.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/passwordpolicy_18-2.0.5-1PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 18 passwordpolicy_18 passwordpolicy_18-2.0.6-7PGDG.rhel9.9.aarch64.rpm pgdg 2.0.6 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/passwordpolicy_18-2.0.6-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 passwordpolicy_18 passwordpolicy_18-2.0.6-7PGDG.rhel9.8.aarch64.rpm pgdg 2.0.6 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/passwordpolicy_18-2.0.6-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 passwordpolicy_18 passwordpolicy_18-2.0.6-7PGDG.rhel9.7.aarch64.rpm pgdg 2.0.6 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/passwordpolicy_18-2.0.6-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 passwordpolicy_18 passwordpolicy_18-2.0.6-4PGDG.rhel9.8.aarch64.rpm pgdg 2.0.6 28.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/passwordpolicy_18-2.0.6-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 passwordpolicy_18 passwordpolicy_18-2.0.6-4PGDG.rhel9.7.aarch64.rpm pgdg 2.0.6 28.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/passwordpolicy_18-2.0.6-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 passwordpolicy_18 passwordpolicy_18-2.0.5-1PGDG.rhel9.8.aarch64.rpm pgdg 2.0.5 27.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/passwordpolicy_18-2.0.5-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 passwordpolicy_18 passwordpolicy_18-2.0.5-1PGDG.rhel9.7.aarch64.rpm pgdg 2.0.5 27.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/passwordpolicy_18-2.0.5-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 passwordpolicy_18 passwordpolicy_18-2.0.5-1PGDG.rhel9.6.aarch64.rpm pgdg 2.0.5 27.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/passwordpolicy_18-2.0.5-1PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 18 passwordpolicy_18 passwordpolicy_18-2.0.6-7PGDG.rhel10.3.x86_64.rpm pgdg 2.0.6 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/passwordpolicy_18-2.0.6-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 passwordpolicy_18 passwordpolicy_18-2.0.6-7PGDG.rhel10.2.x86_64.rpm pgdg 2.0.6 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/passwordpolicy_18-2.0.6-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 passwordpolicy_18 passwordpolicy_18-2.0.6-7PGDG.rhel10.1.x86_64.rpm pgdg 2.0.6 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/passwordpolicy_18-2.0.6-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 passwordpolicy_18 passwordpolicy_18-2.0.6-4PGDG.rhel10.2.x86_64.rpm pgdg 2.0.6 29.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/passwordpolicy_18-2.0.6-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 passwordpolicy_18 passwordpolicy_18-2.0.6-4PGDG.rhel10.1.x86_64.rpm pgdg 2.0.6 29.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/passwordpolicy_18-2.0.6-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 passwordpolicy_18 passwordpolicy_18-2.0.5-1PGDG.rhel10.2.x86_64.rpm pgdg 2.0.5 27.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/passwordpolicy_18-2.0.5-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 passwordpolicy_18 passwordpolicy_18-2.0.5-1PGDG.rhel10.1.x86_64.rpm pgdg 2.0.5 27.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/passwordpolicy_18-2.0.5-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 passwordpolicy_18 passwordpolicy_18-2.0.5-1PGDG.rhel10.0.x86_64.rpm pgdg 2.0.5 28.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/passwordpolicy_18-2.0.5-1PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 18 passwordpolicy_18 passwordpolicy_18-2.0.6-7PGDG.rhel10.3.aarch64.rpm pgdg 2.0.6 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/passwordpolicy_18-2.0.6-7PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 passwordpolicy_18 passwordpolicy_18-2.0.6-7PGDG.rhel10.2.aarch64.rpm pgdg 2.0.6 30.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/passwordpolicy_18-2.0.6-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 passwordpolicy_18 passwordpolicy_18-2.0.6-7PGDG.rhel10.1.aarch64.rpm pgdg 2.0.6 30.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/passwordpolicy_18-2.0.6-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 passwordpolicy_18 passwordpolicy_18-2.0.6-4PGDG.rhel10.2.aarch64.rpm pgdg 2.0.6 29.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/passwordpolicy_18-2.0.6-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 passwordpolicy_18 passwordpolicy_18-2.0.6-4PGDG.rhel10.1.aarch64.rpm pgdg 2.0.6 29.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/passwordpolicy_18-2.0.6-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 passwordpolicy_18 passwordpolicy_18-2.0.5-1PGDG.rhel10.2.aarch64.rpm pgdg 2.0.5 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/passwordpolicy_18-2.0.5-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 passwordpolicy_18 passwordpolicy_18-2.0.5-1PGDG.rhel10.1.aarch64.rpm pgdg 2.0.5 27.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/passwordpolicy_18-2.0.5-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 passwordpolicy_18 passwordpolicy_18-2.0.5-1PGDG.rhel10.0.aarch64.rpm pgdg 2.0.5 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/passwordpolicy_18-2.0.5-1PGDG.rhel10.0.aarch64.rpm
@@ -115,11 +146,34 @@ weight: 7040
 @ el8.aarch64 17 passwordpolicy_17 passwordpolicy_17-2.0.6-4PGDG.rhel8.10.aarch64.rpm pgdg 2.0.6 28.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/passwordpolicy_17-2.0.6-4PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 passwordpolicy_17 passwordpolicy_17-2.0.5-1PGDG.rhel8.10.aarch64.rpm pgdg 2.0.5 27.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/passwordpolicy_17-2.0.5-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 17 passwordpolicy_17 passwordpolicy_17-2.0.6-7PGDG.rhel9.9.x86_64.rpm pgdg 2.0.6 29.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/passwordpolicy_17-2.0.6-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 passwordpolicy_17 passwordpolicy_17-2.0.6-7PGDG.rhel9.8.x86_64.rpm pgdg 2.0.6 29.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/passwordpolicy_17-2.0.6-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 passwordpolicy_17 passwordpolicy_17-2.0.6-7PGDG.rhel9.7.x86_64.rpm pgdg 2.0.6 29.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/passwordpolicy_17-2.0.6-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 passwordpolicy_17 passwordpolicy_17-2.0.6-4PGDG.rhel9.8.x86_64.rpm pgdg 2.0.6 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/passwordpolicy_17-2.0.6-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 passwordpolicy_17 passwordpolicy_17-2.0.6-4PGDG.rhel9.7.x86_64.rpm pgdg 2.0.6 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/passwordpolicy_17-2.0.6-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 passwordpolicy_17 passwordpolicy_17-2.0.5-1PGDG.rhel9.8.x86_64.rpm pgdg 2.0.5 27.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/passwordpolicy_17-2.0.5-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 passwordpolicy_17 passwordpolicy_17-2.0.5-1PGDG.rhel9.7.x86_64.rpm pgdg 2.0.5 27.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/passwordpolicy_17-2.0.5-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 passwordpolicy_17 passwordpolicy_17-2.0.5-1PGDG.rhel9.6.x86_64.rpm pgdg 2.0.5 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/passwordpolicy_17-2.0.5-1PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 17 passwordpolicy_17 passwordpolicy_17-2.0.6-7PGDG.rhel9.9.aarch64.rpm pgdg 2.0.6 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/passwordpolicy_17-2.0.6-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 passwordpolicy_17 passwordpolicy_17-2.0.6-7PGDG.rhel9.8.aarch64.rpm pgdg 2.0.6 29.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/passwordpolicy_17-2.0.6-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 passwordpolicy_17 passwordpolicy_17-2.0.6-7PGDG.rhel9.7.aarch64.rpm pgdg 2.0.6 29.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/passwordpolicy_17-2.0.6-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 passwordpolicy_17 passwordpolicy_17-2.0.6-4PGDG.rhel9.8.aarch64.rpm pgdg 2.0.6 28.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/passwordpolicy_17-2.0.6-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 passwordpolicy_17 passwordpolicy_17-2.0.6-4PGDG.rhel9.7.aarch64.rpm pgdg 2.0.6 28.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/passwordpolicy_17-2.0.6-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 passwordpolicy_17 passwordpolicy_17-2.0.5-1PGDG.rhel9.8.aarch64.rpm pgdg 2.0.5 27.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/passwordpolicy_17-2.0.5-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 passwordpolicy_17 passwordpolicy_17-2.0.5-1PGDG.rhel9.7.aarch64.rpm pgdg 2.0.5 27.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/passwordpolicy_17-2.0.5-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 passwordpolicy_17 passwordpolicy_17-2.0.5-1PGDG.rhel9.6.aarch64.rpm pgdg 2.0.5 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/passwordpolicy_17-2.0.5-1PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 17 passwordpolicy_17 passwordpolicy_17-2.0.6-7PGDG.rhel10.3.x86_64.rpm pgdg 2.0.6 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/passwordpolicy_17-2.0.6-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 passwordpolicy_17 passwordpolicy_17-2.0.6-7PGDG.rhel10.2.x86_64.rpm pgdg 2.0.6 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/passwordpolicy_17-2.0.6-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 passwordpolicy_17 passwordpolicy_17-2.0.6-7PGDG.rhel10.1.x86_64.rpm pgdg 2.0.6 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/passwordpolicy_17-2.0.6-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 passwordpolicy_17 passwordpolicy_17-2.0.6-4PGDG.rhel10.2.x86_64.rpm pgdg 2.0.6 29.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/passwordpolicy_17-2.0.6-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 passwordpolicy_17 passwordpolicy_17-2.0.6-4PGDG.rhel10.1.x86_64.rpm pgdg 2.0.6 29.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/passwordpolicy_17-2.0.6-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 passwordpolicy_17 passwordpolicy_17-2.0.5-1PGDG.rhel10.2.x86_64.rpm pgdg 2.0.5 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/passwordpolicy_17-2.0.5-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 passwordpolicy_17 passwordpolicy_17-2.0.5-1PGDG.rhel10.1.x86_64.rpm pgdg 2.0.5 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/passwordpolicy_17-2.0.5-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 passwordpolicy_17 passwordpolicy_17-2.0.5-1PGDG.rhel10.0.x86_64.rpm pgdg 2.0.5 28.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/passwordpolicy_17-2.0.5-1PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 17 passwordpolicy_17 passwordpolicy_17-2.0.6-7PGDG.rhel10.3.aarch64.rpm pgdg 2.0.6 30.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/passwordpolicy_17-2.0.6-7PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 passwordpolicy_17 passwordpolicy_17-2.0.6-7PGDG.rhel10.2.aarch64.rpm pgdg 2.0.6 30.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/passwordpolicy_17-2.0.6-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 passwordpolicy_17 passwordpolicy_17-2.0.6-7PGDG.rhel10.1.aarch64.rpm pgdg 2.0.6 30.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/passwordpolicy_17-2.0.6-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 passwordpolicy_17 passwordpolicy_17-2.0.6-4PGDG.rhel10.2.aarch64.rpm pgdg 2.0.6 29.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/passwordpolicy_17-2.0.6-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 passwordpolicy_17 passwordpolicy_17-2.0.6-4PGDG.rhel10.1.aarch64.rpm pgdg 2.0.6 29.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/passwordpolicy_17-2.0.6-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 passwordpolicy_17 passwordpolicy_17-2.0.5-1PGDG.rhel10.2.aarch64.rpm pgdg 2.0.5 27.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/passwordpolicy_17-2.0.5-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 passwordpolicy_17 passwordpolicy_17-2.0.5-1PGDG.rhel10.1.aarch64.rpm pgdg 2.0.5 27.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/passwordpolicy_17-2.0.5-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 passwordpolicy_17 passwordpolicy_17-2.0.5-1PGDG.rhel10.0.aarch64.rpm pgdg 2.0.5 27.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/passwordpolicy_17-2.0.5-1PGDG.rhel10.0.aarch64.rpm
@@ -140,11 +194,34 @@ weight: 7040
 @ el8.aarch64 16 passwordpolicy_16 passwordpolicy_16-2.0.6-4PGDG.rhel8.10.aarch64.rpm pgdg 2.0.6 28.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/passwordpolicy_16-2.0.6-4PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 passwordpolicy_16 passwordpolicy_16-2.0.5-1PGDG.rhel8.10.aarch64.rpm pgdg 2.0.5 27.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/passwordpolicy_16-2.0.5-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 16 passwordpolicy_16 passwordpolicy_16-2.0.6-7PGDG.rhel9.9.x86_64.rpm pgdg 2.0.6 29.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/passwordpolicy_16-2.0.6-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 passwordpolicy_16 passwordpolicy_16-2.0.6-7PGDG.rhel9.8.x86_64.rpm pgdg 2.0.6 29.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/passwordpolicy_16-2.0.6-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 passwordpolicy_16 passwordpolicy_16-2.0.6-7PGDG.rhel9.7.x86_64.rpm pgdg 2.0.6 29.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/passwordpolicy_16-2.0.6-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 passwordpolicy_16 passwordpolicy_16-2.0.6-4PGDG.rhel9.8.x86_64.rpm pgdg 2.0.6 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/passwordpolicy_16-2.0.6-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 passwordpolicy_16 passwordpolicy_16-2.0.6-4PGDG.rhel9.7.x86_64.rpm pgdg 2.0.6 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/passwordpolicy_16-2.0.6-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 passwordpolicy_16 passwordpolicy_16-2.0.5-1PGDG.rhel9.8.x86_64.rpm pgdg 2.0.5 27.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/passwordpolicy_16-2.0.5-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 passwordpolicy_16 passwordpolicy_16-2.0.5-1PGDG.rhel9.7.x86_64.rpm pgdg 2.0.5 27.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/passwordpolicy_16-2.0.5-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 passwordpolicy_16 passwordpolicy_16-2.0.5-1PGDG.rhel9.6.x86_64.rpm pgdg 2.0.5 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/passwordpolicy_16-2.0.5-1PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 16 passwordpolicy_16 passwordpolicy_16-2.0.6-7PGDG.rhel9.9.aarch64.rpm pgdg 2.0.6 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/passwordpolicy_16-2.0.6-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 passwordpolicy_16 passwordpolicy_16-2.0.6-7PGDG.rhel9.8.aarch64.rpm pgdg 2.0.6 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/passwordpolicy_16-2.0.6-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 passwordpolicy_16 passwordpolicy_16-2.0.6-7PGDG.rhel9.7.aarch64.rpm pgdg 2.0.6 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/passwordpolicy_16-2.0.6-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 passwordpolicy_16 passwordpolicy_16-2.0.6-4PGDG.rhel9.8.aarch64.rpm pgdg 2.0.6 28.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/passwordpolicy_16-2.0.6-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 passwordpolicy_16 passwordpolicy_16-2.0.6-4PGDG.rhel9.7.aarch64.rpm pgdg 2.0.6 28.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/passwordpolicy_16-2.0.6-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 passwordpolicy_16 passwordpolicy_16-2.0.5-1PGDG.rhel9.8.aarch64.rpm pgdg 2.0.5 27.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/passwordpolicy_16-2.0.5-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 passwordpolicy_16 passwordpolicy_16-2.0.5-1PGDG.rhel9.7.aarch64.rpm pgdg 2.0.5 27.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/passwordpolicy_16-2.0.5-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 passwordpolicy_16 passwordpolicy_16-2.0.5-1PGDG.rhel9.6.aarch64.rpm pgdg 2.0.5 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/passwordpolicy_16-2.0.5-1PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 16 passwordpolicy_16 passwordpolicy_16-2.0.6-7PGDG.rhel10.3.x86_64.rpm pgdg 2.0.6 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/passwordpolicy_16-2.0.6-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 passwordpolicy_16 passwordpolicy_16-2.0.6-7PGDG.rhel10.2.x86_64.rpm pgdg 2.0.6 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/passwordpolicy_16-2.0.6-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 passwordpolicy_16 passwordpolicy_16-2.0.6-7PGDG.rhel10.1.x86_64.rpm pgdg 2.0.6 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/passwordpolicy_16-2.0.6-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 passwordpolicy_16 passwordpolicy_16-2.0.6-4PGDG.rhel10.2.x86_64.rpm pgdg 2.0.6 29.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/passwordpolicy_16-2.0.6-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 passwordpolicy_16 passwordpolicy_16-2.0.6-4PGDG.rhel10.1.x86_64.rpm pgdg 2.0.6 29.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/passwordpolicy_16-2.0.6-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 passwordpolicy_16 passwordpolicy_16-2.0.5-1PGDG.rhel10.2.x86_64.rpm pgdg 2.0.5 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/passwordpolicy_16-2.0.5-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 passwordpolicy_16 passwordpolicy_16-2.0.5-1PGDG.rhel10.1.x86_64.rpm pgdg 2.0.5 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/passwordpolicy_16-2.0.5-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 passwordpolicy_16 passwordpolicy_16-2.0.5-1PGDG.rhel10.0.x86_64.rpm pgdg 2.0.5 28.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/passwordpolicy_16-2.0.5-1PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 16 passwordpolicy_16 passwordpolicy_16-2.0.6-7PGDG.rhel10.3.aarch64.rpm pgdg 2.0.6 30.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/passwordpolicy_16-2.0.6-7PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 passwordpolicy_16 passwordpolicy_16-2.0.6-7PGDG.rhel10.2.aarch64.rpm pgdg 2.0.6 30.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/passwordpolicy_16-2.0.6-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 passwordpolicy_16 passwordpolicy_16-2.0.6-7PGDG.rhel10.1.aarch64.rpm pgdg 2.0.6 30.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/passwordpolicy_16-2.0.6-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 passwordpolicy_16 passwordpolicy_16-2.0.6-4PGDG.rhel10.2.aarch64.rpm pgdg 2.0.6 29.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/passwordpolicy_16-2.0.6-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 passwordpolicy_16 passwordpolicy_16-2.0.6-4PGDG.rhel10.1.aarch64.rpm pgdg 2.0.6 29.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/passwordpolicy_16-2.0.6-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 passwordpolicy_16 passwordpolicy_16-2.0.5-1PGDG.rhel10.2.aarch64.rpm pgdg 2.0.5 27.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/passwordpolicy_16-2.0.5-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 passwordpolicy_16 passwordpolicy_16-2.0.5-1PGDG.rhel10.1.aarch64.rpm pgdg 2.0.5 27.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/passwordpolicy_16-2.0.5-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 passwordpolicy_16 passwordpolicy_16-2.0.5-1PGDG.rhel10.0.aarch64.rpm pgdg 2.0.5 27.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/passwordpolicy_16-2.0.5-1PGDG.rhel10.0.aarch64.rpm
@@ -165,11 +242,34 @@ weight: 7040
 @ el8.aarch64 15 passwordpolicy_15 passwordpolicy_15-2.0.6-4PGDG.rhel8.10.aarch64.rpm pgdg 2.0.6 28.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/passwordpolicy_15-2.0.6-4PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 passwordpolicy_15 passwordpolicy_15-2.0.5-1PGDG.rhel8.10.aarch64.rpm pgdg 2.0.5 27.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/passwordpolicy_15-2.0.5-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 15 passwordpolicy_15 passwordpolicy_15-2.0.6-7PGDG.rhel9.9.x86_64.rpm pgdg 2.0.6 30.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/passwordpolicy_15-2.0.6-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 passwordpolicy_15 passwordpolicy_15-2.0.6-7PGDG.rhel9.8.x86_64.rpm pgdg 2.0.6 30.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/passwordpolicy_15-2.0.6-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 passwordpolicy_15 passwordpolicy_15-2.0.6-7PGDG.rhel9.7.x86_64.rpm pgdg 2.0.6 30.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/passwordpolicy_15-2.0.6-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 passwordpolicy_15 passwordpolicy_15-2.0.6-4PGDG.rhel9.8.x86_64.rpm pgdg 2.0.6 29.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/passwordpolicy_15-2.0.6-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 passwordpolicy_15 passwordpolicy_15-2.0.6-4PGDG.rhel9.7.x86_64.rpm pgdg 2.0.6 29.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/passwordpolicy_15-2.0.6-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 passwordpolicy_15 passwordpolicy_15-2.0.5-1PGDG.rhel9.8.x86_64.rpm pgdg 2.0.5 28.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/passwordpolicy_15-2.0.5-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 passwordpolicy_15 passwordpolicy_15-2.0.5-1PGDG.rhel9.7.x86_64.rpm pgdg 2.0.5 28.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/passwordpolicy_15-2.0.5-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 passwordpolicy_15 passwordpolicy_15-2.0.5-1PGDG.rhel9.6.x86_64.rpm pgdg 2.0.5 28.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/passwordpolicy_15-2.0.5-1PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 15 passwordpolicy_15 passwordpolicy_15-2.0.6-7PGDG.rhel9.9.aarch64.rpm pgdg 2.0.6 30.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/passwordpolicy_15-2.0.6-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 passwordpolicy_15 passwordpolicy_15-2.0.6-7PGDG.rhel9.8.aarch64.rpm pgdg 2.0.6 30.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/passwordpolicy_15-2.0.6-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 passwordpolicy_15 passwordpolicy_15-2.0.6-7PGDG.rhel9.7.aarch64.rpm pgdg 2.0.6 30.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/passwordpolicy_15-2.0.6-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 passwordpolicy_15 passwordpolicy_15-2.0.6-4PGDG.rhel9.8.aarch64.rpm pgdg 2.0.6 29.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/passwordpolicy_15-2.0.6-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 passwordpolicy_15 passwordpolicy_15-2.0.6-4PGDG.rhel9.7.aarch64.rpm pgdg 2.0.6 29.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/passwordpolicy_15-2.0.6-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 passwordpolicy_15 passwordpolicy_15-2.0.5-1PGDG.rhel9.8.aarch64.rpm pgdg 2.0.5 28.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/passwordpolicy_15-2.0.5-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 passwordpolicy_15 passwordpolicy_15-2.0.5-1PGDG.rhel9.7.aarch64.rpm pgdg 2.0.5 28.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/passwordpolicy_15-2.0.5-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 passwordpolicy_15 passwordpolicy_15-2.0.5-1PGDG.rhel9.6.aarch64.rpm pgdg 2.0.5 28.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/passwordpolicy_15-2.0.5-1PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 15 passwordpolicy_15 passwordpolicy_15-2.0.6-7PGDG.rhel10.3.x86_64.rpm pgdg 2.0.6 30.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/passwordpolicy_15-2.0.6-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 passwordpolicy_15 passwordpolicy_15-2.0.6-7PGDG.rhel10.2.x86_64.rpm pgdg 2.0.6 30.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/passwordpolicy_15-2.0.6-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 passwordpolicy_15 passwordpolicy_15-2.0.6-7PGDG.rhel10.1.x86_64.rpm pgdg 2.0.6 30.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/passwordpolicy_15-2.0.6-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 passwordpolicy_15 passwordpolicy_15-2.0.6-4PGDG.rhel10.2.x86_64.rpm pgdg 2.0.6 29.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/passwordpolicy_15-2.0.6-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 passwordpolicy_15 passwordpolicy_15-2.0.6-4PGDG.rhel10.1.x86_64.rpm pgdg 2.0.6 29.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/passwordpolicy_15-2.0.6-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 passwordpolicy_15 passwordpolicy_15-2.0.5-1PGDG.rhel10.2.x86_64.rpm pgdg 2.0.5 28.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/passwordpolicy_15-2.0.5-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 passwordpolicy_15 passwordpolicy_15-2.0.5-1PGDG.rhel10.1.x86_64.rpm pgdg 2.0.5 28.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/passwordpolicy_15-2.0.5-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 passwordpolicy_15 passwordpolicy_15-2.0.5-1PGDG.rhel10.0.x86_64.rpm pgdg 2.0.5 28.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/passwordpolicy_15-2.0.5-1PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 15 passwordpolicy_15 passwordpolicy_15-2.0.6-7PGDG.rhel10.3.aarch64.rpm pgdg 2.0.6 30.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/passwordpolicy_15-2.0.6-7PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 passwordpolicy_15 passwordpolicy_15-2.0.6-7PGDG.rhel10.2.aarch64.rpm pgdg 2.0.6 30.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/passwordpolicy_15-2.0.6-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 passwordpolicy_15 passwordpolicy_15-2.0.6-7PGDG.rhel10.1.aarch64.rpm pgdg 2.0.6 30.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/passwordpolicy_15-2.0.6-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 passwordpolicy_15 passwordpolicy_15-2.0.6-4PGDG.rhel10.2.aarch64.rpm pgdg 2.0.6 29.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/passwordpolicy_15-2.0.6-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 passwordpolicy_15 passwordpolicy_15-2.0.6-4PGDG.rhel10.1.aarch64.rpm pgdg 2.0.6 29.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/passwordpolicy_15-2.0.6-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 passwordpolicy_15 passwordpolicy_15-2.0.5-1PGDG.rhel10.2.aarch64.rpm pgdg 2.0.5 28.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/passwordpolicy_15-2.0.5-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 passwordpolicy_15 passwordpolicy_15-2.0.5-1PGDG.rhel10.1.aarch64.rpm pgdg 2.0.5 28.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/passwordpolicy_15-2.0.5-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 passwordpolicy_15 passwordpolicy_15-2.0.5-1PGDG.rhel10.0.aarch64.rpm pgdg 2.0.5 28.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/passwordpolicy_15-2.0.5-1PGDG.rhel10.0.aarch64.rpm
@@ -236,14 +336,14 @@ apt install -y postgresql-15-passwordpolicy   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = '$libdir/passwordpolicy';
+shared_preload_libraries = '$libdir/passwordpolicy'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION passwordpolicy;
+CREATE EXTENSION "passwordpolicy";
 ```
 
 

@@ -20,7 +20,7 @@ weight: 8630
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`db2_fdw`**](/ext/e/db2_fdw) | `18.2.0` | <a class="ext-badge ext-badge--cate fdw" href="/ext/cate/fdw">FDW</a> | <a class="ext-badge ext-badge--license postgresql" href="/ext/license#postgresql">PostgreSQL</a> | <a class="ext-badge ext-badge--lang c" href="/ext/language#c">C</a> |
+| [**`db2_fdw`**](/ext/e/db2_fdw) | `19.0.0` | <a class="ext-badge ext-badge--cate fdw" href="/ext/cate/fdw">FDW</a> | <a class="ext-badge ext-badge--license postgresql" href="/ext/license#postgresql">PostgreSQL</a> | <a class="ext-badge ext-badge--lang c" href="/ext/language#c">C</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -33,15 +33,15 @@ weight: 8630
 {.ext-table .ext-table--rel}
 
 
-> Latest PGDG RPM/catalog version is 18.2.0; no DEB package is available.
+> Requires IBM Db2 client.
 
 
 ## 版本
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#fdw) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `18.2.0` | {{< pgvers "18,17,16,15" >}} | `db2_fdw` | - |
-| [**RPM**](/ext/rpm#fdw) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `18.2.0` | {{< pgvers "18,17,16,15" >}} | `db2_fdw_$v` | - |
+| [**EXT**](/ext/list#fdw) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `19.0.0` | {{< pgvers "19,18,17,16,15" >}} | `db2_fdw` | - |
+| [**RPM**](/ext/rpm#fdw) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `19.0.0` | {{< pgvers "19,18,17,16,15" >}} | `db2_fdw_$v` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -49,9 +49,9 @@ weight: 8630
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 18.2.0 5 | AVAIL PGDG 18.2.0 6 | AVAIL PGDG 18.2.0 7 | AVAIL PGDG 18.2.0 7 |
 | el8.aarch64 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 |
-| el9.x86_64 | N/A PGDG - 0 | AVAIL PGDG 18.2.0 1 | AVAIL PGDG 18.2.0 1 | AVAIL PGDG 18.2.0 1 | AVAIL PGDG 18.2.0 1 |
+| el9.x86_64 | AVAIL PGDG 19.0.0 1 | AVAIL PGDG 19.0.0 2 | AVAIL PGDG 19.0.0 2 | AVAIL PGDG 19.0.0 2 | AVAIL PGDG 19.0.0 2 |
 | el9.aarch64 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 |
-| el10.x86_64 | N/A PGDG - 0 | AVAIL PGDG 18.2.0 1 | AVAIL PGDG 18.2.0 1 | AVAIL PGDG 18.2.0 1 | AVAIL PGDG 18.2.0 1 |
+| el10.x86_64 | AVAIL PGDG 19.0.0 1 | AVAIL PGDG 19.0.0 2 | AVAIL PGDG 19.0.0 2 | AVAIL PGDG 19.0.0 2 | AVAIL PGDG 19.0.0 2 |
 | el10.aarch64 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 |
 | d12.x86_64 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 |
 | d12.aarch64 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 |
@@ -63,12 +63,16 @@ weight: 8630
 | u24.aarch64 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 |
 | u26.x86_64 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 |
 | u26.aarch64 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 |
+@ el9.x86_64 19 db2_fdw_19 db2_fdw_19-19.0.0-1PGDG.rhel9.9.x86_64.rpm pgdg 19.0.0 120.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/19/redhat/rhel-9.9-x86_64/db2_fdw_19-19.0.0-1PGDG.rhel9.9.x86_64.rpm
+@ el10.x86_64 19 db2_fdw_19 db2_fdw_19-19.0.0-1PGDG.rhel10.3.x86_64.rpm pgdg 19.0.0 123.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/19/redhat/rhel-10.3-x86_64/db2_fdw_19-19.0.0-1PGDG.rhel10.3.x86_64.rpm
 @ el8.x86_64 18 db2_fdw_18 db2_fdw_18-18.2.0-1PGDG.rhel8.10.x86_64.rpm pgdg 18.2.0 124.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/18/redhat/rhel-8-x86_64/db2_fdw_18-18.2.0-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 db2_fdw_18 db2_fdw_18-18.1.2-1PGDG.rhel8.10.x86_64.rpm pgdg 18.1.2 79.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/18/redhat/rhel-8-x86_64/db2_fdw_18-18.1.2-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 db2_fdw_18 db2_fdw_18-18.1.1-1PGDG.rhel8.10.x86_64.rpm pgdg 18.1.1 79.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/18/redhat/rhel-8-x86_64/db2_fdw_18-18.1.1-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 db2_fdw_18 db2_fdw_18-18.0.1-2PGDG.rhel8.x86_64.rpm pgdg 18.0.1 70.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/18/redhat/rhel-8-x86_64/db2_fdw_18-18.0.1-2PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 18 db2_fdw_18 db2_fdw_18-18.0.1-1PGDG.rhel8.x86_64.rpm pgdg 18.0.1 70.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/18/redhat/rhel-8-x86_64/db2_fdw_18-18.0.1-1PGDG.rhel8.x86_64.rpm
+@ el9.x86_64 18 db2_fdw_18 db2_fdw_18-19.0.0-1PGDG.rhel9.9.x86_64.rpm pgdg 19.0.0 120.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/18/redhat/rhel-9-x86_64/db2_fdw_18-19.0.0-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 18 db2_fdw_18 db2_fdw_18-18.2.0-3PGDG.rhel9.x86_64.rpm pgdg 18.2.0 115.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/18/redhat/rhel-9-x86_64/db2_fdw_18-18.2.0-3PGDG.rhel9.x86_64.rpm
+@ el10.x86_64 18 db2_fdw_18 db2_fdw_18-19.0.0-1PGDG.rhel10.3.x86_64.rpm pgdg 19.0.0 123.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/18/redhat/rhel-10-x86_64/db2_fdw_18-19.0.0-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 18 db2_fdw_18 db2_fdw_18-18.2.0-3PGDG.rhel10.x86_64.rpm pgdg 18.2.0 117.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/18/redhat/rhel-10-x86_64/db2_fdw_18-18.2.0-3PGDG.rhel10.x86_64.rpm
 @ el8.x86_64 17 db2_fdw_17 db2_fdw_17-18.2.0-1PGDG.rhel8.10.x86_64.rpm pgdg 18.2.0 124.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/17/redhat/rhel-8-x86_64/db2_fdw_17-18.2.0-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 17 db2_fdw_17 db2_fdw_17-18.1.2-1PGDG.rhel8.10.x86_64.rpm pgdg 18.1.2 79.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/17/redhat/rhel-8-x86_64/db2_fdw_17-18.1.2-1PGDG.rhel8.10.x86_64.rpm
@@ -76,7 +80,9 @@ weight: 8630
 @ el8.x86_64 17 db2_fdw_17 db2_fdw_17-18.0.1-2PGDG.rhel8.x86_64.rpm pgdg 18.0.1 70.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/17/redhat/rhel-8-x86_64/db2_fdw_17-18.0.1-2PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 17 db2_fdw_17 db2_fdw_17-18.0.1-1PGDG.rhel8.x86_64.rpm pgdg 18.0.1 70.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/17/redhat/rhel-8-x86_64/db2_fdw_17-18.0.1-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 17 db2_fdw_17 db2_fdw_17-7.0.0-1PGDG.rhel8.x86_64.rpm pgdg 7.0.0 59.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/17/redhat/rhel-8-x86_64/db2_fdw_17-7.0.0-1PGDG.rhel8.x86_64.rpm
+@ el9.x86_64 17 db2_fdw_17 db2_fdw_17-19.0.0-1PGDG.rhel9.9.x86_64.rpm pgdg 19.0.0 120.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/17/redhat/rhel-9-x86_64/db2_fdw_17-19.0.0-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 17 db2_fdw_17 db2_fdw_17-18.2.0-3PGDG.rhel9.x86_64.rpm pgdg 18.2.0 115.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/17/redhat/rhel-9-x86_64/db2_fdw_17-18.2.0-3PGDG.rhel9.x86_64.rpm
+@ el10.x86_64 17 db2_fdw_17 db2_fdw_17-19.0.0-1PGDG.rhel10.3.x86_64.rpm pgdg 19.0.0 123.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/17/redhat/rhel-10-x86_64/db2_fdw_17-19.0.0-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 17 db2_fdw_17 db2_fdw_17-18.2.0-3PGDG.rhel10.x86_64.rpm pgdg 18.2.0 117.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/17/redhat/rhel-10-x86_64/db2_fdw_17-18.2.0-3PGDG.rhel10.x86_64.rpm
 @ el8.x86_64 16 db2_fdw_16 db2_fdw_16-18.2.0-1PGDG.rhel8.10.x86_64.rpm pgdg 18.2.0 124.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/16/redhat/rhel-8-x86_64/db2_fdw_16-18.2.0-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 16 db2_fdw_16 db2_fdw_16-18.1.2-1PGDG.rhel8.10.x86_64.rpm pgdg 18.1.2 79.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/16/redhat/rhel-8-x86_64/db2_fdw_16-18.1.2-1PGDG.rhel8.10.x86_64.rpm
@@ -85,7 +91,9 @@ weight: 8630
 @ el8.x86_64 16 db2_fdw_16 db2_fdw_16-18.0.1-1PGDG.rhel8.x86_64.rpm pgdg 18.0.1 70.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/16/redhat/rhel-8-x86_64/db2_fdw_16-18.0.1-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 16 db2_fdw_16 db2_fdw_16-7.0.0-1PGDG.rhel8.x86_64.rpm pgdg 7.0.0 59.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/16/redhat/rhel-8-x86_64/db2_fdw_16-7.0.0-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 16 db2_fdw_16 db2_fdw_16-6.0.1-1PGDG.rhel8.x86_64.rpm pgdg 6.0.1 59.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/16/redhat/rhel-8-x86_64/db2_fdw_16-6.0.1-1PGDG.rhel8.x86_64.rpm
+@ el9.x86_64 16 db2_fdw_16 db2_fdw_16-19.0.0-1PGDG.rhel9.9.x86_64.rpm pgdg 19.0.0 120.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/16/redhat/rhel-9-x86_64/db2_fdw_16-19.0.0-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 16 db2_fdw_16 db2_fdw_16-18.2.0-3PGDG.rhel9.x86_64.rpm pgdg 18.2.0 115.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/16/redhat/rhel-9-x86_64/db2_fdw_16-18.2.0-3PGDG.rhel9.x86_64.rpm
+@ el10.x86_64 16 db2_fdw_16 db2_fdw_16-19.0.0-1PGDG.rhel10.3.x86_64.rpm pgdg 19.0.0 123.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/16/redhat/rhel-10-x86_64/db2_fdw_16-19.0.0-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 16 db2_fdw_16 db2_fdw_16-18.2.0-3PGDG.rhel10.x86_64.rpm pgdg 18.2.0 117.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/16/redhat/rhel-10-x86_64/db2_fdw_16-18.2.0-3PGDG.rhel10.x86_64.rpm
 @ el8.x86_64 15 db2_fdw_15 db2_fdw_15-18.2.0-1PGDG.rhel8.10.x86_64.rpm pgdg 18.2.0 126.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/15/redhat/rhel-8-x86_64/db2_fdw_15-18.2.0-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 15 db2_fdw_15 db2_fdw_15-18.1.2-1PGDG.rhel8.10.x86_64.rpm pgdg 18.1.2 82.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/15/redhat/rhel-8-x86_64/db2_fdw_15-18.1.2-1PGDG.rhel8.10.x86_64.rpm
@@ -94,7 +102,9 @@ weight: 8630
 @ el8.x86_64 15 db2_fdw_15 db2_fdw_15-18.0.1-1PGDG.rhel8.x86_64.rpm pgdg 18.0.1 73.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/15/redhat/rhel-8-x86_64/db2_fdw_15-18.0.1-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 15 db2_fdw_15 db2_fdw_15-7.0.0-1PGDG.rhel8.x86_64.rpm pgdg 7.0.0 60.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/15/redhat/rhel-8-x86_64/db2_fdw_15-7.0.0-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 15 db2_fdw_15 db2_fdw_15-6.0.1-1PGDG.rhel8.x86_64.rpm pgdg 6.0.1 60.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/15/redhat/rhel-8-x86_64/db2_fdw_15-6.0.1-1PGDG.rhel8.x86_64.rpm
+@ el9.x86_64 15 db2_fdw_15 db2_fdw_15-19.0.0-1PGDG.rhel9.9.x86_64.rpm pgdg 19.0.0 125.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/15/redhat/rhel-9-x86_64/db2_fdw_15-19.0.0-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 15 db2_fdw_15 db2_fdw_15-18.2.0-3PGDG.rhel9.x86_64.rpm pgdg 18.2.0 120.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/15/redhat/rhel-9-x86_64/db2_fdw_15-18.2.0-3PGDG.rhel9.x86_64.rpm
+@ el10.x86_64 15 db2_fdw_15 db2_fdw_15-19.0.0-1PGDG.rhel10.3.x86_64.rpm pgdg 19.0.0 127.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/15/redhat/rhel-10-x86_64/db2_fdw_15-19.0.0-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 15 db2_fdw_15 db2_fdw_15-18.2.0-3PGDG.rhel10.x86_64.rpm pgdg 18.2.0 122.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/15/redhat/rhel-10-x86_64/db2_fdw_15-18.2.0-3PGDG.rhel10.x86_64.rpm
 {{< /pgext_matrix >}}
 
@@ -114,6 +124,7 @@ pig install db2_fdw
 ```
 
 ```bash {tab="pig" value="pig"}
+pig ext install -y db2_fdw -v 19  # PG 19
 pig ext install -y db2_fdw -v 18  # PG 18
 pig ext install -y db2_fdw -v 17  # PG 17
 pig ext install -y db2_fdw -v 16  # PG 16
@@ -121,6 +132,7 @@ pig ext install -y db2_fdw -v 15  # PG 15
 ```
 
 ```bash {tab="dnf" value="dnf"}
+dnf install -y db2_fdw_19       # PG 19
 dnf install -y db2_fdw_18       # PG 18
 dnf install -y db2_fdw_17       # PG 17
 dnf install -y db2_fdw_16       # PG 16
@@ -131,18 +143,22 @@ dnf install -y db2_fdw_15       # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION db2_fdw;
+CREATE EXTENSION "db2_fdw";
 ```
 
 ## 用法
 
 来源：
 
+- [README.md](https://api.pgxn.org/src/db2_fdw/db2_fdw-19.0.0/README.md)
+- [db2_fdw.control](https://api.pgxn.org/src/db2_fdw/db2_fdw-19.0.0/db2_fdw.control)
+- [db2_fdw.md](https://api.pgxn.org/src/db2_fdw/db2_fdw-19.0.0/doc/db2_fdw.md)
+- [19.0.0 release](https://github.com/pg-fdw/db2_fdw/releases/tag/19.0.0)
 - [18.2.0 README](https://github.com/pg-fdw/db2_fdw/blob/18.2.0/README.md)
 - [18.2.0 control file](https://github.com/pg-fdw/db2_fdw/blob/18.2.0/db2_fdw.control)
 - [18.2.0 SQL API](https://github.com/pg-fdw/db2_fdw/blob/18.2.0/sql/db2_fdw--18.2.0.sql)
 
-`db2_fdw` 18.2.0 通过 PostgreSQL 外部表查询和修改 IBM Db2 表，能够下推支持的过滤条件以及所需列。上游要求 PostgreSQL 10.1 或更高版本，以及与 PostgreSQL 架构相同的 IBM Db2 客户端 11.1 或更高版本。服务进程必须能够加载该客户端并访问指定数据库；安装扩展并不会提供外部客户端或 Db2 服务。
+`db2_fdw` 19.0.0 通过 PostgreSQL 外部表查询和修改 IBM Db2 表，能够下推支持的过滤条件以及所需列。当前源码支持 PostgreSQL 14–19，以及与 PostgreSQL 架构相同的 IBM Db2 客户端 11.1 或更高版本。服务进程必须能够加载该客户端并访问指定数据库；安装扩展并不会提供外部客户端或 Db2 服务。
 
 ### 连接并导入表
 
@@ -186,3 +202,7 @@ SELECT db2_close_connections();
 ### 类型与维护
 
 常见映射包括字符类型到文本或字符类型、BLOB 到 bytea、整数类型到 PostgreSQL 整数类型，以及 DATE、TIMESTAMP、TIME 到对应类型。声明的 PostgreSQL 类型与宽度必须容纳远端值，转换错误会在查询时出现。控制版本为 18.2.0，允许重定位；普通使用无需共享预加载。IBM 客户端的环境和连接要求应以对应版本 README 为准，并区分软件包升级与对实际外部数据库的验证。
+
+### 升级至 19.0.0
+
+该版本增加 PostgreSQL 19 支持。上游自 18.3.0 起移除了 PostgreSQL 13 支持。请测试名称仅大小写不同的 Db2 对象导入，并检查依赖有损浮点转换的查询。这个版本也修复了大对象和缓存连接的问题。

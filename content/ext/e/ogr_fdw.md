@@ -47,10 +47,10 @@ weight: 1550
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.1.9 5 | AVAIL PGDG 1.1.9 7 | AVAIL PGDG 1.1.9 8 | AVAIL PGDG 1.1.9 11 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.1.9 5 | AVAIL PGDG 1.1.9 7 | AVAIL PGDG 1.1.9 8 | AVAIL PGDG 1.1.9 9 |
-| el9.x86_64 | AVAIL PGDG 1.1.9 1 | AVAIL PGDG 1.1.9 1 | AVAIL PGDG 1.1.9 1 | AVAIL PGDG 1.1.9 1 | AVAIL PGDG 1.1.9 1 |
-| el9.aarch64 | AVAIL PGDG 1.1.9 1 | AVAIL PGDG 1.1.9 1 | AVAIL PGDG 1.1.9 1 | AVAIL PGDG 1.1.9 1 | AVAIL PGDG 1.1.9 1 |
-| el10.x86_64 | AVAIL PGDG 1.1.9 1 | AVAIL PGDG 1.1.9 1 | AVAIL PGDG 1.1.9 1 | AVAIL PGDG 1.1.9 1 | AVAIL PGDG 1.1.9 1 |
-| el10.aarch64 | AVAIL PGDG 1.1.9 1 | AVAIL PGDG 1.1.9 7 | AVAIL PGDG 1.1.9 7 | AVAIL PGDG 1.1.9 7 | AVAIL PGDG 1.1.9 7 |
+| el9.x86_64 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 11 | AVAIL PGDG 1.1.9 14 | AVAIL PGDG 1.1.9 15 | AVAIL PGDG 1.1.9 18 |
+| el9.aarch64 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 11 | AVAIL PGDG 1.1.9 14 | AVAIL PGDG 1.1.9 14 | AVAIL PGDG 1.1.9 15 |
+| el10.x86_64 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 11 | AVAIL PGDG 1.1.9 12 | AVAIL PGDG 1.1.9 12 | AVAIL PGDG 1.1.9 12 |
+| el10.aarch64 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 10 | AVAIL PGDG 1.1.9 10 | AVAIL PGDG 1.1.9 10 | AVAIL PGDG 1.1.9 10 |
 | d12.x86_64 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 3 |
 | d12.aarch64 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 3 |
 | d13.x86_64 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 3 |
@@ -62,9 +62,17 @@ weight: 1550
 | u26.x86_64 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 3 |
 | u26.aarch64 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 3 | AVAIL PGDG 1.1.9 3 |
 @ el9.x86_64 19 ogr_fdw_19 ogr_fdw_19-1.1.9-7PGDG.rhel9.9.x86_64.rpm pgdg 1.1.9 50.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/ogr_fdw_19-1.1.9-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 ogr_fdw_19 ogr_fdw_19-1.1.9-7PGDG.rhel9.8.x86_64.rpm pgdg 1.1.9 50.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/ogr_fdw_19-1.1.9-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 ogr_fdw_19 ogr_fdw_19-1.1.9-7PGDG.rhel9.7.x86_64.rpm pgdg 1.1.9 50.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/ogr_fdw_19-1.1.9-7PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 ogr_fdw_19 ogr_fdw_19-1.1.9-7PGDG.rhel9.9.aarch64.rpm pgdg 1.1.9 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/ogr_fdw_19-1.1.9-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 ogr_fdw_19 ogr_fdw_19-1.1.9-7PGDG.rhel9.8.aarch64.rpm pgdg 1.1.9 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/ogr_fdw_19-1.1.9-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 ogr_fdw_19 ogr_fdw_19-1.1.9-7PGDG.rhel9.7.aarch64.rpm pgdg 1.1.9 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/ogr_fdw_19-1.1.9-7PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 ogr_fdw_19 ogr_fdw_19-1.1.9-7PGDG.rhel10.3.x86_64.rpm pgdg 1.1.9 51.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/ogr_fdw_19-1.1.9-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 ogr_fdw_19 ogr_fdw_19-1.1.9-7PGDG.rhel10.2.x86_64.rpm pgdg 1.1.9 51.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/ogr_fdw_19-1.1.9-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 ogr_fdw_19 ogr_fdw_19-1.1.9-7PGDG.rhel10.1.x86_64.rpm pgdg 1.1.9 51.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/ogr_fdw_19-1.1.9-7PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 ogr_fdw_19 ogr_fdw_19-1.1.9-7PGDG.rhel10.3.aarch64.rpm pgdg 1.1.9 50.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/ogr_fdw_19-1.1.9-7PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 ogr_fdw_19 ogr_fdw_19-1.1.9-7PGDG.rhel10.2.aarch64.rpm pgdg 1.1.9 50.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/ogr_fdw_19-1.1.9-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 ogr_fdw_19 ogr_fdw_19-1.1.9-7PGDG.rhel10.1.aarch64.rpm pgdg 1.1.9 50.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/ogr_fdw_19-1.1.9-7PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-ogr-fdw postgresql-19-ogr-fdw_1.1.9-2.pgdg12+1_amd64.deb pgdg 1.1.9 90.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsql-ogr-fdw/postgresql-19-ogr-fdw_1.1.9-2.pgdg12+1_amd64.deb
 @ d12.x86_64 19 postgresql-19-ogr-fdw postgresql-19-ogr-fdw_1.1.9-1.pgdg12+3_amd64.deb pgdg 1.1.9 90.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsql-ogr-fdw/postgresql-19-ogr-fdw_1.1.9-1.pgdg12+3_amd64.deb
 @ d12.x86_64 19 postgresql-19-ogr-fdw postgresql-19-ogr-fdw_1.1.9-1.pgdg12+2_amd64.deb pgdg 1.1.9 90.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsql-ogr-fdw/postgresql-19-ogr-fdw_1.1.9-1.pgdg12+2_amd64.deb
@@ -106,11 +114,44 @@ weight: 1550
 @ el8.aarch64 18 ogr_fdw_18 ogr_fdw_18-1.1.7-6PGDG.rhel8.10.aarch64.rpm pgdg 1.1.7 50.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/ogr_fdw_18-1.1.7-6PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 ogr_fdw_18 ogr_fdw_18-1.1.7-1PGDG.rhel8.aarch64.rpm pgdg 1.1.7 49.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/ogr_fdw_18-1.1.7-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-7PGDG.rhel9.9.x86_64.rpm pgdg 1.1.9 50.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/ogr_fdw_18-1.1.9-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-7PGDG.rhel9.8.x86_64.rpm pgdg 1.1.9 50.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/ogr_fdw_18-1.1.9-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-7PGDG.rhel9.7.x86_64.rpm pgdg 1.1.9 50.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/ogr_fdw_18-1.1.9-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-6PGDG.rhel9.8.x86_64.rpm pgdg 1.1.9 50.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/ogr_fdw_18-1.1.9-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-6PGDG.rhel9.7.x86_64.rpm pgdg 1.1.9 50.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/ogr_fdw_18-1.1.9-6PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-1PGDG.rhel9.8.x86_64.rpm pgdg 1.1.9 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/ogr_fdw_18-1.1.9-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-1PGDG.rhel9.7.x86_64.rpm pgdg 1.1.9 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/ogr_fdw_18-1.1.9-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 ogr_fdw_18 ogr_fdw_18-1.1.7-6PGDG.rhel9.8.x86_64.rpm pgdg 1.1.7 49.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/ogr_fdw_18-1.1.7-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 ogr_fdw_18 ogr_fdw_18-1.1.7-6PGDG.rhel9.7.x86_64.rpm pgdg 1.1.7 49.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/ogr_fdw_18-1.1.7-6PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 ogr_fdw_18 ogr_fdw_18-1.1.7-6PGDG.rhel9.6.x86_64.rpm pgdg 1.1.7 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/ogr_fdw_18-1.1.7-6PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 18 ogr_fdw_18 ogr_fdw_18-1.1.7-1PGDG.rhel9.x86_64.rpm pgdg 1.1.7 49.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/ogr_fdw_18-1.1.7-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-7PGDG.rhel9.9.aarch64.rpm pgdg 1.1.9 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/ogr_fdw_18-1.1.9-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-7PGDG.rhel9.8.aarch64.rpm pgdg 1.1.9 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/ogr_fdw_18-1.1.9-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-7PGDG.rhel9.7.aarch64.rpm pgdg 1.1.9 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/ogr_fdw_18-1.1.9-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-6PGDG.rhel9.8.aarch64.rpm pgdg 1.1.9 49.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/ogr_fdw_18-1.1.9-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-6PGDG.rhel9.7.aarch64.rpm pgdg 1.1.9 49.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/ogr_fdw_18-1.1.9-6PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-1PGDG.rhel9.8.aarch64.rpm pgdg 1.1.9 48.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/ogr_fdw_18-1.1.9-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-1PGDG.rhel9.7.aarch64.rpm pgdg 1.1.9 48.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/ogr_fdw_18-1.1.9-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 ogr_fdw_18 ogr_fdw_18-1.1.7-6PGDG.rhel9.8.aarch64.rpm pgdg 1.1.7 48.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/ogr_fdw_18-1.1.7-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 ogr_fdw_18 ogr_fdw_18-1.1.7-6PGDG.rhel9.7.aarch64.rpm pgdg 1.1.7 48.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/ogr_fdw_18-1.1.7-6PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 ogr_fdw_18 ogr_fdw_18-1.1.7-6PGDG.rhel9.6.aarch64.rpm pgdg 1.1.7 48.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/ogr_fdw_18-1.1.7-6PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 18 ogr_fdw_18 ogr_fdw_18-1.1.7-1PGDG.rhel9.aarch64.rpm pgdg 1.1.7 48.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/ogr_fdw_18-1.1.7-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-7PGDG.rhel10.3.x86_64.rpm pgdg 1.1.9 51.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/ogr_fdw_18-1.1.9-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-7PGDG.rhel10.2.x86_64.rpm pgdg 1.1.9 51.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/ogr_fdw_18-1.1.9-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-7PGDG.rhel10.1.x86_64.rpm pgdg 1.1.9 51.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/ogr_fdw_18-1.1.9-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-6PGDG.rhel10.2.x86_64.rpm pgdg 1.1.9 51.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/ogr_fdw_18-1.1.9-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-6PGDG.rhel10.1.x86_64.rpm pgdg 1.1.9 51.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/ogr_fdw_18-1.1.9-6PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-1PGDG.rhel10.2.x86_64.rpm pgdg 1.1.9 50.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/ogr_fdw_18-1.1.9-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-1PGDG.rhel10.1.x86_64.rpm pgdg 1.1.9 50.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/ogr_fdw_18-1.1.9-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 ogr_fdw_18 ogr_fdw_18-1.1.7-6PGDG.rhel10.2.x86_64.rpm pgdg 1.1.7 50.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/ogr_fdw_18-1.1.7-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 ogr_fdw_18 ogr_fdw_18-1.1.7-6PGDG.rhel10.1.x86_64.rpm pgdg 1.1.7 50.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/ogr_fdw_18-1.1.7-6PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 ogr_fdw_18 ogr_fdw_18-1.1.7-6PGDG.rhel10.0.x86_64.rpm pgdg 1.1.7 50.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/ogr_fdw_18-1.1.7-6PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 18 ogr_fdw_18 ogr_fdw_18-1.1.7-1PGDG.rhel10.x86_64.rpm pgdg 1.1.7 50.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/ogr_fdw_18-1.1.7-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-7PGDG.rhel10.3.aarch64.rpm pgdg 1.1.9 50.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/ogr_fdw_18-1.1.9-7PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-7PGDG.rhel10.2.aarch64.rpm pgdg 1.1.9 50.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/ogr_fdw_18-1.1.9-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-7PGDG.rhel10.1.aarch64.rpm pgdg 1.1.9 50.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/ogr_fdw_18-1.1.9-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-6PGDG.rhel10.2.aarch64.rpm pgdg 1.1.9 50.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/ogr_fdw_18-1.1.9-6PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-6PGDG.rhel10.1.aarch64.rpm pgdg 1.1.9 50.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/ogr_fdw_18-1.1.9-6PGDG.rhel10.1.aarch64.rpm
+@ el10.aarch64 18 ogr_fdw_18 ogr_fdw_18-1.1.9-1PGDG.rhel10.1.aarch64.rpm pgdg 1.1.9 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/ogr_fdw_18-1.1.9-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 ogr_fdw_18 ogr_fdw_18-1.1.7-6PGDG.rhel10.2.aarch64.rpm pgdg 1.1.7 49.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/ogr_fdw_18-1.1.7-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 ogr_fdw_18 ogr_fdw_18-1.1.7-6PGDG.rhel10.1.aarch64.rpm pgdg 1.1.7 49.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/ogr_fdw_18-1.1.7-6PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 ogr_fdw_18 ogr_fdw_18-1.1.7-6PGDG.rhel10.0.aarch64.rpm pgdg 1.1.7 49.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/ogr_fdw_18-1.1.7-6PGDG.rhel10.0.aarch64.rpm
@@ -160,11 +201,51 @@ weight: 1550
 @ el8.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.6-1PGDG.rhel8.aarch64.rpm pgdg 1.1.6 49.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/ogr_fdw_17-1.1.6-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.5-4PGDG.rhel8.aarch64.rpm pgdg 1.1.5 48.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/ogr_fdw_17-1.1.5-4PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-7PGDG.rhel9.9.x86_64.rpm pgdg 1.1.9 50.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ogr_fdw_17-1.1.9-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-7PGDG.rhel9.8.x86_64.rpm pgdg 1.1.9 50.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ogr_fdw_17-1.1.9-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-7PGDG.rhel9.7.x86_64.rpm pgdg 1.1.9 50.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ogr_fdw_17-1.1.9-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-6PGDG.rhel9.8.x86_64.rpm pgdg 1.1.9 50.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ogr_fdw_17-1.1.9-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-6PGDG.rhel9.7.x86_64.rpm pgdg 1.1.9 50.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ogr_fdw_17-1.1.9-6PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-1PGDG.rhel9.8.x86_64.rpm pgdg 1.1.9 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ogr_fdw_17-1.1.9-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-1PGDG.rhel9.7.x86_64.rpm pgdg 1.1.9 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ogr_fdw_17-1.1.9-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.7-6PGDG.rhel9.8.x86_64.rpm pgdg 1.1.7 49.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ogr_fdw_17-1.1.7-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.7-6PGDG.rhel9.7.x86_64.rpm pgdg 1.1.7 49.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ogr_fdw_17-1.1.7-6PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.7-6PGDG.rhel9.6.x86_64.rpm pgdg 1.1.7 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ogr_fdw_17-1.1.7-6PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.7-1PGDG.rhel9.x86_64.rpm pgdg 1.1.7 49.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ogr_fdw_17-1.1.7-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.6-1PGDG.rhel9.x86_64.rpm pgdg 1.1.6 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ogr_fdw_17-1.1.6-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.5-4PGDG.rhel9.x86_64.rpm pgdg 1.1.5 49.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ogr_fdw_17-1.1.5-4PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.5-3PGDG.rhel9.x86_64.rpm pgdg 1.1.5 49.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ogr_fdw_17-1.1.5-3PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-7PGDG.rhel9.9.aarch64.rpm pgdg 1.1.9 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ogr_fdw_17-1.1.9-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-7PGDG.rhel9.8.aarch64.rpm pgdg 1.1.9 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ogr_fdw_17-1.1.9-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-7PGDG.rhel9.7.aarch64.rpm pgdg 1.1.9 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ogr_fdw_17-1.1.9-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-6PGDG.rhel9.8.aarch64.rpm pgdg 1.1.9 49.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ogr_fdw_17-1.1.9-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-6PGDG.rhel9.7.aarch64.rpm pgdg 1.1.9 49.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ogr_fdw_17-1.1.9-6PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-1PGDG.rhel9.8.aarch64.rpm pgdg 1.1.9 48.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ogr_fdw_17-1.1.9-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-1PGDG.rhel9.7.aarch64.rpm pgdg 1.1.9 48.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ogr_fdw_17-1.1.9-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.7-6PGDG.rhel9.8.aarch64.rpm pgdg 1.1.7 48.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ogr_fdw_17-1.1.7-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.7-6PGDG.rhel9.7.aarch64.rpm pgdg 1.1.7 48.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ogr_fdw_17-1.1.7-6PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.7-6PGDG.rhel9.6.aarch64.rpm pgdg 1.1.7 48.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ogr_fdw_17-1.1.7-6PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.7-1PGDG.rhel9.aarch64.rpm pgdg 1.1.7 48.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ogr_fdw_17-1.1.7-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.6-1PGDG.rhel9.aarch64.rpm pgdg 1.1.6 48.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ogr_fdw_17-1.1.6-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.5-4PGDG.rhel9.aarch64.rpm pgdg 1.1.5 48.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ogr_fdw_17-1.1.5-4PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.5-3PGDG.rhel9.aarch64.rpm pgdg 1.1.5 48.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ogr_fdw_17-1.1.5-3PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-7PGDG.rhel10.3.x86_64.rpm pgdg 1.1.9 51.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/ogr_fdw_17-1.1.9-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-7PGDG.rhel10.2.x86_64.rpm pgdg 1.1.9 51.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/ogr_fdw_17-1.1.9-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-7PGDG.rhel10.1.x86_64.rpm pgdg 1.1.9 51.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/ogr_fdw_17-1.1.9-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-6PGDG.rhel10.2.x86_64.rpm pgdg 1.1.9 51.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/ogr_fdw_17-1.1.9-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-6PGDG.rhel10.1.x86_64.rpm pgdg 1.1.9 51.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/ogr_fdw_17-1.1.9-6PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-1PGDG.rhel10.2.x86_64.rpm pgdg 1.1.9 50.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/ogr_fdw_17-1.1.9-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-1PGDG.rhel10.1.x86_64.rpm pgdg 1.1.9 50.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/ogr_fdw_17-1.1.9-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.7-6PGDG.rhel10.2.x86_64.rpm pgdg 1.1.7 50.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/ogr_fdw_17-1.1.7-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.7-6PGDG.rhel10.1.x86_64.rpm pgdg 1.1.7 50.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/ogr_fdw_17-1.1.7-6PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.7-6PGDG.rhel10.0.x86_64.rpm pgdg 1.1.7 50.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/ogr_fdw_17-1.1.7-6PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.7-1PGDG.rhel10.x86_64.rpm pgdg 1.1.7 50.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/ogr_fdw_17-1.1.7-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 17 ogr_fdw_17 ogr_fdw_17-1.1.6-1PGDG.rhel10.x86_64.rpm pgdg 1.1.6 50.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/ogr_fdw_17-1.1.6-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-7PGDG.rhel10.3.aarch64.rpm pgdg 1.1.9 50.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/ogr_fdw_17-1.1.9-7PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-7PGDG.rhel10.2.aarch64.rpm pgdg 1.1.9 50.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/ogr_fdw_17-1.1.9-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-7PGDG.rhel10.1.aarch64.rpm pgdg 1.1.9 50.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/ogr_fdw_17-1.1.9-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-6PGDG.rhel10.2.aarch64.rpm pgdg 1.1.9 50.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/ogr_fdw_17-1.1.9-6PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-6PGDG.rhel10.1.aarch64.rpm pgdg 1.1.9 50.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/ogr_fdw_17-1.1.9-6PGDG.rhel10.1.aarch64.rpm
+@ el10.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.9-1PGDG.rhel10.1.aarch64.rpm pgdg 1.1.9 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/ogr_fdw_17-1.1.9-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.7-6PGDG.rhel10.2.aarch64.rpm pgdg 1.1.7 49.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/ogr_fdw_17-1.1.7-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.7-6PGDG.rhel10.1.aarch64.rpm pgdg 1.1.7 49.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/ogr_fdw_17-1.1.7-6PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 ogr_fdw_17 ogr_fdw_17-1.1.7-6PGDG.rhel10.0.aarch64.rpm pgdg 1.1.7 49.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/ogr_fdw_17-1.1.7-6PGDG.rhel10.0.aarch64.rpm
@@ -216,11 +297,52 @@ weight: 1550
 @ el8.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.5-4PGDG.rhel8.aarch64.rpm pgdg 1.1.5 48.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/ogr_fdw_16-1.1.5-4PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.4-2PGDG.rhel8.aarch64.rpm pgdg 1.1.4 47.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/ogr_fdw_16-1.1.4-2PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-7PGDG.rhel9.9.x86_64.rpm pgdg 1.1.9 50.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ogr_fdw_16-1.1.9-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-7PGDG.rhel9.8.x86_64.rpm pgdg 1.1.9 50.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ogr_fdw_16-1.1.9-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-7PGDG.rhel9.7.x86_64.rpm pgdg 1.1.9 50.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ogr_fdw_16-1.1.9-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-6PGDG.rhel9.8.x86_64.rpm pgdg 1.1.9 50.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ogr_fdw_16-1.1.9-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-6PGDG.rhel9.7.x86_64.rpm pgdg 1.1.9 50.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ogr_fdw_16-1.1.9-6PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-1PGDG.rhel9.8.x86_64.rpm pgdg 1.1.9 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ogr_fdw_16-1.1.9-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-1PGDG.rhel9.7.x86_64.rpm pgdg 1.1.9 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ogr_fdw_16-1.1.9-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.7-6PGDG.rhel9.8.x86_64.rpm pgdg 1.1.7 49.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ogr_fdw_16-1.1.7-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.7-6PGDG.rhel9.7.x86_64.rpm pgdg 1.1.7 49.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ogr_fdw_16-1.1.7-6PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.7-6PGDG.rhel9.6.x86_64.rpm pgdg 1.1.7 49.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ogr_fdw_16-1.1.7-6PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.7-1PGDG.rhel9.x86_64.rpm pgdg 1.1.7 49.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ogr_fdw_16-1.1.7-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.6-1PGDG.rhel9.x86_64.rpm pgdg 1.1.6 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ogr_fdw_16-1.1.6-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.5-4PGDG.rhel9.x86_64.rpm pgdg 1.1.5 49.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ogr_fdw_16-1.1.5-4PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.5-1PGDG.rhel9.x86_64.rpm pgdg 1.1.5 49.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ogr_fdw_16-1.1.5-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.4-2PGDG.rhel9.x86_64.rpm pgdg 1.1.4 48.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ogr_fdw_16-1.1.4-2PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-7PGDG.rhel9.9.aarch64.rpm pgdg 1.1.9 49.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ogr_fdw_16-1.1.9-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-7PGDG.rhel9.8.aarch64.rpm pgdg 1.1.9 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ogr_fdw_16-1.1.9-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-7PGDG.rhel9.7.aarch64.rpm pgdg 1.1.9 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ogr_fdw_16-1.1.9-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-6PGDG.rhel9.8.aarch64.rpm pgdg 1.1.9 49.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ogr_fdw_16-1.1.9-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-6PGDG.rhel9.7.aarch64.rpm pgdg 1.1.9 49.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ogr_fdw_16-1.1.9-6PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-1PGDG.rhel9.8.aarch64.rpm pgdg 1.1.9 48.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ogr_fdw_16-1.1.9-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-1PGDG.rhel9.7.aarch64.rpm pgdg 1.1.9 48.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ogr_fdw_16-1.1.9-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.7-6PGDG.rhel9.8.aarch64.rpm pgdg 1.1.7 48.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ogr_fdw_16-1.1.7-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.7-6PGDG.rhel9.7.aarch64.rpm pgdg 1.1.7 48.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ogr_fdw_16-1.1.7-6PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.7-6PGDG.rhel9.6.aarch64.rpm pgdg 1.1.7 48.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ogr_fdw_16-1.1.7-6PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.7-1PGDG.rhel9.aarch64.rpm pgdg 1.1.7 48.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ogr_fdw_16-1.1.7-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.6-1PGDG.rhel9.aarch64.rpm pgdg 1.1.6 48.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ogr_fdw_16-1.1.6-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.5-4PGDG.rhel9.aarch64.rpm pgdg 1.1.5 48.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ogr_fdw_16-1.1.5-4PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.4-2PGDG.rhel9.aarch64.rpm pgdg 1.1.4 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ogr_fdw_16-1.1.4-2PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-7PGDG.rhel10.3.x86_64.rpm pgdg 1.1.9 51.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/ogr_fdw_16-1.1.9-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-7PGDG.rhel10.2.x86_64.rpm pgdg 1.1.9 51.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/ogr_fdw_16-1.1.9-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-7PGDG.rhel10.1.x86_64.rpm pgdg 1.1.9 51.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/ogr_fdw_16-1.1.9-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-6PGDG.rhel10.2.x86_64.rpm pgdg 1.1.9 51.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/ogr_fdw_16-1.1.9-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-6PGDG.rhel10.1.x86_64.rpm pgdg 1.1.9 51.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/ogr_fdw_16-1.1.9-6PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-1PGDG.rhel10.2.x86_64.rpm pgdg 1.1.9 50.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/ogr_fdw_16-1.1.9-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-1PGDG.rhel10.1.x86_64.rpm pgdg 1.1.9 50.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/ogr_fdw_16-1.1.9-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.7-6PGDG.rhel10.2.x86_64.rpm pgdg 1.1.7 50.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/ogr_fdw_16-1.1.7-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.7-6PGDG.rhel10.1.x86_64.rpm pgdg 1.1.7 50.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/ogr_fdw_16-1.1.7-6PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.7-6PGDG.rhel10.0.x86_64.rpm pgdg 1.1.7 50.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/ogr_fdw_16-1.1.7-6PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.7-1PGDG.rhel10.x86_64.rpm pgdg 1.1.7 50.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/ogr_fdw_16-1.1.7-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 16 ogr_fdw_16 ogr_fdw_16-1.1.6-1PGDG.rhel10.x86_64.rpm pgdg 1.1.6 50.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/ogr_fdw_16-1.1.6-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-7PGDG.rhel10.3.aarch64.rpm pgdg 1.1.9 50.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/ogr_fdw_16-1.1.9-7PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-7PGDG.rhel10.2.aarch64.rpm pgdg 1.1.9 50.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/ogr_fdw_16-1.1.9-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-7PGDG.rhel10.1.aarch64.rpm pgdg 1.1.9 50.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/ogr_fdw_16-1.1.9-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-6PGDG.rhel10.2.aarch64.rpm pgdg 1.1.9 50.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/ogr_fdw_16-1.1.9-6PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-6PGDG.rhel10.1.aarch64.rpm pgdg 1.1.9 50.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/ogr_fdw_16-1.1.9-6PGDG.rhel10.1.aarch64.rpm
+@ el10.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.9-1PGDG.rhel10.1.aarch64.rpm pgdg 1.1.9 49.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/ogr_fdw_16-1.1.9-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.7-6PGDG.rhel10.2.aarch64.rpm pgdg 1.1.7 49.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/ogr_fdw_16-1.1.7-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.7-6PGDG.rhel10.1.aarch64.rpm pgdg 1.1.7 49.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/ogr_fdw_16-1.1.7-6PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 ogr_fdw_16 ogr_fdw_16-1.1.7-6PGDG.rhel10.0.aarch64.rpm pgdg 1.1.7 49.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/ogr_fdw_16-1.1.7-6PGDG.rhel10.0.aarch64.rpm
@@ -276,11 +398,56 @@ weight: 1550
 @ el8.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.4-2PGDG.rhel8.aarch64.rpm pgdg 1.1.4 48.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/ogr_fdw_15-1.1.4-2PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.4-1PGDG.rhel8.aarch64.rpm pgdg 1.1.4 47.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/ogr_fdw_15-1.1.4-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-7PGDG.rhel9.9.x86_64.rpm pgdg 1.1.9 52.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ogr_fdw_15-1.1.9-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-7PGDG.rhel9.8.x86_64.rpm pgdg 1.1.9 52.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ogr_fdw_15-1.1.9-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-7PGDG.rhel9.7.x86_64.rpm pgdg 1.1.9 52.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ogr_fdw_15-1.1.9-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-6PGDG.rhel9.8.x86_64.rpm pgdg 1.1.9 51.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ogr_fdw_15-1.1.9-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-6PGDG.rhel9.7.x86_64.rpm pgdg 1.1.9 52.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ogr_fdw_15-1.1.9-6PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-1PGDG.rhel9.8.x86_64.rpm pgdg 1.1.9 51.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ogr_fdw_15-1.1.9-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-1PGDG.rhel9.7.x86_64.rpm pgdg 1.1.9 50.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ogr_fdw_15-1.1.9-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.7-6PGDG.rhel9.8.x86_64.rpm pgdg 1.1.7 50.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ogr_fdw_15-1.1.7-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.7-6PGDG.rhel9.7.x86_64.rpm pgdg 1.1.7 50.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ogr_fdw_15-1.1.7-6PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.7-6PGDG.rhel9.6.x86_64.rpm pgdg 1.1.7 51.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ogr_fdw_15-1.1.7-6PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.7-1PGDG.rhel9.x86_64.rpm pgdg 1.1.7 50.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ogr_fdw_15-1.1.7-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.6-1PGDG.rhel9.x86_64.rpm pgdg 1.1.6 51.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ogr_fdw_15-1.1.6-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.5-4PGDG.rhel9.x86_64.rpm pgdg 1.1.5 50.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ogr_fdw_15-1.1.5-4PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.5-1PGDG.rhel9.x86_64.rpm pgdg 1.1.5 50.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ogr_fdw_15-1.1.5-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.4-2PGDG.rhel9.x86_64.rpm pgdg 1.1.4 49.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ogr_fdw_15-1.1.4-2PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.4-1PGDG.rhel9.x86_64.rpm pgdg 1.1.4 49.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ogr_fdw_15-1.1.4-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.3-1.rhel9.x86_64.rpm pgdg 1.1.3 49.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ogr_fdw_15-1.1.3-1.rhel9.x86_64.rpm
+@ el9.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.2-2.rhel9.x86_64.rpm pgdg 1.1.2 49.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ogr_fdw_15-1.1.2-2.rhel9.x86_64.rpm
 @ el9.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-7PGDG.rhel9.9.aarch64.rpm pgdg 1.1.9 50.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ogr_fdw_15-1.1.9-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-7PGDG.rhel9.8.aarch64.rpm pgdg 1.1.9 51.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ogr_fdw_15-1.1.9-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-7PGDG.rhel9.7.aarch64.rpm pgdg 1.1.9 50.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ogr_fdw_15-1.1.9-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-6PGDG.rhel9.8.aarch64.rpm pgdg 1.1.9 50.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ogr_fdw_15-1.1.9-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-6PGDG.rhel9.7.aarch64.rpm pgdg 1.1.9 50.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ogr_fdw_15-1.1.9-6PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-1PGDG.rhel9.8.aarch64.rpm pgdg 1.1.9 50.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ogr_fdw_15-1.1.9-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-1PGDG.rhel9.7.aarch64.rpm pgdg 1.1.9 50.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ogr_fdw_15-1.1.9-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.7-6PGDG.rhel9.8.aarch64.rpm pgdg 1.1.7 50.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ogr_fdw_15-1.1.7-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.7-6PGDG.rhel9.7.aarch64.rpm pgdg 1.1.7 50.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ogr_fdw_15-1.1.7-6PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.7-6PGDG.rhel9.6.aarch64.rpm pgdg 1.1.7 50.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ogr_fdw_15-1.1.7-6PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.7-1PGDG.rhel9.aarch64.rpm pgdg 1.1.7 50.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ogr_fdw_15-1.1.7-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.6-1PGDG.rhel9.aarch64.rpm pgdg 1.1.6 50.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ogr_fdw_15-1.1.6-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.5-4PGDG.rhel9.aarch64.rpm pgdg 1.1.5 49.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ogr_fdw_15-1.1.5-4PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.4-2PGDG.rhel9.aarch64.rpm pgdg 1.1.4 48.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ogr_fdw_15-1.1.4-2PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.4-1PGDG.rhel9.aarch64.rpm pgdg 1.1.4 48.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ogr_fdw_15-1.1.4-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-7PGDG.rhel10.3.x86_64.rpm pgdg 1.1.9 53.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/ogr_fdw_15-1.1.9-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-7PGDG.rhel10.2.x86_64.rpm pgdg 1.1.9 53.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/ogr_fdw_15-1.1.9-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-7PGDG.rhel10.1.x86_64.rpm pgdg 1.1.9 53.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/ogr_fdw_15-1.1.9-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-6PGDG.rhel10.2.x86_64.rpm pgdg 1.1.9 52.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/ogr_fdw_15-1.1.9-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-6PGDG.rhel10.1.x86_64.rpm pgdg 1.1.9 52.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/ogr_fdw_15-1.1.9-6PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-1PGDG.rhel10.2.x86_64.rpm pgdg 1.1.9 51.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/ogr_fdw_15-1.1.9-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-1PGDG.rhel10.1.x86_64.rpm pgdg 1.1.9 52.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/ogr_fdw_15-1.1.9-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.7-6PGDG.rhel10.2.x86_64.rpm pgdg 1.1.7 51.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/ogr_fdw_15-1.1.7-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.7-6PGDG.rhel10.1.x86_64.rpm pgdg 1.1.7 51.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/ogr_fdw_15-1.1.7-6PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.7-6PGDG.rhel10.0.x86_64.rpm pgdg 1.1.7 52.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/ogr_fdw_15-1.1.7-6PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.7-1PGDG.rhel10.x86_64.rpm pgdg 1.1.7 52.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/ogr_fdw_15-1.1.7-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 15 ogr_fdw_15 ogr_fdw_15-1.1.6-1PGDG.rhel10.x86_64.rpm pgdg 1.1.6 52.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/ogr_fdw_15-1.1.6-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-7PGDG.rhel10.3.aarch64.rpm pgdg 1.1.9 52.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/ogr_fdw_15-1.1.9-7PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-7PGDG.rhel10.2.aarch64.rpm pgdg 1.1.9 52.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/ogr_fdw_15-1.1.9-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-7PGDG.rhel10.1.aarch64.rpm pgdg 1.1.9 52.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/ogr_fdw_15-1.1.9-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-6PGDG.rhel10.2.aarch64.rpm pgdg 1.1.9 51.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/ogr_fdw_15-1.1.9-6PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-6PGDG.rhel10.1.aarch64.rpm pgdg 1.1.9 51.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/ogr_fdw_15-1.1.9-6PGDG.rhel10.1.aarch64.rpm
+@ el10.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.9-1PGDG.rhel10.1.aarch64.rpm pgdg 1.1.9 50.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/ogr_fdw_15-1.1.9-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.7-6PGDG.rhel10.2.aarch64.rpm pgdg 1.1.7 50.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/ogr_fdw_15-1.1.7-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.7-6PGDG.rhel10.1.aarch64.rpm pgdg 1.1.7 50.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/ogr_fdw_15-1.1.7-6PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 ogr_fdw_15 ogr_fdw_15-1.1.7-6PGDG.rhel10.0.aarch64.rpm pgdg 1.1.7 50.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/ogr_fdw_15-1.1.7-6PGDG.rhel10.0.aarch64.rpm
@@ -360,7 +527,7 @@ apt install -y postgresql-15-ogr-fdw   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION ogr_fdw;
+CREATE EXTENSION "ogr_fdw";
 ```
 
 ## 用法

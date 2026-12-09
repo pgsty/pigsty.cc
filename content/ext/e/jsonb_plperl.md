@@ -49,7 +49,7 @@ weight: 3263
 > **提示**：这是 PostgreSQL 内核自带的 contrib 扩展
 
 ```sql
-CREATE EXTENSION jsonb_plperl;
+CREATE EXTENSION "jsonb_plperl";
 ```
 
 

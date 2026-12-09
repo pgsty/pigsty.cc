@@ -197,7 +197,7 @@ apt install -y postgresql-15-quantile   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION quantile;
+CREATE EXTENSION "quantile";
 ```
 
 

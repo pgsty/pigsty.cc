@@ -141,7 +141,7 @@ dnf install -y pg_lease_15       # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_lease;
+CREATE EXTENSION "pg_lease";
 ```
 
 ## 用法

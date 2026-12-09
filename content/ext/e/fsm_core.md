@@ -6,15 +6,15 @@ weight: 2690
 ---
 
 <div class="ext-cards">
-  <a class="ext-card ext-card--repo" href="https://github.com/pgfsm/fsm/tree/main/packages/database-src-extension/fsm_core">
+  <a class="ext-card ext-card--repo" href="https://github.com/pgfsm/fsm/tree/fsm_core-v1.4.0/packages/database-src">
     <div class="ext-card__kicker">仓库</div>
-    <div class="ext-card__title">database-src-extension/fsm_core</div>
-    <div class="ext-card__desc">https://github.com/pgfsm/fsm/tree/main/packages/database-src-extension/fsm_core</div>
+    <div class="ext-card__title">packages/database-src</div>
+    <div class="ext-card__desc">https://github.com/pgfsm/fsm/tree/fsm_core-v1.4.0/packages/database-src</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/fsm_core-1.2.0.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/fsm_core-1.4.0.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">fsm_core-1.2.0.tar.gz</div>
-    <div class="ext-card__desc">fsm_core-1.2.0.tar.gz</div>
+    <div class="ext-card__title">fsm_core-1.4.0.tar.gz</div>
+    <div class="ext-card__desc">fsm_core-1.4.0.tar.gz</div>
   </a>
 </div>
 
@@ -25,7 +25,7 @@ weight: 2690
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`fsm_core`**](/ext/e/fsm_core) | `1.2.0` | <a class="ext-badge ext-badge--cate feat" href="/ext/cate/feat">FEAT</a> | <a class="ext-badge ext-badge--license apache20" href="/ext/license#apache20">Apache-2.0</a> | <a class="ext-badge ext-badge--lang sql" href="/ext/language#sql">SQL</a> |
+| [**`fsm_core`**](/ext/e/fsm_core) | `1.4.0` | <a class="ext-badge ext-badge--cate feat" href="/ext/cate/feat">FEAT</a> | <a class="ext-badge ext-badge--license agpl30only" href="/ext/license#agpl30only">AGPL-3.0-only</a> | <a class="ext-badge ext-badge--lang sql" href="/ext/language#sql">SQL</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -38,115 +38,112 @@ weight: 2690
 {.ext-table .ext-table--rel}
 
 
-> Upstream 1.2.0 SQL uses AGPL-3.0-only.
-
-
 ## 版本
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.2.0` | {{< pgvers "19,18,17,16,15" >}} | `fsm_core` | `ltree`, `pgmq`, `pg_cron` |
-| [**RPM**](/ext/rpm#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.2.0` | {{< pgvers "19,18,17,16,15" >}} | `fsm_core_$v` | `pgmq_$v` |
-| [**DEB**](/ext/deb#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.2.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-fsm-core` | `postgresql-$v-pgmq`, `postgresql-$v-pg-jsonschema` |
+| [**EXT**](/ext/list#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.4.0` | {{< pgvers "19,18,17,16,15" >}} | `fsm_core` | `ltree`, `pgmq`, `pg_cron` |
+| [**RPM**](/ext/rpm#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.4.0` | {{< pgvers "19,18,17,16,15" >}} | `fsm_core_$v` | `pgmq_$v` |
+| [**DEB**](/ext/deb#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.4.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-fsm-core` | `postgresql-$v-pgmq`, `postgresql-$v-pg-jsonschema` |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
 | **OS / PG** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 |
-| el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 |
-| el9.x86_64 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 |
-| el9.aarch64 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 |
-| el10.x86_64 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 |
-| el10.aarch64 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 |
-| d12.x86_64 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 |
-| d12.aarch64 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 |
-| d13.x86_64 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 |
-| d13.aarch64 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 |
-| u22.x86_64 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 |
-| u22.aarch64 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 |
-| u24.x86_64 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 |
-| u24.aarch64 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 |
-| u26.x86_64 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 |
-| u26.aarch64 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 | AVAIL PIGSTY 1.2.0 1 |
-@ el9.x86_64 19 fsm_core_19 fsm_core_19-1.2.0-1PGSTY.el9.noarch.rpm pigsty 1.2.0 58.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/fsm_core_19-1.2.0-1PGSTY.el9.noarch.rpm
-@ el9.aarch64 19 fsm_core_19 fsm_core_19-1.2.0-1PGSTY.el9.noarch.rpm pigsty 1.2.0 58.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/fsm_core_19-1.2.0-1PGSTY.el9.noarch.rpm
-@ el10.x86_64 19 fsm_core_19 fsm_core_19-1.2.0-1PGSTY.el10.noarch.rpm pigsty 1.2.0 58.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/fsm_core_19-1.2.0-1PGSTY.el10.noarch.rpm
-@ el10.aarch64 19 fsm_core_19 fsm_core_19-1.2.0-1PGSTY.el10.noarch.rpm pigsty 1.2.0 58.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/fsm_core_19-1.2.0-1PGSTY.el10.noarch.rpm
-@ d12.x86_64 19 postgresql-19-fsm-core postgresql-19-fsm-core_1.2.0-1PGSTY~bookworm_all.deb pigsty 1.2.0 52.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-19-fsm-core_1.2.0-1PGSTY~bookworm_all.deb
-@ d12.aarch64 19 postgresql-19-fsm-core postgresql-19-fsm-core_1.2.0-1PGSTY~bookworm_all.deb pigsty 1.2.0 52.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-19-fsm-core_1.2.0-1PGSTY~bookworm_all.deb
-@ d13.x86_64 19 postgresql-19-fsm-core postgresql-19-fsm-core_1.2.0-1PGSTY~trixie_all.deb pigsty 1.2.0 52.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-19-fsm-core_1.2.0-1PGSTY~trixie_all.deb
-@ d13.aarch64 19 postgresql-19-fsm-core postgresql-19-fsm-core_1.2.0-1PGSTY~trixie_all.deb pigsty 1.2.0 52.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-19-fsm-core_1.2.0-1PGSTY~trixie_all.deb
-@ u22.x86_64 19 postgresql-19-fsm-core postgresql-19-fsm-core_1.2.0-1PGSTY~jammy_all.deb pigsty 1.2.0 53.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-19-fsm-core_1.2.0-1PGSTY~jammy_all.deb
-@ u22.aarch64 19 postgresql-19-fsm-core postgresql-19-fsm-core_1.2.0-1PGSTY~jammy_all.deb pigsty 1.2.0 53.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-19-fsm-core_1.2.0-1PGSTY~jammy_all.deb
-@ u24.x86_64 19 postgresql-19-fsm-core postgresql-19-fsm-core_1.2.0-1PGSTY~noble_all.deb pigsty 1.2.0 53.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-19-fsm-core_1.2.0-1PGSTY~noble_all.deb
-@ u24.aarch64 19 postgresql-19-fsm-core postgresql-19-fsm-core_1.2.0-1PGSTY~noble_all.deb pigsty 1.2.0 53.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-19-fsm-core_1.2.0-1PGSTY~noble_all.deb
-@ u26.x86_64 19 postgresql-19-fsm-core postgresql-19-fsm-core_1.2.0-1PGSTY~resolute_all.deb pigsty 1.2.0 53.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-19-fsm-core_1.2.0-1PGSTY~resolute_all.deb
-@ u26.aarch64 19 postgresql-19-fsm-core postgresql-19-fsm-core_1.2.0-1PGSTY~resolute_all.deb pigsty 1.2.0 53.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-19-fsm-core_1.2.0-1PGSTY~resolute_all.deb
-@ el8.x86_64 18 fsm_core_18 fsm_core_18-1.2.0-1PGSTY.el8.noarch.rpm pigsty 1.2.0 63.4KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/fsm_core_18-1.2.0-1PGSTY.el8.noarch.rpm
-@ el8.aarch64 18 fsm_core_18 fsm_core_18-1.2.0-1PGSTY.el8.noarch.rpm pigsty 1.2.0 63.4KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/fsm_core_18-1.2.0-1PGSTY.el8.noarch.rpm
-@ el9.x86_64 18 fsm_core_18 fsm_core_18-1.2.0-1PGSTY.el9.noarch.rpm pigsty 1.2.0 58.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/fsm_core_18-1.2.0-1PGSTY.el9.noarch.rpm
-@ el9.aarch64 18 fsm_core_18 fsm_core_18-1.2.0-1PGSTY.el9.noarch.rpm pigsty 1.2.0 58.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/fsm_core_18-1.2.0-1PGSTY.el9.noarch.rpm
-@ el10.x86_64 18 fsm_core_18 fsm_core_18-1.2.0-1PGSTY.el10.noarch.rpm pigsty 1.2.0 58.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/fsm_core_18-1.2.0-1PGSTY.el10.noarch.rpm
-@ el10.aarch64 18 fsm_core_18 fsm_core_18-1.2.0-1PGSTY.el10.noarch.rpm pigsty 1.2.0 58.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/fsm_core_18-1.2.0-1PGSTY.el10.noarch.rpm
-@ d12.x86_64 18 postgresql-18-fsm-core postgresql-18-fsm-core_1.2.0-1PGSTY~bookworm_all.deb pigsty 1.2.0 52.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-18-fsm-core_1.2.0-1PGSTY~bookworm_all.deb
-@ d12.aarch64 18 postgresql-18-fsm-core postgresql-18-fsm-core_1.2.0-1PGSTY~bookworm_all.deb pigsty 1.2.0 52.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-18-fsm-core_1.2.0-1PGSTY~bookworm_all.deb
-@ d13.x86_64 18 postgresql-18-fsm-core postgresql-18-fsm-core_1.2.0-1PGSTY~trixie_all.deb pigsty 1.2.0 52.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-18-fsm-core_1.2.0-1PGSTY~trixie_all.deb
-@ d13.aarch64 18 postgresql-18-fsm-core postgresql-18-fsm-core_1.2.0-1PGSTY~trixie_all.deb pigsty 1.2.0 52.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-18-fsm-core_1.2.0-1PGSTY~trixie_all.deb
-@ u22.x86_64 18 postgresql-18-fsm-core postgresql-18-fsm-core_1.2.0-1PGSTY~jammy_all.deb pigsty 1.2.0 53.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-18-fsm-core_1.2.0-1PGSTY~jammy_all.deb
-@ u22.aarch64 18 postgresql-18-fsm-core postgresql-18-fsm-core_1.2.0-1PGSTY~jammy_all.deb pigsty 1.2.0 53.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-18-fsm-core_1.2.0-1PGSTY~jammy_all.deb
-@ u24.x86_64 18 postgresql-18-fsm-core postgresql-18-fsm-core_1.2.0-1PGSTY~noble_all.deb pigsty 1.2.0 53.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-18-fsm-core_1.2.0-1PGSTY~noble_all.deb
-@ u24.aarch64 18 postgresql-18-fsm-core postgresql-18-fsm-core_1.2.0-1PGSTY~noble_all.deb pigsty 1.2.0 53.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-18-fsm-core_1.2.0-1PGSTY~noble_all.deb
-@ u26.x86_64 18 postgresql-18-fsm-core postgresql-18-fsm-core_1.2.0-1PGSTY~resolute_all.deb pigsty 1.2.0 53.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-18-fsm-core_1.2.0-1PGSTY~resolute_all.deb
-@ u26.aarch64 18 postgresql-18-fsm-core postgresql-18-fsm-core_1.2.0-1PGSTY~resolute_all.deb pigsty 1.2.0 53.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-18-fsm-core_1.2.0-1PGSTY~resolute_all.deb
-@ el8.x86_64 17 fsm_core_17 fsm_core_17-1.2.0-1PGSTY.el8.noarch.rpm pigsty 1.2.0 63.4KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/fsm_core_17-1.2.0-1PGSTY.el8.noarch.rpm
-@ el8.aarch64 17 fsm_core_17 fsm_core_17-1.2.0-1PGSTY.el8.noarch.rpm pigsty 1.2.0 63.4KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/fsm_core_17-1.2.0-1PGSTY.el8.noarch.rpm
-@ el9.x86_64 17 fsm_core_17 fsm_core_17-1.2.0-1PGSTY.el9.noarch.rpm pigsty 1.2.0 58.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/fsm_core_17-1.2.0-1PGSTY.el9.noarch.rpm
-@ el9.aarch64 17 fsm_core_17 fsm_core_17-1.2.0-1PGSTY.el9.noarch.rpm pigsty 1.2.0 58.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/fsm_core_17-1.2.0-1PGSTY.el9.noarch.rpm
-@ el10.x86_64 17 fsm_core_17 fsm_core_17-1.2.0-1PGSTY.el10.noarch.rpm pigsty 1.2.0 58.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/fsm_core_17-1.2.0-1PGSTY.el10.noarch.rpm
-@ el10.aarch64 17 fsm_core_17 fsm_core_17-1.2.0-1PGSTY.el10.noarch.rpm pigsty 1.2.0 58.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/fsm_core_17-1.2.0-1PGSTY.el10.noarch.rpm
-@ d12.x86_64 17 postgresql-17-fsm-core postgresql-17-fsm-core_1.2.0-1PGSTY~bookworm_all.deb pigsty 1.2.0 52.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-17-fsm-core_1.2.0-1PGSTY~bookworm_all.deb
-@ d12.aarch64 17 postgresql-17-fsm-core postgresql-17-fsm-core_1.2.0-1PGSTY~bookworm_all.deb pigsty 1.2.0 52.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-17-fsm-core_1.2.0-1PGSTY~bookworm_all.deb
-@ d13.x86_64 17 postgresql-17-fsm-core postgresql-17-fsm-core_1.2.0-1PGSTY~trixie_all.deb pigsty 1.2.0 52.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-17-fsm-core_1.2.0-1PGSTY~trixie_all.deb
-@ d13.aarch64 17 postgresql-17-fsm-core postgresql-17-fsm-core_1.2.0-1PGSTY~trixie_all.deb pigsty 1.2.0 52.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-17-fsm-core_1.2.0-1PGSTY~trixie_all.deb
-@ u22.x86_64 17 postgresql-17-fsm-core postgresql-17-fsm-core_1.2.0-1PGSTY~jammy_all.deb pigsty 1.2.0 53.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-17-fsm-core_1.2.0-1PGSTY~jammy_all.deb
-@ u22.aarch64 17 postgresql-17-fsm-core postgresql-17-fsm-core_1.2.0-1PGSTY~jammy_all.deb pigsty 1.2.0 53.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-17-fsm-core_1.2.0-1PGSTY~jammy_all.deb
-@ u24.x86_64 17 postgresql-17-fsm-core postgresql-17-fsm-core_1.2.0-1PGSTY~noble_all.deb pigsty 1.2.0 53.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-17-fsm-core_1.2.0-1PGSTY~noble_all.deb
-@ u24.aarch64 17 postgresql-17-fsm-core postgresql-17-fsm-core_1.2.0-1PGSTY~noble_all.deb pigsty 1.2.0 53.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-17-fsm-core_1.2.0-1PGSTY~noble_all.deb
-@ u26.x86_64 17 postgresql-17-fsm-core postgresql-17-fsm-core_1.2.0-1PGSTY~resolute_all.deb pigsty 1.2.0 53.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-17-fsm-core_1.2.0-1PGSTY~resolute_all.deb
-@ u26.aarch64 17 postgresql-17-fsm-core postgresql-17-fsm-core_1.2.0-1PGSTY~resolute_all.deb pigsty 1.2.0 53.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-17-fsm-core_1.2.0-1PGSTY~resolute_all.deb
-@ el8.x86_64 16 fsm_core_16 fsm_core_16-1.2.0-1PGSTY.el8.noarch.rpm pigsty 1.2.0 63.4KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/fsm_core_16-1.2.0-1PGSTY.el8.noarch.rpm
-@ el8.aarch64 16 fsm_core_16 fsm_core_16-1.2.0-1PGSTY.el8.noarch.rpm pigsty 1.2.0 63.4KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/fsm_core_16-1.2.0-1PGSTY.el8.noarch.rpm
-@ el9.x86_64 16 fsm_core_16 fsm_core_16-1.2.0-1PGSTY.el9.noarch.rpm pigsty 1.2.0 58.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/fsm_core_16-1.2.0-1PGSTY.el9.noarch.rpm
-@ el9.aarch64 16 fsm_core_16 fsm_core_16-1.2.0-1PGSTY.el9.noarch.rpm pigsty 1.2.0 58.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/fsm_core_16-1.2.0-1PGSTY.el9.noarch.rpm
-@ el10.x86_64 16 fsm_core_16 fsm_core_16-1.2.0-1PGSTY.el10.noarch.rpm pigsty 1.2.0 58.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/fsm_core_16-1.2.0-1PGSTY.el10.noarch.rpm
-@ el10.aarch64 16 fsm_core_16 fsm_core_16-1.2.0-1PGSTY.el10.noarch.rpm pigsty 1.2.0 58.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/fsm_core_16-1.2.0-1PGSTY.el10.noarch.rpm
-@ d12.x86_64 16 postgresql-16-fsm-core postgresql-16-fsm-core_1.2.0-1PGSTY~bookworm_all.deb pigsty 1.2.0 52.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-16-fsm-core_1.2.0-1PGSTY~bookworm_all.deb
-@ d12.aarch64 16 postgresql-16-fsm-core postgresql-16-fsm-core_1.2.0-1PGSTY~bookworm_all.deb pigsty 1.2.0 52.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-16-fsm-core_1.2.0-1PGSTY~bookworm_all.deb
-@ d13.x86_64 16 postgresql-16-fsm-core postgresql-16-fsm-core_1.2.0-1PGSTY~trixie_all.deb pigsty 1.2.0 52.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-16-fsm-core_1.2.0-1PGSTY~trixie_all.deb
-@ d13.aarch64 16 postgresql-16-fsm-core postgresql-16-fsm-core_1.2.0-1PGSTY~trixie_all.deb pigsty 1.2.0 52.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-16-fsm-core_1.2.0-1PGSTY~trixie_all.deb
-@ u22.x86_64 16 postgresql-16-fsm-core postgresql-16-fsm-core_1.2.0-1PGSTY~jammy_all.deb pigsty 1.2.0 53.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-16-fsm-core_1.2.0-1PGSTY~jammy_all.deb
-@ u22.aarch64 16 postgresql-16-fsm-core postgresql-16-fsm-core_1.2.0-1PGSTY~jammy_all.deb pigsty 1.2.0 53.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-16-fsm-core_1.2.0-1PGSTY~jammy_all.deb
-@ u24.x86_64 16 postgresql-16-fsm-core postgresql-16-fsm-core_1.2.0-1PGSTY~noble_all.deb pigsty 1.2.0 53.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-16-fsm-core_1.2.0-1PGSTY~noble_all.deb
-@ u24.aarch64 16 postgresql-16-fsm-core postgresql-16-fsm-core_1.2.0-1PGSTY~noble_all.deb pigsty 1.2.0 53.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-16-fsm-core_1.2.0-1PGSTY~noble_all.deb
-@ u26.x86_64 16 postgresql-16-fsm-core postgresql-16-fsm-core_1.2.0-1PGSTY~resolute_all.deb pigsty 1.2.0 53.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-16-fsm-core_1.2.0-1PGSTY~resolute_all.deb
-@ u26.aarch64 16 postgresql-16-fsm-core postgresql-16-fsm-core_1.2.0-1PGSTY~resolute_all.deb pigsty 1.2.0 53.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-16-fsm-core_1.2.0-1PGSTY~resolute_all.deb
-@ el8.x86_64 15 fsm_core_15 fsm_core_15-1.2.0-1PGSTY.el8.noarch.rpm pigsty 1.2.0 63.4KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/fsm_core_15-1.2.0-1PGSTY.el8.noarch.rpm
-@ el8.aarch64 15 fsm_core_15 fsm_core_15-1.2.0-1PGSTY.el8.noarch.rpm pigsty 1.2.0 63.4KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/fsm_core_15-1.2.0-1PGSTY.el8.noarch.rpm
-@ el9.x86_64 15 fsm_core_15 fsm_core_15-1.2.0-1PGSTY.el9.noarch.rpm pigsty 1.2.0 58.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/fsm_core_15-1.2.0-1PGSTY.el9.noarch.rpm
-@ el9.aarch64 15 fsm_core_15 fsm_core_15-1.2.0-1PGSTY.el9.noarch.rpm pigsty 1.2.0 58.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/fsm_core_15-1.2.0-1PGSTY.el9.noarch.rpm
-@ el10.x86_64 15 fsm_core_15 fsm_core_15-1.2.0-1PGSTY.el10.noarch.rpm pigsty 1.2.0 58.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/fsm_core_15-1.2.0-1PGSTY.el10.noarch.rpm
-@ el10.aarch64 15 fsm_core_15 fsm_core_15-1.2.0-1PGSTY.el10.noarch.rpm pigsty 1.2.0 58.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/fsm_core_15-1.2.0-1PGSTY.el10.noarch.rpm
-@ d12.x86_64 15 postgresql-15-fsm-core postgresql-15-fsm-core_1.2.0-1PGSTY~bookworm_all.deb pigsty 1.2.0 52.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-15-fsm-core_1.2.0-1PGSTY~bookworm_all.deb
-@ d12.aarch64 15 postgresql-15-fsm-core postgresql-15-fsm-core_1.2.0-1PGSTY~bookworm_all.deb pigsty 1.2.0 52.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-15-fsm-core_1.2.0-1PGSTY~bookworm_all.deb
-@ d13.x86_64 15 postgresql-15-fsm-core postgresql-15-fsm-core_1.2.0-1PGSTY~trixie_all.deb pigsty 1.2.0 52.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-15-fsm-core_1.2.0-1PGSTY~trixie_all.deb
-@ d13.aarch64 15 postgresql-15-fsm-core postgresql-15-fsm-core_1.2.0-1PGSTY~trixie_all.deb pigsty 1.2.0 52.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-15-fsm-core_1.2.0-1PGSTY~trixie_all.deb
-@ u22.x86_64 15 postgresql-15-fsm-core postgresql-15-fsm-core_1.2.0-1PGSTY~jammy_all.deb pigsty 1.2.0 53.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-15-fsm-core_1.2.0-1PGSTY~jammy_all.deb
-@ u22.aarch64 15 postgresql-15-fsm-core postgresql-15-fsm-core_1.2.0-1PGSTY~jammy_all.deb pigsty 1.2.0 53.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-15-fsm-core_1.2.0-1PGSTY~jammy_all.deb
-@ u24.x86_64 15 postgresql-15-fsm-core postgresql-15-fsm-core_1.2.0-1PGSTY~noble_all.deb pigsty 1.2.0 53.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-15-fsm-core_1.2.0-1PGSTY~noble_all.deb
-@ u24.aarch64 15 postgresql-15-fsm-core postgresql-15-fsm-core_1.2.0-1PGSTY~noble_all.deb pigsty 1.2.0 53.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-15-fsm-core_1.2.0-1PGSTY~noble_all.deb
-@ u26.x86_64 15 postgresql-15-fsm-core postgresql-15-fsm-core_1.2.0-1PGSTY~resolute_all.deb pigsty 1.2.0 53.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-15-fsm-core_1.2.0-1PGSTY~resolute_all.deb
-@ u26.aarch64 15 postgresql-15-fsm-core postgresql-15-fsm-core_1.2.0-1PGSTY~resolute_all.deb pigsty 1.2.0 53.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-15-fsm-core_1.2.0-1PGSTY~resolute_all.deb
+| el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| el9.x86_64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| el9.aarch64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| el10.x86_64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| el10.aarch64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| d12.x86_64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| d12.aarch64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| d13.x86_64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| d13.aarch64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| u22.x86_64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| u22.aarch64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| u24.x86_64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| u24.aarch64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| u26.x86_64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+| u26.aarch64 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 | AVAIL PIGSTY 1.4.0 1 |
+@ el9.x86_64 19 fsm_core_19 fsm_core_19-1.4.0-1PGSTY.el9.noarch.rpm pigsty 1.4.0 70.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/fsm_core_19-1.4.0-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 19 fsm_core_19 fsm_core_19-1.4.0-1PGSTY.el9.noarch.rpm pigsty 1.4.0 70.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/fsm_core_19-1.4.0-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 19 fsm_core_19 fsm_core_19-1.4.0-1PGSTY.el10.noarch.rpm pigsty 1.4.0 70.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/fsm_core_19-1.4.0-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 19 fsm_core_19 fsm_core_19-1.4.0-1PGSTY.el10.noarch.rpm pigsty 1.4.0 70.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/fsm_core_19-1.4.0-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 19 postgresql-19-fsm-core postgresql-19-fsm-core_1.4.0-1PGSTY~bookworm_all.deb pigsty 1.4.0 64.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-19-fsm-core_1.4.0-1PGSTY~bookworm_all.deb
+@ d12.aarch64 19 postgresql-19-fsm-core postgresql-19-fsm-core_1.4.0-1PGSTY~bookworm_all.deb pigsty 1.4.0 64.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-19-fsm-core_1.4.0-1PGSTY~bookworm_all.deb
+@ d13.x86_64 19 postgresql-19-fsm-core postgresql-19-fsm-core_1.4.0-1PGSTY~trixie_all.deb pigsty 1.4.0 64.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-19-fsm-core_1.4.0-1PGSTY~trixie_all.deb
+@ d13.aarch64 19 postgresql-19-fsm-core postgresql-19-fsm-core_1.4.0-1PGSTY~trixie_all.deb pigsty 1.4.0 64.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-19-fsm-core_1.4.0-1PGSTY~trixie_all.deb
+@ u22.x86_64 19 postgresql-19-fsm-core postgresql-19-fsm-core_1.4.0-1PGSTY~jammy_all.deb pigsty 1.4.0 66.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-19-fsm-core_1.4.0-1PGSTY~jammy_all.deb
+@ u22.aarch64 19 postgresql-19-fsm-core postgresql-19-fsm-core_1.4.0-1PGSTY~jammy_all.deb pigsty 1.4.0 66.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-19-fsm-core_1.4.0-1PGSTY~jammy_all.deb
+@ u24.x86_64 19 postgresql-19-fsm-core postgresql-19-fsm-core_1.4.0-1PGSTY~noble_all.deb pigsty 1.4.0 65.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-19-fsm-core_1.4.0-1PGSTY~noble_all.deb
+@ u24.aarch64 19 postgresql-19-fsm-core postgresql-19-fsm-core_1.4.0-1PGSTY~noble_all.deb pigsty 1.4.0 65.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-19-fsm-core_1.4.0-1PGSTY~noble_all.deb
+@ u26.x86_64 19 postgresql-19-fsm-core postgresql-19-fsm-core_1.4.0-1PGSTY~resolute_all.deb pigsty 1.4.0 65.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-19-fsm-core_1.4.0-1PGSTY~resolute_all.deb
+@ u26.aarch64 19 postgresql-19-fsm-core postgresql-19-fsm-core_1.4.0-1PGSTY~resolute_all.deb pigsty 1.4.0 65.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-19-fsm-core_1.4.0-1PGSTY~resolute_all.deb
+@ el8.x86_64 18 fsm_core_18 fsm_core_18-1.4.0-1PGSTY.el8.noarch.rpm pigsty 1.4.0 76.5KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/fsm_core_18-1.4.0-1PGSTY.el8.noarch.rpm
+@ el8.aarch64 18 fsm_core_18 fsm_core_18-1.4.0-1PGSTY.el8.noarch.rpm pigsty 1.4.0 76.5KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/fsm_core_18-1.4.0-1PGSTY.el8.noarch.rpm
+@ el9.x86_64 18 fsm_core_18 fsm_core_18-1.4.0-1PGSTY.el9.noarch.rpm pigsty 1.4.0 70.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/fsm_core_18-1.4.0-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 18 fsm_core_18 fsm_core_18-1.4.0-1PGSTY.el9.noarch.rpm pigsty 1.4.0 70.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/fsm_core_18-1.4.0-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 18 fsm_core_18 fsm_core_18-1.4.0-1PGSTY.el10.noarch.rpm pigsty 1.4.0 70.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/fsm_core_18-1.4.0-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 18 fsm_core_18 fsm_core_18-1.4.0-1PGSTY.el10.noarch.rpm pigsty 1.4.0 70.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/fsm_core_18-1.4.0-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 18 postgresql-18-fsm-core postgresql-18-fsm-core_1.4.0-1PGSTY~bookworm_all.deb pigsty 1.4.0 64.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-18-fsm-core_1.4.0-1PGSTY~bookworm_all.deb
+@ d12.aarch64 18 postgresql-18-fsm-core postgresql-18-fsm-core_1.4.0-1PGSTY~bookworm_all.deb pigsty 1.4.0 64.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-18-fsm-core_1.4.0-1PGSTY~bookworm_all.deb
+@ d13.x86_64 18 postgresql-18-fsm-core postgresql-18-fsm-core_1.4.0-1PGSTY~trixie_all.deb pigsty 1.4.0 64.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-18-fsm-core_1.4.0-1PGSTY~trixie_all.deb
+@ d13.aarch64 18 postgresql-18-fsm-core postgresql-18-fsm-core_1.4.0-1PGSTY~trixie_all.deb pigsty 1.4.0 64.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-18-fsm-core_1.4.0-1PGSTY~trixie_all.deb
+@ u22.x86_64 18 postgresql-18-fsm-core postgresql-18-fsm-core_1.4.0-1PGSTY~jammy_all.deb pigsty 1.4.0 66.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-18-fsm-core_1.4.0-1PGSTY~jammy_all.deb
+@ u22.aarch64 18 postgresql-18-fsm-core postgresql-18-fsm-core_1.4.0-1PGSTY~jammy_all.deb pigsty 1.4.0 66.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-18-fsm-core_1.4.0-1PGSTY~jammy_all.deb
+@ u24.x86_64 18 postgresql-18-fsm-core postgresql-18-fsm-core_1.4.0-1PGSTY~noble_all.deb pigsty 1.4.0 65.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-18-fsm-core_1.4.0-1PGSTY~noble_all.deb
+@ u24.aarch64 18 postgresql-18-fsm-core postgresql-18-fsm-core_1.4.0-1PGSTY~noble_all.deb pigsty 1.4.0 65.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-18-fsm-core_1.4.0-1PGSTY~noble_all.deb
+@ u26.x86_64 18 postgresql-18-fsm-core postgresql-18-fsm-core_1.4.0-1PGSTY~resolute_all.deb pigsty 1.4.0 65.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-18-fsm-core_1.4.0-1PGSTY~resolute_all.deb
+@ u26.aarch64 18 postgresql-18-fsm-core postgresql-18-fsm-core_1.4.0-1PGSTY~resolute_all.deb pigsty 1.4.0 65.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-18-fsm-core_1.4.0-1PGSTY~resolute_all.deb
+@ el8.x86_64 17 fsm_core_17 fsm_core_17-1.4.0-1PGSTY.el8.noarch.rpm pigsty 1.4.0 76.5KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/fsm_core_17-1.4.0-1PGSTY.el8.noarch.rpm
+@ el8.aarch64 17 fsm_core_17 fsm_core_17-1.4.0-1PGSTY.el8.noarch.rpm pigsty 1.4.0 76.5KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/fsm_core_17-1.4.0-1PGSTY.el8.noarch.rpm
+@ el9.x86_64 17 fsm_core_17 fsm_core_17-1.4.0-1PGSTY.el9.noarch.rpm pigsty 1.4.0 70.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/fsm_core_17-1.4.0-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 17 fsm_core_17 fsm_core_17-1.4.0-1PGSTY.el9.noarch.rpm pigsty 1.4.0 70.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/fsm_core_17-1.4.0-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 17 fsm_core_17 fsm_core_17-1.4.0-1PGSTY.el10.noarch.rpm pigsty 1.4.0 70.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/fsm_core_17-1.4.0-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 17 fsm_core_17 fsm_core_17-1.4.0-1PGSTY.el10.noarch.rpm pigsty 1.4.0 70.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/fsm_core_17-1.4.0-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 17 postgresql-17-fsm-core postgresql-17-fsm-core_1.4.0-1PGSTY~bookworm_all.deb pigsty 1.4.0 64.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-17-fsm-core_1.4.0-1PGSTY~bookworm_all.deb
+@ d12.aarch64 17 postgresql-17-fsm-core postgresql-17-fsm-core_1.4.0-1PGSTY~bookworm_all.deb pigsty 1.4.0 64.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-17-fsm-core_1.4.0-1PGSTY~bookworm_all.deb
+@ d13.x86_64 17 postgresql-17-fsm-core postgresql-17-fsm-core_1.4.0-1PGSTY~trixie_all.deb pigsty 1.4.0 64.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-17-fsm-core_1.4.0-1PGSTY~trixie_all.deb
+@ d13.aarch64 17 postgresql-17-fsm-core postgresql-17-fsm-core_1.4.0-1PGSTY~trixie_all.deb pigsty 1.4.0 64.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-17-fsm-core_1.4.0-1PGSTY~trixie_all.deb
+@ u22.x86_64 17 postgresql-17-fsm-core postgresql-17-fsm-core_1.4.0-1PGSTY~jammy_all.deb pigsty 1.4.0 66.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-17-fsm-core_1.4.0-1PGSTY~jammy_all.deb
+@ u22.aarch64 17 postgresql-17-fsm-core postgresql-17-fsm-core_1.4.0-1PGSTY~jammy_all.deb pigsty 1.4.0 66.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-17-fsm-core_1.4.0-1PGSTY~jammy_all.deb
+@ u24.x86_64 17 postgresql-17-fsm-core postgresql-17-fsm-core_1.4.0-1PGSTY~noble_all.deb pigsty 1.4.0 65.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-17-fsm-core_1.4.0-1PGSTY~noble_all.deb
+@ u24.aarch64 17 postgresql-17-fsm-core postgresql-17-fsm-core_1.4.0-1PGSTY~noble_all.deb pigsty 1.4.0 65.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-17-fsm-core_1.4.0-1PGSTY~noble_all.deb
+@ u26.x86_64 17 postgresql-17-fsm-core postgresql-17-fsm-core_1.4.0-1PGSTY~resolute_all.deb pigsty 1.4.0 65.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-17-fsm-core_1.4.0-1PGSTY~resolute_all.deb
+@ u26.aarch64 17 postgresql-17-fsm-core postgresql-17-fsm-core_1.4.0-1PGSTY~resolute_all.deb pigsty 1.4.0 65.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-17-fsm-core_1.4.0-1PGSTY~resolute_all.deb
+@ el8.x86_64 16 fsm_core_16 fsm_core_16-1.4.0-1PGSTY.el8.noarch.rpm pigsty 1.4.0 76.5KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/fsm_core_16-1.4.0-1PGSTY.el8.noarch.rpm
+@ el8.aarch64 16 fsm_core_16 fsm_core_16-1.4.0-1PGSTY.el8.noarch.rpm pigsty 1.4.0 76.5KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/fsm_core_16-1.4.0-1PGSTY.el8.noarch.rpm
+@ el9.x86_64 16 fsm_core_16 fsm_core_16-1.4.0-1PGSTY.el9.noarch.rpm pigsty 1.4.0 70.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/fsm_core_16-1.4.0-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 16 fsm_core_16 fsm_core_16-1.4.0-1PGSTY.el9.noarch.rpm pigsty 1.4.0 70.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/fsm_core_16-1.4.0-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 16 fsm_core_16 fsm_core_16-1.4.0-1PGSTY.el10.noarch.rpm pigsty 1.4.0 70.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/fsm_core_16-1.4.0-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 16 fsm_core_16 fsm_core_16-1.4.0-1PGSTY.el10.noarch.rpm pigsty 1.4.0 70.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/fsm_core_16-1.4.0-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 16 postgresql-16-fsm-core postgresql-16-fsm-core_1.4.0-1PGSTY~bookworm_all.deb pigsty 1.4.0 64.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-16-fsm-core_1.4.0-1PGSTY~bookworm_all.deb
+@ d12.aarch64 16 postgresql-16-fsm-core postgresql-16-fsm-core_1.4.0-1PGSTY~bookworm_all.deb pigsty 1.4.0 64.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-16-fsm-core_1.4.0-1PGSTY~bookworm_all.deb
+@ d13.x86_64 16 postgresql-16-fsm-core postgresql-16-fsm-core_1.4.0-1PGSTY~trixie_all.deb pigsty 1.4.0 64.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-16-fsm-core_1.4.0-1PGSTY~trixie_all.deb
+@ d13.aarch64 16 postgresql-16-fsm-core postgresql-16-fsm-core_1.4.0-1PGSTY~trixie_all.deb pigsty 1.4.0 64.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-16-fsm-core_1.4.0-1PGSTY~trixie_all.deb
+@ u22.x86_64 16 postgresql-16-fsm-core postgresql-16-fsm-core_1.4.0-1PGSTY~jammy_all.deb pigsty 1.4.0 66.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-16-fsm-core_1.4.0-1PGSTY~jammy_all.deb
+@ u22.aarch64 16 postgresql-16-fsm-core postgresql-16-fsm-core_1.4.0-1PGSTY~jammy_all.deb pigsty 1.4.0 66.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-16-fsm-core_1.4.0-1PGSTY~jammy_all.deb
+@ u24.x86_64 16 postgresql-16-fsm-core postgresql-16-fsm-core_1.4.0-1PGSTY~noble_all.deb pigsty 1.4.0 65.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-16-fsm-core_1.4.0-1PGSTY~noble_all.deb
+@ u24.aarch64 16 postgresql-16-fsm-core postgresql-16-fsm-core_1.4.0-1PGSTY~noble_all.deb pigsty 1.4.0 65.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-16-fsm-core_1.4.0-1PGSTY~noble_all.deb
+@ u26.x86_64 16 postgresql-16-fsm-core postgresql-16-fsm-core_1.4.0-1PGSTY~resolute_all.deb pigsty 1.4.0 65.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-16-fsm-core_1.4.0-1PGSTY~resolute_all.deb
+@ u26.aarch64 16 postgresql-16-fsm-core postgresql-16-fsm-core_1.4.0-1PGSTY~resolute_all.deb pigsty 1.4.0 65.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-16-fsm-core_1.4.0-1PGSTY~resolute_all.deb
+@ el8.x86_64 15 fsm_core_15 fsm_core_15-1.4.0-1PGSTY.el8.noarch.rpm pigsty 1.4.0 76.5KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/fsm_core_15-1.4.0-1PGSTY.el8.noarch.rpm
+@ el8.aarch64 15 fsm_core_15 fsm_core_15-1.4.0-1PGSTY.el8.noarch.rpm pigsty 1.4.0 76.5KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/fsm_core_15-1.4.0-1PGSTY.el8.noarch.rpm
+@ el9.x86_64 15 fsm_core_15 fsm_core_15-1.4.0-1PGSTY.el9.noarch.rpm pigsty 1.4.0 70.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/fsm_core_15-1.4.0-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 15 fsm_core_15 fsm_core_15-1.4.0-1PGSTY.el9.noarch.rpm pigsty 1.4.0 70.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/fsm_core_15-1.4.0-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 15 fsm_core_15 fsm_core_15-1.4.0-1PGSTY.el10.noarch.rpm pigsty 1.4.0 70.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/fsm_core_15-1.4.0-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 15 fsm_core_15 fsm_core_15-1.4.0-1PGSTY.el10.noarch.rpm pigsty 1.4.0 70.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/fsm_core_15-1.4.0-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 15 postgresql-15-fsm-core postgresql-15-fsm-core_1.4.0-1PGSTY~bookworm_all.deb pigsty 1.4.0 64.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-15-fsm-core_1.4.0-1PGSTY~bookworm_all.deb
+@ d12.aarch64 15 postgresql-15-fsm-core postgresql-15-fsm-core_1.4.0-1PGSTY~bookworm_all.deb pigsty 1.4.0 64.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-15-fsm-core_1.4.0-1PGSTY~bookworm_all.deb
+@ d13.x86_64 15 postgresql-15-fsm-core postgresql-15-fsm-core_1.4.0-1PGSTY~trixie_all.deb pigsty 1.4.0 64.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-15-fsm-core_1.4.0-1PGSTY~trixie_all.deb
+@ d13.aarch64 15 postgresql-15-fsm-core postgresql-15-fsm-core_1.4.0-1PGSTY~trixie_all.deb pigsty 1.4.0 64.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-15-fsm-core_1.4.0-1PGSTY~trixie_all.deb
+@ u22.x86_64 15 postgresql-15-fsm-core postgresql-15-fsm-core_1.4.0-1PGSTY~jammy_all.deb pigsty 1.4.0 66.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-15-fsm-core_1.4.0-1PGSTY~jammy_all.deb
+@ u22.aarch64 15 postgresql-15-fsm-core postgresql-15-fsm-core_1.4.0-1PGSTY~jammy_all.deb pigsty 1.4.0 66.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-15-fsm-core_1.4.0-1PGSTY~jammy_all.deb
+@ u24.x86_64 15 postgresql-15-fsm-core postgresql-15-fsm-core_1.4.0-1PGSTY~noble_all.deb pigsty 1.4.0 65.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-15-fsm-core_1.4.0-1PGSTY~noble_all.deb
+@ u24.aarch64 15 postgresql-15-fsm-core postgresql-15-fsm-core_1.4.0-1PGSTY~noble_all.deb pigsty 1.4.0 65.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-15-fsm-core_1.4.0-1PGSTY~noble_all.deb
+@ u26.x86_64 15 postgresql-15-fsm-core postgresql-15-fsm-core_1.4.0-1PGSTY~resolute_all.deb pigsty 1.4.0 65.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-15-fsm-core_1.4.0-1PGSTY~resolute_all.deb
+@ u26.aarch64 15 postgresql-15-fsm-core postgresql-15-fsm-core_1.4.0-1PGSTY~resolute_all.deb pigsty 1.4.0 65.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-15-fsm-core_1.4.0-1PGSTY~resolute_all.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -200,19 +197,23 @@ apt install -y postgresql-15-fsm-core   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION fsm_core CASCADE;  -- 依赖: ltree, pgmq, pg_cron
+CREATE EXTENSION "fsm_core" CASCADE;  -- 依赖: ltree, pgmq, pg_cron
 ```
 
 ## 用法
 
 来源：
 
-- [fsm_core-v1.2.0](https://github.com/pgfsm/fsm/releases/tag/fsm_core-v1.2.0)
-- [README.md](https://github.com/pgfsm/fsm/blob/fsm_core-v1.2.0/packages/database-src/README.md)
-- [fsm_core-1.2.0.zip](https://github.com/pgfsm/fsm/releases/download/fsm_core-v1.2.0/fsm_core-1.2.0.zip)
+- [fsm_core-v1.4.0](https://github.com/pgfsm/fsm/releases/tag/fsm_core-v1.4.0)
+- [20261203212416_fsm_core--1.3.1--1.4.0.sql](https://github.com/pgfsm/fsm/blob/fsm_core-v1.4.0/packages/database-src/supabase/migrations/20261203212416_fsm_core--1.3.1--1.4.0.sql)
+- [fsm_core-1.4.0.zip](https://github.com/pgfsm/fsm/releases/download/fsm_core-v1.4.0/fsm_core-1.4.0.zip)
+
+- [fsm_core-v1.3.1](https://github.com/pgfsm/fsm/releases/tag/fsm_core-v1.3.1)
+- [README.md](https://github.com/pgfsm/fsm/blob/fsm_core-v1.4.0/packages/database-src/README.md)
+- [fsm_core-1.3.1.zip](https://github.com/pgfsm/fsm/releases/download/fsm_core-v1.3.1/fsm_core-1.3.1.zip)
 
 
-`fsm_core` 1.2.0 在 PostgreSQL 中保存有限状态机定义、实例、转换和事件历史。其 SQL 接口用于加载经过校验的 JSON、按名称和版本创建实例，并通过 `pgmq` 队列提交事件。
+`fsm_core` 1.4.0 在 PostgreSQL 中保存有限状态机定义、实例、转换和事件历史。其 SQL 接口用于加载经过校验的 JSON、按名称和版本创建实例，并通过 `pgmq` 队列提交事件。
 
 ### 安装与配置
 
@@ -229,7 +230,7 @@ SELECT fsm_core.version();
 
 ### 加载定义
 
-先用上游编译器验证状态机，并将 JSON 设置到 psql 变量 fsm_json，再执行此调用。1.2.0 的函数签名不再包含 input_fsm_type 参数：
+先用上游编译器验证状态机，并将 JSON 设置到 psql 变量 fsm_json，再执行此调用。此调用按名称和版本载入定义。
 
 ```sql
 SELECT fsm_core.load_fsm_from_json_v2(
@@ -279,4 +280,14 @@ SELECT fsm_core.send_event_to_fsm_queue_with_event_logs_v2(
 
 `fsm_json`、`fsm_states` 和 `fsm_transitions` 保存定义；`fsm_instance` 保存实例；`fsm_instance_queue_event_logs` 记录队列事件。`resolve_state_value_v2` 和 `macrostep_v2` 提供较底层的状态解析和转换逻辑。优先使用经过核对的 v2 入口，并限制对安全定义者函数和底层表的访问。
 
-发布说明描述了由 `require_version` 保护的逐版本升级脚本，但本次核对的 1.2.0 ZIP 只有完整安装脚本，没有版本间升级脚本。升级已有实例前应保留数据，并取得经过核验的升级制品。不能重新执行完整安装脚本，也不能假定 `ALTER EXTENSION ... UPDATE` 已有可用的升级路径。
+### 1.3.1 版本升级
+
+1.3.1 发布归档包含完整安装脚本及顺序执行的 1.2.0 → 1.3.0 → 1.3.1 升级脚本。应备份已有数据，检查 `fsm_core.version()`，并沿用原安装方式按顺序升级。通过扩展管理的安装应先放置匹配的升级文件，再执行 ALTER EXTENSION；独立 SQL 安装则顺序运行带版本检查的脚本。
+
+1.3.1 补丁调整守卫条件求值、转换选择及宏步和工作进程行为。升级后应重新验证代表性的状态机定义与排队任务。
+
+### 1.4.0 版本
+
+1.4.0 为状态机定义增加终态输出与输出名称，并通过宏步与工作进程持久化传递完成输出。`fsm_core.macrostep_v2` 包含 output 值；处理完成事件的应用应检查新结果，并验证父子状态机完成流程。迁移扩展了工作进程归档函数签名，恢复其受限工作角色授权；不要覆盖为旧函数定义，也不要向 PUBLIC 授予执行权。
+
+先备份数据库并检查 `fsm_core.version()`，按顺序完成此前升级后，再执行带版本保护的 1.3.1 到 1.4.0 步骤。发行 ZIP 包含安装与升级 SQL，以及实际 PGXN 控制文件和元数据。应保留现有扩展管理或独立 SQL 安装方式。

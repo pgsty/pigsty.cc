@@ -51,10 +51,10 @@ weight: 1070
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 5 | AVAIL PGDG 1.6.8 9 | AVAIL PGDG 1.6.8 12 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 5 | AVAIL PGDG 1.6.8 9 | AVAIL PGDG 1.6.8 12 |
-| el9.x86_64 | AVAIL PGDG 1.6.8 1 | AVAIL PGDG 1.6.8 1 | AVAIL PGDG 1.6.8 1 | AVAIL PGDG 1.6.8 1 | AVAIL PGDG 1.6.8 1 |
-| el9.aarch64 | AVAIL PGDG 1.6.8 1 | AVAIL PGDG 1.6.8 1 | AVAIL PGDG 1.6.8 1 | AVAIL PGDG 1.6.8 1 | AVAIL PGDG 1.6.8 1 |
-| el10.x86_64 | AVAIL PGDG 1.6.8 1 | AVAIL PGDG 1.6.8 1 | AVAIL PGDG 1.6.8 1 | AVAIL PGDG 1.6.8 1 | AVAIL PGDG 1.6.8 1 |
-| el10.aarch64 | AVAIL PGDG 1.6.8 1 | AVAIL PGDG 1.6.8 5 | AVAIL PGDG 1.6.8 6 | AVAIL PGDG 1.6.8 6 | AVAIL PGDG 1.6.8 6 |
+| el9.x86_64 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 7 | AVAIL PGDG 1.6.8 9 | AVAIL PGDG 1.6.8 13 | AVAIL PGDG 1.6.8 16 |
+| el9.aarch64 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 7 | AVAIL PGDG 1.6.8 9 | AVAIL PGDG 1.6.8 13 | AVAIL PGDG 1.6.8 16 |
+| el10.x86_64 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 7 | AVAIL PGDG 1.6.8 8 | AVAIL PGDG 1.6.8 8 | AVAIL PGDG 1.6.8 8 |
+| el10.aarch64 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 7 | AVAIL PGDG 1.6.8 8 | AVAIL PGDG 1.6.8 8 | AVAIL PGDG 1.6.8 8 |
 | d12.x86_64 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 3 |
 | d12.aarch64 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 3 |
 | d13.x86_64 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 3 |
@@ -66,9 +66,17 @@ weight: 1070
 | u26.x86_64 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 3 |
 | u26.aarch64 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 3 | AVAIL PGDG 1.6.8 3 |
 @ el9.x86_64 19 pg_cron_19 pg_cron_19-1.6.8-4PGDG.rhel9.9.x86_64.rpm pgdg 1.6.8 46.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_cron_19-1.6.8-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 pg_cron_19 pg_cron_19-1.6.8-4PGDG.rhel9.8.x86_64.rpm pgdg 1.6.8 46.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_cron_19-1.6.8-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 pg_cron_19 pg_cron_19-1.6.8-4PGDG.rhel9.7.x86_64.rpm pgdg 1.6.8 46.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_cron_19-1.6.8-4PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 pg_cron_19 pg_cron_19-1.6.8-4PGDG.rhel9.9.aarch64.rpm pgdg 1.6.8 45.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_cron_19-1.6.8-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 pg_cron_19 pg_cron_19-1.6.8-4PGDG.rhel9.8.aarch64.rpm pgdg 1.6.8 45.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_cron_19-1.6.8-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 pg_cron_19 pg_cron_19-1.6.8-4PGDG.rhel9.7.aarch64.rpm pgdg 1.6.8 45.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_cron_19-1.6.8-4PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 pg_cron_19 pg_cron_19-1.6.8-4PGDG.rhel10.3.x86_64.rpm pgdg 1.6.8 48.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_cron_19-1.6.8-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 pg_cron_19 pg_cron_19-1.6.8-4PGDG.rhel10.2.x86_64.rpm pgdg 1.6.8 48.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_cron_19-1.6.8-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 pg_cron_19 pg_cron_19-1.6.8-4PGDG.rhel10.1.x86_64.rpm pgdg 1.6.8 48.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_cron_19-1.6.8-4PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 pg_cron_19 pg_cron_19-1.6.8-4PGDG.rhel10.3.aarch64.rpm pgdg 1.6.8 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_cron_19-1.6.8-4PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 pg_cron_19 pg_cron_19-1.6.8-4PGDG.rhel10.2.aarch64.rpm pgdg 1.6.8 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_cron_19-1.6.8-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 pg_cron_19 pg_cron_19-1.6.8-4PGDG.rhel10.1.aarch64.rpm pgdg 1.6.8 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_cron_19-1.6.8-4PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-cron postgresql-19-cron_1.6.8-2.pgdg12+1_amd64.deb pgdg 1.6.8 91.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-cron/postgresql-19-cron_1.6.8-2.pgdg12+1_amd64.deb
 @ d12.x86_64 19 postgresql-19-cron postgresql-19-cron_1.6.8-1.pgdg12+3_amd64.deb pgdg 1.6.8 91.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-cron/postgresql-19-cron_1.6.8-1.pgdg12+3_amd64.deb
 @ d12.x86_64 19 postgresql-19-cron postgresql-19-cron_1.6.8-1.pgdg12+2_amd64.deb pgdg 1.6.8 91.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-cron/postgresql-19-cron_1.6.8-1.pgdg12+2_amd64.deb
@@ -106,11 +114,31 @@ weight: 1070
 @ el8.aarch64 18 pg_cron_18 pg_cron_18-1.6.8-1PGDG.rhel8.10.aarch64.rpm pgdg 1.6.8 47.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_cron_18-1.6.8-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pg_cron_18 pg_cron_18-1.6.7-1PGDG.rhel8.aarch64.rpm pgdg 1.6.7 44.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_cron_18-1.6.7-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 18 pg_cron_18 pg_cron_18-1.6.8-4PGDG.rhel9.9.x86_64.rpm pgdg 1.6.8 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_cron_18-1.6.8-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pg_cron_18 pg_cron_18-1.6.8-4PGDG.rhel9.8.x86_64.rpm pgdg 1.6.8 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_cron_18-1.6.8-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_cron_18 pg_cron_18-1.6.8-4PGDG.rhel9.7.x86_64.rpm pgdg 1.6.8 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_cron_18-1.6.8-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_cron_18 pg_cron_18-1.6.8-1PGDG.rhel9.8.x86_64.rpm pgdg 1.6.8 47.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_cron_18-1.6.8-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_cron_18 pg_cron_18-1.6.8-1PGDG.rhel9.7.x86_64.rpm pgdg 1.6.8 47.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_cron_18-1.6.8-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_cron_18 pg_cron_18-1.6.7-5PGDG.rhel9.8.x86_64.rpm pgdg 1.6.7 45.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_cron_18-1.6.7-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_cron_18 pg_cron_18-1.6.7-1PGDG.rhel9.x86_64.rpm pgdg 1.6.7 45.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_cron_18-1.6.7-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 18 pg_cron_18 pg_cron_18-1.6.8-4PGDG.rhel9.9.aarch64.rpm pgdg 1.6.8 45.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_cron_18-1.6.8-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pg_cron_18 pg_cron_18-1.6.8-4PGDG.rhel9.8.aarch64.rpm pgdg 1.6.8 45.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_cron_18-1.6.8-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_cron_18 pg_cron_18-1.6.8-4PGDG.rhel9.7.aarch64.rpm pgdg 1.6.8 45.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_cron_18-1.6.8-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_cron_18 pg_cron_18-1.6.8-1PGDG.rhel9.8.aarch64.rpm pgdg 1.6.8 45.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_cron_18-1.6.8-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_cron_18 pg_cron_18-1.6.8-1PGDG.rhel9.7.aarch64.rpm pgdg 1.6.8 45.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_cron_18-1.6.8-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_cron_18 pg_cron_18-1.6.7-5PGDG.rhel9.8.aarch64.rpm pgdg 1.6.7 43.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_cron_18-1.6.7-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_cron_18 pg_cron_18-1.6.7-1PGDG.rhel9.aarch64.rpm pgdg 1.6.7 43.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_cron_18-1.6.7-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 18 pg_cron_18 pg_cron_18-1.6.8-4PGDG.rhel10.3.x86_64.rpm pgdg 1.6.8 49.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_cron_18-1.6.8-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pg_cron_18 pg_cron_18-1.6.8-4PGDG.rhel10.2.x86_64.rpm pgdg 1.6.8 49.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_cron_18-1.6.8-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_cron_18 pg_cron_18-1.6.8-4PGDG.rhel10.1.x86_64.rpm pgdg 1.6.8 49.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_cron_18-1.6.8-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_cron_18 pg_cron_18-1.6.8-1PGDG.rhel10.2.x86_64.rpm pgdg 1.6.8 48.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_cron_18-1.6.8-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_cron_18 pg_cron_18-1.6.8-1PGDG.rhel10.1.x86_64.rpm pgdg 1.6.8 48.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_cron_18-1.6.8-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_cron_18 pg_cron_18-1.6.7-5PGDG.rhel10.2.x86_64.rpm pgdg 1.6.7 45.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_cron_18-1.6.7-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_cron_18 pg_cron_18-1.6.7-1PGDG.rhel10.x86_64.rpm pgdg 1.6.7 46.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_cron_18-1.6.7-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 18 pg_cron_18 pg_cron_18-1.6.8-4PGDG.rhel10.3.aarch64.rpm pgdg 1.6.8 47.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_cron_18-1.6.8-4PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pg_cron_18 pg_cron_18-1.6.8-4PGDG.rhel10.2.aarch64.rpm pgdg 1.6.8 47.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_cron_18-1.6.8-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_cron_18 pg_cron_18-1.6.8-4PGDG.rhel10.1.aarch64.rpm pgdg 1.6.8 47.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_cron_18-1.6.8-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_cron_18 pg_cron_18-1.6.8-1PGDG.rhel10.2.aarch64.rpm pgdg 1.6.8 46.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_cron_18-1.6.8-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_cron_18 pg_cron_18-1.6.8-1PGDG.rhel10.1.aarch64.rpm pgdg 1.6.8 46.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_cron_18-1.6.8-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_cron_18 pg_cron_18-1.6.7-5PGDG.rhel10.2.aarch64.rpm pgdg 1.6.7 44.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_cron_18-1.6.7-5PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pg_cron_18 pg_cron_18-1.6.7-1PGDG.rhel10.aarch64.rpm pgdg 1.6.7 44.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_cron_18-1.6.7-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 18 postgresql-18-cron postgresql-18-cron_1.6.8-2.pgdg12+1_amd64.deb pgdg 1.6.8 92.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-cron/postgresql-18-cron_1.6.8-2.pgdg12+1_amd64.deb
@@ -154,11 +182,36 @@ weight: 1070
 @ el8.aarch64 17 pg_cron_17 pg_cron_17-1.6.5-1PGDG.rhel8.aarch64.rpm pgdg 1.6.5 43.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_cron_17-1.6.5-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 17 pg_cron_17 pg_cron_17-1.6.4-1PGDG.rhel8.aarch64.rpm pgdg 1.6.4 42.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_cron_17-1.6.4-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 pg_cron_17 pg_cron_17-1.6.8-4PGDG.rhel9.9.x86_64.rpm pgdg 1.6.8 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_cron_17-1.6.8-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pg_cron_17 pg_cron_17-1.6.8-4PGDG.rhel9.8.x86_64.rpm pgdg 1.6.8 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_cron_17-1.6.8-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_cron_17 pg_cron_17-1.6.8-4PGDG.rhel9.7.x86_64.rpm pgdg 1.6.8 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_cron_17-1.6.8-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_cron_17 pg_cron_17-1.6.8-1PGDG.rhel9.8.x86_64.rpm pgdg 1.6.8 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_cron_17-1.6.8-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_cron_17 pg_cron_17-1.6.8-1PGDG.rhel9.7.x86_64.rpm pgdg 1.6.8 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_cron_17-1.6.8-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_cron_17 pg_cron_17-1.6.7-5PGDG.rhel9.8.x86_64.rpm pgdg 1.6.7 45.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_cron_17-1.6.7-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_cron_17 pg_cron_17-1.6.7-1PGDG.rhel9.x86_64.rpm pgdg 1.6.7 45.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_cron_17-1.6.7-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 17 pg_cron_17 pg_cron_17-1.6.5-1PGDG.rhel9.x86_64.rpm pgdg 1.6.5 44.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_cron_17-1.6.5-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 17 pg_cron_17 pg_cron_17-1.6.4-1PGDG.rhel9.x86_64.rpm pgdg 1.6.4 44.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_cron_17-1.6.4-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 pg_cron_17 pg_cron_17-1.6.8-4PGDG.rhel9.9.aarch64.rpm pgdg 1.6.8 45.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_cron_17-1.6.8-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pg_cron_17 pg_cron_17-1.6.8-4PGDG.rhel9.8.aarch64.rpm pgdg 1.6.8 45.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_cron_17-1.6.8-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_cron_17 pg_cron_17-1.6.8-4PGDG.rhel9.7.aarch64.rpm pgdg 1.6.8 45.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_cron_17-1.6.8-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_cron_17 pg_cron_17-1.6.8-1PGDG.rhel9.8.aarch64.rpm pgdg 1.6.8 45.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_cron_17-1.6.8-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_cron_17 pg_cron_17-1.6.8-1PGDG.rhel9.7.aarch64.rpm pgdg 1.6.8 45.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_cron_17-1.6.8-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_cron_17 pg_cron_17-1.6.7-5PGDG.rhel9.8.aarch64.rpm pgdg 1.6.7 43.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_cron_17-1.6.7-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_cron_17 pg_cron_17-1.6.7-1PGDG.rhel9.aarch64.rpm pgdg 1.6.7 43.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_cron_17-1.6.7-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 17 pg_cron_17 pg_cron_17-1.6.5-1PGDG.rhel9.aarch64.rpm pgdg 1.6.5 43.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_cron_17-1.6.5-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 17 pg_cron_17 pg_cron_17-1.6.4-1PGDG.rhel9.aarch64.rpm pgdg 1.6.4 43.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_cron_17-1.6.4-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 pg_cron_17 pg_cron_17-1.6.8-4PGDG.rhel10.3.x86_64.rpm pgdg 1.6.8 49.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_cron_17-1.6.8-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pg_cron_17 pg_cron_17-1.6.8-4PGDG.rhel10.2.x86_64.rpm pgdg 1.6.8 49.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_cron_17-1.6.8-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_cron_17 pg_cron_17-1.6.8-4PGDG.rhel10.1.x86_64.rpm pgdg 1.6.8 49.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_cron_17-1.6.8-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_cron_17 pg_cron_17-1.6.8-1PGDG.rhel10.2.x86_64.rpm pgdg 1.6.8 48.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_cron_17-1.6.8-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_cron_17 pg_cron_17-1.6.8-1PGDG.rhel10.1.x86_64.rpm pgdg 1.6.8 48.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_cron_17-1.6.8-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_cron_17 pg_cron_17-1.6.7-5PGDG.rhel10.2.x86_64.rpm pgdg 1.6.7 45.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_cron_17-1.6.7-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_cron_17 pg_cron_17-1.6.7-1PGDG.rhel10.x86_64.rpm pgdg 1.6.7 46.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_cron_17-1.6.7-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 17 pg_cron_17 pg_cron_17-1.6.5-1PGDG.rhel10.x86_64.rpm pgdg 1.6.5 46.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_cron_17-1.6.5-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 pg_cron_17 pg_cron_17-1.6.8-4PGDG.rhel10.3.aarch64.rpm pgdg 1.6.8 47.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_cron_17-1.6.8-4PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pg_cron_17 pg_cron_17-1.6.8-4PGDG.rhel10.2.aarch64.rpm pgdg 1.6.8 47.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_cron_17-1.6.8-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_cron_17 pg_cron_17-1.6.8-4PGDG.rhel10.1.aarch64.rpm pgdg 1.6.8 47.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_cron_17-1.6.8-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_cron_17 pg_cron_17-1.6.8-1PGDG.rhel10.2.aarch64.rpm pgdg 1.6.8 46.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_cron_17-1.6.8-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_cron_17 pg_cron_17-1.6.8-1PGDG.rhel10.1.aarch64.rpm pgdg 1.6.8 46.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_cron_17-1.6.8-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_cron_17 pg_cron_17-1.6.7-5PGDG.rhel10.2.aarch64.rpm pgdg 1.6.7 44.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_cron_17-1.6.7-5PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pg_cron_17 pg_cron_17-1.6.7-1PGDG.rhel10.aarch64.rpm pgdg 1.6.7 44.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_cron_17-1.6.7-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 17 pg_cron_17 pg_cron_17-1.6.5-1PGDG.rhel10.aarch64.rpm pgdg 1.6.5 44.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_cron_17-1.6.5-1PGDG.rhel10.aarch64.rpm
@@ -211,11 +264,44 @@ weight: 1070
 @ el8.aarch64 16 pg_cron_16 pg_cron_16-1.6.1-1PGDG.rhel8.aarch64.rpm pgdg 1.6.1 42.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_cron_16-1.6.1-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 16 pg_cron_16 pg_cron_16-1.6.0-1PGDG.rhel8.aarch64.rpm pgdg 1.6.0 41.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_cron_16-1.6.0-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 pg_cron_16 pg_cron_16-1.6.8-4PGDG.rhel9.9.x86_64.rpm pgdg 1.6.8 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_cron_16-1.6.8-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pg_cron_16 pg_cron_16-1.6.8-4PGDG.rhel9.8.x86_64.rpm pgdg 1.6.8 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_cron_16-1.6.8-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_cron_16 pg_cron_16-1.6.8-4PGDG.rhel9.7.x86_64.rpm pgdg 1.6.8 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_cron_16-1.6.8-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_cron_16 pg_cron_16-1.6.8-1PGDG.rhel9.8.x86_64.rpm pgdg 1.6.8 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_cron_16-1.6.8-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_cron_16 pg_cron_16-1.6.8-1PGDG.rhel9.7.x86_64.rpm pgdg 1.6.8 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_cron_16-1.6.8-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_cron_16 pg_cron_16-1.6.7-5PGDG.rhel9.8.x86_64.rpm pgdg 1.6.7 45.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_cron_16-1.6.7-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_cron_16 pg_cron_16-1.6.7-1PGDG.rhel9.x86_64.rpm pgdg 1.6.7 45.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_cron_16-1.6.7-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pg_cron_16 pg_cron_16-1.6.5-1PGDG.rhel9.x86_64.rpm pgdg 1.6.5 44.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_cron_16-1.6.5-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pg_cron_16 pg_cron_16-1.6.4-1PGDG.rhel9.x86_64.rpm pgdg 1.6.4 44.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_cron_16-1.6.4-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pg_cron_16 pg_cron_16-1.6.3-1PGDG.rhel9.x86_64.rpm pgdg 1.6.3 44.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_cron_16-1.6.3-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pg_cron_16 pg_cron_16-1.6.2-1PGDG.rhel9.x86_64.rpm pgdg 1.6.2 43.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_cron_16-1.6.2-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pg_cron_16 pg_cron_16-1.6.1-1PGDG.rhel9.x86_64.rpm pgdg 1.6.1 43.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_cron_16-1.6.1-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pg_cron_16 pg_cron_16-1.6.0-1PGDG.rhel9.x86_64.rpm pgdg 1.6.0 43.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_cron_16-1.6.0-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 pg_cron_16 pg_cron_16-1.6.8-4PGDG.rhel9.9.aarch64.rpm pgdg 1.6.8 45.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_cron_16-1.6.8-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pg_cron_16 pg_cron_16-1.6.8-4PGDG.rhel9.8.aarch64.rpm pgdg 1.6.8 45.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_cron_16-1.6.8-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_cron_16 pg_cron_16-1.6.8-4PGDG.rhel9.7.aarch64.rpm pgdg 1.6.8 45.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_cron_16-1.6.8-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_cron_16 pg_cron_16-1.6.8-1PGDG.rhel9.8.aarch64.rpm pgdg 1.6.8 45.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_cron_16-1.6.8-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_cron_16 pg_cron_16-1.6.8-1PGDG.rhel9.7.aarch64.rpm pgdg 1.6.8 45.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_cron_16-1.6.8-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_cron_16 pg_cron_16-1.6.7-5PGDG.rhel9.8.aarch64.rpm pgdg 1.6.7 43.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_cron_16-1.6.7-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_cron_16 pg_cron_16-1.6.7-1PGDG.rhel9.aarch64.rpm pgdg 1.6.7 43.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_cron_16-1.6.7-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pg_cron_16 pg_cron_16-1.6.5-1PGDG.rhel9.aarch64.rpm pgdg 1.6.5 43.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_cron_16-1.6.5-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pg_cron_16 pg_cron_16-1.6.4-1PGDG.rhel9.aarch64.rpm pgdg 1.6.4 43.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_cron_16-1.6.4-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pg_cron_16 pg_cron_16-1.6.3-1PGDG.rhel9.aarch64.rpm pgdg 1.6.3 42.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_cron_16-1.6.3-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pg_cron_16 pg_cron_16-1.6.2-1PGDG.rhel9.aarch64.rpm pgdg 1.6.2 42.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_cron_16-1.6.2-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pg_cron_16 pg_cron_16-1.6.1-1PGDG.rhel9.aarch64.rpm pgdg 1.6.1 42.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_cron_16-1.6.1-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pg_cron_16 pg_cron_16-1.6.0-1PGDG.rhel9.aarch64.rpm pgdg 1.6.0 41.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_cron_16-1.6.0-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 pg_cron_16 pg_cron_16-1.6.8-4PGDG.rhel10.3.x86_64.rpm pgdg 1.6.8 49.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_cron_16-1.6.8-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pg_cron_16 pg_cron_16-1.6.8-4PGDG.rhel10.2.x86_64.rpm pgdg 1.6.8 49.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_cron_16-1.6.8-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_cron_16 pg_cron_16-1.6.8-4PGDG.rhel10.1.x86_64.rpm pgdg 1.6.8 49.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_cron_16-1.6.8-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_cron_16 pg_cron_16-1.6.8-1PGDG.rhel10.2.x86_64.rpm pgdg 1.6.8 48.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_cron_16-1.6.8-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_cron_16 pg_cron_16-1.6.8-1PGDG.rhel10.1.x86_64.rpm pgdg 1.6.8 48.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_cron_16-1.6.8-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_cron_16 pg_cron_16-1.6.7-5PGDG.rhel10.2.x86_64.rpm pgdg 1.6.7 45.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_cron_16-1.6.7-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_cron_16 pg_cron_16-1.6.7-1PGDG.rhel10.x86_64.rpm pgdg 1.6.7 46.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_cron_16-1.6.7-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 16 pg_cron_16 pg_cron_16-1.6.5-1PGDG.rhel10.x86_64.rpm pgdg 1.6.5 46.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_cron_16-1.6.5-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 pg_cron_16 pg_cron_16-1.6.8-4PGDG.rhel10.3.aarch64.rpm pgdg 1.6.8 47.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_cron_16-1.6.8-4PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pg_cron_16 pg_cron_16-1.6.8-4PGDG.rhel10.2.aarch64.rpm pgdg 1.6.8 47.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_cron_16-1.6.8-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_cron_16 pg_cron_16-1.6.8-4PGDG.rhel10.1.aarch64.rpm pgdg 1.6.8 47.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_cron_16-1.6.8-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_cron_16 pg_cron_16-1.6.8-1PGDG.rhel10.2.aarch64.rpm pgdg 1.6.8 46.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_cron_16-1.6.8-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_cron_16 pg_cron_16-1.6.8-1PGDG.rhel10.1.aarch64.rpm pgdg 1.6.8 46.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_cron_16-1.6.8-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_cron_16 pg_cron_16-1.6.7-5PGDG.rhel10.2.aarch64.rpm pgdg 1.6.7 44.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_cron_16-1.6.7-5PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pg_cron_16 pg_cron_16-1.6.7-1PGDG.rhel10.aarch64.rpm pgdg 1.6.7 44.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_cron_16-1.6.7-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 16 pg_cron_16 pg_cron_16-1.6.5-1PGDG.rhel10.aarch64.rpm pgdg 1.6.5 44.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_cron_16-1.6.5-1PGDG.rhel10.aarch64.rpm
@@ -274,11 +360,50 @@ weight: 1070
 @ el8.aarch64 15 pg_cron_15 pg_cron_15-1.5.1-1.rhel8.aarch64.rpm pgdg 1.5.1 41.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_cron_15-1.5.1-1.rhel8.aarch64.rpm
 @ el8.aarch64 15 pg_cron_15 pg_cron_15-1.4.2-1.rhel8.aarch64.rpm pgdg 1.4.2 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_cron_15-1.4.2-1.rhel8.aarch64.rpm
 @ el9.x86_64 15 pg_cron_15 pg_cron_15-1.6.8-4PGDG.rhel9.9.x86_64.rpm pgdg 1.6.8 48.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_cron_15-1.6.8-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pg_cron_15 pg_cron_15-1.6.8-4PGDG.rhel9.8.x86_64.rpm pgdg 1.6.8 48.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_cron_15-1.6.8-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_cron_15 pg_cron_15-1.6.8-4PGDG.rhel9.7.x86_64.rpm pgdg 1.6.8 48.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_cron_15-1.6.8-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_cron_15 pg_cron_15-1.6.8-1PGDG.rhel9.8.x86_64.rpm pgdg 1.6.8 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_cron_15-1.6.8-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_cron_15 pg_cron_15-1.6.8-1PGDG.rhel9.7.x86_64.rpm pgdg 1.6.8 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_cron_15-1.6.8-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_cron_15 pg_cron_15-1.6.7-5PGDG.rhel9.8.x86_64.rpm pgdg 1.6.7 45.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_cron_15-1.6.7-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_cron_15 pg_cron_15-1.6.7-1PGDG.rhel9.x86_64.rpm pgdg 1.6.7 45.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_cron_15-1.6.7-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_cron_15 pg_cron_15-1.6.5-1PGDG.rhel9.x86_64.rpm pgdg 1.6.5 45.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_cron_15-1.6.5-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_cron_15 pg_cron_15-1.6.4-1PGDG.rhel9.x86_64.rpm pgdg 1.6.4 45.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_cron_15-1.6.4-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_cron_15 pg_cron_15-1.6.3-1PGDG.rhel9.x86_64.rpm pgdg 1.6.3 45.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_cron_15-1.6.3-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_cron_15 pg_cron_15-1.6.2-1PGDG.rhel9.x86_64.rpm pgdg 1.6.2 45.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_cron_15-1.6.2-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_cron_15 pg_cron_15-1.6.1-1PGDG.rhel9.x86_64.rpm pgdg 1.6.1 44.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_cron_15-1.6.1-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_cron_15 pg_cron_15-1.6.0-1PGDG.rhel9.x86_64.rpm pgdg 1.6.0 44.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_cron_15-1.6.0-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_cron_15 pg_cron_15-1.5.2-1.rhel9.x86_64.rpm pgdg 1.5.2 44.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_cron_15-1.5.2-1.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_cron_15 pg_cron_15-1.5.1-1.rhel9.x86_64.rpm pgdg 1.5.1 43.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_cron_15-1.5.1-1.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_cron_15 pg_cron_15-1.4.2-1.rhel9.x86_64.rpm pgdg 1.4.2 112.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_cron_15-1.4.2-1.rhel9.x86_64.rpm
 @ el9.aarch64 15 pg_cron_15 pg_cron_15-1.6.8-4PGDG.rhel9.9.aarch64.rpm pgdg 1.6.8 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_cron_15-1.6.8-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pg_cron_15 pg_cron_15-1.6.8-4PGDG.rhel9.8.aarch64.rpm pgdg 1.6.8 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_cron_15-1.6.8-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_cron_15 pg_cron_15-1.6.8-4PGDG.rhel9.7.aarch64.rpm pgdg 1.6.8 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_cron_15-1.6.8-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_cron_15 pg_cron_15-1.6.8-1PGDG.rhel9.8.aarch64.rpm pgdg 1.6.8 47.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_cron_15-1.6.8-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_cron_15 pg_cron_15-1.6.8-1PGDG.rhel9.7.aarch64.rpm pgdg 1.6.8 47.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_cron_15-1.6.8-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_cron_15 pg_cron_15-1.6.7-5PGDG.rhel9.8.aarch64.rpm pgdg 1.6.7 44.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_cron_15-1.6.7-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_cron_15 pg_cron_15-1.6.7-1PGDG.rhel9.aarch64.rpm pgdg 1.6.7 44.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_cron_15-1.6.7-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_cron_15 pg_cron_15-1.6.5-1PGDG.rhel9.aarch64.rpm pgdg 1.6.5 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_cron_15-1.6.5-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_cron_15 pg_cron_15-1.6.4-1PGDG.rhel9.aarch64.rpm pgdg 1.6.4 44.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_cron_15-1.6.4-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_cron_15 pg_cron_15-1.6.3-1PGDG.rhel9.aarch64.rpm pgdg 1.6.3 44.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_cron_15-1.6.3-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_cron_15 pg_cron_15-1.6.2-1PGDG.rhel9.aarch64.rpm pgdg 1.6.2 43.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_cron_15-1.6.2-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_cron_15 pg_cron_15-1.6.1-1PGDG.rhel9.aarch64.rpm pgdg 1.6.1 43.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_cron_15-1.6.1-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_cron_15 pg_cron_15-1.6.0-1PGDG.rhel9.aarch64.rpm pgdg 1.6.0 43.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_cron_15-1.6.0-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_cron_15 pg_cron_15-1.5.2-1.rhel9.aarch64.rpm pgdg 1.5.2 42.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_cron_15-1.5.2-1.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_cron_15 pg_cron_15-1.5.1-1.rhel9.aarch64.rpm pgdg 1.5.1 42.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_cron_15-1.5.1-1.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_cron_15 pg_cron_15-1.4.2-1.rhel9.aarch64.rpm pgdg 1.4.2 109.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_cron_15-1.4.2-1.rhel9.aarch64.rpm
 @ el10.x86_64 15 pg_cron_15 pg_cron_15-1.6.8-4PGDG.rhel10.3.x86_64.rpm pgdg 1.6.8 48.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_cron_15-1.6.8-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pg_cron_15 pg_cron_15-1.6.8-4PGDG.rhel10.2.x86_64.rpm pgdg 1.6.8 48.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_cron_15-1.6.8-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_cron_15 pg_cron_15-1.6.8-4PGDG.rhel10.1.x86_64.rpm pgdg 1.6.8 48.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_cron_15-1.6.8-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_cron_15 pg_cron_15-1.6.8-1PGDG.rhel10.2.x86_64.rpm pgdg 1.6.8 48.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_cron_15-1.6.8-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_cron_15 pg_cron_15-1.6.8-1PGDG.rhel10.1.x86_64.rpm pgdg 1.6.8 48.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_cron_15-1.6.8-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_cron_15 pg_cron_15-1.6.7-5PGDG.rhel10.2.x86_64.rpm pgdg 1.6.7 45.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_cron_15-1.6.7-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_cron_15 pg_cron_15-1.6.7-1PGDG.rhel10.x86_64.rpm pgdg 1.6.7 46.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_cron_15-1.6.7-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 15 pg_cron_15 pg_cron_15-1.6.5-1PGDG.rhel10.x86_64.rpm pgdg 1.6.5 46.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_cron_15-1.6.5-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 pg_cron_15 pg_cron_15-1.6.8-4PGDG.rhel10.3.aarch64.rpm pgdg 1.6.8 47.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_cron_15-1.6.8-4PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pg_cron_15 pg_cron_15-1.6.8-4PGDG.rhel10.2.aarch64.rpm pgdg 1.6.8 47.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_cron_15-1.6.8-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_cron_15 pg_cron_15-1.6.8-4PGDG.rhel10.1.aarch64.rpm pgdg 1.6.8 47.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_cron_15-1.6.8-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_cron_15 pg_cron_15-1.6.8-1PGDG.rhel10.2.aarch64.rpm pgdg 1.6.8 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_cron_15-1.6.8-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_cron_15 pg_cron_15-1.6.8-1PGDG.rhel10.1.aarch64.rpm pgdg 1.6.8 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_cron_15-1.6.8-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_cron_15 pg_cron_15-1.6.7-5PGDG.rhel10.2.aarch64.rpm pgdg 1.6.7 44.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_cron_15-1.6.7-5PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pg_cron_15 pg_cron_15-1.6.7-1PGDG.rhel10.aarch64.rpm pgdg 1.6.7 45.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_cron_15-1.6.7-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 15 pg_cron_15 pg_cron_15-1.6.5-1PGDG.rhel10.aarch64.rpm pgdg 1.6.5 45.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_cron_15-1.6.5-1PGDG.rhel10.aarch64.rpm
@@ -357,14 +482,14 @@ apt install -y postgresql-15-cron   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pg_cron';
+shared_preload_libraries = 'pg_cron'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_cron;
+CREATE EXTENSION "pg_cron";
 ```
 
 

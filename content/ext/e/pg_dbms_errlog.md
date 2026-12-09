@@ -55,10 +55,10 @@ weight: 9270
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 2.4 3 | AVAIL PGDG 2.4 3 | AVAIL PGDG 2.4 3 | AVAIL PGDG 2.4 3 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 2.4 3 | AVAIL PGDG 2.4 3 | AVAIL PGDG 2.4 3 | AVAIL PGDG 2.4 3 |
-| el9.x86_64 | AVAIL PGDG 2.4 1 | AVAIL PGDG 2.4 1 | AVAIL PGDG 2.4 1 | AVAIL PGDG 2.4 1 | AVAIL PGDG 2.4 1 |
-| el9.aarch64 | AVAIL PGDG 2.4 1 | AVAIL PGDG 2.4 1 | AVAIL PGDG 2.4 1 | AVAIL PGDG 2.4 1 | AVAIL PGDG 2.4 1 |
-| el10.x86_64 | AVAIL PGDG 2.4 1 | AVAIL PGDG 2.4 1 | AVAIL PGDG 2.4 1 | AVAIL PGDG 2.4 1 | AVAIL PGDG 2.4 1 |
-| el10.aarch64 | AVAIL PGDG 2.4 1 | AVAIL PGDG 2.4 5 | AVAIL PGDG 2.4 5 | AVAIL PGDG 2.4 5 | AVAIL PGDG 2.4 5 |
+| el9.x86_64 | AVAIL PGDG 2.4 3 | AVAIL PGDG 2.4 7 | AVAIL PGDG 2.4 7 | AVAIL PGDG 2.4 7 | AVAIL PGDG 2.4 7 |
+| el9.aarch64 | AVAIL PGDG 2.4 3 | AVAIL PGDG 2.4 7 | AVAIL PGDG 2.4 7 | AVAIL PGDG 2.4 7 | AVAIL PGDG 2.4 7 |
+| el10.x86_64 | AVAIL PGDG 2.4 3 | AVAIL PGDG 2.4 7 | AVAIL PGDG 2.4 7 | AVAIL PGDG 2.4 7 | AVAIL PGDG 2.4 7 |
+| el10.aarch64 | AVAIL PGDG 2.4 3 | AVAIL PGDG 2.4 7 | AVAIL PGDG 2.4 7 | AVAIL PGDG 2.4 7 | AVAIL PGDG 2.4 7 |
 | d12.x86_64 | AVAIL PIGSTY 2.4 1 | AVAIL PIGSTY 2.4 1 | AVAIL PIGSTY 2.4 1 | AVAIL PIGSTY 2.4 1 | AVAIL PIGSTY 2.4 1 |
 | d12.aarch64 | AVAIL PIGSTY 2.4 1 | AVAIL PIGSTY 2.4 1 | AVAIL PIGSTY 2.4 1 | AVAIL PIGSTY 2.4 1 | AVAIL PIGSTY 2.4 1 |
 | d13.x86_64 | AVAIL PIGSTY 2.4 1 | AVAIL PIGSTY 2.4 1 | AVAIL PIGSTY 2.4 1 | AVAIL PIGSTY 2.4 1 | AVAIL PIGSTY 2.4 1 |
@@ -70,9 +70,17 @@ weight: 9270
 | u26.x86_64 | AVAIL PIGSTY 2.4 1 | AVAIL PIGSTY 2.4 1 | AVAIL PIGSTY 2.4 1 | AVAIL PIGSTY 2.4 1 | AVAIL PIGSTY 2.4 1 |
 | u26.aarch64 | AVAIL PIGSTY 2.4 1 | AVAIL PIGSTY 2.4 1 | AVAIL PIGSTY 2.4 1 | AVAIL PIGSTY 2.4 1 | AVAIL PIGSTY 2.4 1 |
 @ el9.x86_64 19 pg_dbms_errlog_19 pg_dbms_errlog_19-2.4-3PGDG.rhel9.9.x86_64.rpm pgdg 2.4 33.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_dbms_errlog_19-2.4-3PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 pg_dbms_errlog_19 pg_dbms_errlog_19-2.4-3PGDG.rhel9.8.x86_64.rpm pgdg 2.4 33.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_dbms_errlog_19-2.4-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 pg_dbms_errlog_19 pg_dbms_errlog_19-2.4-3PGDG.rhel9.7.x86_64.rpm pgdg 2.4 33.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_dbms_errlog_19-2.4-3PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 pg_dbms_errlog_19 pg_dbms_errlog_19-2.4-3PGDG.rhel9.9.aarch64.rpm pgdg 2.4 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_dbms_errlog_19-2.4-3PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 pg_dbms_errlog_19 pg_dbms_errlog_19-2.4-3PGDG.rhel9.8.aarch64.rpm pgdg 2.4 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_dbms_errlog_19-2.4-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 pg_dbms_errlog_19 pg_dbms_errlog_19-2.4-3PGDG.rhel9.7.aarch64.rpm pgdg 2.4 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_dbms_errlog_19-2.4-3PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 pg_dbms_errlog_19 pg_dbms_errlog_19-2.4-3PGDG.rhel10.3.x86_64.rpm pgdg 2.4 33.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_dbms_errlog_19-2.4-3PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 pg_dbms_errlog_19 pg_dbms_errlog_19-2.4-3PGDG.rhel10.2.x86_64.rpm pgdg 2.4 33.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_dbms_errlog_19-2.4-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 pg_dbms_errlog_19 pg_dbms_errlog_19-2.4-3PGDG.rhel10.1.x86_64.rpm pgdg 2.4 33.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_dbms_errlog_19-2.4-3PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 pg_dbms_errlog_19 pg_dbms_errlog_19-2.4-3PGDG.rhel10.3.aarch64.rpm pgdg 2.4 33.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_dbms_errlog_19-2.4-3PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 pg_dbms_errlog_19 pg_dbms_errlog_19-2.4-3PGDG.rhel10.2.aarch64.rpm pgdg 2.4 33.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_dbms_errlog_19-2.4-3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 pg_dbms_errlog_19 pg_dbms_errlog_19-2.4-3PGDG.rhel10.1.aarch64.rpm pgdg 2.4 33.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_dbms_errlog_19-2.4-3PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-pg-dbms-errlog postgresql-19-pg-dbms-errlog_2.4-1PGSTY~bookworm_amd64.deb pigsty 2.4 62.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-dbms-errlog/postgresql-19-pg-dbms-errlog_2.4-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 19 postgresql-19-pg-dbms-errlog postgresql-19-pg-dbms-errlog_2.4-1PGSTY~bookworm_arm64.deb pigsty 2.4 61.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-dbms-errlog/postgresql-19-pg-dbms-errlog_2.4-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 19 postgresql-19-pg-dbms-errlog postgresql-19-pg-dbms-errlog_2.4-1PGSTY~trixie_amd64.deb pigsty 2.4 62.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-dbms-errlog/postgresql-19-pg-dbms-errlog_2.4-1PGSTY~trixie_amd64.deb
@@ -90,11 +98,31 @@ weight: 9270
 @ el8.aarch64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.4-1PGDG.rhel8.10.aarch64.rpm pgdg 2.4 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_dbms_errlog_18-2.4-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.2-1PGDG.rhel8.aarch64.rpm pgdg 2.2 31.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_dbms_errlog_18-2.2-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.4-3PGDG.rhel9.9.x86_64.rpm pgdg 2.4 33.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_dbms_errlog_18-2.4-3PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.4-3PGDG.rhel9.8.x86_64.rpm pgdg 2.4 33.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_dbms_errlog_18-2.4-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.4-3PGDG.rhel9.7.x86_64.rpm pgdg 2.4 33.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_dbms_errlog_18-2.4-3PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.4-1PGDG.rhel9.8.x86_64.rpm pgdg 2.4 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_dbms_errlog_18-2.4-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.4-1PGDG.rhel9.7.x86_64.rpm pgdg 2.4 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_dbms_errlog_18-2.4-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.2-1PGDG.rhel9.8.x86_64.rpm pgdg 2.2 31.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_dbms_errlog_18-2.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.2-1PGDG.rhel9.x86_64.rpm pgdg 2.2 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_dbms_errlog_18-2.2-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.4-3PGDG.rhel9.9.aarch64.rpm pgdg 2.4 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_dbms_errlog_18-2.4-3PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.4-3PGDG.rhel9.8.aarch64.rpm pgdg 2.4 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_dbms_errlog_18-2.4-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.4-3PGDG.rhel9.7.aarch64.rpm pgdg 2.4 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_dbms_errlog_18-2.4-3PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.4-1PGDG.rhel9.8.aarch64.rpm pgdg 2.4 32.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_dbms_errlog_18-2.4-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.4-1PGDG.rhel9.7.aarch64.rpm pgdg 2.4 32.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_dbms_errlog_18-2.4-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.2-1PGDG.rhel9.8.aarch64.rpm pgdg 2.2 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_dbms_errlog_18-2.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.2-1PGDG.rhel9.aarch64.rpm pgdg 2.2 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_dbms_errlog_18-2.2-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.4-3PGDG.rhel10.3.x86_64.rpm pgdg 2.4 33.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_dbms_errlog_18-2.4-3PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.4-3PGDG.rhel10.2.x86_64.rpm pgdg 2.4 33.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_dbms_errlog_18-2.4-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.4-3PGDG.rhel10.1.x86_64.rpm pgdg 2.4 33.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_dbms_errlog_18-2.4-3PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.4-1PGDG.rhel10.2.x86_64.rpm pgdg 2.4 33.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_dbms_errlog_18-2.4-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.4-1PGDG.rhel10.1.x86_64.rpm pgdg 2.4 33.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_dbms_errlog_18-2.4-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.2-1PGDG.rhel10.2.x86_64.rpm pgdg 2.2 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_dbms_errlog_18-2.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.2-1PGDG.rhel10.x86_64.rpm pgdg 2.2 32.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_dbms_errlog_18-2.2-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.4-3PGDG.rhel10.3.aarch64.rpm pgdg 2.4 33.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_dbms_errlog_18-2.4-3PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.4-3PGDG.rhel10.2.aarch64.rpm pgdg 2.4 33.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_dbms_errlog_18-2.4-3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.4-3PGDG.rhel10.1.aarch64.rpm pgdg 2.4 33.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_dbms_errlog_18-2.4-3PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.4-1PGDG.rhel10.2.aarch64.rpm pgdg 2.4 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_dbms_errlog_18-2.4-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.4-1PGDG.rhel10.1.aarch64.rpm pgdg 2.4 32.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_dbms_errlog_18-2.4-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.2-1PGDG.rhel10.2.aarch64.rpm pgdg 2.2 31.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_dbms_errlog_18-2.2-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pg_dbms_errlog_18 pg_dbms_errlog_18-2.2-1PGDG.rhel10.aarch64.rpm pgdg 2.2 32.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_dbms_errlog_18-2.2-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 18 postgresql-18-pg-dbms-errlog postgresql-18-pg-dbms-errlog_2.4-1PGSTY~bookworm_amd64.deb pigsty 2.4 62.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-dbms-errlog/postgresql-18-pg-dbms-errlog_2.4-1PGSTY~bookworm_amd64.deb
@@ -114,11 +142,31 @@ weight: 9270
 @ el8.aarch64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.4-1PGDG.rhel8.10.aarch64.rpm pgdg 2.4 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_dbms_errlog_17-2.4-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.2-1PGDG.rhel8.aarch64.rpm pgdg 2.2 31.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_dbms_errlog_17-2.2-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.4-3PGDG.rhel9.9.x86_64.rpm pgdg 2.4 33.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_dbms_errlog_17-2.4-3PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.4-3PGDG.rhel9.8.x86_64.rpm pgdg 2.4 33.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_dbms_errlog_17-2.4-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.4-3PGDG.rhel9.7.x86_64.rpm pgdg 2.4 33.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_dbms_errlog_17-2.4-3PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.4-1PGDG.rhel9.8.x86_64.rpm pgdg 2.4 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_dbms_errlog_17-2.4-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.4-1PGDG.rhel9.7.x86_64.rpm pgdg 2.4 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_dbms_errlog_17-2.4-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.2-1PGDG.rhel9.8.x86_64.rpm pgdg 2.2 31.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_dbms_errlog_17-2.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.2-1PGDG.rhel9.x86_64.rpm pgdg 2.2 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_dbms_errlog_17-2.2-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.4-3PGDG.rhel9.9.aarch64.rpm pgdg 2.4 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_dbms_errlog_17-2.4-3PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.4-3PGDG.rhel9.8.aarch64.rpm pgdg 2.4 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_dbms_errlog_17-2.4-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.4-3PGDG.rhel9.7.aarch64.rpm pgdg 2.4 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_dbms_errlog_17-2.4-3PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.4-1PGDG.rhel9.8.aarch64.rpm pgdg 2.4 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_dbms_errlog_17-2.4-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.4-1PGDG.rhel9.7.aarch64.rpm pgdg 2.4 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_dbms_errlog_17-2.4-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.2-1PGDG.rhel9.8.aarch64.rpm pgdg 2.2 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_dbms_errlog_17-2.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.2-1PGDG.rhel9.aarch64.rpm pgdg 2.2 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_dbms_errlog_17-2.2-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.4-3PGDG.rhel10.3.x86_64.rpm pgdg 2.4 33.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_dbms_errlog_17-2.4-3PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.4-3PGDG.rhel10.2.x86_64.rpm pgdg 2.4 33.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_dbms_errlog_17-2.4-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.4-3PGDG.rhel10.1.x86_64.rpm pgdg 2.4 33.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_dbms_errlog_17-2.4-3PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.4-1PGDG.rhel10.2.x86_64.rpm pgdg 2.4 33.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_dbms_errlog_17-2.4-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.4-1PGDG.rhel10.1.x86_64.rpm pgdg 2.4 33.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_dbms_errlog_17-2.4-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.2-1PGDG.rhel10.2.x86_64.rpm pgdg 2.2 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_dbms_errlog_17-2.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.2-1PGDG.rhel10.x86_64.rpm pgdg 2.2 32.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_dbms_errlog_17-2.2-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.4-3PGDG.rhel10.3.aarch64.rpm pgdg 2.4 33.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_dbms_errlog_17-2.4-3PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.4-3PGDG.rhel10.2.aarch64.rpm pgdg 2.4 33.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_dbms_errlog_17-2.4-3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.4-3PGDG.rhel10.1.aarch64.rpm pgdg 2.4 33.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_dbms_errlog_17-2.4-3PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.4-1PGDG.rhel10.2.aarch64.rpm pgdg 2.4 32.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_dbms_errlog_17-2.4-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.4-1PGDG.rhel10.1.aarch64.rpm pgdg 2.4 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_dbms_errlog_17-2.4-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.2-1PGDG.rhel10.2.aarch64.rpm pgdg 2.2 31.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_dbms_errlog_17-2.2-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pg_dbms_errlog_17 pg_dbms_errlog_17-2.2-1PGDG.rhel10.aarch64.rpm pgdg 2.2 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_dbms_errlog_17-2.2-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 17 postgresql-17-pg-dbms-errlog postgresql-17-pg-dbms-errlog_2.4-1PGSTY~bookworm_amd64.deb pigsty 2.4 62.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-dbms-errlog/postgresql-17-pg-dbms-errlog_2.4-1PGSTY~bookworm_amd64.deb
@@ -138,11 +186,31 @@ weight: 9270
 @ el8.aarch64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.4-1PGDG.rhel8.10.aarch64.rpm pgdg 2.4 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_dbms_errlog_16-2.4-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.2-1PGDG.rhel8.aarch64.rpm pgdg 2.2 31.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_dbms_errlog_16-2.2-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.4-3PGDG.rhel9.9.x86_64.rpm pgdg 2.4 33.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_dbms_errlog_16-2.4-3PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.4-3PGDG.rhel9.8.x86_64.rpm pgdg 2.4 33.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_dbms_errlog_16-2.4-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.4-3PGDG.rhel9.7.x86_64.rpm pgdg 2.4 33.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_dbms_errlog_16-2.4-3PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.4-1PGDG.rhel9.8.x86_64.rpm pgdg 2.4 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_dbms_errlog_16-2.4-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.4-1PGDG.rhel9.7.x86_64.rpm pgdg 2.4 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_dbms_errlog_16-2.4-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.2-1PGDG.rhel9.8.x86_64.rpm pgdg 2.2 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_dbms_errlog_16-2.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.2-1PGDG.rhel9.x86_64.rpm pgdg 2.2 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_dbms_errlog_16-2.2-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.4-3PGDG.rhel9.9.aarch64.rpm pgdg 2.4 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_dbms_errlog_16-2.4-3PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.4-3PGDG.rhel9.8.aarch64.rpm pgdg 2.4 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_dbms_errlog_16-2.4-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.4-3PGDG.rhel9.7.aarch64.rpm pgdg 2.4 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_dbms_errlog_16-2.4-3PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.4-1PGDG.rhel9.8.aarch64.rpm pgdg 2.4 32.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_dbms_errlog_16-2.4-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.4-1PGDG.rhel9.7.aarch64.rpm pgdg 2.4 32.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_dbms_errlog_16-2.4-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.2-1PGDG.rhel9.8.aarch64.rpm pgdg 2.2 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_dbms_errlog_16-2.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.2-1PGDG.rhel9.aarch64.rpm pgdg 2.2 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_dbms_errlog_16-2.2-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.4-3PGDG.rhel10.3.x86_64.rpm pgdg 2.4 33.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_dbms_errlog_16-2.4-3PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.4-3PGDG.rhel10.2.x86_64.rpm pgdg 2.4 33.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_dbms_errlog_16-2.4-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.4-3PGDG.rhel10.1.x86_64.rpm pgdg 2.4 33.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_dbms_errlog_16-2.4-3PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.4-1PGDG.rhel10.2.x86_64.rpm pgdg 2.4 33.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_dbms_errlog_16-2.4-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.4-1PGDG.rhel10.1.x86_64.rpm pgdg 2.4 33.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_dbms_errlog_16-2.4-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.2-1PGDG.rhel10.2.x86_64.rpm pgdg 2.2 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_dbms_errlog_16-2.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.2-1PGDG.rhel10.x86_64.rpm pgdg 2.2 32.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_dbms_errlog_16-2.2-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.4-3PGDG.rhel10.3.aarch64.rpm pgdg 2.4 33.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_dbms_errlog_16-2.4-3PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.4-3PGDG.rhel10.2.aarch64.rpm pgdg 2.4 33.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_dbms_errlog_16-2.4-3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.4-3PGDG.rhel10.1.aarch64.rpm pgdg 2.4 33.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_dbms_errlog_16-2.4-3PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.4-1PGDG.rhel10.2.aarch64.rpm pgdg 2.4 32.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_dbms_errlog_16-2.4-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.4-1PGDG.rhel10.1.aarch64.rpm pgdg 2.4 32.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_dbms_errlog_16-2.4-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.2-1PGDG.rhel10.2.aarch64.rpm pgdg 2.2 31.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_dbms_errlog_16-2.2-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pg_dbms_errlog_16 pg_dbms_errlog_16-2.2-1PGDG.rhel10.aarch64.rpm pgdg 2.2 32.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_dbms_errlog_16-2.2-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 16 postgresql-16-pg-dbms-errlog postgresql-16-pg-dbms-errlog_2.4-1PGSTY~bookworm_amd64.deb pigsty 2.4 62.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-dbms-errlog/postgresql-16-pg-dbms-errlog_2.4-1PGSTY~bookworm_amd64.deb
@@ -162,11 +230,31 @@ weight: 9270
 @ el8.aarch64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.4-1PGDG.rhel8.10.aarch64.rpm pgdg 2.4 32.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_dbms_errlog_15-2.4-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.2-1PGDG.rhel8.aarch64.rpm pgdg 2.2 31.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_dbms_errlog_15-2.2-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.4-3PGDG.rhel9.9.x86_64.rpm pgdg 2.4 34.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_dbms_errlog_15-2.4-3PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.4-3PGDG.rhel9.8.x86_64.rpm pgdg 2.4 34.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_dbms_errlog_15-2.4-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.4-3PGDG.rhel9.7.x86_64.rpm pgdg 2.4 34.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_dbms_errlog_15-2.4-3PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.4-1PGDG.rhel9.8.x86_64.rpm pgdg 2.4 33.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_dbms_errlog_15-2.4-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.4-1PGDG.rhel9.7.x86_64.rpm pgdg 2.4 33.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_dbms_errlog_15-2.4-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.2-1PGDG.rhel9.8.x86_64.rpm pgdg 2.2 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_dbms_errlog_15-2.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.2-1PGDG.rhel9.x86_64.rpm pgdg 2.2 33.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_dbms_errlog_15-2.2-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.4-3PGDG.rhel9.9.aarch64.rpm pgdg 2.4 33.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_dbms_errlog_15-2.4-3PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.4-3PGDG.rhel9.8.aarch64.rpm pgdg 2.4 33.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_dbms_errlog_15-2.4-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.4-3PGDG.rhel9.7.aarch64.rpm pgdg 2.4 33.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_dbms_errlog_15-2.4-3PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.4-1PGDG.rhel9.8.aarch64.rpm pgdg 2.4 33.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_dbms_errlog_15-2.4-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.4-1PGDG.rhel9.7.aarch64.rpm pgdg 2.4 33.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_dbms_errlog_15-2.4-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.2-1PGDG.rhel9.8.aarch64.rpm pgdg 2.2 32.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_dbms_errlog_15-2.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.2-1PGDG.rhel9.aarch64.rpm pgdg 2.2 32.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_dbms_errlog_15-2.2-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.4-3PGDG.rhel10.3.x86_64.rpm pgdg 2.4 34.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_dbms_errlog_15-2.4-3PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.4-3PGDG.rhel10.2.x86_64.rpm pgdg 2.4 34.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_dbms_errlog_15-2.4-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.4-3PGDG.rhel10.1.x86_64.rpm pgdg 2.4 34.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_dbms_errlog_15-2.4-3PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.4-1PGDG.rhel10.2.x86_64.rpm pgdg 2.4 33.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_dbms_errlog_15-2.4-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.4-1PGDG.rhel10.1.x86_64.rpm pgdg 2.4 33.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_dbms_errlog_15-2.4-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.2-1PGDG.rhel10.2.x86_64.rpm pgdg 2.2 33.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_dbms_errlog_15-2.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.2-1PGDG.rhel10.x86_64.rpm pgdg 2.2 33.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_dbms_errlog_15-2.2-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.4-3PGDG.rhel10.3.aarch64.rpm pgdg 2.4 34.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_dbms_errlog_15-2.4-3PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.4-3PGDG.rhel10.2.aarch64.rpm pgdg 2.4 34.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_dbms_errlog_15-2.4-3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.4-3PGDG.rhel10.1.aarch64.rpm pgdg 2.4 34.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_dbms_errlog_15-2.4-3PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.4-1PGDG.rhel10.2.aarch64.rpm pgdg 2.4 33.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_dbms_errlog_15-2.4-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.4-1PGDG.rhel10.1.aarch64.rpm pgdg 2.4 33.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_dbms_errlog_15-2.4-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.2-1PGDG.rhel10.2.aarch64.rpm pgdg 2.2 32.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_dbms_errlog_15-2.2-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pg_dbms_errlog_15 pg_dbms_errlog_15-2.2-1PGDG.rhel10.aarch64.rpm pgdg 2.2 33.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_dbms_errlog_15-2.2-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 15 postgresql-15-pg-dbms-errlog postgresql-15-pg-dbms-errlog_2.4-1PGSTY~bookworm_amd64.deb pigsty 2.4 62.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-dbms-errlog/postgresql-15-pg-dbms-errlog_2.4-1PGSTY~bookworm_amd64.deb
@@ -232,14 +320,14 @@ apt install -y postgresql-15-pg-dbms-errlog   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pg_dbms_errlog';
+shared_preload_libraries = 'pg_dbms_errlog'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_dbms_errlog;
+CREATE EXTENSION "pg_dbms_errlog";
 ```
 
 ## 用法

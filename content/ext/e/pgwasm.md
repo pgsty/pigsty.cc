@@ -200,7 +200,7 @@ apt install -y postgresql-15-pgwasm   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pgwasm;
+CREATE EXTENSION "pgwasm";
 ```
 
 ## 用法

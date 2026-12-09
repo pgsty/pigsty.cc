@@ -55,10 +55,10 @@ weight: 9290
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 2.0 3 | AVAIL PGDG 2.0 3 | AVAIL PGDG 2.0 3 | AVAIL PGDG 2.0 3 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 2.0 3 | AVAIL PGDG 2.0 3 | AVAIL PGDG 2.0 3 | AVAIL PGDG 2.0 3 |
-| el9.x86_64 | AVAIL PGDG 2.0 1 | AVAIL PGDG 2.0 1 | AVAIL PGDG 2.0 1 | AVAIL PGDG 2.0 1 | AVAIL PGDG 2.0 1 |
-| el9.aarch64 | AVAIL PGDG 2.0 1 | AVAIL PGDG 2.0 1 | AVAIL PGDG 2.0 1 | AVAIL PGDG 2.0 1 | AVAIL PGDG 2.0 1 |
-| el10.x86_64 | AVAIL PGDG 2.0 1 | AVAIL PGDG 2.0 1 | AVAIL PGDG 2.0 1 | AVAIL PGDG 2.0 1 | AVAIL PGDG 2.0 1 |
-| el10.aarch64 | AVAIL PGDG 2.0 1 | AVAIL PGDG 2.0 6 | AVAIL PGDG 2.0 6 | AVAIL PGDG 2.0 6 | AVAIL PGDG 2.0 6 |
+| el9.x86_64 | AVAIL PGDG 2.0 3 | AVAIL PGDG 2.0 8 | AVAIL PGDG 2.0 8 | AVAIL PGDG 2.0 8 | AVAIL PGDG 2.0 8 |
+| el9.aarch64 | AVAIL PGDG 2.0 3 | AVAIL PGDG 2.0 8 | AVAIL PGDG 2.0 8 | AVAIL PGDG 2.0 8 | AVAIL PGDG 2.0 8 |
+| el10.x86_64 | AVAIL PGDG 2.0 3 | AVAIL PGDG 2.0 8 | AVAIL PGDG 2.0 8 | AVAIL PGDG 2.0 8 | AVAIL PGDG 2.0 8 |
+| el10.aarch64 | AVAIL PGDG 2.0 3 | AVAIL PGDG 2.0 8 | AVAIL PGDG 2.0 8 | AVAIL PGDG 2.0 8 | AVAIL PGDG 2.0 8 |
 | d12.x86_64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
 | d12.aarch64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
 | d13.x86_64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
@@ -70,9 +70,17 @@ weight: 9290
 | u26.x86_64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
 | u26.aarch64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
 @ el9.x86_64 19 pg_utl_smtp_19 pg_utl_smtp_19-2.0-2PGDG.rhel9.9.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_utl_smtp_19-2.0-2PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 19 pg_utl_smtp_19 pg_utl_smtp_19-2.0-2PGDG.rhel9.8.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_utl_smtp_19-2.0-2PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 19 pg_utl_smtp_19 pg_utl_smtp_19-2.0-2PGDG.rhel9.7.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_utl_smtp_19-2.0-2PGDG.rhel9.7.noarch.rpm
 @ el9.aarch64 19 pg_utl_smtp_19 pg_utl_smtp_19-2.0-2PGDG.rhel9.9.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_utl_smtp_19-2.0-2PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 19 pg_utl_smtp_19 pg_utl_smtp_19-2.0-2PGDG.rhel9.8.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_utl_smtp_19-2.0-2PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 19 pg_utl_smtp_19 pg_utl_smtp_19-2.0-2PGDG.rhel9.7.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_utl_smtp_19-2.0-2PGDG.rhel9.7.noarch.rpm
 @ el10.x86_64 19 pg_utl_smtp_19 pg_utl_smtp_19-2.0-2PGDG.rhel10.3.noarch.rpm pgdg 2.0 19.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_utl_smtp_19-2.0-2PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 19 pg_utl_smtp_19 pg_utl_smtp_19-2.0-2PGDG.rhel10.2.noarch.rpm pgdg 2.0 19.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_utl_smtp_19-2.0-2PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 19 pg_utl_smtp_19 pg_utl_smtp_19-2.0-2PGDG.rhel10.1.noarch.rpm pgdg 2.0 19.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_utl_smtp_19-2.0-2PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 19 pg_utl_smtp_19 pg_utl_smtp_19-2.0-2PGDG.rhel10.3.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_utl_smtp_19-2.0-2PGDG.rhel10.3.noarch.rpm
+@ el10.aarch64 19 pg_utl_smtp_19 pg_utl_smtp_19-2.0-2PGDG.rhel10.2.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_utl_smtp_19-2.0-2PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 19 pg_utl_smtp_19 pg_utl_smtp_19-2.0-2PGDG.rhel10.1.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_utl_smtp_19-2.0-2PGDG.rhel10.1.noarch.rpm
 @ d12.x86_64 19 postgresql-19-utl-smtp postgresql-19-utl-smtp_2.0.0-1PGSTY~bookworm_all.deb pigsty 2.0.0 14.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-utl-smtp/postgresql-19-utl-smtp_2.0.0-1PGSTY~bookworm_all.deb
 @ d12.aarch64 19 postgresql-19-utl-smtp postgresql-19-utl-smtp_2.0.0-1PGSTY~bookworm_all.deb pigsty 2.0.0 14.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-utl-smtp/postgresql-19-utl-smtp_2.0.0-1PGSTY~bookworm_all.deb
 @ d13.x86_64 19 postgresql-19-utl-smtp postgresql-19-utl-smtp_2.0.0-1PGSTY~trixie_all.deb pigsty 2.0.0 14.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-utl-smtp/postgresql-19-utl-smtp_2.0.0-1PGSTY~trixie_all.deb
@@ -90,11 +98,34 @@ weight: 9290
 @ el8.aarch64 18 pg_utl_smtp_18 pg_utl_smtp_18-2.0-1PGDG.rhel8.10.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_utl_smtp_18-2.0-1PGDG.rhel8.10.noarch.rpm
 @ el8.aarch64 18 pg_utl_smtp_18 pg_utl_smtp_18-1.0-2PGDG.rhel8.10.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_utl_smtp_18-1.0-2PGDG.rhel8.10.noarch.rpm
 @ el9.x86_64 18 pg_utl_smtp_18 pg_utl_smtp_18-2.0-2PGDG.rhel9.9.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_utl_smtp_18-2.0-2PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 18 pg_utl_smtp_18 pg_utl_smtp_18-2.0-2PGDG.rhel9.8.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_utl_smtp_18-2.0-2PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 18 pg_utl_smtp_18 pg_utl_smtp_18-2.0-2PGDG.rhel9.7.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_utl_smtp_18-2.0-2PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 18 pg_utl_smtp_18 pg_utl_smtp_18-2.0-1PGDG.rhel9.8.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_utl_smtp_18-2.0-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 18 pg_utl_smtp_18 pg_utl_smtp_18-2.0-1PGDG.rhel9.7.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_utl_smtp_18-2.0-1PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 18 pg_utl_smtp_18 pg_utl_smtp_18-1.0-2PGDG.rhel9.8.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_utl_smtp_18-1.0-2PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 18 pg_utl_smtp_18 pg_utl_smtp_18-1.0-2PGDG.rhel9.7.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_utl_smtp_18-1.0-2PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 18 pg_utl_smtp_18 pg_utl_smtp_18-1.0-2PGDG.rhel9.6.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_utl_smtp_18-1.0-2PGDG.rhel9.6.noarch.rpm
 @ el9.aarch64 18 pg_utl_smtp_18 pg_utl_smtp_18-2.0-2PGDG.rhel9.9.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_utl_smtp_18-2.0-2PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 18 pg_utl_smtp_18 pg_utl_smtp_18-2.0-2PGDG.rhel9.8.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_utl_smtp_18-2.0-2PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 18 pg_utl_smtp_18 pg_utl_smtp_18-2.0-2PGDG.rhel9.7.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_utl_smtp_18-2.0-2PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 18 pg_utl_smtp_18 pg_utl_smtp_18-2.0-1PGDG.rhel9.8.noarch.rpm pgdg 2.0 19.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_utl_smtp_18-2.0-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 18 pg_utl_smtp_18 pg_utl_smtp_18-2.0-1PGDG.rhel9.7.noarch.rpm pgdg 2.0 19.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_utl_smtp_18-2.0-1PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 18 pg_utl_smtp_18 pg_utl_smtp_18-1.0-2PGDG.rhel9.8.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_utl_smtp_18-1.0-2PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 18 pg_utl_smtp_18 pg_utl_smtp_18-1.0-2PGDG.rhel9.7.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_utl_smtp_18-1.0-2PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 18 pg_utl_smtp_18 pg_utl_smtp_18-1.0-2PGDG.rhel9.6.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_utl_smtp_18-1.0-2PGDG.rhel9.6.noarch.rpm
 @ el10.x86_64 18 pg_utl_smtp_18 pg_utl_smtp_18-2.0-2PGDG.rhel10.3.noarch.rpm pgdg 2.0 19.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_utl_smtp_18-2.0-2PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 18 pg_utl_smtp_18 pg_utl_smtp_18-2.0-2PGDG.rhel10.2.noarch.rpm pgdg 2.0 19.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_utl_smtp_18-2.0-2PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 18 pg_utl_smtp_18 pg_utl_smtp_18-2.0-2PGDG.rhel10.1.noarch.rpm pgdg 2.0 19.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_utl_smtp_18-2.0-2PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 18 pg_utl_smtp_18 pg_utl_smtp_18-2.0-1PGDG.rhel10.2.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_utl_smtp_18-2.0-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 18 pg_utl_smtp_18 pg_utl_smtp_18-2.0-1PGDG.rhel10.1.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_utl_smtp_18-2.0-1PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 18 pg_utl_smtp_18 pg_utl_smtp_18-1.0-2PGDG.rhel10.2.noarch.rpm pgdg 1.0 12.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_utl_smtp_18-1.0-2PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 18 pg_utl_smtp_18 pg_utl_smtp_18-1.0-2PGDG.rhel10.1.noarch.rpm pgdg 1.0 12.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_utl_smtp_18-1.0-2PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 18 pg_utl_smtp_18 pg_utl_smtp_18-1.0-2PGDG.rhel10.0.noarch.rpm pgdg 1.0 12.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_utl_smtp_18-1.0-2PGDG.rhel10.0.noarch.rpm
 @ el10.aarch64 18 pg_utl_smtp_18 pg_utl_smtp_18-2.0-2PGDG.rhel10.3.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_utl_smtp_18-2.0-2PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 18 pg_utl_smtp_18 pg_utl_smtp_18-2.0-2PGDG.rhel10.2.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_utl_smtp_18-2.0-2PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 18 pg_utl_smtp_18 pg_utl_smtp_18-2.0-2PGDG.rhel10.1.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_utl_smtp_18-2.0-2PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 18 pg_utl_smtp_18 pg_utl_smtp_18-2.0-1PGDG.rhel10.2.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_utl_smtp_18-2.0-1PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 18 pg_utl_smtp_18 pg_utl_smtp_18-2.0-1PGDG.rhel10.1.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_utl_smtp_18-2.0-1PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 18 pg_utl_smtp_18 pg_utl_smtp_18-1.0-2PGDG.rhel10.2.noarch.rpm pgdg 1.0 12.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_utl_smtp_18-1.0-2PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 18 pg_utl_smtp_18 pg_utl_smtp_18-1.0-2PGDG.rhel10.1.noarch.rpm pgdg 1.0 12.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_utl_smtp_18-1.0-2PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 18 pg_utl_smtp_18 pg_utl_smtp_18-1.0-2PGDG.rhel10.0.noarch.rpm pgdg 1.0 12.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_utl_smtp_18-1.0-2PGDG.rhel10.0.noarch.rpm
@@ -115,11 +146,34 @@ weight: 9290
 @ el8.aarch64 17 pg_utl_smtp_17 pg_utl_smtp_17-2.0-1PGDG.rhel8.10.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_utl_smtp_17-2.0-1PGDG.rhel8.10.noarch.rpm
 @ el8.aarch64 17 pg_utl_smtp_17 pg_utl_smtp_17-1.0-2PGDG.rhel8.10.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_utl_smtp_17-1.0-2PGDG.rhel8.10.noarch.rpm
 @ el9.x86_64 17 pg_utl_smtp_17 pg_utl_smtp_17-2.0-2PGDG.rhel9.9.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_utl_smtp_17-2.0-2PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 17 pg_utl_smtp_17 pg_utl_smtp_17-2.0-2PGDG.rhel9.8.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_utl_smtp_17-2.0-2PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 17 pg_utl_smtp_17 pg_utl_smtp_17-2.0-2PGDG.rhel9.7.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_utl_smtp_17-2.0-2PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 17 pg_utl_smtp_17 pg_utl_smtp_17-2.0-1PGDG.rhel9.8.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_utl_smtp_17-2.0-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 17 pg_utl_smtp_17 pg_utl_smtp_17-2.0-1PGDG.rhel9.7.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_utl_smtp_17-2.0-1PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 17 pg_utl_smtp_17 pg_utl_smtp_17-1.0-2PGDG.rhel9.8.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_utl_smtp_17-1.0-2PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 17 pg_utl_smtp_17 pg_utl_smtp_17-1.0-2PGDG.rhel9.7.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_utl_smtp_17-1.0-2PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 17 pg_utl_smtp_17 pg_utl_smtp_17-1.0-2PGDG.rhel9.6.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_utl_smtp_17-1.0-2PGDG.rhel9.6.noarch.rpm
 @ el9.aarch64 17 pg_utl_smtp_17 pg_utl_smtp_17-2.0-2PGDG.rhel9.9.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_utl_smtp_17-2.0-2PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 17 pg_utl_smtp_17 pg_utl_smtp_17-2.0-2PGDG.rhel9.8.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_utl_smtp_17-2.0-2PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 17 pg_utl_smtp_17 pg_utl_smtp_17-2.0-2PGDG.rhel9.7.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_utl_smtp_17-2.0-2PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 17 pg_utl_smtp_17 pg_utl_smtp_17-2.0-1PGDG.rhel9.8.noarch.rpm pgdg 2.0 19.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_utl_smtp_17-2.0-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 17 pg_utl_smtp_17 pg_utl_smtp_17-2.0-1PGDG.rhel9.7.noarch.rpm pgdg 2.0 19.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_utl_smtp_17-2.0-1PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 17 pg_utl_smtp_17 pg_utl_smtp_17-1.0-2PGDG.rhel9.8.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_utl_smtp_17-1.0-2PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 17 pg_utl_smtp_17 pg_utl_smtp_17-1.0-2PGDG.rhel9.7.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_utl_smtp_17-1.0-2PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 17 pg_utl_smtp_17 pg_utl_smtp_17-1.0-2PGDG.rhel9.6.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_utl_smtp_17-1.0-2PGDG.rhel9.6.noarch.rpm
 @ el10.x86_64 17 pg_utl_smtp_17 pg_utl_smtp_17-2.0-2PGDG.rhel10.3.noarch.rpm pgdg 2.0 19.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_utl_smtp_17-2.0-2PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 17 pg_utl_smtp_17 pg_utl_smtp_17-2.0-2PGDG.rhel10.2.noarch.rpm pgdg 2.0 19.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_utl_smtp_17-2.0-2PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 17 pg_utl_smtp_17 pg_utl_smtp_17-2.0-2PGDG.rhel10.1.noarch.rpm pgdg 2.0 19.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_utl_smtp_17-2.0-2PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 17 pg_utl_smtp_17 pg_utl_smtp_17-2.0-1PGDG.rhel10.2.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_utl_smtp_17-2.0-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 17 pg_utl_smtp_17 pg_utl_smtp_17-2.0-1PGDG.rhel10.1.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_utl_smtp_17-2.0-1PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 17 pg_utl_smtp_17 pg_utl_smtp_17-1.0-2PGDG.rhel10.2.noarch.rpm pgdg 1.0 12.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_utl_smtp_17-1.0-2PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 17 pg_utl_smtp_17 pg_utl_smtp_17-1.0-2PGDG.rhel10.1.noarch.rpm pgdg 1.0 12.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_utl_smtp_17-1.0-2PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 17 pg_utl_smtp_17 pg_utl_smtp_17-1.0-2PGDG.rhel10.0.noarch.rpm pgdg 1.0 12.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_utl_smtp_17-1.0-2PGDG.rhel10.0.noarch.rpm
 @ el10.aarch64 17 pg_utl_smtp_17 pg_utl_smtp_17-2.0-2PGDG.rhel10.3.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_utl_smtp_17-2.0-2PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 17 pg_utl_smtp_17 pg_utl_smtp_17-2.0-2PGDG.rhel10.2.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_utl_smtp_17-2.0-2PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 17 pg_utl_smtp_17 pg_utl_smtp_17-2.0-2PGDG.rhel10.1.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_utl_smtp_17-2.0-2PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 17 pg_utl_smtp_17 pg_utl_smtp_17-2.0-1PGDG.rhel10.2.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_utl_smtp_17-2.0-1PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 17 pg_utl_smtp_17 pg_utl_smtp_17-2.0-1PGDG.rhel10.1.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_utl_smtp_17-2.0-1PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 17 pg_utl_smtp_17 pg_utl_smtp_17-1.0-2PGDG.rhel10.2.noarch.rpm pgdg 1.0 12.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_utl_smtp_17-1.0-2PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 17 pg_utl_smtp_17 pg_utl_smtp_17-1.0-2PGDG.rhel10.1.noarch.rpm pgdg 1.0 12.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_utl_smtp_17-1.0-2PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 17 pg_utl_smtp_17 pg_utl_smtp_17-1.0-2PGDG.rhel10.0.noarch.rpm pgdg 1.0 12.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_utl_smtp_17-1.0-2PGDG.rhel10.0.noarch.rpm
@@ -140,11 +194,34 @@ weight: 9290
 @ el8.aarch64 16 pg_utl_smtp_16 pg_utl_smtp_16-2.0-1PGDG.rhel8.10.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_utl_smtp_16-2.0-1PGDG.rhel8.10.noarch.rpm
 @ el8.aarch64 16 pg_utl_smtp_16 pg_utl_smtp_16-1.0-2PGDG.rhel8.10.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_utl_smtp_16-1.0-2PGDG.rhel8.10.noarch.rpm
 @ el9.x86_64 16 pg_utl_smtp_16 pg_utl_smtp_16-2.0-2PGDG.rhel9.9.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_utl_smtp_16-2.0-2PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 16 pg_utl_smtp_16 pg_utl_smtp_16-2.0-2PGDG.rhel9.8.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_utl_smtp_16-2.0-2PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 16 pg_utl_smtp_16 pg_utl_smtp_16-2.0-2PGDG.rhel9.7.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_utl_smtp_16-2.0-2PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 16 pg_utl_smtp_16 pg_utl_smtp_16-2.0-1PGDG.rhel9.8.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_utl_smtp_16-2.0-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 16 pg_utl_smtp_16 pg_utl_smtp_16-2.0-1PGDG.rhel9.7.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_utl_smtp_16-2.0-1PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 16 pg_utl_smtp_16 pg_utl_smtp_16-1.0-2PGDG.rhel9.8.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_utl_smtp_16-1.0-2PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 16 pg_utl_smtp_16 pg_utl_smtp_16-1.0-2PGDG.rhel9.7.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_utl_smtp_16-1.0-2PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 16 pg_utl_smtp_16 pg_utl_smtp_16-1.0-2PGDG.rhel9.6.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_utl_smtp_16-1.0-2PGDG.rhel9.6.noarch.rpm
 @ el9.aarch64 16 pg_utl_smtp_16 pg_utl_smtp_16-2.0-2PGDG.rhel9.9.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_utl_smtp_16-2.0-2PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 16 pg_utl_smtp_16 pg_utl_smtp_16-2.0-2PGDG.rhel9.8.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_utl_smtp_16-2.0-2PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 16 pg_utl_smtp_16 pg_utl_smtp_16-2.0-2PGDG.rhel9.7.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_utl_smtp_16-2.0-2PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 16 pg_utl_smtp_16 pg_utl_smtp_16-2.0-1PGDG.rhel9.8.noarch.rpm pgdg 2.0 19.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_utl_smtp_16-2.0-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 16 pg_utl_smtp_16 pg_utl_smtp_16-2.0-1PGDG.rhel9.7.noarch.rpm pgdg 2.0 19.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_utl_smtp_16-2.0-1PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 16 pg_utl_smtp_16 pg_utl_smtp_16-1.0-2PGDG.rhel9.8.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_utl_smtp_16-1.0-2PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 16 pg_utl_smtp_16 pg_utl_smtp_16-1.0-2PGDG.rhel9.7.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_utl_smtp_16-1.0-2PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 16 pg_utl_smtp_16 pg_utl_smtp_16-1.0-2PGDG.rhel9.6.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_utl_smtp_16-1.0-2PGDG.rhel9.6.noarch.rpm
 @ el10.x86_64 16 pg_utl_smtp_16 pg_utl_smtp_16-2.0-2PGDG.rhel10.3.noarch.rpm pgdg 2.0 19.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_utl_smtp_16-2.0-2PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 16 pg_utl_smtp_16 pg_utl_smtp_16-2.0-2PGDG.rhel10.2.noarch.rpm pgdg 2.0 19.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_utl_smtp_16-2.0-2PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 16 pg_utl_smtp_16 pg_utl_smtp_16-2.0-2PGDG.rhel10.1.noarch.rpm pgdg 2.0 19.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_utl_smtp_16-2.0-2PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 16 pg_utl_smtp_16 pg_utl_smtp_16-2.0-1PGDG.rhel10.2.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_utl_smtp_16-2.0-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 16 pg_utl_smtp_16 pg_utl_smtp_16-2.0-1PGDG.rhel10.1.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_utl_smtp_16-2.0-1PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 16 pg_utl_smtp_16 pg_utl_smtp_16-1.0-2PGDG.rhel10.2.noarch.rpm pgdg 1.0 12.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_utl_smtp_16-1.0-2PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 16 pg_utl_smtp_16 pg_utl_smtp_16-1.0-2PGDG.rhel10.1.noarch.rpm pgdg 1.0 12.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_utl_smtp_16-1.0-2PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 16 pg_utl_smtp_16 pg_utl_smtp_16-1.0-2PGDG.rhel10.0.noarch.rpm pgdg 1.0 12.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_utl_smtp_16-1.0-2PGDG.rhel10.0.noarch.rpm
 @ el10.aarch64 16 pg_utl_smtp_16 pg_utl_smtp_16-2.0-2PGDG.rhel10.3.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_utl_smtp_16-2.0-2PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 16 pg_utl_smtp_16 pg_utl_smtp_16-2.0-2PGDG.rhel10.2.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_utl_smtp_16-2.0-2PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 16 pg_utl_smtp_16 pg_utl_smtp_16-2.0-2PGDG.rhel10.1.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_utl_smtp_16-2.0-2PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 16 pg_utl_smtp_16 pg_utl_smtp_16-2.0-1PGDG.rhel10.2.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_utl_smtp_16-2.0-1PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 16 pg_utl_smtp_16 pg_utl_smtp_16-2.0-1PGDG.rhel10.1.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_utl_smtp_16-2.0-1PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 16 pg_utl_smtp_16 pg_utl_smtp_16-1.0-2PGDG.rhel10.2.noarch.rpm pgdg 1.0 12.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_utl_smtp_16-1.0-2PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 16 pg_utl_smtp_16 pg_utl_smtp_16-1.0-2PGDG.rhel10.1.noarch.rpm pgdg 1.0 12.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_utl_smtp_16-1.0-2PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 16 pg_utl_smtp_16 pg_utl_smtp_16-1.0-2PGDG.rhel10.0.noarch.rpm pgdg 1.0 12.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_utl_smtp_16-1.0-2PGDG.rhel10.0.noarch.rpm
@@ -165,11 +242,34 @@ weight: 9290
 @ el8.aarch64 15 pg_utl_smtp_15 pg_utl_smtp_15-2.0-1PGDG.rhel8.10.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_utl_smtp_15-2.0-1PGDG.rhel8.10.noarch.rpm
 @ el8.aarch64 15 pg_utl_smtp_15 pg_utl_smtp_15-1.0-2PGDG.rhel8.10.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_utl_smtp_15-1.0-2PGDG.rhel8.10.noarch.rpm
 @ el9.x86_64 15 pg_utl_smtp_15 pg_utl_smtp_15-2.0-2PGDG.rhel9.9.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_utl_smtp_15-2.0-2PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 15 pg_utl_smtp_15 pg_utl_smtp_15-2.0-2PGDG.rhel9.8.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_utl_smtp_15-2.0-2PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 15 pg_utl_smtp_15 pg_utl_smtp_15-2.0-2PGDG.rhel9.7.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_utl_smtp_15-2.0-2PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 15 pg_utl_smtp_15 pg_utl_smtp_15-2.0-1PGDG.rhel9.8.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_utl_smtp_15-2.0-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 15 pg_utl_smtp_15 pg_utl_smtp_15-2.0-1PGDG.rhel9.7.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_utl_smtp_15-2.0-1PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 15 pg_utl_smtp_15 pg_utl_smtp_15-1.0-2PGDG.rhel9.8.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_utl_smtp_15-1.0-2PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 15 pg_utl_smtp_15 pg_utl_smtp_15-1.0-2PGDG.rhel9.7.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_utl_smtp_15-1.0-2PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 15 pg_utl_smtp_15 pg_utl_smtp_15-1.0-2PGDG.rhel9.6.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_utl_smtp_15-1.0-2PGDG.rhel9.6.noarch.rpm
 @ el9.aarch64 15 pg_utl_smtp_15 pg_utl_smtp_15-2.0-2PGDG.rhel9.9.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_utl_smtp_15-2.0-2PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 15 pg_utl_smtp_15 pg_utl_smtp_15-2.0-2PGDG.rhel9.8.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_utl_smtp_15-2.0-2PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 15 pg_utl_smtp_15 pg_utl_smtp_15-2.0-2PGDG.rhel9.7.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_utl_smtp_15-2.0-2PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 15 pg_utl_smtp_15 pg_utl_smtp_15-2.0-1PGDG.rhel9.8.noarch.rpm pgdg 2.0 19.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_utl_smtp_15-2.0-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 15 pg_utl_smtp_15 pg_utl_smtp_15-2.0-1PGDG.rhel9.7.noarch.rpm pgdg 2.0 19.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_utl_smtp_15-2.0-1PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 15 pg_utl_smtp_15 pg_utl_smtp_15-1.0-2PGDG.rhel9.8.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_utl_smtp_15-1.0-2PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 15 pg_utl_smtp_15 pg_utl_smtp_15-1.0-2PGDG.rhel9.7.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_utl_smtp_15-1.0-2PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 15 pg_utl_smtp_15 pg_utl_smtp_15-1.0-2PGDG.rhel9.6.noarch.rpm pgdg 1.0 12.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_utl_smtp_15-1.0-2PGDG.rhel9.6.noarch.rpm
 @ el10.x86_64 15 pg_utl_smtp_15 pg_utl_smtp_15-2.0-2PGDG.rhel10.3.noarch.rpm pgdg 2.0 19.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_utl_smtp_15-2.0-2PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 15 pg_utl_smtp_15 pg_utl_smtp_15-2.0-2PGDG.rhel10.2.noarch.rpm pgdg 2.0 19.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_utl_smtp_15-2.0-2PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 15 pg_utl_smtp_15 pg_utl_smtp_15-2.0-2PGDG.rhel10.1.noarch.rpm pgdg 2.0 19.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_utl_smtp_15-2.0-2PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 15 pg_utl_smtp_15 pg_utl_smtp_15-2.0-1PGDG.rhel10.2.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_utl_smtp_15-2.0-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 15 pg_utl_smtp_15 pg_utl_smtp_15-2.0-1PGDG.rhel10.1.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_utl_smtp_15-2.0-1PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 15 pg_utl_smtp_15 pg_utl_smtp_15-1.0-2PGDG.rhel10.2.noarch.rpm pgdg 1.0 12.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_utl_smtp_15-1.0-2PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 15 pg_utl_smtp_15 pg_utl_smtp_15-1.0-2PGDG.rhel10.1.noarch.rpm pgdg 1.0 12.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_utl_smtp_15-1.0-2PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 15 pg_utl_smtp_15 pg_utl_smtp_15-1.0-2PGDG.rhel10.0.noarch.rpm pgdg 1.0 12.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_utl_smtp_15-1.0-2PGDG.rhel10.0.noarch.rpm
 @ el10.aarch64 15 pg_utl_smtp_15 pg_utl_smtp_15-2.0-2PGDG.rhel10.3.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_utl_smtp_15-2.0-2PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 15 pg_utl_smtp_15 pg_utl_smtp_15-2.0-2PGDG.rhel10.2.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_utl_smtp_15-2.0-2PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 15 pg_utl_smtp_15 pg_utl_smtp_15-2.0-2PGDG.rhel10.1.noarch.rpm pgdg 2.0 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_utl_smtp_15-2.0-2PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 15 pg_utl_smtp_15 pg_utl_smtp_15-2.0-1PGDG.rhel10.2.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_utl_smtp_15-2.0-1PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 15 pg_utl_smtp_15 pg_utl_smtp_15-2.0-1PGDG.rhel10.1.noarch.rpm pgdg 2.0 19.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_utl_smtp_15-2.0-1PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 15 pg_utl_smtp_15 pg_utl_smtp_15-1.0-2PGDG.rhel10.2.noarch.rpm pgdg 1.0 12.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_utl_smtp_15-1.0-2PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 15 pg_utl_smtp_15 pg_utl_smtp_15-1.0-2PGDG.rhel10.1.noarch.rpm pgdg 1.0 12.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_utl_smtp_15-1.0-2PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 15 pg_utl_smtp_15 pg_utl_smtp_15-1.0-2PGDG.rhel10.0.noarch.rpm pgdg 1.0 12.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_utl_smtp_15-1.0-2PGDG.rhel10.0.noarch.rpm
@@ -236,7 +336,7 @@ apt install -y postgresql-15-utl-smtp   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_utl_smtp CASCADE;  -- 依赖: plperlu
+CREATE EXTENSION "pg_utl_smtp" CASCADE;  -- 依赖: plperlu
 ```
 
 ## 用法

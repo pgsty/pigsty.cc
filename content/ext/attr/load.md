@@ -5,7 +5,7 @@ description: "需要动态加载的 PostgreSQL 扩展"
 weight: 10
 ---
 
-以下 **138** 个扩展需要在 [`shared_preload_libraries`](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES) 中动态加载，才能正常使用。
+以下 **137** 个扩展需要在 [`shared_preload_libraries`](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES) 中动态加载，才能正常使用。
 
 也就是说，您需要修改 PostgreSQL 配置文件 `postgresql.conf` 中的 [`shared_preload_libraries`](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES) 参数，将扩展的库名添加进去，然后重启数据库才能生效。
 
@@ -64,7 +64,6 @@ weight: 10
 | [`pg_regresql`](/ext/e/pg_regresql) | `pg_regresql` | 用 pg_class 统计信息替代物理文件大小参与查询规划 |
 | [`pglite_fusion`](/ext/e/pglite_fusion) | `pglite_fusion` | 在PG表中嵌入SQLite数据库作为数据类型 |
 | [`pg_net`](/ext/e/pg_net) | `pg_net` | 用 SQL 进行异步非阻塞HTTP/HTTPS 请求的扩展 (supabase) |
-| [`pgx_ulid`](/ext/e/pgx_ulid) | `pgx_ulid` | ULID数据类型与函数 |
 | [`pg_rewrite`](/ext/e/pg_rewrite) | `pg_rewrite` | 在线重写整表，不阻塞读写 |
 | [`pg_query_rewrite`](/ext/e/pg_query_rewrite) | `pg_query_rewrite` | 按预定义规则将指定 SQL 语句转换为另一条 SQL 语句 |
 | [`pg_squeeze`](/ext/e/pg_squeeze) | `pg_squeeze` | 从关系中删除未使用空间 |
@@ -122,7 +121,7 @@ weight: 10
 | [`pg_command_fw`](/ext/e/pg_command_fw) | `pg_command_fw` | PostgreSQL 的 DDL 与 utility 命令防火墙 |
 | [`noset`](/ext/e/noset) | `noset` | 阻止非超级用户使用SET/RESET设置变量 |
 | [`block_copy_command`](/ext/e/block_copy_command) | `block_copy_command` | 通过可配置的 ProcessUtility hook 阻止 COPY 命令 |
-| [`pg_kpart`](/ext/e/pg_kpart) | `pg_kpart` | 拒绝未使用分区键的全分区扫描查询 |
+| [`pg_kpart`](/ext/e/pg_kpart) | `pg_kpart` | 防止全分区扫描并限制创建分区的时间窗口 |
 | [`pg_agent_gate`](/ext/e/pg_agent_gate) | `pg_agent_gate` | 为 Agent 数据库角色提供 SQL 提议、校验、受控执行与人工审批。 |
 | [`pg_tde`](/ext/e/pg_tde) | `pg_tde` | Percona 透明加密存储引擎 |
 | [`pg_vault_tde`](/ext/e/pg_vault_tde) | `pg_vault_tde` | 通过自定义表与索引访问方法为 PostgreSQL 提供透明数据加密 |

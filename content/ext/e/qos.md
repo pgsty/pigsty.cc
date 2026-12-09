@@ -200,14 +200,14 @@ apt install -y postgresql-15-qos   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'qos';
+shared_preload_libraries = 'qos'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION qos;
+CREATE EXTENSION "qos";
 ```
 
 ## 用法

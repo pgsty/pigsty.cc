@@ -199,7 +199,7 @@ apt install -y postgresql-15-pg-xenophile   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_xenophile CASCADE;  -- 依赖: hstore
+CREATE EXTENSION "pg_xenophile" CASCADE;  -- 依赖: hstore
 ```
 
 

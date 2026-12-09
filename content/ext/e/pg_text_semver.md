@@ -197,7 +197,7 @@ apt install -y postgresql-15-pg-text-semver   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_text_semver;
+CREATE EXTENSION "pg_text_semver";
 ```
 
 

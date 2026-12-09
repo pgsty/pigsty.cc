@@ -11,10 +11,10 @@ weight: 2190
     <div class="ext-card__title">timescale/pg_textsearch</div>
     <div class="ext-card__desc">https://github.com/timescale/pg_textsearch</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_textsearch-1.6.0.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_textsearch-1.6.1.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">pg_textsearch-1.6.0.tar.gz</div>
-    <div class="ext-card__desc">pg_textsearch-1.6.0.tar.gz</div>
+    <div class="ext-card__title">pg_textsearch-1.6.1.tar.gz</div>
+    <div class="ext-card__desc">pg_textsearch-1.6.1.tar.gz</div>
   </a>
 </div>
 
@@ -25,7 +25,7 @@ weight: 2190
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`pg_textsearch`**](/ext/e/pg_textsearch) | `1.6.0` | <a class="ext-badge ext-badge--cate fts" href="/ext/cate/fts">FTS</a> | <a class="ext-badge ext-badge--license postgresql" href="/ext/license#postgresql">PostgreSQL</a> | <a class="ext-badge ext-badge--lang c" href="/ext/language#c">C</a> |
+| [**`pg_textsearch`**](/ext/e/pg_textsearch) | `1.6.1` | <a class="ext-badge ext-badge--cate fts" href="/ext/cate/fts">FTS</a> | <a class="ext-badge ext-badge--license postgresql" href="/ext/license#postgresql">PostgreSQL</a> | <a class="ext-badge ext-badge--lang c" href="/ext/language#c">C</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -38,113 +38,195 @@ weight: 2190
 {.ext-table .ext-table--rel}
 
 
-> bm25 conflicts with pg_search/vchord_bm25; optional compaction needs pg_durable>=0.2.8; PG19 experimental.
+> bm25 conflicts with pg_search/vchord_bm25; optional compaction needs pg_durable>=0.2.8.
 
 
 ## 版本
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#fts) | <a class="ext-badge ext-badge--repo mixed" href="/ext/repo#mixed">MIXED</a> | `1.6.0` | {{< pgvers "19,18,17" >}} | `pg_textsearch` | - |
-| [**RPM**](/ext/rpm#fts) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `1.6.0` | {{< pgvers "19,18,17" >}} | `pg_textsearch_$v` | - |
-| [**DEB**](/ext/deb#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.6.0` | {{< pgvers "19,18,17" >}} | `postgresql-$v-textsearch` | - |
+| [**EXT**](/ext/list#fts) | <a class="ext-badge ext-badge--repo mixed" href="/ext/repo#mixed">MIXED</a> | `1.6.1` | {{< pgvers "19,18,17" >}} | `pg_textsearch` | - |
+| [**RPM**](/ext/rpm#fts) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `1.6.1` | {{< pgvers "19,18,17" >}} | `pg_textsearch_$v` | - |
+| [**DEB**](/ext/deb#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.6.1` | {{< pgvers "19,18,17" >}} | `postgresql-$v-textsearch` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
 | **OS / PG** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.6.0 4 | AVAIL PGDG 1.6.0 4 | N/A PGDG - 0 | N/A PGDG - 0 |
-| el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.6.0 4 | AVAIL PGDG 1.6.0 4 | N/A PGDG - 0 | N/A PGDG - 0 |
-| el9.x86_64 | AVAIL PGDG 1.6.0 2 | AVAIL PGDG 1.6.0 2 | AVAIL PGDG 1.6.0 2 | N/A PGDG - 0 | N/A PGDG - 0 |
-| el9.aarch64 | AVAIL PGDG 1.6.0 2 | AVAIL PGDG 1.6.0 2 | AVAIL PGDG 1.6.0 2 | N/A PGDG - 0 | N/A PGDG - 0 |
-| el10.x86_64 | AVAIL PGDG 1.6.0 2 | AVAIL PGDG 1.6.0 2 | AVAIL PGDG 1.6.0 2 | N/A PGDG - 0 | N/A PGDG - 0 |
-| el10.aarch64 | AVAIL PGDG 1.6.0 2 | AVAIL PGDG 1.6.0 5 | AVAIL PGDG 1.6.0 5 | N/A PGDG - 0 | N/A PGDG - 0 |
-| d12.x86_64 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d12.aarch64 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d13.x86_64 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d13.aarch64 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u22.x86_64 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u22.aarch64 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u24.x86_64 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u24.aarch64 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u26.x86_64 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u26.aarch64 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.6.1 5 | AVAIL PGDG 1.6.1 5 | N/A PGDG - 0 | N/A PGDG - 0 |
+| el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.6.1 5 | AVAIL PGDG 1.6.1 5 | N/A PGDG - 0 | N/A PGDG - 0 |
+| el9.x86_64 | AVAIL PGDG 1.6.1 5 | AVAIL PGDG 1.6.1 11 | AVAIL PGDG 1.6.1 11 | N/A PGDG - 0 | N/A PGDG - 0 |
+| el9.aarch64 | AVAIL PGDG 1.6.1 5 | AVAIL PGDG 1.6.1 11 | AVAIL PGDG 1.6.1 11 | N/A PGDG - 0 | N/A PGDG - 0 |
+| el10.x86_64 | AVAIL PGDG 1.6.1 5 | AVAIL PGDG 1.6.1 11 | AVAIL PGDG 1.6.1 11 | N/A PGDG - 0 | N/A PGDG - 0 |
+| el10.aarch64 | AVAIL PGDG 1.6.1 5 | AVAIL PGDG 1.6.1 11 | AVAIL PGDG 1.6.1 11 | N/A PGDG - 0 | N/A PGDG - 0 |
+| d12.x86_64 | AVAIL PIGSTY 1.6.1 1 | AVAIL PIGSTY 1.6.1 1 | AVAIL PIGSTY 1.6.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d12.aarch64 | AVAIL PIGSTY 1.6.1 1 | AVAIL PIGSTY 1.6.1 1 | AVAIL PIGSTY 1.6.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d13.x86_64 | AVAIL PIGSTY 1.6.1 1 | AVAIL PIGSTY 1.6.1 1 | AVAIL PIGSTY 1.6.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d13.aarch64 | AVAIL PIGSTY 1.6.1 1 | AVAIL PIGSTY 1.6.1 1 | AVAIL PIGSTY 1.6.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u22.x86_64 | AVAIL PIGSTY 1.6.1 1 | AVAIL PIGSTY 1.6.1 1 | AVAIL PIGSTY 1.6.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u22.aarch64 | AVAIL PIGSTY 1.6.1 1 | AVAIL PIGSTY 1.6.1 1 | AVAIL PIGSTY 1.6.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u24.x86_64 | AVAIL PIGSTY 1.6.1 1 | AVAIL PIGSTY 1.6.1 1 | AVAIL PIGSTY 1.6.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u24.aarch64 | AVAIL PIGSTY 1.6.1 1 | AVAIL PIGSTY 1.6.1 1 | AVAIL PIGSTY 1.6.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u26.x86_64 | AVAIL PIGSTY 1.6.1 1 | AVAIL PIGSTY 1.6.1 1 | AVAIL PIGSTY 1.6.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u26.aarch64 | AVAIL PIGSTY 1.6.1 1 | AVAIL PIGSTY 1.6.1 1 | AVAIL PIGSTY 1.6.1 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+@ el9.x86_64 19 pg_textsearch_19 pg_textsearch_19-1.6.1-1PGDG.rhel9.9.x86_64.rpm pgdg 1.6.1 218.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_textsearch_19-1.6.1-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 19 pg_textsearch_19 pg_textsearch_19-1.6.0-1PGDG.rhel9.9.x86_64.rpm pgdg 1.6.0 217.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_textsearch_19-1.6.0-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 pg_textsearch_19 pg_textsearch_19-1.6.0-1PGDG.rhel9.8.x86_64.rpm pgdg 1.6.0 217.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_textsearch_19-1.6.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 pg_textsearch_19 pg_textsearch_19-1.6.0-1PGDG.rhel9.7.x86_64.rpm pgdg 1.6.0 217.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_textsearch_19-1.6.0-1PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 19 pg_textsearch_19 pg_textsearch_19-1.5.1-1PGSTY.el9.x86_64.rpm pigsty 1.5.1 2.0MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_textsearch_19-1.5.1-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_textsearch_19 pg_textsearch_19-1.6.1-1PGDG.rhel9.9.aarch64.rpm pgdg 1.6.1 207.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_textsearch_19-1.6.1-1PGDG.rhel9.9.aarch64.rpm
 @ el9.aarch64 19 pg_textsearch_19 pg_textsearch_19-1.6.0-1PGDG.rhel9.9.aarch64.rpm pgdg 1.6.0 206.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_textsearch_19-1.6.0-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 pg_textsearch_19 pg_textsearch_19-1.6.0-1PGDG.rhel9.8.aarch64.rpm pgdg 1.6.0 206.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_textsearch_19-1.6.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 pg_textsearch_19 pg_textsearch_19-1.6.0-1PGDG.rhel9.7.aarch64.rpm pgdg 1.6.0 206.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_textsearch_19-1.6.0-1PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 19 pg_textsearch_19 pg_textsearch_19-1.5.1-1PGSTY.el9.aarch64.rpm pigsty 1.5.1 2.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_textsearch_19-1.5.1-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_textsearch_19 pg_textsearch_19-1.6.1-1PGDG.rhel10.3.x86_64.rpm pgdg 1.6.1 224.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_textsearch_19-1.6.1-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 19 pg_textsearch_19 pg_textsearch_19-1.6.0-1PGDG.rhel10.3.x86_64.rpm pgdg 1.6.0 224.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_textsearch_19-1.6.0-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 pg_textsearch_19 pg_textsearch_19-1.6.0-1PGDG.rhel10.2.x86_64.rpm pgdg 1.6.0 224.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_textsearch_19-1.6.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 pg_textsearch_19 pg_textsearch_19-1.6.0-1PGDG.rhel10.1.x86_64.rpm pgdg 1.6.0 224.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_textsearch_19-1.6.0-1PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 19 pg_textsearch_19 pg_textsearch_19-1.5.1-1PGSTY.el10.x86_64.rpm pigsty 1.5.1 2.0MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_textsearch_19-1.5.1-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_textsearch_19 pg_textsearch_19-1.6.1-1PGDG.rhel10.3.aarch64.rpm pgdg 1.6.1 211.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_textsearch_19-1.6.1-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 19 pg_textsearch_19 pg_textsearch_19-1.6.0-1PGDG.rhel10.3.aarch64.rpm pgdg 1.6.0 210.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_textsearch_19-1.6.0-1PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 pg_textsearch_19 pg_textsearch_19-1.6.0-1PGDG.rhel10.2.aarch64.rpm pgdg 1.6.0 210.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_textsearch_19-1.6.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 pg_textsearch_19 pg_textsearch_19-1.6.0-1PGDG.rhel10.1.aarch64.rpm pgdg 1.6.0 210.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_textsearch_19-1.6.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 19 pg_textsearch_19 pg_textsearch_19-1.5.1-1PGSTY.el10.aarch64.rpm pigsty 1.5.1 1.9MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_textsearch_19-1.5.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 19 postgresql-19-textsearch postgresql-19-textsearch_1.6.0-1PGSTY~bookworm_amd64.deb pigsty 1.6.0 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-textsearch/postgresql-19-textsearch_1.6.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 19 postgresql-19-textsearch postgresql-19-textsearch_1.6.0-1PGSTY~bookworm_arm64.deb pigsty 1.6.0 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-textsearch/postgresql-19-textsearch_1.6.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 19 postgresql-19-textsearch postgresql-19-textsearch_1.6.0-1PGSTY~trixie_amd64.deb pigsty 1.6.0 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-textsearch/postgresql-19-textsearch_1.6.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 19 postgresql-19-textsearch postgresql-19-textsearch_1.6.0-1PGSTY~trixie_arm64.deb pigsty 1.6.0 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-textsearch/postgresql-19-textsearch_1.6.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 19 postgresql-19-textsearch postgresql-19-textsearch_1.6.0-1PGSTY~jammy_amd64.deb pigsty 1.6.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-textsearch/postgresql-19-textsearch_1.6.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 19 postgresql-19-textsearch postgresql-19-textsearch_1.6.0-1PGSTY~jammy_arm64.deb pigsty 1.6.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-textsearch/postgresql-19-textsearch_1.6.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 19 postgresql-19-textsearch postgresql-19-textsearch_1.6.0-1PGSTY~noble_amd64.deb pigsty 1.6.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-textsearch/postgresql-19-textsearch_1.6.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 19 postgresql-19-textsearch postgresql-19-textsearch_1.6.0-1PGSTY~noble_arm64.deb pigsty 1.6.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-textsearch/postgresql-19-textsearch_1.6.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 19 postgresql-19-textsearch postgresql-19-textsearch_1.6.0-1PGSTY~resolute_amd64.deb pigsty 1.6.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-textsearch/postgresql-19-textsearch_1.6.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 19 postgresql-19-textsearch postgresql-19-textsearch_1.6.0-1PGSTY~resolute_arm64.deb pigsty 1.6.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-textsearch/postgresql-19-textsearch_1.6.0-1PGSTY~resolute_arm64.deb
+@ d12.x86_64 19 postgresql-19-textsearch postgresql-19-textsearch_1.6.1-1PGSTY~bookworm_amd64.deb pigsty 1.6.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-textsearch/postgresql-19-textsearch_1.6.1-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-textsearch postgresql-19-textsearch_1.6.1-1PGSTY~bookworm_arm64.deb pigsty 1.6.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-textsearch/postgresql-19-textsearch_1.6.1-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-textsearch postgresql-19-textsearch_1.6.1-1PGSTY~trixie_amd64.deb pigsty 1.6.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-textsearch/postgresql-19-textsearch_1.6.1-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-textsearch postgresql-19-textsearch_1.6.1-1PGSTY~trixie_arm64.deb pigsty 1.6.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-textsearch/postgresql-19-textsearch_1.6.1-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-textsearch postgresql-19-textsearch_1.6.1-1PGSTY~jammy_amd64.deb pigsty 1.6.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-textsearch/postgresql-19-textsearch_1.6.1-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-textsearch postgresql-19-textsearch_1.6.1-1PGSTY~jammy_arm64.deb pigsty 1.6.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-textsearch/postgresql-19-textsearch_1.6.1-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-textsearch postgresql-19-textsearch_1.6.1-1PGSTY~noble_amd64.deb pigsty 1.6.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-textsearch/postgresql-19-textsearch_1.6.1-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-textsearch postgresql-19-textsearch_1.6.1-1PGSTY~noble_arm64.deb pigsty 1.6.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-textsearch/postgresql-19-textsearch_1.6.1-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-textsearch postgresql-19-textsearch_1.6.1-1PGSTY~resolute_amd64.deb pigsty 1.6.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-textsearch/postgresql-19-textsearch_1.6.1-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-textsearch postgresql-19-textsearch_1.6.1-1PGSTY~resolute_arm64.deb pigsty 1.6.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-textsearch/postgresql-19-textsearch_1.6.1-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.6.1-1PGDG.rhel8.10.x86_64.rpm pgdg 1.6.1 221.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pg_textsearch_18-1.6.1-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.6.0-1PGDG.rhel8.10.x86_64.rpm pgdg 1.6.0 220.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pg_textsearch_18-1.6.0-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-2PGDG.rhel8.10.x86_64.rpm pgdg 1.5.1 210.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pg_textsearch_18-1.5.1-2PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-1PGDG.rhel8.10.x86_64.rpm pgdg 1.5.1 210.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pg_textsearch_18-1.5.1-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.4.0-1PGDG.rhel8.10.x86_64.rpm pgdg 1.4.0 129.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pg_textsearch_18-1.4.0-1PGDG.rhel8.10.x86_64.rpm
+@ el8.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.6.1-1PGDG.rhel8.10.aarch64.rpm pgdg 1.6.1 205.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_textsearch_18-1.6.1-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.6.0-1PGDG.rhel8.10.aarch64.rpm pgdg 1.6.0 204.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_textsearch_18-1.6.0-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-2PGDG.rhel8.10.aarch64.rpm pgdg 1.5.1 194.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_textsearch_18-1.5.1-2PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-1PGDG.rhel8.10.aarch64.rpm pgdg 1.5.1 194.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_textsearch_18-1.5.1-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.4.0-1PGDG.rhel8.10.aarch64.rpm pgdg 1.4.0 122.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_textsearch_18-1.4.0-1PGDG.rhel8.10.aarch64.rpm
+@ el9.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.6.1-1PGDG.rhel9.9.x86_64.rpm pgdg 1.6.1 217.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_textsearch_18-1.6.1-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.6.0-1PGDG.rhel9.9.x86_64.rpm pgdg 1.6.0 216.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_textsearch_18-1.6.0-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.6.0-1PGDG.rhel9.8.x86_64.rpm pgdg 1.6.0 216.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_textsearch_18-1.6.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.6.0-1PGDG.rhel9.7.x86_64.rpm pgdg 1.6.0 216.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_textsearch_18-1.6.0-1PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-2PGDG.rhel9.9.x86_64.rpm pgdg 1.5.1 206.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_textsearch_18-1.5.1-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-2PGDG.rhel9.8.x86_64.rpm pgdg 1.5.1 206.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_textsearch_18-1.5.1-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-2PGDG.rhel9.7.x86_64.rpm pgdg 1.5.1 206.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_textsearch_18-1.5.1-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-1PGDG.rhel9.8.x86_64.rpm pgdg 1.5.1 206.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_textsearch_18-1.5.1-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-1PGDG.rhel9.7.x86_64.rpm pgdg 1.5.1 206.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_textsearch_18-1.5.1-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.4.0-1PGDG.rhel9.8.x86_64.rpm pgdg 1.4.0 125.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_textsearch_18-1.4.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.4.0-1PGDG.rhel9.7.x86_64.rpm pgdg 1.4.0 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_textsearch_18-1.4.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.6.1-1PGDG.rhel9.9.aarch64.rpm pgdg 1.6.1 207.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_textsearch_18-1.6.1-1PGDG.rhel9.9.aarch64.rpm
 @ el9.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.6.0-1PGDG.rhel9.9.aarch64.rpm pgdg 1.6.0 206.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_textsearch_18-1.6.0-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.6.0-1PGDG.rhel9.8.aarch64.rpm pgdg 1.6.0 206.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_textsearch_18-1.6.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.6.0-1PGDG.rhel9.7.aarch64.rpm pgdg 1.6.0 206.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_textsearch_18-1.6.0-1PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-2PGDG.rhel9.9.aarch64.rpm pgdg 1.5.1 196.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_textsearch_18-1.5.1-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-2PGDG.rhel9.8.aarch64.rpm pgdg 1.5.1 196.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_textsearch_18-1.5.1-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-2PGDG.rhel9.7.aarch64.rpm pgdg 1.5.1 196.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_textsearch_18-1.5.1-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-1PGDG.rhel9.8.aarch64.rpm pgdg 1.5.1 196.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_textsearch_18-1.5.1-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-1PGDG.rhel9.7.aarch64.rpm pgdg 1.5.1 196.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_textsearch_18-1.5.1-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.4.0-1PGDG.rhel9.8.aarch64.rpm pgdg 1.4.0 123.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_textsearch_18-1.4.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.4.0-1PGDG.rhel9.7.aarch64.rpm pgdg 1.4.0 123.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_textsearch_18-1.4.0-1PGDG.rhel9.7.aarch64.rpm
+@ el10.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.6.1-1PGDG.rhel10.3.x86_64.rpm pgdg 1.6.1 224.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_textsearch_18-1.6.1-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.6.0-1PGDG.rhel10.3.x86_64.rpm pgdg 1.6.0 224.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_textsearch_18-1.6.0-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.6.0-1PGDG.rhel10.2.x86_64.rpm pgdg 1.6.0 224.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_textsearch_18-1.6.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.6.0-1PGDG.rhel10.1.x86_64.rpm pgdg 1.6.0 224.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_textsearch_18-1.6.0-1PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-2PGDG.rhel10.3.x86_64.rpm pgdg 1.5.1 213.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_textsearch_18-1.5.1-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-2PGDG.rhel10.2.x86_64.rpm pgdg 1.5.1 213.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_textsearch_18-1.5.1-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-2PGDG.rhel10.1.x86_64.rpm pgdg 1.5.1 213.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_textsearch_18-1.5.1-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-1PGDG.rhel10.2.x86_64.rpm pgdg 1.5.1 212.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_textsearch_18-1.5.1-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-1PGDG.rhel10.1.x86_64.rpm pgdg 1.5.1 212.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_textsearch_18-1.5.1-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.4.0-1PGDG.rhel10.2.x86_64.rpm pgdg 1.4.0 129.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_textsearch_18-1.4.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_textsearch_18 pg_textsearch_18-1.4.0-1PGDG.rhel10.1.x86_64.rpm pgdg 1.4.0 129.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_textsearch_18-1.4.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.6.1-1PGDG.rhel10.3.aarch64.rpm pgdg 1.6.1 211.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_textsearch_18-1.6.1-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.6.0-1PGDG.rhel10.3.aarch64.rpm pgdg 1.6.0 210.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_textsearch_18-1.6.0-1PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.6.0-1PGDG.rhel10.2.aarch64.rpm pgdg 1.6.0 210.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_textsearch_18-1.6.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.6.0-1PGDG.rhel10.1.aarch64.rpm pgdg 1.6.0 210.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_textsearch_18-1.6.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-2PGDG.rhel10.3.aarch64.rpm pgdg 1.5.1 200.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_textsearch_18-1.5.1-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-2PGDG.rhel10.2.aarch64.rpm pgdg 1.5.1 200.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_textsearch_18-1.5.1-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-2PGDG.rhel10.1.aarch64.rpm pgdg 1.5.1 200.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_textsearch_18-1.5.1-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-1PGDG.rhel10.2.aarch64.rpm pgdg 1.5.1 200.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_textsearch_18-1.5.1-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.5.1-1PGDG.rhel10.1.aarch64.rpm pgdg 1.5.1 199.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_textsearch_18-1.5.1-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.4.0-1PGDG.rhel10.2.aarch64.rpm pgdg 1.4.0 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_textsearch_18-1.4.0-1PGDG.rhel10.2.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-textsearch postgresql-18-textsearch_1.6.0-1PGSTY~bookworm_amd64.deb pigsty 1.6.0 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-textsearch/postgresql-18-textsearch_1.6.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-textsearch postgresql-18-textsearch_1.6.0-1PGSTY~bookworm_arm64.deb pigsty 1.6.0 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-textsearch/postgresql-18-textsearch_1.6.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-textsearch postgresql-18-textsearch_1.6.0-1PGSTY~trixie_amd64.deb pigsty 1.6.0 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-textsearch/postgresql-18-textsearch_1.6.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-textsearch postgresql-18-textsearch_1.6.0-1PGSTY~trixie_arm64.deb pigsty 1.6.0 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-textsearch/postgresql-18-textsearch_1.6.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-textsearch postgresql-18-textsearch_1.6.0-1PGSTY~jammy_amd64.deb pigsty 1.6.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-textsearch/postgresql-18-textsearch_1.6.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-textsearch postgresql-18-textsearch_1.6.0-1PGSTY~jammy_arm64.deb pigsty 1.6.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-textsearch/postgresql-18-textsearch_1.6.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-textsearch postgresql-18-textsearch_1.6.0-1PGSTY~noble_amd64.deb pigsty 1.6.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-textsearch/postgresql-18-textsearch_1.6.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-textsearch postgresql-18-textsearch_1.6.0-1PGSTY~noble_arm64.deb pigsty 1.6.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-textsearch/postgresql-18-textsearch_1.6.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-textsearch postgresql-18-textsearch_1.6.0-1PGSTY~resolute_amd64.deb pigsty 1.6.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-textsearch/postgresql-18-textsearch_1.6.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-textsearch postgresql-18-textsearch_1.6.0-1PGSTY~resolute_arm64.deb pigsty 1.6.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-textsearch/postgresql-18-textsearch_1.6.0-1PGSTY~resolute_arm64.deb
+@ el10.aarch64 18 pg_textsearch_18 pg_textsearch_18-1.4.0-1PGDG.rhel10.1.aarch64.rpm pgdg 1.4.0 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_textsearch_18-1.4.0-1PGDG.rhel10.1.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-textsearch postgresql-18-textsearch_1.6.1-1PGSTY~bookworm_amd64.deb pigsty 1.6.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-textsearch/postgresql-18-textsearch_1.6.1-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-textsearch postgresql-18-textsearch_1.6.1-1PGSTY~bookworm_arm64.deb pigsty 1.6.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-textsearch/postgresql-18-textsearch_1.6.1-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-textsearch postgresql-18-textsearch_1.6.1-1PGSTY~trixie_amd64.deb pigsty 1.6.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-textsearch/postgresql-18-textsearch_1.6.1-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-textsearch postgresql-18-textsearch_1.6.1-1PGSTY~trixie_arm64.deb pigsty 1.6.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-textsearch/postgresql-18-textsearch_1.6.1-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-textsearch postgresql-18-textsearch_1.6.1-1PGSTY~jammy_amd64.deb pigsty 1.6.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-textsearch/postgresql-18-textsearch_1.6.1-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-textsearch postgresql-18-textsearch_1.6.1-1PGSTY~jammy_arm64.deb pigsty 1.6.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-textsearch/postgresql-18-textsearch_1.6.1-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-textsearch postgresql-18-textsearch_1.6.1-1PGSTY~noble_amd64.deb pigsty 1.6.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-textsearch/postgresql-18-textsearch_1.6.1-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-textsearch postgresql-18-textsearch_1.6.1-1PGSTY~noble_arm64.deb pigsty 1.6.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-textsearch/postgresql-18-textsearch_1.6.1-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-textsearch postgresql-18-textsearch_1.6.1-1PGSTY~resolute_amd64.deb pigsty 1.6.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-textsearch/postgresql-18-textsearch_1.6.1-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-textsearch postgresql-18-textsearch_1.6.1-1PGSTY~resolute_arm64.deb pigsty 1.6.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-textsearch/postgresql-18-textsearch_1.6.1-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.6.1-1PGDG.rhel8.10.x86_64.rpm pgdg 1.6.1 221.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pg_textsearch_17-1.6.1-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.6.0-1PGDG.rhel8.10.x86_64.rpm pgdg 1.6.0 221.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pg_textsearch_17-1.6.0-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-2PGDG.rhel8.10.x86_64.rpm pgdg 1.5.1 210.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pg_textsearch_17-1.5.1-2PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-1PGDG.rhel8.10.x86_64.rpm pgdg 1.5.1 210.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pg_textsearch_17-1.5.1-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.4.0-1PGDG.rhel8.10.x86_64.rpm pgdg 1.4.0 129.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pg_textsearch_17-1.4.0-1PGDG.rhel8.10.x86_64.rpm
+@ el8.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.6.1-1PGDG.rhel8.10.aarch64.rpm pgdg 1.6.1 205.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_textsearch_17-1.6.1-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.6.0-1PGDG.rhel8.10.aarch64.rpm pgdg 1.6.0 204.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_textsearch_17-1.6.0-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-2PGDG.rhel8.10.aarch64.rpm pgdg 1.5.1 194.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_textsearch_17-1.5.1-2PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-1PGDG.rhel8.10.aarch64.rpm pgdg 1.5.1 194.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_textsearch_17-1.5.1-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.4.0-1PGDG.rhel8.10.aarch64.rpm pgdg 1.4.0 122.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_textsearch_17-1.4.0-1PGDG.rhel8.10.aarch64.rpm
+@ el9.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.6.1-1PGDG.rhel9.9.x86_64.rpm pgdg 1.6.1 217.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_textsearch_17-1.6.1-1PGDG.rhel9.9.x86_64.rpm
 @ el9.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.6.0-1PGDG.rhel9.9.x86_64.rpm pgdg 1.6.0 216.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_textsearch_17-1.6.0-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.6.0-1PGDG.rhel9.8.x86_64.rpm pgdg 1.6.0 216.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_textsearch_17-1.6.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.6.0-1PGDG.rhel9.7.x86_64.rpm pgdg 1.6.0 216.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_textsearch_17-1.6.0-1PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-2PGDG.rhel9.9.x86_64.rpm pgdg 1.5.1 206.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_textsearch_17-1.5.1-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-2PGDG.rhel9.8.x86_64.rpm pgdg 1.5.1 206.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_textsearch_17-1.5.1-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-2PGDG.rhel9.7.x86_64.rpm pgdg 1.5.1 206.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_textsearch_17-1.5.1-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-1PGDG.rhel9.8.x86_64.rpm pgdg 1.5.1 206.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_textsearch_17-1.5.1-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-1PGDG.rhel9.7.x86_64.rpm pgdg 1.5.1 206.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_textsearch_17-1.5.1-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.4.0-1PGDG.rhel9.8.x86_64.rpm pgdg 1.4.0 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_textsearch_17-1.4.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.4.0-1PGDG.rhel9.7.x86_64.rpm pgdg 1.4.0 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_textsearch_17-1.4.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.6.1-1PGDG.rhel9.9.aarch64.rpm pgdg 1.6.1 207.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_textsearch_17-1.6.1-1PGDG.rhel9.9.aarch64.rpm
 @ el9.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.6.0-1PGDG.rhel9.9.aarch64.rpm pgdg 1.6.0 206.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_textsearch_17-1.6.0-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.6.0-1PGDG.rhel9.8.aarch64.rpm pgdg 1.6.0 206.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_textsearch_17-1.6.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.6.0-1PGDG.rhel9.7.aarch64.rpm pgdg 1.6.0 206.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_textsearch_17-1.6.0-1PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-2PGDG.rhel9.9.aarch64.rpm pgdg 1.5.1 196.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_textsearch_17-1.5.1-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-2PGDG.rhel9.8.aarch64.rpm pgdg 1.5.1 196.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_textsearch_17-1.5.1-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-2PGDG.rhel9.7.aarch64.rpm pgdg 1.5.1 196.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_textsearch_17-1.5.1-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-1PGDG.rhel9.8.aarch64.rpm pgdg 1.5.1 196.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_textsearch_17-1.5.1-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-1PGDG.rhel9.7.aarch64.rpm pgdg 1.5.1 196.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_textsearch_17-1.5.1-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.4.0-1PGDG.rhel9.8.aarch64.rpm pgdg 1.4.0 123.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_textsearch_17-1.4.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.4.0-1PGDG.rhel9.7.aarch64.rpm pgdg 1.4.0 123.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_textsearch_17-1.4.0-1PGDG.rhel9.7.aarch64.rpm
+@ el10.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.6.1-1PGDG.rhel10.3.x86_64.rpm pgdg 1.6.1 224.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_textsearch_17-1.6.1-1PGDG.rhel10.3.x86_64.rpm
 @ el10.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.6.0-1PGDG.rhel10.3.x86_64.rpm pgdg 1.6.0 223.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_textsearch_17-1.6.0-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.6.0-1PGDG.rhel10.2.x86_64.rpm pgdg 1.6.0 224.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_textsearch_17-1.6.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.6.0-1PGDG.rhel10.1.x86_64.rpm pgdg 1.6.0 224.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_textsearch_17-1.6.0-1PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-2PGDG.rhel10.3.x86_64.rpm pgdg 1.5.1 213.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_textsearch_17-1.5.1-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-2PGDG.rhel10.2.x86_64.rpm pgdg 1.5.1 213.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_textsearch_17-1.5.1-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-2PGDG.rhel10.1.x86_64.rpm pgdg 1.5.1 213.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_textsearch_17-1.5.1-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-1PGDG.rhel10.2.x86_64.rpm pgdg 1.5.1 212.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_textsearch_17-1.5.1-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-1PGDG.rhel10.1.x86_64.rpm pgdg 1.5.1 212.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_textsearch_17-1.5.1-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.4.0-1PGDG.rhel10.2.x86_64.rpm pgdg 1.4.0 129.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_textsearch_17-1.4.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_textsearch_17 pg_textsearch_17-1.4.0-1PGDG.rhel10.1.x86_64.rpm pgdg 1.4.0 129.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_textsearch_17-1.4.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.6.1-1PGDG.rhel10.3.aarch64.rpm pgdg 1.6.1 211.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_textsearch_17-1.6.1-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.6.0-1PGDG.rhel10.3.aarch64.rpm pgdg 1.6.0 210.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_textsearch_17-1.6.0-1PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.6.0-1PGDG.rhel10.2.aarch64.rpm pgdg 1.6.0 210.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_textsearch_17-1.6.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.6.0-1PGDG.rhel10.1.aarch64.rpm pgdg 1.6.0 210.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_textsearch_17-1.6.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-2PGDG.rhel10.3.aarch64.rpm pgdg 1.5.1 200.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_textsearch_17-1.5.1-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-2PGDG.rhel10.2.aarch64.rpm pgdg 1.5.1 200.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_textsearch_17-1.5.1-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-2PGDG.rhel10.1.aarch64.rpm pgdg 1.5.1 200.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_textsearch_17-1.5.1-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-1PGDG.rhel10.2.aarch64.rpm pgdg 1.5.1 199.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_textsearch_17-1.5.1-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.5.1-1PGDG.rhel10.1.aarch64.rpm pgdg 1.5.1 200.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_textsearch_17-1.5.1-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.4.0-1PGDG.rhel10.2.aarch64.rpm pgdg 1.4.0 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_textsearch_17-1.4.0-1PGDG.rhel10.2.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-textsearch postgresql-17-textsearch_1.6.0-1PGSTY~bookworm_amd64.deb pigsty 1.6.0 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-textsearch/postgresql-17-textsearch_1.6.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-textsearch postgresql-17-textsearch_1.6.0-1PGSTY~bookworm_arm64.deb pigsty 1.6.0 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-textsearch/postgresql-17-textsearch_1.6.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-textsearch postgresql-17-textsearch_1.6.0-1PGSTY~trixie_amd64.deb pigsty 1.6.0 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-textsearch/postgresql-17-textsearch_1.6.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-textsearch postgresql-17-textsearch_1.6.0-1PGSTY~trixie_arm64.deb pigsty 1.6.0 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-textsearch/postgresql-17-textsearch_1.6.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-textsearch postgresql-17-textsearch_1.6.0-1PGSTY~jammy_amd64.deb pigsty 1.6.0 2.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-textsearch/postgresql-17-textsearch_1.6.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-textsearch postgresql-17-textsearch_1.6.0-1PGSTY~jammy_arm64.deb pigsty 1.6.0 2.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-textsearch/postgresql-17-textsearch_1.6.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-textsearch postgresql-17-textsearch_1.6.0-1PGSTY~noble_amd64.deb pigsty 1.6.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-textsearch/postgresql-17-textsearch_1.6.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-textsearch postgresql-17-textsearch_1.6.0-1PGSTY~noble_arm64.deb pigsty 1.6.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-textsearch/postgresql-17-textsearch_1.6.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-textsearch postgresql-17-textsearch_1.6.0-1PGSTY~resolute_amd64.deb pigsty 1.6.0 2.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-textsearch/postgresql-17-textsearch_1.6.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-textsearch postgresql-17-textsearch_1.6.0-1PGSTY~resolute_arm64.deb pigsty 1.6.0 2.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-textsearch/postgresql-17-textsearch_1.6.0-1PGSTY~resolute_arm64.deb
+@ el10.aarch64 17 pg_textsearch_17 pg_textsearch_17-1.4.0-1PGDG.rhel10.1.aarch64.rpm pgdg 1.4.0 125.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_textsearch_17-1.4.0-1PGDG.rhel10.1.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-textsearch postgresql-17-textsearch_1.6.1-1PGSTY~bookworm_amd64.deb pigsty 1.6.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-textsearch/postgresql-17-textsearch_1.6.1-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-textsearch postgresql-17-textsearch_1.6.1-1PGSTY~bookworm_arm64.deb pigsty 1.6.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-textsearch/postgresql-17-textsearch_1.6.1-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-textsearch postgresql-17-textsearch_1.6.1-1PGSTY~trixie_amd64.deb pigsty 1.6.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-textsearch/postgresql-17-textsearch_1.6.1-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-textsearch postgresql-17-textsearch_1.6.1-1PGSTY~trixie_arm64.deb pigsty 1.6.1 1.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-textsearch/postgresql-17-textsearch_1.6.1-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-textsearch postgresql-17-textsearch_1.6.1-1PGSTY~jammy_amd64.deb pigsty 1.6.1 2.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-textsearch/postgresql-17-textsearch_1.6.1-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-textsearch postgresql-17-textsearch_1.6.1-1PGSTY~jammy_arm64.deb pigsty 1.6.1 2.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-textsearch/postgresql-17-textsearch_1.6.1-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-textsearch postgresql-17-textsearch_1.6.1-1PGSTY~noble_amd64.deb pigsty 1.6.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-textsearch/postgresql-17-textsearch_1.6.1-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-textsearch postgresql-17-textsearch_1.6.1-1PGSTY~noble_arm64.deb pigsty 1.6.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-textsearch/postgresql-17-textsearch_1.6.1-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-textsearch postgresql-17-textsearch_1.6.1-1PGSTY~resolute_amd64.deb pigsty 1.6.1 2.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-textsearch/postgresql-17-textsearch_1.6.1-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-textsearch postgresql-17-textsearch_1.6.1-1PGSTY~resolute_arm64.deb pigsty 1.6.1 2.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-textsearch/postgresql-17-textsearch_1.6.1-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -192,27 +274,27 @@ apt install -y postgresql-17-textsearch   # PG 17
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pg_textsearch';
+shared_preload_libraries = 'pg_textsearch'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_textsearch;
+CREATE EXTENSION "pg_textsearch";
 ```
 
 ## 用法
 
 来源：
 
-- [1.6.0 README](https://github.com/timescale/pg_textsearch/blob/v1.6.0/README.md)
-- [1.6.0 control](https://github.com/timescale/pg_textsearch/blob/v1.6.0/pg_textsearch.control)
-- [1.6.0 SQL](https://github.com/timescale/pg_textsearch/blob/v1.6.0/sql/pg_textsearch--1.6.0.sql)
-- [1.6.0 upgrade guide](https://github.com/timescale/pg_textsearch/blob/v1.6.0/UPGRADING.md)
-- [1.6.0 release](https://github.com/timescale/pg_textsearch/releases/tag/v1.6.0)
+- [1.6.1 README](https://github.com/timescale/pg_textsearch/blob/v1.6.1/README.md)
+- [1.6.1 control](https://github.com/timescale/pg_textsearch/blob/v1.6.1/pg_textsearch.control)
+- [1.6.1 SQL](https://github.com/timescale/pg_textsearch/blob/v1.6.1/sql/pg_textsearch--1.6.1.sql)
+- [1.6.1 upgrade guide](https://github.com/timescale/pg_textsearch/blob/v1.6.1/UPGRADING.md)
+- [1.6.1 release](https://github.com/timescale/pg_textsearch/releases/tag/v1.6.1)
 
-`pg_textsearch` 1.6.0 通过 `bm25` 访问方法与 `<@>` 运算符，在 PostgreSQL 17–19 中提供 BM25 排序的文本检索。
+`pg_textsearch` 1.6.1 通过 `bm25` 访问方法与 `<@>` 运算符，在 PostgreSQL 17–19 中提供 BM25 排序的文本检索。
 
 ### 启用与查询
 
@@ -274,15 +356,15 @@ SELECT bm25_force_merge('docs_idx');
 
 `bm25` 访问方法名与 `pg_search`、`vchord_bm25` 等其他提供者冲突。RLS 隐藏行，但 BM25 语料统计仍反映全部索引行。超级用户可将 `pg_textsearch.allow_rls` 设为 off，拒绝新建或重建与 RLS 组合的索引；该设置不会禁用已有索引。
 
-### 升级到 1.6.0
+### 升级到 1.6.1
 
 安装匹配的库与 SQL 文件，重启 PostgreSQL，然后更新每个数据库：
 
 ```sql
-ALTER EXTENSION pg_textsearch UPDATE TO '1.6.0';
+ALTER EXTENSION pg_textsearch UPDATE TO '1.6.1';
 ```
 
-1.6.0 保持 1.5.1 的索引格式，并增加感知分区的评分函数。旧版涉及 HOT 链的并行构建可能遗漏行，中断的 VACUUM 也可能留下错误计数或位图。受影响的索引必须重建；升级二进制与 SQL 无法修复其内容。
+1.6.1 修复有序扫描、关联过滤及 RLS 下的评分复用，并修复并发 VACUUM 期间的独立评分和部分表达式索引的并行构建。从 1.6.0 升级无需 REINDEX。下述修复要求针对更早版本已受影响的索引。旧版涉及 HOT 链的并行构建可能遗漏行，中断的 VACUUM 也可能留下错误计数或位图。受影响的索引必须重建；升级二进制与 SQL 无法修复其内容。
 
 ```sql
 REINDEX INDEX docs_idx;

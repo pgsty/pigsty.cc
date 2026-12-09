@@ -30,7 +30,7 @@ weight: 1900
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
 |:-----:|:-------------------------------------------------------------------------|:--------------------------------------------:|:---------------------------------------------:|:--------------------------------------------:|:---------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:----------|
-| 1900  | [**`jev`**](/ext/e/jev) | <span class="ext-flag ext-flag--no">否</span> | <span class="ext-flag ext-flag--no">否</span> | <span class="ext-flag ext-flag--no">否</span> | <span class="ext-flag ext-flag--yes">是</span> | <span class="ext-flag ext-flag--no">否</span> | <span class="ext-flag ext-flag--no">否</span> | - |
+| 1900  | [**`jev`**](/ext/e/jev) | <span class="ext-flag ext-flag--no">否</span> | <span class="ext-flag ext-flag--no">否</span> | <span class="ext-flag ext-flag--no">否</span> | <span class="ext-flag ext-flag--yes">是</span> | <span class="ext-flag ext-flag--no">否</span> | <span class="ext-flag ext-flag--no">否</span> | `public` |
 {.ext-table .wide .expand}
 
 | **相关扩展** | [`plpython3u`](/ext/e/plpython3u) |
@@ -200,7 +200,7 @@ apt install -y postgresql-15-jev   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION jev CASCADE;  -- 依赖: plpython3u
+CREATE EXTENSION "jev" CASCADE;  -- 依赖: plpython3u
 ```
 
 ## 用法

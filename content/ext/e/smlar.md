@@ -200,7 +200,7 @@ apt install -y postgresql-15-smlar   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION smlar;
+CREATE EXTENSION "smlar";
 ```
 
 

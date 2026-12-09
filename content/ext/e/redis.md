@@ -197,7 +197,7 @@ apt install -y postgresql-15-pg-redis-pubsub   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION redis;
+CREATE EXTENSION "redis";
 ```
 
 

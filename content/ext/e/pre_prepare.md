@@ -44,7 +44,7 @@ weight: 5170
 |:----:|:----:|:----:|:------:|:--------:|:----:|
 | [**EXT**](/ext/list#admin) | <a class="ext-badge ext-badge--repo mixed" href="/ext/repo#mixed">MIXED</a> | `0.10` | {{< pgvers "19,18,17,16,15" >}} | `preprepare` | - |
 | [**RPM**](/ext/rpm#admin) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.10` | {{< pgvers "19,18,17,16,15" >}} | `preprepare_$v` | - |
-| [**DEB**](/ext/deb#admin) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `0.9` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-preprepare` | - |
+| [**DEB**](/ext/deb#admin) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `0.10` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-preprepare` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -297,7 +297,7 @@ apt install -y postgresql-15-preprepare   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pre_prepare;
+CREATE EXTENSION "pre_prepare";
 ```
 
 ## 用法

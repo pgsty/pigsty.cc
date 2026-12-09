@@ -46,7 +46,7 @@ weight: 2990
 > **提示**：这是 PostgreSQL 内核自带的 contrib 扩展
 
 ```sql
-CREATE EXTENSION bloom;
+CREATE EXTENSION "bloom";
 ```
 
 

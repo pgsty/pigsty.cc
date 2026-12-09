@@ -55,10 +55,10 @@ weight: 9210
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
-| el9.x86_64 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 |
-| el9.aarch64 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 |
-| el10.x86_64 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 |
-| el10.aarch64 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 5 | AVAIL PGDG 1.0 5 | AVAIL PGDG 1.0 5 | AVAIL PGDG 1.0 5 |
+| el9.x86_64 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 6 | AVAIL PGDG 1.0 6 | AVAIL PGDG 1.0 6 | AVAIL PGDG 1.0 6 |
+| el9.aarch64 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 6 | AVAIL PGDG 1.0 6 | AVAIL PGDG 1.0 6 | AVAIL PGDG 1.0 6 |
+| el10.x86_64 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 6 | AVAIL PGDG 1.0 6 | AVAIL PGDG 1.0 6 | AVAIL PGDG 1.0 6 |
+| el10.aarch64 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 6 | AVAIL PGDG 1.0 6 | AVAIL PGDG 1.0 6 | AVAIL PGDG 1.0 6 |
 | d12.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
 | d12.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
 | d13.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
@@ -70,9 +70,17 @@ weight: 9210
 | u26.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
 | u26.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
 @ el9.x86_64 19 plpgsql_wrap_19 plpgsql_wrap_19-1.0-7PGDG.rhel9.9.x86_64.rpm pgdg 1.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/plpgsql_wrap_19-1.0-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 plpgsql_wrap_19 plpgsql_wrap_19-1.0-7PGDG.rhel9.8.x86_64.rpm pgdg 1.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/plpgsql_wrap_19-1.0-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 plpgsql_wrap_19 plpgsql_wrap_19-1.0-7PGDG.rhel9.7.x86_64.rpm pgdg 1.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/plpgsql_wrap_19-1.0-7PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 plpgsql_wrap_19 plpgsql_wrap_19-1.0-7PGDG.rhel9.9.aarch64.rpm pgdg 1.0 23.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/plpgsql_wrap_19-1.0-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 plpgsql_wrap_19 plpgsql_wrap_19-1.0-7PGDG.rhel9.8.aarch64.rpm pgdg 1.0 23.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/plpgsql_wrap_19-1.0-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 plpgsql_wrap_19 plpgsql_wrap_19-1.0-7PGDG.rhel9.7.aarch64.rpm pgdg 1.0 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/plpgsql_wrap_19-1.0-7PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 plpgsql_wrap_19 plpgsql_wrap_19-1.0-7PGDG.rhel10.3.x86_64.rpm pgdg 1.0 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/plpgsql_wrap_19-1.0-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 plpgsql_wrap_19 plpgsql_wrap_19-1.0-7PGDG.rhel10.2.x86_64.rpm pgdg 1.0 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/plpgsql_wrap_19-1.0-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 plpgsql_wrap_19 plpgsql_wrap_19-1.0-7PGDG.rhel10.1.x86_64.rpm pgdg 1.0 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/plpgsql_wrap_19-1.0-7PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 plpgsql_wrap_19 plpgsql_wrap_19-1.0-7PGDG.rhel10.3.aarch64.rpm pgdg 1.0 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/plpgsql_wrap_19-1.0-7PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 plpgsql_wrap_19 plpgsql_wrap_19-1.0-7PGDG.rhel10.2.aarch64.rpm pgdg 1.0 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/plpgsql_wrap_19-1.0-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 plpgsql_wrap_19 plpgsql_wrap_19-1.0-7PGDG.rhel10.1.aarch64.rpm pgdg 1.0 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/plpgsql_wrap_19-1.0-7PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-plpgsql-wrap postgresql-19-plpgsql-wrap_1.0-1PGSTY~bookworm_amd64.deb pigsty 1.0 31.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/plpgsql-wrap/postgresql-19-plpgsql-wrap_1.0-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 19 postgresql-19-plpgsql-wrap postgresql-19-plpgsql-wrap_1.0-1PGSTY~bookworm_arm64.deb pigsty 1.0 30.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/plpgsql-wrap/postgresql-19-plpgsql-wrap_1.0-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 19 postgresql-19-plpgsql-wrap postgresql-19-plpgsql-wrap_1.0-1PGSTY~trixie_amd64.deb pigsty 1.0 30.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/plpgsql-wrap/postgresql-19-plpgsql-wrap_1.0-1PGSTY~trixie_amd64.deb
@@ -88,10 +96,26 @@ weight: 9210
 @ el8.aarch64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-7PGDG.rhel8.10.aarch64.rpm pgdg 1.0 23.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/plpgsql_wrap_18-1.0-7PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-2PGDG.rhel8.10.aarch64.rpm pgdg 1.0 22.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/plpgsql_wrap_18-1.0-2PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-7PGDG.rhel9.9.x86_64.rpm pgdg 1.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/plpgsql_wrap_18-1.0-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-7PGDG.rhel9.8.x86_64.rpm pgdg 1.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/plpgsql_wrap_18-1.0-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-7PGDG.rhel9.7.x86_64.rpm pgdg 1.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/plpgsql_wrap_18-1.0-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-2PGDG.rhel9.8.x86_64.rpm pgdg 1.0 23.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/plpgsql_wrap_18-1.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-2PGDG.rhel9.7.x86_64.rpm pgdg 1.0 23.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/plpgsql_wrap_18-1.0-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-2PGDG.rhel9.6.x86_64.rpm pgdg 1.0 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/plpgsql_wrap_18-1.0-2PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-7PGDG.rhel9.9.aarch64.rpm pgdg 1.0 23.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/plpgsql_wrap_18-1.0-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-7PGDG.rhel9.8.aarch64.rpm pgdg 1.0 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/plpgsql_wrap_18-1.0-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-7PGDG.rhel9.7.aarch64.rpm pgdg 1.0 23.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/plpgsql_wrap_18-1.0-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-2PGDG.rhel9.8.aarch64.rpm pgdg 1.0 22.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/plpgsql_wrap_18-1.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-2PGDG.rhel9.7.aarch64.rpm pgdg 1.0 22.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/plpgsql_wrap_18-1.0-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-2PGDG.rhel9.6.aarch64.rpm pgdg 1.0 22.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/plpgsql_wrap_18-1.0-2PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-7PGDG.rhel10.3.x86_64.rpm pgdg 1.0 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/plpgsql_wrap_18-1.0-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-7PGDG.rhel10.2.x86_64.rpm pgdg 1.0 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/plpgsql_wrap_18-1.0-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-7PGDG.rhel10.1.x86_64.rpm pgdg 1.0 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/plpgsql_wrap_18-1.0-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-2PGDG.rhel10.2.x86_64.rpm pgdg 1.0 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/plpgsql_wrap_18-1.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-2PGDG.rhel10.1.x86_64.rpm pgdg 1.0 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/plpgsql_wrap_18-1.0-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-2PGDG.rhel10.0.x86_64.rpm pgdg 1.0 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/plpgsql_wrap_18-1.0-2PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-7PGDG.rhel10.3.aarch64.rpm pgdg 1.0 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/plpgsql_wrap_18-1.0-7PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-7PGDG.rhel10.2.aarch64.rpm pgdg 1.0 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/plpgsql_wrap_18-1.0-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-7PGDG.rhel10.1.aarch64.rpm pgdg 1.0 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/plpgsql_wrap_18-1.0-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-2PGDG.rhel10.2.aarch64.rpm pgdg 1.0 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/plpgsql_wrap_18-1.0-2PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-2PGDG.rhel10.1.aarch64.rpm pgdg 1.0 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/plpgsql_wrap_18-1.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 plpgsql_wrap_18 plpgsql_wrap_18-1.0-2PGDG.rhel10.0.aarch64.rpm pgdg 1.0 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/plpgsql_wrap_18-1.0-2PGDG.rhel10.0.aarch64.rpm
@@ -110,10 +134,26 @@ weight: 9210
 @ el8.aarch64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-7PGDG.rhel8.10.aarch64.rpm pgdg 1.0 23.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/plpgsql_wrap_17-1.0-7PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-2PGDG.rhel8.10.aarch64.rpm pgdg 1.0 22.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/plpgsql_wrap_17-1.0-2PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-7PGDG.rhel9.9.x86_64.rpm pgdg 1.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/plpgsql_wrap_17-1.0-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-7PGDG.rhel9.8.x86_64.rpm pgdg 1.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/plpgsql_wrap_17-1.0-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-7PGDG.rhel9.7.x86_64.rpm pgdg 1.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/plpgsql_wrap_17-1.0-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-2PGDG.rhel9.8.x86_64.rpm pgdg 1.0 23.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/plpgsql_wrap_17-1.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-2PGDG.rhel9.7.x86_64.rpm pgdg 1.0 23.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/plpgsql_wrap_17-1.0-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-2PGDG.rhel9.6.x86_64.rpm pgdg 1.0 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/plpgsql_wrap_17-1.0-2PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-7PGDG.rhel9.9.aarch64.rpm pgdg 1.0 23.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/plpgsql_wrap_17-1.0-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-7PGDG.rhel9.8.aarch64.rpm pgdg 1.0 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/plpgsql_wrap_17-1.0-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-7PGDG.rhel9.7.aarch64.rpm pgdg 1.0 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/plpgsql_wrap_17-1.0-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-2PGDG.rhel9.8.aarch64.rpm pgdg 1.0 22.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/plpgsql_wrap_17-1.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-2PGDG.rhel9.7.aarch64.rpm pgdg 1.0 22.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/plpgsql_wrap_17-1.0-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-2PGDG.rhel9.6.aarch64.rpm pgdg 1.0 22.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/plpgsql_wrap_17-1.0-2PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-7PGDG.rhel10.3.x86_64.rpm pgdg 1.0 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/plpgsql_wrap_17-1.0-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-7PGDG.rhel10.2.x86_64.rpm pgdg 1.0 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/plpgsql_wrap_17-1.0-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-7PGDG.rhel10.1.x86_64.rpm pgdg 1.0 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/plpgsql_wrap_17-1.0-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-2PGDG.rhel10.2.x86_64.rpm pgdg 1.0 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/plpgsql_wrap_17-1.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-2PGDG.rhel10.1.x86_64.rpm pgdg 1.0 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/plpgsql_wrap_17-1.0-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-2PGDG.rhel10.0.x86_64.rpm pgdg 1.0 23.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/plpgsql_wrap_17-1.0-2PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-7PGDG.rhel10.3.aarch64.rpm pgdg 1.0 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/plpgsql_wrap_17-1.0-7PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-7PGDG.rhel10.2.aarch64.rpm pgdg 1.0 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/plpgsql_wrap_17-1.0-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-7PGDG.rhel10.1.aarch64.rpm pgdg 1.0 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/plpgsql_wrap_17-1.0-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-2PGDG.rhel10.2.aarch64.rpm pgdg 1.0 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/plpgsql_wrap_17-1.0-2PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-2PGDG.rhel10.1.aarch64.rpm pgdg 1.0 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/plpgsql_wrap_17-1.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 plpgsql_wrap_17 plpgsql_wrap_17-1.0-2PGDG.rhel10.0.aarch64.rpm pgdg 1.0 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/plpgsql_wrap_17-1.0-2PGDG.rhel10.0.aarch64.rpm
@@ -132,10 +172,26 @@ weight: 9210
 @ el8.aarch64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-7PGDG.rhel8.10.aarch64.rpm pgdg 1.0 23.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/plpgsql_wrap_16-1.0-7PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-2PGDG.rhel8.10.aarch64.rpm pgdg 1.0 22.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/plpgsql_wrap_16-1.0-2PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-7PGDG.rhel9.9.x86_64.rpm pgdg 1.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/plpgsql_wrap_16-1.0-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-7PGDG.rhel9.8.x86_64.rpm pgdg 1.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/plpgsql_wrap_16-1.0-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-7PGDG.rhel9.7.x86_64.rpm pgdg 1.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/plpgsql_wrap_16-1.0-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-2PGDG.rhel9.8.x86_64.rpm pgdg 1.0 23.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/plpgsql_wrap_16-1.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-2PGDG.rhel9.7.x86_64.rpm pgdg 1.0 23.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/plpgsql_wrap_16-1.0-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-2PGDG.rhel9.6.x86_64.rpm pgdg 1.0 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/plpgsql_wrap_16-1.0-2PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-7PGDG.rhel9.9.aarch64.rpm pgdg 1.0 23.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/plpgsql_wrap_16-1.0-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-7PGDG.rhel9.8.aarch64.rpm pgdg 1.0 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/plpgsql_wrap_16-1.0-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-7PGDG.rhel9.7.aarch64.rpm pgdg 1.0 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/plpgsql_wrap_16-1.0-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-2PGDG.rhel9.8.aarch64.rpm pgdg 1.0 22.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/plpgsql_wrap_16-1.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-2PGDG.rhel9.7.aarch64.rpm pgdg 1.0 22.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/plpgsql_wrap_16-1.0-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-2PGDG.rhel9.6.aarch64.rpm pgdg 1.0 22.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/plpgsql_wrap_16-1.0-2PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-7PGDG.rhel10.3.x86_64.rpm pgdg 1.0 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/plpgsql_wrap_16-1.0-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-7PGDG.rhel10.2.x86_64.rpm pgdg 1.0 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/plpgsql_wrap_16-1.0-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-7PGDG.rhel10.1.x86_64.rpm pgdg 1.0 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/plpgsql_wrap_16-1.0-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-2PGDG.rhel10.2.x86_64.rpm pgdg 1.0 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/plpgsql_wrap_16-1.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-2PGDG.rhel10.1.x86_64.rpm pgdg 1.0 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/plpgsql_wrap_16-1.0-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-2PGDG.rhel10.0.x86_64.rpm pgdg 1.0 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/plpgsql_wrap_16-1.0-2PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-7PGDG.rhel10.3.aarch64.rpm pgdg 1.0 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/plpgsql_wrap_16-1.0-7PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-7PGDG.rhel10.2.aarch64.rpm pgdg 1.0 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/plpgsql_wrap_16-1.0-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-7PGDG.rhel10.1.aarch64.rpm pgdg 1.0 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/plpgsql_wrap_16-1.0-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-2PGDG.rhel10.2.aarch64.rpm pgdg 1.0 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/plpgsql_wrap_16-1.0-2PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-2PGDG.rhel10.1.aarch64.rpm pgdg 1.0 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/plpgsql_wrap_16-1.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 plpgsql_wrap_16 plpgsql_wrap_16-1.0-2PGDG.rhel10.0.aarch64.rpm pgdg 1.0 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/plpgsql_wrap_16-1.0-2PGDG.rhel10.0.aarch64.rpm
@@ -154,10 +210,26 @@ weight: 9210
 @ el8.aarch64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-7PGDG.rhel8.10.aarch64.rpm pgdg 1.0 23.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/plpgsql_wrap_15-1.0-7PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-2PGDG.rhel8.10.aarch64.rpm pgdg 1.0 22.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/plpgsql_wrap_15-1.0-2PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-7PGDG.rhel9.9.x86_64.rpm pgdg 1.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/plpgsql_wrap_15-1.0-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-7PGDG.rhel9.8.x86_64.rpm pgdg 1.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/plpgsql_wrap_15-1.0-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-7PGDG.rhel9.7.x86_64.rpm pgdg 1.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/plpgsql_wrap_15-1.0-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-2PGDG.rhel9.8.x86_64.rpm pgdg 1.0 23.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/plpgsql_wrap_15-1.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-2PGDG.rhel9.7.x86_64.rpm pgdg 1.0 23.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/plpgsql_wrap_15-1.0-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-2PGDG.rhel9.6.x86_64.rpm pgdg 1.0 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/plpgsql_wrap_15-1.0-2PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-7PGDG.rhel9.9.aarch64.rpm pgdg 1.0 23.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/plpgsql_wrap_15-1.0-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-7PGDG.rhel9.8.aarch64.rpm pgdg 1.0 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/plpgsql_wrap_15-1.0-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-7PGDG.rhel9.7.aarch64.rpm pgdg 1.0 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/plpgsql_wrap_15-1.0-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-2PGDG.rhel9.8.aarch64.rpm pgdg 1.0 22.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/plpgsql_wrap_15-1.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-2PGDG.rhel9.7.aarch64.rpm pgdg 1.0 22.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/plpgsql_wrap_15-1.0-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-2PGDG.rhel9.6.aarch64.rpm pgdg 1.0 22.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/plpgsql_wrap_15-1.0-2PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-7PGDG.rhel10.3.x86_64.rpm pgdg 1.0 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/plpgsql_wrap_15-1.0-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-7PGDG.rhel10.2.x86_64.rpm pgdg 1.0 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/plpgsql_wrap_15-1.0-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-7PGDG.rhel10.1.x86_64.rpm pgdg 1.0 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/plpgsql_wrap_15-1.0-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-2PGDG.rhel10.2.x86_64.rpm pgdg 1.0 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/plpgsql_wrap_15-1.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-2PGDG.rhel10.1.x86_64.rpm pgdg 1.0 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/plpgsql_wrap_15-1.0-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-2PGDG.rhel10.0.x86_64.rpm pgdg 1.0 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/plpgsql_wrap_15-1.0-2PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-7PGDG.rhel10.3.aarch64.rpm pgdg 1.0 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/plpgsql_wrap_15-1.0-7PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-7PGDG.rhel10.2.aarch64.rpm pgdg 1.0 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/plpgsql_wrap_15-1.0-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-7PGDG.rhel10.1.aarch64.rpm pgdg 1.0 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/plpgsql_wrap_15-1.0-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-2PGDG.rhel10.2.aarch64.rpm pgdg 1.0 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/plpgsql_wrap_15-1.0-2PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-2PGDG.rhel10.1.aarch64.rpm pgdg 1.0 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/plpgsql_wrap_15-1.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 plpgsql_wrap_15 plpgsql_wrap_15-1.0-2PGDG.rhel10.0.aarch64.rpm pgdg 1.0 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/plpgsql_wrap_15-1.0-2PGDG.rhel10.0.aarch64.rpm
@@ -175,10 +247,10 @@ weight: 9210
 
 ## 构建
 
-您可以使用 `pig build` 命令构建 `plpgsql_wrap` 扩展的 RPM / DEB 包：
+您可以使用 `pig build` 命令构建 `plpgsql_wrap` 扩展的 DEB 包：
 
 ```bash
-pig build pkg plpgsql_wrap         # 构建 RPM / DEB 包
+pig build pkg plpgsql_wrap         # 构建 DEB 包
 ```
 
 
@@ -224,7 +296,7 @@ apt install -y postgresql-15-plpgsql-wrap   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION plpgsql_wrap CASCADE;  -- 依赖: plpgsql
+CREATE EXTENSION "plpgsql_wrap" CASCADE;  -- 依赖: plpgsql
 ```
 
 

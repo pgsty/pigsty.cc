@@ -71,6 +71,68 @@ weight: 2717
 | u24.aarch64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | N/A PIGSTY - 0 |
 | u26.x86_64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | N/A PIGSTY - 0 |
 | u26.aarch64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | N/A PIGSTY - 0 |
+@ el9.x86_64 19 pg_lion_19 pg_lion_19-0.3.0-1PGSTY.el9.x86_64.rpm pigsty 0.3.0 2.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_lion_19-0.3.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_lion_19 pg_lion_19-0.3.0-1PGSTY.el9.aarch64.rpm pigsty 0.3.0 2.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_lion_19-0.3.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_lion_19 pg_lion_19-0.3.0-1PGSTY.el10.x86_64.rpm pigsty 0.3.0 2.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_lion_19-0.3.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_lion_19 pg_lion_19-0.3.0-1PGSTY.el10.aarch64.rpm pigsty 0.3.0 2.7MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_lion_19-0.3.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-lion postgresql-19-pg-lion_0.3.0-1PGSTY~bookworm_amd64.deb pigsty 0.3.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lion/postgresql-19-pg-lion_0.3.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-lion postgresql-19-pg-lion_0.3.0-1PGSTY~bookworm_arm64.deb pigsty 0.3.0 2.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lion/postgresql-19-pg-lion_0.3.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-lion postgresql-19-pg-lion_0.3.0-1PGSTY~trixie_amd64.deb pigsty 0.3.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lion/postgresql-19-pg-lion_0.3.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-lion postgresql-19-pg-lion_0.3.0-1PGSTY~trixie_arm64.deb pigsty 0.3.0 2.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lion/postgresql-19-pg-lion_0.3.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-lion postgresql-19-pg-lion_0.3.0-1PGSTY~jammy_amd64.deb pigsty 0.3.0 2.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lion/postgresql-19-pg-lion_0.3.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-lion postgresql-19-pg-lion_0.3.0-1PGSTY~jammy_arm64.deb pigsty 0.3.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lion/postgresql-19-pg-lion_0.3.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-lion postgresql-19-pg-lion_0.3.0-1PGSTY~noble_amd64.deb pigsty 0.3.0 2.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lion/postgresql-19-pg-lion_0.3.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-lion postgresql-19-pg-lion_0.3.0-1PGSTY~noble_arm64.deb pigsty 0.3.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lion/postgresql-19-pg-lion_0.3.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-lion postgresql-19-pg-lion_0.3.0-1PGSTY~resolute_amd64.deb pigsty 0.3.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lion/postgresql-19-pg-lion_0.3.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-lion postgresql-19-pg-lion_0.3.0-1PGSTY~resolute_arm64.deb pigsty 0.3.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lion/postgresql-19-pg-lion_0.3.0-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 18 pg_lion_18 pg_lion_18-0.3.0-1PGSTY.el8.x86_64.rpm pigsty 0.3.0 2.8MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_lion_18-0.3.0-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 18 pg_lion_18 pg_lion_18-0.3.0-1PGSTY.el8.aarch64.rpm pigsty 0.3.0 2.6MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_lion_18-0.3.0-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 18 pg_lion_18 pg_lion_18-0.3.0-1PGSTY.el9.x86_64.rpm pigsty 0.3.0 2.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_lion_18-0.3.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_lion_18 pg_lion_18-0.3.0-1PGSTY.el9.aarch64.rpm pigsty 0.3.0 2.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_lion_18-0.3.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_lion_18 pg_lion_18-0.3.0-1PGSTY.el10.x86_64.rpm pigsty 0.3.0 2.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_lion_18-0.3.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_lion_18 pg_lion_18-0.3.0-1PGSTY.el10.aarch64.rpm pigsty 0.3.0 2.7MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_lion_18-0.3.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-lion postgresql-18-pg-lion_0.3.0-1PGSTY~bookworm_amd64.deb pigsty 0.3.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lion/postgresql-18-pg-lion_0.3.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-lion postgresql-18-pg-lion_0.3.0-1PGSTY~bookworm_arm64.deb pigsty 0.3.0 2.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lion/postgresql-18-pg-lion_0.3.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-lion postgresql-18-pg-lion_0.3.0-1PGSTY~trixie_amd64.deb pigsty 0.3.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lion/postgresql-18-pg-lion_0.3.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-lion postgresql-18-pg-lion_0.3.0-1PGSTY~trixie_arm64.deb pigsty 0.3.0 2.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lion/postgresql-18-pg-lion_0.3.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-lion postgresql-18-pg-lion_0.3.0-1PGSTY~jammy_amd64.deb pigsty 0.3.0 2.8MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lion/postgresql-18-pg-lion_0.3.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-lion postgresql-18-pg-lion_0.3.0-1PGSTY~jammy_arm64.deb pigsty 0.3.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lion/postgresql-18-pg-lion_0.3.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-lion postgresql-18-pg-lion_0.3.0-1PGSTY~noble_amd64.deb pigsty 0.3.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lion/postgresql-18-pg-lion_0.3.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-lion postgresql-18-pg-lion_0.3.0-1PGSTY~noble_arm64.deb pigsty 0.3.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lion/postgresql-18-pg-lion_0.3.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-lion postgresql-18-pg-lion_0.3.0-1PGSTY~resolute_amd64.deb pigsty 0.3.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lion/postgresql-18-pg-lion_0.3.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-lion postgresql-18-pg-lion_0.3.0-1PGSTY~resolute_arm64.deb pigsty 0.3.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lion/postgresql-18-pg-lion_0.3.0-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 17 pg_lion_17 pg_lion_17-0.3.0-1PGSTY.el8.x86_64.rpm pigsty 0.3.0 2.8MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_lion_17-0.3.0-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 17 pg_lion_17 pg_lion_17-0.3.0-1PGSTY.el8.aarch64.rpm pigsty 0.3.0 2.6MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_lion_17-0.3.0-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 17 pg_lion_17 pg_lion_17-0.3.0-1PGSTY.el9.x86_64.rpm pigsty 0.3.0 2.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_lion_17-0.3.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_lion_17 pg_lion_17-0.3.0-1PGSTY.el9.aarch64.rpm pigsty 0.3.0 2.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_lion_17-0.3.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_lion_17 pg_lion_17-0.3.0-1PGSTY.el10.x86_64.rpm pigsty 0.3.0 2.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_lion_17-0.3.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_lion_17 pg_lion_17-0.3.0-1PGSTY.el10.aarch64.rpm pigsty 0.3.0 2.7MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_lion_17-0.3.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-lion postgresql-17-pg-lion_0.3.0-1PGSTY~bookworm_amd64.deb pigsty 0.3.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lion/postgresql-17-pg-lion_0.3.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-lion postgresql-17-pg-lion_0.3.0-1PGSTY~bookworm_arm64.deb pigsty 0.3.0 2.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lion/postgresql-17-pg-lion_0.3.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-lion postgresql-17-pg-lion_0.3.0-1PGSTY~trixie_amd64.deb pigsty 0.3.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lion/postgresql-17-pg-lion_0.3.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-lion postgresql-17-pg-lion_0.3.0-1PGSTY~trixie_arm64.deb pigsty 0.3.0 2.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lion/postgresql-17-pg-lion_0.3.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-lion postgresql-17-pg-lion_0.3.0-1PGSTY~jammy_amd64.deb pigsty 0.3.0 3.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lion/postgresql-17-pg-lion_0.3.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-lion postgresql-17-pg-lion_0.3.0-1PGSTY~jammy_arm64.deb pigsty 0.3.0 3.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lion/postgresql-17-pg-lion_0.3.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-lion postgresql-17-pg-lion_0.3.0-1PGSTY~noble_amd64.deb pigsty 0.3.0 2.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lion/postgresql-17-pg-lion_0.3.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-lion postgresql-17-pg-lion_0.3.0-1PGSTY~noble_arm64.deb pigsty 0.3.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lion/postgresql-17-pg-lion_0.3.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-lion postgresql-17-pg-lion_0.3.0-1PGSTY~resolute_amd64.deb pigsty 0.3.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lion/postgresql-17-pg-lion_0.3.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-lion postgresql-17-pg-lion_0.3.0-1PGSTY~resolute_arm64.deb pigsty 0.3.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lion/postgresql-17-pg-lion_0.3.0-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 16 pg_lion_16 pg_lion_16-0.3.0-1PGSTY.el8.x86_64.rpm pigsty 0.3.0 2.8MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_lion_16-0.3.0-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 16 pg_lion_16 pg_lion_16-0.3.0-1PGSTY.el8.aarch64.rpm pigsty 0.3.0 2.6MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_lion_16-0.3.0-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 16 pg_lion_16 pg_lion_16-0.3.0-1PGSTY.el9.x86_64.rpm pigsty 0.3.0 2.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_lion_16-0.3.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_lion_16 pg_lion_16-0.3.0-1PGSTY.el9.aarch64.rpm pigsty 0.3.0 2.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_lion_16-0.3.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_lion_16 pg_lion_16-0.3.0-1PGSTY.el10.x86_64.rpm pigsty 0.3.0 2.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_lion_16-0.3.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_lion_16 pg_lion_16-0.3.0-1PGSTY.el10.aarch64.rpm pigsty 0.3.0 2.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_lion_16-0.3.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-lion postgresql-16-pg-lion_0.3.0-1PGSTY~bookworm_amd64.deb pigsty 0.3.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lion/postgresql-16-pg-lion_0.3.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-lion postgresql-16-pg-lion_0.3.0-1PGSTY~bookworm_arm64.deb pigsty 0.3.0 2.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lion/postgresql-16-pg-lion_0.3.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-lion postgresql-16-pg-lion_0.3.0-1PGSTY~trixie_amd64.deb pigsty 0.3.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lion/postgresql-16-pg-lion_0.3.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-lion postgresql-16-pg-lion_0.3.0-1PGSTY~trixie_arm64.deb pigsty 0.3.0 2.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lion/postgresql-16-pg-lion_0.3.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-lion postgresql-16-pg-lion_0.3.0-1PGSTY~jammy_amd64.deb pigsty 0.3.0 3.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lion/postgresql-16-pg-lion_0.3.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-lion postgresql-16-pg-lion_0.3.0-1PGSTY~jammy_arm64.deb pigsty 0.3.0 3.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lion/postgresql-16-pg-lion_0.3.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-lion postgresql-16-pg-lion_0.3.0-1PGSTY~noble_amd64.deb pigsty 0.3.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lion/postgresql-16-pg-lion_0.3.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-lion postgresql-16-pg-lion_0.3.0-1PGSTY~noble_arm64.deb pigsty 0.3.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lion/postgresql-16-pg-lion_0.3.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-lion postgresql-16-pg-lion_0.3.0-1PGSTY~resolute_amd64.deb pigsty 0.3.0 2.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lion/postgresql-16-pg-lion_0.3.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-lion postgresql-16-pg-lion_0.3.0-1PGSTY~resolute_arm64.deb pigsty 0.3.0 2.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lion/postgresql-16-pg-lion_0.3.0-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -121,7 +183,7 @@ apt install -y postgresql-16-pg-lion   # PG 16
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_lion_vector CASCADE;  -- 依赖: pg_lion, vector
+CREATE EXTENSION "pg_lion_vector" CASCADE;  -- 依赖: pg_lion, vector
 ```
 
 ## 用法

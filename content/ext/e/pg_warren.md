@@ -196,7 +196,7 @@ apt install -y postgresql-15-pg-warren   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_warren;
+CREATE EXTENSION "pg_warren";
 ```
 
 ## 用法

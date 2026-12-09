@@ -197,7 +197,7 @@ apt install -y postgresql-15-session-variable   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION session_variable;
+CREATE EXTENSION "session_variable";
 ```
 
 ## 用法

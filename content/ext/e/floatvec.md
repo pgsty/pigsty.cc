@@ -197,7 +197,7 @@ apt install -y postgresql-15-floatvec   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION floatvec;
+CREATE EXTENSION "floatvec";
 ```
 
 

@@ -200,7 +200,7 @@ apt install -y postgresql-15-pglock   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pglock CASCADE;  -- 依赖: pg_cron
+CREATE EXTENSION "pglock" CASCADE;  -- 依赖: pg_cron
 ```
 
 

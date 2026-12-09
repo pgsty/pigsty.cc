@@ -200,7 +200,7 @@ apt install -y postgresql-15-pg-rrule   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_rrule;
+CREATE EXTENSION "pg_rrule";
 ```
 
 

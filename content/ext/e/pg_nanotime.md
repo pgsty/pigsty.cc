@@ -11,10 +11,10 @@ weight: 3870
     <div class="ext-card__title">bunko666-cloud/pg_nanotime</div>
     <div class="ext-card__desc">https://github.com/bunko666-cloud/pg_nanotime</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_nanotime-0.3.0.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_nanotime-0.4.0.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">pg_nanotime-0.3.0.tar.gz</div>
-    <div class="ext-card__desc">pg_nanotime-0.3.0.tar.gz</div>
+    <div class="ext-card__title">pg_nanotime-0.4.0.tar.gz</div>
+    <div class="ext-card__desc">pg_nanotime-0.4.0.tar.gz</div>
   </a>
 </div>
 
@@ -25,7 +25,7 @@ weight: 3870
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`pg_nanotime`**](/ext/e/pg_nanotime) | `0.3.0` | <a class="ext-badge ext-badge--cate type" href="/ext/cate/type">TYPE</a> | <a class="ext-badge ext-badge--license postgresql" href="/ext/license#postgresql">PostgreSQL</a> | <a class="ext-badge ext-badge--lang c" href="/ext/language#c">C</a> |
+| [**`pg_nanotime`**](/ext/e/pg_nanotime) | `0.4.0` | <a class="ext-badge ext-badge--cate type" href="/ext/cate/type">TYPE</a> | <a class="ext-badge ext-badge--license postgresql" href="/ext/license#postgresql">PostgreSQL</a> | <a class="ext-badge ext-badge--lang c" href="/ext/language#c">C</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -34,83 +34,83 @@ weight: 3870
 {.ext-table .wide .expand}
 
 
-> 0.3.0 is a PGXN testing release for PG17-18. Adds nanosecond timestamp ranges and GiST/exclusion support; TimescaleDB integration is optional. Ordinary types need no preload; cross-backend global clocks require preload/restart, and state is lost at restart.
+> Upstream META.json marks 0.4.0 as testing. Only global clocks require preload and reset on restart.
 
 
 ## 版本
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.3.0` | {{< pgvers "19,18,17" >}} | `pg_nanotime` | - |
-| [**RPM**](/ext/rpm#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.3.0` | {{< pgvers "19,18,17" >}} | `pg_nanotime_$v` | - |
-| [**DEB**](/ext/deb#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.3.0` | {{< pgvers "19,18,17" >}} | `postgresql-$v-pg-nanotime` | - |
+| [**EXT**](/ext/list#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.4.0` | {{< pgvers "19,18,17" >}} | `pg_nanotime` | - |
+| [**RPM**](/ext/rpm#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.4.0` | {{< pgvers "19,18,17" >}} | `pg_nanotime_$v` | - |
+| [**DEB**](/ext/deb#type) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.4.0` | {{< pgvers "19,18,17" >}} | `postgresql-$v-pg-nanotime` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
 | **OS / PG** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| el9.x86_64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| el9.aarch64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| el10.x86_64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| el10.aarch64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d12.x86_64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d12.aarch64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d13.x86_64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d13.aarch64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u22.x86_64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u22.aarch64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u24.x86_64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u24.aarch64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u26.x86_64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u26.aarch64 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-@ el9.x86_64 19 pg_nanotime_19 pg_nanotime_19-0.3.0-1PGSTY.el9.x86_64.rpm pigsty 0.3.0 117.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_nanotime_19-0.3.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 19 pg_nanotime_19 pg_nanotime_19-0.3.0-1PGSTY.el9.aarch64.rpm pigsty 0.3.0 120.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_nanotime_19-0.3.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 19 pg_nanotime_19 pg_nanotime_19-0.3.0-1PGSTY.el10.x86_64.rpm pigsty 0.3.0 118.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_nanotime_19-0.3.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 19 pg_nanotime_19 pg_nanotime_19-0.3.0-1PGSTY.el10.aarch64.rpm pigsty 0.3.0 121.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_nanotime_19-0.3.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 19 postgresql-19-pg-nanotime postgresql-19-pg-nanotime_0.3.0-1PGSTY~bookworm_amd64.deb pigsty 0.3.0 110.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-nanotime/postgresql-19-pg-nanotime_0.3.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 19 postgresql-19-pg-nanotime postgresql-19-pg-nanotime_0.3.0-1PGSTY~bookworm_arm64.deb pigsty 0.3.0 112.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-nanotime/postgresql-19-pg-nanotime_0.3.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 19 postgresql-19-pg-nanotime postgresql-19-pg-nanotime_0.3.0-1PGSTY~trixie_amd64.deb pigsty 0.3.0 110.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-nanotime/postgresql-19-pg-nanotime_0.3.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 19 postgresql-19-pg-nanotime postgresql-19-pg-nanotime_0.3.0-1PGSTY~trixie_arm64.deb pigsty 0.3.0 111.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-nanotime/postgresql-19-pg-nanotime_0.3.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 19 postgresql-19-pg-nanotime postgresql-19-pg-nanotime_0.3.0-1PGSTY~jammy_amd64.deb pigsty 0.3.0 118.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-nanotime/postgresql-19-pg-nanotime_0.3.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 19 postgresql-19-pg-nanotime postgresql-19-pg-nanotime_0.3.0-1PGSTY~jammy_arm64.deb pigsty 0.3.0 121.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-nanotime/postgresql-19-pg-nanotime_0.3.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 19 postgresql-19-pg-nanotime postgresql-19-pg-nanotime_0.3.0-1PGSTY~noble_amd64.deb pigsty 0.3.0 114.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-nanotime/postgresql-19-pg-nanotime_0.3.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 19 postgresql-19-pg-nanotime postgresql-19-pg-nanotime_0.3.0-1PGSTY~noble_arm64.deb pigsty 0.3.0 118.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-nanotime/postgresql-19-pg-nanotime_0.3.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 19 postgresql-19-pg-nanotime postgresql-19-pg-nanotime_0.3.0-1PGSTY~resolute_amd64.deb pigsty 0.3.0 114.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-nanotime/postgresql-19-pg-nanotime_0.3.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 19 postgresql-19-pg-nanotime postgresql-19-pg-nanotime_0.3.0-1PGSTY~resolute_arm64.deb pigsty 0.3.0 112.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-nanotime/postgresql-19-pg-nanotime_0.3.0-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 18 pg_nanotime_18 pg_nanotime_18-0.3.0-1PGSTY.el8.x86_64.rpm pigsty 0.3.0 114.6KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_nanotime_18-0.3.0-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 18 pg_nanotime_18 pg_nanotime_18-0.3.0-1PGSTY.el8.aarch64.rpm pigsty 0.3.0 116.0KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_nanotime_18-0.3.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_nanotime_18 pg_nanotime_18-0.3.0-1PGSTY.el9.x86_64.rpm pigsty 0.3.0 117.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_nanotime_18-0.3.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_nanotime_18 pg_nanotime_18-0.3.0-1PGSTY.el9.aarch64.rpm pigsty 0.3.0 120.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_nanotime_18-0.3.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_nanotime_18 pg_nanotime_18-0.3.0-1PGSTY.el10.x86_64.rpm pigsty 0.3.0 118.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_nanotime_18-0.3.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_nanotime_18 pg_nanotime_18-0.3.0-1PGSTY.el10.aarch64.rpm pigsty 0.3.0 121.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_nanotime_18-0.3.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-nanotime postgresql-18-pg-nanotime_0.3.0-1PGSTY~bookworm_amd64.deb pigsty 0.3.0 110.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-nanotime/postgresql-18-pg-nanotime_0.3.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-nanotime postgresql-18-pg-nanotime_0.3.0-1PGSTY~bookworm_arm64.deb pigsty 0.3.0 112.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-nanotime/postgresql-18-pg-nanotime_0.3.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-nanotime postgresql-18-pg-nanotime_0.3.0-1PGSTY~trixie_amd64.deb pigsty 0.3.0 110.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-nanotime/postgresql-18-pg-nanotime_0.3.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-nanotime postgresql-18-pg-nanotime_0.3.0-1PGSTY~trixie_arm64.deb pigsty 0.3.0 111.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-nanotime/postgresql-18-pg-nanotime_0.3.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-nanotime postgresql-18-pg-nanotime_0.3.0-1PGSTY~jammy_amd64.deb pigsty 0.3.0 118.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-nanotime/postgresql-18-pg-nanotime_0.3.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-nanotime postgresql-18-pg-nanotime_0.3.0-1PGSTY~jammy_arm64.deb pigsty 0.3.0 121.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-nanotime/postgresql-18-pg-nanotime_0.3.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-nanotime postgresql-18-pg-nanotime_0.3.0-1PGSTY~noble_amd64.deb pigsty 0.3.0 114.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-nanotime/postgresql-18-pg-nanotime_0.3.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-nanotime postgresql-18-pg-nanotime_0.3.0-1PGSTY~noble_arm64.deb pigsty 0.3.0 118.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-nanotime/postgresql-18-pg-nanotime_0.3.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-nanotime postgresql-18-pg-nanotime_0.3.0-1PGSTY~resolute_amd64.deb pigsty 0.3.0 114.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-nanotime/postgresql-18-pg-nanotime_0.3.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-nanotime postgresql-18-pg-nanotime_0.3.0-1PGSTY~resolute_arm64.deb pigsty 0.3.0 112.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-nanotime/postgresql-18-pg-nanotime_0.3.0-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 17 pg_nanotime_17 pg_nanotime_17-0.3.0-1PGSTY.el8.x86_64.rpm pigsty 0.3.0 114.6KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_nanotime_17-0.3.0-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 17 pg_nanotime_17 pg_nanotime_17-0.3.0-1PGSTY.el8.aarch64.rpm pigsty 0.3.0 115.9KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_nanotime_17-0.3.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_nanotime_17 pg_nanotime_17-0.3.0-1PGSTY.el9.x86_64.rpm pigsty 0.3.0 117.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_nanotime_17-0.3.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_nanotime_17 pg_nanotime_17-0.3.0-1PGSTY.el9.aarch64.rpm pigsty 0.3.0 120.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_nanotime_17-0.3.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_nanotime_17 pg_nanotime_17-0.3.0-1PGSTY.el10.x86_64.rpm pigsty 0.3.0 118.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_nanotime_17-0.3.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_nanotime_17 pg_nanotime_17-0.3.0-1PGSTY.el10.aarch64.rpm pigsty 0.3.0 121.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_nanotime_17-0.3.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-nanotime postgresql-17-pg-nanotime_0.3.0-1PGSTY~bookworm_amd64.deb pigsty 0.3.0 110.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-nanotime/postgresql-17-pg-nanotime_0.3.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-nanotime postgresql-17-pg-nanotime_0.3.0-1PGSTY~bookworm_arm64.deb pigsty 0.3.0 111.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-nanotime/postgresql-17-pg-nanotime_0.3.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-nanotime postgresql-17-pg-nanotime_0.3.0-1PGSTY~trixie_amd64.deb pigsty 0.3.0 110.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-nanotime/postgresql-17-pg-nanotime_0.3.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-nanotime postgresql-17-pg-nanotime_0.3.0-1PGSTY~trixie_arm64.deb pigsty 0.3.0 111.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-nanotime/postgresql-17-pg-nanotime_0.3.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-nanotime postgresql-17-pg-nanotime_0.3.0-1PGSTY~jammy_amd64.deb pigsty 0.3.0 123.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-nanotime/postgresql-17-pg-nanotime_0.3.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-nanotime postgresql-17-pg-nanotime_0.3.0-1PGSTY~jammy_arm64.deb pigsty 0.3.0 126.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-nanotime/postgresql-17-pg-nanotime_0.3.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-nanotime postgresql-17-pg-nanotime_0.3.0-1PGSTY~noble_amd64.deb pigsty 0.3.0 114.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-nanotime/postgresql-17-pg-nanotime_0.3.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-nanotime postgresql-17-pg-nanotime_0.3.0-1PGSTY~noble_arm64.deb pigsty 0.3.0 118.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-nanotime/postgresql-17-pg-nanotime_0.3.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-nanotime postgresql-17-pg-nanotime_0.3.0-1PGSTY~resolute_amd64.deb pigsty 0.3.0 113.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-nanotime/postgresql-17-pg-nanotime_0.3.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-nanotime postgresql-17-pg-nanotime_0.3.0-1PGSTY~resolute_arm64.deb pigsty 0.3.0 112.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-nanotime/postgresql-17-pg-nanotime_0.3.0-1PGSTY~resolute_arm64.deb
+| el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el9.x86_64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el9.aarch64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el10.x86_64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el10.aarch64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d12.x86_64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d12.aarch64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d13.x86_64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d13.aarch64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u22.x86_64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u22.aarch64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u24.x86_64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u24.aarch64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u26.x86_64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u26.aarch64 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+@ el9.x86_64 19 pg_nanotime_19 pg_nanotime_19-0.4.0-1PGSTY.el9.x86_64.rpm pigsty 0.4.0 118.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_nanotime_19-0.4.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_nanotime_19 pg_nanotime_19-0.4.0-1PGSTY.el9.aarch64.rpm pigsty 0.4.0 121.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_nanotime_19-0.4.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_nanotime_19 pg_nanotime_19-0.4.0-1PGSTY.el10.x86_64.rpm pigsty 0.4.0 119.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_nanotime_19-0.4.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_nanotime_19 pg_nanotime_19-0.4.0-1PGSTY.el10.aarch64.rpm pigsty 0.4.0 122.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_nanotime_19-0.4.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-nanotime postgresql-19-pg-nanotime_0.4.0-1PGSTY~bookworm_amd64.deb pigsty 0.4.0 111.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-nanotime/postgresql-19-pg-nanotime_0.4.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-nanotime postgresql-19-pg-nanotime_0.4.0-1PGSTY~bookworm_arm64.deb pigsty 0.4.0 113.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-nanotime/postgresql-19-pg-nanotime_0.4.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-nanotime postgresql-19-pg-nanotime_0.4.0-1PGSTY~trixie_amd64.deb pigsty 0.4.0 111.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-nanotime/postgresql-19-pg-nanotime_0.4.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-nanotime postgresql-19-pg-nanotime_0.4.0-1PGSTY~trixie_arm64.deb pigsty 0.4.0 112.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-nanotime/postgresql-19-pg-nanotime_0.4.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-nanotime postgresql-19-pg-nanotime_0.4.0-1PGSTY~jammy_amd64.deb pigsty 0.4.0 119.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-nanotime/postgresql-19-pg-nanotime_0.4.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-nanotime postgresql-19-pg-nanotime_0.4.0-1PGSTY~jammy_arm64.deb pigsty 0.4.0 122.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-nanotime/postgresql-19-pg-nanotime_0.4.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-nanotime postgresql-19-pg-nanotime_0.4.0-1PGSTY~noble_amd64.deb pigsty 0.4.0 115.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-nanotime/postgresql-19-pg-nanotime_0.4.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-nanotime postgresql-19-pg-nanotime_0.4.0-1PGSTY~noble_arm64.deb pigsty 0.4.0 119.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-nanotime/postgresql-19-pg-nanotime_0.4.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-nanotime postgresql-19-pg-nanotime_0.4.0-1PGSTY~resolute_amd64.deb pigsty 0.4.0 115.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-nanotime/postgresql-19-pg-nanotime_0.4.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-nanotime postgresql-19-pg-nanotime_0.4.0-1PGSTY~resolute_arm64.deb pigsty 0.4.0 113.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-nanotime/postgresql-19-pg-nanotime_0.4.0-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 18 pg_nanotime_18 pg_nanotime_18-0.4.0-1PGSTY.el8.x86_64.rpm pigsty 0.4.0 115.7KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_nanotime_18-0.4.0-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 18 pg_nanotime_18 pg_nanotime_18-0.4.0-1PGSTY.el8.aarch64.rpm pigsty 0.4.0 117.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_nanotime_18-0.4.0-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 18 pg_nanotime_18 pg_nanotime_18-0.4.0-1PGSTY.el9.x86_64.rpm pigsty 0.4.0 118.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_nanotime_18-0.4.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_nanotime_18 pg_nanotime_18-0.4.0-1PGSTY.el9.aarch64.rpm pigsty 0.4.0 121.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_nanotime_18-0.4.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_nanotime_18 pg_nanotime_18-0.4.0-1PGSTY.el10.x86_64.rpm pigsty 0.4.0 119.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_nanotime_18-0.4.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_nanotime_18 pg_nanotime_18-0.4.0-1PGSTY.el10.aarch64.rpm pigsty 0.4.0 122.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_nanotime_18-0.4.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-nanotime postgresql-18-pg-nanotime_0.4.0-1PGSTY~bookworm_amd64.deb pigsty 0.4.0 111.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-nanotime/postgresql-18-pg-nanotime_0.4.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-nanotime postgresql-18-pg-nanotime_0.4.0-1PGSTY~bookworm_arm64.deb pigsty 0.4.0 112.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-nanotime/postgresql-18-pg-nanotime_0.4.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-nanotime postgresql-18-pg-nanotime_0.4.0-1PGSTY~trixie_amd64.deb pigsty 0.4.0 111.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-nanotime/postgresql-18-pg-nanotime_0.4.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-nanotime postgresql-18-pg-nanotime_0.4.0-1PGSTY~trixie_arm64.deb pigsty 0.4.0 112.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-nanotime/postgresql-18-pg-nanotime_0.4.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-nanotime postgresql-18-pg-nanotime_0.4.0-1PGSTY~jammy_amd64.deb pigsty 0.4.0 119.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-nanotime/postgresql-18-pg-nanotime_0.4.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-nanotime postgresql-18-pg-nanotime_0.4.0-1PGSTY~jammy_arm64.deb pigsty 0.4.0 122.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-nanotime/postgresql-18-pg-nanotime_0.4.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-nanotime postgresql-18-pg-nanotime_0.4.0-1PGSTY~noble_amd64.deb pigsty 0.4.0 115.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-nanotime/postgresql-18-pg-nanotime_0.4.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-nanotime postgresql-18-pg-nanotime_0.4.0-1PGSTY~noble_arm64.deb pigsty 0.4.0 119.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-nanotime/postgresql-18-pg-nanotime_0.4.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-nanotime postgresql-18-pg-nanotime_0.4.0-1PGSTY~resolute_amd64.deb pigsty 0.4.0 115.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-nanotime/postgresql-18-pg-nanotime_0.4.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-nanotime postgresql-18-pg-nanotime_0.4.0-1PGSTY~resolute_arm64.deb pigsty 0.4.0 113.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-nanotime/postgresql-18-pg-nanotime_0.4.0-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 17 pg_nanotime_17 pg_nanotime_17-0.4.0-1PGSTY.el8.x86_64.rpm pigsty 0.4.0 115.7KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_nanotime_17-0.4.0-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 17 pg_nanotime_17 pg_nanotime_17-0.4.0-1PGSTY.el8.aarch64.rpm pigsty 0.4.0 117.0KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_nanotime_17-0.4.0-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 17 pg_nanotime_17 pg_nanotime_17-0.4.0-1PGSTY.el9.x86_64.rpm pigsty 0.4.0 118.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_nanotime_17-0.4.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_nanotime_17 pg_nanotime_17-0.4.0-1PGSTY.el9.aarch64.rpm pigsty 0.4.0 121.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_nanotime_17-0.4.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_nanotime_17 pg_nanotime_17-0.4.0-1PGSTY.el10.x86_64.rpm pigsty 0.4.0 119.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_nanotime_17-0.4.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_nanotime_17 pg_nanotime_17-0.4.0-1PGSTY.el10.aarch64.rpm pigsty 0.4.0 122.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_nanotime_17-0.4.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-nanotime postgresql-17-pg-nanotime_0.4.0-1PGSTY~bookworm_amd64.deb pigsty 0.4.0 111.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-nanotime/postgresql-17-pg-nanotime_0.4.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-nanotime postgresql-17-pg-nanotime_0.4.0-1PGSTY~bookworm_arm64.deb pigsty 0.4.0 112.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-nanotime/postgresql-17-pg-nanotime_0.4.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-nanotime postgresql-17-pg-nanotime_0.4.0-1PGSTY~trixie_amd64.deb pigsty 0.4.0 111.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-nanotime/postgresql-17-pg-nanotime_0.4.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-nanotime postgresql-17-pg-nanotime_0.4.0-1PGSTY~trixie_arm64.deb pigsty 0.4.0 112.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-nanotime/postgresql-17-pg-nanotime_0.4.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-nanotime postgresql-17-pg-nanotime_0.4.0-1PGSTY~jammy_amd64.deb pigsty 0.4.0 124.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-nanotime/postgresql-17-pg-nanotime_0.4.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-nanotime postgresql-17-pg-nanotime_0.4.0-1PGSTY~jammy_arm64.deb pigsty 0.4.0 127.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-nanotime/postgresql-17-pg-nanotime_0.4.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-nanotime postgresql-17-pg-nanotime_0.4.0-1PGSTY~noble_amd64.deb pigsty 0.4.0 115.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-nanotime/postgresql-17-pg-nanotime_0.4.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-nanotime postgresql-17-pg-nanotime_0.4.0-1PGSTY~noble_arm64.deb pigsty 0.4.0 119.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-nanotime/postgresql-17-pg-nanotime_0.4.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-nanotime postgresql-17-pg-nanotime_0.4.0-1PGSTY~resolute_amd64.deb pigsty 0.4.0 114.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-nanotime/postgresql-17-pg-nanotime_0.4.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-nanotime postgresql-17-pg-nanotime_0.4.0-1PGSTY~resolute_arm64.deb pigsty 0.4.0 113.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-nanotime/postgresql-17-pg-nanotime_0.4.0-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -158,20 +158,20 @@ apt install -y postgresql-17-pg-nanotime   # PG 17
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_nanotime;
+CREATE EXTENSION "pg_nanotime";
 ```
 
 ## 用法
 
 来源：
 
-- [README](https://github.com/bunko666-cloud/pg_nanotime/blob/9e1371a0645a381d915e3c485800392d9b78a49d/README.md)
-- [Control](https://github.com/bunko666-cloud/pg_nanotime/blob/9e1371a0645a381d915e3c485800392d9b78a49d/pg_nanotime.control)
-- [SQL objects](https://github.com/bunko666-cloud/pg_nanotime/blob/9e1371a0645a381d915e3c485800392d9b78a49d/sql/pg_nanotime--0.3.0.sql)
-- [Technical reference](https://github.com/bunko666-cloud/pg_nanotime/blob/9e1371a0645a381d915e3c485800392d9b78a49d/docs/TECHNICAL.md)
-- [Changelog](https://github.com/bunko666-cloud/pg_nanotime/blob/9e1371a0645a381d915e3c485800392d9b78a49d/CHANGELOG.md)
+- [README](https://github.com/bunko666-cloud/pg_nanotime/blob/v0.4.0/README.md)
+- [Control](https://github.com/bunko666-cloud/pg_nanotime/blob/v0.4.0/pg_nanotime.control)
+- [SQL objects](https://github.com/bunko666-cloud/pg_nanotime/blob/v0.4.0/sql/pg_nanotime--0.4.0.sql)
+- [Technical reference](https://github.com/bunko666-cloud/pg_nanotime/blob/v0.4.0/docs/TECHNICAL.md)
+- [Changelog](https://github.com/bunko666-cloud/pg_nanotime/blob/v0.4.0/CHANGELOG.md)
 
-`pg_nanotime` 0.3.0 在 PostgreSQL 17–18 中提供纳秒时间戳与时间间隔类型，适用于事件时间、延迟测量和外部纳秒数据。纳秒存储精度不代表系统时钟具有纳秒准确度。
+`pg_nanotime` 0.4.0 在 PostgreSQL 17–19 中提供纳秒时间戳与时间间隔类型，适用于事件时间、延迟测量和外部纳秒数据。纳秒存储精度不代表系统时钟具有纳秒准确度。
 
 ### 核心用法
 
@@ -232,10 +232,10 @@ shared_preload_libraries = 'pg_nanotime'
 
 ### 升级与迁移
 
-上游将 0.3.0 标记为 PGXN 测试版。替换库文件与 SQL 文件后，逐库执行升级：
+上游将 0.4.0 标记为 PGXN 测试版。替换库文件与 SQL 文件后，逐库执行升级：
 
 ```sql
-ALTER EXTENSION pg_nanotime UPDATE TO '0.3.0';
+ALTER EXTENSION pg_nanotime UPDATE TO '0.4.0';
 ```
 
 列转换辅助过程 `nanotime_migrate_column` 默认使用 16 字节类型，bigint 来源也一样；它通过 ALTER TABLE 修改列并重建索引。执行前应检查转换规则和锁开销。TimescaleDB 集成是可选功能；整数时间与连续聚合有各自的要求，不能仅凭能够存储纳秒时间戳就推断兼容。
@@ -243,3 +243,5 @@ ALTER EXTENSION pg_nanotime UPDATE TO '0.3.0';
 ### 0.3.0 范围类型与 Timescale 辅助函数
 
 0.3.0 增加 `nanotstzrange` 与 `nanotsrange`，支持 multirange、GiST 和排他约束，并提供可选 TimescaleDB 集成的 `nanotime_timescale_setup()`，同时扩展范围构造和提取辅助函数。原有时间戳与间隔对象语义保持不变。应先替换匹配的库与 SQL 文件，再执行 `ALTER EXTENSION pg_nanotime UPDATE TO '0.3.0'`；范围索引和可选 TimescaleDB 配置需单独评估。
+
+0.4.0 增加 PostgreSQL 19 支持。从 0.3.0 升级时，SQL 对象与已存储的纳秒值保持不变。

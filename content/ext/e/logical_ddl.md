@@ -200,7 +200,7 @@ apt install -y postgresql-15-logical-ddl   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION logical_ddl;
+CREATE EXTENSION "logical_ddl";
 ```
 
 

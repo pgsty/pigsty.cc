@@ -67,6 +67,84 @@ weight: 1710
 | u24.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
 | u26.x86_64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
 | u26.aarch64 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
+@ el9.x86_64 19 qdgc_19 qdgc_19-0.1.0-1PGSTY.el9.noarch.rpm pigsty 0.1.0 24.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/qdgc_19-0.1.0-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 19 qdgc_19 qdgc_19-0.1.0-1PGSTY.el9.noarch.rpm pigsty 0.1.0 24.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/qdgc_19-0.1.0-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 19 qdgc_19 qdgc_19-0.1.0-1PGSTY.el10.noarch.rpm pigsty 0.1.0 24.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/qdgc_19-0.1.0-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 19 qdgc_19 qdgc_19-0.1.0-1PGSTY.el10.noarch.rpm pigsty 0.1.0 24.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/qdgc_19-0.1.0-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 19 postgresql-19-qdgc postgresql-19-qdgc_0.1.0-1PGSTY~bookworm_all.deb pigsty 0.1.0 16.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/q/qdgc/postgresql-19-qdgc_0.1.0-1PGSTY~bookworm_all.deb
+@ d12.aarch64 19 postgresql-19-qdgc postgresql-19-qdgc_0.1.0-1PGSTY~bookworm_all.deb pigsty 0.1.0 16.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/q/qdgc/postgresql-19-qdgc_0.1.0-1PGSTY~bookworm_all.deb
+@ d13.x86_64 19 postgresql-19-qdgc postgresql-19-qdgc_0.1.0-1PGSTY~trixie_all.deb pigsty 0.1.0 16.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/q/qdgc/postgresql-19-qdgc_0.1.0-1PGSTY~trixie_all.deb
+@ d13.aarch64 19 postgresql-19-qdgc postgresql-19-qdgc_0.1.0-1PGSTY~trixie_all.deb pigsty 0.1.0 16.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/q/qdgc/postgresql-19-qdgc_0.1.0-1PGSTY~trixie_all.deb
+@ u22.x86_64 19 postgresql-19-qdgc postgresql-19-qdgc_0.1.0-1PGSTY~jammy_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/q/qdgc/postgresql-19-qdgc_0.1.0-1PGSTY~jammy_all.deb
+@ u22.aarch64 19 postgresql-19-qdgc postgresql-19-qdgc_0.1.0-1PGSTY~jammy_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/q/qdgc/postgresql-19-qdgc_0.1.0-1PGSTY~jammy_all.deb
+@ u24.x86_64 19 postgresql-19-qdgc postgresql-19-qdgc_0.1.0-1PGSTY~noble_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/q/qdgc/postgresql-19-qdgc_0.1.0-1PGSTY~noble_all.deb
+@ u24.aarch64 19 postgresql-19-qdgc postgresql-19-qdgc_0.1.0-1PGSTY~noble_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/q/qdgc/postgresql-19-qdgc_0.1.0-1PGSTY~noble_all.deb
+@ u26.x86_64 19 postgresql-19-qdgc postgresql-19-qdgc_0.1.0-1PGSTY~resolute_all.deb pigsty 0.1.0 16.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/q/qdgc/postgresql-19-qdgc_0.1.0-1PGSTY~resolute_all.deb
+@ u26.aarch64 19 postgresql-19-qdgc postgresql-19-qdgc_0.1.0-1PGSTY~resolute_all.deb pigsty 0.1.0 16.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/q/qdgc/postgresql-19-qdgc_0.1.0-1PGSTY~resolute_all.deb
+@ el8.x86_64 18 qdgc_18 qdgc_18-0.1.0-1PGSTY.el8.noarch.rpm pigsty 0.1.0 25.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/qdgc_18-0.1.0-1PGSTY.el8.noarch.rpm
+@ el8.aarch64 18 qdgc_18 qdgc_18-0.1.0-1PGSTY.el8.noarch.rpm pigsty 0.1.0 25.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/qdgc_18-0.1.0-1PGSTY.el8.noarch.rpm
+@ el9.x86_64 18 qdgc_18 qdgc_18-0.1.0-1PGSTY.el9.noarch.rpm pigsty 0.1.0 24.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/qdgc_18-0.1.0-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 18 qdgc_18 qdgc_18-0.1.0-1PGSTY.el9.noarch.rpm pigsty 0.1.0 24.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/qdgc_18-0.1.0-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 18 qdgc_18 qdgc_18-0.1.0-1PGSTY.el10.noarch.rpm pigsty 0.1.0 24.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/qdgc_18-0.1.0-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 18 qdgc_18 qdgc_18-0.1.0-1PGSTY.el10.noarch.rpm pigsty 0.1.0 24.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/qdgc_18-0.1.0-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 18 postgresql-18-qdgc postgresql-18-qdgc_0.1.0-1PGSTY~bookworm_all.deb pigsty 0.1.0 16.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/q/qdgc/postgresql-18-qdgc_0.1.0-1PGSTY~bookworm_all.deb
+@ d12.aarch64 18 postgresql-18-qdgc postgresql-18-qdgc_0.1.0-1PGSTY~bookworm_all.deb pigsty 0.1.0 16.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/q/qdgc/postgresql-18-qdgc_0.1.0-1PGSTY~bookworm_all.deb
+@ d13.x86_64 18 postgresql-18-qdgc postgresql-18-qdgc_0.1.0-1PGSTY~trixie_all.deb pigsty 0.1.0 16.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/q/qdgc/postgresql-18-qdgc_0.1.0-1PGSTY~trixie_all.deb
+@ d13.aarch64 18 postgresql-18-qdgc postgresql-18-qdgc_0.1.0-1PGSTY~trixie_all.deb pigsty 0.1.0 16.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/q/qdgc/postgresql-18-qdgc_0.1.0-1PGSTY~trixie_all.deb
+@ u22.x86_64 18 postgresql-18-qdgc postgresql-18-qdgc_0.1.0-1PGSTY~jammy_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/q/qdgc/postgresql-18-qdgc_0.1.0-1PGSTY~jammy_all.deb
+@ u22.aarch64 18 postgresql-18-qdgc postgresql-18-qdgc_0.1.0-1PGSTY~jammy_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/q/qdgc/postgresql-18-qdgc_0.1.0-1PGSTY~jammy_all.deb
+@ u24.x86_64 18 postgresql-18-qdgc postgresql-18-qdgc_0.1.0-1PGSTY~noble_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/q/qdgc/postgresql-18-qdgc_0.1.0-1PGSTY~noble_all.deb
+@ u24.aarch64 18 postgresql-18-qdgc postgresql-18-qdgc_0.1.0-1PGSTY~noble_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/q/qdgc/postgresql-18-qdgc_0.1.0-1PGSTY~noble_all.deb
+@ u26.x86_64 18 postgresql-18-qdgc postgresql-18-qdgc_0.1.0-1PGSTY~resolute_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/q/qdgc/postgresql-18-qdgc_0.1.0-1PGSTY~resolute_all.deb
+@ u26.aarch64 18 postgresql-18-qdgc postgresql-18-qdgc_0.1.0-1PGSTY~resolute_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/q/qdgc/postgresql-18-qdgc_0.1.0-1PGSTY~resolute_all.deb
+@ el8.x86_64 17 qdgc_17 qdgc_17-0.1.0-1PGSTY.el8.noarch.rpm pigsty 0.1.0 25.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/qdgc_17-0.1.0-1PGSTY.el8.noarch.rpm
+@ el8.aarch64 17 qdgc_17 qdgc_17-0.1.0-1PGSTY.el8.noarch.rpm pigsty 0.1.0 25.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/qdgc_17-0.1.0-1PGSTY.el8.noarch.rpm
+@ el9.x86_64 17 qdgc_17 qdgc_17-0.1.0-1PGSTY.el9.noarch.rpm pigsty 0.1.0 24.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/qdgc_17-0.1.0-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 17 qdgc_17 qdgc_17-0.1.0-1PGSTY.el9.noarch.rpm pigsty 0.1.0 24.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/qdgc_17-0.1.0-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 17 qdgc_17 qdgc_17-0.1.0-1PGSTY.el10.noarch.rpm pigsty 0.1.0 24.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/qdgc_17-0.1.0-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 17 qdgc_17 qdgc_17-0.1.0-1PGSTY.el10.noarch.rpm pigsty 0.1.0 24.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/qdgc_17-0.1.0-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 17 postgresql-17-qdgc postgresql-17-qdgc_0.1.0-1PGSTY~bookworm_all.deb pigsty 0.1.0 16.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/q/qdgc/postgresql-17-qdgc_0.1.0-1PGSTY~bookworm_all.deb
+@ d12.aarch64 17 postgresql-17-qdgc postgresql-17-qdgc_0.1.0-1PGSTY~bookworm_all.deb pigsty 0.1.0 16.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/q/qdgc/postgresql-17-qdgc_0.1.0-1PGSTY~bookworm_all.deb
+@ d13.x86_64 17 postgresql-17-qdgc postgresql-17-qdgc_0.1.0-1PGSTY~trixie_all.deb pigsty 0.1.0 16.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/q/qdgc/postgresql-17-qdgc_0.1.0-1PGSTY~trixie_all.deb
+@ d13.aarch64 17 postgresql-17-qdgc postgresql-17-qdgc_0.1.0-1PGSTY~trixie_all.deb pigsty 0.1.0 16.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/q/qdgc/postgresql-17-qdgc_0.1.0-1PGSTY~trixie_all.deb
+@ u22.x86_64 17 postgresql-17-qdgc postgresql-17-qdgc_0.1.0-1PGSTY~jammy_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/q/qdgc/postgresql-17-qdgc_0.1.0-1PGSTY~jammy_all.deb
+@ u22.aarch64 17 postgresql-17-qdgc postgresql-17-qdgc_0.1.0-1PGSTY~jammy_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/q/qdgc/postgresql-17-qdgc_0.1.0-1PGSTY~jammy_all.deb
+@ u24.x86_64 17 postgresql-17-qdgc postgresql-17-qdgc_0.1.0-1PGSTY~noble_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/q/qdgc/postgresql-17-qdgc_0.1.0-1PGSTY~noble_all.deb
+@ u24.aarch64 17 postgresql-17-qdgc postgresql-17-qdgc_0.1.0-1PGSTY~noble_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/q/qdgc/postgresql-17-qdgc_0.1.0-1PGSTY~noble_all.deb
+@ u26.x86_64 17 postgresql-17-qdgc postgresql-17-qdgc_0.1.0-1PGSTY~resolute_all.deb pigsty 0.1.0 16.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/q/qdgc/postgresql-17-qdgc_0.1.0-1PGSTY~resolute_all.deb
+@ u26.aarch64 17 postgresql-17-qdgc postgresql-17-qdgc_0.1.0-1PGSTY~resolute_all.deb pigsty 0.1.0 16.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/q/qdgc/postgresql-17-qdgc_0.1.0-1PGSTY~resolute_all.deb
+@ el8.x86_64 16 qdgc_16 qdgc_16-0.1.0-1PGSTY.el8.noarch.rpm pigsty 0.1.0 25.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/qdgc_16-0.1.0-1PGSTY.el8.noarch.rpm
+@ el8.aarch64 16 qdgc_16 qdgc_16-0.1.0-1PGSTY.el8.noarch.rpm pigsty 0.1.0 25.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/qdgc_16-0.1.0-1PGSTY.el8.noarch.rpm
+@ el9.x86_64 16 qdgc_16 qdgc_16-0.1.0-1PGSTY.el9.noarch.rpm pigsty 0.1.0 24.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/qdgc_16-0.1.0-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 16 qdgc_16 qdgc_16-0.1.0-1PGSTY.el9.noarch.rpm pigsty 0.1.0 24.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/qdgc_16-0.1.0-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 16 qdgc_16 qdgc_16-0.1.0-1PGSTY.el10.noarch.rpm pigsty 0.1.0 24.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/qdgc_16-0.1.0-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 16 qdgc_16 qdgc_16-0.1.0-1PGSTY.el10.noarch.rpm pigsty 0.1.0 24.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/qdgc_16-0.1.0-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 16 postgresql-16-qdgc postgresql-16-qdgc_0.1.0-1PGSTY~bookworm_all.deb pigsty 0.1.0 16.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/q/qdgc/postgresql-16-qdgc_0.1.0-1PGSTY~bookworm_all.deb
+@ d12.aarch64 16 postgresql-16-qdgc postgresql-16-qdgc_0.1.0-1PGSTY~bookworm_all.deb pigsty 0.1.0 16.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/q/qdgc/postgresql-16-qdgc_0.1.0-1PGSTY~bookworm_all.deb
+@ d13.x86_64 16 postgresql-16-qdgc postgresql-16-qdgc_0.1.0-1PGSTY~trixie_all.deb pigsty 0.1.0 16.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/q/qdgc/postgresql-16-qdgc_0.1.0-1PGSTY~trixie_all.deb
+@ d13.aarch64 16 postgresql-16-qdgc postgresql-16-qdgc_0.1.0-1PGSTY~trixie_all.deb pigsty 0.1.0 16.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/q/qdgc/postgresql-16-qdgc_0.1.0-1PGSTY~trixie_all.deb
+@ u22.x86_64 16 postgresql-16-qdgc postgresql-16-qdgc_0.1.0-1PGSTY~jammy_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/q/qdgc/postgresql-16-qdgc_0.1.0-1PGSTY~jammy_all.deb
+@ u22.aarch64 16 postgresql-16-qdgc postgresql-16-qdgc_0.1.0-1PGSTY~jammy_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/q/qdgc/postgresql-16-qdgc_0.1.0-1PGSTY~jammy_all.deb
+@ u24.x86_64 16 postgresql-16-qdgc postgresql-16-qdgc_0.1.0-1PGSTY~noble_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/q/qdgc/postgresql-16-qdgc_0.1.0-1PGSTY~noble_all.deb
+@ u24.aarch64 16 postgresql-16-qdgc postgresql-16-qdgc_0.1.0-1PGSTY~noble_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/q/qdgc/postgresql-16-qdgc_0.1.0-1PGSTY~noble_all.deb
+@ u26.x86_64 16 postgresql-16-qdgc postgresql-16-qdgc_0.1.0-1PGSTY~resolute_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/q/qdgc/postgresql-16-qdgc_0.1.0-1PGSTY~resolute_all.deb
+@ u26.aarch64 16 postgresql-16-qdgc postgresql-16-qdgc_0.1.0-1PGSTY~resolute_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/q/qdgc/postgresql-16-qdgc_0.1.0-1PGSTY~resolute_all.deb
+@ el8.x86_64 15 qdgc_15 qdgc_15-0.1.0-1PGSTY.el8.noarch.rpm pigsty 0.1.0 25.1KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/qdgc_15-0.1.0-1PGSTY.el8.noarch.rpm
+@ el8.aarch64 15 qdgc_15 qdgc_15-0.1.0-1PGSTY.el8.noarch.rpm pigsty 0.1.0 25.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/qdgc_15-0.1.0-1PGSTY.el8.noarch.rpm
+@ el9.x86_64 15 qdgc_15 qdgc_15-0.1.0-1PGSTY.el9.noarch.rpm pigsty 0.1.0 24.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/qdgc_15-0.1.0-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 15 qdgc_15 qdgc_15-0.1.0-1PGSTY.el9.noarch.rpm pigsty 0.1.0 24.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/qdgc_15-0.1.0-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 15 qdgc_15 qdgc_15-0.1.0-1PGSTY.el10.noarch.rpm pigsty 0.1.0 24.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/qdgc_15-0.1.0-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 15 qdgc_15 qdgc_15-0.1.0-1PGSTY.el10.noarch.rpm pigsty 0.1.0 24.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/qdgc_15-0.1.0-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 15 postgresql-15-qdgc postgresql-15-qdgc_0.1.0-1PGSTY~bookworm_all.deb pigsty 0.1.0 16.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/q/qdgc/postgresql-15-qdgc_0.1.0-1PGSTY~bookworm_all.deb
+@ d12.aarch64 15 postgresql-15-qdgc postgresql-15-qdgc_0.1.0-1PGSTY~bookworm_all.deb pigsty 0.1.0 16.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/q/qdgc/postgresql-15-qdgc_0.1.0-1PGSTY~bookworm_all.deb
+@ d13.x86_64 15 postgresql-15-qdgc postgresql-15-qdgc_0.1.0-1PGSTY~trixie_all.deb pigsty 0.1.0 16.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/q/qdgc/postgresql-15-qdgc_0.1.0-1PGSTY~trixie_all.deb
+@ d13.aarch64 15 postgresql-15-qdgc postgresql-15-qdgc_0.1.0-1PGSTY~trixie_all.deb pigsty 0.1.0 16.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/q/qdgc/postgresql-15-qdgc_0.1.0-1PGSTY~trixie_all.deb
+@ u22.x86_64 15 postgresql-15-qdgc postgresql-15-qdgc_0.1.0-1PGSTY~jammy_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/q/qdgc/postgresql-15-qdgc_0.1.0-1PGSTY~jammy_all.deb
+@ u22.aarch64 15 postgresql-15-qdgc postgresql-15-qdgc_0.1.0-1PGSTY~jammy_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/q/qdgc/postgresql-15-qdgc_0.1.0-1PGSTY~jammy_all.deb
+@ u24.x86_64 15 postgresql-15-qdgc postgresql-15-qdgc_0.1.0-1PGSTY~noble_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/q/qdgc/postgresql-15-qdgc_0.1.0-1PGSTY~noble_all.deb
+@ u24.aarch64 15 postgresql-15-qdgc postgresql-15-qdgc_0.1.0-1PGSTY~noble_all.deb pigsty 0.1.0 16.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/q/qdgc/postgresql-15-qdgc_0.1.0-1PGSTY~noble_all.deb
+@ u26.x86_64 15 postgresql-15-qdgc postgresql-15-qdgc_0.1.0-1PGSTY~resolute_all.deb pigsty 0.1.0 16.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/q/qdgc/postgresql-15-qdgc_0.1.0-1PGSTY~resolute_all.deb
+@ u26.aarch64 15 postgresql-15-qdgc postgresql-15-qdgc_0.1.0-1PGSTY~resolute_all.deb pigsty 0.1.0 16.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/q/qdgc/postgresql-15-qdgc_0.1.0-1PGSTY~resolute_all.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -120,7 +198,7 @@ apt install -y postgresql-15-qdgc   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION qdgc_postgis CASCADE;  -- 依赖: qdgc, postgis
+CREATE EXTENSION "qdgc_postgis" CASCADE;  -- 依赖: qdgc, postgis
 ```
 
 ## 用法

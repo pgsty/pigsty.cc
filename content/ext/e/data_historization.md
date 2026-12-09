@@ -197,7 +197,7 @@ apt install -y postgresql-15-data-historization   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION data_historization CASCADE;  -- 依赖: plpgsql
+CREATE EXTENSION "data_historization" CASCADE;  -- 依赖: plpgsql
 ```
 
 

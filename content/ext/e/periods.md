@@ -52,10 +52,10 @@ weight: 1030
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.3 1 | AVAIL PIGSTY 1.2.3 3 | AVAIL PIGSTY 1.2.3 3 | AVAIL PIGSTY 1.2.3 4 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.3 1 | AVAIL PIGSTY 1.2.3 3 | AVAIL PIGSTY 1.2.3 3 | AVAIL PIGSTY 1.2.3 4 |
-| el9.x86_64 | AVAIL PIGSTY 1.2.3 1 | AVAIL PIGSTY 1.2.3 1 | AVAIL PIGSTY 1.2.3 2 | AVAIL PIGSTY 1.2.3 2 | AVAIL PIGSTY 1.2.3 2 |
-| el9.aarch64 | AVAIL PIGSTY 1.2.3 1 | AVAIL PIGSTY 1.2.3 1 | AVAIL PIGSTY 1.2.3 2 | AVAIL PIGSTY 1.2.3 2 | AVAIL PIGSTY 1.2.3 2 |
-| el10.x86_64 | AVAIL PIGSTY 1.2.3 1 | AVAIL PIGSTY 1.2.3 1 | AVAIL PIGSTY 1.2.3 2 | AVAIL PIGSTY 1.2.3 2 | AVAIL PIGSTY 1.2.3 2 |
-| el10.aarch64 | AVAIL PIGSTY 1.2.3 1 | AVAIL PIGSTY 1.2.3 1 | AVAIL PIGSTY 1.2.3 5 | AVAIL PIGSTY 1.2.3 5 | AVAIL PIGSTY 1.2.3 5 |
+| el9.x86_64 | AVAIL PIGSTY 1.2.3 1 | AVAIL PIGSTY 1.2.3 1 | AVAIL PIGSTY 1.2.3 6 | AVAIL PIGSTY 1.2.3 6 | AVAIL PIGSTY 1.2.3 7 |
+| el9.aarch64 | AVAIL PIGSTY 1.2.3 1 | AVAIL PIGSTY 1.2.3 1 | AVAIL PIGSTY 1.2.3 6 | AVAIL PIGSTY 1.2.3 6 | AVAIL PIGSTY 1.2.3 7 |
+| el10.x86_64 | AVAIL PIGSTY 1.2.3 1 | AVAIL PIGSTY 1.2.3 1 | AVAIL PIGSTY 1.2.3 6 | AVAIL PIGSTY 1.2.3 6 | AVAIL PIGSTY 1.2.3 6 |
+| el10.aarch64 | AVAIL PIGSTY 1.2.3 1 | AVAIL PIGSTY 1.2.3 1 | AVAIL PIGSTY 1.2.3 6 | AVAIL PIGSTY 1.2.3 6 | AVAIL PIGSTY 1.2.3 6 |
 | d12.x86_64 | AVAIL PIGSTY 1.2.3 1 | AVAIL PGDG 1.2.3 1 | AVAIL PGDG 1.2.3 1 | AVAIL PGDG 1.2.3 1 | AVAIL PGDG 1.2.3 1 |
 | d12.aarch64 | AVAIL PIGSTY 1.2.3 1 | AVAIL PGDG 1.2.3 1 | AVAIL PGDG 1.2.3 1 | AVAIL PGDG 1.2.3 1 | AVAIL PGDG 1.2.3 1 |
 | d13.x86_64 | AVAIL PIGSTY 1.2.3 1 | AVAIL PGDG 1.2.3 1 | AVAIL PGDG 1.2.3 1 | AVAIL PGDG 1.2.3 1 | AVAIL PGDG 1.2.3 1 |
@@ -104,13 +104,26 @@ weight: 1030
 @ el8.aarch64 17 periods_17 periods_17-1.2.2-3PGDG.rhel8.aarch64.rpm pgdg 1.2.2 44.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/periods_17-1.2.2-3PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 periods_17 periods_17-1.2.3-1PGSTY.el9.x86_64.rpm pigsty 1.2.3 55.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/periods_17-1.2.3-1PGSTY.el9.x86_64.rpm
 @ el9.x86_64 17 periods_17 periods_17-1.2.2-10PGDG.rhel9.9.x86_64.rpm pgdg 1.2.2 43.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/periods_17-1.2.2-10PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 periods_17 periods_17-1.2.2-10PGDG.rhel9.8.x86_64.rpm pgdg 1.2.2 43.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/periods_17-1.2.2-10PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 periods_17 periods_17-1.2.2-10PGDG.rhel9.7.x86_64.rpm pgdg 1.2.2 43.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/periods_17-1.2.2-10PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 periods_17 periods_17-1.2.2-6PGDG.rhel9.8.x86_64.rpm pgdg 1.2.2 42.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/periods_17-1.2.2-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 periods_17 periods_17-1.2.2-3PGDG.rhel9.x86_64.rpm pgdg 1.2.2 42.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/periods_17-1.2.2-3PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 periods_17 periods_17-1.2.3-1PGSTY.el9.aarch64.rpm pigsty 1.2.3 55.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/periods_17-1.2.3-1PGSTY.el9.aarch64.rpm
 @ el9.aarch64 17 periods_17 periods_17-1.2.2-10PGDG.rhel9.9.aarch64.rpm pgdg 1.2.2 42.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/periods_17-1.2.2-10PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 periods_17 periods_17-1.2.2-10PGDG.rhel9.8.aarch64.rpm pgdg 1.2.2 42.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/periods_17-1.2.2-10PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 periods_17 periods_17-1.2.2-10PGDG.rhel9.7.aarch64.rpm pgdg 1.2.2 42.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/periods_17-1.2.2-10PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 periods_17 periods_17-1.2.2-6PGDG.rhel9.8.aarch64.rpm pgdg 1.2.2 42.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/periods_17-1.2.2-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 periods_17 periods_17-1.2.2-3PGDG.rhel9.aarch64.rpm pgdg 1.2.2 42.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/periods_17-1.2.2-3PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 periods_17 periods_17-1.2.3-1PGSTY.el10.x86_64.rpm pigsty 1.2.3 55.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/periods_17-1.2.3-1PGSTY.el10.x86_64.rpm
 @ el10.x86_64 17 periods_17 periods_17-1.2.2-10PGDG.rhel10.3.x86_64.rpm pgdg 1.2.2 43.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/periods_17-1.2.2-10PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 periods_17 periods_17-1.2.2-10PGDG.rhel10.2.x86_64.rpm pgdg 1.2.2 43.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/periods_17-1.2.2-10PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 periods_17 periods_17-1.2.2-10PGDG.rhel10.1.x86_64.rpm pgdg 1.2.2 43.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/periods_17-1.2.2-10PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 periods_17 periods_17-1.2.2-6PGDG.rhel10.2.x86_64.rpm pgdg 1.2.2 42.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/periods_17-1.2.2-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 periods_17 periods_17-1.2.2-4PGDG.rhel10.x86_64.rpm pgdg 1.2.2 42.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/periods_17-1.2.2-4PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 periods_17 periods_17-1.2.3-1PGSTY.el10.aarch64.rpm pigsty 1.2.3 55.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/periods_17-1.2.3-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 17 periods_17 periods_17-1.2.2-10PGDG.rhel10.3.aarch64.rpm pgdg 1.2.2 42.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/periods_17-1.2.2-10PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 periods_17 periods_17-1.2.2-10PGDG.rhel10.2.aarch64.rpm pgdg 1.2.2 42.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/periods_17-1.2.2-10PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 periods_17 periods_17-1.2.2-10PGDG.rhel10.1.aarch64.rpm pgdg 1.2.2 42.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/periods_17-1.2.2-10PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 periods_17 periods_17-1.2.2-6PGDG.rhel10.2.aarch64.rpm pgdg 1.2.2 42.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/periods_17-1.2.2-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 periods_17 periods_17-1.2.2-4PGDG.rhel10.aarch64.rpm pgdg 1.2.2 42.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/periods_17-1.2.2-4PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 17 postgresql-17-periods postgresql-17-periods_1.2.3-2.pgdg12+1_amd64.deb pgdg 1.2.3 47.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-periods/postgresql-17-periods_1.2.3-2.pgdg12+1_amd64.deb
@@ -131,13 +144,26 @@ weight: 1030
 @ el8.aarch64 16 periods_16 periods_16-1.2.2-1.rhel8.1.aarch64.rpm pgdg 1.2.2 43.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/periods_16-1.2.2-1.rhel8.1.aarch64.rpm
 @ el9.x86_64 16 periods_16 periods_16-1.2.3-1PGSTY.el9.x86_64.rpm pigsty 1.2.3 55.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/periods_16-1.2.3-1PGSTY.el9.x86_64.rpm
 @ el9.x86_64 16 periods_16 periods_16-1.2.2-10PGDG.rhel9.9.x86_64.rpm pgdg 1.2.2 43.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/periods_16-1.2.2-10PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 periods_16 periods_16-1.2.2-10PGDG.rhel9.8.x86_64.rpm pgdg 1.2.2 43.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/periods_16-1.2.2-10PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 periods_16 periods_16-1.2.2-10PGDG.rhel9.7.x86_64.rpm pgdg 1.2.2 43.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/periods_16-1.2.2-10PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 periods_16 periods_16-1.2.2-6PGDG.rhel9.8.x86_64.rpm pgdg 1.2.2 42.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/periods_16-1.2.2-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 periods_16 periods_16-1.2.2-1.rhel9.1.x86_64.rpm pgdg 1.2.2 42.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/periods_16-1.2.2-1.rhel9.1.x86_64.rpm
 @ el9.aarch64 16 periods_16 periods_16-1.2.3-1PGSTY.el9.aarch64.rpm pigsty 1.2.3 55.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/periods_16-1.2.3-1PGSTY.el9.aarch64.rpm
 @ el9.aarch64 16 periods_16 periods_16-1.2.2-10PGDG.rhel9.9.aarch64.rpm pgdg 1.2.2 42.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/periods_16-1.2.2-10PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 periods_16 periods_16-1.2.2-10PGDG.rhel9.8.aarch64.rpm pgdg 1.2.2 42.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/periods_16-1.2.2-10PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 periods_16 periods_16-1.2.2-10PGDG.rhel9.7.aarch64.rpm pgdg 1.2.2 42.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/periods_16-1.2.2-10PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 periods_16 periods_16-1.2.2-6PGDG.rhel9.8.aarch64.rpm pgdg 1.2.2 42.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/periods_16-1.2.2-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 periods_16 periods_16-1.2.2-1.rhel9.1.aarch64.rpm pgdg 1.2.2 41.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/periods_16-1.2.2-1.rhel9.1.aarch64.rpm
 @ el10.x86_64 16 periods_16 periods_16-1.2.3-1PGSTY.el10.x86_64.rpm pigsty 1.2.3 55.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/periods_16-1.2.3-1PGSTY.el10.x86_64.rpm
 @ el10.x86_64 16 periods_16 periods_16-1.2.2-10PGDG.rhel10.3.x86_64.rpm pgdg 1.2.2 43.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/periods_16-1.2.2-10PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 periods_16 periods_16-1.2.2-10PGDG.rhel10.2.x86_64.rpm pgdg 1.2.2 43.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/periods_16-1.2.2-10PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 periods_16 periods_16-1.2.2-10PGDG.rhel10.1.x86_64.rpm pgdg 1.2.2 43.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/periods_16-1.2.2-10PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 periods_16 periods_16-1.2.2-6PGDG.rhel10.2.x86_64.rpm pgdg 1.2.2 42.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/periods_16-1.2.2-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 periods_16 periods_16-1.2.2-4PGDG.rhel10.x86_64.rpm pgdg 1.2.2 42.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/periods_16-1.2.2-4PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 periods_16 periods_16-1.2.3-1PGSTY.el10.aarch64.rpm pigsty 1.2.3 55.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/periods_16-1.2.3-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 16 periods_16 periods_16-1.2.2-10PGDG.rhel10.3.aarch64.rpm pgdg 1.2.2 42.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/periods_16-1.2.2-10PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 periods_16 periods_16-1.2.2-10PGDG.rhel10.2.aarch64.rpm pgdg 1.2.2 42.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/periods_16-1.2.2-10PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 periods_16 periods_16-1.2.2-10PGDG.rhel10.1.aarch64.rpm pgdg 1.2.2 43.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/periods_16-1.2.2-10PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 periods_16 periods_16-1.2.2-6PGDG.rhel10.2.aarch64.rpm pgdg 1.2.2 42.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/periods_16-1.2.2-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 periods_16 periods_16-1.2.2-4PGDG.rhel10.aarch64.rpm pgdg 1.2.2 42.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/periods_16-1.2.2-4PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 16 postgresql-16-periods postgresql-16-periods_1.2.3-2.pgdg12+1_amd64.deb pgdg 1.2.3 47.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-periods/postgresql-16-periods_1.2.3-2.pgdg12+1_amd64.deb
@@ -160,13 +186,28 @@ weight: 1030
 @ el8.aarch64 15 periods_15 periods_15-1.2-2.rhel8.aarch64.rpm pgdg 1.2 60.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/periods_15-1.2-2.rhel8.aarch64.rpm
 @ el9.x86_64 15 periods_15 periods_15-1.2.3-1PGSTY.el9.x86_64.rpm pigsty 1.2.3 55.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/periods_15-1.2.3-1PGSTY.el9.x86_64.rpm
 @ el9.x86_64 15 periods_15 periods_15-1.2.2-10PGDG.rhel9.9.x86_64.rpm pgdg 1.2.2 43.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/periods_15-1.2.2-10PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 periods_15 periods_15-1.2.2-10PGDG.rhel9.8.x86_64.rpm pgdg 1.2.2 43.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/periods_15-1.2.2-10PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 periods_15 periods_15-1.2.2-10PGDG.rhel9.7.x86_64.rpm pgdg 1.2.2 43.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/periods_15-1.2.2-10PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 periods_15 periods_15-1.2.2-6PGDG.rhel9.8.x86_64.rpm pgdg 1.2.2 42.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/periods_15-1.2.2-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 periods_15 periods_15-1.2.2-1.rhel9.x86_64.rpm pgdg 1.2.2 42.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/periods_15-1.2.2-1.rhel9.x86_64.rpm
+@ el9.x86_64 15 periods_15 periods_15-1.2-2.rhel9.x86_64.rpm pgdg 1.2 59.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/periods_15-1.2-2.rhel9.x86_64.rpm
 @ el9.aarch64 15 periods_15 periods_15-1.2.3-1PGSTY.el9.aarch64.rpm pigsty 1.2.3 55.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/periods_15-1.2.3-1PGSTY.el9.aarch64.rpm
 @ el9.aarch64 15 periods_15 periods_15-1.2.2-10PGDG.rhel9.9.aarch64.rpm pgdg 1.2.2 42.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/periods_15-1.2.2-10PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 periods_15 periods_15-1.2.2-10PGDG.rhel9.8.aarch64.rpm pgdg 1.2.2 42.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/periods_15-1.2.2-10PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 periods_15 periods_15-1.2.2-10PGDG.rhel9.7.aarch64.rpm pgdg 1.2.2 42.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/periods_15-1.2.2-10PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 periods_15 periods_15-1.2.2-6PGDG.rhel9.8.aarch64.rpm pgdg 1.2.2 42.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/periods_15-1.2.2-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 periods_15 periods_15-1.2.2-1.rhel9.aarch64.rpm pgdg 1.2.2 41.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/periods_15-1.2.2-1.rhel9.aarch64.rpm
+@ el9.aarch64 15 periods_15 periods_15-1.2-2.rhel9.aarch64.rpm pgdg 1.2 59.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/periods_15-1.2-2.rhel9.aarch64.rpm
 @ el10.x86_64 15 periods_15 periods_15-1.2.3-1PGSTY.el10.x86_64.rpm pigsty 1.2.3 55.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/periods_15-1.2.3-1PGSTY.el10.x86_64.rpm
 @ el10.x86_64 15 periods_15 periods_15-1.2.2-10PGDG.rhel10.3.x86_64.rpm pgdg 1.2.2 43.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/periods_15-1.2.2-10PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 periods_15 periods_15-1.2.2-10PGDG.rhel10.2.x86_64.rpm pgdg 1.2.2 43.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/periods_15-1.2.2-10PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 periods_15 periods_15-1.2.2-10PGDG.rhel10.1.x86_64.rpm pgdg 1.2.2 43.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/periods_15-1.2.2-10PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 periods_15 periods_15-1.2.2-6PGDG.rhel10.2.x86_64.rpm pgdg 1.2.2 42.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/periods_15-1.2.2-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 periods_15 periods_15-1.2.2-4PGDG.rhel10.x86_64.rpm pgdg 1.2.2 42.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/periods_15-1.2.2-4PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 periods_15 periods_15-1.2.3-1PGSTY.el10.aarch64.rpm pigsty 1.2.3 55.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/periods_15-1.2.3-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 15 periods_15 periods_15-1.2.2-10PGDG.rhel10.3.aarch64.rpm pgdg 1.2.2 43.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/periods_15-1.2.2-10PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 periods_15 periods_15-1.2.2-10PGDG.rhel10.2.aarch64.rpm pgdg 1.2.2 43.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/periods_15-1.2.2-10PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 periods_15 periods_15-1.2.2-10PGDG.rhel10.1.aarch64.rpm pgdg 1.2.2 43.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/periods_15-1.2.2-10PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 periods_15 periods_15-1.2.2-6PGDG.rhel10.2.aarch64.rpm pgdg 1.2.2 42.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/periods_15-1.2.2-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 periods_15 periods_15-1.2.2-4PGDG.rhel10.aarch64.rpm pgdg 1.2.2 42.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/periods_15-1.2.2-4PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 15 postgresql-15-periods postgresql-15-periods_1.2.3-2.pgdg12+1_amd64.deb pgdg 1.2.3 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-periods/postgresql-15-periods_1.2.3-2.pgdg12+1_amd64.deb
@@ -232,7 +273,7 @@ apt install -y postgresql-15-periods   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION periods CASCADE;  -- 依赖: btree_gist
+CREATE EXTENSION "periods" CASCADE;  -- 依赖: btree_gist
 ```
 
 

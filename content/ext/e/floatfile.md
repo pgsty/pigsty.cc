@@ -197,7 +197,7 @@ apt install -y postgresql-15-floatfile   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION floatfile;
+CREATE EXTENSION "floatfile";
 ```
 
 

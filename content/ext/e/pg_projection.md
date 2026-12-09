@@ -200,7 +200,7 @@ apt install -y postgresql-15-pg-projection   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_projection;
+CREATE EXTENSION "pg_projection";
 ```
 
 

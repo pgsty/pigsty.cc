@@ -197,7 +197,7 @@ apt install -y postgresql-15-pg-timeseries   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION timeseries CASCADE;  -- 依赖: pg_cron, pg_partman
+CREATE EXTENSION "timeseries" CASCADE;  -- 依赖: pg_cron, pg_partman
 ```
 
 

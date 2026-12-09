@@ -183,7 +183,7 @@ apt install -y postgresql-15-pg-cjk-parser   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_cjk_parser;
+CREATE EXTENSION "pg_cjk_parser";
 ```
 
 ## 用法

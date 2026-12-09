@@ -197,7 +197,7 @@ apt install -y postgresql-15-pg-rrf   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_rrf;
+CREATE EXTENSION "pg_rrf";
 ```
 
 

@@ -197,14 +197,14 @@ apt install -y postgresql-15-pg-bestmatch   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pg_bestmatch';
+shared_preload_libraries = 'pg_bestmatch'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_bestmatch;
+CREATE EXTENSION "pg_bestmatch";
 ```
 
 

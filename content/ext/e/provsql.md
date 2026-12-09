@@ -11,10 +11,10 @@ weight: 2900
     <div class="ext-card__title">PierreSenellart/provsql</div>
     <div class="ext-card__desc">https://github.com/PierreSenellart/provsql</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/provsql-1.14.0.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/provsql-1.14.1.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">provsql-1.14.0.tar.gz</div>
-    <div class="ext-card__desc">provsql-1.14.0.tar.gz</div>
+    <div class="ext-card__title">provsql-1.14.1.tar.gz</div>
+    <div class="ext-card__desc">provsql-1.14.1.tar.gz</div>
   </a>
 </div>
 
@@ -25,7 +25,7 @@ weight: 2900
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`provsql`**](/ext/e/provsql) | `1.14.0` | <a class="ext-badge ext-badge--cate feat" href="/ext/cate/feat">FEAT</a> | <a class="ext-badge ext-badge--license mit" href="/ext/license#mit">MIT</a> | <a class="ext-badge ext-badge--lang cpp" href="/ext/language#cpp">C++</a> |
+| [**`provsql`**](/ext/e/provsql) | `1.14.1` | <a class="ext-badge ext-badge--cate feat" href="/ext/cate/feat">FEAT</a> | <a class="ext-badge ext-badge--license mit" href="/ext/license#mit">MIT</a> | <a class="ext-badge ext-badge--lang cpp" href="/ext/language#cpp">C++</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -45,108 +45,108 @@ weight: 2900
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.14.0` | {{< pgvers "19,18,17,16,15" >}} | `provsql` | `uuid-ossp` |
-| [**RPM**](/ext/rpm#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.14.0` | {{< pgvers "19,18,17,16,15" >}} | `provsql_$v` | - |
-| [**DEB**](/ext/deb#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.14.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-provsql` | - |
+| [**EXT**](/ext/list#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.14.1` | {{< pgvers "19,18,17,16,15" >}} | `provsql` | `uuid-ossp` |
+| [**RPM**](/ext/rpm#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.14.1` | {{< pgvers "19,18,17,16,15" >}} | `provsql_$v` | - |
+| [**DEB**](/ext/deb#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.14.1` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-provsql` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
 | **OS / PG** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 |
-| el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 |
-| el9.x86_64 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 |
-| el9.aarch64 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 |
-| el10.x86_64 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 |
-| el10.aarch64 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 |
-| d12.x86_64 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 |
-| d12.aarch64 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 |
-| d13.x86_64 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 |
-| d13.aarch64 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 |
-| u22.x86_64 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 |
-| u22.aarch64 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 |
-| u24.x86_64 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 |
-| u24.aarch64 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 |
-| u26.x86_64 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 |
-| u26.aarch64 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 | AVAIL PIGSTY 1.14.0 1 |
-@ el9.x86_64 19 provsql_19 provsql_19-1.14.0-1PGSTY.el9.x86_64.rpm pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/provsql_19-1.14.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 19 provsql_19 provsql_19-1.14.0-1PGSTY.el9.aarch64.rpm pigsty 1.14.0 7.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/provsql_19-1.14.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 19 provsql_19 provsql_19-1.14.0-1PGSTY.el10.x86_64.rpm pigsty 1.14.0 7.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/provsql_19-1.14.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 19 provsql_19 provsql_19-1.14.0-1PGSTY.el10.aarch64.rpm pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/provsql_19-1.14.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 19 postgresql-19-provsql postgresql-19-provsql_1.14.0-1PGSTY~bookworm_amd64.deb pigsty 1.14.0 6.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-19-provsql_1.14.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 19 postgresql-19-provsql postgresql-19-provsql_1.14.0-1PGSTY~bookworm_arm64.deb pigsty 1.14.0 6.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-19-provsql_1.14.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 19 postgresql-19-provsql postgresql-19-provsql_1.14.0-1PGSTY~trixie_amd64.deb pigsty 1.14.0 6.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/provsql/postgresql-19-provsql_1.14.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 19 postgresql-19-provsql postgresql-19-provsql_1.14.0-1PGSTY~trixie_arm64.deb pigsty 1.14.0 6.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/provsql/postgresql-19-provsql_1.14.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 19 postgresql-19-provsql postgresql-19-provsql_1.14.0-1PGSTY~jammy_amd64.deb pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/provsql/postgresql-19-provsql_1.14.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 19 postgresql-19-provsql postgresql-19-provsql_1.14.0-1PGSTY~jammy_arm64.deb pigsty 1.14.0 7.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/provsql/postgresql-19-provsql_1.14.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 19 postgresql-19-provsql postgresql-19-provsql_1.14.0-1PGSTY~noble_amd64.deb pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/provsql/postgresql-19-provsql_1.14.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 19 postgresql-19-provsql postgresql-19-provsql_1.14.0-1PGSTY~noble_arm64.deb pigsty 1.14.0 7.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/provsql/postgresql-19-provsql_1.14.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 19 postgresql-19-provsql postgresql-19-provsql_1.14.0-1PGSTY~resolute_amd64.deb pigsty 1.14.0 7.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/provsql/postgresql-19-provsql_1.14.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 19 postgresql-19-provsql postgresql-19-provsql_1.14.0-1PGSTY~resolute_arm64.deb pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/provsql/postgresql-19-provsql_1.14.0-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 18 provsql_18 provsql_18-1.14.0-1PGSTY.el8.x86_64.rpm pigsty 1.14.0 7.5MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/provsql_18-1.14.0-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 18 provsql_18 provsql_18-1.14.0-1PGSTY.el8.aarch64.rpm pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/provsql_18-1.14.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 provsql_18 provsql_18-1.14.0-1PGSTY.el9.x86_64.rpm pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/provsql_18-1.14.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 provsql_18 provsql_18-1.14.0-1PGSTY.el9.aarch64.rpm pigsty 1.14.0 7.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/provsql_18-1.14.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 provsql_18 provsql_18-1.14.0-1PGSTY.el10.x86_64.rpm pigsty 1.14.0 7.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/provsql_18-1.14.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 provsql_18 provsql_18-1.14.0-1PGSTY.el10.aarch64.rpm pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/provsql_18-1.14.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-provsql postgresql-18-provsql_1.14.0-1PGSTY~bookworm_amd64.deb pigsty 1.14.0 6.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-18-provsql_1.14.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-provsql postgresql-18-provsql_1.14.0-1PGSTY~bookworm_arm64.deb pigsty 1.14.0 6.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-18-provsql_1.14.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-provsql postgresql-18-provsql_1.14.0-1PGSTY~trixie_amd64.deb pigsty 1.14.0 6.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/provsql/postgresql-18-provsql_1.14.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-provsql postgresql-18-provsql_1.14.0-1PGSTY~trixie_arm64.deb pigsty 1.14.0 6.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/provsql/postgresql-18-provsql_1.14.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-provsql postgresql-18-provsql_1.14.0-1PGSTY~jammy_amd64.deb pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/provsql/postgresql-18-provsql_1.14.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-provsql postgresql-18-provsql_1.14.0-1PGSTY~jammy_arm64.deb pigsty 1.14.0 7.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/provsql/postgresql-18-provsql_1.14.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-provsql postgresql-18-provsql_1.14.0-1PGSTY~noble_amd64.deb pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/provsql/postgresql-18-provsql_1.14.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-provsql postgresql-18-provsql_1.14.0-1PGSTY~noble_arm64.deb pigsty 1.14.0 7.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/provsql/postgresql-18-provsql_1.14.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-provsql postgresql-18-provsql_1.14.0-1PGSTY~resolute_amd64.deb pigsty 1.14.0 7.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/provsql/postgresql-18-provsql_1.14.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-provsql postgresql-18-provsql_1.14.0-1PGSTY~resolute_arm64.deb pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/provsql/postgresql-18-provsql_1.14.0-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 17 provsql_17 provsql_17-1.14.0-1PGSTY.el8.x86_64.rpm pigsty 1.14.0 7.5MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/provsql_17-1.14.0-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 17 provsql_17 provsql_17-1.14.0-1PGSTY.el8.aarch64.rpm pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/provsql_17-1.14.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 provsql_17 provsql_17-1.14.0-1PGSTY.el9.x86_64.rpm pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/provsql_17-1.14.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 provsql_17 provsql_17-1.14.0-1PGSTY.el9.aarch64.rpm pigsty 1.14.0 7.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/provsql_17-1.14.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 provsql_17 provsql_17-1.14.0-1PGSTY.el10.x86_64.rpm pigsty 1.14.0 7.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/provsql_17-1.14.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 provsql_17 provsql_17-1.14.0-1PGSTY.el10.aarch64.rpm pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/provsql_17-1.14.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-provsql postgresql-17-provsql_1.14.0-1PGSTY~bookworm_amd64.deb pigsty 1.14.0 6.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-17-provsql_1.14.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-provsql postgresql-17-provsql_1.14.0-1PGSTY~bookworm_arm64.deb pigsty 1.14.0 6.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-17-provsql_1.14.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-provsql postgresql-17-provsql_1.14.0-1PGSTY~trixie_amd64.deb pigsty 1.14.0 6.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/provsql/postgresql-17-provsql_1.14.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-provsql postgresql-17-provsql_1.14.0-1PGSTY~trixie_arm64.deb pigsty 1.14.0 6.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/provsql/postgresql-17-provsql_1.14.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-provsql postgresql-17-provsql_1.14.0-1PGSTY~jammy_amd64.deb pigsty 1.14.0 8.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/provsql/postgresql-17-provsql_1.14.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-provsql postgresql-17-provsql_1.14.0-1PGSTY~jammy_arm64.deb pigsty 1.14.0 8.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/provsql/postgresql-17-provsql_1.14.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-provsql postgresql-17-provsql_1.14.0-1PGSTY~noble_amd64.deb pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/provsql/postgresql-17-provsql_1.14.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-provsql postgresql-17-provsql_1.14.0-1PGSTY~noble_arm64.deb pigsty 1.14.0 7.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/provsql/postgresql-17-provsql_1.14.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-provsql postgresql-17-provsql_1.14.0-1PGSTY~resolute_amd64.deb pigsty 1.14.0 7.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/provsql/postgresql-17-provsql_1.14.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-provsql postgresql-17-provsql_1.14.0-1PGSTY~resolute_arm64.deb pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/provsql/postgresql-17-provsql_1.14.0-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 16 provsql_16 provsql_16-1.14.0-1PGSTY.el8.x86_64.rpm pigsty 1.14.0 7.5MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/provsql_16-1.14.0-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 16 provsql_16 provsql_16-1.14.0-1PGSTY.el8.aarch64.rpm pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/provsql_16-1.14.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 provsql_16 provsql_16-1.14.0-1PGSTY.el9.x86_64.rpm pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/provsql_16-1.14.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 provsql_16 provsql_16-1.14.0-1PGSTY.el9.aarch64.rpm pigsty 1.14.0 7.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/provsql_16-1.14.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 provsql_16 provsql_16-1.14.0-1PGSTY.el10.x86_64.rpm pigsty 1.14.0 7.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/provsql_16-1.14.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 provsql_16 provsql_16-1.14.0-1PGSTY.el10.aarch64.rpm pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/provsql_16-1.14.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-provsql postgresql-16-provsql_1.14.0-1PGSTY~bookworm_amd64.deb pigsty 1.14.0 6.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-16-provsql_1.14.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-provsql postgresql-16-provsql_1.14.0-1PGSTY~bookworm_arm64.deb pigsty 1.14.0 6.4MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-16-provsql_1.14.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-provsql postgresql-16-provsql_1.14.0-1PGSTY~trixie_amd64.deb pigsty 1.14.0 6.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/provsql/postgresql-16-provsql_1.14.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-provsql postgresql-16-provsql_1.14.0-1PGSTY~trixie_arm64.deb pigsty 1.14.0 6.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/provsql/postgresql-16-provsql_1.14.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-provsql postgresql-16-provsql_1.14.0-1PGSTY~jammy_amd64.deb pigsty 1.14.0 8.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/provsql/postgresql-16-provsql_1.14.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-provsql postgresql-16-provsql_1.14.0-1PGSTY~jammy_arm64.deb pigsty 1.14.0 8.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/provsql/postgresql-16-provsql_1.14.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-provsql postgresql-16-provsql_1.14.0-1PGSTY~noble_amd64.deb pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/provsql/postgresql-16-provsql_1.14.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-provsql postgresql-16-provsql_1.14.0-1PGSTY~noble_arm64.deb pigsty 1.14.0 7.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/provsql/postgresql-16-provsql_1.14.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-provsql postgresql-16-provsql_1.14.0-1PGSTY~resolute_amd64.deb pigsty 1.14.0 7.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/provsql/postgresql-16-provsql_1.14.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-provsql postgresql-16-provsql_1.14.0-1PGSTY~resolute_arm64.deb pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/provsql/postgresql-16-provsql_1.14.0-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 15 provsql_15 provsql_15-1.14.0-1PGSTY.el8.x86_64.rpm pigsty 1.14.0 7.5MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/provsql_15-1.14.0-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 15 provsql_15 provsql_15-1.14.0-1PGSTY.el8.aarch64.rpm pigsty 1.14.0 7.2MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/provsql_15-1.14.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 provsql_15 provsql_15-1.14.0-1PGSTY.el9.x86_64.rpm pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/provsql_15-1.14.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 provsql_15 provsql_15-1.14.0-1PGSTY.el9.aarch64.rpm pigsty 1.14.0 7.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/provsql_15-1.14.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 provsql_15 provsql_15-1.14.0-1PGSTY.el10.x86_64.rpm pigsty 1.14.0 7.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/provsql_15-1.14.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 provsql_15 provsql_15-1.14.0-1PGSTY.el10.aarch64.rpm pigsty 1.14.0 7.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/provsql_15-1.14.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-provsql postgresql-15-provsql_1.14.0-1PGSTY~bookworm_amd64.deb pigsty 1.14.0 6.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-15-provsql_1.14.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-provsql postgresql-15-provsql_1.14.0-1PGSTY~bookworm_arm64.deb pigsty 1.14.0 6.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-15-provsql_1.14.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-provsql postgresql-15-provsql_1.14.0-1PGSTY~trixie_amd64.deb pigsty 1.14.0 6.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/provsql/postgresql-15-provsql_1.14.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-provsql postgresql-15-provsql_1.14.0-1PGSTY~trixie_arm64.deb pigsty 1.14.0 6.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/provsql/postgresql-15-provsql_1.14.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-provsql postgresql-15-provsql_1.14.0-1PGSTY~jammy_amd64.deb pigsty 1.14.0 8.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/provsql/postgresql-15-provsql_1.14.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-provsql postgresql-15-provsql_1.14.0-1PGSTY~jammy_arm64.deb pigsty 1.14.0 8.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/provsql/postgresql-15-provsql_1.14.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-provsql postgresql-15-provsql_1.14.0-1PGSTY~noble_amd64.deb pigsty 1.14.0 7.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/provsql/postgresql-15-provsql_1.14.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-provsql postgresql-15-provsql_1.14.0-1PGSTY~noble_arm64.deb pigsty 1.14.0 7.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/provsql/postgresql-15-provsql_1.14.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-provsql postgresql-15-provsql_1.14.0-1PGSTY~resolute_amd64.deb pigsty 1.14.0 7.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/provsql/postgresql-15-provsql_1.14.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-provsql postgresql-15-provsql_1.14.0-1PGSTY~resolute_arm64.deb pigsty 1.14.0 7.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/provsql/postgresql-15-provsql_1.14.0-1PGSTY~resolute_arm64.deb
+| el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 |
+| el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 |
+| el9.x86_64 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 |
+| el9.aarch64 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 |
+| el10.x86_64 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 |
+| el10.aarch64 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 |
+| d12.x86_64 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 |
+| d12.aarch64 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 |
+| d13.x86_64 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 |
+| d13.aarch64 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 |
+| u22.x86_64 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 |
+| u22.aarch64 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 |
+| u24.x86_64 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 |
+| u24.aarch64 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 |
+| u26.x86_64 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 |
+| u26.aarch64 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 |
+@ el9.x86_64 19 provsql_19 provsql_19-1.14.1-1PGSTY.el9.x86_64.rpm pigsty 1.14.1 7.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/provsql_19-1.14.1-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 provsql_19 provsql_19-1.14.1-1PGSTY.el9.aarch64.rpm pigsty 1.14.1 7.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/provsql_19-1.14.1-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 provsql_19 provsql_19-1.14.1-1PGSTY.el10.x86_64.rpm pigsty 1.14.1 7.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/provsql_19-1.14.1-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 provsql_19 provsql_19-1.14.1-1PGSTY.el10.aarch64.rpm pigsty 1.14.1 7.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/provsql_19-1.14.1-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-provsql postgresql-19-provsql_1.14.1-1PGSTY~bookworm_amd64.deb pigsty 1.14.1 6.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-19-provsql_1.14.1-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-provsql postgresql-19-provsql_1.14.1-1PGSTY~bookworm_arm64.deb pigsty 1.14.1 6.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-19-provsql_1.14.1-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-provsql postgresql-19-provsql_1.14.1-1PGSTY~trixie_amd64.deb pigsty 1.14.1 6.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/provsql/postgresql-19-provsql_1.14.1-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-provsql postgresql-19-provsql_1.14.1-1PGSTY~trixie_arm64.deb pigsty 1.14.1 6.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/provsql/postgresql-19-provsql_1.14.1-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-provsql postgresql-19-provsql_1.14.1-1PGSTY~jammy_amd64.deb pigsty 1.14.1 7.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/provsql/postgresql-19-provsql_1.14.1-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-provsql postgresql-19-provsql_1.14.1-1PGSTY~jammy_arm64.deb pigsty 1.14.1 7.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/provsql/postgresql-19-provsql_1.14.1-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-provsql postgresql-19-provsql_1.14.1-1PGSTY~noble_amd64.deb pigsty 1.14.1 7.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/provsql/postgresql-19-provsql_1.14.1-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-provsql postgresql-19-provsql_1.14.1-1PGSTY~noble_arm64.deb pigsty 1.14.1 7.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/provsql/postgresql-19-provsql_1.14.1-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-provsql postgresql-19-provsql_1.14.1-1PGSTY~resolute_amd64.deb pigsty 1.14.1 7.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/provsql/postgresql-19-provsql_1.14.1-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-provsql postgresql-19-provsql_1.14.1-1PGSTY~resolute_arm64.deb pigsty 1.14.1 7.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/provsql/postgresql-19-provsql_1.14.1-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 18 provsql_18 provsql_18-1.14.1-1PGSTY.el8.x86_64.rpm pigsty 1.14.1 7.6MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/provsql_18-1.14.1-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 18 provsql_18 provsql_18-1.14.1-1PGSTY.el8.aarch64.rpm pigsty 1.14.1 7.2MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/provsql_18-1.14.1-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 18 provsql_18 provsql_18-1.14.1-1PGSTY.el9.x86_64.rpm pigsty 1.14.1 7.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/provsql_18-1.14.1-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 provsql_18 provsql_18-1.14.1-1PGSTY.el9.aarch64.rpm pigsty 1.14.1 7.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/provsql_18-1.14.1-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 provsql_18 provsql_18-1.14.1-1PGSTY.el10.x86_64.rpm pigsty 1.14.1 7.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/provsql_18-1.14.1-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 provsql_18 provsql_18-1.14.1-1PGSTY.el10.aarch64.rpm pigsty 1.14.1 7.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/provsql_18-1.14.1-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-provsql postgresql-18-provsql_1.14.1-1PGSTY~bookworm_amd64.deb pigsty 1.14.1 6.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-18-provsql_1.14.1-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-provsql postgresql-18-provsql_1.14.1-1PGSTY~bookworm_arm64.deb pigsty 1.14.1 6.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-18-provsql_1.14.1-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-provsql postgresql-18-provsql_1.14.1-1PGSTY~trixie_amd64.deb pigsty 1.14.1 6.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/provsql/postgresql-18-provsql_1.14.1-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-provsql postgresql-18-provsql_1.14.1-1PGSTY~trixie_arm64.deb pigsty 1.14.1 6.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/provsql/postgresql-18-provsql_1.14.1-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-provsql postgresql-18-provsql_1.14.1-1PGSTY~jammy_amd64.deb pigsty 1.14.1 7.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/provsql/postgresql-18-provsql_1.14.1-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-provsql postgresql-18-provsql_1.14.1-1PGSTY~jammy_arm64.deb pigsty 1.14.1 7.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/provsql/postgresql-18-provsql_1.14.1-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-provsql postgresql-18-provsql_1.14.1-1PGSTY~noble_amd64.deb pigsty 1.14.1 7.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/provsql/postgresql-18-provsql_1.14.1-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-provsql postgresql-18-provsql_1.14.1-1PGSTY~noble_arm64.deb pigsty 1.14.1 7.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/provsql/postgresql-18-provsql_1.14.1-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-provsql postgresql-18-provsql_1.14.1-1PGSTY~resolute_amd64.deb pigsty 1.14.1 7.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/provsql/postgresql-18-provsql_1.14.1-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-provsql postgresql-18-provsql_1.14.1-1PGSTY~resolute_arm64.deb pigsty 1.14.1 7.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/provsql/postgresql-18-provsql_1.14.1-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 17 provsql_17 provsql_17-1.14.1-1PGSTY.el8.x86_64.rpm pigsty 1.14.1 7.5MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/provsql_17-1.14.1-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 17 provsql_17 provsql_17-1.14.1-1PGSTY.el8.aarch64.rpm pigsty 1.14.1 7.2MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/provsql_17-1.14.1-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 17 provsql_17 provsql_17-1.14.1-1PGSTY.el9.x86_64.rpm pigsty 1.14.1 7.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/provsql_17-1.14.1-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 provsql_17 provsql_17-1.14.1-1PGSTY.el9.aarch64.rpm pigsty 1.14.1 7.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/provsql_17-1.14.1-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 provsql_17 provsql_17-1.14.1-1PGSTY.el10.x86_64.rpm pigsty 1.14.1 7.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/provsql_17-1.14.1-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 provsql_17 provsql_17-1.14.1-1PGSTY.el10.aarch64.rpm pigsty 1.14.1 7.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/provsql_17-1.14.1-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-provsql postgresql-17-provsql_1.14.1-1PGSTY~bookworm_amd64.deb pigsty 1.14.1 6.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-17-provsql_1.14.1-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-provsql postgresql-17-provsql_1.14.1-1PGSTY~bookworm_arm64.deb pigsty 1.14.1 6.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-17-provsql_1.14.1-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-provsql postgresql-17-provsql_1.14.1-1PGSTY~trixie_amd64.deb pigsty 1.14.1 6.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/provsql/postgresql-17-provsql_1.14.1-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-provsql postgresql-17-provsql_1.14.1-1PGSTY~trixie_arm64.deb pigsty 1.14.1 6.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/provsql/postgresql-17-provsql_1.14.1-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-provsql postgresql-17-provsql_1.14.1-1PGSTY~jammy_amd64.deb pigsty 1.14.1 8.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/provsql/postgresql-17-provsql_1.14.1-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-provsql postgresql-17-provsql_1.14.1-1PGSTY~jammy_arm64.deb pigsty 1.14.1 8.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/provsql/postgresql-17-provsql_1.14.1-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-provsql postgresql-17-provsql_1.14.1-1PGSTY~noble_amd64.deb pigsty 1.14.1 7.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/provsql/postgresql-17-provsql_1.14.1-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-provsql postgresql-17-provsql_1.14.1-1PGSTY~noble_arm64.deb pigsty 1.14.1 7.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/provsql/postgresql-17-provsql_1.14.1-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-provsql postgresql-17-provsql_1.14.1-1PGSTY~resolute_amd64.deb pigsty 1.14.1 7.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/provsql/postgresql-17-provsql_1.14.1-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-provsql postgresql-17-provsql_1.14.1-1PGSTY~resolute_arm64.deb pigsty 1.14.1 7.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/provsql/postgresql-17-provsql_1.14.1-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 16 provsql_16 provsql_16-1.14.1-1PGSTY.el8.x86_64.rpm pigsty 1.14.1 7.5MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/provsql_16-1.14.1-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 16 provsql_16 provsql_16-1.14.1-1PGSTY.el8.aarch64.rpm pigsty 1.14.1 7.2MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/provsql_16-1.14.1-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 16 provsql_16 provsql_16-1.14.1-1PGSTY.el9.x86_64.rpm pigsty 1.14.1 7.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/provsql_16-1.14.1-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 provsql_16 provsql_16-1.14.1-1PGSTY.el9.aarch64.rpm pigsty 1.14.1 7.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/provsql_16-1.14.1-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 provsql_16 provsql_16-1.14.1-1PGSTY.el10.x86_64.rpm pigsty 1.14.1 7.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/provsql_16-1.14.1-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 provsql_16 provsql_16-1.14.1-1PGSTY.el10.aarch64.rpm pigsty 1.14.1 7.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/provsql_16-1.14.1-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-provsql postgresql-16-provsql_1.14.1-1PGSTY~bookworm_amd64.deb pigsty 1.14.1 6.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-16-provsql_1.14.1-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-provsql postgresql-16-provsql_1.14.1-1PGSTY~bookworm_arm64.deb pigsty 1.14.1 6.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-16-provsql_1.14.1-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-provsql postgresql-16-provsql_1.14.1-1PGSTY~trixie_amd64.deb pigsty 1.14.1 6.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/provsql/postgresql-16-provsql_1.14.1-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-provsql postgresql-16-provsql_1.14.1-1PGSTY~trixie_arm64.deb pigsty 1.14.1 6.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/provsql/postgresql-16-provsql_1.14.1-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-provsql postgresql-16-provsql_1.14.1-1PGSTY~jammy_amd64.deb pigsty 1.14.1 8.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/provsql/postgresql-16-provsql_1.14.1-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-provsql postgresql-16-provsql_1.14.1-1PGSTY~jammy_arm64.deb pigsty 1.14.1 8.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/provsql/postgresql-16-provsql_1.14.1-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-provsql postgresql-16-provsql_1.14.1-1PGSTY~noble_amd64.deb pigsty 1.14.1 7.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/provsql/postgresql-16-provsql_1.14.1-1PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-provsql postgresql-16-provsql_1.14.1-1PGSTY~noble_arm64.deb pigsty 1.14.1 7.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/provsql/postgresql-16-provsql_1.14.1-1PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-provsql postgresql-16-provsql_1.14.1-1PGSTY~resolute_amd64.deb pigsty 1.14.1 7.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/provsql/postgresql-16-provsql_1.14.1-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-provsql postgresql-16-provsql_1.14.1-1PGSTY~resolute_arm64.deb pigsty 1.14.1 7.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/provsql/postgresql-16-provsql_1.14.1-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 15 provsql_15 provsql_15-1.14.1-1PGSTY.el8.x86_64.rpm pigsty 1.14.1 7.6MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/provsql_15-1.14.1-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 15 provsql_15 provsql_15-1.14.1-1PGSTY.el8.aarch64.rpm pigsty 1.14.1 7.3MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/provsql_15-1.14.1-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 15 provsql_15 provsql_15-1.14.1-1PGSTY.el9.x86_64.rpm pigsty 1.14.1 7.3MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/provsql_15-1.14.1-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 provsql_15 provsql_15-1.14.1-1PGSTY.el9.aarch64.rpm pigsty 1.14.1 7.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/provsql_15-1.14.1-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 provsql_15 provsql_15-1.14.1-1PGSTY.el10.x86_64.rpm pigsty 1.14.1 7.4MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/provsql_15-1.14.1-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 provsql_15 provsql_15-1.14.1-1PGSTY.el10.aarch64.rpm pigsty 1.14.1 7.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/provsql_15-1.14.1-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-provsql postgresql-15-provsql_1.14.1-1PGSTY~bookworm_amd64.deb pigsty 1.14.1 6.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-15-provsql_1.14.1-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-provsql postgresql-15-provsql_1.14.1-1PGSTY~bookworm_arm64.deb pigsty 1.14.1 6.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-15-provsql_1.14.1-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-provsql postgresql-15-provsql_1.14.1-1PGSTY~trixie_amd64.deb pigsty 1.14.1 7.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/provsql/postgresql-15-provsql_1.14.1-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-provsql postgresql-15-provsql_1.14.1-1PGSTY~trixie_arm64.deb pigsty 1.14.1 6.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/provsql/postgresql-15-provsql_1.14.1-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-provsql postgresql-15-provsql_1.14.1-1PGSTY~jammy_amd64.deb pigsty 1.14.1 8.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/provsql/postgresql-15-provsql_1.14.1-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-provsql postgresql-15-provsql_1.14.1-1PGSTY~jammy_arm64.deb pigsty 1.14.1 8.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/provsql/postgresql-15-provsql_1.14.1-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-provsql postgresql-15-provsql_1.14.1-1PGSTY~noble_amd64.deb pigsty 1.14.1 7.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/provsql/postgresql-15-provsql_1.14.1-1PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-provsql postgresql-15-provsql_1.14.1-1PGSTY~noble_arm64.deb pigsty 1.14.1 7.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/provsql/postgresql-15-provsql_1.14.1-1PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-provsql postgresql-15-provsql_1.14.1-1PGSTY~resolute_amd64.deb pigsty 1.14.1 7.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/provsql/postgresql-15-provsql_1.14.1-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-provsql postgresql-15-provsql_1.14.1-1PGSTY~resolute_arm64.deb pigsty 1.14.1 7.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/provsql/postgresql-15-provsql_1.14.1-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -200,19 +200,23 @@ apt install -y postgresql-15-provsql   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'provsql';
+shared_preload_libraries = 'provsql'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION provsql CASCADE;  -- 依赖: uuid-ossp
+CREATE EXTENSION "provsql" CASCADE;  -- 依赖: uuid-ossp
 ```
 
 ## 用法
 
 来源：
+
+- [CHANGELOG.md](https://github.com/PierreSenellart/provsql/blob/12154cdd250be7fa469b200589d89a350599bb1f/CHANGELOG.md)
+- [provsql.common.control](https://github.com/PierreSenellart/provsql/blob/12154cdd250be7fa469b200589d89a350599bb1f/provsql.common.control)
+- [README.md](https://github.com/PierreSenellart/provsql/blob/12154cdd250be7fa469b200589d89a350599bb1f/README.md)
 
 - [ProvSQL 1.14.0 变更日志](https://github.com/PierreSenellart/provsql/blob/v1.14.0/CHANGELOG.md)
 - [1.13.1 到 1.14.0 SQL](https://api.pgxn.org/src/provsql/provsql-1.14.0/sql/upgrades/provsql--1.13.1--1.14.0.sql)
@@ -388,3 +392,13 @@ ALTER EXTENSION provsql UPDATE;
 1.14.0 会独立求值互不共享输入元组的 lineage 部分，并在同一会话内按规范电路结构复用 d-DNNF。新增设置包括 `provsql.idp_fold`、`provsql.prob_cache` 和 `provsql.prob_cache_size`。概率结果不变，但 `provsql.last_eval_method` 现在可能报告 `fold` 或 `cache:<method>`。
 
 超出预期预算的方法之后可能以更大预算重试。自动选择的外部编译器运行过久时会被停止并重新考虑；显式指定的编译器或最后一个可用方法仍会运行到 `statement_timeout`。替换预加载库后先重连会话，再执行 SQL 升级。
+
+### 1.14.1 版本
+
+当前版本支持 PostgreSQL 11–19，将 `add_provenance` 改为在重写表时填充溯源列，不再通过后续 UPDATE 初始化。因此，既有 UPDATE 触发器不会因初始化而执行；旧 REPEATABLE READ 快照也会受到表重写的可见性边界影响。执行前应考虑锁和快照影响。
+
+此版本还修正聚合条件与 d-tree 求值。应替换匹配的预加载库、重启 PostgreSQL、应用 SQL 升级并重连旧会话，同时保留上文所述的独立电路存储备份。
+
+```sql
+ALTER EXTENSION provsql UPDATE TO '1.14.1';
+```

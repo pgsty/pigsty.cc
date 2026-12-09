@@ -197,7 +197,7 @@ apt install -y postgresql-15-pg-math   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_math;
+CREATE EXTENSION "pg_math";
 ```
 
 

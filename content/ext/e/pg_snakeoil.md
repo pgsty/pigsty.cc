@@ -55,10 +55,10 @@ weight: 7380
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.4 2 | AVAIL PGDG 1.4 2 | AVAIL PGDG 1.4 2 | AVAIL PGDG 1.4 2 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.4 2 | AVAIL PGDG 1.4 2 | AVAIL PGDG 1.4 2 | AVAIL PGDG 1.4 2 |
-| el9.x86_64 | AVAIL PIGSTY 1.4 1 | AVAIL PGDG 1.4 1 | AVAIL PGDG 1.4 1 | AVAIL PGDG 1.4 1 | AVAIL PGDG 1.4 1 |
-| el9.aarch64 | AVAIL PIGSTY 1.4 1 | AVAIL PGDG 1.4 1 | AVAIL PGDG 1.4 1 | AVAIL PGDG 1.4 1 | AVAIL PGDG 1.4 1 |
-| el10.x86_64 | AVAIL PIGSTY 1.4 1 | AVAIL PGDG 1.4 1 | AVAIL PGDG 1.4 1 | AVAIL PGDG 1.4 1 | AVAIL PGDG 1.4 1 |
-| el10.aarch64 | AVAIL PIGSTY 1.4 1 | AVAIL PGDG 1.4 3 | AVAIL PGDG 1.4 4 | AVAIL PGDG 1.4 4 | AVAIL PGDG 1.4 4 |
+| el9.x86_64 | AVAIL PIGSTY 1.4 1 | AVAIL PGDG 1.4 5 | AVAIL PGDG 1.4 5 | AVAIL PGDG 1.4 5 | AVAIL PGDG 1.4 5 |
+| el9.aarch64 | AVAIL PIGSTY 1.4 1 | AVAIL PGDG 1.4 5 | AVAIL PGDG 1.4 5 | AVAIL PGDG 1.4 5 | AVAIL PGDG 1.4 5 |
+| el10.x86_64 | AVAIL PIGSTY 1.4 1 | AVAIL PGDG 1.4 4 | AVAIL PGDG 1.4 5 | AVAIL PGDG 1.4 5 | AVAIL PGDG 1.4 5 |
+| el10.aarch64 | AVAIL PIGSTY 1.4 1 | AVAIL PGDG 1.4 4 | AVAIL PGDG 1.4 5 | AVAIL PGDG 1.4 5 | AVAIL PGDG 1.4 5 |
 | d12.x86_64 | AVAIL PGDG 1.4 3 | AVAIL PGDG 1.4 3 | AVAIL PGDG 1.4 3 | AVAIL PGDG 1.4 3 | AVAIL PGDG 1.4 3 |
 | d12.aarch64 | AVAIL PGDG 1.4 3 | AVAIL PGDG 1.4 3 | AVAIL PGDG 1.4 3 | AVAIL PGDG 1.4 3 | AVAIL PGDG 1.4 3 |
 | d13.x86_64 | AVAIL PGDG 1.4 3 | AVAIL PGDG 1.4 3 | AVAIL PGDG 1.4 3 | AVAIL PGDG 1.4 3 | AVAIL PGDG 1.4 3 |
@@ -108,10 +108,22 @@ weight: 7380
 @ el8.aarch64 18 pg_snakeoil_18 pg_snakeoil_18-1.4-6PGDG.rhel8.10.aarch64.rpm pgdg 1.4 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_snakeoil_18-1.4-6PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pg_snakeoil_18 pg_snakeoil_18-1.4-1PGDG.rhel8.aarch64.rpm pgdg 1.4 15.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_snakeoil_18-1.4-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 18 pg_snakeoil_18 pg_snakeoil_18-1.4-6PGDG.rhel9.9.x86_64.rpm pgdg 1.4 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_snakeoil_18-1.4-6PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pg_snakeoil_18 pg_snakeoil_18-1.4-6PGDG.rhel9.8.x86_64.rpm pgdg 1.4 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_snakeoil_18-1.4-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_snakeoil_18 pg_snakeoil_18-1.4-6PGDG.rhel9.7.x86_64.rpm pgdg 1.4 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_snakeoil_18-1.4-6PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_snakeoil_18 pg_snakeoil_18-1.4-3PGDG.rhel9.8.x86_64.rpm pgdg 1.4 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_snakeoil_18-1.4-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_snakeoil_18 pg_snakeoil_18-1.4-1PGDG.rhel9.x86_64.rpm pgdg 1.4 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_snakeoil_18-1.4-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 18 pg_snakeoil_18 pg_snakeoil_18-1.4-6PGDG.rhel9.9.aarch64.rpm pgdg 1.4 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_snakeoil_18-1.4-6PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pg_snakeoil_18 pg_snakeoil_18-1.4-6PGDG.rhel9.8.aarch64.rpm pgdg 1.4 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_snakeoil_18-1.4-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_snakeoil_18 pg_snakeoil_18-1.4-6PGDG.rhel9.7.aarch64.rpm pgdg 1.4 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_snakeoil_18-1.4-6PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_snakeoil_18 pg_snakeoil_18-1.4-3PGDG.rhel9.8.aarch64.rpm pgdg 1.4 15.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_snakeoil_18-1.4-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_snakeoil_18 pg_snakeoil_18-1.4-1PGDG.rhel9.aarch64.rpm pgdg 1.4 15.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_snakeoil_18-1.4-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 18 pg_snakeoil_18 pg_snakeoil_18-1.4-6PGDG.rhel10.3.x86_64.rpm pgdg 1.4 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_snakeoil_18-1.4-6PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pg_snakeoil_18 pg_snakeoil_18-1.4-6PGDG.rhel10.2.x86_64.rpm pgdg 1.4 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_snakeoil_18-1.4-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_snakeoil_18 pg_snakeoil_18-1.4-6PGDG.rhel10.1.x86_64.rpm pgdg 1.4 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_snakeoil_18-1.4-6PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_snakeoil_18 pg_snakeoil_18-1.4-3PGDG.rhel10.2.x86_64.rpm pgdg 1.4 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_snakeoil_18-1.4-3PGDG.rhel10.2.x86_64.rpm
 @ el10.aarch64 18 pg_snakeoil_18 pg_snakeoil_18-1.4-6PGDG.rhel10.3.aarch64.rpm pgdg 1.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_snakeoil_18-1.4-6PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pg_snakeoil_18 pg_snakeoil_18-1.4-6PGDG.rhel10.2.aarch64.rpm pgdg 1.4 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_snakeoil_18-1.4-6PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_snakeoil_18 pg_snakeoil_18-1.4-6PGDG.rhel10.1.aarch64.rpm pgdg 1.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_snakeoil_18-1.4-6PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_snakeoil_18 pg_snakeoil_18-1.4-3PGDG.rhel10.2.aarch64.rpm pgdg 1.4 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_snakeoil_18-1.4-3PGDG.rhel10.2.aarch64.rpm
 @ d12.x86_64 18 postgresql-18-snakeoil postgresql-18-snakeoil_1.4-5.pgdg12+1_amd64.deb pgdg 1.4 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-snakeoil/postgresql-18-snakeoil_1.4-5.pgdg12+1_amd64.deb
 @ d12.x86_64 18 postgresql-18-snakeoil postgresql-18-snakeoil_1.4-4.pgdg12+2_amd64.deb pgdg 1.4 17.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-snakeoil/postgresql-18-snakeoil_1.4-4.pgdg12+2_amd64.deb
@@ -148,10 +160,23 @@ weight: 7380
 @ el8.aarch64 17 pg_snakeoil_17 pg_snakeoil_17-1.4-6PGDG.rhel8.10.aarch64.rpm pgdg 1.4 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_snakeoil_17-1.4-6PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 pg_snakeoil_17 pg_snakeoil_17-1.4-1PGDG.rhel8.aarch64.rpm pgdg 1.4 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_snakeoil_17-1.4-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 pg_snakeoil_17 pg_snakeoil_17-1.4-6PGDG.rhel9.9.x86_64.rpm pgdg 1.4 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_snakeoil_17-1.4-6PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pg_snakeoil_17 pg_snakeoil_17-1.4-6PGDG.rhel9.8.x86_64.rpm pgdg 1.4 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_snakeoil_17-1.4-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_snakeoil_17 pg_snakeoil_17-1.4-6PGDG.rhel9.7.x86_64.rpm pgdg 1.4 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_snakeoil_17-1.4-6PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_snakeoil_17 pg_snakeoil_17-1.4-3PGDG.rhel9.8.x86_64.rpm pgdg 1.4 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_snakeoil_17-1.4-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_snakeoil_17 pg_snakeoil_17-1.4-1PGDG.rhel9.x86_64.rpm pgdg 1.4 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_snakeoil_17-1.4-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 pg_snakeoil_17 pg_snakeoil_17-1.4-6PGDG.rhel9.9.aarch64.rpm pgdg 1.4 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_snakeoil_17-1.4-6PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pg_snakeoil_17 pg_snakeoil_17-1.4-6PGDG.rhel9.8.aarch64.rpm pgdg 1.4 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_snakeoil_17-1.4-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_snakeoil_17 pg_snakeoil_17-1.4-6PGDG.rhel9.7.aarch64.rpm pgdg 1.4 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_snakeoil_17-1.4-6PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_snakeoil_17 pg_snakeoil_17-1.4-3PGDG.rhel9.8.aarch64.rpm pgdg 1.4 15.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_snakeoil_17-1.4-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_snakeoil_17 pg_snakeoil_17-1.4-1PGDG.rhel9.aarch64.rpm pgdg 1.4 15.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_snakeoil_17-1.4-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 pg_snakeoil_17 pg_snakeoil_17-1.4-6PGDG.rhel10.3.x86_64.rpm pgdg 1.4 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_snakeoil_17-1.4-6PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pg_snakeoil_17 pg_snakeoil_17-1.4-6PGDG.rhel10.2.x86_64.rpm pgdg 1.4 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_snakeoil_17-1.4-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_snakeoil_17 pg_snakeoil_17-1.4-6PGDG.rhel10.1.x86_64.rpm pgdg 1.4 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_snakeoil_17-1.4-6PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_snakeoil_17 pg_snakeoil_17-1.4-3PGDG.rhel10.2.x86_64.rpm pgdg 1.4 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_snakeoil_17-1.4-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_snakeoil_17 pg_snakeoil_17-1.4-1PGDG.rhel10.x86_64.rpm pgdg 1.4 15.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_snakeoil_17-1.4-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 pg_snakeoil_17 pg_snakeoil_17-1.4-6PGDG.rhel10.3.aarch64.rpm pgdg 1.4 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_snakeoil_17-1.4-6PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pg_snakeoil_17 pg_snakeoil_17-1.4-6PGDG.rhel10.2.aarch64.rpm pgdg 1.4 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_snakeoil_17-1.4-6PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_snakeoil_17 pg_snakeoil_17-1.4-6PGDG.rhel10.1.aarch64.rpm pgdg 1.4 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_snakeoil_17-1.4-6PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_snakeoil_17 pg_snakeoil_17-1.4-3PGDG.rhel10.2.aarch64.rpm pgdg 1.4 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_snakeoil_17-1.4-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pg_snakeoil_17 pg_snakeoil_17-1.4-1PGDG.rhel10.aarch64.rpm pgdg 1.4 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_snakeoil_17-1.4-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 17 postgresql-17-snakeoil postgresql-17-snakeoil_1.4-5.pgdg12+1_amd64.deb pgdg 1.4 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-snakeoil/postgresql-17-snakeoil_1.4-5.pgdg12+1_amd64.deb
@@ -189,10 +214,23 @@ weight: 7380
 @ el8.aarch64 16 pg_snakeoil_16 pg_snakeoil_16-1.4-6PGDG.rhel8.10.aarch64.rpm pgdg 1.4 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_snakeoil_16-1.4-6PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 pg_snakeoil_16 pg_snakeoil_16-1.4-1PGDG.rhel8.aarch64.rpm pgdg 1.4 15.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_snakeoil_16-1.4-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 pg_snakeoil_16 pg_snakeoil_16-1.4-6PGDG.rhel9.9.x86_64.rpm pgdg 1.4 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_snakeoil_16-1.4-6PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pg_snakeoil_16 pg_snakeoil_16-1.4-6PGDG.rhel9.8.x86_64.rpm pgdg 1.4 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_snakeoil_16-1.4-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_snakeoil_16 pg_snakeoil_16-1.4-6PGDG.rhel9.7.x86_64.rpm pgdg 1.4 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_snakeoil_16-1.4-6PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_snakeoil_16 pg_snakeoil_16-1.4-3PGDG.rhel9.8.x86_64.rpm pgdg 1.4 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_snakeoil_16-1.4-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_snakeoil_16 pg_snakeoil_16-1.4-1PGDG.rhel9.x86_64.rpm pgdg 1.4 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_snakeoil_16-1.4-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 pg_snakeoil_16 pg_snakeoil_16-1.4-6PGDG.rhel9.9.aarch64.rpm pgdg 1.4 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_snakeoil_16-1.4-6PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pg_snakeoil_16 pg_snakeoil_16-1.4-6PGDG.rhel9.8.aarch64.rpm pgdg 1.4 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_snakeoil_16-1.4-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_snakeoil_16 pg_snakeoil_16-1.4-6PGDG.rhel9.7.aarch64.rpm pgdg 1.4 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_snakeoil_16-1.4-6PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_snakeoil_16 pg_snakeoil_16-1.4-3PGDG.rhel9.8.aarch64.rpm pgdg 1.4 15.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_snakeoil_16-1.4-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_snakeoil_16 pg_snakeoil_16-1.4-1PGDG.rhel9.aarch64.rpm pgdg 1.4 15.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_snakeoil_16-1.4-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 pg_snakeoil_16 pg_snakeoil_16-1.4-6PGDG.rhel10.3.x86_64.rpm pgdg 1.4 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_snakeoil_16-1.4-6PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pg_snakeoil_16 pg_snakeoil_16-1.4-6PGDG.rhel10.2.x86_64.rpm pgdg 1.4 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_snakeoil_16-1.4-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_snakeoil_16 pg_snakeoil_16-1.4-6PGDG.rhel10.1.x86_64.rpm pgdg 1.4 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_snakeoil_16-1.4-6PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_snakeoil_16 pg_snakeoil_16-1.4-3PGDG.rhel10.2.x86_64.rpm pgdg 1.4 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_snakeoil_16-1.4-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_snakeoil_16 pg_snakeoil_16-1.4-1PGDG.rhel10.x86_64.rpm pgdg 1.4 15.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_snakeoil_16-1.4-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 pg_snakeoil_16 pg_snakeoil_16-1.4-6PGDG.rhel10.3.aarch64.rpm pgdg 1.4 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_snakeoil_16-1.4-6PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pg_snakeoil_16 pg_snakeoil_16-1.4-6PGDG.rhel10.2.aarch64.rpm pgdg 1.4 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_snakeoil_16-1.4-6PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_snakeoil_16 pg_snakeoil_16-1.4-6PGDG.rhel10.1.aarch64.rpm pgdg 1.4 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_snakeoil_16-1.4-6PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_snakeoil_16 pg_snakeoil_16-1.4-3PGDG.rhel10.2.aarch64.rpm pgdg 1.4 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_snakeoil_16-1.4-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pg_snakeoil_16 pg_snakeoil_16-1.4-1PGDG.rhel10.aarch64.rpm pgdg 1.4 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_snakeoil_16-1.4-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 16 postgresql-16-snakeoil postgresql-16-snakeoil_1.4-5.pgdg12+1_amd64.deb pgdg 1.4 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-snakeoil/postgresql-16-snakeoil_1.4-5.pgdg12+1_amd64.deb
@@ -230,10 +268,23 @@ weight: 7380
 @ el8.aarch64 15 pg_snakeoil_15 pg_snakeoil_15-1.4-6PGDG.rhel8.10.aarch64.rpm pgdg 1.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_snakeoil_15-1.4-6PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 pg_snakeoil_15 pg_snakeoil_15-1.4-1PGDG.rhel8.aarch64.rpm pgdg 1.4 15.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_snakeoil_15-1.4-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 15 pg_snakeoil_15 pg_snakeoil_15-1.4-6PGDG.rhel9.9.x86_64.rpm pgdg 1.4 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_snakeoil_15-1.4-6PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pg_snakeoil_15 pg_snakeoil_15-1.4-6PGDG.rhel9.8.x86_64.rpm pgdg 1.4 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_snakeoil_15-1.4-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_snakeoil_15 pg_snakeoil_15-1.4-6PGDG.rhel9.7.x86_64.rpm pgdg 1.4 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_snakeoil_15-1.4-6PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_snakeoil_15 pg_snakeoil_15-1.4-3PGDG.rhel9.8.x86_64.rpm pgdg 1.4 15.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_snakeoil_15-1.4-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_snakeoil_15 pg_snakeoil_15-1.4-1PGDG.rhel9.x86_64.rpm pgdg 1.4 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_snakeoil_15-1.4-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 15 pg_snakeoil_15 pg_snakeoil_15-1.4-6PGDG.rhel9.9.aarch64.rpm pgdg 1.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_snakeoil_15-1.4-6PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pg_snakeoil_15 pg_snakeoil_15-1.4-6PGDG.rhel9.8.aarch64.rpm pgdg 1.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_snakeoil_15-1.4-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_snakeoil_15 pg_snakeoil_15-1.4-6PGDG.rhel9.7.aarch64.rpm pgdg 1.4 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_snakeoil_15-1.4-6PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_snakeoil_15 pg_snakeoil_15-1.4-3PGDG.rhel9.8.aarch64.rpm pgdg 1.4 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_snakeoil_15-1.4-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_snakeoil_15 pg_snakeoil_15-1.4-1PGDG.rhel9.aarch64.rpm pgdg 1.4 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_snakeoil_15-1.4-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 15 pg_snakeoil_15 pg_snakeoil_15-1.4-6PGDG.rhel10.3.x86_64.rpm pgdg 1.4 16.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_snakeoil_15-1.4-6PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pg_snakeoil_15 pg_snakeoil_15-1.4-6PGDG.rhel10.2.x86_64.rpm pgdg 1.4 16.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_snakeoil_15-1.4-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_snakeoil_15 pg_snakeoil_15-1.4-6PGDG.rhel10.1.x86_64.rpm pgdg 1.4 16.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_snakeoil_15-1.4-6PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_snakeoil_15 pg_snakeoil_15-1.4-3PGDG.rhel10.2.x86_64.rpm pgdg 1.4 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_snakeoil_15-1.4-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_snakeoil_15 pg_snakeoil_15-1.4-1PGDG.rhel10.x86_64.rpm pgdg 1.4 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_snakeoil_15-1.4-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 pg_snakeoil_15 pg_snakeoil_15-1.4-6PGDG.rhel10.3.aarch64.rpm pgdg 1.4 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_snakeoil_15-1.4-6PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pg_snakeoil_15 pg_snakeoil_15-1.4-6PGDG.rhel10.2.aarch64.rpm pgdg 1.4 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_snakeoil_15-1.4-6PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_snakeoil_15 pg_snakeoil_15-1.4-6PGDG.rhel10.1.aarch64.rpm pgdg 1.4 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_snakeoil_15-1.4-6PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_snakeoil_15 pg_snakeoil_15-1.4-3PGDG.rhel10.2.aarch64.rpm pgdg 1.4 15.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_snakeoil_15-1.4-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pg_snakeoil_15 pg_snakeoil_15-1.4-1PGDG.rhel10.aarch64.rpm pgdg 1.4 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_snakeoil_15-1.4-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 15 postgresql-15-snakeoil postgresql-15-snakeoil_1.4-5.pgdg12+1_amd64.deb pgdg 1.4 17.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-snakeoil/postgresql-15-snakeoil_1.4-5.pgdg12+1_amd64.deb
@@ -319,14 +370,14 @@ apt install -y postgresql-15-snakeoil   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pg_snakeoil';
+shared_preload_libraries = 'pg_snakeoil'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_snakeoil;
+CREATE EXTENSION "pg_snakeoil";
 ```
 
 

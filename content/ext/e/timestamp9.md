@@ -52,10 +52,10 @@ weight: 3900
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.4.0 2 | AVAIL PGDG 1.4.0 2 | AVAIL PGDG 1.4.0 2 | AVAIL PGDG 1.4.0 3 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.4.0 2 | AVAIL PGDG 1.4.0 2 | AVAIL PGDG 1.4.0 2 | AVAIL PGDG 1.4.0 3 |
-| el9.x86_64 | AVAIL PGDG 1.4.0 1 | AVAIL PGDG 1.4.0 1 | AVAIL PGDG 1.4.0 1 | AVAIL PGDG 1.4.0 1 | AVAIL PGDG 1.4.0 1 |
-| el9.aarch64 | AVAIL PGDG 1.4.0 1 | AVAIL PGDG 1.4.0 1 | AVAIL PGDG 1.4.0 1 | AVAIL PGDG 1.4.0 1 | AVAIL PGDG 1.4.0 1 |
-| el10.x86_64 | AVAIL PGDG 1.4.0 1 | AVAIL PGDG 1.4.0 1 | AVAIL PGDG 1.4.0 1 | AVAIL PGDG 1.4.0 1 | AVAIL PGDG 1.4.0 1 |
-| el10.aarch64 | AVAIL PGDG 1.4.0 1 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 |
+| el9.x86_64 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 5 | AVAIL PGDG 1.4.0 5 | AVAIL PGDG 1.4.0 5 | AVAIL PGDG 1.4.0 6 |
+| el9.aarch64 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 5 | AVAIL PGDG 1.4.0 5 | AVAIL PGDG 1.4.0 5 | AVAIL PGDG 1.4.0 6 |
+| el10.x86_64 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 5 | AVAIL PGDG 1.4.0 5 | AVAIL PGDG 1.4.0 5 | AVAIL PGDG 1.4.0 5 |
+| el10.aarch64 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 4 | AVAIL PGDG 1.4.0 4 | AVAIL PGDG 1.4.0 4 | AVAIL PGDG 1.4.0 4 |
 | d12.x86_64 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 |
 | d12.aarch64 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 |
 | d13.x86_64 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 |
@@ -67,9 +67,17 @@ weight: 3900
 | u26.x86_64 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 |
 | u26.aarch64 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 | AVAIL PGDG 1.4.0 3 |
 @ el9.x86_64 19 timestamp9_19 timestamp9_19-1.4.0-7PGDG.rhel9.9.x86_64.rpm pgdg 1.4.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/timestamp9_19-1.4.0-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 timestamp9_19 timestamp9_19-1.4.0-7PGDG.rhel9.8.x86_64.rpm pgdg 1.4.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/timestamp9_19-1.4.0-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 timestamp9_19 timestamp9_19-1.4.0-7PGDG.rhel9.7.x86_64.rpm pgdg 1.4.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/timestamp9_19-1.4.0-7PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 timestamp9_19 timestamp9_19-1.4.0-7PGDG.rhel9.9.aarch64.rpm pgdg 1.4.0 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/timestamp9_19-1.4.0-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 timestamp9_19 timestamp9_19-1.4.0-7PGDG.rhel9.8.aarch64.rpm pgdg 1.4.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/timestamp9_19-1.4.0-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 timestamp9_19 timestamp9_19-1.4.0-7PGDG.rhel9.7.aarch64.rpm pgdg 1.4.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/timestamp9_19-1.4.0-7PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 timestamp9_19 timestamp9_19-1.4.0-7PGDG.rhel10.3.x86_64.rpm pgdg 1.4.0 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/timestamp9_19-1.4.0-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 timestamp9_19 timestamp9_19-1.4.0-7PGDG.rhel10.2.x86_64.rpm pgdg 1.4.0 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/timestamp9_19-1.4.0-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 timestamp9_19 timestamp9_19-1.4.0-7PGDG.rhel10.1.x86_64.rpm pgdg 1.4.0 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/timestamp9_19-1.4.0-7PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 timestamp9_19 timestamp9_19-1.4.0-7PGDG.rhel10.3.aarch64.rpm pgdg 1.4.0 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/timestamp9_19-1.4.0-7PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 timestamp9_19 timestamp9_19-1.4.0-7PGDG.rhel10.2.aarch64.rpm pgdg 1.4.0 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/timestamp9_19-1.4.0-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 timestamp9_19 timestamp9_19-1.4.0-7PGDG.rhel10.1.aarch64.rpm pgdg 1.4.0 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/timestamp9_19-1.4.0-7PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-timestamp9 postgresql-19-timestamp9_1.4.0-3.pgdg12+1_amd64.deb pgdg 1.4.0 9.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/t/timestamp9/postgresql-19-timestamp9_1.4.0-3.pgdg12+1_amd64.deb
 @ d12.x86_64 19 postgresql-19-timestamp9 postgresql-19-timestamp9_1.4.0-2.pgdg12+2_amd64.deb pgdg 1.4.0 9.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/t/timestamp9/postgresql-19-timestamp9_1.4.0-2.pgdg12+2_amd64.deb
 @ d12.x86_64 19 postgresql-19-timestamp9 postgresql-19-timestamp9_1.4.0-2.pgdg12+1_amd64.deb pgdg 1.4.0 9.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/t/timestamp9/postgresql-19-timestamp9_1.4.0-2.pgdg12+1_amd64.deb
@@ -105,9 +113,22 @@ weight: 3900
 @ el8.aarch64 18 timestamp9_18 timestamp9_18-1.4.0-7PGDG.rhel8.10.aarch64.rpm pgdg 1.4.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/timestamp9_18-1.4.0-7PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 timestamp9_18 timestamp9_18-1.4.0-3PGDG.rhel8.aarch64.rpm pgdg 1.4.0 17.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/timestamp9_18-1.4.0-3PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 18 timestamp9_18 timestamp9_18-1.4.0-7PGDG.rhel9.9.x86_64.rpm pgdg 1.4.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/timestamp9_18-1.4.0-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 timestamp9_18 timestamp9_18-1.4.0-7PGDG.rhel9.8.x86_64.rpm pgdg 1.4.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/timestamp9_18-1.4.0-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 timestamp9_18 timestamp9_18-1.4.0-7PGDG.rhel9.7.x86_64.rpm pgdg 1.4.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/timestamp9_18-1.4.0-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 timestamp9_18 timestamp9_18-1.4.0-4PGDG.rhel9.8.x86_64.rpm pgdg 1.4.0 17.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/timestamp9_18-1.4.0-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 timestamp9_18 timestamp9_18-1.4.0-3PGDG.rhel9.x86_64.rpm pgdg 1.4.0 17.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/timestamp9_18-1.4.0-3PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 18 timestamp9_18 timestamp9_18-1.4.0-7PGDG.rhel9.9.aarch64.rpm pgdg 1.4.0 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/timestamp9_18-1.4.0-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 timestamp9_18 timestamp9_18-1.4.0-7PGDG.rhel9.8.aarch64.rpm pgdg 1.4.0 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/timestamp9_18-1.4.0-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 timestamp9_18 timestamp9_18-1.4.0-7PGDG.rhel9.7.aarch64.rpm pgdg 1.4.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/timestamp9_18-1.4.0-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 timestamp9_18 timestamp9_18-1.4.0-4PGDG.rhel9.8.aarch64.rpm pgdg 1.4.0 17.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/timestamp9_18-1.4.0-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 timestamp9_18 timestamp9_18-1.4.0-3PGDG.rhel9.aarch64.rpm pgdg 1.4.0 17.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/timestamp9_18-1.4.0-3PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 18 timestamp9_18 timestamp9_18-1.4.0-7PGDG.rhel10.3.x86_64.rpm pgdg 1.4.0 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/timestamp9_18-1.4.0-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 timestamp9_18 timestamp9_18-1.4.0-7PGDG.rhel10.2.x86_64.rpm pgdg 1.4.0 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/timestamp9_18-1.4.0-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 timestamp9_18 timestamp9_18-1.4.0-7PGDG.rhel10.1.x86_64.rpm pgdg 1.4.0 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/timestamp9_18-1.4.0-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 timestamp9_18 timestamp9_18-1.4.0-4PGDG.rhel10.2.x86_64.rpm pgdg 1.4.0 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/timestamp9_18-1.4.0-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 timestamp9_18 timestamp9_18-1.4.0-3PGDG.rhel10.x86_64.rpm pgdg 1.4.0 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/timestamp9_18-1.4.0-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 18 timestamp9_18 timestamp9_18-1.4.0-7PGDG.rhel10.2.aarch64.rpm pgdg 1.4.0 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/timestamp9_18-1.4.0-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 timestamp9_18 timestamp9_18-1.4.0-7PGDG.rhel10.1.aarch64.rpm pgdg 1.4.0 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/timestamp9_18-1.4.0-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 timestamp9_18 timestamp9_18-1.4.0-4PGDG.rhel10.2.aarch64.rpm pgdg 1.4.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/timestamp9_18-1.4.0-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 timestamp9_18 timestamp9_18-1.4.0-3PGDG.rhel10.aarch64.rpm pgdg 1.4.0 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/timestamp9_18-1.4.0-3PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 18 postgresql-18-timestamp9 postgresql-18-timestamp9_1.4.0-3.pgdg12+1_amd64.deb pgdg 1.4.0 9.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/t/timestamp9/postgresql-18-timestamp9_1.4.0-3.pgdg12+1_amd64.deb
@@ -145,9 +166,22 @@ weight: 3900
 @ el8.aarch64 17 timestamp9_17 timestamp9_17-1.4.0-7PGDG.rhel8.10.aarch64.rpm pgdg 1.4.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/timestamp9_17-1.4.0-7PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 timestamp9_17 timestamp9_17-1.4.0-2PGDG.rhel8.aarch64.rpm pgdg 1.4.0 17.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/timestamp9_17-1.4.0-2PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 timestamp9_17 timestamp9_17-1.4.0-7PGDG.rhel9.9.x86_64.rpm pgdg 1.4.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/timestamp9_17-1.4.0-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 timestamp9_17 timestamp9_17-1.4.0-7PGDG.rhel9.8.x86_64.rpm pgdg 1.4.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/timestamp9_17-1.4.0-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 timestamp9_17 timestamp9_17-1.4.0-7PGDG.rhel9.7.x86_64.rpm pgdg 1.4.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/timestamp9_17-1.4.0-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 timestamp9_17 timestamp9_17-1.4.0-4PGDG.rhel9.8.x86_64.rpm pgdg 1.4.0 17.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/timestamp9_17-1.4.0-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 timestamp9_17 timestamp9_17-1.4.0-2PGDG.rhel9.x86_64.rpm pgdg 1.4.0 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/timestamp9_17-1.4.0-2PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 timestamp9_17 timestamp9_17-1.4.0-7PGDG.rhel9.9.aarch64.rpm pgdg 1.4.0 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/timestamp9_17-1.4.0-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 timestamp9_17 timestamp9_17-1.4.0-7PGDG.rhel9.8.aarch64.rpm pgdg 1.4.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/timestamp9_17-1.4.0-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 timestamp9_17 timestamp9_17-1.4.0-7PGDG.rhel9.7.aarch64.rpm pgdg 1.4.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/timestamp9_17-1.4.0-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 timestamp9_17 timestamp9_17-1.4.0-4PGDG.rhel9.8.aarch64.rpm pgdg 1.4.0 17.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/timestamp9_17-1.4.0-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 timestamp9_17 timestamp9_17-1.4.0-2PGDG.rhel9.aarch64.rpm pgdg 1.4.0 17.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/timestamp9_17-1.4.0-2PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 timestamp9_17 timestamp9_17-1.4.0-7PGDG.rhel10.3.x86_64.rpm pgdg 1.4.0 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/timestamp9_17-1.4.0-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 timestamp9_17 timestamp9_17-1.4.0-7PGDG.rhel10.2.x86_64.rpm pgdg 1.4.0 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/timestamp9_17-1.4.0-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 timestamp9_17 timestamp9_17-1.4.0-7PGDG.rhel10.1.x86_64.rpm pgdg 1.4.0 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/timestamp9_17-1.4.0-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 timestamp9_17 timestamp9_17-1.4.0-4PGDG.rhel10.2.x86_64.rpm pgdg 1.4.0 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/timestamp9_17-1.4.0-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 timestamp9_17 timestamp9_17-1.4.0-3PGDG.rhel10.x86_64.rpm pgdg 1.4.0 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/timestamp9_17-1.4.0-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 timestamp9_17 timestamp9_17-1.4.0-7PGDG.rhel10.2.aarch64.rpm pgdg 1.4.0 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/timestamp9_17-1.4.0-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 timestamp9_17 timestamp9_17-1.4.0-7PGDG.rhel10.1.aarch64.rpm pgdg 1.4.0 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/timestamp9_17-1.4.0-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 timestamp9_17 timestamp9_17-1.4.0-4PGDG.rhel10.2.aarch64.rpm pgdg 1.4.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/timestamp9_17-1.4.0-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 timestamp9_17 timestamp9_17-1.4.0-3PGDG.rhel10.aarch64.rpm pgdg 1.4.0 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/timestamp9_17-1.4.0-3PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 17 postgresql-17-timestamp9 postgresql-17-timestamp9_1.4.0-3.pgdg12+1_amd64.deb pgdg 1.4.0 9.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/t/timestamp9/postgresql-17-timestamp9_1.4.0-3.pgdg12+1_amd64.deb
@@ -185,9 +219,22 @@ weight: 3900
 @ el8.aarch64 16 timestamp9_16 timestamp9_16-1.4.0-7PGDG.rhel8.10.aarch64.rpm pgdg 1.4.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/timestamp9_16-1.4.0-7PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 timestamp9_16 timestamp9_16-1.4.0-2PGDG.rhel8.aarch64.rpm pgdg 1.4.0 17.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/timestamp9_16-1.4.0-2PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 timestamp9_16 timestamp9_16-1.4.0-7PGDG.rhel9.9.x86_64.rpm pgdg 1.4.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/timestamp9_16-1.4.0-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 timestamp9_16 timestamp9_16-1.4.0-7PGDG.rhel9.8.x86_64.rpm pgdg 1.4.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/timestamp9_16-1.4.0-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 timestamp9_16 timestamp9_16-1.4.0-7PGDG.rhel9.7.x86_64.rpm pgdg 1.4.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/timestamp9_16-1.4.0-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 timestamp9_16 timestamp9_16-1.4.0-4PGDG.rhel9.8.x86_64.rpm pgdg 1.4.0 17.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/timestamp9_16-1.4.0-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 timestamp9_16 timestamp9_16-1.4.0-2PGDG.rhel9.x86_64.rpm pgdg 1.4.0 17.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/timestamp9_16-1.4.0-2PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 timestamp9_16 timestamp9_16-1.4.0-7PGDG.rhel9.9.aarch64.rpm pgdg 1.4.0 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/timestamp9_16-1.4.0-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 timestamp9_16 timestamp9_16-1.4.0-7PGDG.rhel9.8.aarch64.rpm pgdg 1.4.0 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/timestamp9_16-1.4.0-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 timestamp9_16 timestamp9_16-1.4.0-7PGDG.rhel9.7.aarch64.rpm pgdg 1.4.0 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/timestamp9_16-1.4.0-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 timestamp9_16 timestamp9_16-1.4.0-4PGDG.rhel9.8.aarch64.rpm pgdg 1.4.0 17.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/timestamp9_16-1.4.0-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 timestamp9_16 timestamp9_16-1.4.0-2PGDG.rhel9.aarch64.rpm pgdg 1.4.0 17.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/timestamp9_16-1.4.0-2PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 timestamp9_16 timestamp9_16-1.4.0-7PGDG.rhel10.3.x86_64.rpm pgdg 1.4.0 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/timestamp9_16-1.4.0-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 timestamp9_16 timestamp9_16-1.4.0-7PGDG.rhel10.2.x86_64.rpm pgdg 1.4.0 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/timestamp9_16-1.4.0-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 timestamp9_16 timestamp9_16-1.4.0-7PGDG.rhel10.1.x86_64.rpm pgdg 1.4.0 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/timestamp9_16-1.4.0-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 timestamp9_16 timestamp9_16-1.4.0-4PGDG.rhel10.2.x86_64.rpm pgdg 1.4.0 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/timestamp9_16-1.4.0-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 timestamp9_16 timestamp9_16-1.4.0-3PGDG.rhel10.x86_64.rpm pgdg 1.4.0 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/timestamp9_16-1.4.0-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 timestamp9_16 timestamp9_16-1.4.0-7PGDG.rhel10.2.aarch64.rpm pgdg 1.4.0 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/timestamp9_16-1.4.0-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 timestamp9_16 timestamp9_16-1.4.0-7PGDG.rhel10.1.aarch64.rpm pgdg 1.4.0 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/timestamp9_16-1.4.0-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 timestamp9_16 timestamp9_16-1.4.0-4PGDG.rhel10.2.aarch64.rpm pgdg 1.4.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/timestamp9_16-1.4.0-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 timestamp9_16 timestamp9_16-1.4.0-3PGDG.rhel10.aarch64.rpm pgdg 1.4.0 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/timestamp9_16-1.4.0-3PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 16 postgresql-16-timestamp9 postgresql-16-timestamp9_1.4.0-3.pgdg12+1_amd64.deb pgdg 1.4.0 9.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/t/timestamp9/postgresql-16-timestamp9_1.4.0-3.pgdg12+1_amd64.deb
@@ -227,9 +274,24 @@ weight: 3900
 @ el8.aarch64 15 timestamp9_15 timestamp9_15-1.3.0-1.rhel8.aarch64.rpm pgdg 1.3.0 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/timestamp9_15-1.3.0-1.rhel8.aarch64.rpm
 @ el8.aarch64 15 timestamp9_15 timestamp9_15-1.1.0-1.rhel8.aarch64.rpm pgdg 1.1.0 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/timestamp9_15-1.1.0-1.rhel8.aarch64.rpm
 @ el9.x86_64 15 timestamp9_15 timestamp9_15-1.4.0-7PGDG.rhel9.9.x86_64.rpm pgdg 1.4.0 18.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/timestamp9_15-1.4.0-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 timestamp9_15 timestamp9_15-1.4.0-7PGDG.rhel9.8.x86_64.rpm pgdg 1.4.0 18.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/timestamp9_15-1.4.0-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 timestamp9_15 timestamp9_15-1.4.0-7PGDG.rhel9.7.x86_64.rpm pgdg 1.4.0 18.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/timestamp9_15-1.4.0-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 timestamp9_15 timestamp9_15-1.4.0-4PGDG.rhel9.8.x86_64.rpm pgdg 1.4.0 17.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/timestamp9_15-1.4.0-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 timestamp9_15 timestamp9_15-1.3.0-1.rhel9.x86_64.rpm pgdg 1.3.0 17.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/timestamp9_15-1.3.0-1.rhel9.x86_64.rpm
+@ el9.x86_64 15 timestamp9_15 timestamp9_15-1.1.0-1.rhel9.x86_64.rpm pgdg 1.1.0 16.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/timestamp9_15-1.1.0-1.rhel9.x86_64.rpm
 @ el9.aarch64 15 timestamp9_15 timestamp9_15-1.4.0-7PGDG.rhel9.9.aarch64.rpm pgdg 1.4.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/timestamp9_15-1.4.0-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 timestamp9_15 timestamp9_15-1.4.0-7PGDG.rhel9.8.aarch64.rpm pgdg 1.4.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/timestamp9_15-1.4.0-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 timestamp9_15 timestamp9_15-1.4.0-7PGDG.rhel9.7.aarch64.rpm pgdg 1.4.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/timestamp9_15-1.4.0-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 timestamp9_15 timestamp9_15-1.4.0-4PGDG.rhel9.8.aarch64.rpm pgdg 1.4.0 17.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/timestamp9_15-1.4.0-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 timestamp9_15 timestamp9_15-1.3.0-1.rhel9.aarch64.rpm pgdg 1.3.0 17.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/timestamp9_15-1.3.0-1.rhel9.aarch64.rpm
+@ el9.aarch64 15 timestamp9_15 timestamp9_15-1.1.0-1.rhel9.aarch64.rpm pgdg 1.1.0 16.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/timestamp9_15-1.1.0-1.rhel9.aarch64.rpm
 @ el10.x86_64 15 timestamp9_15 timestamp9_15-1.4.0-7PGDG.rhel10.3.x86_64.rpm pgdg 1.4.0 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/timestamp9_15-1.4.0-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 timestamp9_15 timestamp9_15-1.4.0-7PGDG.rhel10.2.x86_64.rpm pgdg 1.4.0 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/timestamp9_15-1.4.0-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 timestamp9_15 timestamp9_15-1.4.0-7PGDG.rhel10.1.x86_64.rpm pgdg 1.4.0 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/timestamp9_15-1.4.0-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 timestamp9_15 timestamp9_15-1.4.0-4PGDG.rhel10.2.x86_64.rpm pgdg 1.4.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/timestamp9_15-1.4.0-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 timestamp9_15 timestamp9_15-1.4.0-3PGDG.rhel10.x86_64.rpm pgdg 1.4.0 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/timestamp9_15-1.4.0-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 timestamp9_15 timestamp9_15-1.4.0-7PGDG.rhel10.2.aarch64.rpm pgdg 1.4.0 18.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/timestamp9_15-1.4.0-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 timestamp9_15 timestamp9_15-1.4.0-7PGDG.rhel10.1.aarch64.rpm pgdg 1.4.0 18.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/timestamp9_15-1.4.0-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 timestamp9_15 timestamp9_15-1.4.0-4PGDG.rhel10.2.aarch64.rpm pgdg 1.4.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/timestamp9_15-1.4.0-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 timestamp9_15 timestamp9_15-1.4.0-3PGDG.rhel10.aarch64.rpm pgdg 1.4.0 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/timestamp9_15-1.4.0-3PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 15 postgresql-15-timestamp9 postgresql-15-timestamp9_1.4.0-3.pgdg12+1_amd64.deb pgdg 1.4.0 9.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/t/timestamp9/postgresql-15-timestamp9_1.4.0-3.pgdg12+1_amd64.deb
@@ -315,7 +377,7 @@ apt install -y postgresql-15-timestamp9   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION timestamp9;
+CREATE EXTENSION "timestamp9";
 ```
 
 

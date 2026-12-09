@@ -200,7 +200,7 @@ apt install -y postgresql-15-pg-column-tetris   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_column_tetris CASCADE;  -- 依赖: plpgsql
+CREATE EXTENSION "pg_column_tetris" CASCADE;  -- 依赖: plpgsql
 ```
 
 ## 用法

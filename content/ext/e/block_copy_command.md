@@ -200,14 +200,14 @@ apt install -y postgresql-15-block-copy-command   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'block_copy_command';
+shared_preload_libraries = 'block_copy_command'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION block_copy_command;
+CREATE EXTENSION "block_copy_command";
 ```
 
 

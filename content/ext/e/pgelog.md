@@ -69,10 +69,10 @@ weight: 5870
 | u24.aarch64 | AVAIL PIGSTY 1.0.2 1 | AVAIL PIGSTY 1.0.2 1 | AVAIL PIGSTY 1.0.2 1 | AVAIL PIGSTY 1.0.2 1 | AVAIL PIGSTY 1.0.2 1 |
 | u26.x86_64 | AVAIL PIGSTY 1.0.2 1 | AVAIL PIGSTY 1.0.2 1 | AVAIL PIGSTY 1.0.2 1 | AVAIL PIGSTY 1.0.2 1 | AVAIL PIGSTY 1.0.2 1 |
 | u26.aarch64 | AVAIL PIGSTY 1.0.2 1 | AVAIL PIGSTY 1.0.2 1 | AVAIL PIGSTY 1.0.2 1 | AVAIL PIGSTY 1.0.2 1 | AVAIL PIGSTY 1.0.2 1 |
-@ el9.x86_64 19 pgelog_19 pgelog_19-1.0.2-1PGSTY.el9.noarch.rpm pigsty 1.0.2 15.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgelog_19-1.0.2-1PGSTY.el9.noarch.rpm
-@ el9.aarch64 19 pgelog_19 pgelog_19-1.0.2-1PGSTY.el9.noarch.rpm pigsty 1.0.2 15.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgelog_19-1.0.2-1PGSTY.el9.noarch.rpm
-@ el10.x86_64 19 pgelog_19 pgelog_19-1.0.2-1PGSTY.el10.noarch.rpm pigsty 1.0.2 15.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgelog_19-1.0.2-1PGSTY.el10.noarch.rpm
-@ el10.aarch64 19 pgelog_19 pgelog_19-1.0.2-1PGSTY.el10.noarch.rpm pigsty 1.0.2 15.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgelog_19-1.0.2-1PGSTY.el10.noarch.rpm
+@ el9.x86_64 19 pgelog_19 pgelog_19-1.0.2-2PGSTY.el9.noarch.rpm pigsty 1.0.2 15.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgelog_19-1.0.2-2PGSTY.el9.noarch.rpm
+@ el9.aarch64 19 pgelog_19 pgelog_19-1.0.2-2PGSTY.el9.noarch.rpm pigsty 1.0.2 15.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgelog_19-1.0.2-2PGSTY.el9.noarch.rpm
+@ el10.x86_64 19 pgelog_19 pgelog_19-1.0.2-2PGSTY.el10.noarch.rpm pigsty 1.0.2 15.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgelog_19-1.0.2-2PGSTY.el10.noarch.rpm
+@ el10.aarch64 19 pgelog_19 pgelog_19-1.0.2-2PGSTY.el10.noarch.rpm pigsty 1.0.2 15.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgelog_19-1.0.2-2PGSTY.el10.noarch.rpm
 @ d12.x86_64 19 postgresql-19-pgelog postgresql-19-pgelog_1.0.2-1PGSTY~bookworm_all.deb pigsty 1.0.2 9.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgelog/postgresql-19-pgelog_1.0.2-1PGSTY~bookworm_all.deb
 @ d12.aarch64 19 postgresql-19-pgelog postgresql-19-pgelog_1.0.2-1PGSTY~bookworm_all.deb pigsty 1.0.2 9.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgelog/postgresql-19-pgelog_1.0.2-1PGSTY~bookworm_all.deb
 @ d13.x86_64 19 postgresql-19-pgelog postgresql-19-pgelog_1.0.2-1PGSTY~trixie_all.deb pigsty 1.0.2 9.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgelog/postgresql-19-pgelog_1.0.2-1PGSTY~trixie_all.deb
@@ -200,7 +200,7 @@ apt install -y postgresql-15-pgelog   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pgelog CASCADE;  -- 依赖: dblink, pg_variables
+CREATE EXTENSION "pgelog" CASCADE;  -- 依赖: dblink, pg_variables
 ```
 
 

@@ -197,14 +197,14 @@ apt install -y postgresql-15-pglite-fusion   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pglite_fusion';
+shared_preload_libraries = 'pglite_fusion'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pglite_fusion;
+CREATE EXTENSION "pglite_fusion";
 ```
 
 

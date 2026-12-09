@@ -52,10 +52,10 @@ weight: 7020
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 3.1.11 5 | AVAIL PGDG 3.1.11 5 | AVAIL PGDG 3.1.11 6 | AVAIL PGDG 3.1.11 15 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 3.1.11 5 | AVAIL PGDG 3.1.11 5 | AVAIL PGDG 3.1.11 6 | AVAIL PGDG 3.1.11 14 |
-| el9.x86_64 | AVAIL PGDG 3.1.11 1 | AVAIL PGDG 3.1.11 2 | AVAIL PGDG 3.1.11 2 | AVAIL PGDG 3.1.11 2 | AVAIL PGDG 3.1.11 2 |
-| el9.aarch64 | AVAIL PGDG 3.1.11 1 | AVAIL PGDG 3.1.11 2 | AVAIL PGDG 3.1.11 2 | AVAIL PGDG 3.1.11 2 | AVAIL PGDG 3.1.11 2 |
-| el10.x86_64 | AVAIL PGDG 3.1.11 1 | AVAIL PGDG 3.1.11 2 | AVAIL PGDG 3.1.11 2 | AVAIL PGDG 3.1.11 2 | AVAIL PGDG 3.1.11 2 |
-| el10.aarch64 | AVAIL PGDG 3.1.11 1 | AVAIL PGDG 3.1.11 8 | AVAIL PGDG 3.1.11 8 | AVAIL PGDG 3.1.11 8 | AVAIL PGDG 3.1.11 8 |
+| el9.x86_64 | AVAIL PGDG 3.1.11 3 | AVAIL PGDG 3.1.11 10 | AVAIL PGDG 3.1.11 10 | AVAIL PGDG 3.1.11 11 | AVAIL PGDG 3.1.11 19 |
+| el9.aarch64 | AVAIL PGDG 3.1.11 3 | AVAIL PGDG 3.1.11 10 | AVAIL PGDG 3.1.11 10 | AVAIL PGDG 3.1.11 11 | AVAIL PGDG 3.1.11 19 |
+| el10.x86_64 | AVAIL PGDG 3.1.11 3 | AVAIL PGDG 3.1.11 13 | AVAIL PGDG 3.1.11 13 | AVAIL PGDG 3.1.11 13 | AVAIL PGDG 3.1.11 13 |
+| el10.aarch64 | AVAIL PGDG 3.1.11 3 | AVAIL PGDG 3.1.11 12 | AVAIL PGDG 3.1.11 12 | AVAIL PGDG 3.1.11 12 | AVAIL PGDG 3.1.11 12 |
 | d12.x86_64 | AVAIL PIGSTY 3.1.11 1 | AVAIL PIGSTY 3.1.11 1 | AVAIL PIGSTY 3.1.11 1 | AVAIL PIGSTY 3.1.11 1 | AVAIL PIGSTY 3.1.11 1 |
 | d12.aarch64 | AVAIL PIGSTY 3.1.11 1 | AVAIL PIGSTY 3.1.11 1 | AVAIL PIGSTY 3.1.11 1 | AVAIL PIGSTY 3.1.11 1 | AVAIL PIGSTY 3.1.11 1 |
 | d13.x86_64 | AVAIL PIGSTY 3.1.11 1 | AVAIL PIGSTY 3.1.11 1 | AVAIL PIGSTY 3.1.11 1 | AVAIL PIGSTY 3.1.11 1 | AVAIL PIGSTY 3.1.11 1 |
@@ -67,9 +67,17 @@ weight: 7020
 | u26.x86_64 | AVAIL PIGSTY 3.1.11 1 | AVAIL PIGSTY 3.1.11 1 | AVAIL PIGSTY 3.1.11 1 | AVAIL PIGSTY 3.1.11 1 | AVAIL PIGSTY 3.1.11 1 |
 | u26.aarch64 | AVAIL PIGSTY 3.1.11 1 | AVAIL PIGSTY 3.1.11 1 | AVAIL PIGSTY 3.1.11 1 | AVAIL PIGSTY 3.1.11 1 | AVAIL PIGSTY 3.1.11 1 |
 @ el9.x86_64 19 pgsodium_19 pgsodium_19-3.1.11-9PGDG.rhel9.9.x86_64.rpm pgdg 3.1.11 80.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgsodium_19-3.1.11-9PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 pgsodium_19 pgsodium_19-3.1.11-9PGDG.rhel9.8.x86_64.rpm pgdg 3.1.11 80.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgsodium_19-3.1.11-9PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 pgsodium_19 pgsodium_19-3.1.11-9PGDG.rhel9.7.x86_64.rpm pgdg 3.1.11 80.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgsodium_19-3.1.11-9PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 pgsodium_19 pgsodium_19-3.1.11-9PGDG.rhel9.9.aarch64.rpm pgdg 3.1.11 77.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgsodium_19-3.1.11-9PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 pgsodium_19 pgsodium_19-3.1.11-9PGDG.rhel9.8.aarch64.rpm pgdg 3.1.11 77.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgsodium_19-3.1.11-9PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 pgsodium_19 pgsodium_19-3.1.11-9PGDG.rhel9.7.aarch64.rpm pgdg 3.1.11 77.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgsodium_19-3.1.11-9PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 pgsodium_19 pgsodium_19-3.1.11-9PGDG.rhel10.3.x86_64.rpm pgdg 3.1.11 80.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgsodium_19-3.1.11-9PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 pgsodium_19 pgsodium_19-3.1.11-9PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 80.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgsodium_19-3.1.11-9PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 pgsodium_19 pgsodium_19-3.1.11-9PGDG.rhel10.1.x86_64.rpm pgdg 3.1.11 80.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgsodium_19-3.1.11-9PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 pgsodium_19 pgsodium_19-3.1.11-9PGDG.rhel10.3.aarch64.rpm pgdg 3.1.11 77.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgsodium_19-3.1.11-9PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 pgsodium_19 pgsodium_19-3.1.11-9PGDG.rhel10.2.aarch64.rpm pgdg 3.1.11 77.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgsodium_19-3.1.11-9PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 pgsodium_19 pgsodium_19-3.1.11-9PGDG.rhel10.1.aarch64.rpm pgdg 3.1.11 77.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgsodium_19-3.1.11-9PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-pgsodium postgresql-19-pgsodium_3.1.11-1PGSTY~bookworm_amd64.deb pigsty 3.1.11 308.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgsodium/postgresql-19-pgsodium_3.1.11-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 19 postgresql-19-pgsodium postgresql-19-pgsodium_3.1.11-1PGSTY~bookworm_arm64.deb pigsty 3.1.11 267.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgsodium/postgresql-19-pgsodium_3.1.11-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 19 postgresql-19-pgsodium postgresql-19-pgsodium_3.1.11-1PGSTY~trixie_amd64.deb pigsty 3.1.11 313.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgsodium/postgresql-19-pgsodium_3.1.11-1PGSTY~trixie_amd64.deb
@@ -91,16 +99,47 @@ weight: 7020
 @ el8.aarch64 18 pgsodium_18 pgsodium_18-3.1.9-4PGDG.rhel8.aarch64.rpm pgdg 3.1.9 67.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgsodium_18-3.1.9-4PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 18 pgsodium_18 pgsodium_18-3.1.9-1PIGSTY.el8.aarch64.rpm pigsty 3.1.9 57.7KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgsodium_18-3.1.9-1PIGSTY.el8.aarch64.rpm
 @ el9.x86_64 18 pgsodium_18 pgsodium_18-3.1.11-9PGDG.rhel9.9.x86_64.rpm pgdg 3.1.11 79.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsodium_18-3.1.11-9PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pgsodium_18 pgsodium_18-3.1.11-9PGDG.rhel9.8.x86_64.rpm pgdg 3.1.11 79.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsodium_18-3.1.11-9PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pgsodium_18 pgsodium_18-3.1.11-9PGDG.rhel9.7.x86_64.rpm pgdg 3.1.11 79.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsodium_18-3.1.11-9PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pgsodium_18 pgsodium_18-3.1.11-8PGDG.rhel9.8.x86_64.rpm pgdg 3.1.11 79.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsodium_18-3.1.11-8PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pgsodium_18 pgsodium_18-3.1.11-8PGDG.rhel9.7.x86_64.rpm pgdg 3.1.11 79.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsodium_18-3.1.11-8PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pgsodium_18 pgsodium_18-3.1.11-7PGDG.rhel9.8.x86_64.rpm pgdg 3.1.11 78.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsodium_18-3.1.11-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pgsodium_18 pgsodium_18-3.1.11-7PGDG.rhel9.7.x86_64.rpm pgdg 3.1.11 78.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsodium_18-3.1.11-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pgsodium_18 pgsodium_18-3.1.9-6PGDG.rhel9.8.x86_64.rpm pgdg 3.1.9 70.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsodium_18-3.1.9-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pgsodium_18 pgsodium_18-3.1.9-4PGDG.rhel9.x86_64.rpm pgdg 3.1.9 70.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsodium_18-3.1.9-4PGDG.rhel9.x86_64.rpm
 @ el9.x86_64 18 pgsodium_18 pgsodium_18-3.1.9-1PIGSTY.el9.x86_64.rpm pigsty 3.1.9 56.9KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgsodium_18-3.1.9-1PIGSTY.el9.x86_64.rpm
 @ el9.aarch64 18 pgsodium_18 pgsodium_18-3.1.11-9PGDG.rhel9.9.aarch64.rpm pgdg 3.1.11 76.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsodium_18-3.1.11-9PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pgsodium_18 pgsodium_18-3.1.11-9PGDG.rhel9.8.aarch64.rpm pgdg 3.1.11 75.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsodium_18-3.1.11-9PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pgsodium_18 pgsodium_18-3.1.11-9PGDG.rhel9.7.aarch64.rpm pgdg 3.1.11 76.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsodium_18-3.1.11-9PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pgsodium_18 pgsodium_18-3.1.11-8PGDG.rhel9.8.aarch64.rpm pgdg 3.1.11 75.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsodium_18-3.1.11-8PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pgsodium_18 pgsodium_18-3.1.11-8PGDG.rhel9.7.aarch64.rpm pgdg 3.1.11 75.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsodium_18-3.1.11-8PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pgsodium_18 pgsodium_18-3.1.11-7PGDG.rhel9.8.aarch64.rpm pgdg 3.1.11 75.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsodium_18-3.1.11-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pgsodium_18 pgsodium_18-3.1.11-7PGDG.rhel9.7.aarch64.rpm pgdg 3.1.11 75.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsodium_18-3.1.11-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pgsodium_18 pgsodium_18-3.1.9-6PGDG.rhel9.8.aarch64.rpm pgdg 3.1.9 67.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsodium_18-3.1.9-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pgsodium_18 pgsodium_18-3.1.9-4PGDG.rhel9.aarch64.rpm pgdg 3.1.9 67.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsodium_18-3.1.9-4PGDG.rhel9.aarch64.rpm
 @ el9.aarch64 18 pgsodium_18 pgsodium_18-3.1.9-1PIGSTY.el9.aarch64.rpm pigsty 3.1.9 54.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgsodium_18-3.1.9-1PIGSTY.el9.aarch64.rpm
 @ el10.x86_64 18 pgsodium_18 pgsodium_18-3.1.11-9PGDG.rhel10.3.x86_64.rpm pgdg 3.1.11 79.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsodium_18-3.1.11-9PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pgsodium_18 pgsodium_18-3.1.11-9PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 79.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsodium_18-3.1.11-9PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgsodium_18 pgsodium_18-3.1.11-9PGDG.rhel10.1.x86_64.rpm pgdg 3.1.11 79.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsodium_18-3.1.11-9PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pgsodium_18 pgsodium_18-3.1.11-8PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 79.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsodium_18-3.1.11-8PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgsodium_18 pgsodium_18-3.1.11-8PGDG.rhel10.1.x86_64.rpm pgdg 3.1.11 79.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsodium_18-3.1.11-8PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pgsodium_18 pgsodium_18-3.1.11-7PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 78.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsodium_18-3.1.11-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgsodium_18 pgsodium_18-3.1.11-7PGDG.rhel10.1.x86_64.rpm pgdg 3.1.11 78.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsodium_18-3.1.11-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pgsodium_18 pgsodium_18-3.1.11-3PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 77.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsodium_18-3.1.11-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgsodium_18 pgsodium_18-3.1.11-2PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 77.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsodium_18-3.1.11-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgsodium_18 pgsodium_18-3.1.11-1PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 77.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsodium_18-3.1.11-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgsodium_18 pgsodium_18-3.1.9-6PGDG.rhel10.2.x86_64.rpm pgdg 3.1.9 70.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsodium_18-3.1.9-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgsodium_18 pgsodium_18-3.1.9-4PGDG.rhel10.x86_64.rpm pgdg 3.1.9 70.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsodium_18-3.1.9-4PGDG.rhel10.x86_64.rpm
 @ el10.x86_64 18 pgsodium_18 pgsodium_18-3.1.9-1PIGSTY.el10.x86_64.rpm pigsty 3.1.9 56.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgsodium_18-3.1.9-1PIGSTY.el10.x86_64.rpm
 @ el10.aarch64 18 pgsodium_18 pgsodium_18-3.1.11-9PGDG.rhel10.3.aarch64.rpm pgdg 3.1.11 76.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsodium_18-3.1.11-9PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pgsodium_18 pgsodium_18-3.1.11-9PGDG.rhel10.2.aarch64.rpm pgdg 3.1.11 76.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsodium_18-3.1.11-9PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pgsodium_18 pgsodium_18-3.1.11-9PGDG.rhel10.1.aarch64.rpm pgdg 3.1.11 76.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsodium_18-3.1.11-9PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pgsodium_18 pgsodium_18-3.1.11-8PGDG.rhel10.2.aarch64.rpm pgdg 3.1.11 76.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsodium_18-3.1.11-8PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pgsodium_18 pgsodium_18-3.1.11-8PGDG.rhel10.1.aarch64.rpm pgdg 3.1.11 76.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsodium_18-3.1.11-8PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pgsodium_18 pgsodium_18-3.1.11-7PGDG.rhel10.2.aarch64.rpm pgdg 3.1.11 75.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsodium_18-3.1.11-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pgsodium_18 pgsodium_18-3.1.11-7PGDG.rhel10.1.aarch64.rpm pgdg 3.1.11 75.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsodium_18-3.1.11-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pgsodium_18 pgsodium_18-3.1.11-1PGDG.rhel10.2.aarch64.rpm pgdg 3.1.11 74.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsodium_18-3.1.11-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pgsodium_18 pgsodium_18-3.1.11-1PGDG.rhel10.1.aarch64.rpm pgdg 3.1.11 74.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsodium_18-3.1.11-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pgsodium_18 pgsodium_18-3.1.9-6PGDG.rhel10.2.aarch64.rpm pgdg 3.1.9 67.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsodium_18-3.1.9-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pgsodium_18 pgsodium_18-3.1.9-4PGDG.rhel10.aarch64.rpm pgdg 3.1.9 68.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsodium_18-3.1.9-4PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 18 pgsodium_18 pgsodium_18-3.1.9-1PIGSTY.el10.aarch64.rpm pigsty 3.1.9 54.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgsodium_18-3.1.9-1PIGSTY.el10.aarch64.rpm
@@ -125,16 +164,47 @@ weight: 7020
 @ el8.aarch64 17 pgsodium_17 pgsodium_17-3.1.9-3PGDG.rhel8.aarch64.rpm pgdg 3.1.9 67.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgsodium_17-3.1.9-3PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 17 pgsodium_17 pgsodium_17-3.1.9-1PIGSTY.el8.aarch64.rpm pigsty 3.1.9 57.7KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgsodium_17-3.1.9-1PIGSTY.el8.aarch64.rpm
 @ el9.x86_64 17 pgsodium_17 pgsodium_17-3.1.11-9PGDG.rhel9.9.x86_64.rpm pgdg 3.1.11 79.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsodium_17-3.1.11-9PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pgsodium_17 pgsodium_17-3.1.11-9PGDG.rhel9.8.x86_64.rpm pgdg 3.1.11 79.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsodium_17-3.1.11-9PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pgsodium_17 pgsodium_17-3.1.11-9PGDG.rhel9.7.x86_64.rpm pgdg 3.1.11 79.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsodium_17-3.1.11-9PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pgsodium_17 pgsodium_17-3.1.11-8PGDG.rhel9.8.x86_64.rpm pgdg 3.1.11 79.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsodium_17-3.1.11-8PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pgsodium_17 pgsodium_17-3.1.11-8PGDG.rhel9.7.x86_64.rpm pgdg 3.1.11 79.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsodium_17-3.1.11-8PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pgsodium_17 pgsodium_17-3.1.11-7PGDG.rhel9.8.x86_64.rpm pgdg 3.1.11 78.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsodium_17-3.1.11-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pgsodium_17 pgsodium_17-3.1.11-7PGDG.rhel9.7.x86_64.rpm pgdg 3.1.11 78.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsodium_17-3.1.11-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pgsodium_17 pgsodium_17-3.1.9-6PGDG.rhel9.8.x86_64.rpm pgdg 3.1.9 70.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsodium_17-3.1.9-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pgsodium_17 pgsodium_17-3.1.9-3PGDG.rhel9.x86_64.rpm pgdg 3.1.9 71.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsodium_17-3.1.9-3PGDG.rhel9.x86_64.rpm
 @ el9.x86_64 17 pgsodium_17 pgsodium_17-3.1.9-1PIGSTY.el9.x86_64.rpm pigsty 3.1.9 56.9KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgsodium_17-3.1.9-1PIGSTY.el9.x86_64.rpm
 @ el9.aarch64 17 pgsodium_17 pgsodium_17-3.1.11-9PGDG.rhel9.9.aarch64.rpm pgdg 3.1.11 76.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsodium_17-3.1.11-9PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pgsodium_17 pgsodium_17-3.1.11-9PGDG.rhel9.8.aarch64.rpm pgdg 3.1.11 76.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsodium_17-3.1.11-9PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pgsodium_17 pgsodium_17-3.1.11-9PGDG.rhel9.7.aarch64.rpm pgdg 3.1.11 76.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsodium_17-3.1.11-9PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pgsodium_17 pgsodium_17-3.1.11-8PGDG.rhel9.8.aarch64.rpm pgdg 3.1.11 75.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsodium_17-3.1.11-8PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pgsodium_17 pgsodium_17-3.1.11-8PGDG.rhel9.7.aarch64.rpm pgdg 3.1.11 75.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsodium_17-3.1.11-8PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pgsodium_17 pgsodium_17-3.1.11-7PGDG.rhel9.8.aarch64.rpm pgdg 3.1.11 75.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsodium_17-3.1.11-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pgsodium_17 pgsodium_17-3.1.11-7PGDG.rhel9.7.aarch64.rpm pgdg 3.1.11 75.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsodium_17-3.1.11-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pgsodium_17 pgsodium_17-3.1.9-6PGDG.rhel9.8.aarch64.rpm pgdg 3.1.9 67.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsodium_17-3.1.9-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pgsodium_17 pgsodium_17-3.1.9-3PGDG.rhel9.aarch64.rpm pgdg 3.1.9 68.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsodium_17-3.1.9-3PGDG.rhel9.aarch64.rpm
 @ el9.aarch64 17 pgsodium_17 pgsodium_17-3.1.9-1PIGSTY.el9.aarch64.rpm pigsty 3.1.9 54.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgsodium_17-3.1.9-1PIGSTY.el9.aarch64.rpm
 @ el10.x86_64 17 pgsodium_17 pgsodium_17-3.1.11-9PGDG.rhel10.3.x86_64.rpm pgdg 3.1.11 79.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsodium_17-3.1.11-9PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pgsodium_17 pgsodium_17-3.1.11-9PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 79.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsodium_17-3.1.11-9PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgsodium_17 pgsodium_17-3.1.11-9PGDG.rhel10.1.x86_64.rpm pgdg 3.1.11 79.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsodium_17-3.1.11-9PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pgsodium_17 pgsodium_17-3.1.11-8PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 79.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsodium_17-3.1.11-8PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgsodium_17 pgsodium_17-3.1.11-8PGDG.rhel10.1.x86_64.rpm pgdg 3.1.11 79.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsodium_17-3.1.11-8PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pgsodium_17 pgsodium_17-3.1.11-7PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 78.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsodium_17-3.1.11-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgsodium_17 pgsodium_17-3.1.11-7PGDG.rhel10.1.x86_64.rpm pgdg 3.1.11 78.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsodium_17-3.1.11-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pgsodium_17 pgsodium_17-3.1.11-3PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 77.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsodium_17-3.1.11-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgsodium_17 pgsodium_17-3.1.11-2PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 77.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsodium_17-3.1.11-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgsodium_17 pgsodium_17-3.1.11-1PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 77.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsodium_17-3.1.11-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgsodium_17 pgsodium_17-3.1.9-6PGDG.rhel10.2.x86_64.rpm pgdg 3.1.9 70.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsodium_17-3.1.9-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgsodium_17 pgsodium_17-3.1.9-4PGDG.rhel10.x86_64.rpm pgdg 3.1.9 70.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsodium_17-3.1.9-4PGDG.rhel10.x86_64.rpm
 @ el10.x86_64 17 pgsodium_17 pgsodium_17-3.1.9-1PIGSTY.el10.x86_64.rpm pigsty 3.1.9 56.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgsodium_17-3.1.9-1PIGSTY.el10.x86_64.rpm
 @ el10.aarch64 17 pgsodium_17 pgsodium_17-3.1.11-9PGDG.rhel10.3.aarch64.rpm pgdg 3.1.11 76.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsodium_17-3.1.11-9PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pgsodium_17 pgsodium_17-3.1.11-9PGDG.rhel10.2.aarch64.rpm pgdg 3.1.11 76.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsodium_17-3.1.11-9PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pgsodium_17 pgsodium_17-3.1.11-9PGDG.rhel10.1.aarch64.rpm pgdg 3.1.11 76.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsodium_17-3.1.11-9PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pgsodium_17 pgsodium_17-3.1.11-8PGDG.rhel10.2.aarch64.rpm pgdg 3.1.11 76.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsodium_17-3.1.11-8PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pgsodium_17 pgsodium_17-3.1.11-8PGDG.rhel10.1.aarch64.rpm pgdg 3.1.11 76.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsodium_17-3.1.11-8PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pgsodium_17 pgsodium_17-3.1.11-7PGDG.rhel10.2.aarch64.rpm pgdg 3.1.11 75.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsodium_17-3.1.11-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pgsodium_17 pgsodium_17-3.1.11-7PGDG.rhel10.1.aarch64.rpm pgdg 3.1.11 75.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsodium_17-3.1.11-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pgsodium_17 pgsodium_17-3.1.11-1PGDG.rhel10.2.aarch64.rpm pgdg 3.1.11 74.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsodium_17-3.1.11-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pgsodium_17 pgsodium_17-3.1.11-1PGDG.rhel10.1.aarch64.rpm pgdg 3.1.11 74.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsodium_17-3.1.11-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pgsodium_17 pgsodium_17-3.1.9-6PGDG.rhel10.2.aarch64.rpm pgdg 3.1.9 67.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsodium_17-3.1.9-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pgsodium_17 pgsodium_17-3.1.9-4PGDG.rhel10.aarch64.rpm pgdg 3.1.9 68.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsodium_17-3.1.9-4PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 17 pgsodium_17 pgsodium_17-3.1.9-1PIGSTY.el10.aarch64.rpm pigsty 3.1.9 54.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgsodium_17-3.1.9-1PIGSTY.el10.aarch64.rpm
@@ -161,16 +231,49 @@ weight: 7020
 @ el8.aarch64 16 pgsodium_16 pgsodium_16-3.1.9-1PGDG.rhel8.aarch64.rpm pgdg 3.1.9 67.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgsodium_16-3.1.9-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 16 pgsodium_16 pgsodium_16-3.1.8-1PGDG.rhel8.aarch64.rpm pgdg 3.1.8 65.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgsodium_16-3.1.8-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 pgsodium_16 pgsodium_16-3.1.11-9PGDG.rhel9.9.x86_64.rpm pgdg 3.1.11 79.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsodium_16-3.1.11-9PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pgsodium_16 pgsodium_16-3.1.11-9PGDG.rhel9.8.x86_64.rpm pgdg 3.1.11 79.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsodium_16-3.1.11-9PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pgsodium_16 pgsodium_16-3.1.11-9PGDG.rhel9.7.x86_64.rpm pgdg 3.1.11 79.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsodium_16-3.1.11-9PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pgsodium_16 pgsodium_16-3.1.11-8PGDG.rhel9.8.x86_64.rpm pgdg 3.1.11 79.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsodium_16-3.1.11-8PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pgsodium_16 pgsodium_16-3.1.11-8PGDG.rhel9.7.x86_64.rpm pgdg 3.1.11 79.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsodium_16-3.1.11-8PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pgsodium_16 pgsodium_16-3.1.11-7PGDG.rhel9.8.x86_64.rpm pgdg 3.1.11 78.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsodium_16-3.1.11-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pgsodium_16 pgsodium_16-3.1.11-7PGDG.rhel9.7.x86_64.rpm pgdg 3.1.11 78.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsodium_16-3.1.11-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pgsodium_16 pgsodium_16-3.1.9-6PGDG.rhel9.8.x86_64.rpm pgdg 3.1.9 70.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsodium_16-3.1.9-6PGDG.rhel9.8.x86_64.rpm
 @ el9.x86_64 16 pgsodium_16 pgsodium_16-3.1.9-1PIGSTY.el9.x86_64.rpm pigsty 3.1.9 56.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgsodium_16-3.1.9-1PIGSTY.el9.x86_64.rpm
+@ el9.x86_64 16 pgsodium_16 pgsodium_16-3.1.9-1PGDG.rhel9.x86_64.rpm pgdg 3.1.9 71.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsodium_16-3.1.9-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pgsodium_16 pgsodium_16-3.1.8-1PGDG.rhel9.x86_64.rpm pgdg 3.1.8 69.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsodium_16-3.1.8-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 pgsodium_16 pgsodium_16-3.1.11-9PGDG.rhel9.9.aarch64.rpm pgdg 3.1.11 76.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsodium_16-3.1.11-9PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pgsodium_16 pgsodium_16-3.1.11-9PGDG.rhel9.8.aarch64.rpm pgdg 3.1.11 76.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsodium_16-3.1.11-9PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pgsodium_16 pgsodium_16-3.1.11-9PGDG.rhel9.7.aarch64.rpm pgdg 3.1.11 76.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsodium_16-3.1.11-9PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pgsodium_16 pgsodium_16-3.1.11-8PGDG.rhel9.8.aarch64.rpm pgdg 3.1.11 75.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsodium_16-3.1.11-8PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pgsodium_16 pgsodium_16-3.1.11-8PGDG.rhel9.7.aarch64.rpm pgdg 3.1.11 75.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsodium_16-3.1.11-8PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pgsodium_16 pgsodium_16-3.1.11-7PGDG.rhel9.8.aarch64.rpm pgdg 3.1.11 75.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsodium_16-3.1.11-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pgsodium_16 pgsodium_16-3.1.11-7PGDG.rhel9.7.aarch64.rpm pgdg 3.1.11 75.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsodium_16-3.1.11-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pgsodium_16 pgsodium_16-3.1.9-6PGDG.rhel9.8.aarch64.rpm pgdg 3.1.9 67.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsodium_16-3.1.9-6PGDG.rhel9.8.aarch64.rpm
 @ el9.aarch64 16 pgsodium_16 pgsodium_16-3.1.9-1PIGSTY.el9.aarch64.rpm pigsty 3.1.9 54.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgsodium_16-3.1.9-1PIGSTY.el9.aarch64.rpm
+@ el9.aarch64 16 pgsodium_16 pgsodium_16-3.1.9-1PGDG.rhel9.aarch64.rpm pgdg 3.1.9 68.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsodium_16-3.1.9-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pgsodium_16 pgsodium_16-3.1.8-1PGDG.rhel9.aarch64.rpm pgdg 3.1.8 66.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsodium_16-3.1.8-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 pgsodium_16 pgsodium_16-3.1.11-9PGDG.rhel10.3.x86_64.rpm pgdg 3.1.11 79.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsodium_16-3.1.11-9PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pgsodium_16 pgsodium_16-3.1.11-9PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 79.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsodium_16-3.1.11-9PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgsodium_16 pgsodium_16-3.1.11-9PGDG.rhel10.1.x86_64.rpm pgdg 3.1.11 79.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsodium_16-3.1.11-9PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pgsodium_16 pgsodium_16-3.1.11-8PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 79.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsodium_16-3.1.11-8PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgsodium_16 pgsodium_16-3.1.11-8PGDG.rhel10.1.x86_64.rpm pgdg 3.1.11 79.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsodium_16-3.1.11-8PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pgsodium_16 pgsodium_16-3.1.11-7PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 78.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsodium_16-3.1.11-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgsodium_16 pgsodium_16-3.1.11-7PGDG.rhel10.1.x86_64.rpm pgdg 3.1.11 78.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsodium_16-3.1.11-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pgsodium_16 pgsodium_16-3.1.11-3PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 77.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsodium_16-3.1.11-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgsodium_16 pgsodium_16-3.1.11-2PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 77.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsodium_16-3.1.11-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgsodium_16 pgsodium_16-3.1.11-1PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 77.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsodium_16-3.1.11-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgsodium_16 pgsodium_16-3.1.9-6PGDG.rhel10.2.x86_64.rpm pgdg 3.1.9 70.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsodium_16-3.1.9-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgsodium_16 pgsodium_16-3.1.9-4PGDG.rhel10.x86_64.rpm pgdg 3.1.9 70.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsodium_16-3.1.9-4PGDG.rhel10.x86_64.rpm
 @ el10.x86_64 16 pgsodium_16 pgsodium_16-3.1.9-1PIGSTY.el10.x86_64.rpm pigsty 3.1.9 56.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgsodium_16-3.1.9-1PIGSTY.el10.x86_64.rpm
 @ el10.aarch64 16 pgsodium_16 pgsodium_16-3.1.11-9PGDG.rhel10.3.aarch64.rpm pgdg 3.1.11 76.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsodium_16-3.1.11-9PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pgsodium_16 pgsodium_16-3.1.11-9PGDG.rhel10.2.aarch64.rpm pgdg 3.1.11 76.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsodium_16-3.1.11-9PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pgsodium_16 pgsodium_16-3.1.11-9PGDG.rhel10.1.aarch64.rpm pgdg 3.1.11 76.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsodium_16-3.1.11-9PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pgsodium_16 pgsodium_16-3.1.11-8PGDG.rhel10.2.aarch64.rpm pgdg 3.1.11 76.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsodium_16-3.1.11-8PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pgsodium_16 pgsodium_16-3.1.11-8PGDG.rhel10.1.aarch64.rpm pgdg 3.1.11 76.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsodium_16-3.1.11-8PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pgsodium_16 pgsodium_16-3.1.11-7PGDG.rhel10.2.aarch64.rpm pgdg 3.1.11 75.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsodium_16-3.1.11-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pgsodium_16 pgsodium_16-3.1.11-7PGDG.rhel10.1.aarch64.rpm pgdg 3.1.11 75.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsodium_16-3.1.11-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pgsodium_16 pgsodium_16-3.1.11-1PGDG.rhel10.2.aarch64.rpm pgdg 3.1.11 74.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsodium_16-3.1.11-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pgsodium_16 pgsodium_16-3.1.11-1PGDG.rhel10.1.aarch64.rpm pgdg 3.1.11 74.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsodium_16-3.1.11-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pgsodium_16 pgsodium_16-3.1.9-6PGDG.rhel10.2.aarch64.rpm pgdg 3.1.9 67.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsodium_16-3.1.9-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pgsodium_16 pgsodium_16-3.1.9-4PGDG.rhel10.aarch64.rpm pgdg 3.1.9 68.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsodium_16-3.1.9-4PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 16 pgsodium_16 pgsodium_16-3.1.9-1PIGSTY.el10.aarch64.rpm pigsty 3.1.9 54.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgsodium_16-3.1.9-1PIGSTY.el10.aarch64.rpm
@@ -214,16 +317,65 @@ weight: 7020
 @ el8.aarch64 15 pgsodium_15 pgsodium_15-3.0.6-1.rhel8.aarch64.rpm pgdg 3.0.6 55.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgsodium_15-3.0.6-1.rhel8.aarch64.rpm
 @ el8.aarch64 15 pgsodium_15 pgsodium_15-3.0.5-1.rhel8.aarch64.rpm pgdg 3.0.5 55.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgsodium_15-3.0.5-1.rhel8.aarch64.rpm
 @ el9.x86_64 15 pgsodium_15 pgsodium_15-3.1.11-9PGDG.rhel9.9.x86_64.rpm pgdg 3.1.11 77.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsodium_15-3.1.11-9PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pgsodium_15 pgsodium_15-3.1.11-9PGDG.rhel9.8.x86_64.rpm pgdg 3.1.11 77.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsodium_15-3.1.11-9PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pgsodium_15 pgsodium_15-3.1.11-9PGDG.rhel9.7.x86_64.rpm pgdg 3.1.11 77.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsodium_15-3.1.11-9PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pgsodium_15 pgsodium_15-3.1.11-8PGDG.rhel9.8.x86_64.rpm pgdg 3.1.11 77.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsodium_15-3.1.11-8PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pgsodium_15 pgsodium_15-3.1.11-8PGDG.rhel9.7.x86_64.rpm pgdg 3.1.11 77.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsodium_15-3.1.11-8PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pgsodium_15 pgsodium_15-3.1.11-7PGDG.rhel9.8.x86_64.rpm pgdg 3.1.11 77.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsodium_15-3.1.11-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pgsodium_15 pgsodium_15-3.1.11-7PGDG.rhel9.7.x86_64.rpm pgdg 3.1.11 76.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsodium_15-3.1.11-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pgsodium_15 pgsodium_15-3.1.9-6PGDG.rhel9.8.x86_64.rpm pgdg 3.1.9 68.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsodium_15-3.1.9-6PGDG.rhel9.8.x86_64.rpm
 @ el9.x86_64 15 pgsodium_15 pgsodium_15-3.1.9-1PIGSTY.el9.x86_64.rpm pigsty 3.1.9 55.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgsodium_15-3.1.9-1PIGSTY.el9.x86_64.rpm
+@ el9.x86_64 15 pgsodium_15 pgsodium_15-3.1.9-1PGDG.rhel9.x86_64.rpm pgdg 3.1.9 69.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsodium_15-3.1.9-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pgsodium_15 pgsodium_15-3.1.8-1PGDG.rhel9.x86_64.rpm pgdg 3.1.8 67.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsodium_15-3.1.8-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pgsodium_15 pgsodium_15-3.1.7-1.rhel9.x86_64.rpm pgdg 3.1.7 67.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsodium_15-3.1.7-1.rhel9.x86_64.rpm
+@ el9.x86_64 15 pgsodium_15 pgsodium_15-3.1.6-1.rhel9.x86_64.rpm pgdg 3.1.6 66.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsodium_15-3.1.6-1.rhel9.x86_64.rpm
+@ el9.x86_64 15 pgsodium_15 pgsodium_15-3.1.5-1.rhel9.x86_64.rpm pgdg 3.1.5 66.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsodium_15-3.1.5-1.rhel9.x86_64.rpm
+@ el9.x86_64 15 pgsodium_15 pgsodium_15-3.1.4-1.rhel9.x86_64.rpm pgdg 3.1.4 66.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsodium_15-3.1.4-1.rhel9.x86_64.rpm
+@ el9.x86_64 15 pgsodium_15 pgsodium_15-3.1.1-1.rhel9.x86_64.rpm pgdg 3.1.1 65.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsodium_15-3.1.1-1.rhel9.x86_64.rpm
+@ el9.x86_64 15 pgsodium_15 pgsodium_15-3.1.0-1.rhel9.x86_64.rpm pgdg 3.1.0 64.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsodium_15-3.1.0-1.rhel9.x86_64.rpm
+@ el9.x86_64 15 pgsodium_15 pgsodium_15-3.0.6-1.rhel9.x86_64.rpm pgdg 3.0.6 57.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsodium_15-3.0.6-1.rhel9.x86_64.rpm
+@ el9.x86_64 15 pgsodium_15 pgsodium_15-3.0.5-1.rhel9.x86_64.rpm pgdg 3.0.5 57.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsodium_15-3.0.5-1.rhel9.x86_64.rpm
 @ el9.aarch64 15 pgsodium_15 pgsodium_15-3.1.11-9PGDG.rhel9.9.aarch64.rpm pgdg 3.1.11 74.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsodium_15-3.1.11-9PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pgsodium_15 pgsodium_15-3.1.11-9PGDG.rhel9.8.aarch64.rpm pgdg 3.1.11 74.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsodium_15-3.1.11-9PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pgsodium_15 pgsodium_15-3.1.11-9PGDG.rhel9.7.aarch64.rpm pgdg 3.1.11 74.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsodium_15-3.1.11-9PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pgsodium_15 pgsodium_15-3.1.11-8PGDG.rhel9.8.aarch64.rpm pgdg 3.1.11 73.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsodium_15-3.1.11-8PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pgsodium_15 pgsodium_15-3.1.11-8PGDG.rhel9.7.aarch64.rpm pgdg 3.1.11 73.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsodium_15-3.1.11-8PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pgsodium_15 pgsodium_15-3.1.11-7PGDG.rhel9.8.aarch64.rpm pgdg 3.1.11 73.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsodium_15-3.1.11-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pgsodium_15 pgsodium_15-3.1.11-7PGDG.rhel9.7.aarch64.rpm pgdg 3.1.11 73.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsodium_15-3.1.11-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pgsodium_15 pgsodium_15-3.1.9-6PGDG.rhel9.8.aarch64.rpm pgdg 3.1.9 66.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsodium_15-3.1.9-6PGDG.rhel9.8.aarch64.rpm
 @ el9.aarch64 15 pgsodium_15 pgsodium_15-3.1.9-1PIGSTY.el9.aarch64.rpm pigsty 3.1.9 52.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgsodium_15-3.1.9-1PIGSTY.el9.aarch64.rpm
+@ el9.aarch64 15 pgsodium_15 pgsodium_15-3.1.9-1PGDG.rhel9.aarch64.rpm pgdg 3.1.9 66.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsodium_15-3.1.9-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pgsodium_15 pgsodium_15-3.1.8-1PGDG.rhel9.aarch64.rpm pgdg 3.1.8 64.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsodium_15-3.1.8-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pgsodium_15 pgsodium_15-3.1.7-1.rhel9.aarch64.rpm pgdg 3.1.7 64.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsodium_15-3.1.7-1.rhel9.aarch64.rpm
+@ el9.aarch64 15 pgsodium_15 pgsodium_15-3.1.6-1.rhel9.aarch64.rpm pgdg 3.1.6 63.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsodium_15-3.1.6-1.rhel9.aarch64.rpm
+@ el9.aarch64 15 pgsodium_15 pgsodium_15-3.1.5-1.rhel9.aarch64.rpm pgdg 3.1.5 63.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsodium_15-3.1.5-1.rhel9.aarch64.rpm
+@ el9.aarch64 15 pgsodium_15 pgsodium_15-3.1.4-1.rhel9.aarch64.rpm pgdg 3.1.4 63.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsodium_15-3.1.4-1.rhel9.aarch64.rpm
+@ el9.aarch64 15 pgsodium_15 pgsodium_15-3.1.1-1.rhel9.aarch64.rpm pgdg 3.1.1 62.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsodium_15-3.1.1-1.rhel9.aarch64.rpm
+@ el9.aarch64 15 pgsodium_15 pgsodium_15-3.1.0-1.rhel9.aarch64.rpm pgdg 3.1.0 61.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsodium_15-3.1.0-1.rhel9.aarch64.rpm
+@ el9.aarch64 15 pgsodium_15 pgsodium_15-3.0.6-1.rhel9.aarch64.rpm pgdg 3.0.6 56.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsodium_15-3.0.6-1.rhel9.aarch64.rpm
+@ el9.aarch64 15 pgsodium_15 pgsodium_15-3.0.5-1.rhel9.aarch64.rpm pgdg 3.0.5 56.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsodium_15-3.0.5-1.rhel9.aarch64.rpm
 @ el10.x86_64 15 pgsodium_15 pgsodium_15-3.1.11-9PGDG.rhel10.3.x86_64.rpm pgdg 3.1.11 77.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsodium_15-3.1.11-9PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pgsodium_15 pgsodium_15-3.1.11-9PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 77.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsodium_15-3.1.11-9PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgsodium_15 pgsodium_15-3.1.11-9PGDG.rhel10.1.x86_64.rpm pgdg 3.1.11 77.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsodium_15-3.1.11-9PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pgsodium_15 pgsodium_15-3.1.11-8PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 77.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsodium_15-3.1.11-8PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgsodium_15 pgsodium_15-3.1.11-8PGDG.rhel10.1.x86_64.rpm pgdg 3.1.11 77.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsodium_15-3.1.11-8PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pgsodium_15 pgsodium_15-3.1.11-7PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 77.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsodium_15-3.1.11-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgsodium_15 pgsodium_15-3.1.11-7PGDG.rhel10.1.x86_64.rpm pgdg 3.1.11 77.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsodium_15-3.1.11-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pgsodium_15 pgsodium_15-3.1.11-3PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 75.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsodium_15-3.1.11-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgsodium_15 pgsodium_15-3.1.11-2PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 75.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsodium_15-3.1.11-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgsodium_15 pgsodium_15-3.1.11-1PGDG.rhel10.2.x86_64.rpm pgdg 3.1.11 75.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsodium_15-3.1.11-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgsodium_15 pgsodium_15-3.1.9-6PGDG.rhel10.2.x86_64.rpm pgdg 3.1.9 68.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsodium_15-3.1.9-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgsodium_15 pgsodium_15-3.1.9-4PGDG.rhel10.x86_64.rpm pgdg 3.1.9 69.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsodium_15-3.1.9-4PGDG.rhel10.x86_64.rpm
 @ el10.x86_64 15 pgsodium_15 pgsodium_15-3.1.9-1PIGSTY.el10.x86_64.rpm pigsty 3.1.9 55.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgsodium_15-3.1.9-1PIGSTY.el10.x86_64.rpm
 @ el10.aarch64 15 pgsodium_15 pgsodium_15-3.1.11-9PGDG.rhel10.3.aarch64.rpm pgdg 3.1.11 74.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsodium_15-3.1.11-9PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pgsodium_15 pgsodium_15-3.1.11-9PGDG.rhel10.2.aarch64.rpm pgdg 3.1.11 74.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsodium_15-3.1.11-9PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pgsodium_15 pgsodium_15-3.1.11-9PGDG.rhel10.1.aarch64.rpm pgdg 3.1.11 74.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsodium_15-3.1.11-9PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pgsodium_15 pgsodium_15-3.1.11-8PGDG.rhel10.2.aarch64.rpm pgdg 3.1.11 74.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsodium_15-3.1.11-8PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pgsodium_15 pgsodium_15-3.1.11-8PGDG.rhel10.1.aarch64.rpm pgdg 3.1.11 74.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsodium_15-3.1.11-8PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pgsodium_15 pgsodium_15-3.1.11-7PGDG.rhel10.2.aarch64.rpm pgdg 3.1.11 73.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsodium_15-3.1.11-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pgsodium_15 pgsodium_15-3.1.11-7PGDG.rhel10.1.aarch64.rpm pgdg 3.1.11 73.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsodium_15-3.1.11-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pgsodium_15 pgsodium_15-3.1.11-1PGDG.rhel10.2.aarch64.rpm pgdg 3.1.11 72.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsodium_15-3.1.11-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pgsodium_15 pgsodium_15-3.1.11-1PGDG.rhel10.1.aarch64.rpm pgdg 3.1.11 72.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsodium_15-3.1.11-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pgsodium_15 pgsodium_15-3.1.9-6PGDG.rhel10.2.aarch64.rpm pgdg 3.1.9 66.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsodium_15-3.1.9-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pgsodium_15 pgsodium_15-3.1.9-4PGDG.rhel10.aarch64.rpm pgdg 3.1.9 66.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsodium_15-3.1.9-4PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 15 pgsodium_15 pgsodium_15-3.1.9-1PIGSTY.el10.aarch64.rpm pigsty 3.1.9 52.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgsodium_15-3.1.9-1PIGSTY.el10.aarch64.rpm
@@ -290,14 +442,14 @@ apt install -y postgresql-15-pgsodium   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pgsodium';
+shared_preload_libraries = 'pgsodium'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pgsodium;
+CREATE EXTENSION "pgsodium";
 ```
 
 

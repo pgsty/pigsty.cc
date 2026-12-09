@@ -200,7 +200,7 @@ apt install -y postgresql-15-addressing-dictionary   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION addressing_dictionary;
+CREATE EXTENSION "addressing_dictionary";
 ```
 
 ## 用法

@@ -287,7 +287,7 @@ apt install -y postgresql-15-pgsphere   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_sphere;
+CREATE EXTENSION "pg_sphere";
 ```
 
 

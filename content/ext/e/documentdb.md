@@ -251,14 +251,14 @@ apt install -y postgresql-15-documentdb   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pg_documentdb_core, pg_cron, pg_documentdb';
+shared_preload_libraries = 'pg_documentdb_core, pg_cron, pg_documentdb'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION documentdb CASCADE;  -- 依赖: documentdb_core, pg_cron, postgis, tsm_system_rows, vector
+CREATE EXTENSION "documentdb" CASCADE;  -- 依赖: documentdb_core, pg_cron, postgis, tsm_system_rows, vector
 ```
 
 ## 用法

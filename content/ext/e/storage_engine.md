@@ -197,14 +197,14 @@ apt install -y postgresql-15-storage-engine   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'storage_engine';
+shared_preload_libraries = 'storage_engine'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION storage_engine;
+CREATE EXTENSION "storage_engine";
 ```
 
 

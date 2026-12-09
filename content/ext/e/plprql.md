@@ -197,7 +197,7 @@ apt install -y postgresql-15-plprql   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION plprql;
+CREATE EXTENSION "plprql";
 ```
 
 

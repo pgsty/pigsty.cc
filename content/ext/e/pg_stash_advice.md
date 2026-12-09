@@ -46,7 +46,7 @@ weight: 2989
 > **提示**：这是 PostgreSQL 内核自带的 contrib 扩展
 
 ```sql
-CREATE EXTENSION pg_stash_advice;
+CREATE EXTENSION "pg_stash_advice";
 ```
 
 ## 用法

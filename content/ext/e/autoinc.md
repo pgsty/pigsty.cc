@@ -46,7 +46,7 @@ weight: 4881
 > **提示**：这是 PostgreSQL 内核自带的 contrib 扩展
 
 ```sql
-CREATE EXTENSION autoinc;
+CREATE EXTENSION "autoinc";
 ```
 
 

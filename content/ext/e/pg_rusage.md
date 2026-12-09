@@ -200,7 +200,7 @@ apt install -y postgresql-15-pg-rusage   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_rusage;
+CREATE EXTENSION "pg_rusage";
 ```
 
 ## 用法

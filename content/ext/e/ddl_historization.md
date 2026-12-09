@@ -198,7 +198,7 @@ apt install -y postgresql-15-ddl-historization   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION ddl_historization CASCADE;  -- 依赖: plpgsql
+CREATE EXTENSION "ddl_historization" CASCADE;  -- 依赖: plpgsql
 ```
 
 

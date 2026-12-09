@@ -200,7 +200,7 @@ apt install -y postgresql-15-pg-statvfs   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_statvfs;
+CREATE EXTENSION "pg_statvfs";
 ```
 
 ## 用法

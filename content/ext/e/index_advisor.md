@@ -200,7 +200,7 @@ apt install -y postgresql-15-index-advisor   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION index_advisor CASCADE;  -- 依赖: hypopg
+CREATE EXTENSION "index_advisor" CASCADE;  -- 依赖: hypopg
 ```
 
 ## 用法

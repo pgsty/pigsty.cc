@@ -200,7 +200,7 @@ apt install -y postgresql-15-pg-hashlib   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION hashlib;
+CREATE EXTENSION "hashlib";
 ```
 
 

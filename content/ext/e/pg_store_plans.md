@@ -42,7 +42,7 @@ weight: 6260
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#stat) | <a class="ext-badge ext-badge--repo mixed" href="/ext/repo#mixed">MIXED</a> | `1.10` | {{< pgvers "18,17,16,15" >}} | `pg_store_plans` | - |
+| [**EXT**](/ext/list#stat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.10` | {{< pgvers "18,17,16,15" >}} | `pg_store_plans` | - |
 | [**RPM**](/ext/rpm#stat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.10` | {{< pgvers "18,17,16,15" >}} | `pg_store_plans_$v` | - |
 | [**DEB**](/ext/deb#stat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.10` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pg-store-plan` | - |
 {.ext-table .wide .expand}
@@ -52,10 +52,10 @@ weight: 6260
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PGDG 1.10 3 | AVAIL PGDG 1.10 3 | AVAIL PGDG 1.10 4 | AVAIL PGDG 1.10 5 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PGDG 1.10 3 | AVAIL PGDG 1.10 3 | AVAIL PGDG 1.10 4 | AVAIL PGDG 1.10 5 |
-| el9.x86_64 | N/A PIGSTY - 0 | AVAIL PGDG 1.10 2 | AVAIL PGDG 1.10 2 | AVAIL PGDG 1.10 2 | AVAIL PGDG 1.10 2 |
-| el9.aarch64 | N/A PIGSTY - 0 | AVAIL PGDG 1.10 2 | AVAIL PGDG 1.10 2 | AVAIL PGDG 1.10 2 | AVAIL PGDG 1.10 2 |
-| el10.x86_64 | N/A PIGSTY - 0 | AVAIL PGDG 1.10 2 | AVAIL PGDG 1.10 2 | AVAIL PGDG 1.10 2 | AVAIL PGDG 1.10 2 |
-| el10.aarch64 | N/A PIGSTY - 0 | AVAIL PGDG 1.10 6 | AVAIL PGDG 1.10 6 | AVAIL PGDG 1.10 7 | AVAIL PGDG 1.10 7 |
+| el9.x86_64 | N/A PIGSTY - 0 | AVAIL PGDG 1.10 7 | AVAIL PGDG 1.10 7 | AVAIL PGDG 1.10 8 | AVAIL PGDG 1.10 9 |
+| el9.aarch64 | N/A PIGSTY - 0 | AVAIL PGDG 1.10 7 | AVAIL PGDG 1.10 7 | AVAIL PGDG 1.10 8 | AVAIL PGDG 1.10 9 |
+| el10.x86_64 | N/A PIGSTY - 0 | AVAIL PGDG 1.10 7 | AVAIL PGDG 1.10 7 | AVAIL PGDG 1.10 8 | AVAIL PGDG 1.10 8 |
+| el10.aarch64 | N/A PIGSTY - 0 | AVAIL PGDG 1.10 7 | AVAIL PGDG 1.10 7 | AVAIL PGDG 1.10 8 | AVAIL PGDG 1.10 8 |
 | d12.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.10 1 | AVAIL PIGSTY 1.10 1 | AVAIL PIGSTY 1.10 1 | AVAIL PIGSTY 1.10 1 |
 | d12.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.10 1 | AVAIL PIGSTY 1.10 1 | AVAIL PIGSTY 1.10 1 | AVAIL PIGSTY 1.10 1 |
 | d13.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.10 1 | AVAIL PIGSTY 1.10 1 | AVAIL PIGSTY 1.10 1 | AVAIL PIGSTY 1.10 1 |
@@ -73,13 +73,29 @@ weight: 6260
 @ el8.aarch64 18 pg_store_plans_18 pg_store_plans_18-1.10-1PGSTY.el8.aarch64.rpm pigsty 1.10 117.4KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_store_plans_18-1.10-1PGSTY.el8.aarch64.rpm
 @ el8.aarch64 18 pg_store_plans_18 pg_store_plans_18-1.10-1PGDG.rhel8.10.aarch64.rpm pgdg 1.10 44.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_store_plans_18-1.10-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 18 pg_store_plans_18 pg_store_plans_18-1.10-5PGDG.rhel9.9.x86_64.rpm pgdg 1.10 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_store_plans_18-1.10-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pg_store_plans_18 pg_store_plans_18-1.10-5PGDG.rhel9.8.x86_64.rpm pgdg 1.10 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_store_plans_18-1.10-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_store_plans_18 pg_store_plans_18-1.10-5PGDG.rhel9.7.x86_64.rpm pgdg 1.10 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_store_plans_18-1.10-5PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 18 pg_store_plans_18 pg_store_plans_18-1.10-1PGSTY.el9.x86_64.rpm pigsty 1.10 122.9KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_store_plans_18-1.10-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 18 pg_store_plans_18 pg_store_plans_18-1.10-1PGDG.rhel9.8.x86_64.rpm pgdg 1.10 46.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_store_plans_18-1.10-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_store_plans_18 pg_store_plans_18-1.10-1PGDG.rhel9.7.x86_64.rpm pgdg 1.10 46.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_store_plans_18-1.10-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_store_plans_18 pg_store_plans_18-1.10-1PGDG.rhel9.6.x86_64.rpm pgdg 1.10 46.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_store_plans_18-1.10-1PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 18 pg_store_plans_18 pg_store_plans_18-1.10-5PGDG.rhel9.9.aarch64.rpm pgdg 1.10 46.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_store_plans_18-1.10-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pg_store_plans_18 pg_store_plans_18-1.10-5PGDG.rhel9.8.aarch64.rpm pgdg 1.10 46.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_store_plans_18-1.10-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_store_plans_18 pg_store_plans_18-1.10-5PGDG.rhel9.7.aarch64.rpm pgdg 1.10 46.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_store_plans_18-1.10-5PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 18 pg_store_plans_18 pg_store_plans_18-1.10-1PGSTY.el9.aarch64.rpm pigsty 1.10 121.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_store_plans_18-1.10-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 18 pg_store_plans_18 pg_store_plans_18-1.10-1PGDG.rhel9.8.aarch64.rpm pgdg 1.10 45.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_store_plans_18-1.10-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_store_plans_18 pg_store_plans_18-1.10-1PGDG.rhel9.7.aarch64.rpm pgdg 1.10 45.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_store_plans_18-1.10-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_store_plans_18 pg_store_plans_18-1.10-1PGDG.rhel9.6.aarch64.rpm pgdg 1.10 45.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_store_plans_18-1.10-1PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 18 pg_store_plans_18 pg_store_plans_18-1.10-5PGDG.rhel10.3.x86_64.rpm pgdg 1.10 47.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_store_plans_18-1.10-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pg_store_plans_18 pg_store_plans_18-1.10-5PGDG.rhel10.2.x86_64.rpm pgdg 1.10 47.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_store_plans_18-1.10-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_store_plans_18 pg_store_plans_18-1.10-5PGDG.rhel10.1.x86_64.rpm pgdg 1.10 47.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_store_plans_18-1.10-5PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 18 pg_store_plans_18 pg_store_plans_18-1.10-1PGSTY.el10.x86_64.rpm pigsty 1.10 124.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_store_plans_18-1.10-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 18 pg_store_plans_18 pg_store_plans_18-1.10-1PGDG.rhel10.2.x86_64.rpm pgdg 1.10 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_store_plans_18-1.10-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_store_plans_18 pg_store_plans_18-1.10-1PGDG.rhel10.1.x86_64.rpm pgdg 1.10 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_store_plans_18-1.10-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_store_plans_18 pg_store_plans_18-1.10-1PGDG.rhel10.0.x86_64.rpm pgdg 1.10 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_store_plans_18-1.10-1PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 18 pg_store_plans_18 pg_store_plans_18-1.10-5PGDG.rhel10.3.aarch64.rpm pgdg 1.10 46.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_store_plans_18-1.10-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pg_store_plans_18 pg_store_plans_18-1.10-5PGDG.rhel10.2.aarch64.rpm pgdg 1.10 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_store_plans_18-1.10-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_store_plans_18 pg_store_plans_18-1.10-5PGDG.rhel10.1.aarch64.rpm pgdg 1.10 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_store_plans_18-1.10-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_store_plans_18 pg_store_plans_18-1.10-1PGSTY.el10.aarch64.rpm pigsty 1.10 122.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_store_plans_18-1.10-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 18 pg_store_plans_18 pg_store_plans_18-1.10-1PGDG.rhel10.2.aarch64.rpm pgdg 1.10 45.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_store_plans_18-1.10-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pg_store_plans_18 pg_store_plans_18-1.10-1PGDG.rhel10.1.aarch64.rpm pgdg 1.10 45.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_store_plans_18-1.10-1PGDG.rhel10.1.aarch64.rpm
@@ -101,13 +117,29 @@ weight: 6260
 @ el8.aarch64 17 pg_store_plans_17 pg_store_plans_17-1.10-1PGSTY.el8.aarch64.rpm pigsty 1.10 117.4KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_store_plans_17-1.10-1PGSTY.el8.aarch64.rpm
 @ el8.aarch64 17 pg_store_plans_17 pg_store_plans_17-1.10-1PGDG.rhel8.10.aarch64.rpm pgdg 1.10 44.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_store_plans_17-1.10-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 17 pg_store_plans_17 pg_store_plans_17-1.10-5PGDG.rhel9.9.x86_64.rpm pgdg 1.10 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_store_plans_17-1.10-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pg_store_plans_17 pg_store_plans_17-1.10-5PGDG.rhel9.8.x86_64.rpm pgdg 1.10 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_store_plans_17-1.10-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_store_plans_17 pg_store_plans_17-1.10-5PGDG.rhel9.7.x86_64.rpm pgdg 1.10 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_store_plans_17-1.10-5PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 17 pg_store_plans_17 pg_store_plans_17-1.10-1PGSTY.el9.x86_64.rpm pigsty 1.10 122.9KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_store_plans_17-1.10-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 17 pg_store_plans_17 pg_store_plans_17-1.10-1PGDG.rhel9.8.x86_64.rpm pgdg 1.10 46.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_store_plans_17-1.10-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_store_plans_17 pg_store_plans_17-1.10-1PGDG.rhel9.7.x86_64.rpm pgdg 1.10 46.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_store_plans_17-1.10-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_store_plans_17 pg_store_plans_17-1.10-1PGDG.rhel9.6.x86_64.rpm pgdg 1.10 46.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_store_plans_17-1.10-1PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 17 pg_store_plans_17 pg_store_plans_17-1.10-5PGDG.rhel9.9.aarch64.rpm pgdg 1.10 46.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_store_plans_17-1.10-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pg_store_plans_17 pg_store_plans_17-1.10-5PGDG.rhel9.8.aarch64.rpm pgdg 1.10 46.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_store_plans_17-1.10-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_store_plans_17 pg_store_plans_17-1.10-5PGDG.rhel9.7.aarch64.rpm pgdg 1.10 46.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_store_plans_17-1.10-5PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 17 pg_store_plans_17 pg_store_plans_17-1.10-1PGSTY.el9.aarch64.rpm pigsty 1.10 121.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_store_plans_17-1.10-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 17 pg_store_plans_17 pg_store_plans_17-1.10-1PGDG.rhel9.8.aarch64.rpm pgdg 1.10 45.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_store_plans_17-1.10-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_store_plans_17 pg_store_plans_17-1.10-1PGDG.rhel9.7.aarch64.rpm pgdg 1.10 45.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_store_plans_17-1.10-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_store_plans_17 pg_store_plans_17-1.10-1PGDG.rhel9.6.aarch64.rpm pgdg 1.10 45.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_store_plans_17-1.10-1PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 17 pg_store_plans_17 pg_store_plans_17-1.10-5PGDG.rhel10.3.x86_64.rpm pgdg 1.10 48.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_store_plans_17-1.10-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pg_store_plans_17 pg_store_plans_17-1.10-5PGDG.rhel10.2.x86_64.rpm pgdg 1.10 48.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_store_plans_17-1.10-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_store_plans_17 pg_store_plans_17-1.10-5PGDG.rhel10.1.x86_64.rpm pgdg 1.10 48.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_store_plans_17-1.10-5PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 17 pg_store_plans_17 pg_store_plans_17-1.10-1PGSTY.el10.x86_64.rpm pigsty 1.10 124.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_store_plans_17-1.10-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 17 pg_store_plans_17 pg_store_plans_17-1.10-1PGDG.rhel10.2.x86_64.rpm pgdg 1.10 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_store_plans_17-1.10-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_store_plans_17 pg_store_plans_17-1.10-1PGDG.rhel10.1.x86_64.rpm pgdg 1.10 47.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_store_plans_17-1.10-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_store_plans_17 pg_store_plans_17-1.10-1PGDG.rhel10.0.x86_64.rpm pgdg 1.10 47.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_store_plans_17-1.10-1PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 17 pg_store_plans_17 pg_store_plans_17-1.10-5PGDG.rhel10.3.aarch64.rpm pgdg 1.10 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_store_plans_17-1.10-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pg_store_plans_17 pg_store_plans_17-1.10-5PGDG.rhel10.2.aarch64.rpm pgdg 1.10 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_store_plans_17-1.10-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_store_plans_17 pg_store_plans_17-1.10-5PGDG.rhel10.1.aarch64.rpm pgdg 1.10 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_store_plans_17-1.10-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_store_plans_17 pg_store_plans_17-1.10-1PGSTY.el10.aarch64.rpm pigsty 1.10 122.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_store_plans_17-1.10-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 17 pg_store_plans_17 pg_store_plans_17-1.10-1PGDG.rhel10.2.aarch64.rpm pgdg 1.10 45.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_store_plans_17-1.10-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pg_store_plans_17 pg_store_plans_17-1.10-1PGDG.rhel10.1.aarch64.rpm pgdg 1.10 45.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_store_plans_17-1.10-1PGDG.rhel10.1.aarch64.rpm
@@ -131,13 +163,32 @@ weight: 6260
 @ el8.aarch64 16 pg_store_plans_16 pg_store_plans_16-1.10-1PGDG.rhel8.10.aarch64.rpm pgdg 1.10 44.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_store_plans_16-1.10-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 pg_store_plans_16 pg_store_plans_16-1.8-1PGDG.rhel8.aarch64.rpm pgdg 1.8 44.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_store_plans_16-1.8-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 pg_store_plans_16 pg_store_plans_16-1.10-5PGDG.rhel9.9.x86_64.rpm pgdg 1.10 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_store_plans_16-1.10-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pg_store_plans_16 pg_store_plans_16-1.10-5PGDG.rhel9.8.x86_64.rpm pgdg 1.10 47.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_store_plans_16-1.10-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_store_plans_16 pg_store_plans_16-1.10-5PGDG.rhel9.7.x86_64.rpm pgdg 1.10 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_store_plans_16-1.10-5PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 16 pg_store_plans_16 pg_store_plans_16-1.10-1PGSTY.el9.x86_64.rpm pigsty 1.10 123.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_store_plans_16-1.10-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 16 pg_store_plans_16 pg_store_plans_16-1.10-1PGDG.rhel9.8.x86_64.rpm pgdg 1.10 46.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_store_plans_16-1.10-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_store_plans_16 pg_store_plans_16-1.10-1PGDG.rhel9.7.x86_64.rpm pgdg 1.10 46.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_store_plans_16-1.10-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_store_plans_16 pg_store_plans_16-1.10-1PGDG.rhel9.6.x86_64.rpm pgdg 1.10 46.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_store_plans_16-1.10-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 16 pg_store_plans_16 pg_store_plans_16-1.8-1PGDG.rhel9.x86_64.rpm pgdg 1.8 46.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_store_plans_16-1.8-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 pg_store_plans_16 pg_store_plans_16-1.10-5PGDG.rhel9.9.aarch64.rpm pgdg 1.10 46.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_store_plans_16-1.10-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pg_store_plans_16 pg_store_plans_16-1.10-5PGDG.rhel9.8.aarch64.rpm pgdg 1.10 46.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_store_plans_16-1.10-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_store_plans_16 pg_store_plans_16-1.10-5PGDG.rhel9.7.aarch64.rpm pgdg 1.10 46.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_store_plans_16-1.10-5PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 16 pg_store_plans_16 pg_store_plans_16-1.10-1PGSTY.el9.aarch64.rpm pigsty 1.10 121.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_store_plans_16-1.10-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 16 pg_store_plans_16 pg_store_plans_16-1.10-1PGDG.rhel9.8.aarch64.rpm pgdg 1.10 45.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_store_plans_16-1.10-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_store_plans_16 pg_store_plans_16-1.10-1PGDG.rhel9.7.aarch64.rpm pgdg 1.10 45.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_store_plans_16-1.10-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_store_plans_16 pg_store_plans_16-1.10-1PGDG.rhel9.6.aarch64.rpm pgdg 1.10 45.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_store_plans_16-1.10-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 16 pg_store_plans_16 pg_store_plans_16-1.8-1PGDG.rhel9.aarch64.rpm pgdg 1.8 45.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_store_plans_16-1.8-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 pg_store_plans_16 pg_store_plans_16-1.10-5PGDG.rhel10.3.x86_64.rpm pgdg 1.10 47.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_store_plans_16-1.10-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pg_store_plans_16 pg_store_plans_16-1.10-5PGDG.rhel10.2.x86_64.rpm pgdg 1.10 47.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_store_plans_16-1.10-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_store_plans_16 pg_store_plans_16-1.10-5PGDG.rhel10.1.x86_64.rpm pgdg 1.10 48.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_store_plans_16-1.10-5PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 16 pg_store_plans_16 pg_store_plans_16-1.10-1PGSTY.el10.x86_64.rpm pigsty 1.10 124.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_store_plans_16-1.10-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 16 pg_store_plans_16 pg_store_plans_16-1.10-1PGDG.rhel10.2.x86_64.rpm pgdg 1.10 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_store_plans_16-1.10-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_store_plans_16 pg_store_plans_16-1.10-1PGDG.rhel10.1.x86_64.rpm pgdg 1.10 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_store_plans_16-1.10-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_store_plans_16 pg_store_plans_16-1.10-1PGDG.rhel10.0.x86_64.rpm pgdg 1.10 47.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_store_plans_16-1.10-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 16 pg_store_plans_16 pg_store_plans_16-1.8-3PGDG.rhel10.x86_64.rpm pgdg 1.8 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_store_plans_16-1.8-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 pg_store_plans_16 pg_store_plans_16-1.10-5PGDG.rhel10.3.aarch64.rpm pgdg 1.10 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_store_plans_16-1.10-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pg_store_plans_16 pg_store_plans_16-1.10-5PGDG.rhel10.2.aarch64.rpm pgdg 1.10 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_store_plans_16-1.10-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_store_plans_16 pg_store_plans_16-1.10-5PGDG.rhel10.1.aarch64.rpm pgdg 1.10 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_store_plans_16-1.10-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_store_plans_16 pg_store_plans_16-1.10-1PGSTY.el10.aarch64.rpm pigsty 1.10 122.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_store_plans_16-1.10-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 16 pg_store_plans_16 pg_store_plans_16-1.10-1PGDG.rhel10.2.aarch64.rpm pgdg 1.10 45.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_store_plans_16-1.10-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pg_store_plans_16 pg_store_plans_16-1.10-1PGDG.rhel10.1.aarch64.rpm pgdg 1.10 45.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_store_plans_16-1.10-1PGDG.rhel10.1.aarch64.rpm
@@ -164,13 +215,34 @@ weight: 6260
 @ el8.aarch64 15 pg_store_plans_15 pg_store_plans_15-1.8-1PGDG.rhel8.aarch64.rpm pgdg 1.8 45.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_store_plans_15-1.8-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 15 pg_store_plans_15 pg_store_plans_15-1.7-1PGDG.rhel8.aarch64.rpm pgdg 1.7 44.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_store_plans_15-1.7-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 15 pg_store_plans_15 pg_store_plans_15-1.10-5PGDG.rhel9.9.x86_64.rpm pgdg 1.10 48.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_store_plans_15-1.10-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pg_store_plans_15 pg_store_plans_15-1.10-5PGDG.rhel9.8.x86_64.rpm pgdg 1.10 48.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_store_plans_15-1.10-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_store_plans_15 pg_store_plans_15-1.10-5PGDG.rhel9.7.x86_64.rpm pgdg 1.10 48.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_store_plans_15-1.10-5PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 15 pg_store_plans_15 pg_store_plans_15-1.10-1PGSTY.el9.x86_64.rpm pigsty 1.10 123.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_store_plans_15-1.10-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 15 pg_store_plans_15 pg_store_plans_15-1.10-1PGDG.rhel9.8.x86_64.rpm pgdg 1.10 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_store_plans_15-1.10-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_store_plans_15 pg_store_plans_15-1.10-1PGDG.rhel9.7.x86_64.rpm pgdg 1.10 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_store_plans_15-1.10-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_store_plans_15 pg_store_plans_15-1.10-1PGDG.rhel9.6.x86_64.rpm pgdg 1.10 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_store_plans_15-1.10-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 15 pg_store_plans_15 pg_store_plans_15-1.8-1PGDG.rhel9.x86_64.rpm pgdg 1.8 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_store_plans_15-1.8-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_store_plans_15 pg_store_plans_15-1.7-1PGDG.rhel9.x86_64.rpm pgdg 1.7 47.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_store_plans_15-1.7-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 15 pg_store_plans_15 pg_store_plans_15-1.10-5PGDG.rhel9.9.aarch64.rpm pgdg 1.10 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_store_plans_15-1.10-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pg_store_plans_15 pg_store_plans_15-1.10-5PGDG.rhel9.8.aarch64.rpm pgdg 1.10 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_store_plans_15-1.10-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_store_plans_15 pg_store_plans_15-1.10-5PGDG.rhel9.7.aarch64.rpm pgdg 1.10 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_store_plans_15-1.10-5PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 15 pg_store_plans_15 pg_store_plans_15-1.10-1PGSTY.el9.aarch64.rpm pigsty 1.10 122.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_store_plans_15-1.10-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 15 pg_store_plans_15 pg_store_plans_15-1.10-1PGDG.rhel9.8.aarch64.rpm pgdg 1.10 46.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_store_plans_15-1.10-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_store_plans_15 pg_store_plans_15-1.10-1PGDG.rhel9.7.aarch64.rpm pgdg 1.10 46.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_store_plans_15-1.10-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_store_plans_15 pg_store_plans_15-1.10-1PGDG.rhel9.6.aarch64.rpm pgdg 1.10 46.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_store_plans_15-1.10-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 15 pg_store_plans_15 pg_store_plans_15-1.8-1PGDG.rhel9.aarch64.rpm pgdg 1.8 46.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_store_plans_15-1.8-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_store_plans_15 pg_store_plans_15-1.7-1PGDG.rhel9.aarch64.rpm pgdg 1.7 45.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_store_plans_15-1.7-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 15 pg_store_plans_15 pg_store_plans_15-1.10-5PGDG.rhel10.3.x86_64.rpm pgdg 1.10 49.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_store_plans_15-1.10-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pg_store_plans_15 pg_store_plans_15-1.10-5PGDG.rhel10.2.x86_64.rpm pgdg 1.10 49.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_store_plans_15-1.10-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_store_plans_15 pg_store_plans_15-1.10-5PGDG.rhel10.1.x86_64.rpm pgdg 1.10 49.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_store_plans_15-1.10-5PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 15 pg_store_plans_15 pg_store_plans_15-1.10-1PGSTY.el10.x86_64.rpm pigsty 1.10 125.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_store_plans_15-1.10-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 15 pg_store_plans_15 pg_store_plans_15-1.10-1PGDG.rhel10.2.x86_64.rpm pgdg 1.10 48.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_store_plans_15-1.10-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_store_plans_15 pg_store_plans_15-1.10-1PGDG.rhel10.1.x86_64.rpm pgdg 1.10 48.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_store_plans_15-1.10-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_store_plans_15 pg_store_plans_15-1.10-1PGDG.rhel10.0.x86_64.rpm pgdg 1.10 48.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_store_plans_15-1.10-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 15 pg_store_plans_15 pg_store_plans_15-1.8-3PGDG.rhel10.x86_64.rpm pgdg 1.8 48.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_store_plans_15-1.8-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 pg_store_plans_15 pg_store_plans_15-1.10-5PGDG.rhel10.3.aarch64.rpm pgdg 1.10 47.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_store_plans_15-1.10-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pg_store_plans_15 pg_store_plans_15-1.10-5PGDG.rhel10.2.aarch64.rpm pgdg 1.10 47.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_store_plans_15-1.10-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_store_plans_15 pg_store_plans_15-1.10-5PGDG.rhel10.1.aarch64.rpm pgdg 1.10 47.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_store_plans_15-1.10-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_store_plans_15 pg_store_plans_15-1.10-1PGSTY.el10.aarch64.rpm pigsty 1.10 123.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_store_plans_15-1.10-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 15 pg_store_plans_15 pg_store_plans_15-1.10-1PGDG.rhel10.2.aarch64.rpm pgdg 1.10 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_store_plans_15-1.10-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pg_store_plans_15 pg_store_plans_15-1.10-1PGDG.rhel10.1.aarch64.rpm pgdg 1.10 46.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_store_plans_15-1.10-1PGDG.rhel10.1.aarch64.rpm
@@ -236,14 +308,14 @@ apt install -y postgresql-15-pg-store-plan   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pg_store_plans';
+shared_preload_libraries = 'pg_store_plans'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_store_plans;
+CREATE EXTENSION "pg_store_plans";
 ```
 
 

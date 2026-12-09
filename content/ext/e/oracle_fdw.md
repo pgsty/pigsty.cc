@@ -299,7 +299,7 @@ apt install -y postgresql-15-oracle-fdw   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION oracle_fdw;
+CREATE EXTENSION "oracle_fdw";
 ```
 
 

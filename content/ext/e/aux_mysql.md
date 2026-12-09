@@ -69,20 +69,20 @@ weight: 9420
 | u24.aarch64 | AVAIL PIGSTY 19.0.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | u26.x86_64 | AVAIL PIGSTY 19.0.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | u26.aarch64 | AVAIL PIGSTY 19.0.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-@ el9.x86_64 19 openhalodb-19 openhalodb-19-19.0.0-1PGSTY.el9.x86_64.rpm pigsty 19.0.0 24.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/openhalodb-19-19.0.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 19 openhalodb-19 openhalodb-19-19.0.0-1PGSTY.el9.aarch64.rpm pigsty 19.0.0 23.8MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/openhalodb-19-19.0.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 19 openhalodb-19 openhalodb-19-19.0.0-1PGSTY.el10.x86_64.rpm pigsty 19.0.0 24.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/openhalodb-19-19.0.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 19 openhalodb-19 openhalodb-19-19.0.0-1PGSTY.el10.aarch64.rpm pigsty 19.0.0 23.9MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/openhalodb-19-19.0.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 19 openhalodb-19 openhalodb-19_19.0.0-1PGSTY~bookworm_amd64.deb pigsty 19.0.0 24.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/o/openhalodb-19/openhalodb-19_19.0.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 19 openhalodb-19 openhalodb-19_19.0.0-1PGSTY~bookworm_arm64.deb pigsty 19.0.0 23.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/o/openhalodb-19/openhalodb-19_19.0.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 19 openhalodb-19 openhalodb-19_19.0.0-1PGSTY~trixie_amd64.deb pigsty 19.0.0 21.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/o/openhalodb-19/openhalodb-19_19.0.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 19 openhalodb-19 openhalodb-19_19.0.0-1PGSTY~trixie_arm64.deb pigsty 19.0.0 21.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/o/openhalodb-19/openhalodb-19_19.0.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 19 openhalodb-19 openhalodb-19_19.0.0-1PGSTY~jammy_amd64.deb pigsty 19.0.0 26.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/o/openhalodb-19/openhalodb-19_19.0.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 19 openhalodb-19 openhalodb-19_19.0.0-1PGSTY~jammy_arm64.deb pigsty 19.0.0 25.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/o/openhalodb-19/openhalodb-19_19.0.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 19 openhalodb-19 openhalodb-19_19.0.0-1PGSTY~noble_amd64.deb pigsty 19.0.0 24.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/o/openhalodb-19/openhalodb-19_19.0.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 19 openhalodb-19 openhalodb-19_19.0.0-1PGSTY~noble_arm64.deb pigsty 19.0.0 23.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/o/openhalodb-19/openhalodb-19_19.0.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 19 openhalodb-19 openhalodb-19_19.0.0-1PGSTY~resolute_amd64.deb pigsty 19.0.0 23.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/o/openhalodb-19/openhalodb-19_19.0.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 19 openhalodb-19 openhalodb-19_19.0.0-1PGSTY~resolute_arm64.deb pigsty 19.0.0 23.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/o/openhalodb-19/openhalodb-19_19.0.0-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 19 openhalodb-19 openhalodb-19-19.0.0-2PGSTY.el9.x86_64.rpm pigsty 19.0.0 24.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/openhalodb-19-19.0.0-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 openhalodb-19 openhalodb-19-19.0.0-2PGSTY.el9.aarch64.rpm pigsty 19.0.0 23.8MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/openhalodb-19-19.0.0-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 openhalodb-19 openhalodb-19-19.0.0-2PGSTY.el10.x86_64.rpm pigsty 19.0.0 24.3MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/openhalodb-19-19.0.0-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 openhalodb-19 openhalodb-19-19.0.0-2PGSTY.el10.aarch64.rpm pigsty 19.0.0 23.9MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/openhalodb-19-19.0.0-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 openhalodb-19 openhalodb-19_19.0.0-2PGSTY~bookworm_amd64.deb pigsty 19.0.0 24.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/o/openhalodb-19/openhalodb-19_19.0.0-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 openhalodb-19 openhalodb-19_19.0.0-2PGSTY~bookworm_arm64.deb pigsty 19.0.0 23.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/o/openhalodb-19/openhalodb-19_19.0.0-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 openhalodb-19 openhalodb-19_19.0.0-2PGSTY~trixie_amd64.deb pigsty 19.0.0 21.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/o/openhalodb-19/openhalodb-19_19.0.0-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 openhalodb-19 openhalodb-19_19.0.0-2PGSTY~trixie_arm64.deb pigsty 19.0.0 21.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/o/openhalodb-19/openhalodb-19_19.0.0-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 openhalodb-19 openhalodb-19_19.0.0-2PGSTY~jammy_amd64.deb pigsty 19.0.0 26.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/o/openhalodb-19/openhalodb-19_19.0.0-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 openhalodb-19 openhalodb-19_19.0.0-2PGSTY~jammy_arm64.deb pigsty 19.0.0 25.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/o/openhalodb-19/openhalodb-19_19.0.0-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 openhalodb-19 openhalodb-19_19.0.0-2PGSTY~noble_amd64.deb pigsty 19.0.0 24.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/o/openhalodb-19/openhalodb-19_19.0.0-2PGSTY~noble_amd64.deb
+@ u24.aarch64 19 openhalodb-19 openhalodb-19_19.0.0-2PGSTY~noble_arm64.deb pigsty 19.0.0 23.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/o/openhalodb-19/openhalodb-19_19.0.0-2PGSTY~noble_arm64.deb
+@ u26.x86_64 19 openhalodb-19 openhalodb-19_19.0.0-2PGSTY~resolute_amd64.deb pigsty 19.0.0 23.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/o/openhalodb-19/openhalodb-19_19.0.0-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 openhalodb-19 openhalodb-19_19.0.0-2PGSTY~resolute_arm64.deb pigsty 19.0.0 23.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/o/openhalodb-19/openhalodb-19_19.0.0-2PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -124,14 +124,14 @@ apt install -y openhalodb-19   # PG 19
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'aux_mysql';
+shared_preload_libraries = 'aux_mysql'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION aux_mysql;
+CREATE EXTENSION "aux_mysql";
 ```
 
 ## 用法

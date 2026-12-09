@@ -6,10 +6,10 @@ weight: 4560
 ---
 
 <div class="ext-cards">
-  <a class="ext-card ext-card--repo" href="https://github.com/nandoolle/pg_slug_gen">
+  <a class="ext-card ext-card--repo" href="https://pgxn.org/dist/pg_slug_gen/1.0.0/">
     <div class="ext-card__kicker">仓库</div>
-    <div class="ext-card__title">nandoolle/pg_slug_gen</div>
-    <div class="ext-card__desc">https://github.com/nandoolle/pg_slug_gen</div>
+    <div class="ext-card__title">https://pgxn.org/dist/pg_slug_gen/1.0.0/</div>
+    <div class="ext-card__desc">https://pgxn.org/dist/pg_slug_gen/1.0.0/</div>
   </a>
   <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_slug_gen-1.0.0.tar.gz">
     <div class="ext-card__kicker">源码</div>
@@ -197,15 +197,18 @@ apt install -y postgresql-15-pg-slug-gen   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_slug_gen;
+CREATE EXTENSION "pg_slug_gen";
 ```
-
-
-
 
 ## 用法
 
-来源：[repo README](https://github.com/nandoolle/pg_slug_gen), [official PGXN release page](https://pgxn.org/dist/pg_slug_gen/), [official release README](https://api.pgxn.org/src/pg_slug_gen/pg_slug_gen-1.0.0/README.md), [official release SQL](https://api.pgxn.org/src/pg_slug_gen/pg_slug_gen-1.0.0/sql/pg_slug_gen--1.0.sql), [official release metadata](https://api.pgxn.org/src/pg_slug_gen/pg_slug_gen-1.0.0/META.json)
+来源：
+
+- [official PGXN release page](https://pgxn.org/dist/pg_slug_gen/1.0.0/)
+- [official release README](https://api.pgxn.org/src/pg_slug_gen/pg_slug_gen-1.0.0/README.md)
+- [official release SQL](https://api.pgxn.org/src/pg_slug_gen/pg_slug_gen-1.0.0/sql/pg_slug_gen--1.0.sql)
+- [official release metadata](https://api.pgxn.org/src/pg_slug_gen/pg_slug_gen-1.0.0/META.json)
+- [控制文件](https://api.pgxn.org/src/pg_slug_gen/pg_slug_gen-1.0.0/pg_slug_gen.control)
 
 `pg_slug_gen` 使用加密随机性生成基于时间戳的 slug。官方 1.0.0 release 将它描述为安全、URL-friendly 的短 ID 生成器，请求长度决定时间戳精度。
 
@@ -265,5 +268,4 @@ CREATE TABLE products (
 
 - 这是安全短 ID 生成器，不是文本音译或标题转 URL slugifier。
 - 相同时间戳下仍可能冲突；上游只声称在插入量不超过所选时间单位每单位一次时保持唯一。
-- catalog URL 是当前 `https://github.com/nandoolle/pg_slug_gen` 仓库；PGXN release metadata 仍指向较旧的 `fernandoolle` GitHub URL。
-- curated package matrix 面向 PostgreSQL 15 到 18，而 PGXN metadata 只声明最低 PostgreSQL 版本。包可用性请以 catalog matrix 为准。
+- PGXN 将 PostgreSQL 12 列为最低要求。

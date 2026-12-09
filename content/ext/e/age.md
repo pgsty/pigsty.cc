@@ -55,10 +55,10 @@ weight: 2600
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.8.0 3 | AVAIL PIGSTY 1.7.0 4 | AVAIL PIGSTY 1.6.0 2 | AVAIL PIGSTY 1.6.0 2 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.8.0 3 | AVAIL PIGSTY 1.7.0 4 | AVAIL PIGSTY 1.6.0 2 | AVAIL PIGSTY 1.6.0 2 |
-| el9.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.8.0 2 | AVAIL PIGSTY 1.7.0 2 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 |
-| el9.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.8.0 2 | AVAIL PIGSTY 1.7.0 2 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 |
-| el10.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.8.0 2 | AVAIL PIGSTY 1.7.0 2 | AVAIL PIGSTY 1.6.0 1 | AVAIL PIGSTY 1.6.0 1 |
-| el10.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.8.0 6 | AVAIL PIGSTY 1.7.0 8 | AVAIL PIGSTY 1.6.0 3 | AVAIL PIGSTY 1.6.0 3 |
+| el9.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.8.0 7 | AVAIL PIGSTY 1.7.0 9 | AVAIL PIGSTY 1.6.0 3 | AVAIL PIGSTY 1.6.0 3 |
+| el9.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.8.0 7 | AVAIL PIGSTY 1.7.0 9 | AVAIL PIGSTY 1.6.0 3 | AVAIL PIGSTY 1.6.0 3 |
+| el10.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.8.0 7 | AVAIL PIGSTY 1.7.0 9 | AVAIL PIGSTY 1.6.0 3 | AVAIL PIGSTY 1.6.0 3 |
+| el10.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.8.0 7 | AVAIL PIGSTY 1.7.0 9 | AVAIL PIGSTY 1.6.0 3 | AVAIL PIGSTY 1.6.0 3 |
 | d12.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.8.0 4 | AVAIL PIGSTY 1.7.0 3 | AVAIL PGDG 1.6.0 2 | AVAIL PGDG 1.8.0 3 |
 | d12.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.8.0 4 | AVAIL PIGSTY 1.7.0 3 | AVAIL PGDG 1.6.0 2 | AVAIL PGDG 1.8.0 3 |
 | d13.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.8.0 4 | AVAIL PIGSTY 1.7.0 3 | AVAIL PGDG 1.6.0 2 | AVAIL PGDG 1.8.0 3 |
@@ -77,13 +77,29 @@ weight: 2600
 @ el8.aarch64 18 age_18 age_18-1.7.0-rc0_1PGDG.rhel8.10.aarch64.rpm pgdg 1.7.0 209.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/age_18-1.7.0-rc0_1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 18 age_18 age_18-1.8.0-2PGSTY.el9.x86_64.rpm pigsty 1.8.0 860.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/age_18-1.8.0-2PGSTY.el9.x86_64.rpm
 @ el9.x86_64 18 age_18 age_18-1.8.0-rc0_3PGDG.rhel9.9.x86_64.rpm pgdg 1.8.0 276.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/age_18-1.8.0-rc0_3PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 age_18 age_18-1.8.0-rc0_3PGDG.rhel9.8.x86_64.rpm pgdg 1.8.0 276.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/age_18-1.8.0-rc0_3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 age_18 age_18-1.8.0-rc0_3PGDG.rhel9.7.x86_64.rpm pgdg 1.8.0 276.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/age_18-1.8.0-rc0_3PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 age_18 age_18-1.7.0-rc0_1PGDG.rhel9.8.x86_64.rpm pgdg 1.7.0 225.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/age_18-1.7.0-rc0_1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 age_18 age_18-1.7.0-rc0_1PGDG.rhel9.7.x86_64.rpm pgdg 1.7.0 225.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/age_18-1.7.0-rc0_1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 age_18 age_18-1.7.0-rc0_1PGDG.rhel9.6.x86_64.rpm pgdg 1.7.0 225.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/age_18-1.7.0-rc0_1PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 18 age_18 age_18-1.8.0-2PGSTY.el9.aarch64.rpm pigsty 1.8.0 845.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/age_18-1.8.0-2PGSTY.el9.aarch64.rpm
 @ el9.aarch64 18 age_18 age_18-1.8.0-rc0_3PGDG.rhel9.9.aarch64.rpm pgdg 1.8.0 267.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/age_18-1.8.0-rc0_3PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 age_18 age_18-1.8.0-rc0_3PGDG.rhel9.8.aarch64.rpm pgdg 1.8.0 267.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/age_18-1.8.0-rc0_3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 age_18 age_18-1.8.0-rc0_3PGDG.rhel9.7.aarch64.rpm pgdg 1.8.0 267.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/age_18-1.8.0-rc0_3PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 age_18 age_18-1.7.0-rc0_1PGDG.rhel9.8.aarch64.rpm pgdg 1.7.0 216.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/age_18-1.7.0-rc0_1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 age_18 age_18-1.7.0-rc0_1PGDG.rhel9.7.aarch64.rpm pgdg 1.7.0 216.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/age_18-1.7.0-rc0_1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 age_18 age_18-1.7.0-rc0_1PGDG.rhel9.6.aarch64.rpm pgdg 1.7.0 216.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/age_18-1.7.0-rc0_1PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 18 age_18 age_18-1.8.0-2PGSTY.el10.x86_64.rpm pigsty 1.8.0 862.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/age_18-1.8.0-2PGSTY.el10.x86_64.rpm
 @ el10.x86_64 18 age_18 age_18-1.8.0-rc0_3PGDG.rhel10.3.x86_64.rpm pgdg 1.8.0 278.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/age_18-1.8.0-rc0_3PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 age_18 age_18-1.8.0-rc0_3PGDG.rhel10.2.x86_64.rpm pgdg 1.8.0 278.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/age_18-1.8.0-rc0_3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 age_18 age_18-1.8.0-rc0_3PGDG.rhel10.1.x86_64.rpm pgdg 1.8.0 278.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/age_18-1.8.0-rc0_3PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 age_18 age_18-1.7.0-rc0_1PGDG.rhel10.2.x86_64.rpm pgdg 1.7.0 227.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/age_18-1.7.0-rc0_1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 age_18 age_18-1.7.0-rc0_1PGDG.rhel10.1.x86_64.rpm pgdg 1.7.0 227.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/age_18-1.7.0-rc0_1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 age_18 age_18-1.7.0-rc0_1PGDG.rhel10.0.x86_64.rpm pgdg 1.7.0 228.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/age_18-1.7.0-rc0_1PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 18 age_18 age_18-1.8.0-2PGSTY.el10.aarch64.rpm pigsty 1.8.0 848.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/age_18-1.8.0-2PGSTY.el10.aarch64.rpm
 @ el10.aarch64 18 age_18 age_18-1.8.0-rc0_3PGDG.rhel10.3.aarch64.rpm pgdg 1.8.0 267.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/age_18-1.8.0-rc0_3PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 age_18 age_18-1.8.0-rc0_3PGDG.rhel10.2.aarch64.rpm pgdg 1.8.0 267.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/age_18-1.8.0-rc0_3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 age_18 age_18-1.8.0-rc0_3PGDG.rhel10.1.aarch64.rpm pgdg 1.8.0 267.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/age_18-1.8.0-rc0_3PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 age_18 age_18-1.7.0-rc0_1PGDG.rhel10.2.aarch64.rpm pgdg 1.7.0 218.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/age_18-1.7.0-rc0_1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 age_18 age_18-1.7.0-rc0_1PGDG.rhel10.1.aarch64.rpm pgdg 1.7.0 218.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/age_18-1.7.0-rc0_1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 age_18 age_18-1.7.0-rc0_1PGDG.rhel10.0.aarch64.rpm pgdg 1.7.0 218.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/age_18-1.7.0-rc0_1PGDG.rhel10.0.aarch64.rpm
@@ -137,13 +153,35 @@ weight: 2600
 @ el8.aarch64 17 age_17 age_17-1.6.0-rc0_1PGDG.rhel8.10.aarch64.rpm pgdg 1.6.0 207.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/age_17-1.6.0-rc0_1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 17 age_17 age_17-1.7.0-2PIGSTY.el9.x86_64.rpm pigsty 1.7.0 229.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/age_17-1.7.0-2PIGSTY.el9.x86_64.rpm
 @ el9.x86_64 17 age_17 age_17-1.7.0-rc0_6PGDG.rhel9.9.x86_64.rpm pgdg 1.7.0 226.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/age_17-1.7.0-rc0_6PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 age_17 age_17-1.7.0-rc0_6PGDG.rhel9.8.x86_64.rpm pgdg 1.7.0 226.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/age_17-1.7.0-rc0_6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 age_17 age_17-1.7.0-rc0_6PGDG.rhel9.7.x86_64.rpm pgdg 1.7.0 226.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/age_17-1.7.0-rc0_6PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 age_17 age_17-1.7.0-rc0_1PGDG.rhel9.8.x86_64.rpm pgdg 1.7.0 225.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/age_17-1.7.0-rc0_1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 age_17 age_17-1.7.0-rc0_1PGDG.rhel9.7.x86_64.rpm pgdg 1.7.0 225.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/age_17-1.7.0-rc0_1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 age_17 age_17-1.7.0-rc0_1PGDG.rhel9.6.x86_64.rpm pgdg 1.7.0 225.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/age_17-1.7.0-rc0_1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 17 age_17 age_17-1.6.0-rc0_1PGDG.rhel9.7.x86_64.rpm pgdg 1.6.0 221.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/age_17-1.6.0-rc0_1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 age_17 age_17-1.6.0-rc0_1PGDG.rhel9.6.x86_64.rpm pgdg 1.6.0 221.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/age_17-1.6.0-rc0_1PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 17 age_17 age_17-1.7.0-2PIGSTY.el9.aarch64.rpm pigsty 1.7.0 220.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/age_17-1.7.0-2PIGSTY.el9.aarch64.rpm
 @ el9.aarch64 17 age_17 age_17-1.7.0-rc0_6PGDG.rhel9.9.aarch64.rpm pgdg 1.7.0 217.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/age_17-1.7.0-rc0_6PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 age_17 age_17-1.7.0-rc0_6PGDG.rhel9.8.aarch64.rpm pgdg 1.7.0 217.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/age_17-1.7.0-rc0_6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 age_17 age_17-1.7.0-rc0_6PGDG.rhel9.7.aarch64.rpm pgdg 1.7.0 217.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/age_17-1.7.0-rc0_6PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 age_17 age_17-1.7.0-rc0_1PGDG.rhel9.8.aarch64.rpm pgdg 1.7.0 216.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/age_17-1.7.0-rc0_1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 age_17 age_17-1.7.0-rc0_1PGDG.rhel9.7.aarch64.rpm pgdg 1.7.0 216.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/age_17-1.7.0-rc0_1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 age_17 age_17-1.7.0-rc0_1PGDG.rhel9.6.aarch64.rpm pgdg 1.7.0 216.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/age_17-1.7.0-rc0_1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 17 age_17 age_17-1.6.0-rc0_1PGDG.rhel9.7.aarch64.rpm pgdg 1.6.0 212.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/age_17-1.6.0-rc0_1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 age_17 age_17-1.6.0-rc0_1PGDG.rhel9.6.aarch64.rpm pgdg 1.6.0 212.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/age_17-1.6.0-rc0_1PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 17 age_17 age_17-1.7.0-2PIGSTY.el10.x86_64.rpm pigsty 1.7.0 231.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/age_17-1.7.0-2PIGSTY.el10.x86_64.rpm
 @ el10.x86_64 17 age_17 age_17-1.7.0-rc0_6PGDG.rhel10.3.x86_64.rpm pgdg 1.7.0 230.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/age_17-1.7.0-rc0_6PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 age_17 age_17-1.7.0-rc0_6PGDG.rhel10.2.x86_64.rpm pgdg 1.7.0 230.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/age_17-1.7.0-rc0_6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 age_17 age_17-1.7.0-rc0_6PGDG.rhel10.1.x86_64.rpm pgdg 1.7.0 230.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/age_17-1.7.0-rc0_6PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 age_17 age_17-1.7.0-rc0_1PGDG.rhel10.2.x86_64.rpm pgdg 1.7.0 227.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/age_17-1.7.0-rc0_1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 age_17 age_17-1.7.0-rc0_1PGDG.rhel10.1.x86_64.rpm pgdg 1.7.0 227.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/age_17-1.7.0-rc0_1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 age_17 age_17-1.7.0-rc0_1PGDG.rhel10.0.x86_64.rpm pgdg 1.7.0 228.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/age_17-1.7.0-rc0_1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 17 age_17 age_17-1.6.0-rc0_1PGDG.rhel10.1.x86_64.rpm pgdg 1.6.0 224.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/age_17-1.6.0-rc0_1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 age_17 age_17-1.6.0-rc0_1PGDG.rhel10.0.x86_64.rpm pgdg 1.6.0 224.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/age_17-1.6.0-rc0_1PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 17 age_17 age_17-1.7.0-2PIGSTY.el10.aarch64.rpm pigsty 1.7.0 222.0KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/age_17-1.7.0-2PIGSTY.el10.aarch64.rpm
 @ el10.aarch64 17 age_17 age_17-1.7.0-rc0_6PGDG.rhel10.3.aarch64.rpm pgdg 1.7.0 220.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/age_17-1.7.0-rc0_6PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 age_17 age_17-1.7.0-rc0_6PGDG.rhel10.2.aarch64.rpm pgdg 1.7.0 220.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/age_17-1.7.0-rc0_6PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 age_17 age_17-1.7.0-rc0_6PGDG.rhel10.1.aarch64.rpm pgdg 1.7.0 220.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/age_17-1.7.0-rc0_6PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 age_17 age_17-1.7.0-rc0_1PGDG.rhel10.2.aarch64.rpm pgdg 1.7.0 218.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/age_17-1.7.0-rc0_1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 age_17 age_17-1.7.0-rc0_1PGDG.rhel10.1.aarch64.rpm pgdg 1.7.0 218.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/age_17-1.7.0-rc0_1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 age_17 age_17-1.7.0-rc0_1PGDG.rhel10.0.aarch64.rpm pgdg 1.7.0 218.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/age_17-1.7.0-rc0_1PGDG.rhel10.0.aarch64.rpm
@@ -184,8 +222,14 @@ weight: 2600
 @ el8.aarch64 16 age_16 age_16-1.6.0-2PIGSTY.el8.aarch64.rpm pigsty 1.6.0 229.0KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/age_16-1.6.0-2PIGSTY.el8.aarch64.rpm
 @ el8.aarch64 16 age_16 age_16-1.6.0-rc0_1PGDG.rhel8.10.aarch64.rpm pgdg 1.6.0 208.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/age_16-1.6.0-rc0_1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 16 age_16 age_16-1.6.0-2PIGSTY.el9.x86_64.rpm pigsty 1.6.0 227.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/age_16-1.6.0-2PIGSTY.el9.x86_64.rpm
+@ el9.x86_64 16 age_16 age_16-1.6.0-rc0_1PGDG.rhel9.7.x86_64.rpm pgdg 1.6.0 223.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/age_16-1.6.0-rc0_1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 age_16 age_16-1.6.0-rc0_1PGDG.rhel9.6.x86_64.rpm pgdg 1.6.0 223.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/age_16-1.6.0-rc0_1PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 16 age_16 age_16-1.6.0-2PIGSTY.el9.aarch64.rpm pigsty 1.6.0 219.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/age_16-1.6.0-2PIGSTY.el9.aarch64.rpm
+@ el9.aarch64 16 age_16 age_16-1.6.0-rc0_1PGDG.rhel9.7.aarch64.rpm pgdg 1.6.0 213.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/age_16-1.6.0-rc0_1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 age_16 age_16-1.6.0-rc0_1PGDG.rhel9.6.aarch64.rpm pgdg 1.6.0 213.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/age_16-1.6.0-rc0_1PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 16 age_16 age_16-1.6.0-2PIGSTY.el10.x86_64.rpm pigsty 1.6.0 230.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/age_16-1.6.0-2PIGSTY.el10.x86_64.rpm
+@ el10.x86_64 16 age_16 age_16-1.6.0-rc0_1PGDG.rhel10.1.x86_64.rpm pgdg 1.6.0 226.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/age_16-1.6.0-rc0_1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 age_16 age_16-1.6.0-rc0_1PGDG.rhel10.0.x86_64.rpm pgdg 1.6.0 226.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/age_16-1.6.0-rc0_1PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 16 age_16 age_16-1.6.0-2PIGSTY.el10.aarch64.rpm pigsty 1.6.0 219.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/age_16-1.6.0-2PIGSTY.el10.aarch64.rpm
 @ el10.aarch64 16 age_16 age_16-1.6.0-rc0_1PGDG.rhel10.1.aarch64.rpm pgdg 1.6.0 215.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/age_16-1.6.0-rc0_1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 age_16 age_16-1.6.0-rc0_1PGDG.rhel10.0.aarch64.rpm pgdg 1.6.0 215.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/age_16-1.6.0-rc0_1PGDG.rhel10.0.aarch64.rpm
@@ -214,8 +258,14 @@ weight: 2600
 @ el8.aarch64 15 age_15 age_15-1.6.0-2PIGSTY.el8.aarch64.rpm pigsty 1.6.0 233.2KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/age_15-1.6.0-2PIGSTY.el8.aarch64.rpm
 @ el8.aarch64 15 age_15 age_15-1.6.0-rc0_1PGDG.rhel8.10.aarch64.rpm pgdg 1.6.0 211.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/age_15-1.6.0-rc0_1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 15 age_15 age_15-1.6.0-2PIGSTY.el9.x86_64.rpm pigsty 1.6.0 233.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/age_15-1.6.0-2PIGSTY.el9.x86_64.rpm
+@ el9.x86_64 15 age_15 age_15-1.6.0-rc0_1PGDG.rhel9.7.x86_64.rpm pgdg 1.6.0 228.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/age_15-1.6.0-rc0_1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 age_15 age_15-1.6.0-rc0_1PGDG.rhel9.6.x86_64.rpm pgdg 1.6.0 228.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/age_15-1.6.0-rc0_1PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 15 age_15 age_15-1.6.0-2PIGSTY.el9.aarch64.rpm pigsty 1.6.0 224.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/age_15-1.6.0-2PIGSTY.el9.aarch64.rpm
+@ el9.aarch64 15 age_15 age_15-1.6.0-rc0_1PGDG.rhel9.7.aarch64.rpm pgdg 1.6.0 218.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/age_15-1.6.0-rc0_1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 age_15 age_15-1.6.0-rc0_1PGDG.rhel9.6.aarch64.rpm pgdg 1.6.0 218.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/age_15-1.6.0-rc0_1PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 15 age_15 age_15-1.6.0-2PIGSTY.el10.x86_64.rpm pigsty 1.6.0 236.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/age_15-1.6.0-2PIGSTY.el10.x86_64.rpm
+@ el10.x86_64 15 age_15 age_15-1.6.0-rc0_1PGDG.rhel10.1.x86_64.rpm pgdg 1.6.0 231.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/age_15-1.6.0-rc0_1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 age_15 age_15-1.6.0-rc0_1PGDG.rhel10.0.x86_64.rpm pgdg 1.6.0 231.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/age_15-1.6.0-rc0_1PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 15 age_15 age_15-1.6.0-2PIGSTY.el10.aarch64.rpm pigsty 1.6.0 227.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/age_15-1.6.0-2PIGSTY.el10.aarch64.rpm
 @ el10.aarch64 15 age_15 age_15-1.6.0-rc0_1PGDG.rhel10.1.aarch64.rpm pgdg 1.6.0 221.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/age_15-1.6.0-rc0_1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 age_15 age_15-1.6.0-rc0_1PGDG.rhel10.0.aarch64.rpm pgdg 1.6.0 221.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/age_15-1.6.0-rc0_1PGDG.rhel10.0.aarch64.rpm
@@ -277,30 +327,36 @@ pig install age
 ```bash {tab="pig" value="pig"}
 pig ext install -y age -v 18  # PG 18
 pig ext install -y age -v 17  # PG 17
+pig ext install -y age -v 16  # PG 16
+pig ext install -y age -v 15  # PG 15
 ```
 
 ```bash {tab="dnf" value="dnf"}
 dnf install -y age_18       # PG 18
 dnf install -y age_17       # PG 17
+dnf install -y age_16       # PG 16
+dnf install -y age_15       # PG 15
 ```
 
 ```bash {tab="apt" value="apt"}
 apt install -y postgresql-18-age   # PG 18
 apt install -y postgresql-17-age   # PG 17
+apt install -y postgresql-16-age   # PG 16
+apt install -y postgresql-15-age   # PG 15
 ```
 
 
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'age';
+shared_preload_libraries = 'age'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION age;
+CREATE EXTENSION "age";
 ```
 
 

@@ -200,14 +200,14 @@ apt install -y postgresql-15-pg-regresql   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pg_regresql';
+shared_preload_libraries = 'pg_regresql'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_regresql;
+CREATE EXTENSION "pg_regresql";
 ```
 
 ## 用法

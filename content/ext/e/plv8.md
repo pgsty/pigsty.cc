@@ -200,7 +200,7 @@ apt install -y postgresql-15-plv8   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION plv8;
+CREATE EXTENSION "plv8";
 ```
 
 ## 用法

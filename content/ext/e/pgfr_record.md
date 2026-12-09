@@ -202,7 +202,7 @@ apt install -y postgresql-15-pg-flight-recorder   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pgfr_record CASCADE;  -- 依赖: pg_cron
+CREATE EXTENSION "pgfr_record" CASCADE;  -- 依赖: pg_cron
 ```
 
 ## 用法

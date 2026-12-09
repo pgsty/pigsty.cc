@@ -297,7 +297,7 @@ apt install -y postgresql-15-tablelog   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION table_log;
+CREATE EXTENSION "table_log";
 ```
 
 

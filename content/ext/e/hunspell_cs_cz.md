@@ -206,7 +206,7 @@ apt install -y postgresql-15-hunspell   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION hunspell_cs_cz;
+CREATE EXTENSION "hunspell_cs_cz";
 ```
 
 

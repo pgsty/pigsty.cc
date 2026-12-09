@@ -55,10 +55,10 @@ weight: 8640
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PIGSTY 2.5.0 1 | AVAIL PGDG 2.4.0 1 | AVAIL PGDG 2.4.0 1 | AVAIL PGDG 2.4.0 3 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PIGSTY 2.5.0 1 | AVAIL PGDG 2.4.0 1 | AVAIL PGDG 2.4.0 1 | AVAIL PGDG 2.4.0 3 |
-| el9.x86_64 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PGDG 2.5.0 2 | AVAIL PGDG 2.5.0 2 | AVAIL PGDG 2.5.0 2 |
-| el9.aarch64 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PGDG 2.5.0 2 | AVAIL PGDG 2.5.0 2 | AVAIL PGDG 2.5.0 2 |
-| el10.x86_64 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PGDG 2.5.0 2 | AVAIL PGDG 2.5.0 2 | AVAIL PGDG 2.5.0 2 |
-| el10.aarch64 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PGDG 2.5.0 5 | AVAIL PGDG 2.5.0 5 | AVAIL PGDG 2.5.0 5 |
+| el9.x86_64 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PGDG 2.5.0 7 | AVAIL PGDG 2.5.0 7 | AVAIL PGDG 2.5.0 9 |
+| el9.aarch64 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PGDG 2.5.0 7 | AVAIL PGDG 2.5.0 7 | AVAIL PGDG 2.5.0 9 |
+| el10.x86_64 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PGDG 2.5.0 6 | AVAIL PGDG 2.5.0 6 | AVAIL PGDG 2.5.0 6 |
+| el10.aarch64 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PGDG 2.5.0 6 | AVAIL PGDG 2.5.0 6 | AVAIL PGDG 2.5.0 6 |
 | d12.x86_64 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 |
 | d12.aarch64 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 |
 | d13.x86_64 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 |
@@ -102,13 +102,28 @@ weight: 8640
 @ el8.x86_64 17 sqlite_fdw_17 sqlite_fdw_17-2.4.0-4PGDG.rhel8.x86_64.rpm pgdg 2.4.0 57.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/sqlite_fdw_17-2.4.0-4PGDG.rhel8.x86_64.rpm
 @ el8.aarch64 17 sqlite_fdw_17 sqlite_fdw_17-2.4.0-4PGDG.rhel8.aarch64.rpm pgdg 2.4.0 55.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/sqlite_fdw_17-2.4.0-4PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-7PGDG.rhel9.9.x86_64.rpm pgdg 2.5.0 65.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/sqlite_fdw_17-2.5.0-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-7PGDG.rhel9.8.x86_64.rpm pgdg 2.5.0 65.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/sqlite_fdw_17-2.5.0-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-7PGDG.rhel9.7.x86_64.rpm pgdg 2.5.0 65.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/sqlite_fdw_17-2.5.0-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-4PGDG.rhel9.8.x86_64.rpm pgdg 2.5.0 65.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/sqlite_fdw_17-2.5.0-4PGDG.rhel9.8.x86_64.rpm
 @ el9.x86_64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-2PIGSTY.el9.x86_64.rpm pigsty 2.5.0 65.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/sqlite_fdw_17-2.5.0-2PIGSTY.el9.x86_64.rpm
+@ el9.x86_64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-1PGDG.rhel9.x86_64.rpm pgdg 2.5.0 64.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/sqlite_fdw_17-2.5.0-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 17 sqlite_fdw_17 sqlite_fdw_17-2.4.0-4PGDG.rhel9.x86_64.rpm pgdg 2.4.0 56.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/sqlite_fdw_17-2.4.0-4PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-7PGDG.rhel9.9.aarch64.rpm pgdg 2.5.0 63.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/sqlite_fdw_17-2.5.0-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-7PGDG.rhel9.8.aarch64.rpm pgdg 2.5.0 63.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/sqlite_fdw_17-2.5.0-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-7PGDG.rhel9.7.aarch64.rpm pgdg 2.5.0 63.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/sqlite_fdw_17-2.5.0-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-4PGDG.rhel9.8.aarch64.rpm pgdg 2.5.0 63.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/sqlite_fdw_17-2.5.0-4PGDG.rhel9.8.aarch64.rpm
 @ el9.aarch64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-2PIGSTY.el9.aarch64.rpm pigsty 2.5.0 64.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/sqlite_fdw_17-2.5.0-2PIGSTY.el9.aarch64.rpm
+@ el9.aarch64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-1PGDG.rhel9.aarch64.rpm pgdg 2.5.0 63.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/sqlite_fdw_17-2.5.0-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 17 sqlite_fdw_17 sqlite_fdw_17-2.4.0-4PGDG.rhel9.aarch64.rpm pgdg 2.4.0 55.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/sqlite_fdw_17-2.4.0-4PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-7PGDG.rhel10.3.x86_64.rpm pgdg 2.5.0 67.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/sqlite_fdw_17-2.5.0-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-7PGDG.rhel10.2.x86_64.rpm pgdg 2.5.0 67.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/sqlite_fdw_17-2.5.0-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-7PGDG.rhel10.1.x86_64.rpm pgdg 2.5.0 67.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/sqlite_fdw_17-2.5.0-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-4PGDG.rhel10.2.x86_64.rpm pgdg 2.5.0 66.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/sqlite_fdw_17-2.5.0-4PGDG.rhel10.2.x86_64.rpm
 @ el10.x86_64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-2PIGSTY.el10.x86_64.rpm pigsty 2.5.0 67.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/sqlite_fdw_17-2.5.0-2PIGSTY.el10.x86_64.rpm
+@ el10.x86_64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-2PGDG.rhel10.x86_64.rpm pgdg 2.5.0 66.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/sqlite_fdw_17-2.5.0-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-7PGDG.rhel10.3.aarch64.rpm pgdg 2.5.0 64.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/sqlite_fdw_17-2.5.0-7PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-7PGDG.rhel10.2.aarch64.rpm pgdg 2.5.0 64.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/sqlite_fdw_17-2.5.0-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-7PGDG.rhel10.1.aarch64.rpm pgdg 2.5.0 64.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/sqlite_fdw_17-2.5.0-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-4PGDG.rhel10.2.aarch64.rpm pgdg 2.5.0 64.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/sqlite_fdw_17-2.5.0-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-2PIGSTY.el10.aarch64.rpm pigsty 2.5.0 65.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/sqlite_fdw_17-2.5.0-2PIGSTY.el10.aarch64.rpm
 @ el10.aarch64 17 sqlite_fdw_17 sqlite_fdw_17-2.5.0-2PGDG.rhel10.aarch64.rpm pgdg 2.5.0 64.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/sqlite_fdw_17-2.5.0-2PGDG.rhel10.aarch64.rpm
@@ -125,13 +140,28 @@ weight: 8640
 @ el8.x86_64 16 sqlite_fdw_16 sqlite_fdw_16-2.4.0-1PGDG.rhel8.x86_64.rpm pgdg 2.4.0 57.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/sqlite_fdw_16-2.4.0-1PGDG.rhel8.x86_64.rpm
 @ el8.aarch64 16 sqlite_fdw_16 sqlite_fdw_16-2.4.0-1PGDG.rhel8.aarch64.rpm pgdg 2.4.0 55.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/sqlite_fdw_16-2.4.0-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-7PGDG.rhel9.9.x86_64.rpm pgdg 2.5.0 64.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/sqlite_fdw_16-2.5.0-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-7PGDG.rhel9.8.x86_64.rpm pgdg 2.5.0 64.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/sqlite_fdw_16-2.5.0-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-7PGDG.rhel9.7.x86_64.rpm pgdg 2.5.0 64.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/sqlite_fdw_16-2.5.0-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-4PGDG.rhel9.8.x86_64.rpm pgdg 2.5.0 63.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/sqlite_fdw_16-2.5.0-4PGDG.rhel9.8.x86_64.rpm
 @ el9.x86_64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-2PIGSTY.el9.x86_64.rpm pigsty 2.5.0 64.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/sqlite_fdw_16-2.5.0-2PIGSTY.el9.x86_64.rpm
+@ el9.x86_64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-1PGDG.rhel9.x86_64.rpm pgdg 2.5.0 63.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/sqlite_fdw_16-2.5.0-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 sqlite_fdw_16 sqlite_fdw_16-2.4.0-1PGDG.rhel9.x86_64.rpm pgdg 2.4.0 56.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/sqlite_fdw_16-2.4.0-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-7PGDG.rhel9.9.aarch64.rpm pgdg 2.5.0 62.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/sqlite_fdw_16-2.5.0-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-7PGDG.rhel9.8.aarch64.rpm pgdg 2.5.0 62.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/sqlite_fdw_16-2.5.0-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-7PGDG.rhel9.7.aarch64.rpm pgdg 2.5.0 62.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/sqlite_fdw_16-2.5.0-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-4PGDG.rhel9.8.aarch64.rpm pgdg 2.5.0 62.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/sqlite_fdw_16-2.5.0-4PGDG.rhel9.8.aarch64.rpm
 @ el9.aarch64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-2PIGSTY.el9.aarch64.rpm pigsty 2.5.0 63.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/sqlite_fdw_16-2.5.0-2PIGSTY.el9.aarch64.rpm
+@ el9.aarch64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-1PGDG.rhel9.aarch64.rpm pgdg 2.5.0 62.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/sqlite_fdw_16-2.5.0-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 sqlite_fdw_16 sqlite_fdw_16-2.4.0-1PGDG.rhel9.aarch64.rpm pgdg 2.4.0 54.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/sqlite_fdw_16-2.4.0-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-7PGDG.rhel10.3.x86_64.rpm pgdg 2.5.0 66.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/sqlite_fdw_16-2.5.0-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-7PGDG.rhel10.2.x86_64.rpm pgdg 2.5.0 66.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/sqlite_fdw_16-2.5.0-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-7PGDG.rhel10.1.x86_64.rpm pgdg 2.5.0 66.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/sqlite_fdw_16-2.5.0-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-4PGDG.rhel10.2.x86_64.rpm pgdg 2.5.0 65.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/sqlite_fdw_16-2.5.0-4PGDG.rhel10.2.x86_64.rpm
 @ el10.x86_64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-2PIGSTY.el10.x86_64.rpm pigsty 2.5.0 66.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/sqlite_fdw_16-2.5.0-2PIGSTY.el10.x86_64.rpm
+@ el10.x86_64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-2PGDG.rhel10.x86_64.rpm pgdg 2.5.0 65.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/sqlite_fdw_16-2.5.0-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-7PGDG.rhel10.3.aarch64.rpm pgdg 2.5.0 64.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/sqlite_fdw_16-2.5.0-7PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-7PGDG.rhel10.2.aarch64.rpm pgdg 2.5.0 64.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/sqlite_fdw_16-2.5.0-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-7PGDG.rhel10.1.aarch64.rpm pgdg 2.5.0 64.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/sqlite_fdw_16-2.5.0-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-4PGDG.rhel10.2.aarch64.rpm pgdg 2.5.0 63.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/sqlite_fdw_16-2.5.0-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-2PIGSTY.el10.aarch64.rpm pigsty 2.5.0 64.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/sqlite_fdw_16-2.5.0-2PIGSTY.el10.aarch64.rpm
 @ el10.aarch64 16 sqlite_fdw_16 sqlite_fdw_16-2.5.0-2PGDG.rhel10.aarch64.rpm pgdg 2.5.0 63.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/sqlite_fdw_16-2.5.0-2PGDG.rhel10.aarch64.rpm
@@ -152,13 +182,32 @@ weight: 8640
 @ el8.aarch64 15 sqlite_fdw_15 sqlite_fdw_15-2.3.0-1.rhel8.aarch64.rpm pgdg 2.3.0 50.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/sqlite_fdw_15-2.3.0-1.rhel8.aarch64.rpm
 @ el8.aarch64 15 sqlite_fdw_15 sqlite_fdw_15-2.2.0-1.rhel8.aarch64.rpm pgdg 2.2.0 155.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/sqlite_fdw_15-2.2.0-1.rhel8.aarch64.rpm
 @ el9.x86_64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-7PGDG.rhel9.9.x86_64.rpm pgdg 2.5.0 66.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/sqlite_fdw_15-2.5.0-7PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-7PGDG.rhel9.8.x86_64.rpm pgdg 2.5.0 66.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/sqlite_fdw_15-2.5.0-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-7PGDG.rhel9.7.x86_64.rpm pgdg 2.5.0 66.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/sqlite_fdw_15-2.5.0-7PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-4PGDG.rhel9.8.x86_64.rpm pgdg 2.5.0 66.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/sqlite_fdw_15-2.5.0-4PGDG.rhel9.8.x86_64.rpm
 @ el9.x86_64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-2PIGSTY.el9.x86_64.rpm pigsty 2.5.0 67.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/sqlite_fdw_15-2.5.0-2PIGSTY.el9.x86_64.rpm
+@ el9.x86_64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-1PGDG.rhel9.x86_64.rpm pgdg 2.5.0 66.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/sqlite_fdw_15-2.5.0-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 sqlite_fdw_15 sqlite_fdw_15-2.4.0-1PGDG.rhel9.x86_64.rpm pgdg 2.4.0 58.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/sqlite_fdw_15-2.4.0-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 sqlite_fdw_15 sqlite_fdw_15-2.3.0-1.rhel9.x86_64.rpm pgdg 2.3.0 53.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/sqlite_fdw_15-2.3.0-1.rhel9.x86_64.rpm
+@ el9.x86_64 15 sqlite_fdw_15 sqlite_fdw_15-2.2.0-1.rhel9.x86_64.rpm pgdg 2.2.0 162.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/sqlite_fdw_15-2.2.0-1.rhel9.x86_64.rpm
 @ el9.aarch64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-7PGDG.rhel9.9.aarch64.rpm pgdg 2.5.0 65.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/sqlite_fdw_15-2.5.0-7PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-7PGDG.rhel9.8.aarch64.rpm pgdg 2.5.0 65.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/sqlite_fdw_15-2.5.0-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-7PGDG.rhel9.7.aarch64.rpm pgdg 2.5.0 65.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/sqlite_fdw_15-2.5.0-7PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-4PGDG.rhel9.8.aarch64.rpm pgdg 2.5.0 64.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/sqlite_fdw_15-2.5.0-4PGDG.rhel9.8.aarch64.rpm
 @ el9.aarch64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-2PIGSTY.el9.aarch64.rpm pigsty 2.5.0 65.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/sqlite_fdw_15-2.5.0-2PIGSTY.el9.aarch64.rpm
+@ el9.aarch64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-1PGDG.rhel9.aarch64.rpm pgdg 2.5.0 64.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/sqlite_fdw_15-2.5.0-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 sqlite_fdw_15 sqlite_fdw_15-2.4.0-1PGDG.rhel9.aarch64.rpm pgdg 2.4.0 56.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/sqlite_fdw_15-2.4.0-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 sqlite_fdw_15 sqlite_fdw_15-2.3.0-1.rhel9.aarch64.rpm pgdg 2.3.0 52.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/sqlite_fdw_15-2.3.0-1.rhel9.aarch64.rpm
+@ el9.aarch64 15 sqlite_fdw_15 sqlite_fdw_15-2.2.0-1.rhel9.aarch64.rpm pgdg 2.2.0 159.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/sqlite_fdw_15-2.2.0-1.rhel9.aarch64.rpm
 @ el10.x86_64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-7PGDG.rhel10.3.x86_64.rpm pgdg 2.5.0 67.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/sqlite_fdw_15-2.5.0-7PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-7PGDG.rhel10.2.x86_64.rpm pgdg 2.5.0 67.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/sqlite_fdw_15-2.5.0-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-7PGDG.rhel10.1.x86_64.rpm pgdg 2.5.0 67.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/sqlite_fdw_15-2.5.0-7PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-4PGDG.rhel10.2.x86_64.rpm pgdg 2.5.0 67.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/sqlite_fdw_15-2.5.0-4PGDG.rhel10.2.x86_64.rpm
 @ el10.x86_64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-2PIGSTY.el10.x86_64.rpm pigsty 2.5.0 68.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/sqlite_fdw_15-2.5.0-2PIGSTY.el10.x86_64.rpm
+@ el10.x86_64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-2PGDG.rhel10.x86_64.rpm pgdg 2.5.0 67.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/sqlite_fdw_15-2.5.0-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-7PGDG.rhel10.3.aarch64.rpm pgdg 2.5.0 66.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/sqlite_fdw_15-2.5.0-7PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-7PGDG.rhel10.2.aarch64.rpm pgdg 2.5.0 66.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/sqlite_fdw_15-2.5.0-7PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-7PGDG.rhel10.1.aarch64.rpm pgdg 2.5.0 66.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/sqlite_fdw_15-2.5.0-7PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-4PGDG.rhel10.2.aarch64.rpm pgdg 2.5.0 65.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/sqlite_fdw_15-2.5.0-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-2PIGSTY.el10.aarch64.rpm pigsty 2.5.0 66.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/sqlite_fdw_15-2.5.0-2PIGSTY.el10.aarch64.rpm
 @ el10.aarch64 15 sqlite_fdw_15 sqlite_fdw_15-2.5.0-2PGDG.rhel10.aarch64.rpm pgdg 2.5.0 66.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/sqlite_fdw_15-2.5.0-2PGDG.rhel10.aarch64.rpm
@@ -225,7 +274,7 @@ apt install -y postgresql-15-sqlite-fdw   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION sqlite_fdw;
+CREATE EXTENSION "sqlite_fdw";
 ```
 
 

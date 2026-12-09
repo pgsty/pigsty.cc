@@ -183,14 +183,14 @@ apt install -y postgresql-15-online-advisor   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'online_advisor';
+shared_preload_libraries = 'online_advisor'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION online_advisor;
+CREATE EXTENSION "online_advisor";
 ```
 
 ## 用法

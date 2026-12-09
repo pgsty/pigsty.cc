@@ -200,7 +200,7 @@ apt install -y postgresql-15-clickhouse   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_clickhouse;
+CREATE EXTENSION "pg_clickhouse";
 ```
 
 ## 用法

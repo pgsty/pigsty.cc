@@ -72,8 +72,8 @@ weight: 40
 
 | **ID** | **扩展名** | **版本** | **属性** | **模式** | **描述** |
 |:------:|:-----------|:--------:|:--------:|:---------|:---------|
-| 1650 | [**`mobilitydb`**](/ext/e/mobilitydb) | `1.3.2` | `--sLd--` | - | MobilityDB 地理空间轨迹数据管理与分析平台 |
-| 1651 | [`mobilitydb_datagen`](/ext/e/mobilitydb_datagen) | `1.3.2` | `----d-r` | - | MobilityDB随机数据生成函数 |
+| 1650 | [**`mobilitydb`**](/ext/e/mobilitydb) | `1.3.3` | `--sLd--` | - | MobilityDB 地理空间轨迹数据管理与分析平台 |
+| 1651 | [`mobilitydb_datagen`](/ext/e/mobilitydb_datagen) | `1.3.3` | `----d-r` | - | MobilityDB随机数据生成函数 |
 {.ext-table .wide .expand}
 
 ## qdgc
@@ -120,8 +120,8 @@ weight: 40
 
 | **ID** | **扩展名** | **版本** | **属性** | **模式** | **描述** |
 |:------:|:-----------|:--------:|:--------:|:---------|:---------|
-| 2400 | [**`citus`**](/ext/e/citus) | `14.3.0` | `--sLd--` | `pg_catalog` | 将 PostgreSQL 横向扩展为分布式数据库 |
-| 2401 | [`citus_columnar`](/ext/e/citus_columnar) | `14.3.0` | `--s-d--` | `pg_catalog` | Citus 列式存储引擎 |
+| 2400 | [**`citus`**](/ext/e/citus) | `15.0.0` | `--sLd--` | `pg_catalog` | 将 PostgreSQL 横向扩展为分布式数据库 |
+| 2401 | [`citus_columnar`](/ext/e/citus_columnar) | `15.0.0` | `--s-d--` | `pg_catalog` | Citus 列式存储引擎 |
 {.ext-table .wide .expand}
 
 ## pg_lake
@@ -347,7 +347,7 @@ weight: 40
 
 | **ID** | **扩展名** | **版本** | **属性** | **模式** | **描述** |
 |:------:|:-----------|:--------:|:--------:|:---------|:---------|
-| 9140 | [**`ivorysql_ora`**](/ext/e/ivorysql_ora) | `1.0` | `--s-d--` | `sys` | Oracle 兼容扩展 |
+| 9140 | [**`ivorysql_ora`**](/ext/e/ivorysql_ora) | `1.1` | `--s-d--` | `sys` | Oracle 兼容扩展 |
 | 9150 | [`ora_btree_gin`](/ext/e/ora_btree_gin) | `1.0` | `--s-dt-` | `sys` | Oracle 数据类型 GIN 索引支持 |
 | 9160 | [`ora_btree_gist`](/ext/e/ora_btree_gist) | `1.0` | `--s-dt-` | `sys` | Oracle 数据类型 GiST 索引支持 |
 | 9170 | [`pg_get_functiondef`](/ext/e/pg_get_functiondef) | `1.0` | `--s-dt-` | - | 获取函数定义 |
@@ -361,8 +361,8 @@ weight: 40
 
 | **ID** | **扩展名** | **版本** | **属性** | **模式** | **描述** |
 |:------:|:-----------|:--------:|:--------:|:---------|:---------|
-| 9300 | [**`babelfishpg_common`**](/ext/e/babelfishpg_common) | `6.2.0` | `--s-d-r` | - | SQL Server 数据类型兼容扩展 |
-| 9310 | [`babelfishpg_tsql`](/ext/e/babelfishpg_tsql) | `6.2.0` | `--s-d-r` | - | SQL Server SQL语法兼容性扩展 |
+| 9300 | [**`babelfishpg_common`**](/ext/e/babelfishpg_common) | `7.0.0` | `--s-d-r` | - | SQL Server 数据类型兼容扩展 |
+| 9310 | [`babelfishpg_tsql`](/ext/e/babelfishpg_tsql) | `7.0.0` | `--s-d-r` | - | SQL Server SQL语法兼容性扩展 |
 | 9320 | [`babelfishpg_tds`](/ext/e/babelfishpg_tds) | `1.0.0` | `--sLd-r` | - | SQL Server TDS线缆协议兼容扩展 |
 | 9330 | [`babelfishpg_money`](/ext/e/babelfishpg_money) | `1.1.0` | `--s-d--` | - | SQL Server 货币数据类型兼容扩展 |
 {.ext-table .wide .expand}

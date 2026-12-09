@@ -39,16 +39,16 @@ weight: 2820
 {.ext-table .ext-table--rel}
 
 
-> Release tag 1.2.5 still ships extension SQL version 1.2.
+> SQL 1.2. PG19 uses a compatibility patch.
 
 
 ## 版本
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.2.5` | {{< pgvers "18,17,16,15" >}} | `pg_variables` | - |
-| [**RPM**](/ext/rpm#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.2.5` | {{< pgvers "18,17,16,15" >}} | `pg_variables_$v` | - |
-| [**DEB**](/ext/deb#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.2.5` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pg-variables` | - |
+| [**EXT**](/ext/list#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.2.5` | {{< pgvers "19,18,17,16,15" >}} | `pg_variables` | - |
+| [**RPM**](/ext/rpm#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.2.5` | {{< pgvers "19,18,17,16,15" >}} | `pg_variables_$v` | - |
+| [**DEB**](/ext/deb#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `1.2.5` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-variables` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -56,20 +56,34 @@ weight: 2820
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
-| el9.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
-| el9.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
-| el10.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
-| el10.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
-| d12.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
-| d12.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
-| d13.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
-| d13.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
-| u22.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
-| u22.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
-| u24.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
-| u24.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
-| u26.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
-| u26.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
+| el9.x86_64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
+| el9.aarch64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
+| el10.x86_64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
+| el10.aarch64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
+| d12.x86_64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
+| d12.aarch64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
+| d13.x86_64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
+| d13.aarch64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
+| u22.x86_64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
+| u22.aarch64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
+| u24.x86_64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
+| u24.aarch64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
+| u26.x86_64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
+| u26.aarch64 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
+@ el9.x86_64 19 pg_variables_19 pg_variables_19-1.2.5-2PGSTY.el9.x86_64.rpm pigsty 1.2.5 72.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_variables_19-1.2.5-2PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_variables_19 pg_variables_19-1.2.5-2PGSTY.el9.aarch64.rpm pigsty 1.2.5 72.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_variables_19-1.2.5-2PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_variables_19 pg_variables_19-1.2.5-2PGSTY.el10.x86_64.rpm pigsty 1.2.5 73.4KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_variables_19-1.2.5-2PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_variables_19 pg_variables_19-1.2.5-2PGSTY.el10.aarch64.rpm pigsty 1.2.5 73.0KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_variables_19-1.2.5-2PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-variables postgresql-19-pg-variables_1.2.5-3PGSTY~bookworm_amd64.deb pigsty 1.2.5 60.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-variables/postgresql-19-pg-variables_1.2.5-3PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-variables postgresql-19-pg-variables_1.2.5-3PGSTY~bookworm_arm64.deb pigsty 1.2.5 59.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-variables/postgresql-19-pg-variables_1.2.5-3PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-variables postgresql-19-pg-variables_1.2.5-3PGSTY~trixie_amd64.deb pigsty 1.2.5 60.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-variables/postgresql-19-pg-variables_1.2.5-3PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-variables postgresql-19-pg-variables_1.2.5-3PGSTY~trixie_arm64.deb pigsty 1.2.5 59.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-variables/postgresql-19-pg-variables_1.2.5-3PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-variables postgresql-19-pg-variables_1.2.5-3PGSTY~jammy_amd64.deb pigsty 1.2.5 65.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-variables/postgresql-19-pg-variables_1.2.5-3PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-variables postgresql-19-pg-variables_1.2.5-3PGSTY~jammy_arm64.deb pigsty 1.2.5 65.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-variables/postgresql-19-pg-variables_1.2.5-3PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-variables postgresql-19-pg-variables_1.2.5-3PGSTY~noble_amd64.deb pigsty 1.2.5 63.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-variables/postgresql-19-pg-variables_1.2.5-3PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-variables postgresql-19-pg-variables_1.2.5-3PGSTY~noble_arm64.deb pigsty 1.2.5 63.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-variables/postgresql-19-pg-variables_1.2.5-3PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-variables postgresql-19-pg-variables_1.2.5-3PGSTY~resolute_amd64.deb pigsty 1.2.5 62.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-variables/postgresql-19-pg-variables_1.2.5-3PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-variables postgresql-19-pg-variables_1.2.5-3PGSTY~resolute_arm64.deb pigsty 1.2.5 62.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-variables/postgresql-19-pg-variables_1.2.5-3PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_variables_18 pg_variables_18-1.2.5-2PGSTY.el8.x86_64.rpm pigsty 1.2.5 70.5KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_variables_18-1.2.5-2PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_variables_18 pg_variables_18-1.2.5-2PGSTY.el8.aarch64.rpm pigsty 1.2.5 70.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_variables_18-1.2.5-2PGSTY.el8.aarch64.rpm
 @ el9.x86_64 18 pg_variables_18 pg_variables_18-1.2.5-2PGSTY.el9.x86_64.rpm pigsty 1.2.5 72.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_variables_18-1.2.5-2PGSTY.el9.x86_64.rpm
@@ -160,6 +174,7 @@ pig install pg_variables
 ```
 
 ```bash {tab="pig" value="pig"}
+pig ext install -y pg_variables -v 19  # PG 19
 pig ext install -y pg_variables -v 18  # PG 18
 pig ext install -y pg_variables -v 17  # PG 17
 pig ext install -y pg_variables -v 16  # PG 16
@@ -167,6 +182,7 @@ pig ext install -y pg_variables -v 15  # PG 15
 ```
 
 ```bash {tab="dnf" value="dnf"}
+dnf install -y pg_variables_19       # PG 19
 dnf install -y pg_variables_18       # PG 18
 dnf install -y pg_variables_17       # PG 17
 dnf install -y pg_variables_16       # PG 16
@@ -174,6 +190,7 @@ dnf install -y pg_variables_15       # PG 15
 ```
 
 ```bash {tab="apt" value="apt"}
+apt install -y postgresql-19-pg-variables   # PG 19
 apt install -y postgresql-18-pg-variables   # PG 18
 apt install -y postgresql-17-pg-variables   # PG 17
 apt install -y postgresql-16-pg-variables   # PG 16
@@ -184,7 +201,7 @@ apt install -y postgresql-15-pg-variables   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_variables;
+CREATE EXTENSION "pg_variables";
 ```
 
 

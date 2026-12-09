@@ -52,10 +52,10 @@ weight: 4600
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 2.7.1 3 | AVAIL PGDG 2.7.1 3 | AVAIL PGDG 2.7.1 4 | AVAIL PGDG 2.7.1 4 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 2.7.1 4 | AVAIL PGDG 2.7.1 4 | AVAIL PGDG 2.7.1 5 | AVAIL PGDG 2.7.1 5 |
-| el9.x86_64 | AVAIL PGDG 2.7.1 1 | AVAIL PGDG 2.7.1 1 | AVAIL PGDG 2.7.1 1 | AVAIL PGDG 2.7.1 1 | AVAIL PGDG 2.7.1 1 |
-| el9.aarch64 | AVAIL PGDG 2.7.1 1 | AVAIL PGDG 2.7.1 1 | AVAIL PGDG 2.7.1 1 | AVAIL PGDG 2.7.1 1 | AVAIL PGDG 2.7.1 1 |
-| el10.x86_64 | AVAIL PGDG 2.7.1 1 | AVAIL PGDG 2.7.1 1 | AVAIL PGDG 2.7.1 1 | AVAIL PGDG 2.7.1 1 | AVAIL PGDG 2.7.1 1 |
-| el10.aarch64 | AVAIL PGDG 2.7.1 1 | AVAIL PGDG 2.7.1 6 | AVAIL PGDG 2.7.1 6 | AVAIL PGDG 2.7.1 6 | AVAIL PGDG 2.7.1 6 |
+| el9.x86_64 | AVAIL PGDG 2.7.1 3 | AVAIL PGDG 2.7.1 8 | AVAIL PGDG 2.7.1 8 | AVAIL PGDG 2.7.1 9 | AVAIL PGDG 2.7.1 9 |
+| el9.aarch64 | AVAIL PGDG 2.7.1 3 | AVAIL PGDG 2.7.1 9 | AVAIL PGDG 2.7.1 9 | AVAIL PGDG 2.7.1 10 | AVAIL PGDG 2.7.1 10 |
+| el10.x86_64 | AVAIL PGDG 2.7.1 3 | AVAIL PGDG 2.7.1 9 | AVAIL PGDG 2.7.1 9 | AVAIL PGDG 2.7.1 9 | AVAIL PGDG 2.7.1 9 |
+| el10.aarch64 | AVAIL PGDG 2.7.1 3 | AVAIL PGDG 2.7.1 9 | AVAIL PGDG 2.7.1 9 | AVAIL PGDG 2.7.1 9 | AVAIL PGDG 2.7.1 9 |
 | d12.x86_64 | AVAIL PIGSTY 2.7.1 1 | AVAIL PIGSTY 2.7.1 1 | AVAIL PIGSTY 2.7.1 1 | AVAIL PIGSTY 2.7.1 1 | AVAIL PIGSTY 2.7.1 1 |
 | d12.aarch64 | AVAIL PIGSTY 2.7.1 1 | AVAIL PIGSTY 2.7.1 1 | AVAIL PIGSTY 2.7.1 1 | AVAIL PIGSTY 2.7.1 1 | AVAIL PIGSTY 2.7.1 1 |
 | d13.x86_64 | AVAIL PIGSTY 2.7.1 1 | AVAIL PIGSTY 2.7.1 1 | AVAIL PIGSTY 2.7.1 1 | AVAIL PIGSTY 2.7.1 1 | AVAIL PIGSTY 2.7.1 1 |
@@ -67,9 +67,17 @@ weight: 4600
 | u26.x86_64 | AVAIL PIGSTY 2.7.1 1 | AVAIL PIGSTY 2.7.1 1 | AVAIL PIGSTY 2.7.1 1 | AVAIL PIGSTY 2.7.1 1 | AVAIL PIGSTY 2.7.1 1 |
 | u26.aarch64 | AVAIL PIGSTY 2.7.1 1 | AVAIL PIGSTY 2.7.1 1 | AVAIL PIGSTY 2.7.1 1 | AVAIL PIGSTY 2.7.1 1 | AVAIL PIGSTY 2.7.1 1 |
 @ el9.x86_64 19 topn_19 topn_19-2.7.1-5PGDG.rhel9.9.x86_64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/topn_19-2.7.1-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 topn_19 topn_19-2.7.1-5PGDG.rhel9.8.x86_64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/topn_19-2.7.1-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 topn_19 topn_19-2.7.1-5PGDG.rhel9.7.x86_64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/topn_19-2.7.1-5PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 topn_19 topn_19-2.7.1-5PGDG.rhel9.9.aarch64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/topn_19-2.7.1-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 topn_19 topn_19-2.7.1-5PGDG.rhel9.8.aarch64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/topn_19-2.7.1-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 topn_19 topn_19-2.7.1-5PGDG.rhel9.7.aarch64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/topn_19-2.7.1-5PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 topn_19 topn_19-2.7.1-5PGDG.rhel10.3.x86_64.rpm pgdg 2.7.1 26.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/topn_19-2.7.1-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 topn_19 topn_19-2.7.1-5PGDG.rhel10.2.x86_64.rpm pgdg 2.7.1 26.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/topn_19-2.7.1-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 topn_19 topn_19-2.7.1-5PGDG.rhel10.1.x86_64.rpm pgdg 2.7.1 26.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/topn_19-2.7.1-5PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 topn_19 topn_19-2.7.1-5PGDG.rhel10.3.aarch64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/topn_19-2.7.1-5PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 topn_19 topn_19-2.7.1-5PGDG.rhel10.2.aarch64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/topn_19-2.7.1-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 topn_19 topn_19-2.7.1-5PGDG.rhel10.1.aarch64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/topn_19-2.7.1-5PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-topn postgresql-19-topn_2.7.1-1PGSTY~bookworm_amd64.deb pigsty 2.7.1 30.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/t/topn/postgresql-19-topn_2.7.1-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 19 postgresql-19-topn postgresql-19-topn_2.7.1-1PGSTY~bookworm_arm64.deb pigsty 2.7.1 30.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/t/topn/postgresql-19-topn_2.7.1-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 19 postgresql-19-topn postgresql-19-topn_2.7.1-1PGSTY~trixie_amd64.deb pigsty 2.7.1 30.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/t/topn/postgresql-19-topn_2.7.1-1PGSTY~trixie_amd64.deb
@@ -88,12 +96,38 @@ weight: 4600
 @ el8.aarch64 18 topn_18 topn_18-2.7.1-1PGDG.rhel8.10.aarch64.rpm pgdg 2.7.1 25.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/topn_18-2.7.1-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 topn_18 topn_18-2.7.0-2PGDG.rhel8.aarch64.rpm pgdg 2.7.0 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/topn_18-2.7.0-2PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 18 topn_18 topn_18-2.7.1-5PGDG.rhel9.9.x86_64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/topn_18-2.7.1-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 topn_18 topn_18-2.7.1-5PGDG.rhel9.8.x86_64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/topn_18-2.7.1-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 topn_18 topn_18-2.7.1-5PGDG.rhel9.7.x86_64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/topn_18-2.7.1-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 topn_18 topn_18-2.7.1-4PGDG.rhel9.8.x86_64.rpm pgdg 2.7.1 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/topn_18-2.7.1-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 topn_18 topn_18-2.7.1-4PGDG.rhel9.7.x86_64.rpm pgdg 2.7.1 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/topn_18-2.7.1-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 topn_18 topn_18-2.7.1-1PGDG.rhel9.7.x86_64.rpm pgdg 2.7.1 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/topn_18-2.7.1-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 topn_18 topn_18-2.7.0-4PGDG.rhel9.8.x86_64.rpm pgdg 2.7.0 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/topn_18-2.7.0-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 topn_18 topn_18-2.7.0-2PGDG.rhel9.x86_64.rpm pgdg 2.7.0 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/topn_18-2.7.0-2PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 18 topn_18 topn_18-2.7.1-5PGDG.rhel9.9.aarch64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/topn_18-2.7.1-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 topn_18 topn_18-2.7.1-5PGDG.rhel9.8.aarch64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/topn_18-2.7.1-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 topn_18 topn_18-2.7.1-5PGDG.rhel9.7.aarch64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/topn_18-2.7.1-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 topn_18 topn_18-2.7.1-4PGDG.rhel9.8.aarch64.rpm pgdg 2.7.1 24.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/topn_18-2.7.1-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 topn_18 topn_18-2.7.1-4PGDG.rhel9.7.aarch64.rpm pgdg 2.7.1 24.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/topn_18-2.7.1-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 topn_18 topn_18-2.7.1-1PGDG.rhel9.8.aarch64.rpm pgdg 2.7.1 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/topn_18-2.7.1-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 topn_18 topn_18-2.7.1-1PGDG.rhel9.7.aarch64.rpm pgdg 2.7.1 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/topn_18-2.7.1-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 topn_18 topn_18-2.7.0-4PGDG.rhel9.8.aarch64.rpm pgdg 2.7.0 22.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/topn_18-2.7.0-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 topn_18 topn_18-2.7.0-2PGDG.rhel9.aarch64.rpm pgdg 2.7.0 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/topn_18-2.7.0-2PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 18 topn_18 topn_18-2.7.1-5PGDG.rhel10.3.x86_64.rpm pgdg 2.7.1 26.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/topn_18-2.7.1-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 topn_18 topn_18-2.7.1-5PGDG.rhel10.2.x86_64.rpm pgdg 2.7.1 26.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/topn_18-2.7.1-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 topn_18 topn_18-2.7.1-5PGDG.rhel10.1.x86_64.rpm pgdg 2.7.1 26.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/topn_18-2.7.1-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 topn_18 topn_18-2.7.1-4PGDG.rhel10.2.x86_64.rpm pgdg 2.7.1 25.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/topn_18-2.7.1-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 topn_18 topn_18-2.7.1-4PGDG.rhel10.1.x86_64.rpm pgdg 2.7.1 25.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/topn_18-2.7.1-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 topn_18 topn_18-2.7.1-1PGDG.rhel10.2.x86_64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/topn_18-2.7.1-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 topn_18 topn_18-2.7.1-1PGDG.rhel10.1.x86_64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/topn_18-2.7.1-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 topn_18 topn_18-2.7.0-4PGDG.rhel10.2.x86_64.rpm pgdg 2.7.0 24.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/topn_18-2.7.0-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 topn_18 topn_18-2.7.0-2PGDG.rhel10.x86_64.rpm pgdg 2.7.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/topn_18-2.7.0-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 18 topn_18 topn_18-2.7.1-5PGDG.rhel10.3.aarch64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/topn_18-2.7.1-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 topn_18 topn_18-2.7.1-5PGDG.rhel10.2.aarch64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/topn_18-2.7.1-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 topn_18 topn_18-2.7.1-5PGDG.rhel10.1.aarch64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/topn_18-2.7.1-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 topn_18 topn_18-2.7.1-4PGDG.rhel10.2.aarch64.rpm pgdg 2.7.1 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/topn_18-2.7.1-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 topn_18 topn_18-2.7.1-4PGDG.rhel10.1.aarch64.rpm pgdg 2.7.1 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/topn_18-2.7.1-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 topn_18 topn_18-2.7.1-1PGDG.rhel10.2.aarch64.rpm pgdg 2.7.1 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/topn_18-2.7.1-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 topn_18 topn_18-2.7.1-1PGDG.rhel10.1.aarch64.rpm pgdg 2.7.1 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/topn_18-2.7.1-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 topn_18 topn_18-2.7.0-4PGDG.rhel10.2.aarch64.rpm pgdg 2.7.0 23.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/topn_18-2.7.0-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 topn_18 topn_18-2.7.0-2PGDG.rhel10.aarch64.rpm pgdg 2.7.0 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/topn_18-2.7.0-2PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 18 postgresql-18-topn postgresql-18-topn_2.7.1-1PGSTY~bookworm_amd64.deb pigsty 2.7.1 30.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/t/topn/postgresql-18-topn_2.7.1-1PGSTY~bookworm_amd64.deb
@@ -114,12 +148,38 @@ weight: 4600
 @ el8.aarch64 17 topn_17 topn_17-2.7.1-1PGDG.rhel8.10.aarch64.rpm pgdg 2.7.1 25.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/topn_17-2.7.1-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 topn_17 topn_17-2.7.0-1PGDG.rhel8.aarch64.rpm pgdg 2.7.0 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/topn_17-2.7.0-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 topn_17 topn_17-2.7.1-5PGDG.rhel9.9.x86_64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/topn_17-2.7.1-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 topn_17 topn_17-2.7.1-5PGDG.rhel9.8.x86_64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/topn_17-2.7.1-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 topn_17 topn_17-2.7.1-5PGDG.rhel9.7.x86_64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/topn_17-2.7.1-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 topn_17 topn_17-2.7.1-4PGDG.rhel9.8.x86_64.rpm pgdg 2.7.1 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/topn_17-2.7.1-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 topn_17 topn_17-2.7.1-4PGDG.rhel9.7.x86_64.rpm pgdg 2.7.1 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/topn_17-2.7.1-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 topn_17 topn_17-2.7.1-1PGDG.rhel9.7.x86_64.rpm pgdg 2.7.1 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/topn_17-2.7.1-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 topn_17 topn_17-2.7.0-4PGDG.rhel9.8.x86_64.rpm pgdg 2.7.0 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/topn_17-2.7.0-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 topn_17 topn_17-2.7.0-1PGDG.rhel9.x86_64.rpm pgdg 2.7.0 23.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/topn_17-2.7.0-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 topn_17 topn_17-2.7.1-5PGDG.rhel9.9.aarch64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/topn_17-2.7.1-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 topn_17 topn_17-2.7.1-5PGDG.rhel9.8.aarch64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/topn_17-2.7.1-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 topn_17 topn_17-2.7.1-5PGDG.rhel9.7.aarch64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/topn_17-2.7.1-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 topn_17 topn_17-2.7.1-4PGDG.rhel9.8.aarch64.rpm pgdg 2.7.1 24.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/topn_17-2.7.1-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 topn_17 topn_17-2.7.1-4PGDG.rhel9.7.aarch64.rpm pgdg 2.7.1 24.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/topn_17-2.7.1-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 topn_17 topn_17-2.7.1-1PGDG.rhel9.8.aarch64.rpm pgdg 2.7.1 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/topn_17-2.7.1-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 topn_17 topn_17-2.7.1-1PGDG.rhel9.7.aarch64.rpm pgdg 2.7.1 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/topn_17-2.7.1-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 topn_17 topn_17-2.7.0-4PGDG.rhel9.8.aarch64.rpm pgdg 2.7.0 23.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/topn_17-2.7.0-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 topn_17 topn_17-2.7.0-1PGDG.rhel9.aarch64.rpm pgdg 2.7.0 23.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/topn_17-2.7.0-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 topn_17 topn_17-2.7.1-5PGDG.rhel10.3.x86_64.rpm pgdg 2.7.1 26.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/topn_17-2.7.1-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 topn_17 topn_17-2.7.1-5PGDG.rhel10.2.x86_64.rpm pgdg 2.7.1 26.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/topn_17-2.7.1-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 topn_17 topn_17-2.7.1-5PGDG.rhel10.1.x86_64.rpm pgdg 2.7.1 26.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/topn_17-2.7.1-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 topn_17 topn_17-2.7.1-4PGDG.rhel10.2.x86_64.rpm pgdg 2.7.1 25.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/topn_17-2.7.1-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 topn_17 topn_17-2.7.1-4PGDG.rhel10.1.x86_64.rpm pgdg 2.7.1 25.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/topn_17-2.7.1-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 topn_17 topn_17-2.7.1-1PGDG.rhel10.2.x86_64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/topn_17-2.7.1-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 topn_17 topn_17-2.7.1-1PGDG.rhel10.1.x86_64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/topn_17-2.7.1-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 topn_17 topn_17-2.7.0-4PGDG.rhel10.2.x86_64.rpm pgdg 2.7.0 24.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/topn_17-2.7.0-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 topn_17 topn_17-2.7.0-2PGDG.rhel10.x86_64.rpm pgdg 2.7.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/topn_17-2.7.0-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 topn_17 topn_17-2.7.1-5PGDG.rhel10.3.aarch64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/topn_17-2.7.1-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 topn_17 topn_17-2.7.1-5PGDG.rhel10.2.aarch64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/topn_17-2.7.1-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 topn_17 topn_17-2.7.1-5PGDG.rhel10.1.aarch64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/topn_17-2.7.1-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 topn_17 topn_17-2.7.1-4PGDG.rhel10.2.aarch64.rpm pgdg 2.7.1 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/topn_17-2.7.1-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 topn_17 topn_17-2.7.1-4PGDG.rhel10.1.aarch64.rpm pgdg 2.7.1 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/topn_17-2.7.1-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 topn_17 topn_17-2.7.1-1PGDG.rhel10.2.aarch64.rpm pgdg 2.7.1 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/topn_17-2.7.1-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 topn_17 topn_17-2.7.1-1PGDG.rhel10.1.aarch64.rpm pgdg 2.7.1 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/topn_17-2.7.1-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 topn_17 topn_17-2.7.0-4PGDG.rhel10.2.aarch64.rpm pgdg 2.7.0 23.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/topn_17-2.7.0-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 topn_17 topn_17-2.7.0-2PGDG.rhel10.aarch64.rpm pgdg 2.7.0 23.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/topn_17-2.7.0-2PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 17 postgresql-17-topn postgresql-17-topn_2.7.1-1PGSTY~bookworm_amd64.deb pigsty 2.7.1 30.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/t/topn/postgresql-17-topn_2.7.1-1PGSTY~bookworm_amd64.deb
@@ -142,12 +202,40 @@ weight: 4600
 @ el8.aarch64 16 topn_16 topn_16-2.7.0-1PGDG.rhel8.aarch64.rpm pgdg 2.7.0 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/topn_16-2.7.0-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 16 topn_16 topn_16-2.6.0-1PGDG.rhel8.aarch64.rpm pgdg 2.6.0 23.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/topn_16-2.6.0-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 topn_16 topn_16-2.7.1-5PGDG.rhel9.9.x86_64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/topn_16-2.7.1-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 topn_16 topn_16-2.7.1-5PGDG.rhel9.8.x86_64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/topn_16-2.7.1-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 topn_16 topn_16-2.7.1-5PGDG.rhel9.7.x86_64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/topn_16-2.7.1-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 topn_16 topn_16-2.7.1-4PGDG.rhel9.8.x86_64.rpm pgdg 2.7.1 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/topn_16-2.7.1-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 topn_16 topn_16-2.7.1-4PGDG.rhel9.7.x86_64.rpm pgdg 2.7.1 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/topn_16-2.7.1-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 topn_16 topn_16-2.7.1-1PGDG.rhel9.7.x86_64.rpm pgdg 2.7.1 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/topn_16-2.7.1-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 topn_16 topn_16-2.7.0-4PGDG.rhel9.8.x86_64.rpm pgdg 2.7.0 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/topn_16-2.7.0-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 topn_16 topn_16-2.7.0-1PGDG.rhel9.x86_64.rpm pgdg 2.7.0 23.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/topn_16-2.7.0-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 topn_16 topn_16-2.6.0-1PGDG.rhel9.x86_64.rpm pgdg 2.6.0 23.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/topn_16-2.6.0-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 topn_16 topn_16-2.7.1-5PGDG.rhel9.9.aarch64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/topn_16-2.7.1-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 topn_16 topn_16-2.7.1-5PGDG.rhel9.8.aarch64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/topn_16-2.7.1-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 topn_16 topn_16-2.7.1-5PGDG.rhel9.7.aarch64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/topn_16-2.7.1-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 topn_16 topn_16-2.7.1-4PGDG.rhel9.8.aarch64.rpm pgdg 2.7.1 24.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/topn_16-2.7.1-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 topn_16 topn_16-2.7.1-4PGDG.rhel9.7.aarch64.rpm pgdg 2.7.1 24.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/topn_16-2.7.1-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 topn_16 topn_16-2.7.1-1PGDG.rhel9.8.aarch64.rpm pgdg 2.7.1 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/topn_16-2.7.1-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 topn_16 topn_16-2.7.1-1PGDG.rhel9.7.aarch64.rpm pgdg 2.7.1 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/topn_16-2.7.1-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 topn_16 topn_16-2.7.0-4PGDG.rhel9.8.aarch64.rpm pgdg 2.7.0 22.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/topn_16-2.7.0-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 topn_16 topn_16-2.7.0-1PGDG.rhel9.aarch64.rpm pgdg 2.7.0 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/topn_16-2.7.0-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 topn_16 topn_16-2.6.0-1PGDG.rhel9.aarch64.rpm pgdg 2.6.0 22.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/topn_16-2.6.0-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 topn_16 topn_16-2.7.1-5PGDG.rhel10.3.x86_64.rpm pgdg 2.7.1 26.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/topn_16-2.7.1-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 topn_16 topn_16-2.7.1-5PGDG.rhel10.2.x86_64.rpm pgdg 2.7.1 26.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/topn_16-2.7.1-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 topn_16 topn_16-2.7.1-5PGDG.rhel10.1.x86_64.rpm pgdg 2.7.1 26.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/topn_16-2.7.1-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 topn_16 topn_16-2.7.1-4PGDG.rhel10.2.x86_64.rpm pgdg 2.7.1 25.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/topn_16-2.7.1-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 topn_16 topn_16-2.7.1-4PGDG.rhel10.1.x86_64.rpm pgdg 2.7.1 25.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/topn_16-2.7.1-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 topn_16 topn_16-2.7.1-1PGDG.rhel10.2.x86_64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/topn_16-2.7.1-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 topn_16 topn_16-2.7.1-1PGDG.rhel10.1.x86_64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/topn_16-2.7.1-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 topn_16 topn_16-2.7.0-4PGDG.rhel10.2.x86_64.rpm pgdg 2.7.0 24.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/topn_16-2.7.0-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 topn_16 topn_16-2.7.0-2PGDG.rhel10.x86_64.rpm pgdg 2.7.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/topn_16-2.7.0-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 topn_16 topn_16-2.7.1-5PGDG.rhel10.3.aarch64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/topn_16-2.7.1-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 topn_16 topn_16-2.7.1-5PGDG.rhel10.2.aarch64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/topn_16-2.7.1-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 topn_16 topn_16-2.7.1-5PGDG.rhel10.1.aarch64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/topn_16-2.7.1-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 topn_16 topn_16-2.7.1-4PGDG.rhel10.2.aarch64.rpm pgdg 2.7.1 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/topn_16-2.7.1-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 topn_16 topn_16-2.7.1-4PGDG.rhel10.1.aarch64.rpm pgdg 2.7.1 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/topn_16-2.7.1-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 topn_16 topn_16-2.7.1-1PGDG.rhel10.2.aarch64.rpm pgdg 2.7.1 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/topn_16-2.7.1-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 topn_16 topn_16-2.7.1-1PGDG.rhel10.1.aarch64.rpm pgdg 2.7.1 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/topn_16-2.7.1-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 topn_16 topn_16-2.7.0-4PGDG.rhel10.2.aarch64.rpm pgdg 2.7.0 23.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/topn_16-2.7.0-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 topn_16 topn_16-2.7.0-2PGDG.rhel10.aarch64.rpm pgdg 2.7.0 23.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/topn_16-2.7.0-2PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 16 postgresql-16-topn postgresql-16-topn_2.7.1-1PGSTY~bookworm_amd64.deb pigsty 2.7.1 30.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/t/topn/postgresql-16-topn_2.7.1-1PGSTY~bookworm_amd64.deb
@@ -170,12 +258,40 @@ weight: 4600
 @ el8.aarch64 15 topn_15 topn_15-2.7.0-1PGDG.rhel8.aarch64.rpm pgdg 2.7.0 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/topn_15-2.7.0-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 15 topn_15 topn_15-2.4.0-2.rhel8.aarch64.rpm pgdg 2.4.0 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/topn_15-2.4.0-2.rhel8.aarch64.rpm
 @ el9.x86_64 15 topn_15 topn_15-2.7.1-5PGDG.rhel9.9.x86_64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/topn_15-2.7.1-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 topn_15 topn_15-2.7.1-5PGDG.rhel9.8.x86_64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/topn_15-2.7.1-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 topn_15 topn_15-2.7.1-5PGDG.rhel9.7.x86_64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/topn_15-2.7.1-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 topn_15 topn_15-2.7.1-4PGDG.rhel9.8.x86_64.rpm pgdg 2.7.1 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/topn_15-2.7.1-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 topn_15 topn_15-2.7.1-4PGDG.rhel9.7.x86_64.rpm pgdg 2.7.1 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/topn_15-2.7.1-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 topn_15 topn_15-2.7.1-1PGDG.rhel9.7.x86_64.rpm pgdg 2.7.1 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/topn_15-2.7.1-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 topn_15 topn_15-2.7.0-4PGDG.rhel9.8.x86_64.rpm pgdg 2.7.0 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/topn_15-2.7.0-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 topn_15 topn_15-2.7.0-1PGDG.rhel9.x86_64.rpm pgdg 2.7.0 23.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/topn_15-2.7.0-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 topn_15 topn_15-2.4.0-2.rhel9.x86_64.rpm pgdg 2.4.0 24.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/topn_15-2.4.0-2.rhel9.x86_64.rpm
 @ el9.aarch64 15 topn_15 topn_15-2.7.1-5PGDG.rhel9.9.aarch64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/topn_15-2.7.1-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 topn_15 topn_15-2.7.1-5PGDG.rhel9.8.aarch64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/topn_15-2.7.1-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 topn_15 topn_15-2.7.1-5PGDG.rhel9.7.aarch64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/topn_15-2.7.1-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 topn_15 topn_15-2.7.1-4PGDG.rhel9.8.aarch64.rpm pgdg 2.7.1 24.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/topn_15-2.7.1-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 topn_15 topn_15-2.7.1-4PGDG.rhel9.7.aarch64.rpm pgdg 2.7.1 24.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/topn_15-2.7.1-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 topn_15 topn_15-2.7.1-1PGDG.rhel9.8.aarch64.rpm pgdg 2.7.1 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/topn_15-2.7.1-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 topn_15 topn_15-2.7.1-1PGDG.rhel9.7.aarch64.rpm pgdg 2.7.1 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/topn_15-2.7.1-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 topn_15 topn_15-2.7.0-4PGDG.rhel9.8.aarch64.rpm pgdg 2.7.0 22.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/topn_15-2.7.0-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 topn_15 topn_15-2.7.0-1PGDG.rhel9.aarch64.rpm pgdg 2.7.0 23.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/topn_15-2.7.0-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 topn_15 topn_15-2.4.0-2.rhel9.aarch64.rpm pgdg 2.4.0 23.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/topn_15-2.4.0-2.rhel9.aarch64.rpm
 @ el10.x86_64 15 topn_15 topn_15-2.7.1-5PGDG.rhel10.3.x86_64.rpm pgdg 2.7.1 26.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/topn_15-2.7.1-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 topn_15 topn_15-2.7.1-5PGDG.rhel10.2.x86_64.rpm pgdg 2.7.1 26.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/topn_15-2.7.1-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 topn_15 topn_15-2.7.1-5PGDG.rhel10.1.x86_64.rpm pgdg 2.7.1 26.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/topn_15-2.7.1-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 topn_15 topn_15-2.7.1-4PGDG.rhel10.2.x86_64.rpm pgdg 2.7.1 25.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/topn_15-2.7.1-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 topn_15 topn_15-2.7.1-4PGDG.rhel10.1.x86_64.rpm pgdg 2.7.1 25.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/topn_15-2.7.1-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 topn_15 topn_15-2.7.1-1PGDG.rhel10.2.x86_64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/topn_15-2.7.1-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 topn_15 topn_15-2.7.1-1PGDG.rhel10.1.x86_64.rpm pgdg 2.7.1 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/topn_15-2.7.1-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 topn_15 topn_15-2.7.0-4PGDG.rhel10.2.x86_64.rpm pgdg 2.7.0 24.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/topn_15-2.7.0-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 topn_15 topn_15-2.7.0-2PGDG.rhel10.x86_64.rpm pgdg 2.7.0 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/topn_15-2.7.0-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 topn_15 topn_15-2.7.1-5PGDG.rhel10.3.aarch64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/topn_15-2.7.1-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 topn_15 topn_15-2.7.1-5PGDG.rhel10.2.aarch64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/topn_15-2.7.1-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 topn_15 topn_15-2.7.1-5PGDG.rhel10.1.aarch64.rpm pgdg 2.7.1 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/topn_15-2.7.1-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 topn_15 topn_15-2.7.1-4PGDG.rhel10.2.aarch64.rpm pgdg 2.7.1 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/topn_15-2.7.1-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 topn_15 topn_15-2.7.1-4PGDG.rhel10.1.aarch64.rpm pgdg 2.7.1 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/topn_15-2.7.1-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 topn_15 topn_15-2.7.1-1PGDG.rhel10.2.aarch64.rpm pgdg 2.7.1 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/topn_15-2.7.1-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 topn_15 topn_15-2.7.1-1PGDG.rhel10.1.aarch64.rpm pgdg 2.7.1 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/topn_15-2.7.1-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 topn_15 topn_15-2.7.0-4PGDG.rhel10.2.aarch64.rpm pgdg 2.7.0 23.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/topn_15-2.7.0-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 topn_15 topn_15-2.7.0-2PGDG.rhel10.aarch64.rpm pgdg 2.7.0 23.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/topn_15-2.7.0-2PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 15 postgresql-15-topn postgresql-15-topn_2.7.1-1PGSTY~bookworm_amd64.deb pigsty 2.7.1 30.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/t/topn/postgresql-15-topn_2.7.1-1PGSTY~bookworm_amd64.deb
@@ -241,7 +357,7 @@ apt install -y postgresql-15-topn   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION topn;
+CREATE EXTENSION "topn";
 ```
 
 

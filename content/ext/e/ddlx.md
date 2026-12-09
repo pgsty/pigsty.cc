@@ -55,10 +55,10 @@ weight: 5080
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.32 4 | AVAIL PIGSTY 0.32 5 | AVAIL PIGSTY 0.32 8 | AVAIL PIGSTY 0.32 10 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.32 4 | AVAIL PIGSTY 0.32 5 | AVAIL PIGSTY 0.32 8 | AVAIL PIGSTY 0.32 10 |
-| el9.x86_64 | AVAIL PIGSTY 0.32 2 | AVAIL PIGSTY 0.32 3 | AVAIL PIGSTY 0.32 3 | AVAIL PIGSTY 0.32 3 | AVAIL PIGSTY 0.32 3 |
-| el9.aarch64 | AVAIL PIGSTY 0.32 2 | AVAIL PIGSTY 0.32 3 | AVAIL PIGSTY 0.32 3 | AVAIL PIGSTY 0.32 3 | AVAIL PIGSTY 0.32 3 |
-| el10.x86_64 | AVAIL PIGSTY 0.32 2 | AVAIL PIGSTY 0.32 3 | AVAIL PIGSTY 0.32 3 | AVAIL PIGSTY 0.32 3 | AVAIL PIGSTY 0.32 3 |
-| el10.aarch64 | AVAIL PIGSTY 0.32 2 | AVAIL PIGSTY 0.32 7 | AVAIL PIGSTY 0.32 8 | AVAIL PIGSTY 0.32 8 | AVAIL PIGSTY 0.32 8 |
+| el9.x86_64 | AVAIL PIGSTY 0.32 4 | AVAIL PIGSTY 0.32 9 | AVAIL PIGSTY 0.32 10 | AVAIL PIGSTY 0.32 13 | AVAIL PIGSTY 0.32 15 |
+| el9.aarch64 | AVAIL PIGSTY 0.32 4 | AVAIL PIGSTY 0.32 9 | AVAIL PIGSTY 0.32 10 | AVAIL PIGSTY 0.32 13 | AVAIL PIGSTY 0.32 15 |
+| el10.x86_64 | AVAIL PIGSTY 0.32 4 | AVAIL PIGSTY 0.32 9 | AVAIL PIGSTY 0.32 10 | AVAIL PIGSTY 0.32 10 | AVAIL PIGSTY 0.32 10 |
+| el10.aarch64 | AVAIL PIGSTY 0.32 4 | AVAIL PIGSTY 0.32 9 | AVAIL PIGSTY 0.32 10 | AVAIL PIGSTY 0.32 10 | AVAIL PIGSTY 0.32 10 |
 | d12.x86_64 | AVAIL PIGSTY 0.32 1 | AVAIL PIGSTY 0.32 1 | AVAIL PIGSTY 0.32 1 | AVAIL PIGSTY 0.32 1 | AVAIL PIGSTY 0.32 1 |
 | d12.aarch64 | AVAIL PIGSTY 0.32 1 | AVAIL PIGSTY 0.32 1 | AVAIL PIGSTY 0.32 1 | AVAIL PIGSTY 0.32 1 | AVAIL PIGSTY 0.32 1 |
 | d13.x86_64 | AVAIL PIGSTY 0.32 1 | AVAIL PIGSTY 0.32 1 | AVAIL PIGSTY 0.32 1 | AVAIL PIGSTY 0.32 1 | AVAIL PIGSTY 0.32 1 |
@@ -71,12 +71,20 @@ weight: 5080
 | u26.aarch64 | AVAIL PIGSTY 0.32 1 | AVAIL PIGSTY 0.32 1 | AVAIL PIGSTY 0.32 1 | AVAIL PIGSTY 0.32 1 | AVAIL PIGSTY 0.32 1 |
 @ el9.x86_64 19 ddlx_19 ddlx_19-0.32-1PGSTY.el9.noarch.rpm pigsty 0.32 31.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/ddlx_19-0.32-1PGSTY.el9.noarch.rpm
 @ el9.x86_64 19 ddlx_19 ddlx_19-0.32-1PGDG.rhel9.9.noarch.rpm pgdg 0.32 32.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/ddlx_19-0.32-1PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 19 ddlx_19 ddlx_19-0.32-1PGDG.rhel9.8.noarch.rpm pgdg 0.32 32.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/ddlx_19-0.32-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 19 ddlx_19 ddlx_19-0.32-1PGDG.rhel9.7.noarch.rpm pgdg 0.32 32.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/ddlx_19-0.32-1PGDG.rhel9.7.noarch.rpm
 @ el9.aarch64 19 ddlx_19 ddlx_19-0.32-1PGSTY.el9.noarch.rpm pigsty 0.32 31.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/ddlx_19-0.32-1PGSTY.el9.noarch.rpm
 @ el9.aarch64 19 ddlx_19 ddlx_19-0.32-1PGDG.rhel9.9.noarch.rpm pgdg 0.32 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/ddlx_19-0.32-1PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 19 ddlx_19 ddlx_19-0.32-1PGDG.rhel9.8.noarch.rpm pgdg 0.32 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/ddlx_19-0.32-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 19 ddlx_19 ddlx_19-0.32-1PGDG.rhel9.7.noarch.rpm pgdg 0.32 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/ddlx_19-0.32-1PGDG.rhel9.7.noarch.rpm
 @ el10.x86_64 19 ddlx_19 ddlx_19-0.32-1PGSTY.el10.noarch.rpm pigsty 0.32 31.4KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/ddlx_19-0.32-1PGSTY.el10.noarch.rpm
 @ el10.x86_64 19 ddlx_19 ddlx_19-0.32-1PGDG.rhel10.3.noarch.rpm pgdg 0.32 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/ddlx_19-0.32-1PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 19 ddlx_19 ddlx_19-0.32-1PGDG.rhel10.2.noarch.rpm pgdg 0.32 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/ddlx_19-0.32-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 19 ddlx_19 ddlx_19-0.32-1PGDG.rhel10.1.noarch.rpm pgdg 0.32 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/ddlx_19-0.32-1PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 19 ddlx_19 ddlx_19-0.32-1PGSTY.el10.noarch.rpm pigsty 0.32 31.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/ddlx_19-0.32-1PGSTY.el10.noarch.rpm
 @ el10.aarch64 19 ddlx_19 ddlx_19-0.32-1PGDG.rhel10.3.noarch.rpm pgdg 0.32 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/ddlx_19-0.32-1PGDG.rhel10.3.noarch.rpm
+@ el10.aarch64 19 ddlx_19 ddlx_19-0.32-1PGDG.rhel10.2.noarch.rpm pgdg 0.32 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/ddlx_19-0.32-1PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 19 ddlx_19 ddlx_19-0.32-1PGDG.rhel10.1.noarch.rpm pgdg 0.32 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/ddlx_19-0.32-1PGDG.rhel10.1.noarch.rpm
 @ d12.x86_64 19 postgresql-19-ddlx postgresql-19-ddlx_0.32-1PGSTY~bookworm_all.deb pigsty 0.32 29.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/d/ddlx/postgresql-19-ddlx_0.32-1PGSTY~bookworm_all.deb
 @ d12.aarch64 19 postgresql-19-ddlx postgresql-19-ddlx_0.32-1PGSTY~bookworm_all.deb pigsty 0.32 29.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/d/ddlx/postgresql-19-ddlx_0.32-1PGSTY~bookworm_all.deb
 @ d13.x86_64 19 postgresql-19-ddlx postgresql-19-ddlx_0.32-1PGSTY~trixie_all.deb pigsty 0.32 29.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/d/ddlx/postgresql-19-ddlx_0.32-1PGSTY~trixie_all.deb
@@ -97,18 +105,38 @@ weight: 5080
 @ el8.aarch64 18 ddlx_18 ddlx_18-0.30-1PGDG.rhel8.noarch.rpm pgdg 0.30 33.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/ddlx_18-0.30-1PGDG.rhel8.noarch.rpm
 @ el9.x86_64 18 ddlx_18 ddlx_18-0.32-1PGSTY.el9.noarch.rpm pigsty 0.32 31.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/ddlx_18-0.32-1PGSTY.el9.noarch.rpm
 @ el9.x86_64 18 ddlx_18 ddlx_18-0.32-1PGDG.rhel9.9.noarch.rpm pgdg 0.32 32.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/ddlx_18-0.32-1PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 18 ddlx_18 ddlx_18-0.32-1PGDG.rhel9.8.noarch.rpm pgdg 0.32 32.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/ddlx_18-0.32-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 18 ddlx_18 ddlx_18-0.32-1PGDG.rhel9.7.noarch.rpm pgdg 0.32 32.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/ddlx_18-0.32-1PGDG.rhel9.7.noarch.rpm
 @ el9.x86_64 18 ddlx_18 ddlx_18-0.30-5PGDG.rhel9.9.noarch.rpm pgdg 0.30 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/ddlx_18-0.30-5PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 18 ddlx_18 ddlx_18-0.30-5PGDG.rhel9.8.noarch.rpm pgdg 0.30 32.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/ddlx_18-0.30-5PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 18 ddlx_18 ddlx_18-0.30-5PGDG.rhel9.7.noarch.rpm pgdg 0.30 32.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/ddlx_18-0.30-5PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 18 ddlx_18 ddlx_18-0.30-2PGDG.rhel9.8.noarch.rpm pgdg 0.30 31.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/ddlx_18-0.30-2PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 18 ddlx_18 ddlx_18-0.30-1PGDG.rhel9.noarch.rpm pgdg 0.30 31.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/ddlx_18-0.30-1PGDG.rhel9.noarch.rpm
 @ el9.aarch64 18 ddlx_18 ddlx_18-0.32-1PGSTY.el9.noarch.rpm pigsty 0.32 31.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/ddlx_18-0.32-1PGSTY.el9.noarch.rpm
 @ el9.aarch64 18 ddlx_18 ddlx_18-0.32-1PGDG.rhel9.9.noarch.rpm pgdg 0.32 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/ddlx_18-0.32-1PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 18 ddlx_18 ddlx_18-0.32-1PGDG.rhel9.8.noarch.rpm pgdg 0.32 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/ddlx_18-0.32-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 18 ddlx_18 ddlx_18-0.32-1PGDG.rhel9.7.noarch.rpm pgdg 0.32 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/ddlx_18-0.32-1PGDG.rhel9.7.noarch.rpm
 @ el9.aarch64 18 ddlx_18 ddlx_18-0.30-5PGDG.rhel9.9.noarch.rpm pgdg 0.30 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/ddlx_18-0.30-5PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 18 ddlx_18 ddlx_18-0.30-5PGDG.rhel9.8.noarch.rpm pgdg 0.30 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/ddlx_18-0.30-5PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 18 ddlx_18 ddlx_18-0.30-5PGDG.rhel9.7.noarch.rpm pgdg 0.30 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/ddlx_18-0.30-5PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 18 ddlx_18 ddlx_18-0.30-2PGDG.rhel9.8.noarch.rpm pgdg 0.30 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/ddlx_18-0.30-2PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 18 ddlx_18 ddlx_18-0.30-1PGDG.rhel9.noarch.rpm pgdg 0.30 31.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/ddlx_18-0.30-1PGDG.rhel9.noarch.rpm
 @ el10.x86_64 18 ddlx_18 ddlx_18-0.32-1PGSTY.el10.noarch.rpm pigsty 0.32 31.4KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/ddlx_18-0.32-1PGSTY.el10.noarch.rpm
 @ el10.x86_64 18 ddlx_18 ddlx_18-0.32-1PGDG.rhel10.3.noarch.rpm pgdg 0.32 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/ddlx_18-0.32-1PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 18 ddlx_18 ddlx_18-0.32-1PGDG.rhel10.2.noarch.rpm pgdg 0.32 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/ddlx_18-0.32-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 18 ddlx_18 ddlx_18-0.32-1PGDG.rhel10.1.noarch.rpm pgdg 0.32 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/ddlx_18-0.32-1PGDG.rhel10.1.noarch.rpm
 @ el10.x86_64 18 ddlx_18 ddlx_18-0.30-5PGDG.rhel10.3.noarch.rpm pgdg 0.30 32.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/ddlx_18-0.30-5PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 18 ddlx_18 ddlx_18-0.30-5PGDG.rhel10.2.noarch.rpm pgdg 0.30 32.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/ddlx_18-0.30-5PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 18 ddlx_18 ddlx_18-0.30-5PGDG.rhel10.1.noarch.rpm pgdg 0.30 32.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/ddlx_18-0.30-5PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 18 ddlx_18 ddlx_18-0.30-2PGDG.rhel10.2.noarch.rpm pgdg 0.30 31.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/ddlx_18-0.30-2PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 18 ddlx_18 ddlx_18-0.30-1PGDG.rhel10.noarch.rpm pgdg 0.30 32.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/ddlx_18-0.30-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 18 ddlx_18 ddlx_18-0.32-1PGSTY.el10.noarch.rpm pigsty 0.32 31.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/ddlx_18-0.32-1PGSTY.el10.noarch.rpm
 @ el10.aarch64 18 ddlx_18 ddlx_18-0.32-1PGDG.rhel10.3.noarch.rpm pgdg 0.32 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/ddlx_18-0.32-1PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 18 ddlx_18 ddlx_18-0.32-1PGDG.rhel10.2.noarch.rpm pgdg 0.32 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/ddlx_18-0.32-1PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 18 ddlx_18 ddlx_18-0.32-1PGDG.rhel10.1.noarch.rpm pgdg 0.32 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/ddlx_18-0.32-1PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 18 ddlx_18 ddlx_18-0.30-5PGDG.rhel10.3.noarch.rpm pgdg 0.30 32.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/ddlx_18-0.30-5PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 18 ddlx_18 ddlx_18-0.30-5PGDG.rhel10.2.noarch.rpm pgdg 0.30 32.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/ddlx_18-0.30-5PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 18 ddlx_18 ddlx_18-0.30-5PGDG.rhel10.1.noarch.rpm pgdg 0.30 32.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/ddlx_18-0.30-5PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 18 ddlx_18 ddlx_18-0.30-2PGDG.rhel10.2.noarch.rpm pgdg 0.30 31.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/ddlx_18-0.30-2PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 18 ddlx_18 ddlx_18-0.30-1PGDG.rhel10.noarch.rpm pgdg 0.30 32.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/ddlx_18-0.30-1PGDG.rhel10.noarch.rpm
 @ d12.x86_64 18 postgresql-18-ddlx postgresql-18-ddlx_0.32-1PGSTY~bookworm_all.deb pigsty 0.32 29.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/d/ddlx/postgresql-18-ddlx_0.32-1PGSTY~bookworm_all.deb
@@ -133,18 +161,41 @@ weight: 5080
 @ el8.aarch64 17 ddlx_17 ddlx_17-0.29-1PGDG.rhel8.noarch.rpm pgdg 0.29 32.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/ddlx_17-0.29-1PGDG.rhel8.noarch.rpm
 @ el9.x86_64 17 ddlx_17 ddlx_17-0.32-1PGSTY.el9.noarch.rpm pigsty 0.32 31.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/ddlx_17-0.32-1PGSTY.el9.noarch.rpm
 @ el9.x86_64 17 ddlx_17 ddlx_17-0.32-1PGDG.rhel9.9.noarch.rpm pgdg 0.32 32.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ddlx_17-0.32-1PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 17 ddlx_17 ddlx_17-0.32-1PGDG.rhel9.8.noarch.rpm pgdg 0.32 32.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ddlx_17-0.32-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 17 ddlx_17 ddlx_17-0.32-1PGDG.rhel9.7.noarch.rpm pgdg 0.32 32.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ddlx_17-0.32-1PGDG.rhel9.7.noarch.rpm
 @ el9.x86_64 17 ddlx_17 ddlx_17-0.30-5PGDG.rhel9.9.noarch.rpm pgdg 0.30 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ddlx_17-0.30-5PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 17 ddlx_17 ddlx_17-0.30-5PGDG.rhel9.8.noarch.rpm pgdg 0.30 32.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ddlx_17-0.30-5PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 17 ddlx_17 ddlx_17-0.30-5PGDG.rhel9.7.noarch.rpm pgdg 0.30 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ddlx_17-0.30-5PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 17 ddlx_17 ddlx_17-0.30-2PGDG.rhel9.8.noarch.rpm pgdg 0.30 31.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ddlx_17-0.30-2PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 17 ddlx_17 ddlx_17-0.30-1PGDG.rhel9.noarch.rpm pgdg 0.30 31.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ddlx_17-0.30-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 17 ddlx_17 ddlx_17-0.29-1PGDG.rhel9.noarch.rpm pgdg 0.29 30.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/ddlx_17-0.29-1PGDG.rhel9.noarch.rpm
 @ el9.aarch64 17 ddlx_17 ddlx_17-0.32-1PGSTY.el9.noarch.rpm pigsty 0.32 31.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/ddlx_17-0.32-1PGSTY.el9.noarch.rpm
 @ el9.aarch64 17 ddlx_17 ddlx_17-0.32-1PGDG.rhel9.9.noarch.rpm pgdg 0.32 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ddlx_17-0.32-1PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 17 ddlx_17 ddlx_17-0.32-1PGDG.rhel9.8.noarch.rpm pgdg 0.32 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ddlx_17-0.32-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 17 ddlx_17 ddlx_17-0.32-1PGDG.rhel9.7.noarch.rpm pgdg 0.32 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ddlx_17-0.32-1PGDG.rhel9.7.noarch.rpm
 @ el9.aarch64 17 ddlx_17 ddlx_17-0.30-5PGDG.rhel9.9.noarch.rpm pgdg 0.30 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ddlx_17-0.30-5PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 17 ddlx_17 ddlx_17-0.30-5PGDG.rhel9.8.noarch.rpm pgdg 0.30 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ddlx_17-0.30-5PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 17 ddlx_17 ddlx_17-0.30-5PGDG.rhel9.7.noarch.rpm pgdg 0.30 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ddlx_17-0.30-5PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 17 ddlx_17 ddlx_17-0.30-2PGDG.rhel9.8.noarch.rpm pgdg 0.30 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ddlx_17-0.30-2PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 17 ddlx_17 ddlx_17-0.30-1PGDG.rhel9.noarch.rpm pgdg 0.30 31.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ddlx_17-0.30-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 17 ddlx_17 ddlx_17-0.29-1PGDG.rhel9.noarch.rpm pgdg 0.29 30.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/ddlx_17-0.29-1PGDG.rhel9.noarch.rpm
 @ el10.x86_64 17 ddlx_17 ddlx_17-0.32-1PGSTY.el10.noarch.rpm pigsty 0.32 31.4KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/ddlx_17-0.32-1PGSTY.el10.noarch.rpm
 @ el10.x86_64 17 ddlx_17 ddlx_17-0.32-1PGDG.rhel10.3.noarch.rpm pgdg 0.32 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/ddlx_17-0.32-1PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 17 ddlx_17 ddlx_17-0.32-1PGDG.rhel10.2.noarch.rpm pgdg 0.32 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/ddlx_17-0.32-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 17 ddlx_17 ddlx_17-0.32-1PGDG.rhel10.1.noarch.rpm pgdg 0.32 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/ddlx_17-0.32-1PGDG.rhel10.1.noarch.rpm
 @ el10.x86_64 17 ddlx_17 ddlx_17-0.30-5PGDG.rhel10.3.noarch.rpm pgdg 0.30 32.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/ddlx_17-0.30-5PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 17 ddlx_17 ddlx_17-0.30-5PGDG.rhel10.2.noarch.rpm pgdg 0.30 32.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/ddlx_17-0.30-5PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 17 ddlx_17 ddlx_17-0.30-5PGDG.rhel10.1.noarch.rpm pgdg 0.30 32.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/ddlx_17-0.30-5PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 17 ddlx_17 ddlx_17-0.30-2PGDG.rhel10.2.noarch.rpm pgdg 0.30 31.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/ddlx_17-0.30-2PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 17 ddlx_17 ddlx_17-0.30-1PGDG.rhel10.noarch.rpm pgdg 0.30 32.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/ddlx_17-0.30-1PGDG.rhel10.noarch.rpm
+@ el10.x86_64 17 ddlx_17 ddlx_17-0.29-1PGDG.rhel10.noarch.rpm pgdg 0.29 31.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/ddlx_17-0.29-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 17 ddlx_17 ddlx_17-0.32-1PGSTY.el10.noarch.rpm pigsty 0.32 31.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/ddlx_17-0.32-1PGSTY.el10.noarch.rpm
 @ el10.aarch64 17 ddlx_17 ddlx_17-0.32-1PGDG.rhel10.3.noarch.rpm pgdg 0.32 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/ddlx_17-0.32-1PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 17 ddlx_17 ddlx_17-0.32-1PGDG.rhel10.2.noarch.rpm pgdg 0.32 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/ddlx_17-0.32-1PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 17 ddlx_17 ddlx_17-0.32-1PGDG.rhel10.1.noarch.rpm pgdg 0.32 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/ddlx_17-0.32-1PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 17 ddlx_17 ddlx_17-0.30-5PGDG.rhel10.3.noarch.rpm pgdg 0.30 32.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/ddlx_17-0.30-5PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 17 ddlx_17 ddlx_17-0.30-5PGDG.rhel10.2.noarch.rpm pgdg 0.30 32.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/ddlx_17-0.30-5PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 17 ddlx_17 ddlx_17-0.30-5PGDG.rhel10.1.noarch.rpm pgdg 0.30 32.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/ddlx_17-0.30-5PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 17 ddlx_17 ddlx_17-0.30-2PGDG.rhel10.2.noarch.rpm pgdg 0.30 31.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/ddlx_17-0.30-2PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 17 ddlx_17 ddlx_17-0.30-1PGDG.rhel10.noarch.rpm pgdg 0.30 32.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/ddlx_17-0.30-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 17 ddlx_17 ddlx_17-0.29-1PGDG.rhel10.noarch.rpm pgdg 0.29 31.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/ddlx_17-0.29-1PGDG.rhel10.noarch.rpm
@@ -176,18 +227,47 @@ weight: 5080
 @ el8.aarch64 16 ddlx_16 ddlx_16-0.24-1PGDG.rhel8.noarch.rpm pgdg 0.24 30.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/ddlx_16-0.24-1PGDG.rhel8.noarch.rpm
 @ el9.x86_64 16 ddlx_16 ddlx_16-0.32-1PGSTY.el9.noarch.rpm pigsty 0.32 31.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/ddlx_16-0.32-1PGSTY.el9.noarch.rpm
 @ el9.x86_64 16 ddlx_16 ddlx_16-0.32-1PGDG.rhel9.9.noarch.rpm pgdg 0.32 32.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ddlx_16-0.32-1PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 16 ddlx_16 ddlx_16-0.32-1PGDG.rhel9.8.noarch.rpm pgdg 0.32 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ddlx_16-0.32-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 16 ddlx_16 ddlx_16-0.32-1PGDG.rhel9.7.noarch.rpm pgdg 0.32 32.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ddlx_16-0.32-1PGDG.rhel9.7.noarch.rpm
 @ el9.x86_64 16 ddlx_16 ddlx_16-0.30-5PGDG.rhel9.9.noarch.rpm pgdg 0.30 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ddlx_16-0.30-5PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 16 ddlx_16 ddlx_16-0.30-5PGDG.rhel9.8.noarch.rpm pgdg 0.30 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ddlx_16-0.30-5PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 16 ddlx_16 ddlx_16-0.30-5PGDG.rhel9.7.noarch.rpm pgdg 0.30 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ddlx_16-0.30-5PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 16 ddlx_16 ddlx_16-0.30-2PGDG.rhel9.8.noarch.rpm pgdg 0.30 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ddlx_16-0.30-2PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 16 ddlx_16 ddlx_16-0.30-1PGDG.rhel9.noarch.rpm pgdg 0.30 31.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ddlx_16-0.30-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 16 ddlx_16 ddlx_16-0.29-1PGDG.rhel9.noarch.rpm pgdg 0.29 30.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ddlx_16-0.29-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 16 ddlx_16 ddlx_16-0.27-1PGDG.rhel9.noarch.rpm pgdg 0.27 30.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ddlx_16-0.27-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 16 ddlx_16 ddlx_16-0.26-1PGDG.rhel9.noarch.rpm pgdg 0.26 29.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ddlx_16-0.26-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 16 ddlx_16 ddlx_16-0.24-1PGDG.rhel9.noarch.rpm pgdg 0.24 28.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/ddlx_16-0.24-1PGDG.rhel9.noarch.rpm
 @ el9.aarch64 16 ddlx_16 ddlx_16-0.32-1PGSTY.el9.noarch.rpm pigsty 0.32 31.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/ddlx_16-0.32-1PGSTY.el9.noarch.rpm
 @ el9.aarch64 16 ddlx_16 ddlx_16-0.32-1PGDG.rhel9.9.noarch.rpm pgdg 0.32 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ddlx_16-0.32-1PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 16 ddlx_16 ddlx_16-0.32-1PGDG.rhel9.8.noarch.rpm pgdg 0.32 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ddlx_16-0.32-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 16 ddlx_16 ddlx_16-0.32-1PGDG.rhel9.7.noarch.rpm pgdg 0.32 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ddlx_16-0.32-1PGDG.rhel9.7.noarch.rpm
 @ el9.aarch64 16 ddlx_16 ddlx_16-0.30-5PGDG.rhel9.9.noarch.rpm pgdg 0.30 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ddlx_16-0.30-5PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 16 ddlx_16 ddlx_16-0.30-5PGDG.rhel9.8.noarch.rpm pgdg 0.30 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ddlx_16-0.30-5PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 16 ddlx_16 ddlx_16-0.30-5PGDG.rhel9.7.noarch.rpm pgdg 0.30 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ddlx_16-0.30-5PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 16 ddlx_16 ddlx_16-0.30-2PGDG.rhel9.8.noarch.rpm pgdg 0.30 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ddlx_16-0.30-2PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 16 ddlx_16 ddlx_16-0.30-1PGDG.rhel9.noarch.rpm pgdg 0.30 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ddlx_16-0.30-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 16 ddlx_16 ddlx_16-0.29-1PGDG.rhel9.noarch.rpm pgdg 0.29 30.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ddlx_16-0.29-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 16 ddlx_16 ddlx_16-0.27-1PGDG.rhel9.noarch.rpm pgdg 0.27 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ddlx_16-0.27-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 16 ddlx_16 ddlx_16-0.26-1PGDG.rhel9.noarch.rpm pgdg 0.26 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ddlx_16-0.26-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 16 ddlx_16 ddlx_16-0.24-1PGDG.rhel9.noarch.rpm pgdg 0.24 28.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/ddlx_16-0.24-1PGDG.rhel9.noarch.rpm
 @ el10.x86_64 16 ddlx_16 ddlx_16-0.32-1PGSTY.el10.noarch.rpm pigsty 0.32 31.4KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/ddlx_16-0.32-1PGSTY.el10.noarch.rpm
 @ el10.x86_64 16 ddlx_16 ddlx_16-0.32-1PGDG.rhel10.3.noarch.rpm pgdg 0.32 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/ddlx_16-0.32-1PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 16 ddlx_16 ddlx_16-0.32-1PGDG.rhel10.2.noarch.rpm pgdg 0.32 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/ddlx_16-0.32-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 16 ddlx_16 ddlx_16-0.32-1PGDG.rhel10.1.noarch.rpm pgdg 0.32 32.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/ddlx_16-0.32-1PGDG.rhel10.1.noarch.rpm
 @ el10.x86_64 16 ddlx_16 ddlx_16-0.30-5PGDG.rhel10.3.noarch.rpm pgdg 0.30 32.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/ddlx_16-0.30-5PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 16 ddlx_16 ddlx_16-0.30-5PGDG.rhel10.2.noarch.rpm pgdg 0.30 32.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/ddlx_16-0.30-5PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 16 ddlx_16 ddlx_16-0.30-5PGDG.rhel10.1.noarch.rpm pgdg 0.30 32.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/ddlx_16-0.30-5PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 16 ddlx_16 ddlx_16-0.30-2PGDG.rhel10.2.noarch.rpm pgdg 0.30 31.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/ddlx_16-0.30-2PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 16 ddlx_16 ddlx_16-0.30-1PGDG.rhel10.noarch.rpm pgdg 0.30 32.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/ddlx_16-0.30-1PGDG.rhel10.noarch.rpm
+@ el10.x86_64 16 ddlx_16 ddlx_16-0.29-1PGDG.rhel10.noarch.rpm pgdg 0.29 31.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/ddlx_16-0.29-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 16 ddlx_16 ddlx_16-0.32-1PGSTY.el10.noarch.rpm pigsty 0.32 31.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/ddlx_16-0.32-1PGSTY.el10.noarch.rpm
 @ el10.aarch64 16 ddlx_16 ddlx_16-0.32-1PGDG.rhel10.3.noarch.rpm pgdg 0.32 32.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/ddlx_16-0.32-1PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 16 ddlx_16 ddlx_16-0.32-1PGDG.rhel10.2.noarch.rpm pgdg 0.32 32.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/ddlx_16-0.32-1PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 16 ddlx_16 ddlx_16-0.32-1PGDG.rhel10.1.noarch.rpm pgdg 0.32 32.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/ddlx_16-0.32-1PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 16 ddlx_16 ddlx_16-0.30-5PGDG.rhel10.3.noarch.rpm pgdg 0.30 32.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/ddlx_16-0.30-5PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 16 ddlx_16 ddlx_16-0.30-5PGDG.rhel10.2.noarch.rpm pgdg 0.30 32.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/ddlx_16-0.30-5PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 16 ddlx_16 ddlx_16-0.30-5PGDG.rhel10.1.noarch.rpm pgdg 0.30 32.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/ddlx_16-0.30-5PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 16 ddlx_16 ddlx_16-0.30-2PGDG.rhel10.2.noarch.rpm pgdg 0.30 31.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/ddlx_16-0.30-2PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 16 ddlx_16 ddlx_16-0.30-1PGDG.rhel10.noarch.rpm pgdg 0.30 32.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/ddlx_16-0.30-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 16 ddlx_16 ddlx_16-0.29-1PGDG.rhel10.noarch.rpm pgdg 0.29 31.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/ddlx_16-0.29-1PGDG.rhel10.noarch.rpm
@@ -223,18 +303,51 @@ weight: 5080
 @ el8.aarch64 15 ddlx_15 ddlx_15-0.22-1.rhel8.noarch.rpm pgdg 0.22 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/ddlx_15-0.22-1.rhel8.noarch.rpm
 @ el9.x86_64 15 ddlx_15 ddlx_15-0.32-1PGSTY.el9.noarch.rpm pigsty 0.32 31.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/ddlx_15-0.32-1PGSTY.el9.noarch.rpm
 @ el9.x86_64 15 ddlx_15 ddlx_15-0.32-1PGDG.rhel9.9.noarch.rpm pgdg 0.32 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ddlx_15-0.32-1PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 15 ddlx_15 ddlx_15-0.32-1PGDG.rhel9.8.noarch.rpm pgdg 0.32 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ddlx_15-0.32-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 15 ddlx_15 ddlx_15-0.32-1PGDG.rhel9.7.noarch.rpm pgdg 0.32 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ddlx_15-0.32-1PGDG.rhel9.7.noarch.rpm
 @ el9.x86_64 15 ddlx_15 ddlx_15-0.30-5PGDG.rhel9.9.noarch.rpm pgdg 0.30 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ddlx_15-0.30-5PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 15 ddlx_15 ddlx_15-0.30-5PGDG.rhel9.8.noarch.rpm pgdg 0.30 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ddlx_15-0.30-5PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 15 ddlx_15 ddlx_15-0.30-5PGDG.rhel9.7.noarch.rpm pgdg 0.30 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ddlx_15-0.30-5PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 15 ddlx_15 ddlx_15-0.30-2PGDG.rhel9.8.noarch.rpm pgdg 0.30 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ddlx_15-0.30-2PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 15 ddlx_15 ddlx_15-0.30-1PGDG.rhel9.noarch.rpm pgdg 0.30 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ddlx_15-0.30-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 15 ddlx_15 ddlx_15-0.29-1PGDG.rhel9.noarch.rpm pgdg 0.29 30.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ddlx_15-0.29-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 15 ddlx_15 ddlx_15-0.27-1PGDG.rhel9.noarch.rpm pgdg 0.27 30.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ddlx_15-0.27-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 15 ddlx_15 ddlx_15-0.26-1PGDG.rhel9.noarch.rpm pgdg 0.26 29.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ddlx_15-0.26-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 15 ddlx_15 ddlx_15-0.24-1PGDG.rhel9.noarch.rpm pgdg 0.24 28.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ddlx_15-0.24-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 15 ddlx_15 ddlx_15-0.23-1.rhel9.noarch.rpm pgdg 0.23 28.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ddlx_15-0.23-1.rhel9.noarch.rpm
+@ el9.x86_64 15 ddlx_15 ddlx_15-0.22-1.rhel9.noarch.rpm pgdg 0.22 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/ddlx_15-0.22-1.rhel9.noarch.rpm
 @ el9.aarch64 15 ddlx_15 ddlx_15-0.32-1PGSTY.el9.noarch.rpm pigsty 0.32 31.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/ddlx_15-0.32-1PGSTY.el9.noarch.rpm
 @ el9.aarch64 15 ddlx_15 ddlx_15-0.32-1PGDG.rhel9.9.noarch.rpm pgdg 0.32 32.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ddlx_15-0.32-1PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 15 ddlx_15 ddlx_15-0.32-1PGDG.rhel9.8.noarch.rpm pgdg 0.32 32.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ddlx_15-0.32-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 15 ddlx_15 ddlx_15-0.32-1PGDG.rhel9.7.noarch.rpm pgdg 0.32 32.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ddlx_15-0.32-1PGDG.rhel9.7.noarch.rpm
 @ el9.aarch64 15 ddlx_15 ddlx_15-0.30-5PGDG.rhel9.9.noarch.rpm pgdg 0.30 31.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ddlx_15-0.30-5PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 15 ddlx_15 ddlx_15-0.30-5PGDG.rhel9.8.noarch.rpm pgdg 0.30 31.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ddlx_15-0.30-5PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 15 ddlx_15 ddlx_15-0.30-5PGDG.rhel9.7.noarch.rpm pgdg 0.30 31.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ddlx_15-0.30-5PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 15 ddlx_15 ddlx_15-0.30-2PGDG.rhel9.8.noarch.rpm pgdg 0.30 31.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ddlx_15-0.30-2PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 15 ddlx_15 ddlx_15-0.30-1PGDG.rhel9.noarch.rpm pgdg 0.30 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ddlx_15-0.30-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 15 ddlx_15 ddlx_15-0.29-1PGDG.rhel9.noarch.rpm pgdg 0.29 30.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ddlx_15-0.29-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 15 ddlx_15 ddlx_15-0.27-1PGDG.rhel9.noarch.rpm pgdg 0.27 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ddlx_15-0.27-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 15 ddlx_15 ddlx_15-0.26-1PGDG.rhel9.noarch.rpm pgdg 0.26 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ddlx_15-0.26-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 15 ddlx_15 ddlx_15-0.24-1PGDG.rhel9.noarch.rpm pgdg 0.24 28.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ddlx_15-0.24-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 15 ddlx_15 ddlx_15-0.23-1.rhel9.noarch.rpm pgdg 0.23 28.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ddlx_15-0.23-1.rhel9.noarch.rpm
+@ el9.aarch64 15 ddlx_15 ddlx_15-0.22-1.rhel9.noarch.rpm pgdg 0.22 28.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/ddlx_15-0.22-1.rhel9.noarch.rpm
 @ el10.x86_64 15 ddlx_15 ddlx_15-0.32-1PGSTY.el10.noarch.rpm pigsty 0.32 31.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/ddlx_15-0.32-1PGSTY.el10.noarch.rpm
 @ el10.x86_64 15 ddlx_15 ddlx_15-0.32-1PGDG.rhel10.3.noarch.rpm pgdg 0.32 32.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/ddlx_15-0.32-1PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 15 ddlx_15 ddlx_15-0.32-1PGDG.rhel10.2.noarch.rpm pgdg 0.32 32.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/ddlx_15-0.32-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 15 ddlx_15 ddlx_15-0.32-1PGDG.rhel10.1.noarch.rpm pgdg 0.32 32.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/ddlx_15-0.32-1PGDG.rhel10.1.noarch.rpm
 @ el10.x86_64 15 ddlx_15 ddlx_15-0.30-5PGDG.rhel10.3.noarch.rpm pgdg 0.30 32.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/ddlx_15-0.30-5PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 15 ddlx_15 ddlx_15-0.30-5PGDG.rhel10.2.noarch.rpm pgdg 0.30 32.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/ddlx_15-0.30-5PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 15 ddlx_15 ddlx_15-0.30-5PGDG.rhel10.1.noarch.rpm pgdg 0.30 32.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/ddlx_15-0.30-5PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 15 ddlx_15 ddlx_15-0.30-2PGDG.rhel10.2.noarch.rpm pgdg 0.30 31.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/ddlx_15-0.30-2PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 15 ddlx_15 ddlx_15-0.30-1PGDG.rhel10.noarch.rpm pgdg 0.30 32.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/ddlx_15-0.30-1PGDG.rhel10.noarch.rpm
+@ el10.x86_64 15 ddlx_15 ddlx_15-0.29-1PGDG.rhel10.noarch.rpm pgdg 0.29 31.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/ddlx_15-0.29-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 15 ddlx_15 ddlx_15-0.32-1PGSTY.el10.noarch.rpm pigsty 0.32 31.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/ddlx_15-0.32-1PGSTY.el10.noarch.rpm
 @ el10.aarch64 15 ddlx_15 ddlx_15-0.32-1PGDG.rhel10.3.noarch.rpm pgdg 0.32 32.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/ddlx_15-0.32-1PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 15 ddlx_15 ddlx_15-0.32-1PGDG.rhel10.2.noarch.rpm pgdg 0.32 32.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/ddlx_15-0.32-1PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 15 ddlx_15 ddlx_15-0.32-1PGDG.rhel10.1.noarch.rpm pgdg 0.32 32.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/ddlx_15-0.32-1PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 15 ddlx_15 ddlx_15-0.30-5PGDG.rhel10.3.noarch.rpm pgdg 0.30 32.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/ddlx_15-0.30-5PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 15 ddlx_15 ddlx_15-0.30-5PGDG.rhel10.2.noarch.rpm pgdg 0.30 32.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/ddlx_15-0.30-5PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 15 ddlx_15 ddlx_15-0.30-5PGDG.rhel10.1.noarch.rpm pgdg 0.30 32.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/ddlx_15-0.30-5PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 15 ddlx_15 ddlx_15-0.30-2PGDG.rhel10.2.noarch.rpm pgdg 0.30 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/ddlx_15-0.30-2PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 15 ddlx_15 ddlx_15-0.30-1PGDG.rhel10.noarch.rpm pgdg 0.30 32.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/ddlx_15-0.30-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 15 ddlx_15 ddlx_15-0.29-1PGDG.rhel10.noarch.rpm pgdg 0.29 31.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/ddlx_15-0.29-1PGDG.rhel10.noarch.rpm
@@ -301,7 +414,7 @@ apt install -y postgresql-15-ddlx   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION ddlx;
+CREATE EXTENSION "ddlx";
 ```
 
 

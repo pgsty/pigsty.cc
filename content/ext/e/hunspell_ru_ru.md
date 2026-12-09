@@ -75,6 +75,84 @@ weight: 2288
 | u24.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
 | u26.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
 | u26.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
+@ el9.x86_64 19 hunspell_19 hunspell_19-1.0-1PGSTY.el9.noarch.rpm pigsty 1.0 5.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/hunspell_19-1.0-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 19 hunspell_19 hunspell_19-1.0-1PGSTY.el9.noarch.rpm pigsty 1.0 5.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/hunspell_19-1.0-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 19 hunspell_19 hunspell_19-1.0-1PGSTY.el10.noarch.rpm pigsty 1.0 5.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/hunspell_19-1.0-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 19 hunspell_19 hunspell_19-1.0-1PGSTY.el10.noarch.rpm pigsty 1.0 5.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/hunspell_19-1.0-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 19 postgresql-19-hunspell postgresql-19-hunspell_1.0-1PGSTY~bookworm_all.deb pigsty 1.0 4.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hunspell/postgresql-19-hunspell_1.0-1PGSTY~bookworm_all.deb
+@ d12.aarch64 19 postgresql-19-hunspell postgresql-19-hunspell_1.0-1PGSTY~bookworm_all.deb pigsty 1.0 4.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hunspell/postgresql-19-hunspell_1.0-1PGSTY~bookworm_all.deb
+@ d13.x86_64 19 postgresql-19-hunspell postgresql-19-hunspell_1.0-1PGSTY~trixie_all.deb pigsty 1.0 4.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hunspell/postgresql-19-hunspell_1.0-1PGSTY~trixie_all.deb
+@ d13.aarch64 19 postgresql-19-hunspell postgresql-19-hunspell_1.0-1PGSTY~trixie_all.deb pigsty 1.0 4.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hunspell/postgresql-19-hunspell_1.0-1PGSTY~trixie_all.deb
+@ u22.x86_64 19 postgresql-19-hunspell postgresql-19-hunspell_1.0-1PGSTY~jammy_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hunspell/postgresql-19-hunspell_1.0-1PGSTY~jammy_all.deb
+@ u22.aarch64 19 postgresql-19-hunspell postgresql-19-hunspell_1.0-1PGSTY~jammy_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hunspell/postgresql-19-hunspell_1.0-1PGSTY~jammy_all.deb
+@ u24.x86_64 19 postgresql-19-hunspell postgresql-19-hunspell_1.0-1PGSTY~noble_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hunspell/postgresql-19-hunspell_1.0-1PGSTY~noble_all.deb
+@ u24.aarch64 19 postgresql-19-hunspell postgresql-19-hunspell_1.0-1PGSTY~noble_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hunspell/postgresql-19-hunspell_1.0-1PGSTY~noble_all.deb
+@ u26.x86_64 19 postgresql-19-hunspell postgresql-19-hunspell_1.0-1PGSTY~resolute_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hunspell/postgresql-19-hunspell_1.0-1PGSTY~resolute_all.deb
+@ u26.aarch64 19 postgresql-19-hunspell postgresql-19-hunspell_1.0-1PGSTY~resolute_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hunspell/postgresql-19-hunspell_1.0-1PGSTY~resolute_all.deb
+@ el8.x86_64 18 hunspell_18 hunspell_18-1.0-1PGSTY.el8.noarch.rpm pigsty 1.0 5.9MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/hunspell_18-1.0-1PGSTY.el8.noarch.rpm
+@ el8.aarch64 18 hunspell_18 hunspell_18-1.0-1PGSTY.el8.noarch.rpm pigsty 1.0 5.9MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/hunspell_18-1.0-1PGSTY.el8.noarch.rpm
+@ el9.x86_64 18 hunspell_18 hunspell_18-1.0-1PGSTY.el9.noarch.rpm pigsty 1.0 5.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/hunspell_18-1.0-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 18 hunspell_18 hunspell_18-1.0-1PGSTY.el9.noarch.rpm pigsty 1.0 5.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/hunspell_18-1.0-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 18 hunspell_18 hunspell_18-1.0-1PGSTY.el10.noarch.rpm pigsty 1.0 5.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/hunspell_18-1.0-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 18 hunspell_18 hunspell_18-1.0-1PGSTY.el10.noarch.rpm pigsty 1.0 5.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/hunspell_18-1.0-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 18 postgresql-18-hunspell postgresql-18-hunspell_1.0-1PGSTY~bookworm_all.deb pigsty 1.0 4.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hunspell/postgresql-18-hunspell_1.0-1PGSTY~bookworm_all.deb
+@ d12.aarch64 18 postgresql-18-hunspell postgresql-18-hunspell_1.0-1PGSTY~bookworm_all.deb pigsty 1.0 4.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hunspell/postgresql-18-hunspell_1.0-1PGSTY~bookworm_all.deb
+@ d13.x86_64 18 postgresql-18-hunspell postgresql-18-hunspell_1.0-1PGSTY~trixie_all.deb pigsty 1.0 4.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hunspell/postgresql-18-hunspell_1.0-1PGSTY~trixie_all.deb
+@ d13.aarch64 18 postgresql-18-hunspell postgresql-18-hunspell_1.0-1PGSTY~trixie_all.deb pigsty 1.0 4.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hunspell/postgresql-18-hunspell_1.0-1PGSTY~trixie_all.deb
+@ u22.x86_64 18 postgresql-18-hunspell postgresql-18-hunspell_1.0-1PGSTY~jammy_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hunspell/postgresql-18-hunspell_1.0-1PGSTY~jammy_all.deb
+@ u22.aarch64 18 postgresql-18-hunspell postgresql-18-hunspell_1.0-1PGSTY~jammy_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hunspell/postgresql-18-hunspell_1.0-1PGSTY~jammy_all.deb
+@ u24.x86_64 18 postgresql-18-hunspell postgresql-18-hunspell_1.0-1PGSTY~noble_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hunspell/postgresql-18-hunspell_1.0-1PGSTY~noble_all.deb
+@ u24.aarch64 18 postgresql-18-hunspell postgresql-18-hunspell_1.0-1PGSTY~noble_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hunspell/postgresql-18-hunspell_1.0-1PGSTY~noble_all.deb
+@ u26.x86_64 18 postgresql-18-hunspell postgresql-18-hunspell_1.0-1PGSTY~resolute_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hunspell/postgresql-18-hunspell_1.0-1PGSTY~resolute_all.deb
+@ u26.aarch64 18 postgresql-18-hunspell postgresql-18-hunspell_1.0-1PGSTY~resolute_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hunspell/postgresql-18-hunspell_1.0-1PGSTY~resolute_all.deb
+@ el8.x86_64 17 hunspell_17 hunspell_17-1.0-1PGSTY.el8.noarch.rpm pigsty 1.0 5.9MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/hunspell_17-1.0-1PGSTY.el8.noarch.rpm
+@ el8.aarch64 17 hunspell_17 hunspell_17-1.0-1PGSTY.el8.noarch.rpm pigsty 1.0 5.9MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/hunspell_17-1.0-1PGSTY.el8.noarch.rpm
+@ el9.x86_64 17 hunspell_17 hunspell_17-1.0-1PGSTY.el9.noarch.rpm pigsty 1.0 5.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/hunspell_17-1.0-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 17 hunspell_17 hunspell_17-1.0-1PGSTY.el9.noarch.rpm pigsty 1.0 5.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/hunspell_17-1.0-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 17 hunspell_17 hunspell_17-1.0-1PGSTY.el10.noarch.rpm pigsty 1.0 5.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/hunspell_17-1.0-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 17 hunspell_17 hunspell_17-1.0-1PGSTY.el10.noarch.rpm pigsty 1.0 5.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/hunspell_17-1.0-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 17 postgresql-17-hunspell postgresql-17-hunspell_1.0-1PGSTY~bookworm_all.deb pigsty 1.0 4.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hunspell/postgresql-17-hunspell_1.0-1PGSTY~bookworm_all.deb
+@ d12.aarch64 17 postgresql-17-hunspell postgresql-17-hunspell_1.0-1PGSTY~bookworm_all.deb pigsty 1.0 4.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hunspell/postgresql-17-hunspell_1.0-1PGSTY~bookworm_all.deb
+@ d13.x86_64 17 postgresql-17-hunspell postgresql-17-hunspell_1.0-1PGSTY~trixie_all.deb pigsty 1.0 4.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hunspell/postgresql-17-hunspell_1.0-1PGSTY~trixie_all.deb
+@ d13.aarch64 17 postgresql-17-hunspell postgresql-17-hunspell_1.0-1PGSTY~trixie_all.deb pigsty 1.0 4.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hunspell/postgresql-17-hunspell_1.0-1PGSTY~trixie_all.deb
+@ u22.x86_64 17 postgresql-17-hunspell postgresql-17-hunspell_1.0-1PGSTY~jammy_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hunspell/postgresql-17-hunspell_1.0-1PGSTY~jammy_all.deb
+@ u22.aarch64 17 postgresql-17-hunspell postgresql-17-hunspell_1.0-1PGSTY~jammy_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hunspell/postgresql-17-hunspell_1.0-1PGSTY~jammy_all.deb
+@ u24.x86_64 17 postgresql-17-hunspell postgresql-17-hunspell_1.0-1PGSTY~noble_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hunspell/postgresql-17-hunspell_1.0-1PGSTY~noble_all.deb
+@ u24.aarch64 17 postgresql-17-hunspell postgresql-17-hunspell_1.0-1PGSTY~noble_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hunspell/postgresql-17-hunspell_1.0-1PGSTY~noble_all.deb
+@ u26.x86_64 17 postgresql-17-hunspell postgresql-17-hunspell_1.0-1PGSTY~resolute_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hunspell/postgresql-17-hunspell_1.0-1PGSTY~resolute_all.deb
+@ u26.aarch64 17 postgresql-17-hunspell postgresql-17-hunspell_1.0-1PGSTY~resolute_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hunspell/postgresql-17-hunspell_1.0-1PGSTY~resolute_all.deb
+@ el8.x86_64 16 hunspell_16 hunspell_16-1.0-1PGSTY.el8.noarch.rpm pigsty 1.0 5.9MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/hunspell_16-1.0-1PGSTY.el8.noarch.rpm
+@ el8.aarch64 16 hunspell_16 hunspell_16-1.0-1PGSTY.el8.noarch.rpm pigsty 1.0 5.9MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/hunspell_16-1.0-1PGSTY.el8.noarch.rpm
+@ el9.x86_64 16 hunspell_16 hunspell_16-1.0-1PGSTY.el9.noarch.rpm pigsty 1.0 5.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/hunspell_16-1.0-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 16 hunspell_16 hunspell_16-1.0-1PGSTY.el9.noarch.rpm pigsty 1.0 5.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/hunspell_16-1.0-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 16 hunspell_16 hunspell_16-1.0-1PGSTY.el10.noarch.rpm pigsty 1.0 5.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/hunspell_16-1.0-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 16 hunspell_16 hunspell_16-1.0-1PGSTY.el10.noarch.rpm pigsty 1.0 5.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/hunspell_16-1.0-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 16 postgresql-16-hunspell postgresql-16-hunspell_1.0-1PGSTY~bookworm_all.deb pigsty 1.0 4.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hunspell/postgresql-16-hunspell_1.0-1PGSTY~bookworm_all.deb
+@ d12.aarch64 16 postgresql-16-hunspell postgresql-16-hunspell_1.0-1PGSTY~bookworm_all.deb pigsty 1.0 4.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hunspell/postgresql-16-hunspell_1.0-1PGSTY~bookworm_all.deb
+@ d13.x86_64 16 postgresql-16-hunspell postgresql-16-hunspell_1.0-1PGSTY~trixie_all.deb pigsty 1.0 4.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hunspell/postgresql-16-hunspell_1.0-1PGSTY~trixie_all.deb
+@ d13.aarch64 16 postgresql-16-hunspell postgresql-16-hunspell_1.0-1PGSTY~trixie_all.deb pigsty 1.0 4.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hunspell/postgresql-16-hunspell_1.0-1PGSTY~trixie_all.deb
+@ u22.x86_64 16 postgresql-16-hunspell postgresql-16-hunspell_1.0-1PGSTY~jammy_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hunspell/postgresql-16-hunspell_1.0-1PGSTY~jammy_all.deb
+@ u22.aarch64 16 postgresql-16-hunspell postgresql-16-hunspell_1.0-1PGSTY~jammy_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hunspell/postgresql-16-hunspell_1.0-1PGSTY~jammy_all.deb
+@ u24.x86_64 16 postgresql-16-hunspell postgresql-16-hunspell_1.0-1PGSTY~noble_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hunspell/postgresql-16-hunspell_1.0-1PGSTY~noble_all.deb
+@ u24.aarch64 16 postgresql-16-hunspell postgresql-16-hunspell_1.0-1PGSTY~noble_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hunspell/postgresql-16-hunspell_1.0-1PGSTY~noble_all.deb
+@ u26.x86_64 16 postgresql-16-hunspell postgresql-16-hunspell_1.0-1PGSTY~resolute_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hunspell/postgresql-16-hunspell_1.0-1PGSTY~resolute_all.deb
+@ u26.aarch64 16 postgresql-16-hunspell postgresql-16-hunspell_1.0-1PGSTY~resolute_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hunspell/postgresql-16-hunspell_1.0-1PGSTY~resolute_all.deb
+@ el8.x86_64 15 hunspell_15 hunspell_15-1.0-1PGSTY.el8.noarch.rpm pigsty 1.0 5.9MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/hunspell_15-1.0-1PGSTY.el8.noarch.rpm
+@ el8.aarch64 15 hunspell_15 hunspell_15-1.0-1PGSTY.el8.noarch.rpm pigsty 1.0 5.9MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/hunspell_15-1.0-1PGSTY.el8.noarch.rpm
+@ el9.x86_64 15 hunspell_15 hunspell_15-1.0-1PGSTY.el9.noarch.rpm pigsty 1.0 5.2MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/hunspell_15-1.0-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 15 hunspell_15 hunspell_15-1.0-1PGSTY.el9.noarch.rpm pigsty 1.0 5.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/hunspell_15-1.0-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 15 hunspell_15 hunspell_15-1.0-1PGSTY.el10.noarch.rpm pigsty 1.0 5.2MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/hunspell_15-1.0-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 15 hunspell_15 hunspell_15-1.0-1PGSTY.el10.noarch.rpm pigsty 1.0 5.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/hunspell_15-1.0-1PGSTY.el10.noarch.rpm
+@ d12.x86_64 15 postgresql-15-hunspell postgresql-15-hunspell_1.0-1PGSTY~bookworm_all.deb pigsty 1.0 4.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hunspell/postgresql-15-hunspell_1.0-1PGSTY~bookworm_all.deb
+@ d12.aarch64 15 postgresql-15-hunspell postgresql-15-hunspell_1.0-1PGSTY~bookworm_all.deb pigsty 1.0 4.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hunspell/postgresql-15-hunspell_1.0-1PGSTY~bookworm_all.deb
+@ d13.x86_64 15 postgresql-15-hunspell postgresql-15-hunspell_1.0-1PGSTY~trixie_all.deb pigsty 1.0 4.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hunspell/postgresql-15-hunspell_1.0-1PGSTY~trixie_all.deb
+@ d13.aarch64 15 postgresql-15-hunspell postgresql-15-hunspell_1.0-1PGSTY~trixie_all.deb pigsty 1.0 4.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hunspell/postgresql-15-hunspell_1.0-1PGSTY~trixie_all.deb
+@ u22.x86_64 15 postgresql-15-hunspell postgresql-15-hunspell_1.0-1PGSTY~jammy_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hunspell/postgresql-15-hunspell_1.0-1PGSTY~jammy_all.deb
+@ u22.aarch64 15 postgresql-15-hunspell postgresql-15-hunspell_1.0-1PGSTY~jammy_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hunspell/postgresql-15-hunspell_1.0-1PGSTY~jammy_all.deb
+@ u24.x86_64 15 postgresql-15-hunspell postgresql-15-hunspell_1.0-1PGSTY~noble_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hunspell/postgresql-15-hunspell_1.0-1PGSTY~noble_all.deb
+@ u24.aarch64 15 postgresql-15-hunspell postgresql-15-hunspell_1.0-1PGSTY~noble_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hunspell/postgresql-15-hunspell_1.0-1PGSTY~noble_all.deb
+@ u26.x86_64 15 postgresql-15-hunspell postgresql-15-hunspell_1.0-1PGSTY~resolute_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hunspell/postgresql-15-hunspell_1.0-1PGSTY~resolute_all.deb
+@ u26.aarch64 15 postgresql-15-hunspell postgresql-15-hunspell_1.0-1PGSTY~resolute_all.deb pigsty 1.0 5.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hunspell/postgresql-15-hunspell_1.0-1PGSTY~resolute_all.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -128,7 +206,7 @@ apt install -y postgresql-15-hunspell   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION hunspell_ru_ru;
+CREATE EXTENSION "hunspell_ru_ru";
 ```
 
 

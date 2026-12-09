@@ -46,7 +46,7 @@ weight: 2390
 > **提示**：这是 PostgreSQL 内核自带的 contrib 扩展
 
 ```sql
-CREATE EXTENSION pg_trgm;
+CREATE EXTENSION "pg_trgm";
 ```
 
 

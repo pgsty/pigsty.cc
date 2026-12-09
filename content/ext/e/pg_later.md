@@ -197,14 +197,14 @@ apt install -y postgresql-15-pg-later   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pg_later';
+shared_preload_libraries = 'pg_later'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_later CASCADE;  -- 依赖: pgmq
+CREATE EXTENSION "pg_later" CASCADE;  -- 依赖: pgmq
 ```
 
 ## 用法

@@ -197,7 +197,7 @@ apt install -y postgresql-15-pgcozy   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pgcozy CASCADE;  -- 依赖: pg_buffercache, pg_prewarm
+CREATE EXTENSION "pgcozy" CASCADE;  -- 依赖: pg_buffercache, pg_prewarm
 ```
 
 

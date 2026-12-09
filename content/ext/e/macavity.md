@@ -177,7 +177,7 @@ apt install -y postgresql-16-macavity   # PG 16
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION macavity;
+CREATE EXTENSION "macavity";
 ```
 
 ## 用法

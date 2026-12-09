@@ -46,7 +46,7 @@ weight: 6910
 > **提示**：这是 PostgreSQL 内核自带的 contrib 扩展
 
 ```sql
-CREATE EXTENSION pgrowlocks;
+CREATE EXTENSION "pgrowlocks";
 ```
 
 

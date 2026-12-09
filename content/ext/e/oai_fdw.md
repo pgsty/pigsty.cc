@@ -200,7 +200,7 @@ apt install -y postgresql-15-oai-fdw   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION oai_fdw;
+CREATE EXTENSION "oai_fdw";
 ```
 
 ## 用法

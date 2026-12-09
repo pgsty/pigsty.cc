@@ -200,7 +200,7 @@ apt install -y postgresql-15-pg4ml   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg4ml CASCADE;  -- 依赖: plpgsql, tablefunc, cube, plpython3u
+CREATE EXTENSION "pg4ml" CASCADE;  -- 依赖: plpgsql, tablefunc, cube, plpython3u
 ```
 
 

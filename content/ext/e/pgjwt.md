@@ -197,7 +197,7 @@ apt install -y postgresql-15-pgjwt   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pgjwt CASCADE;  -- 依赖: pgcrypto
+CREATE EXTENSION "pgjwt" CASCADE;  -- 依赖: pgcrypto
 ```
 
 

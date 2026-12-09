@@ -11,10 +11,10 @@ weight: 2330
     <div class="ext-card__title">https://codeberg.org/gregburd/pg_tre</div>
     <div class="ext-card__desc">https://codeberg.org/gregburd/pg_tre</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_tre-4.6.6.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_tre-4.6.7.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">pg_tre-4.6.6.tar.gz</div>
-    <div class="ext-card__desc">pg_tre-4.6.6.tar.gz</div>
+    <div class="ext-card__title">pg_tre-4.6.7.tar.gz</div>
+    <div class="ext-card__desc">pg_tre-4.6.7.tar.gz</div>
   </a>
 </div>
 
@@ -25,7 +25,7 @@ weight: 2330
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`pg_tre`**](/ext/e/pg_tre) | `4.6.6` | <a class="ext-badge ext-badge--cate fts" href="/ext/cate/fts">FTS</a> | <a class="ext-badge ext-badge--license mit" href="/ext/license#mit">MIT</a> | <a class="ext-badge ext-badge--lang c" href="/ext/language#c">C</a> |
+| [**`pg_tre`**](/ext/e/pg_tre) | `4.6.7` | <a class="ext-badge ext-badge--cate fts" href="/ext/cate/fts">FTS</a> | <a class="ext-badge ext-badge--license mit" href="/ext/license#mit">MIT</a> | <a class="ext-badge ext-badge--lang c" href="/ext/language#c">C</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -45,76 +45,76 @@ weight: 2330
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `4.6.6` | {{< pgvers "19,18,17" >}} | `pg_tre` | - |
-| [**RPM**](/ext/rpm#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `4.6.6` | {{< pgvers "19,18,17" >}} | `pg_tre_$v` | - |
-| [**DEB**](/ext/deb#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `4.6.6` | {{< pgvers "19,18,17" >}} | `postgresql-$v-pg-tre` | - |
+| [**EXT**](/ext/list#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `4.6.7` | {{< pgvers "19,18,17" >}} | `pg_tre` | - |
+| [**RPM**](/ext/rpm#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `4.6.7` | {{< pgvers "19,18,17" >}} | `pg_tre_$v` | - |
+| [**DEB**](/ext/deb#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `4.6.7` | {{< pgvers "19,18,17" >}} | `postgresql-$v-pg-tre` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
 | **OS / PG** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 4.6.5 1 | AVAIL PIGSTY 4.6.5 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 4.6.5 1 | AVAIL PIGSTY 4.6.5 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| el9.x86_64 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| el9.aarch64 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| el10.x86_64 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| el10.aarch64 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d12.x86_64 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d12.aarch64 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d13.x86_64 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| d13.aarch64 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u22.x86_64 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u22.aarch64 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u24.x86_64 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u24.aarch64 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u26.x86_64 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-| u26.aarch64 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | AVAIL PIGSTY 4.6.6 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
-@ el9.x86_64 19 pg_tre_19 pg_tre_19-4.6.6-1PGSTY.el9.x86_64.rpm pigsty 4.6.6 576.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_tre_19-4.6.6-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 19 pg_tre_19 pg_tre_19-4.6.6-1PGSTY.el9.aarch64.rpm pigsty 4.6.6 568.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_tre_19-4.6.6-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 19 pg_tre_19 pg_tre_19-4.6.6-1PGSTY.el10.x86_64.rpm pigsty 4.6.6 586.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_tre_19-4.6.6-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 19 pg_tre_19 pg_tre_19-4.6.6-1PGSTY.el10.aarch64.rpm pigsty 4.6.6 576.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_tre_19-4.6.6-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 19 postgresql-19-pg-tre postgresql-19-pg-tre_4.6.6-1PGSTY~bookworm_amd64.deb pigsty 4.6.6 601.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.6-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 19 postgresql-19-pg-tre postgresql-19-pg-tre_4.6.6-1PGSTY~bookworm_arm64.deb pigsty 4.6.6 578.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.6-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 19 postgresql-19-pg-tre postgresql-19-pg-tre_4.6.6-1PGSTY~trixie_amd64.deb pigsty 4.6.6 603.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.6-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 19 postgresql-19-pg-tre postgresql-19-pg-tre_4.6.6-1PGSTY~trixie_arm64.deb pigsty 4.6.6 581.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.6-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 19 postgresql-19-pg-tre postgresql-19-pg-tre_4.6.6-1PGSTY~jammy_amd64.deb pigsty 4.6.6 599.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.6-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 19 postgresql-19-pg-tre postgresql-19-pg-tre_4.6.6-1PGSTY~jammy_arm64.deb pigsty 4.6.6 587.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.6-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 19 postgresql-19-pg-tre postgresql-19-pg-tre_4.6.6-1PGSTY~noble_amd64.deb pigsty 4.6.6 590.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.6-1PGSTY~noble_amd64.deb
-@ u24.aarch64 19 postgresql-19-pg-tre postgresql-19-pg-tre_4.6.6-1PGSTY~noble_arm64.deb pigsty 4.6.6 580.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.6-1PGSTY~noble_arm64.deb
-@ u26.x86_64 19 postgresql-19-pg-tre postgresql-19-pg-tre_4.6.6-1PGSTY~resolute_amd64.deb pigsty 4.6.6 586.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.6-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 19 postgresql-19-pg-tre postgresql-19-pg-tre_4.6.6-1PGSTY~resolute_arm64.deb pigsty 4.6.6 573.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.6-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 18 pg_tre_18 pg_tre_18-4.6.5-1PGSTY.el8.x86_64.rpm pigsty 4.6.5 621.3KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_tre_18-4.6.5-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 18 pg_tre_18 pg_tre_18-4.6.5-1PGSTY.el8.aarch64.rpm pigsty 4.6.5 599.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_tre_18-4.6.5-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_tre_18 pg_tre_18-4.6.6-1PGSTY.el9.x86_64.rpm pigsty 4.6.6 578.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_tre_18-4.6.6-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_tre_18 pg_tre_18-4.6.6-1PGSTY.el9.aarch64.rpm pigsty 4.6.6 569.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_tre_18-4.6.6-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_tre_18 pg_tre_18-4.6.6-1PGSTY.el10.x86_64.rpm pigsty 4.6.6 588.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_tre_18-4.6.6-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_tre_18 pg_tre_18-4.6.6-1PGSTY.el10.aarch64.rpm pigsty 4.6.6 577.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_tre_18-4.6.6-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-tre postgresql-18-pg-tre_4.6.6-1PGSTY~bookworm_amd64.deb pigsty 4.6.6 602.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.6-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-tre postgresql-18-pg-tre_4.6.6-1PGSTY~bookworm_arm64.deb pigsty 4.6.6 579.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.6-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-tre postgresql-18-pg-tre_4.6.6-1PGSTY~trixie_amd64.deb pigsty 4.6.6 605.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.6-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-tre postgresql-18-pg-tre_4.6.6-1PGSTY~trixie_arm64.deb pigsty 4.6.6 583.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.6-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-tre postgresql-18-pg-tre_4.6.6-1PGSTY~jammy_amd64.deb pigsty 4.6.6 600.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.6-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-tre postgresql-18-pg-tre_4.6.6-1PGSTY~jammy_arm64.deb pigsty 4.6.6 587.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.6-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-tre postgresql-18-pg-tre_4.6.6-1PGSTY~noble_amd64.deb pigsty 4.6.6 592.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.6-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-tre postgresql-18-pg-tre_4.6.6-1PGSTY~noble_arm64.deb pigsty 4.6.6 581.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.6-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-tre postgresql-18-pg-tre_4.6.6-1PGSTY~resolute_amd64.deb pigsty 4.6.6 588.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.6-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-tre postgresql-18-pg-tre_4.6.6-1PGSTY~resolute_arm64.deb pigsty 4.6.6 575.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.6-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 17 pg_tre_17 pg_tre_17-4.6.5-1PGSTY.el8.x86_64.rpm pigsty 4.6.5 622.0KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_tre_17-4.6.5-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 17 pg_tre_17 pg_tre_17-4.6.5-1PGSTY.el8.aarch64.rpm pigsty 4.6.5 599.9KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_tre_17-4.6.5-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_tre_17 pg_tre_17-4.6.6-1PGSTY.el9.x86_64.rpm pigsty 4.6.6 579.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_tre_17-4.6.6-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_tre_17 pg_tre_17-4.6.6-1PGSTY.el9.aarch64.rpm pigsty 4.6.6 570.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_tre_17-4.6.6-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_tre_17 pg_tre_17-4.6.6-1PGSTY.el10.x86_64.rpm pigsty 4.6.6 589.4KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_tre_17-4.6.6-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_tre_17 pg_tre_17-4.6.6-1PGSTY.el10.aarch64.rpm pigsty 4.6.6 578.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_tre_17-4.6.6-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-tre postgresql-17-pg-tre_4.6.6-1PGSTY~bookworm_amd64.deb pigsty 4.6.6 603.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.6-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-tre postgresql-17-pg-tre_4.6.6-1PGSTY~bookworm_arm64.deb pigsty 4.6.6 579.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.6-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-tre postgresql-17-pg-tre_4.6.6-1PGSTY~trixie_amd64.deb pigsty 4.6.6 605.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.6-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-tre postgresql-17-pg-tre_4.6.6-1PGSTY~trixie_arm64.deb pigsty 4.6.6 584.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.6-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-tre postgresql-17-pg-tre_4.6.6-1PGSTY~jammy_amd64.deb pigsty 4.6.6 659.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.6-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-tre postgresql-17-pg-tre_4.6.6-1PGSTY~jammy_arm64.deb pigsty 4.6.6 642.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.6-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-tre postgresql-17-pg-tre_4.6.6-1PGSTY~noble_amd64.deb pigsty 4.6.6 593.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.6-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-tre postgresql-17-pg-tre_4.6.6-1PGSTY~noble_arm64.deb pigsty 4.6.6 582.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.6-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-tre postgresql-17-pg-tre_4.6.6-1PGSTY~resolute_amd64.deb pigsty 4.6.6 588.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.6-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-tre postgresql-17-pg-tre_4.6.6-1PGSTY~resolute_arm64.deb pigsty 4.6.6 577.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.6-1PGSTY~resolute_arm64.deb
+| el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el9.x86_64 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el9.aarch64 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el10.x86_64 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| el10.aarch64 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d12.x86_64 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d12.aarch64 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d13.x86_64 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| d13.aarch64 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u22.x86_64 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u22.aarch64 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u24.x86_64 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u24.aarch64 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u26.x86_64 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+| u26.aarch64 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | AVAIL PIGSTY 4.6.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
+@ el9.x86_64 19 pg_tre_19 pg_tre_19-4.6.7-1PGSTY.el9.x86_64.rpm pigsty 4.6.7 581.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_tre_19-4.6.7-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_tre_19 pg_tre_19-4.6.7-1PGSTY.el9.aarch64.rpm pigsty 4.6.7 572.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_tre_19-4.6.7-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_tre_19 pg_tre_19-4.6.7-1PGSTY.el10.x86_64.rpm pigsty 4.6.7 587.9KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_tre_19-4.6.7-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_tre_19 pg_tre_19-4.6.7-1PGSTY.el10.aarch64.rpm pigsty 4.6.7 577.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_tre_19-4.6.7-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-tre postgresql-19-pg-tre_4.6.7-1PGSTY~bookworm_amd64.deb pigsty 4.6.7 607.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.7-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-tre postgresql-19-pg-tre_4.6.7-1PGSTY~bookworm_arm64.deb pigsty 4.6.7 584.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.7-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-tre postgresql-19-pg-tre_4.6.7-1PGSTY~trixie_amd64.deb pigsty 4.6.7 609.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.7-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-tre postgresql-19-pg-tre_4.6.7-1PGSTY~trixie_arm64.deb pigsty 4.6.7 588.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.7-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-tre postgresql-19-pg-tre_4.6.7-1PGSTY~jammy_amd64.deb pigsty 4.6.7 604.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.7-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-tre postgresql-19-pg-tre_4.6.7-1PGSTY~jammy_arm64.deb pigsty 4.6.7 591.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.7-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-tre postgresql-19-pg-tre_4.6.7-1PGSTY~noble_amd64.deb pigsty 4.6.7 596.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.7-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-tre postgresql-19-pg-tre_4.6.7-1PGSTY~noble_arm64.deb pigsty 4.6.7 585.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.7-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-tre postgresql-19-pg-tre_4.6.7-1PGSTY~resolute_amd64.deb pigsty 4.6.7 591.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.7-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-tre postgresql-19-pg-tre_4.6.7-1PGSTY~resolute_arm64.deb pigsty 4.6.7 579.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.7-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 18 pg_tre_18 pg_tre_18-4.6.7-1PGSTY.el8.x86_64.rpm pigsty 4.6.7 624.7KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_tre_18-4.6.7-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 18 pg_tre_18 pg_tre_18-4.6.7-1PGSTY.el8.aarch64.rpm pigsty 4.6.7 606.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_tre_18-4.6.7-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 18 pg_tre_18 pg_tre_18-4.6.7-1PGSTY.el9.x86_64.rpm pigsty 4.6.7 583.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_tre_18-4.6.7-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_tre_18 pg_tre_18-4.6.7-1PGSTY.el9.aarch64.rpm pigsty 4.6.7 574.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_tre_18-4.6.7-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_tre_18 pg_tre_18-4.6.7-1PGSTY.el10.x86_64.rpm pigsty 4.6.7 589.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_tre_18-4.6.7-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_tre_18 pg_tre_18-4.6.7-1PGSTY.el10.aarch64.rpm pigsty 4.6.7 578.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_tre_18-4.6.7-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-tre postgresql-18-pg-tre_4.6.7-1PGSTY~bookworm_amd64.deb pigsty 4.6.7 608.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.7-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-tre postgresql-18-pg-tre_4.6.7-1PGSTY~bookworm_arm64.deb pigsty 4.6.7 585.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.7-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-tre postgresql-18-pg-tre_4.6.7-1PGSTY~trixie_amd64.deb pigsty 4.6.7 611.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.7-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-tre postgresql-18-pg-tre_4.6.7-1PGSTY~trixie_arm64.deb pigsty 4.6.7 588.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.7-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-tre postgresql-18-pg-tre_4.6.7-1PGSTY~jammy_amd64.deb pigsty 4.6.7 605.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.7-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-tre postgresql-18-pg-tre_4.6.7-1PGSTY~jammy_arm64.deb pigsty 4.6.7 592.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.7-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-tre postgresql-18-pg-tre_4.6.7-1PGSTY~noble_amd64.deb pigsty 4.6.7 597.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.7-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-tre postgresql-18-pg-tre_4.6.7-1PGSTY~noble_arm64.deb pigsty 4.6.7 586.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.7-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-tre postgresql-18-pg-tre_4.6.7-1PGSTY~resolute_amd64.deb pigsty 4.6.7 593.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.7-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-tre postgresql-18-pg-tre_4.6.7-1PGSTY~resolute_arm64.deb pigsty 4.6.7 580.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.7-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 17 pg_tre_17 pg_tre_17-4.6.7-1PGSTY.el8.x86_64.rpm pigsty 4.6.7 625.4KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_tre_17-4.6.7-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 17 pg_tre_17 pg_tre_17-4.6.7-1PGSTY.el8.aarch64.rpm pigsty 4.6.7 606.8KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_tre_17-4.6.7-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 17 pg_tre_17 pg_tre_17-4.6.7-1PGSTY.el9.x86_64.rpm pigsty 4.6.7 584.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_tre_17-4.6.7-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_tre_17 pg_tre_17-4.6.7-1PGSTY.el9.aarch64.rpm pigsty 4.6.7 575.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_tre_17-4.6.7-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_tre_17 pg_tre_17-4.6.7-1PGSTY.el10.x86_64.rpm pigsty 4.6.7 590.7KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_tre_17-4.6.7-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_tre_17 pg_tre_17-4.6.7-1PGSTY.el10.aarch64.rpm pigsty 4.6.7 579.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_tre_17-4.6.7-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-tre postgresql-17-pg-tre_4.6.7-1PGSTY~bookworm_amd64.deb pigsty 4.6.7 609.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.7-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-tre postgresql-17-pg-tre_4.6.7-1PGSTY~bookworm_arm64.deb pigsty 4.6.7 585.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.7-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-tre postgresql-17-pg-tre_4.6.7-1PGSTY~trixie_amd64.deb pigsty 4.6.7 612.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.7-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-tre postgresql-17-pg-tre_4.6.7-1PGSTY~trixie_arm64.deb pigsty 4.6.7 590.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.7-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-tre postgresql-17-pg-tre_4.6.7-1PGSTY~jammy_amd64.deb pigsty 4.6.7 664.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.7-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-tre postgresql-17-pg-tre_4.6.7-1PGSTY~jammy_arm64.deb pigsty 4.6.7 648.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.7-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-tre postgresql-17-pg-tre_4.6.7-1PGSTY~noble_amd64.deb pigsty 4.6.7 599.0KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.7-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-tre postgresql-17-pg-tre_4.6.7-1PGSTY~noble_arm64.deb pigsty 4.6.7 588.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.7-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-tre postgresql-17-pg-tre_4.6.7-1PGSTY~resolute_amd64.deb pigsty 4.6.7 593.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.7-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-tre postgresql-17-pg-tre_4.6.7-1PGSTY~resolute_arm64.deb pigsty 4.6.7 581.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.7-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -162,13 +162,16 @@ apt install -y postgresql-17-pg-tre   # PG 17
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_tre;
+CREATE EXTENSION "pg_tre";
 ```
 
 ## 用法
 
 来源：
 
+- [CHANGELOG.md](https://api.pgxn.org/src/pg_tre/pg_tre-4.6.7/CHANGELOG.md)
+- [pg_tre.control](https://api.pgxn.org/src/pg_tre/pg_tre-4.6.7/pg_tre.control)
+- [pg_tre--4.6.6--4.6.7.sql](https://api.pgxn.org/src/pg_tre/pg_tre-4.6.7/sql/pg_tre--4.6.6--4.6.7.sql)
 - [README.md](https://api.pgxn.org/src/pg_tre/pg_tre-4.6.6/README.md)
 - [pg_tre.control](https://api.pgxn.org/src/pg_tre/pg_tre-4.6.6/pg_tre.control)
 - [CHANGELOG.md](https://api.pgxn.org/src/pg_tre/pg_tre-4.6.6/CHANGELOG.md)
@@ -188,7 +191,7 @@ CREATE EXTENSION pg_tre;
 - [.github/workflows/ci.yml](https://api.pgxn.org/src/pg_tre/pg_tre-4.6.2/.github/workflows/ci.yml)
 - [库初始化](https://api.pgxn.org/src/pg_tre/pg_tre-4.6.2/src/module.c)
 
-`pg_tre` 4.6.6 提供 `tre` 原生索引访问方法，对文本执行近似正则表达式匹配。上游支持 PostgreSQL 17–19。它利用码点三元组与倒排表缩小候选范围，再到堆表核对匹配。适合需要显式编辑代价的容错标识符、日志消息与词法模式检索。
+`pg_tre` 4.6.7 提供 `tre` 原生索引访问方法，对文本执行近似正则表达式匹配。上游支持 PostgreSQL 17–19。它利用码点三元组与倒排表缩小候选范围，再到堆表核对匹配。适合需要显式编辑代价的容错标识符、日志消息与词法模式检索。
 
 ### 启用与查询
 
@@ -277,3 +280,7 @@ SELECT E'a\nfoo' %~~ tre_pattern('(?n)^foo', 0) AS line_start,
 ### 4.6.6 修复重复字符类漏行
 
 4.6.0 至 4.6.5 在字符类位于重复表达式中时可能遗漏匹配行，例如 `a[bc]{2,5}d`。被索引提前排除的行不会进入堆表复核。4.6.6 修复了查询时的提取逻辑，磁盘格式不变，无需 REINDEX。安装匹配的文件后，执行 `ALTER EXTENSION pg_tre UPDATE TO '4.6.6';`。
+
+### 升级到 4.6.7
+
+本版更新内置的 sparsemap 实现以及 PostgreSQL 19 的构建与 CI 覆盖。安装匹配文件后执行 `ALTER EXTENSION pg_tre UPDATE TO '4.6.7'`。4.6.6 至 4.6.7 的磁盘格式未变，无需新增 REINDEX 操作。跨更早的格式版本仍应遵循上述重建要求。

@@ -197,7 +197,7 @@ apt install -y postgresql-15-typeid   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION typeid;
+CREATE EXTENSION "typeid";
 ```
 
 

@@ -55,10 +55,10 @@ weight: 3510
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 0.43.0 6 | AVAIL PGDG 0.43.0 6 | AVAIL PGDG 0.43.0 6 | AVAIL PGDG 0.43.0 8 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 0.43.0 6 | AVAIL PGDG 0.43.0 6 | AVAIL PGDG 0.43.0 6 | AVAIL PGDG 0.43.0 7 |
-| el9.x86_64 | AVAIL PGDG 0.43.0 1 | AVAIL PGDG 0.43.0 2 | AVAIL PGDG 0.43.0 2 | AVAIL PGDG 0.43.0 2 | AVAIL PGDG 0.43.0 2 |
-| el9.aarch64 | AVAIL PGDG 0.43.0 1 | AVAIL PGDG 0.43.0 2 | AVAIL PGDG 0.43.0 2 | AVAIL PGDG 0.43.0 2 | AVAIL PGDG 0.43.0 2 |
-| el10.x86_64 | AVAIL PGDG 0.43.0 1 | AVAIL PGDG 0.43.0 2 | AVAIL PGDG 0.43.0 2 | AVAIL PGDG 0.43.0 2 | AVAIL PGDG 0.43.0 2 |
-| el10.aarch64 | AVAIL PGDG 0.43.0 1 | AVAIL PGDG 0.43.0 8 | AVAIL PGDG 0.43.0 8 | AVAIL PGDG 0.43.0 8 | AVAIL PGDG 0.43.0 8 |
+| el9.x86_64 | AVAIL PGDG 0.43.0 3 | AVAIL PGDG 0.43.0 12 | AVAIL PGDG 0.43.0 12 | AVAIL PGDG 0.43.0 12 | AVAIL PGDG 0.43.0 14 |
+| el9.aarch64 | AVAIL PGDG 0.43.0 3 | AVAIL PGDG 0.43.0 12 | AVAIL PGDG 0.43.0 12 | AVAIL PGDG 0.43.0 12 | AVAIL PGDG 0.43.0 13 |
+| el10.x86_64 | AVAIL PGDG 0.43.0 3 | AVAIL PGDG 0.43.0 12 | AVAIL PGDG 0.43.0 12 | AVAIL PGDG 0.43.0 12 | AVAIL PGDG 0.43.0 12 |
+| el10.aarch64 | AVAIL PGDG 0.43.0 3 | AVAIL PGDG 0.43.0 11 | AVAIL PGDG 0.43.0 11 | AVAIL PGDG 0.43.0 11 | AVAIL PGDG 0.43.0 11 |
 | d12.x86_64 | AVAIL PGDG 0.43.0 3 | AVAIL PGDG 0.43.0 4 | AVAIL PGDG 0.43.0 4 | AVAIL PGDG 0.43.0 4 | AVAIL PGDG 0.43.0 4 |
 | d12.aarch64 | AVAIL PGDG 0.43.0 3 | AVAIL PGDG 0.43.0 4 | AVAIL PGDG 0.43.0 4 | AVAIL PGDG 0.43.0 4 | AVAIL PGDG 0.43.0 4 |
 | d13.x86_64 | AVAIL PGDG 0.43.0 3 | AVAIL PGDG 0.43.0 4 | AVAIL PGDG 0.43.0 4 | AVAIL PGDG 0.43.0 4 | AVAIL PGDG 0.43.0 4 |
@@ -70,9 +70,17 @@ weight: 3510
 | u26.x86_64 | AVAIL PGDG 0.43.0 3 | AVAIL PGDG 0.43.0 4 | AVAIL PGDG 0.43.0 4 | AVAIL PGDG 0.43.0 4 | AVAIL PGDG 0.43.0 4 |
 | u26.aarch64 | AVAIL PGDG 0.43.0 3 | AVAIL PGDG 0.43.0 4 | AVAIL PGDG 0.43.0 4 | AVAIL PGDG 0.43.0 4 | AVAIL PGDG 0.43.0 4 |
 @ el9.x86_64 19 semver_19 semver_19-0.43.0-1PGDG.rhel9.9.x86_64.rpm pgdg 0.43.0 30.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/semver_19-0.43.0-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 semver_19 semver_19-0.43.0-1PGDG.rhel9.8.x86_64.rpm pgdg 0.43.0 30.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/semver_19-0.43.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 semver_19 semver_19-0.43.0-1PGDG.rhel9.7.x86_64.rpm pgdg 0.43.0 30.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/semver_19-0.43.0-1PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 semver_19 semver_19-0.43.0-1PGDG.rhel9.9.aarch64.rpm pgdg 0.43.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/semver_19-0.43.0-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 semver_19 semver_19-0.43.0-1PGDG.rhel9.8.aarch64.rpm pgdg 0.43.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/semver_19-0.43.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 semver_19 semver_19-0.43.0-1PGDG.rhel9.7.aarch64.rpm pgdg 0.43.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/semver_19-0.43.0-1PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 semver_19 semver_19-0.43.0-1PGDG.rhel10.3.x86_64.rpm pgdg 0.43.0 30.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/semver_19-0.43.0-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 semver_19 semver_19-0.43.0-1PGDG.rhel10.2.x86_64.rpm pgdg 0.43.0 30.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/semver_19-0.43.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 semver_19 semver_19-0.43.0-1PGDG.rhel10.1.x86_64.rpm pgdg 0.43.0 30.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/semver_19-0.43.0-1PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 semver_19 semver_19-0.43.0-1PGDG.rhel10.3.aarch64.rpm pgdg 0.43.0 30.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/semver_19-0.43.0-1PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 semver_19 semver_19-0.43.0-1PGDG.rhel10.2.aarch64.rpm pgdg 0.43.0 30.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/semver_19-0.43.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 semver_19 semver_19-0.43.0-1PGDG.rhel10.1.aarch64.rpm pgdg 0.43.0 30.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/semver_19-0.43.0-1PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-semver postgresql-19-semver_0.43.0-2.pgdg12+1_amd64.deb pgdg 0.43.0 43.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-semver/postgresql-19-semver_0.43.0-2.pgdg12+1_amd64.deb
 @ d12.x86_64 19 postgresql-19-semver postgresql-19-semver_0.43.0-1.pgdg12+1_amd64.deb pgdg 0.43.0 43.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-semver/postgresql-19-semver_0.43.0-1.pgdg12+1_amd64.deb
 @ d12.x86_64 19 postgresql-19-semver postgresql-19-semver_0.42.0-1.pgdg12+2_amd64.deb pgdg 0.42.0 42.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-semver/postgresql-19-semver_0.42.0-1.pgdg12+2_amd64.deb
@@ -116,15 +124,48 @@ weight: 3510
 @ el8.aarch64 18 semver_18 semver_18-0.41.0-1PGDG.rhel8.10.aarch64.rpm pgdg 0.41.0 28.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/semver_18-0.41.0-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 semver_18 semver_18-0.40.0-1PGDG.rhel8.aarch64.rpm pgdg 0.40.0 27.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/semver_18-0.40.0-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 18 semver_18 semver_18-0.43.0-1PGDG.rhel9.9.x86_64.rpm pgdg 0.43.0 30.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/semver_18-0.43.0-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 semver_18 semver_18-0.43.0-1PGDG.rhel9.8.x86_64.rpm pgdg 0.43.0 30.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/semver_18-0.43.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 semver_18 semver_18-0.43.0-1PGDG.rhel9.7.x86_64.rpm pgdg 0.43.0 30.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/semver_18-0.43.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 semver_18 semver_18-0.42.0-2PGDG.rhel9.8.x86_64.rpm pgdg 0.42.0 29.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/semver_18-0.42.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 semver_18 semver_18-0.42.0-2PGDG.rhel9.7.x86_64.rpm pgdg 0.42.0 29.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/semver_18-0.42.0-2PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 18 semver_18 semver_18-0.42.0-1PGSTY.el9.x86_64.rpm pigsty 0.42.0 45.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/semver_18-0.42.0-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 18 semver_18 semver_18-0.42.0-1PGDG.rhel9.8.x86_64.rpm pgdg 0.42.0 29.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/semver_18-0.42.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 semver_18 semver_18-0.42.0-1PGDG.rhel9.7.x86_64.rpm pgdg 0.42.0 29.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/semver_18-0.42.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 semver_18 semver_18-0.41.0-1PGDG.rhel9.8.x86_64.rpm pgdg 0.41.0 27.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/semver_18-0.41.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 semver_18 semver_18-0.41.0-1PGDG.rhel9.7.x86_64.rpm pgdg 0.41.0 27.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/semver_18-0.41.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 semver_18 semver_18-0.41.0-1PGDG.rhel9.6.x86_64.rpm pgdg 0.41.0 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/semver_18-0.41.0-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 18 semver_18 semver_18-0.40.0-1PGDG.rhel9.x86_64.rpm pgdg 0.40.0 26.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/semver_18-0.40.0-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 18 semver_18 semver_18-0.43.0-1PGDG.rhel9.9.aarch64.rpm pgdg 0.43.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/semver_18-0.43.0-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 semver_18 semver_18-0.43.0-1PGDG.rhel9.8.aarch64.rpm pgdg 0.43.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/semver_18-0.43.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 semver_18 semver_18-0.43.0-1PGDG.rhel9.7.aarch64.rpm pgdg 0.43.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/semver_18-0.43.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 semver_18 semver_18-0.42.0-2PGDG.rhel9.8.aarch64.rpm pgdg 0.42.0 29.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/semver_18-0.42.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 semver_18 semver_18-0.42.0-2PGDG.rhel9.7.aarch64.rpm pgdg 0.42.0 29.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/semver_18-0.42.0-2PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 18 semver_18 semver_18-0.42.0-1PGSTY.el9.aarch64.rpm pigsty 0.42.0 44.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/semver_18-0.42.0-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 18 semver_18 semver_18-0.42.0-1PGDG.rhel9.8.aarch64.rpm pgdg 0.42.0 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/semver_18-0.42.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 semver_18 semver_18-0.42.0-1PGDG.rhel9.7.aarch64.rpm pgdg 0.42.0 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/semver_18-0.42.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 semver_18 semver_18-0.41.0-1PGDG.rhel9.8.aarch64.rpm pgdg 0.41.0 26.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/semver_18-0.41.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 semver_18 semver_18-0.41.0-1PGDG.rhel9.7.aarch64.rpm pgdg 0.41.0 26.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/semver_18-0.41.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 semver_18 semver_18-0.41.0-1PGDG.rhel9.6.aarch64.rpm pgdg 0.41.0 26.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/semver_18-0.41.0-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 18 semver_18 semver_18-0.40.0-1PGDG.rhel9.aarch64.rpm pgdg 0.40.0 26.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/semver_18-0.40.0-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 18 semver_18 semver_18-0.43.0-1PGDG.rhel10.3.x86_64.rpm pgdg 0.43.0 30.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/semver_18-0.43.0-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 semver_18 semver_18-0.43.0-1PGDG.rhel10.2.x86_64.rpm pgdg 0.43.0 30.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/semver_18-0.43.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 semver_18 semver_18-0.43.0-1PGDG.rhel10.1.x86_64.rpm pgdg 0.43.0 30.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/semver_18-0.43.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 semver_18 semver_18-0.42.0-2PGDG.rhel10.2.x86_64.rpm pgdg 0.42.0 29.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/semver_18-0.42.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 semver_18 semver_18-0.42.0-2PGDG.rhel10.1.x86_64.rpm pgdg 0.42.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/semver_18-0.42.0-2PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 18 semver_18 semver_18-0.42.0-1PGSTY.el10.x86_64.rpm pigsty 0.42.0 45.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/semver_18-0.42.0-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 18 semver_18 semver_18-0.42.0-1PGDG.rhel10.2.x86_64.rpm pgdg 0.42.0 29.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/semver_18-0.42.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 semver_18 semver_18-0.42.0-1PGDG.rhel10.1.x86_64.rpm pgdg 0.42.0 29.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/semver_18-0.42.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 semver_18 semver_18-0.41.0-1PGDG.rhel10.2.x86_64.rpm pgdg 0.41.0 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/semver_18-0.41.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 semver_18 semver_18-0.41.0-1PGDG.rhel10.1.x86_64.rpm pgdg 0.41.0 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/semver_18-0.41.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 semver_18 semver_18-0.41.0-1PGDG.rhel10.0.x86_64.rpm pgdg 0.41.0 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/semver_18-0.41.0-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 18 semver_18 semver_18-0.40.0-1PGDG.rhel10.x86_64.rpm pgdg 0.40.0 27.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/semver_18-0.40.0-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 18 semver_18 semver_18-0.43.0-1PGDG.rhel10.3.aarch64.rpm pgdg 0.43.0 30.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/semver_18-0.43.0-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 semver_18 semver_18-0.43.0-1PGDG.rhel10.2.aarch64.rpm pgdg 0.43.0 30.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/semver_18-0.43.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 semver_18 semver_18-0.43.0-1PGDG.rhel10.1.aarch64.rpm pgdg 0.43.0 30.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/semver_18-0.43.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 semver_18 semver_18-0.42.0-2PGDG.rhel10.2.aarch64.rpm pgdg 0.42.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/semver_18-0.42.0-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 semver_18 semver_18-0.42.0-2PGDG.rhel10.1.aarch64.rpm pgdg 0.42.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/semver_18-0.42.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 semver_18 semver_18-0.42.0-1PGSTY.el10.aarch64.rpm pigsty 0.42.0 45.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/semver_18-0.42.0-1PGSTY.el10.aarch64.rpm
+@ el10.aarch64 18 semver_18 semver_18-0.42.0-1PGDG.rhel10.1.aarch64.rpm pgdg 0.42.0 29.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/semver_18-0.42.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 semver_18 semver_18-0.41.0-1PGDG.rhel10.2.aarch64.rpm pgdg 0.41.0 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/semver_18-0.41.0-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 semver_18 semver_18-0.41.0-1PGDG.rhel10.1.aarch64.rpm pgdg 0.41.0 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/semver_18-0.41.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 semver_18 semver_18-0.41.0-1PGDG.rhel10.0.aarch64.rpm pgdg 0.41.0 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/semver_18-0.41.0-1PGDG.rhel10.0.aarch64.rpm
@@ -182,15 +223,48 @@ weight: 3510
 @ el8.aarch64 17 semver_17 semver_17-0.41.0-1PGDG.rhel8.10.aarch64.rpm pgdg 0.41.0 28.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/semver_17-0.41.0-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 semver_17 semver_17-0.32.1-1PGDG.rhel8.aarch64.rpm pgdg 0.32.1 26.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/semver_17-0.32.1-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 semver_17 semver_17-0.43.0-1PGDG.rhel9.9.x86_64.rpm pgdg 0.43.0 30.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/semver_17-0.43.0-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 semver_17 semver_17-0.43.0-1PGDG.rhel9.8.x86_64.rpm pgdg 0.43.0 30.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/semver_17-0.43.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 semver_17 semver_17-0.43.0-1PGDG.rhel9.7.x86_64.rpm pgdg 0.43.0 30.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/semver_17-0.43.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 semver_17 semver_17-0.42.0-2PGDG.rhel9.8.x86_64.rpm pgdg 0.42.0 29.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/semver_17-0.42.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 semver_17 semver_17-0.42.0-2PGDG.rhel9.7.x86_64.rpm pgdg 0.42.0 29.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/semver_17-0.42.0-2PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 17 semver_17 semver_17-0.42.0-1PGSTY.el9.x86_64.rpm pigsty 0.42.0 45.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/semver_17-0.42.0-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 17 semver_17 semver_17-0.42.0-1PGDG.rhel9.8.x86_64.rpm pgdg 0.42.0 29.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/semver_17-0.42.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 semver_17 semver_17-0.42.0-1PGDG.rhel9.7.x86_64.rpm pgdg 0.42.0 29.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/semver_17-0.42.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 semver_17 semver_17-0.41.0-1PGDG.rhel9.8.x86_64.rpm pgdg 0.41.0 27.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/semver_17-0.41.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 semver_17 semver_17-0.41.0-1PGDG.rhel9.7.x86_64.rpm pgdg 0.41.0 27.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/semver_17-0.41.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 semver_17 semver_17-0.41.0-1PGDG.rhel9.6.x86_64.rpm pgdg 0.41.0 27.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/semver_17-0.41.0-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 17 semver_17 semver_17-0.32.1-1PGDG.rhel9.x86_64.rpm pgdg 0.32.1 26.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/semver_17-0.32.1-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 semver_17 semver_17-0.43.0-1PGDG.rhel9.9.aarch64.rpm pgdg 0.43.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/semver_17-0.43.0-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 semver_17 semver_17-0.43.0-1PGDG.rhel9.8.aarch64.rpm pgdg 0.43.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/semver_17-0.43.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 semver_17 semver_17-0.43.0-1PGDG.rhel9.7.aarch64.rpm pgdg 0.43.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/semver_17-0.43.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 semver_17 semver_17-0.42.0-2PGDG.rhel9.8.aarch64.rpm pgdg 0.42.0 29.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/semver_17-0.42.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 semver_17 semver_17-0.42.0-2PGDG.rhel9.7.aarch64.rpm pgdg 0.42.0 29.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/semver_17-0.42.0-2PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 17 semver_17 semver_17-0.42.0-1PGSTY.el9.aarch64.rpm pigsty 0.42.0 44.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/semver_17-0.42.0-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 17 semver_17 semver_17-0.42.0-1PGDG.rhel9.8.aarch64.rpm pgdg 0.42.0 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/semver_17-0.42.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 semver_17 semver_17-0.42.0-1PGDG.rhel9.7.aarch64.rpm pgdg 0.42.0 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/semver_17-0.42.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 semver_17 semver_17-0.41.0-1PGDG.rhel9.8.aarch64.rpm pgdg 0.41.0 26.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/semver_17-0.41.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 semver_17 semver_17-0.41.0-1PGDG.rhel9.7.aarch64.rpm pgdg 0.41.0 26.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/semver_17-0.41.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 semver_17 semver_17-0.41.0-1PGDG.rhel9.6.aarch64.rpm pgdg 0.41.0 26.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/semver_17-0.41.0-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 17 semver_17 semver_17-0.32.1-1PGDG.rhel9.aarch64.rpm pgdg 0.32.1 26.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/semver_17-0.32.1-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 semver_17 semver_17-0.43.0-1PGDG.rhel10.3.x86_64.rpm pgdg 0.43.0 30.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/semver_17-0.43.0-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 semver_17 semver_17-0.43.0-1PGDG.rhel10.2.x86_64.rpm pgdg 0.43.0 30.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/semver_17-0.43.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 semver_17 semver_17-0.43.0-1PGDG.rhel10.1.x86_64.rpm pgdg 0.43.0 30.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/semver_17-0.43.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 semver_17 semver_17-0.42.0-2PGDG.rhel10.2.x86_64.rpm pgdg 0.42.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/semver_17-0.42.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 semver_17 semver_17-0.42.0-2PGDG.rhel10.1.x86_64.rpm pgdg 0.42.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/semver_17-0.42.0-2PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 17 semver_17 semver_17-0.42.0-1PGSTY.el10.x86_64.rpm pigsty 0.42.0 45.4KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/semver_17-0.42.0-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 17 semver_17 semver_17-0.42.0-1PGDG.rhel10.2.x86_64.rpm pgdg 0.42.0 29.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/semver_17-0.42.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 semver_17 semver_17-0.42.0-1PGDG.rhel10.1.x86_64.rpm pgdg 0.42.0 29.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/semver_17-0.42.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 semver_17 semver_17-0.41.0-1PGDG.rhel10.2.x86_64.rpm pgdg 0.41.0 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/semver_17-0.41.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 semver_17 semver_17-0.41.0-1PGDG.rhel10.1.x86_64.rpm pgdg 0.41.0 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/semver_17-0.41.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 semver_17 semver_17-0.41.0-1PGDG.rhel10.0.x86_64.rpm pgdg 0.41.0 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/semver_17-0.41.0-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 17 semver_17 semver_17-0.40.0-1PGDG.rhel10.x86_64.rpm pgdg 0.40.0 27.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/semver_17-0.40.0-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 semver_17 semver_17-0.43.0-1PGDG.rhel10.3.aarch64.rpm pgdg 0.43.0 30.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/semver_17-0.43.0-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 semver_17 semver_17-0.43.0-1PGDG.rhel10.2.aarch64.rpm pgdg 0.43.0 30.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/semver_17-0.43.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 semver_17 semver_17-0.43.0-1PGDG.rhel10.1.aarch64.rpm pgdg 0.43.0 30.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/semver_17-0.43.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 semver_17 semver_17-0.42.0-2PGDG.rhel10.2.aarch64.rpm pgdg 0.42.0 29.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/semver_17-0.42.0-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 semver_17 semver_17-0.42.0-2PGDG.rhel10.1.aarch64.rpm pgdg 0.42.0 29.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/semver_17-0.42.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 semver_17 semver_17-0.42.0-1PGSTY.el10.aarch64.rpm pigsty 0.42.0 44.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/semver_17-0.42.0-1PGSTY.el10.aarch64.rpm
+@ el10.aarch64 17 semver_17 semver_17-0.42.0-1PGDG.rhel10.1.aarch64.rpm pgdg 0.42.0 29.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/semver_17-0.42.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 semver_17 semver_17-0.41.0-1PGDG.rhel10.2.aarch64.rpm pgdg 0.41.0 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/semver_17-0.41.0-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 semver_17 semver_17-0.41.0-1PGDG.rhel10.1.aarch64.rpm pgdg 0.41.0 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/semver_17-0.41.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 semver_17 semver_17-0.41.0-1PGDG.rhel10.0.aarch64.rpm pgdg 0.41.0 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/semver_17-0.41.0-1PGDG.rhel10.0.aarch64.rpm
@@ -248,15 +322,48 @@ weight: 3510
 @ el8.aarch64 16 semver_16 semver_16-0.41.0-1PGDG.rhel8.10.aarch64.rpm pgdg 0.41.0 28.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/semver_16-0.41.0-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 semver_16 semver_16-0.32.1-1PGDG.rhel8.aarch64.rpm pgdg 0.32.1 26.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/semver_16-0.32.1-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 semver_16 semver_16-0.43.0-1PGDG.rhel9.9.x86_64.rpm pgdg 0.43.0 30.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/semver_16-0.43.0-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 semver_16 semver_16-0.43.0-1PGDG.rhel9.8.x86_64.rpm pgdg 0.43.0 30.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/semver_16-0.43.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 semver_16 semver_16-0.43.0-1PGDG.rhel9.7.x86_64.rpm pgdg 0.43.0 30.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/semver_16-0.43.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 semver_16 semver_16-0.42.0-2PGDG.rhel9.8.x86_64.rpm pgdg 0.42.0 29.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/semver_16-0.42.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 semver_16 semver_16-0.42.0-2PGDG.rhel9.7.x86_64.rpm pgdg 0.42.0 29.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/semver_16-0.42.0-2PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 16 semver_16 semver_16-0.42.0-1PGSTY.el9.x86_64.rpm pigsty 0.42.0 45.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/semver_16-0.42.0-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 16 semver_16 semver_16-0.42.0-1PGDG.rhel9.8.x86_64.rpm pgdg 0.42.0 29.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/semver_16-0.42.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 semver_16 semver_16-0.42.0-1PGDG.rhel9.7.x86_64.rpm pgdg 0.42.0 29.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/semver_16-0.42.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 semver_16 semver_16-0.41.0-1PGDG.rhel9.8.x86_64.rpm pgdg 0.41.0 27.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/semver_16-0.41.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 semver_16 semver_16-0.41.0-1PGDG.rhel9.7.x86_64.rpm pgdg 0.41.0 27.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/semver_16-0.41.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 semver_16 semver_16-0.41.0-1PGDG.rhel9.6.x86_64.rpm pgdg 0.41.0 27.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/semver_16-0.41.0-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 16 semver_16 semver_16-0.32.1-1PGDG.rhel9.x86_64.rpm pgdg 0.32.1 26.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/semver_16-0.32.1-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 semver_16 semver_16-0.43.0-1PGDG.rhel9.9.aarch64.rpm pgdg 0.43.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/semver_16-0.43.0-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 semver_16 semver_16-0.43.0-1PGDG.rhel9.8.aarch64.rpm pgdg 0.43.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/semver_16-0.43.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 semver_16 semver_16-0.43.0-1PGDG.rhel9.7.aarch64.rpm pgdg 0.43.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/semver_16-0.43.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 semver_16 semver_16-0.42.0-2PGDG.rhel9.8.aarch64.rpm pgdg 0.42.0 29.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/semver_16-0.42.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 semver_16 semver_16-0.42.0-2PGDG.rhel9.7.aarch64.rpm pgdg 0.42.0 29.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/semver_16-0.42.0-2PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 16 semver_16 semver_16-0.42.0-1PGSTY.el9.aarch64.rpm pigsty 0.42.0 44.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/semver_16-0.42.0-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 16 semver_16 semver_16-0.42.0-1PGDG.rhel9.8.aarch64.rpm pgdg 0.42.0 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/semver_16-0.42.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 semver_16 semver_16-0.42.0-1PGDG.rhel9.7.aarch64.rpm pgdg 0.42.0 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/semver_16-0.42.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 semver_16 semver_16-0.41.0-1PGDG.rhel9.8.aarch64.rpm pgdg 0.41.0 26.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/semver_16-0.41.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 semver_16 semver_16-0.41.0-1PGDG.rhel9.7.aarch64.rpm pgdg 0.41.0 26.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/semver_16-0.41.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 semver_16 semver_16-0.41.0-1PGDG.rhel9.6.aarch64.rpm pgdg 0.41.0 26.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/semver_16-0.41.0-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 16 semver_16 semver_16-0.32.1-1PGDG.rhel9.aarch64.rpm pgdg 0.32.1 25.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/semver_16-0.32.1-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 semver_16 semver_16-0.43.0-1PGDG.rhel10.3.x86_64.rpm pgdg 0.43.0 30.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/semver_16-0.43.0-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 semver_16 semver_16-0.43.0-1PGDG.rhel10.2.x86_64.rpm pgdg 0.43.0 30.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/semver_16-0.43.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 semver_16 semver_16-0.43.0-1PGDG.rhel10.1.x86_64.rpm pgdg 0.43.0 30.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/semver_16-0.43.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 semver_16 semver_16-0.42.0-2PGDG.rhel10.2.x86_64.rpm pgdg 0.42.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/semver_16-0.42.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 semver_16 semver_16-0.42.0-2PGDG.rhel10.1.x86_64.rpm pgdg 0.42.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/semver_16-0.42.0-2PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 16 semver_16 semver_16-0.42.0-1PGSTY.el10.x86_64.rpm pigsty 0.42.0 45.4KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/semver_16-0.42.0-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 16 semver_16 semver_16-0.42.0-1PGDG.rhel10.2.x86_64.rpm pgdg 0.42.0 29.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/semver_16-0.42.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 semver_16 semver_16-0.42.0-1PGDG.rhel10.1.x86_64.rpm pgdg 0.42.0 29.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/semver_16-0.42.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 semver_16 semver_16-0.41.0-1PGDG.rhel10.2.x86_64.rpm pgdg 0.41.0 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/semver_16-0.41.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 semver_16 semver_16-0.41.0-1PGDG.rhel10.1.x86_64.rpm pgdg 0.41.0 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/semver_16-0.41.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 semver_16 semver_16-0.41.0-1PGDG.rhel10.0.x86_64.rpm pgdg 0.41.0 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/semver_16-0.41.0-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 16 semver_16 semver_16-0.40.0-1PGDG.rhel10.x86_64.rpm pgdg 0.40.0 27.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/semver_16-0.40.0-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 semver_16 semver_16-0.43.0-1PGDG.rhel10.3.aarch64.rpm pgdg 0.43.0 30.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/semver_16-0.43.0-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 semver_16 semver_16-0.43.0-1PGDG.rhel10.2.aarch64.rpm pgdg 0.43.0 30.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/semver_16-0.43.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 semver_16 semver_16-0.43.0-1PGDG.rhel10.1.aarch64.rpm pgdg 0.43.0 30.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/semver_16-0.43.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 semver_16 semver_16-0.42.0-2PGDG.rhel10.2.aarch64.rpm pgdg 0.42.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/semver_16-0.42.0-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 semver_16 semver_16-0.42.0-2PGDG.rhel10.1.aarch64.rpm pgdg 0.42.0 29.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/semver_16-0.42.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 semver_16 semver_16-0.42.0-1PGSTY.el10.aarch64.rpm pigsty 0.42.0 44.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/semver_16-0.42.0-1PGSTY.el10.aarch64.rpm
+@ el10.aarch64 16 semver_16 semver_16-0.42.0-1PGDG.rhel10.1.aarch64.rpm pgdg 0.42.0 29.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/semver_16-0.42.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 semver_16 semver_16-0.41.0-1PGDG.rhel10.2.aarch64.rpm pgdg 0.41.0 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/semver_16-0.41.0-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 semver_16 semver_16-0.41.0-1PGDG.rhel10.1.aarch64.rpm pgdg 0.41.0 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/semver_16-0.41.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 semver_16 semver_16-0.41.0-1PGDG.rhel10.0.aarch64.rpm pgdg 0.41.0 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/semver_16-0.41.0-1PGDG.rhel10.0.aarch64.rpm
@@ -317,15 +424,51 @@ weight: 3510
 @ el8.aarch64 15 semver_15 semver_15-0.32.1-1PGDG.rhel8.aarch64.rpm pgdg 0.32.1 26.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/semver_15-0.32.1-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 15 semver_15 semver_15-0.32.0-1.rhel8.aarch64.rpm pgdg 0.32.0 41.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/semver_15-0.32.0-1.rhel8.aarch64.rpm
 @ el9.x86_64 15 semver_15 semver_15-0.43.0-1PGDG.rhel9.9.x86_64.rpm pgdg 0.43.0 30.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/semver_15-0.43.0-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 semver_15 semver_15-0.43.0-1PGDG.rhel9.8.x86_64.rpm pgdg 0.43.0 30.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/semver_15-0.43.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 semver_15 semver_15-0.43.0-1PGDG.rhel9.7.x86_64.rpm pgdg 0.43.0 30.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/semver_15-0.43.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 semver_15 semver_15-0.42.0-2PGDG.rhel9.8.x86_64.rpm pgdg 0.42.0 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/semver_15-0.42.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 semver_15 semver_15-0.42.0-2PGDG.rhel9.7.x86_64.rpm pgdg 0.42.0 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/semver_15-0.42.0-2PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 15 semver_15 semver_15-0.42.0-1PGSTY.el9.x86_64.rpm pigsty 0.42.0 45.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/semver_15-0.42.0-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 15 semver_15 semver_15-0.42.0-1PGDG.rhel9.8.x86_64.rpm pgdg 0.42.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/semver_15-0.42.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 semver_15 semver_15-0.42.0-1PGDG.rhel9.7.x86_64.rpm pgdg 0.42.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/semver_15-0.42.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 semver_15 semver_15-0.41.0-1PGDG.rhel9.8.x86_64.rpm pgdg 0.41.0 27.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/semver_15-0.41.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 semver_15 semver_15-0.41.0-1PGDG.rhel9.7.x86_64.rpm pgdg 0.41.0 27.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/semver_15-0.41.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 semver_15 semver_15-0.41.0-1PGDG.rhel9.6.x86_64.rpm pgdg 0.41.0 27.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/semver_15-0.41.0-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 15 semver_15 semver_15-0.32.1-1PGDG.rhel9.x86_64.rpm pgdg 0.32.1 26.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/semver_15-0.32.1-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 semver_15 semver_15-0.32.0-1.rhel9.x86_64.rpm pgdg 0.32.0 42.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/semver_15-0.32.0-1.rhel9.x86_64.rpm
+@ el9.x86_64 15 semver_15 semver_15-0.31.2-1.rhel9.x86_64.rpm pgdg 0.31.2 40.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/semver_15-0.31.2-1.rhel9.x86_64.rpm
 @ el9.aarch64 15 semver_15 semver_15-0.43.0-1PGDG.rhel9.9.aarch64.rpm pgdg 0.43.0 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/semver_15-0.43.0-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 semver_15 semver_15-0.43.0-1PGDG.rhel9.8.aarch64.rpm pgdg 0.43.0 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/semver_15-0.43.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 semver_15 semver_15-0.43.0-1PGDG.rhel9.7.aarch64.rpm pgdg 0.43.0 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/semver_15-0.43.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 semver_15 semver_15-0.42.0-2PGDG.rhel9.8.aarch64.rpm pgdg 0.42.0 29.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/semver_15-0.42.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 semver_15 semver_15-0.42.0-2PGDG.rhel9.7.aarch64.rpm pgdg 0.42.0 29.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/semver_15-0.42.0-2PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 15 semver_15 semver_15-0.42.0-1PGSTY.el9.aarch64.rpm pigsty 0.42.0 44.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/semver_15-0.42.0-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 15 semver_15 semver_15-0.42.0-1PGDG.rhel9.8.aarch64.rpm pgdg 0.42.0 29.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/semver_15-0.42.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 semver_15 semver_15-0.42.0-1PGDG.rhel9.7.aarch64.rpm pgdg 0.42.0 29.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/semver_15-0.42.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 semver_15 semver_15-0.41.0-1PGDG.rhel9.8.aarch64.rpm pgdg 0.41.0 27.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/semver_15-0.41.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 semver_15 semver_15-0.41.0-1PGDG.rhel9.7.aarch64.rpm pgdg 0.41.0 27.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/semver_15-0.41.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 semver_15 semver_15-0.41.0-1PGDG.rhel9.6.aarch64.rpm pgdg 0.41.0 27.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/semver_15-0.41.0-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 15 semver_15 semver_15-0.32.1-1PGDG.rhel9.aarch64.rpm pgdg 0.32.1 26.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/semver_15-0.32.1-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 semver_15 semver_15-0.32.0-1.rhel9.aarch64.rpm pgdg 0.32.0 41.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/semver_15-0.32.0-1.rhel9.aarch64.rpm
 @ el10.x86_64 15 semver_15 semver_15-0.43.0-1PGDG.rhel10.3.x86_64.rpm pgdg 0.43.0 30.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/semver_15-0.43.0-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 semver_15 semver_15-0.43.0-1PGDG.rhel10.2.x86_64.rpm pgdg 0.43.0 30.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/semver_15-0.43.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 semver_15 semver_15-0.43.0-1PGDG.rhel10.1.x86_64.rpm pgdg 0.43.0 30.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/semver_15-0.43.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 semver_15 semver_15-0.42.0-2PGDG.rhel10.2.x86_64.rpm pgdg 0.42.0 30.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/semver_15-0.42.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 semver_15 semver_15-0.42.0-2PGDG.rhel10.1.x86_64.rpm pgdg 0.42.0 30.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/semver_15-0.42.0-2PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 15 semver_15 semver_15-0.42.0-1PGSTY.el10.x86_64.rpm pigsty 0.42.0 46.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/semver_15-0.42.0-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 15 semver_15 semver_15-0.42.0-1PGDG.rhel10.2.x86_64.rpm pgdg 0.42.0 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/semver_15-0.42.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 semver_15 semver_15-0.42.0-1PGDG.rhel10.1.x86_64.rpm pgdg 0.42.0 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/semver_15-0.42.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 semver_15 semver_15-0.41.0-1PGDG.rhel10.2.x86_64.rpm pgdg 0.41.0 27.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/semver_15-0.41.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 semver_15 semver_15-0.41.0-1PGDG.rhel10.1.x86_64.rpm pgdg 0.41.0 27.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/semver_15-0.41.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 semver_15 semver_15-0.41.0-1PGDG.rhel10.0.x86_64.rpm pgdg 0.41.0 28.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/semver_15-0.41.0-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 15 semver_15 semver_15-0.40.0-1PGDG.rhel10.x86_64.rpm pgdg 0.40.0 27.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/semver_15-0.40.0-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 semver_15 semver_15-0.43.0-1PGDG.rhel10.3.aarch64.rpm pgdg 0.43.0 30.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/semver_15-0.43.0-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 semver_15 semver_15-0.43.0-1PGDG.rhel10.2.aarch64.rpm pgdg 0.43.0 30.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/semver_15-0.43.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 semver_15 semver_15-0.43.0-1PGDG.rhel10.1.aarch64.rpm pgdg 0.43.0 30.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/semver_15-0.43.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 semver_15 semver_15-0.42.0-2PGDG.rhel10.2.aarch64.rpm pgdg 0.42.0 30.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/semver_15-0.42.0-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 semver_15 semver_15-0.42.0-2PGDG.rhel10.1.aarch64.rpm pgdg 0.42.0 30.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/semver_15-0.42.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 semver_15 semver_15-0.42.0-1PGSTY.el10.aarch64.rpm pigsty 0.42.0 45.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/semver_15-0.42.0-1PGSTY.el10.aarch64.rpm
+@ el10.aarch64 15 semver_15 semver_15-0.42.0-1PGDG.rhel10.1.aarch64.rpm pgdg 0.42.0 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/semver_15-0.42.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 semver_15 semver_15-0.41.0-1PGDG.rhel10.2.aarch64.rpm pgdg 0.41.0 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/semver_15-0.41.0-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 semver_15 semver_15-0.41.0-1PGDG.rhel10.1.aarch64.rpm pgdg 0.41.0 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/semver_15-0.41.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 semver_15 semver_15-0.41.0-1PGDG.rhel10.0.aarch64.rpm pgdg 0.41.0 27.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/semver_15-0.41.0-1PGDG.rhel10.0.aarch64.rpm
@@ -423,7 +566,7 @@ apt install -y postgresql-15-semver   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION semver;
+CREATE EXTENSION "semver";
 ```
 
 ## 用法

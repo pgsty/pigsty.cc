@@ -55,10 +55,10 @@ weight: 7170
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 |
 | el8.aarch64 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 |
-| el9.x86_64 | AVAIL PGDG 1.1.0 1 | AVAIL PGDG 1.1.0 1 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 |
-| el9.aarch64 | AVAIL PGDG 1.1.0 1 | AVAIL PGDG 1.1.0 1 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 |
-| el10.x86_64 | AVAIL PGDG 1.1.0 1 | AVAIL PGDG 1.1.0 2 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 |
-| el10.aarch64 | AVAIL PGDG 1.1.0 1 | AVAIL PGDG 1.1.0 7 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 |
+| el9.x86_64 | AVAIL PGDG 1.1.0 3 | AVAIL PGDG 1.1.0 7 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 |
+| el9.aarch64 | AVAIL PGDG 1.1.0 3 | AVAIL PGDG 1.1.0 7 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 |
+| el10.x86_64 | AVAIL PGDG 1.1.0 3 | AVAIL PGDG 1.1.0 13 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 |
+| el10.aarch64 | AVAIL PGDG 1.1.0 3 | AVAIL PGDG 1.1.0 12 | N/A PGDG - 0 | N/A PGDG - 0 | N/A PGDG - 0 |
 | d12.x86_64 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | d12.aarch64 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | d13.x86_64 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
@@ -70,9 +70,17 @@ weight: 7170
 | u26.x86_64 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | u26.aarch64 | AVAIL PIGSTY 1.1.0 1 | AVAIL PIGSTY 1.1.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 @ el9.x86_64 19 pg_oidc_validator_19 pg_oidc_validator_19-1.1.0-6PGDG.rhel9.9.x86_64.rpm pgdg 1.1.0 499.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_oidc_validator_19-1.1.0-6PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 pg_oidc_validator_19 pg_oidc_validator_19-1.1.0-6PGDG.rhel9.8.x86_64.rpm pgdg 1.1.0 499.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_oidc_validator_19-1.1.0-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 pg_oidc_validator_19 pg_oidc_validator_19-1.1.0-6PGDG.rhel9.7.x86_64.rpm pgdg 1.1.0 499.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_oidc_validator_19-1.1.0-6PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 pg_oidc_validator_19 pg_oidc_validator_19-1.1.0-6PGDG.rhel9.9.aarch64.rpm pgdg 1.1.0 462.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_oidc_validator_19-1.1.0-6PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 pg_oidc_validator_19 pg_oidc_validator_19-1.1.0-6PGDG.rhel9.8.aarch64.rpm pgdg 1.1.0 461.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_oidc_validator_19-1.1.0-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 pg_oidc_validator_19 pg_oidc_validator_19-1.1.0-6PGDG.rhel9.7.aarch64.rpm pgdg 1.1.0 461.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_oidc_validator_19-1.1.0-6PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 pg_oidc_validator_19 pg_oidc_validator_19-1.1.0-6PGDG.rhel10.3.x86_64.rpm pgdg 1.1.0 541.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_oidc_validator_19-1.1.0-6PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 pg_oidc_validator_19 pg_oidc_validator_19-1.1.0-6PGDG.rhel10.2.x86_64.rpm pgdg 1.1.0 541.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_oidc_validator_19-1.1.0-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 pg_oidc_validator_19 pg_oidc_validator_19-1.1.0-6PGDG.rhel10.1.x86_64.rpm pgdg 1.1.0 541.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_oidc_validator_19-1.1.0-6PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 pg_oidc_validator_19 pg_oidc_validator_19-1.1.0-6PGDG.rhel10.3.aarch64.rpm pgdg 1.1.0 499.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_oidc_validator_19-1.1.0-6PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 pg_oidc_validator_19 pg_oidc_validator_19-1.1.0-6PGDG.rhel10.2.aarch64.rpm pgdg 1.1.0 499.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_oidc_validator_19-1.1.0-6PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 pg_oidc_validator_19 pg_oidc_validator_19-1.1.0-6PGDG.rhel10.1.aarch64.rpm pgdg 1.1.0 499.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_oidc_validator_19-1.1.0-6PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-pg-oidc-validator postgresql-19-pg-oidc-validator_1.1.0-1PGSTY~bookworm_amd64.deb pigsty 1.1.0 487.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-oidc-validator/postgresql-19-pg-oidc-validator_1.1.0-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 19 postgresql-19-pg-oidc-validator postgresql-19-pg-oidc-validator_1.1.0-1PGSTY~bookworm_arm64.deb pigsty 1.1.0 476.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-oidc-validator/postgresql-19-pg-oidc-validator_1.1.0-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 19 postgresql-19-pg-oidc-validator postgresql-19-pg-oidc-validator_1.1.0-1PGSTY~trixie_amd64.deb pigsty 1.1.0 504.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-oidc-validator/postgresql-19-pg-oidc-validator_1.1.0-1PGSTY~trixie_amd64.deb
@@ -84,16 +92,44 @@ weight: 7170
 @ u26.x86_64 19 postgresql-19-pg-oidc-validator postgresql-19-pg-oidc-validator_1.1.0-1PGSTY~resolute_amd64.deb pigsty 1.1.0 566.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-oidc-validator/postgresql-19-pg-oidc-validator_1.1.0-1PGSTY~resolute_amd64.deb
 @ u26.aarch64 19 postgresql-19-pg-oidc-validator postgresql-19-pg-oidc-validator_1.1.0-1PGSTY~resolute_arm64.deb pigsty 1.1.0 553.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-oidc-validator/postgresql-19-pg-oidc-validator_1.1.0-1PGSTY~resolute_arm64.deb
 @ el9.x86_64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-6PGDG.rhel9.9.x86_64.rpm pgdg 1.1.0 499.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_oidc_validator_18-1.1.0-6PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-6PGDG.rhel9.8.x86_64.rpm pgdg 1.1.0 499.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_oidc_validator_18-1.1.0-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-6PGDG.rhel9.7.x86_64.rpm pgdg 1.1.0 499.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_oidc_validator_18-1.1.0-6PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-5PGDG.rhel9.8.x86_64.rpm pgdg 1.1.0 499.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_oidc_validator_18-1.1.0-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-5PGDG.rhel9.7.x86_64.rpm pgdg 1.1.0 499.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_oidc_validator_18-1.1.0-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-1PGDG.rhel9.8.x86_64.rpm pgdg 1.1.0 498.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_oidc_validator_18-1.1.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-1PGDG.rhel9.7.x86_64.rpm pgdg 1.1.0 498.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_oidc_validator_18-1.1.0-1PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-6PGDG.rhel9.9.aarch64.rpm pgdg 1.1.0 462.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_oidc_validator_18-1.1.0-6PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-6PGDG.rhel9.8.aarch64.rpm pgdg 1.1.0 462.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_oidc_validator_18-1.1.0-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-6PGDG.rhel9.7.aarch64.rpm pgdg 1.1.0 462.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_oidc_validator_18-1.1.0-6PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-5PGDG.rhel9.8.aarch64.rpm pgdg 1.1.0 461.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_oidc_validator_18-1.1.0-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-5PGDG.rhel9.7.aarch64.rpm pgdg 1.1.0 461.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_oidc_validator_18-1.1.0-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-1PGDG.rhel9.8.aarch64.rpm pgdg 1.1.0 460.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_oidc_validator_18-1.1.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-1PGDG.rhel9.7.aarch64.rpm pgdg 1.1.0 460.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_oidc_validator_18-1.1.0-1PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-6PGDG.rhel10.3.x86_64.rpm pgdg 1.1.0 541.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_oidc_validator_18-1.1.0-6PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-6PGDG.rhel10.2.x86_64.rpm pgdg 1.1.0 541.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_oidc_validator_18-1.1.0-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-6PGDG.rhel10.1.x86_64.rpm pgdg 1.1.0 541.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_oidc_validator_18-1.1.0-6PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-5PGDG.rhel10.2.x86_64.rpm pgdg 1.1.0 541.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_oidc_validator_18-1.1.0-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-5PGDG.rhel10.1.x86_64.rpm pgdg 1.1.0 541.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_oidc_validator_18-1.1.0-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-2PGDG.rhel10.2.x86_64.rpm pgdg 1.1.0 540.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_oidc_validator_18-1.1.0-2PGDG.rhel10.2.x86_64.rpm
 @ el10.x86_64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-1PGSTY.el10.x86_64.rpm pigsty 1.1.0 142.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_oidc_validator_18-1.1.0-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-1PGDG.rhel10.2.x86_64.rpm pgdg 1.1.0 540.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_oidc_validator_18-1.1.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-1PGDG.rhel10.1.x86_64.rpm pgdg 1.1.0 540.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_oidc_validator_18-1.1.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.0.0-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0.0 173.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_oidc_validator_18-1.0.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.0.0-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0.0 173.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_oidc_validator_18-1.0.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_oidc_validator_18 pg_oidc_validator_18-0.2-1PGDG.rhel10.2.x86_64.rpm pgdg 0.2 173.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_oidc_validator_18-0.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_oidc_validator_18 pg_oidc_validator_18-0.2-1PGDG.rhel10.1.x86_64.rpm pgdg 0.2 173.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_oidc_validator_18-0.2-1PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-6PGDG.rhel10.3.aarch64.rpm pgdg 1.1.0 500.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_oidc_validator_18-1.1.0-6PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-6PGDG.rhel10.2.aarch64.rpm pgdg 1.1.0 499.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_oidc_validator_18-1.1.0-6PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-6PGDG.rhel10.1.aarch64.rpm pgdg 1.1.0 499.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_oidc_validator_18-1.1.0-6PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-5PGDG.rhel10.2.aarch64.rpm pgdg 1.1.0 499.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_oidc_validator_18-1.1.0-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-5PGDG.rhel10.1.aarch64.rpm pgdg 1.1.0 499.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_oidc_validator_18-1.1.0-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-1PGSTY.el10.aarch64.rpm pigsty 1.1.0 129.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_oidc_validator_18-1.1.0-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-1PGDG.rhel10.2.aarch64.rpm pgdg 1.1.0 498.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_oidc_validator_18-1.1.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.1.0-1PGDG.rhel10.1.aarch64.rpm pgdg 1.1.0 498.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_oidc_validator_18-1.1.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.0.0-1PGDG.rhel10.2.aarch64.rpm pgdg 1.0.0 155.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_oidc_validator_18-1.0.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_oidc_validator_18 pg_oidc_validator_18-1.0.0-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0.0 155.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_oidc_validator_18-1.0.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_oidc_validator_18 pg_oidc_validator_18-0.2-1PGDG.rhel10.2.aarch64.rpm pgdg 0.2 154.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_oidc_validator_18-0.2-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_oidc_validator_18 pg_oidc_validator_18-0.2-1PGDG.rhel10.1.aarch64.rpm pgdg 0.2 154.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_oidc_validator_18-0.2-1PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 18 postgresql-18-pg-oidc-validator postgresql-18-pg-oidc-validator_1.1.0-1PGSTY~bookworm_amd64.deb pigsty 1.1.0 487.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-oidc-validator/postgresql-18-pg-oidc-validator_1.1.0-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 18 postgresql-18-pg-oidc-validator postgresql-18-pg-oidc-validator_1.1.0-1PGSTY~bookworm_arm64.deb pigsty 1.1.0 475.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-oidc-validator/postgresql-18-pg-oidc-validator_1.1.0-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 18 postgresql-18-pg-oidc-validator postgresql-18-pg-oidc-validator_1.1.0-1PGSTY~trixie_amd64.deb pigsty 1.1.0 504.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-oidc-validator/postgresql-18-pg-oidc-validator_1.1.0-1PGSTY~trixie_amd64.deb
@@ -148,7 +184,7 @@ apt install -y postgresql-18-pg-oidc-validator   # PG 18
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pg_oidc_validator';
+shared_preload_libraries = 'pg_oidc_validator'
 ```
 
 

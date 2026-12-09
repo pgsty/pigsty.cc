@@ -200,7 +200,7 @@ apt install -y postgresql-15-is-jsonb-valid   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION is_jsonb_valid;
+CREATE EXTENSION "is_jsonb_valid";
 ```
 
 ## 用法

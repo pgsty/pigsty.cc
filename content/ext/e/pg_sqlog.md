@@ -200,7 +200,7 @@ apt install -y postgresql-15-pg-sqlog   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_sqlog CASCADE;  -- 依赖: file_fdw
+CREATE EXTENSION "pg_sqlog" CASCADE;  -- 依赖: file_fdw
 ```
 
 

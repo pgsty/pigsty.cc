@@ -200,7 +200,7 @@ apt install -y postgresql-15-external-file   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION external_file;
+CREATE EXTENSION "external_file";
 ```
 
 

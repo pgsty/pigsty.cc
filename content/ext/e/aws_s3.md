@@ -197,7 +197,7 @@ apt install -y postgresql-15-aws-s3   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION aws_s3;
+CREATE EXTENSION "aws_s3";
 ```
 
 

@@ -200,7 +200,7 @@ apt install -y postgresql-15-pg-mentat   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_mentat;
+CREATE EXTENSION "pg_mentat";
 ```
 
 ## 用法

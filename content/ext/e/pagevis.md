@@ -197,7 +197,7 @@ apt install -y postgresql-15-pagevis   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pagevis;
+CREATE EXTENSION "pagevis";
 ```
 
 

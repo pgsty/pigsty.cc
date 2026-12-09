@@ -200,7 +200,7 @@ apt install -y postgresql-15-libx509pq   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION libx509pq;
+CREATE EXTENSION "libx509pq";
 ```
 
 ## 用法

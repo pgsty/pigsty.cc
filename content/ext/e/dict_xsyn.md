@@ -46,7 +46,7 @@ weight: 4900
 > **提示**：这是 PostgreSQL 内核自带的 contrib 扩展
 
 ```sql
-CREATE EXTENSION dict_xsyn;
+CREATE EXTENSION "dict_xsyn";
 ```
 
 

@@ -55,10 +55,10 @@ weight: 4090
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 2.5.0 4 | AVAIL PIGSTY 2.5.0 5 | AVAIL PIGSTY 2.5.0 5 | AVAIL PIGSTY 2.5.0 5 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 2.5.0 4 | AVAIL PIGSTY 2.5.0 5 | AVAIL PIGSTY 2.5.0 5 | AVAIL PIGSTY 2.5.0 5 |
-| el9.x86_64 | AVAIL PIGSTY 2.5.0 2 | AVAIL PIGSTY 2.5.0 2 | AVAIL PIGSTY 2.5.0 2 | AVAIL PIGSTY 2.5.0 2 | AVAIL PIGSTY 2.5.0 2 |
-| el9.aarch64 | AVAIL PIGSTY 2.5.0 2 | AVAIL PIGSTY 2.5.0 2 | AVAIL PIGSTY 2.5.0 2 | AVAIL PIGSTY 2.5.0 2 | AVAIL PIGSTY 2.5.0 2 |
-| el10.x86_64 | AVAIL PIGSTY 2.5.0 2 | AVAIL PIGSTY 2.5.0 2 | AVAIL PIGSTY 2.5.0 2 | AVAIL PIGSTY 2.5.0 2 | AVAIL PIGSTY 2.5.0 2 |
-| el10.aarch64 | AVAIL PIGSTY 2.5.0 2 | AVAIL PIGSTY 2.5.0 6 | AVAIL PIGSTY 2.5.0 7 | AVAIL PIGSTY 2.5.0 7 | AVAIL PIGSTY 2.5.0 7 |
+| el9.x86_64 | AVAIL PIGSTY 2.5.0 4 | AVAIL PIGSTY 2.5.0 8 | AVAIL PIGSTY 2.5.0 9 | AVAIL PIGSTY 2.5.0 9 | AVAIL PIGSTY 2.5.0 9 |
+| el9.aarch64 | AVAIL PIGSTY 2.5.0 4 | AVAIL PIGSTY 2.5.0 8 | AVAIL PIGSTY 2.5.0 9 | AVAIL PIGSTY 2.5.0 9 | AVAIL PIGSTY 2.5.0 9 |
+| el10.x86_64 | AVAIL PIGSTY 2.5.0 4 | AVAIL PIGSTY 2.5.0 8 | AVAIL PIGSTY 2.5.0 9 | AVAIL PIGSTY 2.5.0 9 | AVAIL PIGSTY 2.5.0 9 |
+| el10.aarch64 | AVAIL PIGSTY 2.5.0 4 | AVAIL PIGSTY 2.5.0 8 | AVAIL PIGSTY 2.5.0 9 | AVAIL PIGSTY 2.5.0 9 | AVAIL PIGSTY 2.5.0 9 |
 | d12.x86_64 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 |
 | d12.aarch64 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 |
 | d13.x86_64 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 |
@@ -71,12 +71,20 @@ weight: 4090
 | u26.aarch64 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 | AVAIL PIGSTY 2.5.0 1 |
 @ el9.x86_64 19 pg_curl_19 pg_curl_19-2.5.0-2PGSTY.el9.x86_64.rpm pigsty 2.5.0 139.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_curl_19-2.5.0-2PGSTY.el9.x86_64.rpm
 @ el9.x86_64 19 pg_curl_19 pg_curl_19-2.4.5-4PGDG.rhel9.9.x86_64.rpm pgdg 2.4.5 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_curl_19-2.4.5-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 pg_curl_19 pg_curl_19-2.4.5-4PGDG.rhel9.8.x86_64.rpm pgdg 2.4.5 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_curl_19-2.4.5-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 pg_curl_19 pg_curl_19-2.4.5-4PGDG.rhel9.7.x86_64.rpm pgdg 2.4.5 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_curl_19-2.4.5-4PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 pg_curl_19 pg_curl_19-2.5.0-2PGSTY.el9.aarch64.rpm pigsty 2.5.0 137.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_curl_19-2.5.0-2PGSTY.el9.aarch64.rpm
 @ el9.aarch64 19 pg_curl_19 pg_curl_19-2.4.5-4PGDG.rhel9.9.aarch64.rpm pgdg 2.4.5 45.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_curl_19-2.4.5-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 pg_curl_19 pg_curl_19-2.4.5-4PGDG.rhel9.8.aarch64.rpm pgdg 2.4.5 45.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_curl_19-2.4.5-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 pg_curl_19 pg_curl_19-2.4.5-4PGDG.rhel9.7.aarch64.rpm pgdg 2.4.5 45.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_curl_19-2.4.5-4PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 pg_curl_19 pg_curl_19-2.5.0-2PGSTY.el10.x86_64.rpm pigsty 2.5.0 142.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_curl_19-2.5.0-2PGSTY.el10.x86_64.rpm
 @ el10.x86_64 19 pg_curl_19 pg_curl_19-2.4.5-4PGDG.rhel10.3.x86_64.rpm pgdg 2.4.5 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_curl_19-2.4.5-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 pg_curl_19 pg_curl_19-2.4.5-4PGDG.rhel10.2.x86_64.rpm pgdg 2.4.5 47.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_curl_19-2.4.5-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 pg_curl_19 pg_curl_19-2.4.5-4PGDG.rhel10.1.x86_64.rpm pgdg 2.4.5 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_curl_19-2.4.5-4PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 pg_curl_19 pg_curl_19-2.5.0-2PGSTY.el10.aarch64.rpm pigsty 2.5.0 140.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_curl_19-2.5.0-2PGSTY.el10.aarch64.rpm
 @ el10.aarch64 19 pg_curl_19 pg_curl_19-2.4.5-4PGDG.rhel10.3.aarch64.rpm pgdg 2.4.5 46.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_curl_19-2.4.5-4PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 pg_curl_19 pg_curl_19-2.4.5-4PGDG.rhel10.2.aarch64.rpm pgdg 2.4.5 46.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_curl_19-2.4.5-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 pg_curl_19 pg_curl_19-2.4.5-4PGDG.rhel10.1.aarch64.rpm pgdg 2.4.5 46.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_curl_19-2.4.5-4PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-pg-curl postgresql-19-pg-curl_2.5.0-1PGSTY~bookworm_amd64.deb pigsty 2.5.0 122.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-curl/postgresql-19-pg-curl_2.5.0-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 19 postgresql-19-pg-curl postgresql-19-pg-curl_2.5.0-1PGSTY~bookworm_arm64.deb pigsty 2.5.0 120.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-curl/postgresql-19-pg-curl_2.5.0-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 19 postgresql-19-pg-curl postgresql-19-pg-curl_2.5.0-1PGSTY~trixie_amd64.deb pigsty 2.5.0 123.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-curl/postgresql-19-pg-curl_2.5.0-1PGSTY~trixie_amd64.deb
@@ -97,14 +105,34 @@ weight: 4090
 @ el8.aarch64 18 pg_curl_18 pg_curl_18-2.4.4-1PGDG.rhel8.aarch64.rpm pgdg 2.4.4 42.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_curl_18-2.4.4-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 18 pg_curl_18 pg_curl_18-2.5.0-2PGSTY.el9.x86_64.rpm pigsty 2.5.0 139.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_curl_18-2.5.0-2PGSTY.el9.x86_64.rpm
 @ el9.x86_64 18 pg_curl_18 pg_curl_18-2.4.5-4PGDG.rhel9.9.x86_64.rpm pgdg 2.4.5 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_curl_18-2.4.5-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pg_curl_18 pg_curl_18-2.4.5-4PGDG.rhel9.8.x86_64.rpm pgdg 2.4.5 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_curl_18-2.4.5-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_curl_18 pg_curl_18-2.4.5-4PGDG.rhel9.7.x86_64.rpm pgdg 2.4.5 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_curl_18-2.4.5-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_curl_18 pg_curl_18-2.4.5-1PGDG.rhel9.8.x86_64.rpm pgdg 2.4.5 46.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_curl_18-2.4.5-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_curl_18 pg_curl_18-2.4.5-1PGDG.rhel9.7.x86_64.rpm pgdg 2.4.5 46.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_curl_18-2.4.5-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_curl_18 pg_curl_18-2.4.4-3PGDG.rhel9.8.x86_64.rpm pgdg 2.4.4 45.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_curl_18-2.4.4-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_curl_18 pg_curl_18-2.4.4-1PGDG.rhel9.x86_64.rpm pgdg 2.4.4 45.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_curl_18-2.4.4-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 18 pg_curl_18 pg_curl_18-2.5.0-2PGSTY.el9.aarch64.rpm pigsty 2.5.0 137.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_curl_18-2.5.0-2PGSTY.el9.aarch64.rpm
 @ el9.aarch64 18 pg_curl_18 pg_curl_18-2.4.5-4PGDG.rhel9.9.aarch64.rpm pgdg 2.4.5 45.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_curl_18-2.4.5-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pg_curl_18 pg_curl_18-2.4.5-4PGDG.rhel9.8.aarch64.rpm pgdg 2.4.5 45.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_curl_18-2.4.5-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_curl_18 pg_curl_18-2.4.5-4PGDG.rhel9.7.aarch64.rpm pgdg 2.4.5 45.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_curl_18-2.4.5-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_curl_18 pg_curl_18-2.4.5-1PGDG.rhel9.8.aarch64.rpm pgdg 2.4.5 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_curl_18-2.4.5-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_curl_18 pg_curl_18-2.4.5-1PGDG.rhel9.7.aarch64.rpm pgdg 2.4.5 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_curl_18-2.4.5-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_curl_18 pg_curl_18-2.4.4-3PGDG.rhel9.8.aarch64.rpm pgdg 2.4.4 44.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_curl_18-2.4.4-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_curl_18 pg_curl_18-2.4.4-1PGDG.rhel9.aarch64.rpm pgdg 2.4.4 44.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_curl_18-2.4.4-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 18 pg_curl_18 pg_curl_18-2.5.0-2PGSTY.el10.x86_64.rpm pigsty 2.5.0 142.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_curl_18-2.5.0-2PGSTY.el10.x86_64.rpm
 @ el10.x86_64 18 pg_curl_18 pg_curl_18-2.4.5-4PGDG.rhel10.3.x86_64.rpm pgdg 2.4.5 47.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_curl_18-2.4.5-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pg_curl_18 pg_curl_18-2.4.5-4PGDG.rhel10.2.x86_64.rpm pgdg 2.4.5 47.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_curl_18-2.4.5-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_curl_18 pg_curl_18-2.4.5-4PGDG.rhel10.1.x86_64.rpm pgdg 2.4.5 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_curl_18-2.4.5-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_curl_18 pg_curl_18-2.4.5-1PGDG.rhel10.2.x86_64.rpm pgdg 2.4.5 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_curl_18-2.4.5-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_curl_18 pg_curl_18-2.4.5-1PGDG.rhel10.1.x86_64.rpm pgdg 2.4.5 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_curl_18-2.4.5-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_curl_18 pg_curl_18-2.4.4-3PGDG.rhel10.2.x86_64.rpm pgdg 2.4.4 46.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_curl_18-2.4.4-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_curl_18 pg_curl_18-2.4.4-1PGDG.rhel10.x86_64.rpm pgdg 2.4.4 46.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_curl_18-2.4.4-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 18 pg_curl_18 pg_curl_18-2.5.0-2PGSTY.el10.aarch64.rpm pigsty 2.5.0 140.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_curl_18-2.5.0-2PGSTY.el10.aarch64.rpm
 @ el10.aarch64 18 pg_curl_18 pg_curl_18-2.4.5-4PGDG.rhel10.3.aarch64.rpm pgdg 2.4.5 46.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_curl_18-2.4.5-4PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pg_curl_18 pg_curl_18-2.4.5-4PGDG.rhel10.2.aarch64.rpm pgdg 2.4.5 46.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_curl_18-2.4.5-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_curl_18 pg_curl_18-2.4.5-4PGDG.rhel10.1.aarch64.rpm pgdg 2.4.5 46.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_curl_18-2.4.5-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_curl_18 pg_curl_18-2.4.5-1PGDG.rhel10.2.aarch64.rpm pgdg 2.4.5 45.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_curl_18-2.4.5-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_curl_18 pg_curl_18-2.4.5-1PGDG.rhel10.1.aarch64.rpm pgdg 2.4.5 45.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_curl_18-2.4.5-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_curl_18 pg_curl_18-2.4.4-3PGDG.rhel10.2.aarch64.rpm pgdg 2.4.4 45.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_curl_18-2.4.4-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pg_curl_18 pg_curl_18-2.4.4-1PGDG.rhel10.aarch64.rpm pgdg 2.4.4 45.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_curl_18-2.4.4-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 18 postgresql-18-pg-curl postgresql-18-pg-curl_2.5.0-1PGSTY~bookworm_amd64.deb pigsty 2.5.0 122.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-curl/postgresql-18-pg-curl_2.5.0-1PGSTY~bookworm_amd64.deb
@@ -129,14 +157,37 @@ weight: 4090
 @ el8.aarch64 17 pg_curl_17 pg_curl_17-2.4.3-1PGDG.rhel8.aarch64.rpm pgdg 2.4.3 41.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_curl_17-2.4.3-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 pg_curl_17 pg_curl_17-2.5.0-2PGSTY.el9.x86_64.rpm pigsty 2.5.0 139.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_curl_17-2.5.0-2PGSTY.el9.x86_64.rpm
 @ el9.x86_64 17 pg_curl_17 pg_curl_17-2.4.5-4PGDG.rhel9.9.x86_64.rpm pgdg 2.4.5 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_curl_17-2.4.5-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pg_curl_17 pg_curl_17-2.4.5-4PGDG.rhel9.8.x86_64.rpm pgdg 2.4.5 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_curl_17-2.4.5-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_curl_17 pg_curl_17-2.4.5-4PGDG.rhel9.7.x86_64.rpm pgdg 2.4.5 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_curl_17-2.4.5-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_curl_17 pg_curl_17-2.4.5-1PGDG.rhel9.8.x86_64.rpm pgdg 2.4.5 46.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_curl_17-2.4.5-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_curl_17 pg_curl_17-2.4.5-1PGDG.rhel9.7.x86_64.rpm pgdg 2.4.5 46.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_curl_17-2.4.5-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_curl_17 pg_curl_17-2.4.4-3PGDG.rhel9.8.x86_64.rpm pgdg 2.4.4 45.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_curl_17-2.4.4-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_curl_17 pg_curl_17-2.4.4-1PGDG.rhel9.x86_64.rpm pgdg 2.4.4 45.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_curl_17-2.4.4-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 17 pg_curl_17 pg_curl_17-2.4.3-1PGDG.rhel9.x86_64.rpm pgdg 2.4.3 45.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_curl_17-2.4.3-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 pg_curl_17 pg_curl_17-2.5.0-2PGSTY.el9.aarch64.rpm pigsty 2.5.0 137.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_curl_17-2.5.0-2PGSTY.el9.aarch64.rpm
 @ el9.aarch64 17 pg_curl_17 pg_curl_17-2.4.5-4PGDG.rhel9.9.aarch64.rpm pgdg 2.4.5 45.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_curl_17-2.4.5-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pg_curl_17 pg_curl_17-2.4.5-4PGDG.rhel9.8.aarch64.rpm pgdg 2.4.5 45.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_curl_17-2.4.5-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_curl_17 pg_curl_17-2.4.5-4PGDG.rhel9.7.aarch64.rpm pgdg 2.4.5 45.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_curl_17-2.4.5-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_curl_17 pg_curl_17-2.4.5-1PGDG.rhel9.8.aarch64.rpm pgdg 2.4.5 44.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_curl_17-2.4.5-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_curl_17 pg_curl_17-2.4.5-1PGDG.rhel9.7.aarch64.rpm pgdg 2.4.5 44.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_curl_17-2.4.5-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_curl_17 pg_curl_17-2.4.4-3PGDG.rhel9.8.aarch64.rpm pgdg 2.4.4 44.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_curl_17-2.4.4-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_curl_17 pg_curl_17-2.4.4-1PGDG.rhel9.aarch64.rpm pgdg 2.4.4 43.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_curl_17-2.4.4-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 17 pg_curl_17 pg_curl_17-2.4.3-1PGDG.rhel9.aarch64.rpm pgdg 2.4.3 44.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_curl_17-2.4.3-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 pg_curl_17 pg_curl_17-2.5.0-2PGSTY.el10.x86_64.rpm pigsty 2.5.0 142.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_curl_17-2.5.0-2PGSTY.el10.x86_64.rpm
 @ el10.x86_64 17 pg_curl_17 pg_curl_17-2.4.5-4PGDG.rhel10.3.x86_64.rpm pgdg 2.4.5 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_curl_17-2.4.5-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pg_curl_17 pg_curl_17-2.4.5-4PGDG.rhel10.2.x86_64.rpm pgdg 2.4.5 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_curl_17-2.4.5-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_curl_17 pg_curl_17-2.4.5-4PGDG.rhel10.1.x86_64.rpm pgdg 2.4.5 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_curl_17-2.4.5-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_curl_17 pg_curl_17-2.4.5-1PGDG.rhel10.2.x86_64.rpm pgdg 2.4.5 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_curl_17-2.4.5-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_curl_17 pg_curl_17-2.4.5-1PGDG.rhel10.1.x86_64.rpm pgdg 2.4.5 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_curl_17-2.4.5-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_curl_17 pg_curl_17-2.4.4-3PGDG.rhel10.2.x86_64.rpm pgdg 2.4.4 46.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_curl_17-2.4.4-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_curl_17 pg_curl_17-2.4.4-1PGDG.rhel10.x86_64.rpm pgdg 2.4.4 46.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_curl_17-2.4.4-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 17 pg_curl_17 pg_curl_17-2.4.3-2PGDG.rhel10.x86_64.rpm pgdg 2.4.3 46.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_curl_17-2.4.3-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 pg_curl_17 pg_curl_17-2.5.0-2PGSTY.el10.aarch64.rpm pigsty 2.5.0 140.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_curl_17-2.5.0-2PGSTY.el10.aarch64.rpm
 @ el10.aarch64 17 pg_curl_17 pg_curl_17-2.4.5-4PGDG.rhel10.3.aarch64.rpm pgdg 2.4.5 46.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_curl_17-2.4.5-4PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pg_curl_17 pg_curl_17-2.4.5-4PGDG.rhel10.2.aarch64.rpm pgdg 2.4.5 46.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_curl_17-2.4.5-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_curl_17 pg_curl_17-2.4.5-4PGDG.rhel10.1.aarch64.rpm pgdg 2.4.5 46.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_curl_17-2.4.5-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_curl_17 pg_curl_17-2.4.5-1PGDG.rhel10.2.aarch64.rpm pgdg 2.4.5 46.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_curl_17-2.4.5-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_curl_17 pg_curl_17-2.4.5-1PGDG.rhel10.1.aarch64.rpm pgdg 2.4.5 45.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_curl_17-2.4.5-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_curl_17 pg_curl_17-2.4.4-3PGDG.rhel10.2.aarch64.rpm pgdg 2.4.4 45.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_curl_17-2.4.4-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pg_curl_17 pg_curl_17-2.4.4-1PGDG.rhel10.aarch64.rpm pgdg 2.4.4 45.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_curl_17-2.4.4-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 17 pg_curl_17 pg_curl_17-2.4.3-2PGDG.rhel10.aarch64.rpm pgdg 2.4.3 45.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_curl_17-2.4.3-2PGDG.rhel10.aarch64.rpm
@@ -162,14 +213,37 @@ weight: 4090
 @ el8.aarch64 16 pg_curl_16 pg_curl_16-2.4.3-1PGDG.rhel8.aarch64.rpm pgdg 2.4.3 41.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_curl_16-2.4.3-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 pg_curl_16 pg_curl_16-2.5.0-2PGSTY.el9.x86_64.rpm pigsty 2.5.0 139.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_curl_16-2.5.0-2PGSTY.el9.x86_64.rpm
 @ el9.x86_64 16 pg_curl_16 pg_curl_16-2.4.5-4PGDG.rhel9.9.x86_64.rpm pgdg 2.4.5 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_curl_16-2.4.5-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pg_curl_16 pg_curl_16-2.4.5-4PGDG.rhel9.8.x86_64.rpm pgdg 2.4.5 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_curl_16-2.4.5-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_curl_16 pg_curl_16-2.4.5-4PGDG.rhel9.7.x86_64.rpm pgdg 2.4.5 47.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_curl_16-2.4.5-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_curl_16 pg_curl_16-2.4.5-1PGDG.rhel9.8.x86_64.rpm pgdg 2.4.5 46.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_curl_16-2.4.5-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_curl_16 pg_curl_16-2.4.5-1PGDG.rhel9.7.x86_64.rpm pgdg 2.4.5 46.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_curl_16-2.4.5-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_curl_16 pg_curl_16-2.4.4-3PGDG.rhel9.8.x86_64.rpm pgdg 2.4.4 45.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_curl_16-2.4.4-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_curl_16 pg_curl_16-2.4.4-1PGDG.rhel9.x86_64.rpm pgdg 2.4.4 45.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_curl_16-2.4.4-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pg_curl_16 pg_curl_16-2.4.3-1PGDG.rhel9.x86_64.rpm pgdg 2.4.3 45.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_curl_16-2.4.3-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 pg_curl_16 pg_curl_16-2.5.0-2PGSTY.el9.aarch64.rpm pigsty 2.5.0 137.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_curl_16-2.5.0-2PGSTY.el9.aarch64.rpm
 @ el9.aarch64 16 pg_curl_16 pg_curl_16-2.4.5-4PGDG.rhel9.9.aarch64.rpm pgdg 2.4.5 45.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_curl_16-2.4.5-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pg_curl_16 pg_curl_16-2.4.5-4PGDG.rhel9.8.aarch64.rpm pgdg 2.4.5 45.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_curl_16-2.4.5-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_curl_16 pg_curl_16-2.4.5-4PGDG.rhel9.7.aarch64.rpm pgdg 2.4.5 45.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_curl_16-2.4.5-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_curl_16 pg_curl_16-2.4.5-1PGDG.rhel9.8.aarch64.rpm pgdg 2.4.5 44.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_curl_16-2.4.5-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_curl_16 pg_curl_16-2.4.5-1PGDG.rhel9.7.aarch64.rpm pgdg 2.4.5 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_curl_16-2.4.5-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_curl_16 pg_curl_16-2.4.4-3PGDG.rhel9.8.aarch64.rpm pgdg 2.4.4 44.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_curl_16-2.4.4-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_curl_16 pg_curl_16-2.4.4-1PGDG.rhel9.aarch64.rpm pgdg 2.4.4 44.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_curl_16-2.4.4-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pg_curl_16 pg_curl_16-2.4.3-1PGDG.rhel9.aarch64.rpm pgdg 2.4.3 44.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_curl_16-2.4.3-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 pg_curl_16 pg_curl_16-2.5.0-2PGSTY.el10.x86_64.rpm pigsty 2.5.0 142.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_curl_16-2.5.0-2PGSTY.el10.x86_64.rpm
 @ el10.x86_64 16 pg_curl_16 pg_curl_16-2.4.5-4PGDG.rhel10.3.x86_64.rpm pgdg 2.4.5 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_curl_16-2.4.5-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pg_curl_16 pg_curl_16-2.4.5-4PGDG.rhel10.2.x86_64.rpm pgdg 2.4.5 47.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_curl_16-2.4.5-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_curl_16 pg_curl_16-2.4.5-4PGDG.rhel10.1.x86_64.rpm pgdg 2.4.5 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_curl_16-2.4.5-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_curl_16 pg_curl_16-2.4.5-1PGDG.rhel10.2.x86_64.rpm pgdg 2.4.5 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_curl_16-2.4.5-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_curl_16 pg_curl_16-2.4.5-1PGDG.rhel10.1.x86_64.rpm pgdg 2.4.5 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_curl_16-2.4.5-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_curl_16 pg_curl_16-2.4.4-3PGDG.rhel10.2.x86_64.rpm pgdg 2.4.4 46.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_curl_16-2.4.4-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_curl_16 pg_curl_16-2.4.4-1PGDG.rhel10.x86_64.rpm pgdg 2.4.4 46.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_curl_16-2.4.4-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 16 pg_curl_16 pg_curl_16-2.4.3-2PGDG.rhel10.x86_64.rpm pgdg 2.4.3 46.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_curl_16-2.4.3-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 pg_curl_16 pg_curl_16-2.5.0-2PGSTY.el10.aarch64.rpm pigsty 2.5.0 140.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_curl_16-2.5.0-2PGSTY.el10.aarch64.rpm
 @ el10.aarch64 16 pg_curl_16 pg_curl_16-2.4.5-4PGDG.rhel10.3.aarch64.rpm pgdg 2.4.5 46.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_curl_16-2.4.5-4PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pg_curl_16 pg_curl_16-2.4.5-4PGDG.rhel10.2.aarch64.rpm pgdg 2.4.5 46.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_curl_16-2.4.5-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_curl_16 pg_curl_16-2.4.5-4PGDG.rhel10.1.aarch64.rpm pgdg 2.4.5 46.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_curl_16-2.4.5-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_curl_16 pg_curl_16-2.4.5-1PGDG.rhel10.2.aarch64.rpm pgdg 2.4.5 46.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_curl_16-2.4.5-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_curl_16 pg_curl_16-2.4.5-1PGDG.rhel10.1.aarch64.rpm pgdg 2.4.5 45.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_curl_16-2.4.5-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_curl_16 pg_curl_16-2.4.4-3PGDG.rhel10.2.aarch64.rpm pgdg 2.4.4 45.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_curl_16-2.4.4-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pg_curl_16 pg_curl_16-2.4.4-1PGDG.rhel10.aarch64.rpm pgdg 2.4.4 45.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_curl_16-2.4.4-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 16 pg_curl_16 pg_curl_16-2.4.3-2PGDG.rhel10.aarch64.rpm pgdg 2.4.3 45.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_curl_16-2.4.3-2PGDG.rhel10.aarch64.rpm
@@ -195,14 +269,37 @@ weight: 4090
 @ el8.aarch64 15 pg_curl_15 pg_curl_15-2.4.3-1PGDG.rhel8.aarch64.rpm pgdg 2.4.3 41.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_curl_15-2.4.3-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 15 pg_curl_15 pg_curl_15-2.5.0-2PGSTY.el9.x86_64.rpm pigsty 2.5.0 139.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_curl_15-2.5.0-2PGSTY.el9.x86_64.rpm
 @ el9.x86_64 15 pg_curl_15 pg_curl_15-2.4.5-4PGDG.rhel9.9.x86_64.rpm pgdg 2.4.5 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_curl_15-2.4.5-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pg_curl_15 pg_curl_15-2.4.5-4PGDG.rhel9.8.x86_64.rpm pgdg 2.4.5 47.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_curl_15-2.4.5-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_curl_15 pg_curl_15-2.4.5-4PGDG.rhel9.7.x86_64.rpm pgdg 2.4.5 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_curl_15-2.4.5-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_curl_15 pg_curl_15-2.4.5-1PGDG.rhel9.8.x86_64.rpm pgdg 2.4.5 46.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_curl_15-2.4.5-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_curl_15 pg_curl_15-2.4.5-1PGDG.rhel9.7.x86_64.rpm pgdg 2.4.5 46.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_curl_15-2.4.5-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_curl_15 pg_curl_15-2.4.4-3PGDG.rhel9.8.x86_64.rpm pgdg 2.4.4 45.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_curl_15-2.4.4-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_curl_15 pg_curl_15-2.4.4-1PGDG.rhel9.x86_64.rpm pgdg 2.4.4 45.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_curl_15-2.4.4-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_curl_15 pg_curl_15-2.4.3-1PGDG.rhel9.x86_64.rpm pgdg 2.4.3 45.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_curl_15-2.4.3-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 15 pg_curl_15 pg_curl_15-2.5.0-2PGSTY.el9.aarch64.rpm pigsty 2.5.0 138.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_curl_15-2.5.0-2PGSTY.el9.aarch64.rpm
 @ el9.aarch64 15 pg_curl_15 pg_curl_15-2.4.5-4PGDG.rhel9.9.aarch64.rpm pgdg 2.4.5 45.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_curl_15-2.4.5-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pg_curl_15 pg_curl_15-2.4.5-4PGDG.rhel9.8.aarch64.rpm pgdg 2.4.5 45.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_curl_15-2.4.5-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_curl_15 pg_curl_15-2.4.5-4PGDG.rhel9.7.aarch64.rpm pgdg 2.4.5 45.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_curl_15-2.4.5-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_curl_15 pg_curl_15-2.4.5-1PGDG.rhel9.8.aarch64.rpm pgdg 2.4.5 44.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_curl_15-2.4.5-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_curl_15 pg_curl_15-2.4.5-1PGDG.rhel9.7.aarch64.rpm pgdg 2.4.5 44.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_curl_15-2.4.5-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_curl_15 pg_curl_15-2.4.4-3PGDG.rhel9.8.aarch64.rpm pgdg 2.4.4 44.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_curl_15-2.4.4-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_curl_15 pg_curl_15-2.4.4-1PGDG.rhel9.aarch64.rpm pgdg 2.4.4 44.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_curl_15-2.4.4-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_curl_15 pg_curl_15-2.4.3-1PGDG.rhel9.aarch64.rpm pgdg 2.4.3 44.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_curl_15-2.4.3-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 15 pg_curl_15 pg_curl_15-2.5.0-2PGSTY.el10.x86_64.rpm pigsty 2.5.0 142.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_curl_15-2.5.0-2PGSTY.el10.x86_64.rpm
 @ el10.x86_64 15 pg_curl_15 pg_curl_15-2.4.5-4PGDG.rhel10.3.x86_64.rpm pgdg 2.4.5 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_curl_15-2.4.5-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pg_curl_15 pg_curl_15-2.4.5-4PGDG.rhel10.2.x86_64.rpm pgdg 2.4.5 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_curl_15-2.4.5-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_curl_15 pg_curl_15-2.4.5-4PGDG.rhel10.1.x86_64.rpm pgdg 2.4.5 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_curl_15-2.4.5-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_curl_15 pg_curl_15-2.4.5-1PGDG.rhel10.2.x86_64.rpm pgdg 2.4.5 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_curl_15-2.4.5-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_curl_15 pg_curl_15-2.4.5-1PGDG.rhel10.1.x86_64.rpm pgdg 2.4.5 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_curl_15-2.4.5-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_curl_15 pg_curl_15-2.4.4-3PGDG.rhel10.2.x86_64.rpm pgdg 2.4.4 46.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_curl_15-2.4.4-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_curl_15 pg_curl_15-2.4.4-1PGDG.rhel10.x86_64.rpm pgdg 2.4.4 46.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_curl_15-2.4.4-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 15 pg_curl_15 pg_curl_15-2.4.3-2PGDG.rhel10.x86_64.rpm pgdg 2.4.3 46.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_curl_15-2.4.3-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 pg_curl_15 pg_curl_15-2.5.0-2PGSTY.el10.aarch64.rpm pigsty 2.5.0 141.0KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_curl_15-2.5.0-2PGSTY.el10.aarch64.rpm
 @ el10.aarch64 15 pg_curl_15 pg_curl_15-2.4.5-4PGDG.rhel10.3.aarch64.rpm pgdg 2.4.5 46.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_curl_15-2.4.5-4PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pg_curl_15 pg_curl_15-2.4.5-4PGDG.rhel10.2.aarch64.rpm pgdg 2.4.5 46.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_curl_15-2.4.5-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_curl_15 pg_curl_15-2.4.5-4PGDG.rhel10.1.aarch64.rpm pgdg 2.4.5 46.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_curl_15-2.4.5-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_curl_15 pg_curl_15-2.4.5-1PGDG.rhel10.2.aarch64.rpm pgdg 2.4.5 45.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_curl_15-2.4.5-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_curl_15 pg_curl_15-2.4.5-1PGDG.rhel10.1.aarch64.rpm pgdg 2.4.5 45.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_curl_15-2.4.5-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_curl_15 pg_curl_15-2.4.4-3PGDG.rhel10.2.aarch64.rpm pgdg 2.4.4 45.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_curl_15-2.4.4-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pg_curl_15 pg_curl_15-2.4.4-1PGDG.rhel10.aarch64.rpm pgdg 2.4.4 45.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_curl_15-2.4.4-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 15 pg_curl_15 pg_curl_15-2.4.3-2PGDG.rhel10.aarch64.rpm pgdg 2.4.3 45.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_curl_15-2.4.3-2PGDG.rhel10.aarch64.rpm
@@ -269,7 +366,7 @@ apt install -y postgresql-15-pg-curl   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_curl;
+CREATE EXTENSION "pg_curl";
 ```
 
 ## 用法

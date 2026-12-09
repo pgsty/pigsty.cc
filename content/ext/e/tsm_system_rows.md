@@ -47,7 +47,7 @@ weight: 4910
 > **提示**：这是 PostgreSQL 内核自带的 contrib 扩展
 
 ```sql
-CREATE EXTENSION tsm_system_rows;
+CREATE EXTENSION "tsm_system_rows";
 ```
 
 

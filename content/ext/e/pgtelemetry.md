@@ -200,7 +200,7 @@ apt install -y postgresql-15-pgtelemetry   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pgtelemetry CASCADE;  -- 依赖: pg_stat_statements, plpgsql
+CREATE EXTENSION "pgtelemetry" CASCADE;  -- 依赖: pg_stat_statements, plpgsql
 ```
 
 ## 用法

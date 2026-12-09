@@ -55,10 +55,10 @@ weight: 2810
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PGDG 1.0.0 3 | AVAIL PGDG 1.0.0 3 | AVAIL PGDG 1.0.0 3 | AVAIL PGDG 1.0.0 3 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PGDG 1.0.0 3 | AVAIL PGDG 1.0.0 3 | AVAIL PGDG 1.0.0 3 | AVAIL PGDG 1.0.0 3 |
-| el9.x86_64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PGDG 1.0.0 2 | AVAIL PGDG 1.0.0 2 | AVAIL PGDG 1.0.0 2 | AVAIL PGDG 1.0.0 2 |
-| el9.aarch64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PGDG 1.0.0 2 | AVAIL PGDG 1.0.0 2 | AVAIL PGDG 1.0.0 2 | AVAIL PGDG 1.0.0 2 |
-| el10.x86_64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PGDG 1.0.0 2 | AVAIL PGDG 1.0.0 2 | AVAIL PGDG 1.0.0 2 | AVAIL PGDG 1.0.0 2 |
-| el10.aarch64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PGDG 1.0.0 3 | AVAIL PGDG 1.0.0 3 | AVAIL PGDG 1.0.0 3 | AVAIL PGDG 1.0.0 3 |
+| el9.x86_64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PGDG 1.0.0 6 | AVAIL PGDG 1.0.0 6 | AVAIL PGDG 1.0.0 6 | AVAIL PGDG 1.0.0 6 |
+| el9.aarch64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PGDG 1.0.0 6 | AVAIL PGDG 1.0.0 6 | AVAIL PGDG 1.0.0 6 | AVAIL PGDG 1.0.0 6 |
+| el10.x86_64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PGDG 1.0.0 6 | AVAIL PGDG 1.0.0 6 | AVAIL PGDG 1.0.0 6 | AVAIL PGDG 1.0.0 6 |
+| el10.aarch64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PGDG 1.0.0 5 | AVAIL PGDG 1.0.0 5 | AVAIL PGDG 1.0.0 5 | AVAIL PGDG 1.0.0 5 |
 | d12.x86_64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 |
 | d12.aarch64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 |
 | d13.x86_64 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 |
@@ -90,14 +90,28 @@ weight: 2810
 @ el8.aarch64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-1PGSTY.el8.aarch64.rpm pigsty 1.0.0 22.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_plan_filter_18-1.0.0-1PGSTY.el8.aarch64.rpm
 @ el8.aarch64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-1PGDG.rhel8.10.aarch64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_plan_filter_18-1.0.0-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-2PGDG.rhel9.9.x86_64.rpm pgdg 1.0.0 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_plan_filter_18-1.0.0-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-2PGDG.rhel9.8.x86_64.rpm pgdg 1.0.0 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_plan_filter_18-1.0.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-2PGDG.rhel9.7.x86_64.rpm pgdg 1.0.0 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_plan_filter_18-1.0.0-2PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-1PGSTY.el9.x86_64.rpm pigsty 1.0.0 22.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_plan_filter_18-1.0.0-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0.0 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_plan_filter_18-1.0.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0.0 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_plan_filter_18-1.0.0-1PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-2PGDG.rhel9.9.aarch64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_plan_filter_18-1.0.0-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-2PGDG.rhel9.8.aarch64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_plan_filter_18-1.0.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-2PGDG.rhel9.7.aarch64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_plan_filter_18-1.0.0-2PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-1PGSTY.el9.aarch64.rpm pigsty 1.0.0 21.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_plan_filter_18-1.0.0-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0.0 15.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_plan_filter_18-1.0.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0.0 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_plan_filter_18-1.0.0-1PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-2PGDG.rhel10.3.x86_64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_plan_filter_18-1.0.0-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-2PGDG.rhel10.2.x86_64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_plan_filter_18-1.0.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-2PGDG.rhel10.1.x86_64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_plan_filter_18-1.0.0-2PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-1PGSTY.el10.x86_64.rpm pigsty 1.0.0 22.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_plan_filter_18-1.0.0-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_plan_filter_18-1.0.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_plan_filter_18-1.0.0-1PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-2PGDG.rhel10.3.aarch64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_plan_filter_18-1.0.0-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-2PGDG.rhel10.2.aarch64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_plan_filter_18-1.0.0-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-2PGDG.rhel10.1.aarch64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_plan_filter_18-1.0.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-1PGSTY.el10.aarch64.rpm pigsty 1.0.0 22.0KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_plan_filter_18-1.0.0-1PGSTY.el10.aarch64.rpm
+@ el10.aarch64 18 pg_plan_filter_18 pg_plan_filter_18-1.0.0-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_plan_filter_18-1.0.0-1PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 18 postgresql-18-pg-plan-filter postgresql-18-pg-plan-filter_1.0.0-1PGSTY~bookworm_amd64.deb pigsty 1.0.0 10.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-plan-filter/postgresql-18-pg-plan-filter_1.0.0-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 18 postgresql-18-pg-plan-filter postgresql-18-pg-plan-filter_1.0.0-1PGSTY~bookworm_arm64.deb pigsty 1.0.0 10.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-plan-filter/postgresql-18-pg-plan-filter_1.0.0-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 18 postgresql-18-pg-plan-filter postgresql-18-pg-plan-filter_1.0.0-1PGSTY~trixie_amd64.deb pigsty 1.0.0 10.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-plan-filter/postgresql-18-pg-plan-filter_1.0.0-1PGSTY~trixie_amd64.deb
@@ -115,14 +129,28 @@ weight: 2810
 @ el8.aarch64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-1PGSTY.el8.aarch64.rpm pigsty 1.0.0 21.9KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_plan_filter_17-1.0.0-1PGSTY.el8.aarch64.rpm
 @ el8.aarch64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-1PGDG.rhel8.10.aarch64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_plan_filter_17-1.0.0-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-2PGDG.rhel9.9.x86_64.rpm pgdg 1.0.0 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_plan_filter_17-1.0.0-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-2PGDG.rhel9.8.x86_64.rpm pgdg 1.0.0 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_plan_filter_17-1.0.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-2PGDG.rhel9.7.x86_64.rpm pgdg 1.0.0 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_plan_filter_17-1.0.0-2PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-1PGSTY.el9.x86_64.rpm pigsty 1.0.0 21.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_plan_filter_17-1.0.0-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0.0 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_plan_filter_17-1.0.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0.0 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_plan_filter_17-1.0.0-1PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-2PGDG.rhel9.9.aarch64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_plan_filter_17-1.0.0-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-2PGDG.rhel9.8.aarch64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_plan_filter_17-1.0.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-2PGDG.rhel9.7.aarch64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_plan_filter_17-1.0.0-2PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-1PGSTY.el9.aarch64.rpm pigsty 1.0.0 21.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_plan_filter_17-1.0.0-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0.0 15.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_plan_filter_17-1.0.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0.0 15.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_plan_filter_17-1.0.0-1PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-2PGDG.rhel10.3.x86_64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_plan_filter_17-1.0.0-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-2PGDG.rhel10.2.x86_64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_plan_filter_17-1.0.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-2PGDG.rhel10.1.x86_64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_plan_filter_17-1.0.0-2PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-1PGSTY.el10.x86_64.rpm pigsty 1.0.0 21.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_plan_filter_17-1.0.0-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_plan_filter_17-1.0.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_plan_filter_17-1.0.0-1PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-2PGDG.rhel10.3.aarch64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_plan_filter_17-1.0.0-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-2PGDG.rhel10.2.aarch64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_plan_filter_17-1.0.0-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-2PGDG.rhel10.1.aarch64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_plan_filter_17-1.0.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-1PGSTY.el10.aarch64.rpm pigsty 1.0.0 21.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_plan_filter_17-1.0.0-1PGSTY.el10.aarch64.rpm
+@ el10.aarch64 17 pg_plan_filter_17 pg_plan_filter_17-1.0.0-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_plan_filter_17-1.0.0-1PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 17 postgresql-17-pg-plan-filter postgresql-17-pg-plan-filter_1.0.0-1PGSTY~bookworm_amd64.deb pigsty 1.0.0 10.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-plan-filter/postgresql-17-pg-plan-filter_1.0.0-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 17 postgresql-17-pg-plan-filter postgresql-17-pg-plan-filter_1.0.0-1PGSTY~bookworm_arm64.deb pigsty 1.0.0 10.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-plan-filter/postgresql-17-pg-plan-filter_1.0.0-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 17 postgresql-17-pg-plan-filter postgresql-17-pg-plan-filter_1.0.0-1PGSTY~trixie_amd64.deb pigsty 1.0.0 10.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-plan-filter/postgresql-17-pg-plan-filter_1.0.0-1PGSTY~trixie_amd64.deb
@@ -140,14 +168,28 @@ weight: 2810
 @ el8.aarch64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-1PGSTY.el8.aarch64.rpm pigsty 1.0.0 21.9KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_plan_filter_16-1.0.0-1PGSTY.el8.aarch64.rpm
 @ el8.aarch64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-1PGDG.rhel8.10.aarch64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_plan_filter_16-1.0.0-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-2PGDG.rhel9.9.x86_64.rpm pgdg 1.0.0 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_plan_filter_16-1.0.0-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-2PGDG.rhel9.8.x86_64.rpm pgdg 1.0.0 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_plan_filter_16-1.0.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-2PGDG.rhel9.7.x86_64.rpm pgdg 1.0.0 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_plan_filter_16-1.0.0-2PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-1PGSTY.el9.x86_64.rpm pigsty 1.0.0 21.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_plan_filter_16-1.0.0-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0.0 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_plan_filter_16-1.0.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0.0 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_plan_filter_16-1.0.0-1PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-2PGDG.rhel9.9.aarch64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_plan_filter_16-1.0.0-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-2PGDG.rhel9.8.aarch64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_plan_filter_16-1.0.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-2PGDG.rhel9.7.aarch64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_plan_filter_16-1.0.0-2PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-1PGSTY.el9.aarch64.rpm pigsty 1.0.0 21.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_plan_filter_16-1.0.0-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0.0 15.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_plan_filter_16-1.0.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0.0 15.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_plan_filter_16-1.0.0-1PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-2PGDG.rhel10.3.x86_64.rpm pgdg 1.0.0 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_plan_filter_16-1.0.0-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-2PGDG.rhel10.2.x86_64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_plan_filter_16-1.0.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-2PGDG.rhel10.1.x86_64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_plan_filter_16-1.0.0-2PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-1PGSTY.el10.x86_64.rpm pigsty 1.0.0 21.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_plan_filter_16-1.0.0-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_plan_filter_16-1.0.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_plan_filter_16-1.0.0-1PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-2PGDG.rhel10.3.aarch64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_plan_filter_16-1.0.0-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-2PGDG.rhel10.2.aarch64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_plan_filter_16-1.0.0-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-2PGDG.rhel10.1.aarch64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_plan_filter_16-1.0.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-1PGSTY.el10.aarch64.rpm pigsty 1.0.0 21.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_plan_filter_16-1.0.0-1PGSTY.el10.aarch64.rpm
+@ el10.aarch64 16 pg_plan_filter_16 pg_plan_filter_16-1.0.0-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_plan_filter_16-1.0.0-1PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 16 postgresql-16-pg-plan-filter postgresql-16-pg-plan-filter_1.0.0-1PGSTY~bookworm_amd64.deb pigsty 1.0.0 10.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-plan-filter/postgresql-16-pg-plan-filter_1.0.0-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 16 postgresql-16-pg-plan-filter postgresql-16-pg-plan-filter_1.0.0-1PGSTY~bookworm_arm64.deb pigsty 1.0.0 10.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-plan-filter/postgresql-16-pg-plan-filter_1.0.0-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 16 postgresql-16-pg-plan-filter postgresql-16-pg-plan-filter_1.0.0-1PGSTY~trixie_amd64.deb pigsty 1.0.0 10.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-plan-filter/postgresql-16-pg-plan-filter_1.0.0-1PGSTY~trixie_amd64.deb
@@ -165,14 +207,28 @@ weight: 2810
 @ el8.aarch64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-1PGSTY.el8.aarch64.rpm pigsty 1.0.0 21.9KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_plan_filter_15-1.0.0-1PGSTY.el8.aarch64.rpm
 @ el8.aarch64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-1PGDG.rhel8.10.aarch64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_plan_filter_15-1.0.0-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-2PGDG.rhel9.9.x86_64.rpm pgdg 1.0.0 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_plan_filter_15-1.0.0-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-2PGDG.rhel9.8.x86_64.rpm pgdg 1.0.0 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_plan_filter_15-1.0.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-2PGDG.rhel9.7.x86_64.rpm pgdg 1.0.0 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_plan_filter_15-1.0.0-2PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-1PGSTY.el9.x86_64.rpm pigsty 1.0.0 21.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_plan_filter_15-1.0.0-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0.0 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_plan_filter_15-1.0.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0.0 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_plan_filter_15-1.0.0-1PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-2PGDG.rhel9.9.aarch64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_plan_filter_15-1.0.0-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-2PGDG.rhel9.8.aarch64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_plan_filter_15-1.0.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-2PGDG.rhel9.7.aarch64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_plan_filter_15-1.0.0-2PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-1PGSTY.el9.aarch64.rpm pigsty 1.0.0 21.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_plan_filter_15-1.0.0-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0.0 15.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_plan_filter_15-1.0.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0.0 15.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_plan_filter_15-1.0.0-1PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-2PGDG.rhel10.3.x86_64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_plan_filter_15-1.0.0-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-2PGDG.rhel10.2.x86_64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_plan_filter_15-1.0.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-2PGDG.rhel10.1.x86_64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_plan_filter_15-1.0.0-2PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-1PGSTY.el10.x86_64.rpm pigsty 1.0.0 21.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_plan_filter_15-1.0.0-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_plan_filter_15-1.0.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_plan_filter_15-1.0.0-1PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-2PGDG.rhel10.3.aarch64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_plan_filter_15-1.0.0-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-2PGDG.rhel10.2.aarch64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_plan_filter_15-1.0.0-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-2PGDG.rhel10.1.aarch64.rpm pgdg 1.0.0 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_plan_filter_15-1.0.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-1PGSTY.el10.aarch64.rpm pigsty 1.0.0 21.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_plan_filter_15-1.0.0-1PGSTY.el10.aarch64.rpm
+@ el10.aarch64 15 pg_plan_filter_15 pg_plan_filter_15-1.0.0-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_plan_filter_15-1.0.0-1PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 15 postgresql-15-pg-plan-filter postgresql-15-pg-plan-filter_1.0.0-1PGSTY~bookworm_amd64.deb pigsty 1.0.0 10.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-plan-filter/postgresql-15-pg-plan-filter_1.0.0-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 15 postgresql-15-pg-plan-filter postgresql-15-pg-plan-filter_1.0.0-1PGSTY~bookworm_arm64.deb pigsty 1.0.0 10.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-plan-filter/postgresql-15-pg-plan-filter_1.0.0-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 15 postgresql-15-pg-plan-filter postgresql-15-pg-plan-filter_1.0.0-1PGSTY~trixie_amd64.deb pigsty 1.0.0 10.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-plan-filter/postgresql-15-pg-plan-filter_1.0.0-1PGSTY~trixie_amd64.deb
@@ -236,7 +292,7 @@ apt install -y postgresql-15-pg-plan-filter   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'plan_filter';
+shared_preload_libraries = 'plan_filter'
 ```
 
 

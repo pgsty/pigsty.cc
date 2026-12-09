@@ -55,10 +55,10 @@ weight: 6520
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PGDG 1.0.1 3 | AVAIL PGDG 1.0.1 3 | AVAIL PGDG 1.0.1 3 | AVAIL PGDG 1.0.1 3 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PGDG 1.0.1 3 | AVAIL PGDG 1.0.1 3 | AVAIL PGDG 1.0.1 3 | AVAIL PGDG 1.0.1 3 |
-| el9.x86_64 | AVAIL PGDG 1.0.1 2 | AVAIL PGDG 1.0.1 2 | AVAIL PGDG 1.0.1 2 | AVAIL PGDG 1.0.1 2 | AVAIL PGDG 1.0.1 2 |
-| el9.aarch64 | AVAIL PGDG 1.0.1 2 | AVAIL PGDG 1.0.1 2 | AVAIL PGDG 1.0.1 2 | AVAIL PGDG 1.0.1 2 | AVAIL PGDG 1.0.1 2 |
-| el10.x86_64 | AVAIL PGDG 1.0.1 2 | AVAIL PGDG 1.0.1 2 | AVAIL PGDG 1.0.1 2 | AVAIL PGDG 1.0.1 2 | AVAIL PGDG 1.0.1 2 |
-| el10.aarch64 | AVAIL PGDG 1.0.1 2 | AVAIL PGDG 1.0.1 5 | AVAIL PGDG 1.0.1 5 | AVAIL PGDG 1.0.1 5 | AVAIL PGDG 1.0.1 5 |
+| el9.x86_64 | AVAIL PGDG 1.0.1 4 | AVAIL PGDG 1.0.1 6 | AVAIL PGDG 1.0.1 6 | AVAIL PGDG 1.0.1 6 | AVAIL PGDG 1.0.1 6 |
+| el9.aarch64 | AVAIL PGDG 1.0.1 4 | AVAIL PGDG 1.0.1 6 | AVAIL PGDG 1.0.1 6 | AVAIL PGDG 1.0.1 6 | AVAIL PGDG 1.0.1 6 |
+| el10.x86_64 | AVAIL PGDG 1.0.1 4 | AVAIL PGDG 1.0.1 6 | AVAIL PGDG 1.0.1 6 | AVAIL PGDG 1.0.1 6 | AVAIL PGDG 1.0.1 6 |
+| el10.aarch64 | AVAIL PGDG 1.0.1 4 | AVAIL PGDG 1.0.1 6 | AVAIL PGDG 1.0.1 6 | AVAIL PGDG 1.0.1 6 | AVAIL PGDG 1.0.1 6 |
 | d12.x86_64 | AVAIL PIGSTY 1.0.1 1 | AVAIL PIGSTY 1.0.1 1 | AVAIL PIGSTY 1.0.1 1 | AVAIL PIGSTY 1.0.1 1 | AVAIL PIGSTY 1.0.1 1 |
 | d12.aarch64 | AVAIL PIGSTY 1.0.1 1 | AVAIL PIGSTY 1.0.1 1 | AVAIL PIGSTY 1.0.1 1 | AVAIL PIGSTY 1.0.1 1 | AVAIL PIGSTY 1.0.1 1 |
 | d13.x86_64 | AVAIL PIGSTY 1.0.1 1 | AVAIL PIGSTY 1.0.1 1 | AVAIL PIGSTY 1.0.1 1 | AVAIL PIGSTY 1.0.1 1 | AVAIL PIGSTY 1.0.1 1 |
@@ -70,12 +70,20 @@ weight: 6520
 | u26.x86_64 | AVAIL PIGSTY 1.0.1 1 | AVAIL PIGSTY 1.0.1 1 | AVAIL PIGSTY 1.0.1 1 | AVAIL PIGSTY 1.0.1 1 | AVAIL PIGSTY 1.0.1 1 |
 | u26.aarch64 | AVAIL PIGSTY 1.0.1 1 | AVAIL PIGSTY 1.0.1 1 | AVAIL PIGSTY 1.0.1 1 | AVAIL PIGSTY 1.0.1 1 | AVAIL PIGSTY 1.0.1 1 |
 @ el9.x86_64 19 pgmeminfo_19 pgmeminfo_19-1.0.1-4PGDG.rhel9.9.x86_64.rpm pgdg 1.0.1 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgmeminfo_19-1.0.1-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 pgmeminfo_19 pgmeminfo_19-1.0.1-4PGDG.rhel9.8.x86_64.rpm pgdg 1.0.1 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgmeminfo_19-1.0.1-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 pgmeminfo_19 pgmeminfo_19-1.0.1-4PGDG.rhel9.7.x86_64.rpm pgdg 1.0.1 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgmeminfo_19-1.0.1-4PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 19 pgmeminfo_19 pgmeminfo_19-1.0.1-1PGSTY.el9.x86_64.rpm pigsty 1.0.1 23.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgmeminfo_19-1.0.1-1PGSTY.el9.x86_64.rpm
 @ el9.aarch64 19 pgmeminfo_19 pgmeminfo_19-1.0.1-4PGDG.rhel9.9.aarch64.rpm pgdg 1.0.1 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgmeminfo_19-1.0.1-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 pgmeminfo_19 pgmeminfo_19-1.0.1-4PGDG.rhel9.8.aarch64.rpm pgdg 1.0.1 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgmeminfo_19-1.0.1-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 pgmeminfo_19 pgmeminfo_19-1.0.1-4PGDG.rhel9.7.aarch64.rpm pgdg 1.0.1 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgmeminfo_19-1.0.1-4PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 19 pgmeminfo_19 pgmeminfo_19-1.0.1-1PGSTY.el9.aarch64.rpm pigsty 1.0.1 23.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgmeminfo_19-1.0.1-1PGSTY.el9.aarch64.rpm
 @ el10.x86_64 19 pgmeminfo_19 pgmeminfo_19-1.0.1-4PGDG.rhel10.3.x86_64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgmeminfo_19-1.0.1-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 pgmeminfo_19 pgmeminfo_19-1.0.1-4PGDG.rhel10.2.x86_64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgmeminfo_19-1.0.1-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 pgmeminfo_19 pgmeminfo_19-1.0.1-4PGDG.rhel10.1.x86_64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgmeminfo_19-1.0.1-4PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 19 pgmeminfo_19 pgmeminfo_19-1.0.1-1PGSTY.el10.x86_64.rpm pigsty 1.0.1 23.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgmeminfo_19-1.0.1-1PGSTY.el10.x86_64.rpm
 @ el10.aarch64 19 pgmeminfo_19 pgmeminfo_19-1.0.1-4PGDG.rhel10.3.aarch64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgmeminfo_19-1.0.1-4PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 pgmeminfo_19 pgmeminfo_19-1.0.1-4PGDG.rhel10.2.aarch64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgmeminfo_19-1.0.1-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 pgmeminfo_19 pgmeminfo_19-1.0.1-4PGDG.rhel10.1.aarch64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgmeminfo_19-1.0.1-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 19 pgmeminfo_19 pgmeminfo_19-1.0.1-1PGSTY.el10.aarch64.rpm pigsty 1.0.1 23.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgmeminfo_19-1.0.1-1PGSTY.el10.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-pgmeminfo postgresql-19-pgmeminfo_1.0.1-1PGSTY~bookworm_amd64.deb pigsty 1.0.1 14.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgmeminfo/postgresql-19-pgmeminfo_1.0.1-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 19 postgresql-19-pgmeminfo postgresql-19-pgmeminfo_1.0.1-1PGSTY~bookworm_arm64.deb pigsty 1.0.1 14.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgmeminfo/postgresql-19-pgmeminfo_1.0.1-1PGSTY~bookworm_arm64.deb
@@ -94,13 +102,26 @@ weight: 6520
 @ el8.aarch64 18 pgmeminfo_18 pgmeminfo_18-1.0.1-1PGSTY.el8.aarch64.rpm pigsty 1.0.1 22.9KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgmeminfo_18-1.0.1-1PGSTY.el8.aarch64.rpm
 @ el8.aarch64 18 pgmeminfo_18 pgmeminfo_18-1.0.0-3PGDG.rhel8.aarch64.rpm pgdg 1.0.0 15.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgmeminfo_18-1.0.0-3PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 18 pgmeminfo_18 pgmeminfo_18-1.0.1-4PGDG.rhel9.9.x86_64.rpm pgdg 1.0.1 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgmeminfo_18-1.0.1-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pgmeminfo_18 pgmeminfo_18-1.0.1-4PGDG.rhel9.8.x86_64.rpm pgdg 1.0.1 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgmeminfo_18-1.0.1-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pgmeminfo_18 pgmeminfo_18-1.0.1-4PGDG.rhel9.7.x86_64.rpm pgdg 1.0.1 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgmeminfo_18-1.0.1-4PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 18 pgmeminfo_18 pgmeminfo_18-1.0.1-1PGSTY.el9.x86_64.rpm pigsty 1.0.1 23.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgmeminfo_18-1.0.1-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 18 pgmeminfo_18 pgmeminfo_18-1.0.0-5PGDG.rhel9.8.x86_64.rpm pgdg 1.0.0 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgmeminfo_18-1.0.0-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pgmeminfo_18 pgmeminfo_18-1.0.0-3PGDG.rhel9.x86_64.rpm pgdg 1.0.0 15.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgmeminfo_18-1.0.0-3PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 18 pgmeminfo_18 pgmeminfo_18-1.0.1-4PGDG.rhel9.9.aarch64.rpm pgdg 1.0.1 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgmeminfo_18-1.0.1-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pgmeminfo_18 pgmeminfo_18-1.0.1-4PGDG.rhel9.8.aarch64.rpm pgdg 1.0.1 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgmeminfo_18-1.0.1-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pgmeminfo_18 pgmeminfo_18-1.0.1-4PGDG.rhel9.7.aarch64.rpm pgdg 1.0.1 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgmeminfo_18-1.0.1-4PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 18 pgmeminfo_18 pgmeminfo_18-1.0.1-1PGSTY.el9.aarch64.rpm pigsty 1.0.1 23.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgmeminfo_18-1.0.1-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 18 pgmeminfo_18 pgmeminfo_18-1.0.0-5PGDG.rhel9.8.aarch64.rpm pgdg 1.0.0 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgmeminfo_18-1.0.0-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pgmeminfo_18 pgmeminfo_18-1.0.0-3PGDG.rhel9.aarch64.rpm pgdg 1.0.0 15.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgmeminfo_18-1.0.0-3PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 18 pgmeminfo_18 pgmeminfo_18-1.0.1-4PGDG.rhel10.3.x86_64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgmeminfo_18-1.0.1-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pgmeminfo_18 pgmeminfo_18-1.0.1-4PGDG.rhel10.2.x86_64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgmeminfo_18-1.0.1-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgmeminfo_18 pgmeminfo_18-1.0.1-4PGDG.rhel10.1.x86_64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgmeminfo_18-1.0.1-4PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 18 pgmeminfo_18 pgmeminfo_18-1.0.1-1PGSTY.el10.x86_64.rpm pigsty 1.0.1 23.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgmeminfo_18-1.0.1-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 18 pgmeminfo_18 pgmeminfo_18-1.0.0-5PGDG.rhel10.2.x86_64.rpm pgdg 1.0.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgmeminfo_18-1.0.0-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgmeminfo_18 pgmeminfo_18-1.0.0-3PGDG.rhel10.x86_64.rpm pgdg 1.0.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgmeminfo_18-1.0.0-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 18 pgmeminfo_18 pgmeminfo_18-1.0.1-4PGDG.rhel10.3.aarch64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgmeminfo_18-1.0.1-4PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pgmeminfo_18 pgmeminfo_18-1.0.1-4PGDG.rhel10.2.aarch64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgmeminfo_18-1.0.1-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pgmeminfo_18 pgmeminfo_18-1.0.1-4PGDG.rhel10.1.aarch64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgmeminfo_18-1.0.1-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pgmeminfo_18 pgmeminfo_18-1.0.1-1PGSTY.el10.aarch64.rpm pigsty 1.0.1 23.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgmeminfo_18-1.0.1-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 18 pgmeminfo_18 pgmeminfo_18-1.0.0-5PGDG.rhel10.2.aarch64.rpm pgdg 1.0.0 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgmeminfo_18-1.0.0-5PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pgmeminfo_18 pgmeminfo_18-1.0.0-3PGDG.rhel10.aarch64.rpm pgdg 1.0.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgmeminfo_18-1.0.0-3PGDG.rhel10.aarch64.rpm
@@ -121,13 +142,26 @@ weight: 6520
 @ el8.aarch64 17 pgmeminfo_17 pgmeminfo_17-1.0.1-1PGSTY.el8.aarch64.rpm pigsty 1.0.1 22.8KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgmeminfo_17-1.0.1-1PGSTY.el8.aarch64.rpm
 @ el8.aarch64 17 pgmeminfo_17 pgmeminfo_17-1.0.0-2PGDG.rhel8.aarch64.rpm pgdg 1.0.0 15.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgmeminfo_17-1.0.0-2PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 pgmeminfo_17 pgmeminfo_17-1.0.1-4PGDG.rhel9.9.x86_64.rpm pgdg 1.0.1 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgmeminfo_17-1.0.1-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pgmeminfo_17 pgmeminfo_17-1.0.1-4PGDG.rhel9.8.x86_64.rpm pgdg 1.0.1 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgmeminfo_17-1.0.1-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pgmeminfo_17 pgmeminfo_17-1.0.1-4PGDG.rhel9.7.x86_64.rpm pgdg 1.0.1 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgmeminfo_17-1.0.1-4PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 17 pgmeminfo_17 pgmeminfo_17-1.0.1-1PGSTY.el9.x86_64.rpm pigsty 1.0.1 23.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgmeminfo_17-1.0.1-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 17 pgmeminfo_17 pgmeminfo_17-1.0.0-5PGDG.rhel9.8.x86_64.rpm pgdg 1.0.0 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgmeminfo_17-1.0.0-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pgmeminfo_17 pgmeminfo_17-1.0.0-2PGDG.rhel9.x86_64.rpm pgdg 1.0.0 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgmeminfo_17-1.0.0-2PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 pgmeminfo_17 pgmeminfo_17-1.0.1-4PGDG.rhel9.9.aarch64.rpm pgdg 1.0.1 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgmeminfo_17-1.0.1-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pgmeminfo_17 pgmeminfo_17-1.0.1-4PGDG.rhel9.8.aarch64.rpm pgdg 1.0.1 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgmeminfo_17-1.0.1-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pgmeminfo_17 pgmeminfo_17-1.0.1-4PGDG.rhel9.7.aarch64.rpm pgdg 1.0.1 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgmeminfo_17-1.0.1-4PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 17 pgmeminfo_17 pgmeminfo_17-1.0.1-1PGSTY.el9.aarch64.rpm pigsty 1.0.1 23.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgmeminfo_17-1.0.1-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 17 pgmeminfo_17 pgmeminfo_17-1.0.0-5PGDG.rhel9.8.aarch64.rpm pgdg 1.0.0 15.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgmeminfo_17-1.0.0-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pgmeminfo_17 pgmeminfo_17-1.0.0-2PGDG.rhel9.aarch64.rpm pgdg 1.0.0 15.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgmeminfo_17-1.0.0-2PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 pgmeminfo_17 pgmeminfo_17-1.0.1-4PGDG.rhel10.3.x86_64.rpm pgdg 1.0.1 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgmeminfo_17-1.0.1-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pgmeminfo_17 pgmeminfo_17-1.0.1-4PGDG.rhel10.2.x86_64.rpm pgdg 1.0.1 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgmeminfo_17-1.0.1-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgmeminfo_17 pgmeminfo_17-1.0.1-4PGDG.rhel10.1.x86_64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgmeminfo_17-1.0.1-4PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 17 pgmeminfo_17 pgmeminfo_17-1.0.1-1PGSTY.el10.x86_64.rpm pigsty 1.0.1 23.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgmeminfo_17-1.0.1-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 17 pgmeminfo_17 pgmeminfo_17-1.0.0-5PGDG.rhel10.2.x86_64.rpm pgdg 1.0.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgmeminfo_17-1.0.0-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgmeminfo_17 pgmeminfo_17-1.0.0-3PGDG.rhel10.x86_64.rpm pgdg 1.0.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgmeminfo_17-1.0.0-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 pgmeminfo_17 pgmeminfo_17-1.0.1-4PGDG.rhel10.3.aarch64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgmeminfo_17-1.0.1-4PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pgmeminfo_17 pgmeminfo_17-1.0.1-4PGDG.rhel10.2.aarch64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgmeminfo_17-1.0.1-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pgmeminfo_17 pgmeminfo_17-1.0.1-4PGDG.rhel10.1.aarch64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgmeminfo_17-1.0.1-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pgmeminfo_17 pgmeminfo_17-1.0.1-1PGSTY.el10.aarch64.rpm pigsty 1.0.1 23.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgmeminfo_17-1.0.1-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 17 pgmeminfo_17 pgmeminfo_17-1.0.0-5PGDG.rhel10.2.aarch64.rpm pgdg 1.0.0 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgmeminfo_17-1.0.0-5PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pgmeminfo_17 pgmeminfo_17-1.0.0-3PGDG.rhel10.aarch64.rpm pgdg 1.0.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgmeminfo_17-1.0.0-3PGDG.rhel10.aarch64.rpm
@@ -148,13 +182,26 @@ weight: 6520
 @ el8.aarch64 16 pgmeminfo_16 pgmeminfo_16-1.0.1-1PGSTY.el8.aarch64.rpm pigsty 1.0.1 22.8KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgmeminfo_16-1.0.1-1PGSTY.el8.aarch64.rpm
 @ el8.aarch64 16 pgmeminfo_16 pgmeminfo_16-1.0.0-1PGDG.rhel8.aarch64.rpm pgdg 1.0.0 14.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgmeminfo_16-1.0.0-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 pgmeminfo_16 pgmeminfo_16-1.0.1-4PGDG.rhel9.9.x86_64.rpm pgdg 1.0.1 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgmeminfo_16-1.0.1-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pgmeminfo_16 pgmeminfo_16-1.0.1-4PGDG.rhel9.8.x86_64.rpm pgdg 1.0.1 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgmeminfo_16-1.0.1-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pgmeminfo_16 pgmeminfo_16-1.0.1-4PGDG.rhel9.7.x86_64.rpm pgdg 1.0.1 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgmeminfo_16-1.0.1-4PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 16 pgmeminfo_16 pgmeminfo_16-1.0.1-1PGSTY.el9.x86_64.rpm pigsty 1.0.1 23.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgmeminfo_16-1.0.1-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 16 pgmeminfo_16 pgmeminfo_16-1.0.0-5PGDG.rhel9.8.x86_64.rpm pgdg 1.0.0 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgmeminfo_16-1.0.0-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pgmeminfo_16 pgmeminfo_16-1.0.0-1PGDG.rhel9.x86_64.rpm pgdg 1.0.0 15.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgmeminfo_16-1.0.0-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 pgmeminfo_16 pgmeminfo_16-1.0.1-4PGDG.rhel9.9.aarch64.rpm pgdg 1.0.1 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgmeminfo_16-1.0.1-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pgmeminfo_16 pgmeminfo_16-1.0.1-4PGDG.rhel9.8.aarch64.rpm pgdg 1.0.1 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgmeminfo_16-1.0.1-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pgmeminfo_16 pgmeminfo_16-1.0.1-4PGDG.rhel9.7.aarch64.rpm pgdg 1.0.1 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgmeminfo_16-1.0.1-4PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 16 pgmeminfo_16 pgmeminfo_16-1.0.1-1PGSTY.el9.aarch64.rpm pigsty 1.0.1 23.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgmeminfo_16-1.0.1-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 16 pgmeminfo_16 pgmeminfo_16-1.0.0-5PGDG.rhel9.8.aarch64.rpm pgdg 1.0.0 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgmeminfo_16-1.0.0-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pgmeminfo_16 pgmeminfo_16-1.0.0-1PGDG.rhel9.aarch64.rpm pgdg 1.0.0 14.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgmeminfo_16-1.0.0-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 pgmeminfo_16 pgmeminfo_16-1.0.1-4PGDG.rhel10.3.x86_64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgmeminfo_16-1.0.1-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pgmeminfo_16 pgmeminfo_16-1.0.1-4PGDG.rhel10.2.x86_64.rpm pgdg 1.0.1 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgmeminfo_16-1.0.1-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgmeminfo_16 pgmeminfo_16-1.0.1-4PGDG.rhel10.1.x86_64.rpm pgdg 1.0.1 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgmeminfo_16-1.0.1-4PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 16 pgmeminfo_16 pgmeminfo_16-1.0.1-1PGSTY.el10.x86_64.rpm pigsty 1.0.1 23.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgmeminfo_16-1.0.1-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 16 pgmeminfo_16 pgmeminfo_16-1.0.0-5PGDG.rhel10.2.x86_64.rpm pgdg 1.0.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgmeminfo_16-1.0.0-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgmeminfo_16 pgmeminfo_16-1.0.0-3PGDG.rhel10.x86_64.rpm pgdg 1.0.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgmeminfo_16-1.0.0-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 pgmeminfo_16 pgmeminfo_16-1.0.1-4PGDG.rhel10.3.aarch64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgmeminfo_16-1.0.1-4PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pgmeminfo_16 pgmeminfo_16-1.0.1-4PGDG.rhel10.2.aarch64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgmeminfo_16-1.0.1-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pgmeminfo_16 pgmeminfo_16-1.0.1-4PGDG.rhel10.1.aarch64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgmeminfo_16-1.0.1-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pgmeminfo_16 pgmeminfo_16-1.0.1-1PGSTY.el10.aarch64.rpm pigsty 1.0.1 23.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgmeminfo_16-1.0.1-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 16 pgmeminfo_16 pgmeminfo_16-1.0.0-5PGDG.rhel10.2.aarch64.rpm pgdg 1.0.0 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgmeminfo_16-1.0.0-5PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pgmeminfo_16 pgmeminfo_16-1.0.0-3PGDG.rhel10.aarch64.rpm pgdg 1.0.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgmeminfo_16-1.0.0-3PGDG.rhel10.aarch64.rpm
@@ -175,13 +222,26 @@ weight: 6520
 @ el8.aarch64 15 pgmeminfo_15 pgmeminfo_15-1.0.1-1PGSTY.el8.aarch64.rpm pigsty 1.0.1 22.8KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgmeminfo_15-1.0.1-1PGSTY.el8.aarch64.rpm
 @ el8.aarch64 15 pgmeminfo_15 pgmeminfo_15-1.0.0-1PGDG.rhel8.aarch64.rpm pgdg 1.0.0 14.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgmeminfo_15-1.0.0-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 15 pgmeminfo_15 pgmeminfo_15-1.0.1-4PGDG.rhel9.9.x86_64.rpm pgdg 1.0.1 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgmeminfo_15-1.0.1-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pgmeminfo_15 pgmeminfo_15-1.0.1-4PGDG.rhel9.8.x86_64.rpm pgdg 1.0.1 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgmeminfo_15-1.0.1-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pgmeminfo_15 pgmeminfo_15-1.0.1-4PGDG.rhel9.7.x86_64.rpm pgdg 1.0.1 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgmeminfo_15-1.0.1-4PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 15 pgmeminfo_15 pgmeminfo_15-1.0.1-1PGSTY.el9.x86_64.rpm pigsty 1.0.1 23.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgmeminfo_15-1.0.1-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 15 pgmeminfo_15 pgmeminfo_15-1.0.0-5PGDG.rhel9.8.x86_64.rpm pgdg 1.0.0 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgmeminfo_15-1.0.0-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pgmeminfo_15 pgmeminfo_15-1.0.0-1PGDG.rhel9.x86_64.rpm pgdg 1.0.0 15.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgmeminfo_15-1.0.0-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 15 pgmeminfo_15 pgmeminfo_15-1.0.1-4PGDG.rhel9.9.aarch64.rpm pgdg 1.0.1 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgmeminfo_15-1.0.1-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pgmeminfo_15 pgmeminfo_15-1.0.1-4PGDG.rhel9.8.aarch64.rpm pgdg 1.0.1 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgmeminfo_15-1.0.1-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pgmeminfo_15 pgmeminfo_15-1.0.1-4PGDG.rhel9.7.aarch64.rpm pgdg 1.0.1 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgmeminfo_15-1.0.1-4PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 15 pgmeminfo_15 pgmeminfo_15-1.0.1-1PGSTY.el9.aarch64.rpm pigsty 1.0.1 23.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgmeminfo_15-1.0.1-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 15 pgmeminfo_15 pgmeminfo_15-1.0.0-5PGDG.rhel9.8.aarch64.rpm pgdg 1.0.0 15.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgmeminfo_15-1.0.0-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pgmeminfo_15 pgmeminfo_15-1.0.0-1PGDG.rhel9.aarch64.rpm pgdg 1.0.0 14.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgmeminfo_15-1.0.0-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 15 pgmeminfo_15 pgmeminfo_15-1.0.1-4PGDG.rhel10.3.x86_64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgmeminfo_15-1.0.1-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pgmeminfo_15 pgmeminfo_15-1.0.1-4PGDG.rhel10.2.x86_64.rpm pgdg 1.0.1 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgmeminfo_15-1.0.1-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgmeminfo_15 pgmeminfo_15-1.0.1-4PGDG.rhel10.1.x86_64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgmeminfo_15-1.0.1-4PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 15 pgmeminfo_15 pgmeminfo_15-1.0.1-1PGSTY.el10.x86_64.rpm pigsty 1.0.1 23.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgmeminfo_15-1.0.1-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 15 pgmeminfo_15 pgmeminfo_15-1.0.0-5PGDG.rhel10.2.x86_64.rpm pgdg 1.0.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgmeminfo_15-1.0.0-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgmeminfo_15 pgmeminfo_15-1.0.0-3PGDG.rhel10.x86_64.rpm pgdg 1.0.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgmeminfo_15-1.0.0-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 pgmeminfo_15 pgmeminfo_15-1.0.1-4PGDG.rhel10.3.aarch64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgmeminfo_15-1.0.1-4PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pgmeminfo_15 pgmeminfo_15-1.0.1-4PGDG.rhel10.2.aarch64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgmeminfo_15-1.0.1-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pgmeminfo_15 pgmeminfo_15-1.0.1-4PGDG.rhel10.1.aarch64.rpm pgdg 1.0.1 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgmeminfo_15-1.0.1-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pgmeminfo_15 pgmeminfo_15-1.0.1-1PGSTY.el10.aarch64.rpm pigsty 1.0.1 23.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgmeminfo_15-1.0.1-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 15 pgmeminfo_15 pgmeminfo_15-1.0.0-5PGDG.rhel10.2.aarch64.rpm pgdg 1.0.0 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgmeminfo_15-1.0.0-5PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pgmeminfo_15 pgmeminfo_15-1.0.0-3PGDG.rhel10.aarch64.rpm pgdg 1.0.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgmeminfo_15-1.0.0-3PGDG.rhel10.aarch64.rpm
@@ -248,7 +308,7 @@ apt install -y postgresql-15-pgmeminfo   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pgmeminfo;
+CREATE EXTENSION "pgmeminfo";
 ```
 
 ## 用法

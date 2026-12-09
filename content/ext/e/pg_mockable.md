@@ -197,7 +197,7 @@ apt install -y postgresql-15-pg-mockable   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_mockable;
+CREATE EXTENSION "pg_mockable";
 ```
 
 

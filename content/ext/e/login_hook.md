@@ -52,10 +52,10 @@ weight: 7360
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.9 1 | AVAIL PGDG 1.9 6 | AVAIL PGDG 1.9 7 | AVAIL PGDG 1.9 7 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.9 1 | AVAIL PGDG 1.9 6 | AVAIL PGDG 1.9 7 | AVAIL PGDG 1.9 7 |
-| el9.x86_64 | AVAIL PGDG 1.9 2 | AVAIL PIGSTY 1.9 1 | AVAIL PGDG 1.9 2 | AVAIL PGDG 1.9 2 | AVAIL PGDG 1.9 2 |
-| el9.aarch64 | AVAIL PGDG 1.9 2 | AVAIL PIGSTY 1.9 1 | AVAIL PGDG 1.9 2 | AVAIL PGDG 1.9 2 | AVAIL PGDG 1.9 2 |
-| el10.x86_64 | AVAIL PGDG 1.9 2 | AVAIL PIGSTY 1.9 1 | AVAIL PGDG 1.9 2 | AVAIL PGDG 1.9 2 | AVAIL PGDG 1.9 2 |
-| el10.aarch64 | AVAIL PGDG 1.9 2 | AVAIL PIGSTY 1.9 1 | AVAIL PGDG 1.9 7 | AVAIL PGDG 1.9 7 | AVAIL PGDG 1.9 7 |
+| el9.x86_64 | AVAIL PGDG 1.9 4 | AVAIL PIGSTY 1.9 1 | AVAIL PGDG 1.9 11 | AVAIL PGDG 1.9 12 | AVAIL PGDG 1.9 12 |
+| el9.aarch64 | AVAIL PGDG 1.9 4 | AVAIL PIGSTY 1.9 1 | AVAIL PGDG 1.9 11 | AVAIL PGDG 1.9 12 | AVAIL PGDG 1.9 12 |
+| el10.x86_64 | AVAIL PGDG 1.9 4 | AVAIL PIGSTY 1.9 1 | AVAIL PGDG 1.9 10 | AVAIL PGDG 1.9 10 | AVAIL PGDG 1.9 10 |
+| el10.aarch64 | AVAIL PGDG 1.9 4 | AVAIL PIGSTY 1.9 1 | AVAIL PGDG 1.9 10 | AVAIL PGDG 1.9 10 | AVAIL PGDG 1.9 10 |
 | d12.x86_64 | AVAIL PIGSTY 1.9 1 | AVAIL PIGSTY 1.9 1 | AVAIL PIGSTY 1.9 1 | AVAIL PIGSTY 1.9 1 | AVAIL PIGSTY 1.9 1 |
 | d12.aarch64 | AVAIL PIGSTY 1.9 1 | AVAIL PIGSTY 1.9 1 | AVAIL PIGSTY 1.9 1 | AVAIL PIGSTY 1.9 1 | AVAIL PIGSTY 1.9 1 |
 | d13.x86_64 | AVAIL PIGSTY 1.9 1 | AVAIL PIGSTY 1.9 1 | AVAIL PIGSTY 1.9 1 | AVAIL PIGSTY 1.9 1 | AVAIL PIGSTY 1.9 1 |
@@ -67,12 +67,20 @@ weight: 7360
 | u26.x86_64 | AVAIL PIGSTY 1.9 1 | AVAIL PIGSTY 1.9 1 | AVAIL PIGSTY 1.9 1 | AVAIL PIGSTY 1.9 1 | AVAIL PIGSTY 1.9 1 |
 | u26.aarch64 | AVAIL PIGSTY 1.9 1 | AVAIL PIGSTY 1.9 1 | AVAIL PIGSTY 1.9 1 | AVAIL PIGSTY 1.9 1 | AVAIL PIGSTY 1.9 1 |
 @ el9.x86_64 19 login_hook_19 login_hook_19-1.9-2PGDG.rhel9.9.x86_64.rpm pgdg 1.9 20.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/login_hook_19-1.9-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 login_hook_19 login_hook_19-1.9-2PGDG.rhel9.8.x86_64.rpm pgdg 1.9 20.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/login_hook_19-1.9-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 login_hook_19 login_hook_19-1.9-2PGDG.rhel9.7.x86_64.rpm pgdg 1.9 20.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/login_hook_19-1.9-2PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 19 login_hook_19 login_hook_19-1.9-1PGSTY.el9.x86_64.rpm pigsty 1.9 27.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/login_hook_19-1.9-1PGSTY.el9.x86_64.rpm
 @ el9.aarch64 19 login_hook_19 login_hook_19-1.9-2PGDG.rhel9.9.aarch64.rpm pgdg 1.9 19.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/login_hook_19-1.9-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 login_hook_19 login_hook_19-1.9-2PGDG.rhel9.8.aarch64.rpm pgdg 1.9 19.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/login_hook_19-1.9-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 login_hook_19 login_hook_19-1.9-2PGDG.rhel9.7.aarch64.rpm pgdg 1.9 19.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/login_hook_19-1.9-2PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 19 login_hook_19 login_hook_19-1.9-1PGSTY.el9.aarch64.rpm pigsty 1.9 26.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/login_hook_19-1.9-1PGSTY.el9.aarch64.rpm
 @ el10.x86_64 19 login_hook_19 login_hook_19-1.9-2PGDG.rhel10.3.x86_64.rpm pgdg 1.9 20.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/login_hook_19-1.9-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 login_hook_19 login_hook_19-1.9-2PGDG.rhel10.2.x86_64.rpm pgdg 1.9 20.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/login_hook_19-1.9-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 login_hook_19 login_hook_19-1.9-2PGDG.rhel10.1.x86_64.rpm pgdg 1.9 20.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/login_hook_19-1.9-2PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 19 login_hook_19 login_hook_19-1.9-1PGSTY.el10.x86_64.rpm pigsty 1.9 26.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/login_hook_19-1.9-1PGSTY.el10.x86_64.rpm
 @ el10.aarch64 19 login_hook_19 login_hook_19-1.9-2PGDG.rhel10.3.aarch64.rpm pgdg 1.9 20.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/login_hook_19-1.9-2PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 login_hook_19 login_hook_19-1.9-2PGDG.rhel10.2.aarch64.rpm pgdg 1.9 20.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/login_hook_19-1.9-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 login_hook_19 login_hook_19-1.9-2PGDG.rhel10.1.aarch64.rpm pgdg 1.9 20.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/login_hook_19-1.9-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 19 login_hook_19 login_hook_19-1.9-1PGSTY.el10.aarch64.rpm pigsty 1.9 26.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/login_hook_19-1.9-1PGSTY.el10.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-login-hook postgresql-19-login-hook_1.9-1PGSTY~bookworm_amd64.deb pigsty 1.9 27.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/l/login-hook/postgresql-19-login-hook_1.9-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 19 postgresql-19-login-hook postgresql-19-login-hook_1.9-1PGSTY~bookworm_arm64.deb pigsty 1.9 26.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/l/login-hook/postgresql-19-login-hook_1.9-1PGSTY~bookworm_arm64.deb
@@ -113,16 +121,45 @@ weight: 7360
 @ el8.aarch64 17 login_hook_17 login_hook_17-1.7-1PGDG.rhel8.aarch64.rpm pgdg 1.7 18.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/login_hook_17-1.7-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 17 login_hook_17 login_hook_17-1.6-1PGDG.rhel8.aarch64.rpm pgdg 1.6 17.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/login_hook_17-1.6-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 login_hook_17 login_hook_17-1.9-2PGDG.rhel9.9.x86_64.rpm pgdg 1.9 20.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/login_hook_17-1.9-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 login_hook_17 login_hook_17-1.9-2PGDG.rhel9.8.x86_64.rpm pgdg 1.9 20.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/login_hook_17-1.9-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 login_hook_17 login_hook_17-1.9-2PGDG.rhel9.7.x86_64.rpm pgdg 1.9 20.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/login_hook_17-1.9-2PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 17 login_hook_17 login_hook_17-1.9-1PGSTY.el9.x86_64.rpm pigsty 1.9 27.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/login_hook_17-1.9-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 17 login_hook_17 login_hook_17-1.9-1PGDG.rhel9.8.x86_64.rpm pgdg 1.9 19.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/login_hook_17-1.9-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 login_hook_17 login_hook_17-1.9-1PGDG.rhel9.7.x86_64.rpm pgdg 1.9 19.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/login_hook_17-1.9-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 login_hook_17 login_hook_17-1.8-3PGDG.rhel9.8.x86_64.rpm pgdg 1.8 19.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/login_hook_17-1.8-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 login_hook_17 login_hook_17-1.8-3PGDG.rhel9.7.x86_64.rpm pgdg 1.8 19.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/login_hook_17-1.8-3PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 login_hook_17 login_hook_17-1.7-3PGDG.rhel9.8.x86_64.rpm pgdg 1.7 18.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/login_hook_17-1.7-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 login_hook_17 login_hook_17-1.7-1PGDG.rhel9.x86_64.rpm pgdg 1.7 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/login_hook_17-1.7-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 17 login_hook_17 login_hook_17-1.6-1PGDG.rhel9.x86_64.rpm pgdg 1.6 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/login_hook_17-1.6-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 login_hook_17 login_hook_17-1.9-2PGDG.rhel9.9.aarch64.rpm pgdg 1.9 19.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/login_hook_17-1.9-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 login_hook_17 login_hook_17-1.9-2PGDG.rhel9.8.aarch64.rpm pgdg 1.9 19.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/login_hook_17-1.9-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 login_hook_17 login_hook_17-1.9-2PGDG.rhel9.7.aarch64.rpm pgdg 1.9 19.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/login_hook_17-1.9-2PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 17 login_hook_17 login_hook_17-1.9-1PGSTY.el9.aarch64.rpm pigsty 1.9 26.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/login_hook_17-1.9-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 17 login_hook_17 login_hook_17-1.9-1PGDG.rhel9.8.aarch64.rpm pgdg 1.9 19.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/login_hook_17-1.9-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 login_hook_17 login_hook_17-1.9-1PGDG.rhel9.7.aarch64.rpm pgdg 1.9 19.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/login_hook_17-1.9-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 login_hook_17 login_hook_17-1.8-3PGDG.rhel9.8.aarch64.rpm pgdg 1.8 19.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/login_hook_17-1.8-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 login_hook_17 login_hook_17-1.8-3PGDG.rhel9.7.aarch64.rpm pgdg 1.8 19.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/login_hook_17-1.8-3PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 login_hook_17 login_hook_17-1.7-3PGDG.rhel9.8.aarch64.rpm pgdg 1.7 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/login_hook_17-1.7-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 login_hook_17 login_hook_17-1.7-1PGDG.rhel9.aarch64.rpm pgdg 1.7 18.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/login_hook_17-1.7-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 17 login_hook_17 login_hook_17-1.6-1PGDG.rhel9.aarch64.rpm pgdg 1.6 17.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/login_hook_17-1.6-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 login_hook_17 login_hook_17-1.9-2PGDG.rhel10.3.x86_64.rpm pgdg 1.9 20.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/login_hook_17-1.9-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 login_hook_17 login_hook_17-1.9-2PGDG.rhel10.2.x86_64.rpm pgdg 1.9 20.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/login_hook_17-1.9-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 login_hook_17 login_hook_17-1.9-2PGDG.rhel10.1.x86_64.rpm pgdg 1.9 20.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/login_hook_17-1.9-2PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 17 login_hook_17 login_hook_17-1.9-1PGSTY.el10.x86_64.rpm pigsty 1.9 26.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/login_hook_17-1.9-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 17 login_hook_17 login_hook_17-1.9-1PGDG.rhel10.2.x86_64.rpm pgdg 1.9 19.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/login_hook_17-1.9-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 login_hook_17 login_hook_17-1.9-1PGDG.rhel10.1.x86_64.rpm pgdg 1.9 19.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/login_hook_17-1.9-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 login_hook_17 login_hook_17-1.8-3PGDG.rhel10.2.x86_64.rpm pgdg 1.8 19.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/login_hook_17-1.8-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 login_hook_17 login_hook_17-1.8-3PGDG.rhel10.1.x86_64.rpm pgdg 1.8 19.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/login_hook_17-1.8-3PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 login_hook_17 login_hook_17-1.7-3PGDG.rhel10.2.x86_64.rpm pgdg 1.7 18.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/login_hook_17-1.7-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 login_hook_17 login_hook_17-1.7-1PGDG.rhel10.x86_64.rpm pgdg 1.7 18.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/login_hook_17-1.7-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 login_hook_17 login_hook_17-1.9-2PGDG.rhel10.3.aarch64.rpm pgdg 1.9 20.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/login_hook_17-1.9-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 login_hook_17 login_hook_17-1.9-2PGDG.rhel10.2.aarch64.rpm pgdg 1.9 20.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/login_hook_17-1.9-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 login_hook_17 login_hook_17-1.9-2PGDG.rhel10.1.aarch64.rpm pgdg 1.9 20.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/login_hook_17-1.9-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 login_hook_17 login_hook_17-1.9-1PGSTY.el10.aarch64.rpm pigsty 1.9 26.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/login_hook_17-1.9-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 17 login_hook_17 login_hook_17-1.9-1PGDG.rhel10.2.aarch64.rpm pgdg 1.9 19.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/login_hook_17-1.9-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 login_hook_17 login_hook_17-1.9-1PGDG.rhel10.1.aarch64.rpm pgdg 1.9 19.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/login_hook_17-1.9-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 login_hook_17 login_hook_17-1.8-3PGDG.rhel10.2.aarch64.rpm pgdg 1.8 19.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/login_hook_17-1.8-3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 login_hook_17 login_hook_17-1.8-3PGDG.rhel10.1.aarch64.rpm pgdg 1.8 19.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/login_hook_17-1.8-3PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 login_hook_17 login_hook_17-1.7-3PGDG.rhel10.2.aarch64.rpm pgdg 1.7 18.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/login_hook_17-1.7-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 login_hook_17 login_hook_17-1.7-1PGDG.rhel10.aarch64.rpm pgdg 1.7 18.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/login_hook_17-1.7-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 17 postgresql-17-login-hook postgresql-17-login-hook_1.9-1PGSTY~bookworm_amd64.deb pigsty 1.9 27.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/l/login-hook/postgresql-17-login-hook_1.9-1PGSTY~bookworm_amd64.deb
@@ -150,16 +187,47 @@ weight: 7360
 @ el8.aarch64 16 login_hook_16 login_hook_16-1.6-1PGDG.rhel8.aarch64.rpm pgdg 1.6 17.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/login_hook_16-1.6-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 16 login_hook_16 login_hook_16-1.5-1PGDG.rhel8.aarch64.rpm pgdg 1.5 16.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/login_hook_16-1.5-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 login_hook_16 login_hook_16-1.9-2PGDG.rhel9.9.x86_64.rpm pgdg 1.9 19.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/login_hook_16-1.9-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 login_hook_16 login_hook_16-1.9-2PGDG.rhel9.8.x86_64.rpm pgdg 1.9 19.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/login_hook_16-1.9-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 login_hook_16 login_hook_16-1.9-2PGDG.rhel9.7.x86_64.rpm pgdg 1.9 19.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/login_hook_16-1.9-2PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 16 login_hook_16 login_hook_16-1.9-1PGSTY.el9.x86_64.rpm pigsty 1.9 26.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/login_hook_16-1.9-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 16 login_hook_16 login_hook_16-1.9-1PGDG.rhel9.8.x86_64.rpm pgdg 1.9 19.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/login_hook_16-1.9-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 login_hook_16 login_hook_16-1.9-1PGDG.rhel9.7.x86_64.rpm pgdg 1.9 19.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/login_hook_16-1.9-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 login_hook_16 login_hook_16-1.8-3PGDG.rhel9.8.x86_64.rpm pgdg 1.8 19.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/login_hook_16-1.8-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 login_hook_16 login_hook_16-1.8-3PGDG.rhel9.7.x86_64.rpm pgdg 1.8 19.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/login_hook_16-1.8-3PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 login_hook_16 login_hook_16-1.7-3PGDG.rhel9.8.x86_64.rpm pgdg 1.7 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/login_hook_16-1.7-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 login_hook_16 login_hook_16-1.7-1PGDG.rhel9.x86_64.rpm pgdg 1.7 18.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/login_hook_16-1.7-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 login_hook_16 login_hook_16-1.6-1PGDG.rhel9.x86_64.rpm pgdg 1.6 17.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/login_hook_16-1.6-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 login_hook_16 login_hook_16-1.5-1PGDG.rhel9.x86_64.rpm pgdg 1.5 16.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/login_hook_16-1.5-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 login_hook_16 login_hook_16-1.9-2PGDG.rhel9.9.aarch64.rpm pgdg 1.9 19.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/login_hook_16-1.9-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 login_hook_16 login_hook_16-1.9-2PGDG.rhel9.8.aarch64.rpm pgdg 1.9 19.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/login_hook_16-1.9-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 login_hook_16 login_hook_16-1.9-2PGDG.rhel9.7.aarch64.rpm pgdg 1.9 19.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/login_hook_16-1.9-2PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 16 login_hook_16 login_hook_16-1.9-1PGSTY.el9.aarch64.rpm pigsty 1.9 26.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/login_hook_16-1.9-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 16 login_hook_16 login_hook_16-1.9-1PGDG.rhel9.8.aarch64.rpm pgdg 1.9 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/login_hook_16-1.9-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 login_hook_16 login_hook_16-1.9-1PGDG.rhel9.7.aarch64.rpm pgdg 1.9 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/login_hook_16-1.9-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 login_hook_16 login_hook_16-1.8-3PGDG.rhel9.8.aarch64.rpm pgdg 1.8 18.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/login_hook_16-1.8-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 login_hook_16 login_hook_16-1.8-3PGDG.rhel9.7.aarch64.rpm pgdg 1.8 18.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/login_hook_16-1.8-3PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 login_hook_16 login_hook_16-1.7-3PGDG.rhel9.8.aarch64.rpm pgdg 1.7 18.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/login_hook_16-1.7-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 login_hook_16 login_hook_16-1.7-1PGDG.rhel9.aarch64.rpm pgdg 1.7 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/login_hook_16-1.7-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 login_hook_16 login_hook_16-1.6-1PGDG.rhel9.aarch64.rpm pgdg 1.6 17.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/login_hook_16-1.6-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 login_hook_16 login_hook_16-1.5-1PGDG.rhel9.aarch64.rpm pgdg 1.5 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/login_hook_16-1.5-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 login_hook_16 login_hook_16-1.9-2PGDG.rhel10.3.x86_64.rpm pgdg 1.9 19.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/login_hook_16-1.9-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 login_hook_16 login_hook_16-1.9-2PGDG.rhel10.2.x86_64.rpm pgdg 1.9 19.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/login_hook_16-1.9-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 login_hook_16 login_hook_16-1.9-2PGDG.rhel10.1.x86_64.rpm pgdg 1.9 19.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/login_hook_16-1.9-2PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 16 login_hook_16 login_hook_16-1.9-1PGSTY.el10.x86_64.rpm pigsty 1.9 26.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/login_hook_16-1.9-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 16 login_hook_16 login_hook_16-1.9-1PGDG.rhel10.2.x86_64.rpm pgdg 1.9 19.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/login_hook_16-1.9-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 login_hook_16 login_hook_16-1.9-1PGDG.rhel10.1.x86_64.rpm pgdg 1.9 19.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/login_hook_16-1.9-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 login_hook_16 login_hook_16-1.8-3PGDG.rhel10.2.x86_64.rpm pgdg 1.8 19.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/login_hook_16-1.8-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 login_hook_16 login_hook_16-1.8-3PGDG.rhel10.1.x86_64.rpm pgdg 1.8 19.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/login_hook_16-1.8-3PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 login_hook_16 login_hook_16-1.7-3PGDG.rhel10.2.x86_64.rpm pgdg 1.7 18.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/login_hook_16-1.7-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 login_hook_16 login_hook_16-1.7-1PGDG.rhel10.x86_64.rpm pgdg 1.7 18.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/login_hook_16-1.7-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 login_hook_16 login_hook_16-1.9-2PGDG.rhel10.3.aarch64.rpm pgdg 1.9 19.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/login_hook_16-1.9-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 login_hook_16 login_hook_16-1.9-2PGDG.rhel10.2.aarch64.rpm pgdg 1.9 19.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/login_hook_16-1.9-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 login_hook_16 login_hook_16-1.9-2PGDG.rhel10.1.aarch64.rpm pgdg 1.9 19.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/login_hook_16-1.9-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 login_hook_16 login_hook_16-1.9-1PGSTY.el10.aarch64.rpm pigsty 1.9 26.3KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/login_hook_16-1.9-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 16 login_hook_16 login_hook_16-1.9-1PGDG.rhel10.2.aarch64.rpm pgdg 1.9 19.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/login_hook_16-1.9-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 login_hook_16 login_hook_16-1.9-1PGDG.rhel10.1.aarch64.rpm pgdg 1.9 19.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/login_hook_16-1.9-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 login_hook_16 login_hook_16-1.8-3PGDG.rhel10.2.aarch64.rpm pgdg 1.8 19.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/login_hook_16-1.8-3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 login_hook_16 login_hook_16-1.8-3PGDG.rhel10.1.aarch64.rpm pgdg 1.8 19.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/login_hook_16-1.8-3PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 login_hook_16 login_hook_16-1.7-3PGDG.rhel10.2.aarch64.rpm pgdg 1.7 18.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/login_hook_16-1.7-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 login_hook_16 login_hook_16-1.7-1PGDG.rhel10.aarch64.rpm pgdg 1.7 18.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/login_hook_16-1.7-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 16 postgresql-16-login-hook postgresql-16-login-hook_1.9-1PGSTY~bookworm_amd64.deb pigsty 1.9 26.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/l/login-hook/postgresql-16-login-hook_1.9-1PGSTY~bookworm_amd64.deb
@@ -187,16 +255,47 @@ weight: 7360
 @ el8.aarch64 15 login_hook_15 login_hook_15-1.6-1PGDG.rhel8.aarch64.rpm pgdg 1.6 17.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/login_hook_15-1.6-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 15 login_hook_15 login_hook_15-1.5-1PGDG.rhel8.aarch64.rpm pgdg 1.5 16.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/login_hook_15-1.5-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 15 login_hook_15 login_hook_15-1.9-2PGDG.rhel9.9.x86_64.rpm pgdg 1.9 19.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/login_hook_15-1.9-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 login_hook_15 login_hook_15-1.9-2PGDG.rhel9.8.x86_64.rpm pgdg 1.9 19.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/login_hook_15-1.9-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 login_hook_15 login_hook_15-1.9-2PGDG.rhel9.7.x86_64.rpm pgdg 1.9 19.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/login_hook_15-1.9-2PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 15 login_hook_15 login_hook_15-1.9-1PGSTY.el9.x86_64.rpm pigsty 1.9 26.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/login_hook_15-1.9-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 15 login_hook_15 login_hook_15-1.9-1PGDG.rhel9.8.x86_64.rpm pgdg 1.9 19.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/login_hook_15-1.9-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 login_hook_15 login_hook_15-1.9-1PGDG.rhel9.7.x86_64.rpm pgdg 1.9 19.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/login_hook_15-1.9-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 login_hook_15 login_hook_15-1.8-3PGDG.rhel9.8.x86_64.rpm pgdg 1.8 19.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/login_hook_15-1.8-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 login_hook_15 login_hook_15-1.8-3PGDG.rhel9.7.x86_64.rpm pgdg 1.8 19.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/login_hook_15-1.8-3PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 login_hook_15 login_hook_15-1.7-3PGDG.rhel9.8.x86_64.rpm pgdg 1.7 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/login_hook_15-1.7-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 login_hook_15 login_hook_15-1.7-1PGDG.rhel9.x86_64.rpm pgdg 1.7 18.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/login_hook_15-1.7-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 login_hook_15 login_hook_15-1.6-1PGDG.rhel9.x86_64.rpm pgdg 1.6 17.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/login_hook_15-1.6-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 login_hook_15 login_hook_15-1.5-1PGDG.rhel9.x86_64.rpm pgdg 1.5 16.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/login_hook_15-1.5-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 15 login_hook_15 login_hook_15-1.9-2PGDG.rhel9.9.aarch64.rpm pgdg 1.9 19.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/login_hook_15-1.9-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 login_hook_15 login_hook_15-1.9-2PGDG.rhel9.8.aarch64.rpm pgdg 1.9 19.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/login_hook_15-1.9-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 login_hook_15 login_hook_15-1.9-2PGDG.rhel9.7.aarch64.rpm pgdg 1.9 19.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/login_hook_15-1.9-2PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 15 login_hook_15 login_hook_15-1.9-1PGSTY.el9.aarch64.rpm pigsty 1.9 26.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/login_hook_15-1.9-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 15 login_hook_15 login_hook_15-1.9-1PGDG.rhel9.8.aarch64.rpm pgdg 1.9 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/login_hook_15-1.9-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 login_hook_15 login_hook_15-1.9-1PGDG.rhel9.7.aarch64.rpm pgdg 1.9 19.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/login_hook_15-1.9-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 login_hook_15 login_hook_15-1.8-3PGDG.rhel9.8.aarch64.rpm pgdg 1.8 18.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/login_hook_15-1.8-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 login_hook_15 login_hook_15-1.8-3PGDG.rhel9.7.aarch64.rpm pgdg 1.8 18.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/login_hook_15-1.8-3PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 login_hook_15 login_hook_15-1.7-3PGDG.rhel9.8.aarch64.rpm pgdg 1.7 18.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/login_hook_15-1.7-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 login_hook_15 login_hook_15-1.7-1PGDG.rhel9.aarch64.rpm pgdg 1.7 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/login_hook_15-1.7-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 login_hook_15 login_hook_15-1.6-1PGDG.rhel9.aarch64.rpm pgdg 1.6 17.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/login_hook_15-1.6-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 login_hook_15 login_hook_15-1.5-1PGDG.rhel9.aarch64.rpm pgdg 1.5 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/login_hook_15-1.5-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 15 login_hook_15 login_hook_15-1.9-2PGDG.rhel10.3.x86_64.rpm pgdg 1.9 19.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/login_hook_15-1.9-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 login_hook_15 login_hook_15-1.9-2PGDG.rhel10.2.x86_64.rpm pgdg 1.9 19.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/login_hook_15-1.9-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 login_hook_15 login_hook_15-1.9-2PGDG.rhel10.1.x86_64.rpm pgdg 1.9 19.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/login_hook_15-1.9-2PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 15 login_hook_15 login_hook_15-1.9-1PGSTY.el10.x86_64.rpm pigsty 1.9 26.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/login_hook_15-1.9-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 15 login_hook_15 login_hook_15-1.9-1PGDG.rhel10.2.x86_64.rpm pgdg 1.9 19.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/login_hook_15-1.9-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 login_hook_15 login_hook_15-1.9-1PGDG.rhel10.1.x86_64.rpm pgdg 1.9 19.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/login_hook_15-1.9-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 login_hook_15 login_hook_15-1.8-3PGDG.rhel10.2.x86_64.rpm pgdg 1.8 19.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/login_hook_15-1.8-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 login_hook_15 login_hook_15-1.8-3PGDG.rhel10.1.x86_64.rpm pgdg 1.8 19.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/login_hook_15-1.8-3PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 login_hook_15 login_hook_15-1.7-3PGDG.rhel10.2.x86_64.rpm pgdg 1.7 18.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/login_hook_15-1.7-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 login_hook_15 login_hook_15-1.7-1PGDG.rhel10.x86_64.rpm pgdg 1.7 18.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/login_hook_15-1.7-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 login_hook_15 login_hook_15-1.9-2PGDG.rhel10.3.aarch64.rpm pgdg 1.9 19.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/login_hook_15-1.9-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 login_hook_15 login_hook_15-1.9-2PGDG.rhel10.2.aarch64.rpm pgdg 1.9 19.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/login_hook_15-1.9-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 login_hook_15 login_hook_15-1.9-2PGDG.rhel10.1.aarch64.rpm pgdg 1.9 19.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/login_hook_15-1.9-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 login_hook_15 login_hook_15-1.9-1PGSTY.el10.aarch64.rpm pigsty 1.9 26.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/login_hook_15-1.9-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 15 login_hook_15 login_hook_15-1.9-1PGDG.rhel10.2.aarch64.rpm pgdg 1.9 19.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/login_hook_15-1.9-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 login_hook_15 login_hook_15-1.9-1PGDG.rhel10.1.aarch64.rpm pgdg 1.9 19.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/login_hook_15-1.9-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 login_hook_15 login_hook_15-1.8-3PGDG.rhel10.2.aarch64.rpm pgdg 1.8 19.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/login_hook_15-1.8-3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 login_hook_15 login_hook_15-1.8-3PGDG.rhel10.1.aarch64.rpm pgdg 1.8 19.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/login_hook_15-1.8-3PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 login_hook_15 login_hook_15-1.7-3PGDG.rhel10.2.aarch64.rpm pgdg 1.7 18.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/login_hook_15-1.7-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 login_hook_15 login_hook_15-1.7-1PGDG.rhel10.aarch64.rpm pgdg 1.7 18.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/login_hook_15-1.7-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 15 postgresql-15-login-hook postgresql-15-login-hook_1.9-1PGSTY~bookworm_amd64.deb pigsty 1.9 26.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/l/login-hook/postgresql-15-login-hook_1.9-1PGSTY~bookworm_amd64.deb
@@ -262,7 +361,7 @@ apt install -y postgresql-15-login-hook   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION login_hook;
+CREATE EXTENSION "login_hook";
 ```
 
 ## 用法

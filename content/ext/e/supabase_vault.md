@@ -200,7 +200,7 @@ apt install -y postgresql-15-vault   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION supabase_vault;
+CREATE EXTENSION "supabase_vault";
 ```
 
 ## 用法

@@ -47,10 +47,10 @@ weight: 3090
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.6.10 3 | AVAIL PGDG 1.6.10 4 | AVAIL PGDG 1.6.10 4 | AVAIL PGDG 1.6.10 4 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.6.10 3 | AVAIL PGDG 1.6.10 4 | AVAIL PGDG 1.6.10 4 | AVAIL PGDG 1.6.10 4 |
-| el9.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.6.10 1 | AVAIL PGDG 1.6.10 1 | AVAIL PGDG 1.6.10 1 | AVAIL PGDG 1.6.10 1 |
-| el9.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.6.10 1 | AVAIL PGDG 1.6.10 1 | AVAIL PGDG 1.6.10 1 | AVAIL PGDG 1.6.10 1 |
-| el10.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.6.10 1 | AVAIL PGDG 1.6.10 1 | AVAIL PGDG 1.6.10 1 | AVAIL PGDG 1.6.10 1 |
-| el10.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.6.10 5 | AVAIL PGDG 1.6.10 6 | AVAIL PGDG 1.6.10 6 | AVAIL PGDG 1.6.10 6 |
+| el9.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.6.10 7 | AVAIL PGDG 1.6.10 8 | AVAIL PGDG 1.6.10 9 | AVAIL PGDG 1.6.10 9 |
+| el9.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.6.10 7 | AVAIL PGDG 1.6.10 8 | AVAIL PGDG 1.6.10 9 | AVAIL PGDG 1.6.10 9 |
+| el10.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.6.10 7 | AVAIL PGDG 1.6.10 8 | AVAIL PGDG 1.6.10 8 | AVAIL PGDG 1.6.10 8 |
+| el10.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.6.10 7 | AVAIL PGDG 1.6.10 8 | AVAIL PGDG 1.6.10 8 | AVAIL PGDG 1.6.10 8 |
 | d12.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.6.10 2 | AVAIL PGDG 1.6.10 3 | AVAIL PGDG 1.6.10 3 | AVAIL PGDG 1.6.10 3 |
 | d12.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.6.10 2 | AVAIL PGDG 1.6.10 3 | AVAIL PGDG 1.6.10 3 | AVAIL PGDG 1.6.10 3 |
 | d13.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.6.10 2 | AVAIL PGDG 1.6.10 3 | AVAIL PGDG 1.6.10 3 | AVAIL PGDG 1.6.10 3 |
@@ -68,11 +68,31 @@ weight: 3090
 @ el8.aarch64 18 pljava_18 pljava_18-1.6.10-8PGDG.rhel8.10.aarch64.rpm pgdg 1.6.10 912.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pljava_18-1.6.10-8PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pljava_18 pljava_18-1.6.10-1PGDG.rhel8.aarch64.rpm pgdg 1.6.10 923.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pljava_18-1.6.10-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 18 pljava_18 pljava_18-1.6.10-9PGDG.rhel9.9.x86_64.rpm pgdg 1.6.10 920.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pljava_18-1.6.10-9PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pljava_18 pljava_18-1.6.10-9PGDG.rhel9.8.x86_64.rpm pgdg 1.6.10 919.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pljava_18-1.6.10-9PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pljava_18 pljava_18-1.6.10-9PGDG.rhel9.7.x86_64.rpm pgdg 1.6.10 920.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pljava_18-1.6.10-9PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pljava_18 pljava_18-1.6.10-8PGDG.rhel9.8.x86_64.rpm pgdg 1.6.10 919.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pljava_18-1.6.10-8PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pljava_18 pljava_18-1.6.10-8PGDG.rhel9.7.x86_64.rpm pgdg 1.6.10 919.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pljava_18-1.6.10-8PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pljava_18 pljava_18-1.6.10-3PGDG.rhel9.8.x86_64.rpm pgdg 1.6.10 917.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pljava_18-1.6.10-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pljava_18 pljava_18-1.6.10-1PGDG.rhel9.x86_64.rpm pgdg 1.6.10 917.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pljava_18-1.6.10-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 18 pljava_18 pljava_18-1.6.10-9PGDG.rhel9.9.aarch64.rpm pgdg 1.6.10 916.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pljava_18-1.6.10-9PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pljava_18 pljava_18-1.6.10-9PGDG.rhel9.8.aarch64.rpm pgdg 1.6.10 916.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pljava_18-1.6.10-9PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pljava_18 pljava_18-1.6.10-9PGDG.rhel9.7.aarch64.rpm pgdg 1.6.10 916.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pljava_18-1.6.10-9PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pljava_18 pljava_18-1.6.10-8PGDG.rhel9.8.aarch64.rpm pgdg 1.6.10 916.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pljava_18-1.6.10-8PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pljava_18 pljava_18-1.6.10-8PGDG.rhel9.7.aarch64.rpm pgdg 1.6.10 916.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pljava_18-1.6.10-8PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pljava_18 pljava_18-1.6.10-3PGDG.rhel9.8.aarch64.rpm pgdg 1.6.10 914.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pljava_18-1.6.10-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pljava_18 pljava_18-1.6.10-1PGDG.rhel9.aarch64.rpm pgdg 1.6.10 914.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pljava_18-1.6.10-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 18 pljava_18 pljava_18-1.6.10-9PGDG.rhel10.3.x86_64.rpm pgdg 1.6.10 920.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pljava_18-1.6.10-9PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pljava_18 pljava_18-1.6.10-9PGDG.rhel10.2.x86_64.rpm pgdg 1.6.10 920.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pljava_18-1.6.10-9PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pljava_18 pljava_18-1.6.10-9PGDG.rhel10.1.x86_64.rpm pgdg 1.6.10 920.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pljava_18-1.6.10-9PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pljava_18 pljava_18-1.6.10-8PGDG.rhel10.2.x86_64.rpm pgdg 1.6.10 920.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pljava_18-1.6.10-8PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pljava_18 pljava_18-1.6.10-8PGDG.rhel10.1.x86_64.rpm pgdg 1.6.10 920.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pljava_18-1.6.10-8PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pljava_18 pljava_18-1.6.10-3PGDG.rhel10.2.x86_64.rpm pgdg 1.6.10 918.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pljava_18-1.6.10-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pljava_18 pljava_18-1.6.10-1PGDG.rhel10.x86_64.rpm pgdg 1.6.10 918.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pljava_18-1.6.10-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 18 pljava_18 pljava_18-1.6.10-9PGDG.rhel10.3.aarch64.rpm pgdg 1.6.10 917.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pljava_18-1.6.10-9PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pljava_18 pljava_18-1.6.10-9PGDG.rhel10.2.aarch64.rpm pgdg 1.6.10 916.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pljava_18-1.6.10-9PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pljava_18 pljava_18-1.6.10-9PGDG.rhel10.1.aarch64.rpm pgdg 1.6.10 916.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pljava_18-1.6.10-9PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pljava_18 pljava_18-1.6.10-8PGDG.rhel10.2.aarch64.rpm pgdg 1.6.10 916.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pljava_18-1.6.10-8PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pljava_18 pljava_18-1.6.10-8PGDG.rhel10.1.aarch64.rpm pgdg 1.6.10 916.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pljava_18-1.6.10-8PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pljava_18 pljava_18-1.6.10-3PGDG.rhel10.2.aarch64.rpm pgdg 1.6.10 914.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pljava_18-1.6.10-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pljava_18 pljava_18-1.6.10-1PGDG.rhel10.aarch64.rpm pgdg 1.6.10 914.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pljava_18-1.6.10-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 18 postgresql-18-pljava postgresql-18-pljava_1.6.10-1.pgdg12+2_amd64.deb pgdg 1.6.10 915.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/postgresql-pljava/postgresql-18-pljava_1.6.10-1.pgdg12+2_amd64.deb
@@ -104,11 +124,34 @@ weight: 3090
 @ el8.aarch64 17 pljava_17 pljava_17-1.6.10-1PGDG.rhel8.aarch64.rpm pgdg 1.6.10 923.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pljava_17-1.6.10-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 17 pljava_17 pljava_17-1.6.8-1PGDG.rhel8.aarch64.rpm pgdg 1.6.8 910.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pljava_17-1.6.8-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 pljava_17 pljava_17-1.6.10-9PGDG.rhel9.9.x86_64.rpm pgdg 1.6.10 920.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pljava_17-1.6.10-9PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pljava_17 pljava_17-1.6.10-9PGDG.rhel9.8.x86_64.rpm pgdg 1.6.10 920.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pljava_17-1.6.10-9PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pljava_17 pljava_17-1.6.10-9PGDG.rhel9.7.x86_64.rpm pgdg 1.6.10 920.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pljava_17-1.6.10-9PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pljava_17 pljava_17-1.6.10-8PGDG.rhel9.8.x86_64.rpm pgdg 1.6.10 919.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pljava_17-1.6.10-8PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pljava_17 pljava_17-1.6.10-8PGDG.rhel9.7.x86_64.rpm pgdg 1.6.10 919.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pljava_17-1.6.10-8PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pljava_17 pljava_17-1.6.10-3PGDG.rhel9.8.x86_64.rpm pgdg 1.6.10 917.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pljava_17-1.6.10-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pljava_17 pljava_17-1.6.10-1PGDG.rhel9.x86_64.rpm pgdg 1.6.10 917.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pljava_17-1.6.10-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 17 pljava_17 pljava_17-1.6.8-1PGDG.rhel9.x86_64.rpm pgdg 1.6.8 895.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pljava_17-1.6.8-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 pljava_17 pljava_17-1.6.10-9PGDG.rhel9.9.aarch64.rpm pgdg 1.6.10 916.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pljava_17-1.6.10-9PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pljava_17 pljava_17-1.6.10-9PGDG.rhel9.8.aarch64.rpm pgdg 1.6.10 916.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pljava_17-1.6.10-9PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pljava_17 pljava_17-1.6.10-9PGDG.rhel9.7.aarch64.rpm pgdg 1.6.10 916.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pljava_17-1.6.10-9PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pljava_17 pljava_17-1.6.10-8PGDG.rhel9.8.aarch64.rpm pgdg 1.6.10 916.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pljava_17-1.6.10-8PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pljava_17 pljava_17-1.6.10-8PGDG.rhel9.7.aarch64.rpm pgdg 1.6.10 916.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pljava_17-1.6.10-8PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pljava_17 pljava_17-1.6.10-3PGDG.rhel9.8.aarch64.rpm pgdg 1.6.10 914.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pljava_17-1.6.10-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pljava_17 pljava_17-1.6.10-1PGDG.rhel9.aarch64.rpm pgdg 1.6.10 914.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pljava_17-1.6.10-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 17 pljava_17 pljava_17-1.6.8-1PGDG.rhel9.aarch64.rpm pgdg 1.6.8 892.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pljava_17-1.6.8-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 pljava_17 pljava_17-1.6.10-9PGDG.rhel10.3.x86_64.rpm pgdg 1.6.10 920.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pljava_17-1.6.10-9PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pljava_17 pljava_17-1.6.10-9PGDG.rhel10.2.x86_64.rpm pgdg 1.6.10 920.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pljava_17-1.6.10-9PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pljava_17 pljava_17-1.6.10-9PGDG.rhel10.1.x86_64.rpm pgdg 1.6.10 920.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pljava_17-1.6.10-9PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pljava_17 pljava_17-1.6.10-8PGDG.rhel10.2.x86_64.rpm pgdg 1.6.10 920.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pljava_17-1.6.10-8PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pljava_17 pljava_17-1.6.10-8PGDG.rhel10.1.x86_64.rpm pgdg 1.6.10 920.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pljava_17-1.6.10-8PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pljava_17 pljava_17-1.6.10-3PGDG.rhel10.2.x86_64.rpm pgdg 1.6.10 917.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pljava_17-1.6.10-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pljava_17 pljava_17-1.6.10-1PGDG.rhel10.x86_64.rpm pgdg 1.6.10 918.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pljava_17-1.6.10-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 17 pljava_17 pljava_17-1.6.9-1PGDG.rhel10.x86_64.rpm pgdg 1.6.9 914.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pljava_17-1.6.9-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 pljava_17 pljava_17-1.6.10-9PGDG.rhel10.3.aarch64.rpm pgdg 1.6.10 917.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pljava_17-1.6.10-9PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pljava_17 pljava_17-1.6.10-9PGDG.rhel10.2.aarch64.rpm pgdg 1.6.10 917.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pljava_17-1.6.10-9PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pljava_17 pljava_17-1.6.10-9PGDG.rhel10.1.aarch64.rpm pgdg 1.6.10 917.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pljava_17-1.6.10-9PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pljava_17 pljava_17-1.6.10-8PGDG.rhel10.2.aarch64.rpm pgdg 1.6.10 916.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pljava_17-1.6.10-8PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pljava_17 pljava_17-1.6.10-8PGDG.rhel10.1.aarch64.rpm pgdg 1.6.10 916.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pljava_17-1.6.10-8PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pljava_17 pljava_17-1.6.10-3PGDG.rhel10.2.aarch64.rpm pgdg 1.6.10 914.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pljava_17-1.6.10-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pljava_17 pljava_17-1.6.10-1PGDG.rhel10.aarch64.rpm pgdg 1.6.10 914.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pljava_17-1.6.10-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 17 pljava_17 pljava_17-1.6.9-1PGDG.rhel10.aarch64.rpm pgdg 1.6.9 911.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pljava_17-1.6.9-1PGDG.rhel10.aarch64.rpm
@@ -149,11 +192,36 @@ weight: 3090
 @ el8.aarch64 16 pljava_16 pljava_16-1.6.10-1PGDG.rhel8.aarch64.rpm pgdg 1.6.10 923.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pljava_16-1.6.10-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 16 pljava_16 pljava_16-1.6.8-1PGDG.rhel8.aarch64.rpm pgdg 1.6.8 910.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pljava_16-1.6.8-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 pljava_16 pljava_16-1.6.10-9PGDG.rhel9.9.x86_64.rpm pgdg 1.6.10 920.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pljava_16-1.6.10-9PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pljava_16 pljava_16-1.6.10-9PGDG.rhel9.8.x86_64.rpm pgdg 1.6.10 920.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pljava_16-1.6.10-9PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pljava_16 pljava_16-1.6.10-9PGDG.rhel9.7.x86_64.rpm pgdg 1.6.10 920.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pljava_16-1.6.10-9PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pljava_16 pljava_16-1.6.10-8PGDG.rhel9.8.x86_64.rpm pgdg 1.6.10 919.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pljava_16-1.6.10-8PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pljava_16 pljava_16-1.6.10-8PGDG.rhel9.7.x86_64.rpm pgdg 1.6.10 919.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pljava_16-1.6.10-8PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pljava_16 pljava_16-1.6.10-3PGDG.rhel9.8.x86_64.rpm pgdg 1.6.10 917.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pljava_16-1.6.10-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pljava_16 pljava_16-1.6.10-1PGDG.rhel9.x86_64.rpm pgdg 1.6.10 917.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pljava_16-1.6.10-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pljava_16 pljava_16-1.6.8-1PGDG.rhel9.x86_64.rpm pgdg 1.6.8 895.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pljava_16-1.6.8-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pljava_16 pljava_16-1.6.6-1PGDG.rhel9.x86_64.rpm pgdg 1.6.6 891.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pljava_16-1.6.6-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 pljava_16 pljava_16-1.6.10-9PGDG.rhel9.9.aarch64.rpm pgdg 1.6.10 916.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pljava_16-1.6.10-9PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pljava_16 pljava_16-1.6.10-9PGDG.rhel9.8.aarch64.rpm pgdg 1.6.10 917.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pljava_16-1.6.10-9PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pljava_16 pljava_16-1.6.10-9PGDG.rhel9.7.aarch64.rpm pgdg 1.6.10 917.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pljava_16-1.6.10-9PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pljava_16 pljava_16-1.6.10-8PGDG.rhel9.8.aarch64.rpm pgdg 1.6.10 916.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pljava_16-1.6.10-8PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pljava_16 pljava_16-1.6.10-8PGDG.rhel9.7.aarch64.rpm pgdg 1.6.10 916.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pljava_16-1.6.10-8PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pljava_16 pljava_16-1.6.10-3PGDG.rhel9.8.aarch64.rpm pgdg 1.6.10 914.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pljava_16-1.6.10-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pljava_16 pljava_16-1.6.10-1PGDG.rhel9.aarch64.rpm pgdg 1.6.10 914.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pljava_16-1.6.10-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pljava_16 pljava_16-1.6.8-1PGDG.rhel9.aarch64.rpm pgdg 1.6.8 892.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pljava_16-1.6.8-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pljava_16 pljava_16-1.6.6-1PGDG.rhel9.aarch64.rpm pgdg 1.6.6 888.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pljava_16-1.6.6-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 pljava_16 pljava_16-1.6.10-9PGDG.rhel10.3.x86_64.rpm pgdg 1.6.10 920.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pljava_16-1.6.10-9PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pljava_16 pljava_16-1.6.10-9PGDG.rhel10.2.x86_64.rpm pgdg 1.6.10 920.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pljava_16-1.6.10-9PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pljava_16 pljava_16-1.6.10-9PGDG.rhel10.1.x86_64.rpm pgdg 1.6.10 920.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pljava_16-1.6.10-9PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pljava_16 pljava_16-1.6.10-8PGDG.rhel10.2.x86_64.rpm pgdg 1.6.10 920.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pljava_16-1.6.10-8PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pljava_16 pljava_16-1.6.10-8PGDG.rhel10.1.x86_64.rpm pgdg 1.6.10 920.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pljava_16-1.6.10-8PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pljava_16 pljava_16-1.6.10-3PGDG.rhel10.2.x86_64.rpm pgdg 1.6.10 918.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pljava_16-1.6.10-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pljava_16 pljava_16-1.6.10-1PGDG.rhel10.x86_64.rpm pgdg 1.6.10 918.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pljava_16-1.6.10-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 16 pljava_16 pljava_16-1.6.9-1PGDG.rhel10.x86_64.rpm pgdg 1.6.9 914.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pljava_16-1.6.9-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 pljava_16 pljava_16-1.6.10-9PGDG.rhel10.3.aarch64.rpm pgdg 1.6.10 917.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pljava_16-1.6.10-9PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pljava_16 pljava_16-1.6.10-9PGDG.rhel10.2.aarch64.rpm pgdg 1.6.10 917.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pljava_16-1.6.10-9PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pljava_16 pljava_16-1.6.10-9PGDG.rhel10.1.aarch64.rpm pgdg 1.6.10 917.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pljava_16-1.6.10-9PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pljava_16 pljava_16-1.6.10-8PGDG.rhel10.2.aarch64.rpm pgdg 1.6.10 916.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pljava_16-1.6.10-8PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pljava_16 pljava_16-1.6.10-8PGDG.rhel10.1.aarch64.rpm pgdg 1.6.10 916.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pljava_16-1.6.10-8PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pljava_16 pljava_16-1.6.10-3PGDG.rhel10.2.aarch64.rpm pgdg 1.6.10 914.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pljava_16-1.6.10-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pljava_16 pljava_16-1.6.10-1PGDG.rhel10.aarch64.rpm pgdg 1.6.10 914.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pljava_16-1.6.10-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 16 pljava_16 pljava_16-1.6.9-1PGDG.rhel10.aarch64.rpm pgdg 1.6.9 911.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pljava_16-1.6.9-1PGDG.rhel10.aarch64.rpm
@@ -194,11 +262,36 @@ weight: 3090
 @ el8.aarch64 15 pljava_15 pljava_15-1.6.10-1PGDG.rhel8.aarch64.rpm pgdg 1.6.10 923.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pljava_15-1.6.10-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 15 pljava_15 pljava_15-1.6.8-1PGDG.rhel8.aarch64.rpm pgdg 1.6.8 909.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pljava_15-1.6.8-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 15 pljava_15 pljava_15-1.6.10-9PGDG.rhel9.9.x86_64.rpm pgdg 1.6.10 919.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pljava_15-1.6.10-9PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pljava_15 pljava_15-1.6.10-9PGDG.rhel9.8.x86_64.rpm pgdg 1.6.10 919.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pljava_15-1.6.10-9PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pljava_15 pljava_15-1.6.10-9PGDG.rhel9.7.x86_64.rpm pgdg 1.6.10 919.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pljava_15-1.6.10-9PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pljava_15 pljava_15-1.6.10-8PGDG.rhel9.8.x86_64.rpm pgdg 1.6.10 919.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pljava_15-1.6.10-8PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pljava_15 pljava_15-1.6.10-8PGDG.rhel9.7.x86_64.rpm pgdg 1.6.10 919.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pljava_15-1.6.10-8PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pljava_15 pljava_15-1.6.10-3PGDG.rhel9.8.x86_64.rpm pgdg 1.6.10 917.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pljava_15-1.6.10-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pljava_15 pljava_15-1.6.10-1PGDG.rhel9.x86_64.rpm pgdg 1.6.10 917.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pljava_15-1.6.10-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pljava_15 pljava_15-1.6.8-1PGDG.rhel9.x86_64.rpm pgdg 1.6.8 895.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pljava_15-1.6.8-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pljava_15 pljava_15-1.6.6-1PGDG.rhel9.x86_64.rpm pgdg 1.6.6 891.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pljava_15-1.6.6-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 15 pljava_15 pljava_15-1.6.10-9PGDG.rhel9.9.aarch64.rpm pgdg 1.6.10 916.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pljava_15-1.6.10-9PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pljava_15 pljava_15-1.6.10-9PGDG.rhel9.8.aarch64.rpm pgdg 1.6.10 916.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pljava_15-1.6.10-9PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pljava_15 pljava_15-1.6.10-9PGDG.rhel9.7.aarch64.rpm pgdg 1.6.10 916.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pljava_15-1.6.10-9PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pljava_15 pljava_15-1.6.10-8PGDG.rhel9.8.aarch64.rpm pgdg 1.6.10 916.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pljava_15-1.6.10-8PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pljava_15 pljava_15-1.6.10-8PGDG.rhel9.7.aarch64.rpm pgdg 1.6.10 916.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pljava_15-1.6.10-8PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pljava_15 pljava_15-1.6.10-3PGDG.rhel9.8.aarch64.rpm pgdg 1.6.10 914.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pljava_15-1.6.10-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pljava_15 pljava_15-1.6.10-1PGDG.rhel9.aarch64.rpm pgdg 1.6.10 914.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pljava_15-1.6.10-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pljava_15 pljava_15-1.6.8-1PGDG.rhel9.aarch64.rpm pgdg 1.6.8 892.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pljava_15-1.6.8-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pljava_15 pljava_15-1.6.6-1PGDG.rhel9.aarch64.rpm pgdg 1.6.6 887.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pljava_15-1.6.6-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 15 pljava_15 pljava_15-1.6.10-9PGDG.rhel10.3.x86_64.rpm pgdg 1.6.10 920.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pljava_15-1.6.10-9PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pljava_15 pljava_15-1.6.10-9PGDG.rhel10.2.x86_64.rpm pgdg 1.6.10 920.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pljava_15-1.6.10-9PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pljava_15 pljava_15-1.6.10-9PGDG.rhel10.1.x86_64.rpm pgdg 1.6.10 920.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pljava_15-1.6.10-9PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pljava_15 pljava_15-1.6.10-8PGDG.rhel10.2.x86_64.rpm pgdg 1.6.10 920.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pljava_15-1.6.10-8PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pljava_15 pljava_15-1.6.10-8PGDG.rhel10.1.x86_64.rpm pgdg 1.6.10 920.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pljava_15-1.6.10-8PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pljava_15 pljava_15-1.6.10-3PGDG.rhel10.2.x86_64.rpm pgdg 1.6.10 917.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pljava_15-1.6.10-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pljava_15 pljava_15-1.6.10-1PGDG.rhel10.x86_64.rpm pgdg 1.6.10 917.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pljava_15-1.6.10-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 15 pljava_15 pljava_15-1.6.9-1PGDG.rhel10.x86_64.rpm pgdg 1.6.9 914.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pljava_15-1.6.9-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 pljava_15 pljava_15-1.6.10-9PGDG.rhel10.3.aarch64.rpm pgdg 1.6.10 916.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pljava_15-1.6.10-9PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pljava_15 pljava_15-1.6.10-9PGDG.rhel10.2.aarch64.rpm pgdg 1.6.10 916.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pljava_15-1.6.10-9PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pljava_15 pljava_15-1.6.10-9PGDG.rhel10.1.aarch64.rpm pgdg 1.6.10 917.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pljava_15-1.6.10-9PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pljava_15 pljava_15-1.6.10-8PGDG.rhel10.2.aarch64.rpm pgdg 1.6.10 916.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pljava_15-1.6.10-8PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pljava_15 pljava_15-1.6.10-8PGDG.rhel10.1.aarch64.rpm pgdg 1.6.10 916.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pljava_15-1.6.10-8PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pljava_15 pljava_15-1.6.10-3PGDG.rhel10.2.aarch64.rpm pgdg 1.6.10 914.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pljava_15-1.6.10-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pljava_15 pljava_15-1.6.10-1PGDG.rhel10.aarch64.rpm pgdg 1.6.10 914.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pljava_15-1.6.10-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 15 pljava_15 pljava_15-1.6.9-1PGDG.rhel10.aarch64.rpm pgdg 1.6.9 911.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pljava_15-1.6.9-1PGDG.rhel10.aarch64.rpm
@@ -272,7 +365,7 @@ apt install -y postgresql-15-pljava   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pljava;
+CREATE EXTENSION "pljava";
 ```
 
 

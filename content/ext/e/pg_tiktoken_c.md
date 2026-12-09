@@ -200,7 +200,7 @@ apt install -y postgresql-15-pg-tiktoken-c   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_tiktoken_c;
+CREATE EXTENSION "pg_tiktoken_c";
 ```
 
 ## 用法

@@ -50,7 +50,7 @@ weight: 6990
 > **提示**：这是 PostgreSQL 内核自带的 contrib 扩展
 
 ```sql
-CREATE EXTENSION pg_stat_statements;
+CREATE EXTENSION "pg_stat_statements";
 ```
 
 

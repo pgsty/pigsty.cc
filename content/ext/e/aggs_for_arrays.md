@@ -197,7 +197,7 @@ apt install -y postgresql-15-aggs-for-arrays   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION aggs_for_arrays;
+CREATE EXTENSION "aggs_for_arrays";
 ```
 
 

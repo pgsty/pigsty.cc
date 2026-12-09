@@ -11,10 +11,10 @@ weight: 2100
     <div class="ext-card__title">main/pg_search</div>
     <div class="ext-card__desc">https://github.com/paradedb/paradedb/tree/main/pg_search</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_search-0.27.1.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_search-0.28.0.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">pg_search-0.27.1.tar.gz</div>
-    <div class="ext-card__desc">pg_search-0.27.1.tar.gz</div>
+    <div class="ext-card__title">pg_search-0.28.0.tar.gz</div>
+    <div class="ext-card__desc">pg_search-0.28.0.tar.gz</div>
   </a>
 </div>
 
@@ -25,7 +25,7 @@ weight: 2100
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`pg_search`**](/ext/e/pg_search) | `0.27.1` | <a class="ext-badge ext-badge--cate fts" href="/ext/cate/fts">FTS</a> | <a class="ext-badge ext-badge--license agpl30" href="/ext/license#agpl30">AGPL-3.0</a> | <a class="ext-badge ext-badge--lang rust" href="/ext/language#rust">Rust</a> |
+| [**`pg_search`**](/ext/e/pg_search) | `0.28.0` | <a class="ext-badge ext-badge--cate fts" href="/ext/cate/fts">FTS</a> | <a class="ext-badge ext-badge--license agpl30" href="/ext/license#agpl30">AGPL-3.0</a> | <a class="ext-badge ext-badge--lang rust" href="/ext/language#rust">Rust</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -33,7 +33,7 @@ weight: 2100
 | 2100  | [**`pg_search`**](/ext/e/pg_search) | <span class="ext-flag ext-flag--no">否</span> | <span class="ext-flag ext-flag--yes">是</span> | <span class="ext-flag ext-flag--yes">是</span> | <span class="ext-flag ext-flag--yes">是</span> | <span class="ext-flag ext-flag--no">否</span> | <span class="ext-flag ext-flag--no">否</span> | `paradedb` |
 {.ext-table .wide .expand}
 
-| **相关扩展** | [`vector`](/ext/e/vector) [`pg_textsearch`](/ext/e/pg_textsearch) [`pg_bestmatch`](/ext/e/pg_bestmatch) [`vchord_bm25`](/ext/e/vchord_bm25) [`pg_fts`](/ext/e/pg_fts) [`pgroonga`](/ext/e/pgroonga) [`pg_rrf`](/ext/e/pg_rrf) [`psql_bm25s`](/ext/e/psql_bm25s) [`pgcontext`](/ext/e/pgcontext) [`vectorize`](/ext/e/vectorize) [`pgfaceting`](/ext/e/pgfaceting) [`roaringbitmap`](/ext/e/roaringbitmap) [`rum`](/ext/e/rum) |
+| **相关扩展** | [`pg_textsearch`](/ext/e/pg_textsearch) [`pg_bestmatch`](/ext/e/pg_bestmatch) [`vchord_bm25`](/ext/e/vchord_bm25) [`pg_fts`](/ext/e/pg_fts) [`pgroonga`](/ext/e/pgroonga) [`pg_rrf`](/ext/e/pg_rrf) [`psql_bm25s`](/ext/e/psql_bm25s) [`pgcontext`](/ext/e/pgcontext) [`vectorize`](/ext/e/vectorize) [`pgfaceting`](/ext/e/pgfaceting) [`roaringbitmap`](/ext/e/roaringbitmap) [`rum`](/ext/e/rum) |
 |:--------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 {.ext-table .ext-table--rel}
 
@@ -45,94 +45,108 @@ weight: 2100
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.27.1` | {{< pgvers "18,17,16,15" >}} | `pg_search` | `vector` |
-| [**RPM**](/ext/rpm#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.27.1` | {{< pgvers "18,17,16,15" >}} | `pg_search_$v` | `pgvector_$v`, `openblas-serial` |
-| [**DEB**](/ext/deb#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.27.1` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-pg-search` | `postgresql-$v-pgvector`, `libopenblas0` |
+| [**EXT**](/ext/list#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.28.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_search` | - |
+| [**RPM**](/ext/rpm#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.28.0` | {{< pgvers "19,18,17,16,15" >}} | `pg_search_$v` | `openblas-serial` |
+| [**DEB**](/ext/deb#fts) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.28.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-search` | `libopenblas0` |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
 | **OS / PG** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.26.6 1 | AVAIL PIGSTY 0.26.6 1 | AVAIL PIGSTY 0.26.6 1 | AVAIL PIGSTY 0.26.6 1 |
-| el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.26.6 1 | AVAIL PIGSTY 0.26.6 1 | AVAIL PIGSTY 0.26.6 1 | AVAIL PIGSTY 0.26.6 1 |
-| el9.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 |
-| el9.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 |
-| el10.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 |
-| el10.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 |
-| d12.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 |
-| d12.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 |
-| d13.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 |
-| d13.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 |
-| u22.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 |
-| u22.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 |
-| u24.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 |
-| u24.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 |
-| u26.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 |
-| u26.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 | AVAIL PIGSTY 0.27.1 1 |
-@ el8.x86_64 18 pg_search_18 pg_search_18-0.26.6-1PGSTY.el8.x86_64.rpm pigsty 0.26.6 58.0MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_search_18-0.26.6-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 18 pg_search_18 pg_search_18-0.26.6-1PGSTY.el8.aarch64.rpm pigsty 0.26.6 54.5MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_search_18-0.26.6-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_search_18 pg_search_18-0.27.1-1PGSTY.el9.x86_64.rpm pigsty 0.27.1 61.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_search_18-0.27.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_search_18 pg_search_18-0.27.1-1PGSTY.el9.aarch64.rpm pigsty 0.27.1 60.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_search_18-0.27.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_search_18 pg_search_18-0.27.1-1PGSTY.el10.x86_64.rpm pigsty 0.27.1 61.6MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_search_18-0.27.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_search_18 pg_search_18-0.27.1-1PGSTY.el10.aarch64.rpm pigsty 0.27.1 59.9MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_search_18-0.27.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-search postgresql-18-pg-search_0.27.1-1PGSTY~bookworm_amd64.deb pigsty 0.27.1 52.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-search/postgresql-18-pg-search_0.27.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-search postgresql-18-pg-search_0.27.1-1PGSTY~bookworm_arm64.deb pigsty 0.27.1 49.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-search/postgresql-18-pg-search_0.27.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-search postgresql-18-pg-search_0.27.1-1PGSTY~trixie_amd64.deb pigsty 0.27.1 52.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-search/postgresql-18-pg-search_0.27.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-search postgresql-18-pg-search_0.27.1-1PGSTY~trixie_arm64.deb pigsty 0.27.1 49.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-search/postgresql-18-pg-search_0.27.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-search postgresql-18-pg-search_0.27.1-1PGSTY~jammy_amd64.deb pigsty 0.27.1 60.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-search/postgresql-18-pg-search_0.27.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-search postgresql-18-pg-search_0.27.1-1PGSTY~jammy_arm64.deb pigsty 0.27.1 58.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-search/postgresql-18-pg-search_0.27.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-search postgresql-18-pg-search_0.27.1-1PGSTY~noble_amd64.deb pigsty 0.27.1 60.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-search/postgresql-18-pg-search_0.27.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-search postgresql-18-pg-search_0.27.1-1PGSTY~noble_arm64.deb pigsty 0.27.1 58.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-search/postgresql-18-pg-search_0.27.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-search postgresql-18-pg-search_0.27.1-1PGSTY~resolute_amd64.deb pigsty 0.27.1 59.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-search/postgresql-18-pg-search_0.27.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-search postgresql-18-pg-search_0.27.1-1PGSTY~resolute_arm64.deb pigsty 0.27.1 57.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-search/postgresql-18-pg-search_0.27.1-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 17 pg_search_17 pg_search_17-0.26.6-1PGSTY.el8.x86_64.rpm pigsty 0.26.6 58.1MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_search_17-0.26.6-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 17 pg_search_17 pg_search_17-0.26.6-1PGSTY.el8.aarch64.rpm pigsty 0.26.6 54.5MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_search_17-0.26.6-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_search_17 pg_search_17-0.27.1-1PGSTY.el9.x86_64.rpm pigsty 0.27.1 61.9MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_search_17-0.27.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_search_17 pg_search_17-0.27.1-1PGSTY.el9.aarch64.rpm pigsty 0.27.1 60.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_search_17-0.27.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_search_17 pg_search_17-0.27.1-1PGSTY.el10.x86_64.rpm pigsty 0.27.1 61.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_search_17-0.27.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_search_17 pg_search_17-0.27.1-1PGSTY.el10.aarch64.rpm pigsty 0.27.1 60.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_search_17-0.27.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-search postgresql-17-pg-search_0.27.1-1PGSTY~bookworm_amd64.deb pigsty 0.27.1 52.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-search/postgresql-17-pg-search_0.27.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-search postgresql-17-pg-search_0.27.1-1PGSTY~bookworm_arm64.deb pigsty 0.27.1 49.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-search/postgresql-17-pg-search_0.27.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-search postgresql-17-pg-search_0.27.1-1PGSTY~trixie_amd64.deb pigsty 0.27.1 52.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-search/postgresql-17-pg-search_0.27.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-search postgresql-17-pg-search_0.27.1-1PGSTY~trixie_arm64.deb pigsty 0.27.1 49.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-search/postgresql-17-pg-search_0.27.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-search postgresql-17-pg-search_0.27.1-1PGSTY~jammy_amd64.deb pigsty 0.27.1 60.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-search/postgresql-17-pg-search_0.27.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-search postgresql-17-pg-search_0.27.1-1PGSTY~jammy_arm64.deb pigsty 0.27.1 58.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-search/postgresql-17-pg-search_0.27.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-search postgresql-17-pg-search_0.27.1-1PGSTY~noble_amd64.deb pigsty 0.27.1 60.5MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-search/postgresql-17-pg-search_0.27.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-search postgresql-17-pg-search_0.27.1-1PGSTY~noble_arm64.deb pigsty 0.27.1 58.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-search/postgresql-17-pg-search_0.27.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-search postgresql-17-pg-search_0.27.1-1PGSTY~resolute_amd64.deb pigsty 0.27.1 59.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-search/postgresql-17-pg-search_0.27.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-search postgresql-17-pg-search_0.27.1-1PGSTY~resolute_arm64.deb pigsty 0.27.1 57.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-search/postgresql-17-pg-search_0.27.1-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 16 pg_search_16 pg_search_16-0.26.6-1PGSTY.el8.x86_64.rpm pigsty 0.26.6 58.1MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_search_16-0.26.6-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 16 pg_search_16 pg_search_16-0.26.6-1PGSTY.el8.aarch64.rpm pigsty 0.26.6 54.5MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_search_16-0.26.6-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_search_16 pg_search_16-0.27.1-1PGSTY.el9.x86_64.rpm pigsty 0.27.1 61.9MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_search_16-0.27.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_search_16 pg_search_16-0.27.1-1PGSTY.el9.aarch64.rpm pigsty 0.27.1 60.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_search_16-0.27.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_search_16 pg_search_16-0.27.1-1PGSTY.el10.x86_64.rpm pigsty 0.27.1 61.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_search_16-0.27.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_search_16 pg_search_16-0.27.1-1PGSTY.el10.aarch64.rpm pigsty 0.27.1 59.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_search_16-0.27.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-search postgresql-16-pg-search_0.27.1-1PGSTY~bookworm_amd64.deb pigsty 0.27.1 52.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-search/postgresql-16-pg-search_0.27.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-search postgresql-16-pg-search_0.27.1-1PGSTY~bookworm_arm64.deb pigsty 0.27.1 49.1MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-search/postgresql-16-pg-search_0.27.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-search postgresql-16-pg-search_0.27.1-1PGSTY~trixie_amd64.deb pigsty 0.27.1 52.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-search/postgresql-16-pg-search_0.27.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-search postgresql-16-pg-search_0.27.1-1PGSTY~trixie_arm64.deb pigsty 0.27.1 49.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-search/postgresql-16-pg-search_0.27.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-search postgresql-16-pg-search_0.27.1-1PGSTY~jammy_amd64.deb pigsty 0.27.1 60.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-search/postgresql-16-pg-search_0.27.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-search postgresql-16-pg-search_0.27.1-1PGSTY~jammy_arm64.deb pigsty 0.27.1 58.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-search/postgresql-16-pg-search_0.27.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-search postgresql-16-pg-search_0.27.1-1PGSTY~noble_amd64.deb pigsty 0.27.1 60.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-search/postgresql-16-pg-search_0.27.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-search postgresql-16-pg-search_0.27.1-1PGSTY~noble_arm64.deb pigsty 0.27.1 58.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-search/postgresql-16-pg-search_0.27.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-search postgresql-16-pg-search_0.27.1-1PGSTY~resolute_amd64.deb pigsty 0.27.1 59.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-search/postgresql-16-pg-search_0.27.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-search postgresql-16-pg-search_0.27.1-1PGSTY~resolute_arm64.deb pigsty 0.27.1 57.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-search/postgresql-16-pg-search_0.27.1-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 15 pg_search_15 pg_search_15-0.26.6-1PGSTY.el8.x86_64.rpm pigsty 0.26.6 58.0MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_search_15-0.26.6-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 15 pg_search_15 pg_search_15-0.26.6-1PGSTY.el8.aarch64.rpm pigsty 0.26.6 54.4MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_search_15-0.26.6-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_search_15 pg_search_15-0.27.1-1PGSTY.el9.x86_64.rpm pigsty 0.27.1 62.0MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_search_15-0.27.1-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_search_15 pg_search_15-0.27.1-1PGSTY.el9.aarch64.rpm pigsty 0.27.1 60.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_search_15-0.27.1-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_search_15 pg_search_15-0.27.1-1PGSTY.el10.x86_64.rpm pigsty 0.27.1 61.9MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_search_15-0.27.1-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_search_15 pg_search_15-0.27.1-1PGSTY.el10.aarch64.rpm pigsty 0.27.1 60.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_search_15-0.27.1-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pg-search postgresql-15-pg-search_0.27.1-1PGSTY~bookworm_amd64.deb pigsty 0.27.1 52.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-search/postgresql-15-pg-search_0.27.1-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pg-search postgresql-15-pg-search_0.27.1-1PGSTY~bookworm_arm64.deb pigsty 0.27.1 49.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-search/postgresql-15-pg-search_0.27.1-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pg-search postgresql-15-pg-search_0.27.1-1PGSTY~trixie_amd64.deb pigsty 0.27.1 52.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-search/postgresql-15-pg-search_0.27.1-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pg-search postgresql-15-pg-search_0.27.1-1PGSTY~trixie_arm64.deb pigsty 0.27.1 49.2MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-search/postgresql-15-pg-search_0.27.1-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pg-search postgresql-15-pg-search_0.27.1-1PGSTY~jammy_amd64.deb pigsty 0.27.1 60.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-search/postgresql-15-pg-search_0.27.1-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pg-search postgresql-15-pg-search_0.27.1-1PGSTY~jammy_arm64.deb pigsty 0.27.1 58.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-search/postgresql-15-pg-search_0.27.1-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pg-search postgresql-15-pg-search_0.27.1-1PGSTY~noble_amd64.deb pigsty 0.27.1 60.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-search/postgresql-15-pg-search_0.27.1-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pg-search postgresql-15-pg-search_0.27.1-1PGSTY~noble_arm64.deb pigsty 0.27.1 58.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-search/postgresql-15-pg-search_0.27.1-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pg-search postgresql-15-pg-search_0.27.1-1PGSTY~resolute_amd64.deb pigsty 0.27.1 59.0MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-search/postgresql-15-pg-search_0.27.1-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pg-search postgresql-15-pg-search_0.27.1-1PGSTY~resolute_arm64.deb pigsty 0.27.1 57.1MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-search/postgresql-15-pg-search_0.27.1-1PGSTY~resolute_arm64.deb
+| el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 |
+| el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 |
+| el9.x86_64 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 |
+@ el9.x86_64 19 pg_search_19 pg_search_19-0.28.0-1PGSTY.el9.x86_64.rpm pigsty 0.28.0 61.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_search_19-0.28.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_search_19 pg_search_19-0.28.0-1PGSTY.el9.aarch64.rpm pigsty 0.28.0 59.7MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_search_19-0.28.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_search_19 pg_search_19-0.28.0-1PGSTY.el10.x86_64.rpm pigsty 0.28.0 61.4MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_search_19-0.28.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_search_19 pg_search_19-0.28.0-1PGSTY.el10.aarch64.rpm pigsty 0.28.0 59.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_search_19-0.28.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-search postgresql-19-pg-search_0.28.0-1PGSTY~bookworm_amd64.deb pigsty 0.28.0 52.8MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-search/postgresql-19-pg-search_0.28.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-search postgresql-19-pg-search_0.28.0-1PGSTY~bookworm_arm64.deb pigsty 0.28.0 49.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-search/postgresql-19-pg-search_0.28.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-search postgresql-19-pg-search_0.28.0-1PGSTY~trixie_amd64.deb pigsty 0.28.0 52.9MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-search/postgresql-19-pg-search_0.28.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-search postgresql-19-pg-search_0.28.0-1PGSTY~trixie_arm64.deb pigsty 0.28.0 49.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-search/postgresql-19-pg-search_0.28.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-search postgresql-19-pg-search_0.28.0-1PGSTY~jammy_amd64.deb pigsty 0.28.0 60.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-search/postgresql-19-pg-search_0.28.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-search postgresql-19-pg-search_0.28.0-1PGSTY~jammy_arm64.deb pigsty 0.28.0 58.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-search/postgresql-19-pg-search_0.28.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-search postgresql-19-pg-search_0.28.0-1PGSTY~noble_amd64.deb pigsty 0.28.0 59.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-search/postgresql-19-pg-search_0.28.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-search postgresql-19-pg-search_0.28.0-1PGSTY~noble_arm64.deb pigsty 0.28.0 57.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-search/postgresql-19-pg-search_0.28.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-search postgresql-19-pg-search_0.28.0-1PGSTY~resolute_amd64.deb pigsty 0.28.0 59.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-search/postgresql-19-pg-search_0.28.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-search postgresql-19-pg-search_0.28.0-1PGSTY~resolute_arm64.deb pigsty 0.28.0 57.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-search/postgresql-19-pg-search_0.28.0-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 18 pg_search_18 pg_search_18-0.28.0-1PGSTY.el8.x86_64.rpm pigsty 0.28.0 61.5MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_search_18-0.28.0-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 18 pg_search_18 pg_search_18-0.28.0-1PGSTY.el8.aarch64.rpm pigsty 0.28.0 57.6MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_search_18-0.28.0-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 18 pg_search_18 pg_search_18-0.28.0-1PGSTY.el9.x86_64.rpm pigsty 0.28.0 61.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_search_18-0.28.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_search_18 pg_search_18-0.28.0-1PGSTY.el9.aarch64.rpm pigsty 0.28.0 59.4MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_search_18-0.28.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_search_18 pg_search_18-0.28.0-1PGSTY.el10.x86_64.rpm pigsty 0.28.0 61.4MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_search_18-0.28.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_search_18 pg_search_18-0.28.0-1PGSTY.el10.aarch64.rpm pigsty 0.28.0 59.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_search_18-0.28.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-search postgresql-18-pg-search_0.28.0-1PGSTY~bookworm_amd64.deb pigsty 0.28.0 53.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-search/postgresql-18-pg-search_0.28.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-search postgresql-18-pg-search_0.28.0-1PGSTY~bookworm_arm64.deb pigsty 0.28.0 49.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-search/postgresql-18-pg-search_0.28.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-search postgresql-18-pg-search_0.28.0-1PGSTY~trixie_amd64.deb pigsty 0.28.0 52.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-search/postgresql-18-pg-search_0.28.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-search postgresql-18-pg-search_0.28.0-1PGSTY~trixie_arm64.deb pigsty 0.28.0 49.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-search/postgresql-18-pg-search_0.28.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-search postgresql-18-pg-search_0.28.0-1PGSTY~jammy_amd64.deb pigsty 0.28.0 60.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-search/postgresql-18-pg-search_0.28.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-search postgresql-18-pg-search_0.28.0-1PGSTY~jammy_arm64.deb pigsty 0.28.0 58.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-search/postgresql-18-pg-search_0.28.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-search postgresql-18-pg-search_0.28.0-1PGSTY~noble_amd64.deb pigsty 0.28.0 60.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-search/postgresql-18-pg-search_0.28.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-search postgresql-18-pg-search_0.28.0-1PGSTY~noble_arm64.deb pigsty 0.28.0 57.8MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-search/postgresql-18-pg-search_0.28.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-search postgresql-18-pg-search_0.28.0-1PGSTY~resolute_amd64.deb pigsty 0.28.0 59.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-search/postgresql-18-pg-search_0.28.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-search postgresql-18-pg-search_0.28.0-1PGSTY~resolute_arm64.deb pigsty 0.28.0 57.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-search/postgresql-18-pg-search_0.28.0-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 17 pg_search_17 pg_search_17-0.28.0-1PGSTY.el8.x86_64.rpm pigsty 0.28.0 61.4MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_search_17-0.28.0-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 17 pg_search_17 pg_search_17-0.28.0-1PGSTY.el8.aarch64.rpm pigsty 0.28.0 57.6MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_search_17-0.28.0-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 17 pg_search_17 pg_search_17-0.28.0-1PGSTY.el9.x86_64.rpm pigsty 0.28.0 61.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_search_17-0.28.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_search_17 pg_search_17-0.28.0-1PGSTY.el9.aarch64.rpm pigsty 0.28.0 59.7MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_search_17-0.28.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_search_17 pg_search_17-0.28.0-1PGSTY.el10.x86_64.rpm pigsty 0.28.0 61.4MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_search_17-0.28.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_search_17 pg_search_17-0.28.0-1PGSTY.el10.aarch64.rpm pigsty 0.28.0 59.3MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_search_17-0.28.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-search postgresql-17-pg-search_0.28.0-1PGSTY~bookworm_amd64.deb pigsty 0.28.0 52.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-search/postgresql-17-pg-search_0.28.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-search postgresql-17-pg-search_0.28.0-1PGSTY~bookworm_arm64.deb pigsty 0.28.0 49.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-search/postgresql-17-pg-search_0.28.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-search postgresql-17-pg-search_0.28.0-1PGSTY~trixie_amd64.deb pigsty 0.28.0 52.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-search/postgresql-17-pg-search_0.28.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-search postgresql-17-pg-search_0.28.0-1PGSTY~trixie_arm64.deb pigsty 0.28.0 49.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-search/postgresql-17-pg-search_0.28.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-search postgresql-17-pg-search_0.28.0-1PGSTY~jammy_amd64.deb pigsty 0.28.0 60.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-search/postgresql-17-pg-search_0.28.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-search postgresql-17-pg-search_0.28.0-1PGSTY~jammy_arm64.deb pigsty 0.28.0 58.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-search/postgresql-17-pg-search_0.28.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-search postgresql-17-pg-search_0.28.0-1PGSTY~noble_amd64.deb pigsty 0.28.0 60.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-search/postgresql-17-pg-search_0.28.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-search postgresql-17-pg-search_0.28.0-1PGSTY~noble_arm64.deb pigsty 0.28.0 58.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-search/postgresql-17-pg-search_0.28.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-search postgresql-17-pg-search_0.28.0-1PGSTY~resolute_amd64.deb pigsty 0.28.0 59.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-search/postgresql-17-pg-search_0.28.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-search postgresql-17-pg-search_0.28.0-1PGSTY~resolute_arm64.deb pigsty 0.28.0 57.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-search/postgresql-17-pg-search_0.28.0-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 16 pg_search_16 pg_search_16-0.28.0-1PGSTY.el8.x86_64.rpm pigsty 0.28.0 61.4MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_search_16-0.28.0-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 16 pg_search_16 pg_search_16-0.28.0-1PGSTY.el8.aarch64.rpm pigsty 0.28.0 57.6MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_search_16-0.28.0-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 16 pg_search_16 pg_search_16-0.28.0-1PGSTY.el9.x86_64.rpm pigsty 0.28.0 61.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_search_16-0.28.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_search_16 pg_search_16-0.28.0-1PGSTY.el9.aarch64.rpm pigsty 0.28.0 59.7MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_search_16-0.28.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_search_16 pg_search_16-0.28.0-1PGSTY.el10.x86_64.rpm pigsty 0.28.0 61.4MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_search_16-0.28.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_search_16 pg_search_16-0.28.0-1PGSTY.el10.aarch64.rpm pigsty 0.28.0 59.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_search_16-0.28.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-search postgresql-16-pg-search_0.28.0-1PGSTY~bookworm_amd64.deb pigsty 0.28.0 52.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-search/postgresql-16-pg-search_0.28.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-search postgresql-16-pg-search_0.28.0-1PGSTY~bookworm_arm64.deb pigsty 0.28.0 49.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-search/postgresql-16-pg-search_0.28.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-search postgresql-16-pg-search_0.28.0-1PGSTY~trixie_amd64.deb pigsty 0.28.0 52.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-search/postgresql-16-pg-search_0.28.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-search postgresql-16-pg-search_0.28.0-1PGSTY~trixie_arm64.deb pigsty 0.28.0 49.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-search/postgresql-16-pg-search_0.28.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-search postgresql-16-pg-search_0.28.0-1PGSTY~jammy_amd64.deb pigsty 0.28.0 60.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-search/postgresql-16-pg-search_0.28.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-search postgresql-16-pg-search_0.28.0-1PGSTY~jammy_arm64.deb pigsty 0.28.0 58.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-search/postgresql-16-pg-search_0.28.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-search postgresql-16-pg-search_0.28.0-1PGSTY~noble_amd64.deb pigsty 0.28.0 60.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-search/postgresql-16-pg-search_0.28.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-search postgresql-16-pg-search_0.28.0-1PGSTY~noble_arm64.deb pigsty 0.28.0 58.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-search/postgresql-16-pg-search_0.28.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-search postgresql-16-pg-search_0.28.0-1PGSTY~resolute_amd64.deb pigsty 0.28.0 59.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-search/postgresql-16-pg-search_0.28.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-search postgresql-16-pg-search_0.28.0-1PGSTY~resolute_arm64.deb pigsty 0.28.0 57.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-search/postgresql-16-pg-search_0.28.0-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 15 pg_search_15 pg_search_15-0.28.0-1PGSTY.el8.x86_64.rpm pigsty 0.28.0 61.4MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_search_15-0.28.0-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 15 pg_search_15 pg_search_15-0.28.0-1PGSTY.el8.aarch64.rpm pigsty 0.28.0 57.6MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_search_15-0.28.0-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 15 pg_search_15 pg_search_15-0.28.0-1PGSTY.el9.x86_64.rpm pigsty 0.28.0 61.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_search_15-0.28.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_search_15 pg_search_15-0.28.0-1PGSTY.el9.aarch64.rpm pigsty 0.28.0 59.4MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_search_15-0.28.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_search_15 pg_search_15-0.28.0-1PGSTY.el10.x86_64.rpm pigsty 0.28.0 61.4MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_search_15-0.28.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_search_15 pg_search_15-0.28.0-1PGSTY.el10.aarch64.rpm pigsty 0.28.0 59.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_search_15-0.28.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pg-search postgresql-15-pg-search_0.28.0-1PGSTY~bookworm_amd64.deb pigsty 0.28.0 52.9MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-search/postgresql-15-pg-search_0.28.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-search postgresql-15-pg-search_0.28.0-1PGSTY~bookworm_arm64.deb pigsty 0.28.0 49.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-search/postgresql-15-pg-search_0.28.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-search postgresql-15-pg-search_0.28.0-1PGSTY~trixie_amd64.deb pigsty 0.28.0 52.8MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-search/postgresql-15-pg-search_0.28.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-search postgresql-15-pg-search_0.28.0-1PGSTY~trixie_arm64.deb pigsty 0.28.0 49.5MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-search/postgresql-15-pg-search_0.28.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-search postgresql-15-pg-search_0.28.0-1PGSTY~jammy_amd64.deb pigsty 0.28.0 60.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-search/postgresql-15-pg-search_0.28.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-search postgresql-15-pg-search_0.28.0-1PGSTY~jammy_arm64.deb pigsty 0.28.0 58.5MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-search/postgresql-15-pg-search_0.28.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-search postgresql-15-pg-search_0.28.0-1PGSTY~noble_amd64.deb pigsty 0.28.0 60.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-search/postgresql-15-pg-search_0.28.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-search postgresql-15-pg-search_0.28.0-1PGSTY~noble_arm64.deb pigsty 0.28.0 58.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-search/postgresql-15-pg-search_0.28.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-search postgresql-15-pg-search_0.28.0-1PGSTY~resolute_amd64.deb pigsty 0.28.0 59.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-search/postgresql-15-pg-search_0.28.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-search postgresql-15-pg-search_0.28.0-1PGSTY~resolute_arm64.deb pigsty 0.28.0 57.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-search/postgresql-15-pg-search_0.28.0-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -159,6 +173,7 @@ pig install pg_search
 ```
 
 ```bash {tab="pig" value="pig"}
+pig ext install -y pg_search -v 19  # PG 19
 pig ext install -y pg_search -v 18  # PG 18
 pig ext install -y pg_search -v 17  # PG 17
 pig ext install -y pg_search -v 16  # PG 16
@@ -166,6 +181,7 @@ pig ext install -y pg_search -v 15  # PG 15
 ```
 
 ```bash {tab="dnf" value="dnf"}
+dnf install -y pg_search_19       # PG 19
 dnf install -y pg_search_18       # PG 18
 dnf install -y pg_search_17       # PG 17
 dnf install -y pg_search_16       # PG 16
@@ -173,6 +189,7 @@ dnf install -y pg_search_15       # PG 15
 ```
 
 ```bash {tab="apt" value="apt"}
+apt install -y postgresql-19-pg-search   # PG 19
 apt install -y postgresql-18-pg-search   # PG 18
 apt install -y postgresql-17-pg-search   # PG 17
 apt install -y postgresql-16-pg-search   # PG 16
@@ -183,20 +200,24 @@ apt install -y postgresql-15-pg-search   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pg_search';
+shared_preload_libraries = 'pg_search'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_search CASCADE;  -- 依赖: vector
+CREATE EXTENSION "pg_search";
 ```
 
 ## 用法
 
 来源：
 
+- [0.28.0.mdx](https://api.pgxn.org/src/pg_search/pg_search-0.28.0/docs/project/changelog/0.28.0.mdx)
+- [pg_search.control](https://api.pgxn.org/src/pg_search/pg_search-0.28.0/pg_search/pg_search.control)
+- [Cargo.toml](https://api.pgxn.org/src/pg_search/pg_search-0.28.0/pg_search/Cargo.toml)
+- [pg_search--0.27.1--0.28.0.sql](https://api.pgxn.org/src/pg_search/pg_search-0.28.0/pg_search/sql/pg_search--0.27.1--0.28.0.sql)
 - [Official source](https://www.paradedb.com/docs/project/changelog/0.27.1.md)
 - [Official source](https://api.pgxn.org/src/pg_search/pg_search-0.27.1/pg_search/pg_search.control)
 
@@ -236,7 +257,7 @@ CREATE EXTENSION pg_search CASCADE;  -- 依赖: vector
 - [查询向量](https://github.com/paradedb/paradedb/blob/v0.25.11/docs/documentation/vector/querying.mdx)
 - [混合搜索概述](https://github.com/paradedb/paradedb/blob/v0.25.11/docs/documentation/hybrid/overview.mdx)
 
-`pg_search` 0.27.1 为 PostgreSQL 增加 ParadeDB 的全文、结构化、向量和混合搜索索引。版本 0.25 使用 `paradedb` 索引访问方法；旧的 `bm25` 访问方法名称仍保留为兼容别名。该扩展依赖 `vector`，上游支持 PostgreSQL 15-18，且必须通过 `shared_preload_libraries` 加载。
+`pg_search` 0.28.0 为 PostgreSQL 增加 ParadeDB 的全文、结构化、向量和混合搜索索引。版本 0.25 使用 `paradedb` 索引访问方法；旧的 `bm25` 访问方法名称仍保留为兼容别名。该扩展必须通过 `shared_preload_libraries` 加载。0.28.0 支持在 PostgreSQL 15–19 上构建，预构建包的可用性另行记录。使用 pgvector 类型的示例需要安装 `vector`。
 
 ### 安装并构建索引
 
@@ -247,7 +268,8 @@ shared_preload_libraries = 'pg_search'
 重启 PostgreSQL，然后创建扩展以及一张拥有稳定唯一键的表：
 
 ```sql
-CREATE EXTENSION pg_search CASCADE;
+CREATE EXTENSION pg_search;
+CREATE EXTENSION IF NOT EXISTS vector;
 
 CREATE TABLE documents (
   id          bigint PRIMARY KEY,
@@ -323,7 +345,7 @@ LIMIT 20;
 - 0.25.4 至 0.25.6 新增 `paradedb.vector_clusters`、分区感知索引构建、聚合分数连接、统一规划器告警控制与位图扫描交集；同时修复被丢弃的位图交集子节点，以及负高精度 `numeric` 值的可排序编码。即便没有记录新的显式索引迁移，升级后也应验证计划与排序。
 - 0.25.7–0.25.10 扩展了感知分区的并发构建、数组横向展开、连接聚合及并行聚合能力。0.25.10 恢复了并行 top-K 规划，并修复 HOT 重定向导致的丢行、缺失 JSON 路径值以及无法准确表示默认值的聚合类型问题。升级后应检查结果正确性与查询计划。
 - 0.25.11 修复取消或终止搜索扫描时的后端崩溃，并将 `STRING_AGG` 的空分隔符按空字符串处理。
-- `CREATE EXTENSION pg_search CASCADE` 可以安装所需的 `vector` 扩展，但仍须先为所有服务器进程配置预加载并重启。仅通过 `LOAD` 或 `session_preload_libraries` 加载并不充分。
+- 0.28.0 已移除对 `vector` 的强制依赖。上例单独安装 pgvector 以使用其列类型。设置 `shared_preload_libraries` 后须重启 PostgreSQL。
 - 使用不同字段选项重建索引后，查询计划、分词和排名都可能变化。在上线前，请使用符合生产形态的数据测试相关性与向量召回率。
 
 ### 0.26.0 迁移
@@ -385,3 +407,7 @@ Join Scan 现在支持在 `INNER` 和 `SEMI`（`IN` / `EXISTS`）连接中对向
 独立的 `paradedb.aggregate()` 函数已移除。升级前，应将依赖它的数据库对象迁移为在索引表的 SELECT 中调用 `pdb.agg()`，并将搜索谓词置于 WHERE。
 
 旧的 `paradedb.*_inlist_pushdown_max_*` 设置改为 `paradedb.hash_join_filter_pushdown`（`auto`、`inlist`、`hash`、`off`）、`paradedb.hash_join_inlist_max_distinct_values` 和 `paradedb.hash_join_inlist_max_size`。本补丁修复聚合参数、FILTER 字段映射以及并行查询或游标中止后的资源清理问题。安装匹配文件，按预加载维护流程重启并升级各数据库的 SQL 扩展。0.27.0 的向量索引重建和备库升级要求仍然适用。
+
+### 升级至 0.28.0
+
+0.28.0 新增 `pdb.vector`，并取消对 `vector` 的硬依赖。该版本可在 PostgreSQL 19 上构建。用代表性查询检查邻近匹配及排序。嵌套邻近子句保留各自的范围，以新版 `pdb.query` 邻近格式持久化的值无法在旧版本解析。跨越 0.27.0 升级时仍需执行本文记录的备库和索引迁移步骤。

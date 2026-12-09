@@ -47,7 +47,7 @@ weight: 3970
 > **提示**：这是 PostgreSQL 内核自带的 contrib 扩展
 
 ```sql
-CREATE EXTENSION hstore;
+CREATE EXTENSION "hstore";
 ```
 
 

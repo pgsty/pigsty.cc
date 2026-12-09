@@ -200,7 +200,7 @@ apt install -y postgresql-15-pg-icu-parser   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_icu_parser;
+CREATE EXTENSION "pg_icu_parser";
 ```
 
 ## 用法

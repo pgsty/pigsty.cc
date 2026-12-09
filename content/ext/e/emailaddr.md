@@ -200,7 +200,7 @@ apt install -y postgresql-15-pg-emailaddr   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION emailaddr;
+CREATE EXTENSION "emailaddr";
 ```
 
 

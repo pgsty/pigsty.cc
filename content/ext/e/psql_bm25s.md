@@ -162,7 +162,7 @@ apt install -y postgresql-17-psql-bm25s   # PG 17
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION psql_bm25s;
+CREATE EXTENSION "psql_bm25s";
 ```
 
 ## 用法

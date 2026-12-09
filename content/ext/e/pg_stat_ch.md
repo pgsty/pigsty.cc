@@ -11,10 +11,10 @@ weight: 6020
     <div class="ext-card__title">ClickHouse/pg_stat_ch</div>
     <div class="ext-card__desc">https://github.com/ClickHouse/pg_stat_ch</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_stat_ch-0.4.2.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_stat_ch-0.4.3.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">pg_stat_ch-0.4.2.tar.gz</div>
-    <div class="ext-card__desc">pg_stat_ch-0.4.2.tar.gz</div>
+    <div class="ext-card__title">pg_stat_ch-0.4.3.tar.gz</div>
+    <div class="ext-card__desc">pg_stat_ch-0.4.3.tar.gz</div>
   </a>
 </div>
 
@@ -25,7 +25,7 @@ weight: 6020
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`pg_stat_ch`**](/ext/e/pg_stat_ch) | `0.4.2` | <a class="ext-badge ext-badge--cate stat" href="/ext/cate/stat">STAT</a> | <a class="ext-badge ext-badge--license apache20" href="/ext/license#apache20">Apache-2.0</a> | <a class="ext-badge ext-badge--lang cpp" href="/ext/language#cpp">C++</a> |
+| [**`pg_stat_ch`**](/ext/e/pg_stat_ch) | `0.4.3` | <a class="ext-badge ext-badge--cate stat" href="/ext/cate/stat">STAT</a> | <a class="ext-badge ext-badge--license apache20" href="/ext/license#apache20">Apache-2.0</a> | <a class="ext-badge ext-badge--lang cpp" href="/ext/language#cpp">C++</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -45,9 +45,9 @@ weight: 6020
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#stat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.4.2` | {{< pgvers "19,18,17,16" >}} | `pg_stat_ch` | - |
-| [**RPM**](/ext/rpm#stat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.4.2` | {{< pgvers "19,18,17,16" >}} | `pg_stat_ch_$v` | - |
-| [**DEB**](/ext/deb#stat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.4.2` | {{< pgvers "19,18,17,16" >}} | `postgresql-$v-pg-stat-ch` | - |
+| [**EXT**](/ext/list#stat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.4.3` | {{< pgvers "19,18,17,16" >}} | `pg_stat_ch` | - |
+| [**RPM**](/ext/rpm#stat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.4.3` | {{< pgvers "19,18,17,16" >}} | `pg_stat_ch_$v` | - |
+| [**DEB**](/ext/deb#stat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.4.3` | {{< pgvers "19,18,17,16" >}} | `postgresql-$v-pg-stat-ch` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,82 +55,82 @@ weight: 6020
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | N/A PIGSTY - 0 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | N/A PIGSTY - 0 |
-| el9.x86_64 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | N/A PIGSTY - 0 |
-| el9.aarch64 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | N/A PIGSTY - 0 |
-| el10.x86_64 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | N/A PIGSTY - 0 |
-| el10.aarch64 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | N/A PIGSTY - 0 |
-| d12.x86_64 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | N/A PIGSTY - 0 |
-| d12.aarch64 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | N/A PIGSTY - 0 |
-| d13.x86_64 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | N/A PIGSTY - 0 |
-| d13.aarch64 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | N/A PIGSTY - 0 |
-| u22.x86_64 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | N/A PIGSTY - 0 |
-| u22.aarch64 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | N/A PIGSTY - 0 |
-| u24.x86_64 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | N/A PIGSTY - 0 |
-| u24.aarch64 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | N/A PIGSTY - 0 |
-| u26.x86_64 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | N/A PIGSTY - 0 |
-| u26.aarch64 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | AVAIL PIGSTY 0.4.2 1 | N/A PIGSTY - 0 |
-@ el9.x86_64 19 pg_stat_ch_19 pg_stat_ch_19-0.4.2-1PGSTY.el9.x86_64.rpm pigsty 0.4.2 6.4MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_stat_ch_19-0.4.2-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 19 pg_stat_ch_19 pg_stat_ch_19-0.4.2-1PGSTY.el9.aarch64.rpm pigsty 0.4.2 6.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_stat_ch_19-0.4.2-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 19 pg_stat_ch_19 pg_stat_ch_19-0.4.2-1PGSTY.el10.x86_64.rpm pigsty 0.4.2 6.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_stat_ch_19-0.4.2-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 19 pg_stat_ch_19 pg_stat_ch_19-0.4.2-1PGSTY.el10.aarch64.rpm pigsty 0.4.2 6.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_stat_ch_19-0.4.2-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 19 postgresql-19-pg-stat-ch postgresql-19-pg-stat-ch_0.4.2-1PGSTY~bookworm_amd64.deb pigsty 0.4.2 7.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-stat-ch/postgresql-19-pg-stat-ch_0.4.2-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 19 postgresql-19-pg-stat-ch postgresql-19-pg-stat-ch_0.4.2-1PGSTY~bookworm_arm64.deb pigsty 0.4.2 6.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-stat-ch/postgresql-19-pg-stat-ch_0.4.2-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 19 postgresql-19-pg-stat-ch postgresql-19-pg-stat-ch_0.4.2-1PGSTY~trixie_amd64.deb pigsty 0.4.2 7.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-stat-ch/postgresql-19-pg-stat-ch_0.4.2-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 19 postgresql-19-pg-stat-ch postgresql-19-pg-stat-ch_0.4.2-1PGSTY~trixie_arm64.deb pigsty 0.4.2 6.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-stat-ch/postgresql-19-pg-stat-ch_0.4.2-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 19 postgresql-19-pg-stat-ch postgresql-19-pg-stat-ch_0.4.2-1PGSTY~jammy_amd64.deb pigsty 0.4.2 6.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-stat-ch/postgresql-19-pg-stat-ch_0.4.2-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 19 postgresql-19-pg-stat-ch postgresql-19-pg-stat-ch_0.4.2-1PGSTY~jammy_arm64.deb pigsty 0.4.2 5.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-stat-ch/postgresql-19-pg-stat-ch_0.4.2-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 19 postgresql-19-pg-stat-ch postgresql-19-pg-stat-ch_0.4.2-1PGSTY~noble_amd64.deb pigsty 0.4.2 6.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-stat-ch/postgresql-19-pg-stat-ch_0.4.2-1PGSTY~noble_amd64.deb
-@ u24.aarch64 19 postgresql-19-pg-stat-ch postgresql-19-pg-stat-ch_0.4.2-1PGSTY~noble_arm64.deb pigsty 0.4.2 5.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-stat-ch/postgresql-19-pg-stat-ch_0.4.2-1PGSTY~noble_arm64.deb
-@ u26.x86_64 19 postgresql-19-pg-stat-ch postgresql-19-pg-stat-ch_0.4.2-1PGSTY~resolute_amd64.deb pigsty 0.4.2 6.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-stat-ch/postgresql-19-pg-stat-ch_0.4.2-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 19 postgresql-19-pg-stat-ch postgresql-19-pg-stat-ch_0.4.2-1PGSTY~resolute_arm64.deb pigsty 0.4.2 5.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-stat-ch/postgresql-19-pg-stat-ch_0.4.2-1PGSTY~resolute_arm64.deb
+| el9.x86_64 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | N/A PIGSTY - 0 |
+| el9.aarch64 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | N/A PIGSTY - 0 |
+| el10.x86_64 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | N/A PIGSTY - 0 |
+| el10.aarch64 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | N/A PIGSTY - 0 |
+| d12.x86_64 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | N/A PIGSTY - 0 |
+| d12.aarch64 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | N/A PIGSTY - 0 |
+| d13.x86_64 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | N/A PIGSTY - 0 |
+| d13.aarch64 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | N/A PIGSTY - 0 |
+| u22.x86_64 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | N/A PIGSTY - 0 |
+| u22.aarch64 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | N/A PIGSTY - 0 |
+| u24.x86_64 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | N/A PIGSTY - 0 |
+| u24.aarch64 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | N/A PIGSTY - 0 |
+| u26.x86_64 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | N/A PIGSTY - 0 |
+| u26.aarch64 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | AVAIL PIGSTY 0.4.3 1 | N/A PIGSTY - 0 |
+@ el9.x86_64 19 pg_stat_ch_19 pg_stat_ch_19-0.4.3-1PGSTY.el9.x86_64.rpm pigsty 0.4.3 6.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_stat_ch_19-0.4.3-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_stat_ch_19 pg_stat_ch_19-0.4.3-1PGSTY.el9.aarch64.rpm pigsty 0.4.3 6.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_stat_ch_19-0.4.3-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_stat_ch_19 pg_stat_ch_19-0.4.3-1PGSTY.el10.x86_64.rpm pigsty 0.4.3 6.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_stat_ch_19-0.4.3-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_stat_ch_19 pg_stat_ch_19-0.4.3-1PGSTY.el10.aarch64.rpm pigsty 0.4.3 6.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_stat_ch_19-0.4.3-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-stat-ch postgresql-19-pg-stat-ch_0.4.3-1PGSTY~bookworm_amd64.deb pigsty 0.4.3 7.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-stat-ch/postgresql-19-pg-stat-ch_0.4.3-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-stat-ch postgresql-19-pg-stat-ch_0.4.3-1PGSTY~bookworm_arm64.deb pigsty 0.4.3 6.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-stat-ch/postgresql-19-pg-stat-ch_0.4.3-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-stat-ch postgresql-19-pg-stat-ch_0.4.3-1PGSTY~trixie_amd64.deb pigsty 0.4.3 7.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-stat-ch/postgresql-19-pg-stat-ch_0.4.3-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-stat-ch postgresql-19-pg-stat-ch_0.4.3-1PGSTY~trixie_arm64.deb pigsty 0.4.3 6.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-stat-ch/postgresql-19-pg-stat-ch_0.4.3-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-stat-ch postgresql-19-pg-stat-ch_0.4.3-1PGSTY~jammy_amd64.deb pigsty 0.4.3 6.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-stat-ch/postgresql-19-pg-stat-ch_0.4.3-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-stat-ch postgresql-19-pg-stat-ch_0.4.3-1PGSTY~jammy_arm64.deb pigsty 0.4.3 5.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-stat-ch/postgresql-19-pg-stat-ch_0.4.3-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-stat-ch postgresql-19-pg-stat-ch_0.4.3-1PGSTY~noble_amd64.deb pigsty 0.4.3 6.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-stat-ch/postgresql-19-pg-stat-ch_0.4.3-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-stat-ch postgresql-19-pg-stat-ch_0.4.3-1PGSTY~noble_arm64.deb pigsty 0.4.3 5.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-stat-ch/postgresql-19-pg-stat-ch_0.4.3-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-stat-ch postgresql-19-pg-stat-ch_0.4.3-1PGSTY~resolute_amd64.deb pigsty 0.4.3 6.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-stat-ch/postgresql-19-pg-stat-ch_0.4.3-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-stat-ch postgresql-19-pg-stat-ch_0.4.3-1PGSTY~resolute_arm64.deb pigsty 0.4.3 5.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-stat-ch/postgresql-19-pg-stat-ch_0.4.3-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_stat_ch_18 pg_stat_ch_18-0.4.0-2PGSTY.el8.x86_64.rpm pigsty 0.4.0 10.7MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_stat_ch_18-0.4.0-2PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_stat_ch_18 pg_stat_ch_18-0.4.0-2PGSTY.el8.aarch64.rpm pigsty 0.4.0 10.0MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_stat_ch_18-0.4.0-2PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_stat_ch_18 pg_stat_ch_18-0.4.2-1PGSTY.el9.x86_64.rpm pigsty 0.4.2 6.4MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_stat_ch_18-0.4.2-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_stat_ch_18 pg_stat_ch_18-0.4.2-1PGSTY.el9.aarch64.rpm pigsty 0.4.2 6.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_stat_ch_18-0.4.2-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_stat_ch_18 pg_stat_ch_18-0.4.2-1PGSTY.el10.x86_64.rpm pigsty 0.4.2 6.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_stat_ch_18-0.4.2-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_stat_ch_18 pg_stat_ch_18-0.4.2-1PGSTY.el10.aarch64.rpm pigsty 0.4.2 6.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_stat_ch_18-0.4.2-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-stat-ch postgresql-18-pg-stat-ch_0.4.2-1PGSTY~bookworm_amd64.deb pigsty 0.4.2 7.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-stat-ch/postgresql-18-pg-stat-ch_0.4.2-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-stat-ch postgresql-18-pg-stat-ch_0.4.2-1PGSTY~bookworm_arm64.deb pigsty 0.4.2 6.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-stat-ch/postgresql-18-pg-stat-ch_0.4.2-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-stat-ch postgresql-18-pg-stat-ch_0.4.2-1PGSTY~trixie_amd64.deb pigsty 0.4.2 7.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-stat-ch/postgresql-18-pg-stat-ch_0.4.2-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-stat-ch postgresql-18-pg-stat-ch_0.4.2-1PGSTY~trixie_arm64.deb pigsty 0.4.2 6.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-stat-ch/postgresql-18-pg-stat-ch_0.4.2-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-stat-ch postgresql-18-pg-stat-ch_0.4.2-1PGSTY~jammy_amd64.deb pigsty 0.4.2 6.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-stat-ch/postgresql-18-pg-stat-ch_0.4.2-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-stat-ch postgresql-18-pg-stat-ch_0.4.2-1PGSTY~jammy_arm64.deb pigsty 0.4.2 5.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-stat-ch/postgresql-18-pg-stat-ch_0.4.2-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-stat-ch postgresql-18-pg-stat-ch_0.4.2-1PGSTY~noble_amd64.deb pigsty 0.4.2 6.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-stat-ch/postgresql-18-pg-stat-ch_0.4.2-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-stat-ch postgresql-18-pg-stat-ch_0.4.2-1PGSTY~noble_arm64.deb pigsty 0.4.2 5.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-stat-ch/postgresql-18-pg-stat-ch_0.4.2-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-stat-ch postgresql-18-pg-stat-ch_0.4.2-1PGSTY~resolute_amd64.deb pigsty 0.4.2 6.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-stat-ch/postgresql-18-pg-stat-ch_0.4.2-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-stat-ch postgresql-18-pg-stat-ch_0.4.2-1PGSTY~resolute_arm64.deb pigsty 0.4.2 5.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-stat-ch/postgresql-18-pg-stat-ch_0.4.2-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_stat_ch_18 pg_stat_ch_18-0.4.3-1PGSTY.el9.x86_64.rpm pigsty 0.4.3 6.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_stat_ch_18-0.4.3-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_stat_ch_18 pg_stat_ch_18-0.4.3-1PGSTY.el9.aarch64.rpm pigsty 0.4.3 6.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_stat_ch_18-0.4.3-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_stat_ch_18 pg_stat_ch_18-0.4.3-1PGSTY.el10.x86_64.rpm pigsty 0.4.3 6.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_stat_ch_18-0.4.3-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_stat_ch_18 pg_stat_ch_18-0.4.3-1PGSTY.el10.aarch64.rpm pigsty 0.4.3 6.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_stat_ch_18-0.4.3-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-stat-ch postgresql-18-pg-stat-ch_0.4.3-1PGSTY~bookworm_amd64.deb pigsty 0.4.3 7.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-stat-ch/postgresql-18-pg-stat-ch_0.4.3-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-stat-ch postgresql-18-pg-stat-ch_0.4.3-1PGSTY~bookworm_arm64.deb pigsty 0.4.3 6.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-stat-ch/postgresql-18-pg-stat-ch_0.4.3-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-stat-ch postgresql-18-pg-stat-ch_0.4.3-1PGSTY~trixie_amd64.deb pigsty 0.4.3 7.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-stat-ch/postgresql-18-pg-stat-ch_0.4.3-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-stat-ch postgresql-18-pg-stat-ch_0.4.3-1PGSTY~trixie_arm64.deb pigsty 0.4.3 6.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-stat-ch/postgresql-18-pg-stat-ch_0.4.3-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-stat-ch postgresql-18-pg-stat-ch_0.4.3-1PGSTY~jammy_amd64.deb pigsty 0.4.3 6.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-stat-ch/postgresql-18-pg-stat-ch_0.4.3-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-stat-ch postgresql-18-pg-stat-ch_0.4.3-1PGSTY~jammy_arm64.deb pigsty 0.4.3 5.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-stat-ch/postgresql-18-pg-stat-ch_0.4.3-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-stat-ch postgresql-18-pg-stat-ch_0.4.3-1PGSTY~noble_amd64.deb pigsty 0.4.3 6.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-stat-ch/postgresql-18-pg-stat-ch_0.4.3-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-stat-ch postgresql-18-pg-stat-ch_0.4.3-1PGSTY~noble_arm64.deb pigsty 0.4.3 5.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-stat-ch/postgresql-18-pg-stat-ch_0.4.3-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-stat-ch postgresql-18-pg-stat-ch_0.4.3-1PGSTY~resolute_amd64.deb pigsty 0.4.3 6.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-stat-ch/postgresql-18-pg-stat-ch_0.4.3-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-stat-ch postgresql-18-pg-stat-ch_0.4.3-1PGSTY~resolute_arm64.deb pigsty 0.4.3 5.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-stat-ch/postgresql-18-pg-stat-ch_0.4.3-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_stat_ch_17 pg_stat_ch_17-0.4.0-2PGSTY.el8.x86_64.rpm pigsty 0.4.0 10.7MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_stat_ch_17-0.4.0-2PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_stat_ch_17 pg_stat_ch_17-0.4.0-2PGSTY.el8.aarch64.rpm pigsty 0.4.0 10.0MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_stat_ch_17-0.4.0-2PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_stat_ch_17 pg_stat_ch_17-0.4.2-1PGSTY.el9.x86_64.rpm pigsty 0.4.2 6.4MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_stat_ch_17-0.4.2-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_stat_ch_17 pg_stat_ch_17-0.4.2-1PGSTY.el9.aarch64.rpm pigsty 0.4.2 6.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_stat_ch_17-0.4.2-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_stat_ch_17 pg_stat_ch_17-0.4.2-1PGSTY.el10.x86_64.rpm pigsty 0.4.2 6.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_stat_ch_17-0.4.2-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_stat_ch_17 pg_stat_ch_17-0.4.2-1PGSTY.el10.aarch64.rpm pigsty 0.4.2 6.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_stat_ch_17-0.4.2-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-stat-ch postgresql-17-pg-stat-ch_0.4.2-1PGSTY~bookworm_amd64.deb pigsty 0.4.2 7.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-stat-ch/postgresql-17-pg-stat-ch_0.4.2-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-stat-ch postgresql-17-pg-stat-ch_0.4.2-1PGSTY~bookworm_arm64.deb pigsty 0.4.2 6.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-stat-ch/postgresql-17-pg-stat-ch_0.4.2-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-stat-ch postgresql-17-pg-stat-ch_0.4.2-1PGSTY~trixie_amd64.deb pigsty 0.4.2 7.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-stat-ch/postgresql-17-pg-stat-ch_0.4.2-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-stat-ch postgresql-17-pg-stat-ch_0.4.2-1PGSTY~trixie_arm64.deb pigsty 0.4.2 6.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-stat-ch/postgresql-17-pg-stat-ch_0.4.2-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-stat-ch postgresql-17-pg-stat-ch_0.4.2-1PGSTY~jammy_amd64.deb pigsty 0.4.2 6.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-stat-ch/postgresql-17-pg-stat-ch_0.4.2-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-stat-ch postgresql-17-pg-stat-ch_0.4.2-1PGSTY~jammy_arm64.deb pigsty 0.4.2 5.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-stat-ch/postgresql-17-pg-stat-ch_0.4.2-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-stat-ch postgresql-17-pg-stat-ch_0.4.2-1PGSTY~noble_amd64.deb pigsty 0.4.2 6.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-stat-ch/postgresql-17-pg-stat-ch_0.4.2-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-stat-ch postgresql-17-pg-stat-ch_0.4.2-1PGSTY~noble_arm64.deb pigsty 0.4.2 5.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-stat-ch/postgresql-17-pg-stat-ch_0.4.2-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-stat-ch postgresql-17-pg-stat-ch_0.4.2-1PGSTY~resolute_amd64.deb pigsty 0.4.2 6.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-stat-ch/postgresql-17-pg-stat-ch_0.4.2-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-stat-ch postgresql-17-pg-stat-ch_0.4.2-1PGSTY~resolute_arm64.deb pigsty 0.4.2 5.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-stat-ch/postgresql-17-pg-stat-ch_0.4.2-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_stat_ch_17 pg_stat_ch_17-0.4.3-1PGSTY.el9.x86_64.rpm pigsty 0.4.3 6.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_stat_ch_17-0.4.3-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_stat_ch_17 pg_stat_ch_17-0.4.3-1PGSTY.el9.aarch64.rpm pigsty 0.4.3 6.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_stat_ch_17-0.4.3-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_stat_ch_17 pg_stat_ch_17-0.4.3-1PGSTY.el10.x86_64.rpm pigsty 0.4.3 6.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_stat_ch_17-0.4.3-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_stat_ch_17 pg_stat_ch_17-0.4.3-1PGSTY.el10.aarch64.rpm pigsty 0.4.3 6.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_stat_ch_17-0.4.3-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-stat-ch postgresql-17-pg-stat-ch_0.4.3-1PGSTY~bookworm_amd64.deb pigsty 0.4.3 7.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-stat-ch/postgresql-17-pg-stat-ch_0.4.3-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-stat-ch postgresql-17-pg-stat-ch_0.4.3-1PGSTY~bookworm_arm64.deb pigsty 0.4.3 6.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-stat-ch/postgresql-17-pg-stat-ch_0.4.3-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-stat-ch postgresql-17-pg-stat-ch_0.4.3-1PGSTY~trixie_amd64.deb pigsty 0.4.3 7.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-stat-ch/postgresql-17-pg-stat-ch_0.4.3-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-stat-ch postgresql-17-pg-stat-ch_0.4.3-1PGSTY~trixie_arm64.deb pigsty 0.4.3 6.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-stat-ch/postgresql-17-pg-stat-ch_0.4.3-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-stat-ch postgresql-17-pg-stat-ch_0.4.3-1PGSTY~jammy_amd64.deb pigsty 0.4.3 6.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-stat-ch/postgresql-17-pg-stat-ch_0.4.3-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-stat-ch postgresql-17-pg-stat-ch_0.4.3-1PGSTY~jammy_arm64.deb pigsty 0.4.3 5.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-stat-ch/postgresql-17-pg-stat-ch_0.4.3-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-stat-ch postgresql-17-pg-stat-ch_0.4.3-1PGSTY~noble_amd64.deb pigsty 0.4.3 6.1MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-stat-ch/postgresql-17-pg-stat-ch_0.4.3-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-stat-ch postgresql-17-pg-stat-ch_0.4.3-1PGSTY~noble_arm64.deb pigsty 0.4.3 5.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-stat-ch/postgresql-17-pg-stat-ch_0.4.3-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-stat-ch postgresql-17-pg-stat-ch_0.4.3-1PGSTY~resolute_amd64.deb pigsty 0.4.3 6.3MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-stat-ch/postgresql-17-pg-stat-ch_0.4.3-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-stat-ch postgresql-17-pg-stat-ch_0.4.3-1PGSTY~resolute_arm64.deb pigsty 0.4.3 5.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-stat-ch/postgresql-17-pg-stat-ch_0.4.3-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_stat_ch_16 pg_stat_ch_16-0.4.0-2PGSTY.el8.x86_64.rpm pigsty 0.4.0 10.7MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_stat_ch_16-0.4.0-2PGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_stat_ch_16 pg_stat_ch_16-0.4.0-2PGSTY.el8.aarch64.rpm pigsty 0.4.0 10.0MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_stat_ch_16-0.4.0-2PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_stat_ch_16 pg_stat_ch_16-0.4.2-1PGSTY.el9.x86_64.rpm pigsty 0.4.2 6.5MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_stat_ch_16-0.4.2-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_stat_ch_16 pg_stat_ch_16-0.4.2-1PGSTY.el9.aarch64.rpm pigsty 0.4.2 6.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_stat_ch_16-0.4.2-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_stat_ch_16 pg_stat_ch_16-0.4.2-1PGSTY.el10.x86_64.rpm pigsty 0.4.2 6.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_stat_ch_16-0.4.2-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_stat_ch_16 pg_stat_ch_16-0.4.2-1PGSTY.el10.aarch64.rpm pigsty 0.4.2 6.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_stat_ch_16-0.4.2-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-stat-ch postgresql-16-pg-stat-ch_0.4.2-1PGSTY~bookworm_amd64.deb pigsty 0.4.2 7.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-stat-ch/postgresql-16-pg-stat-ch_0.4.2-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-stat-ch postgresql-16-pg-stat-ch_0.4.2-1PGSTY~bookworm_arm64.deb pigsty 0.4.2 6.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-stat-ch/postgresql-16-pg-stat-ch_0.4.2-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-stat-ch postgresql-16-pg-stat-ch_0.4.2-1PGSTY~trixie_amd64.deb pigsty 0.4.2 7.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-stat-ch/postgresql-16-pg-stat-ch_0.4.2-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-stat-ch postgresql-16-pg-stat-ch_0.4.2-1PGSTY~trixie_arm64.deb pigsty 0.4.2 6.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-stat-ch/postgresql-16-pg-stat-ch_0.4.2-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-stat-ch postgresql-16-pg-stat-ch_0.4.2-1PGSTY~jammy_amd64.deb pigsty 0.4.2 6.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-stat-ch/postgresql-16-pg-stat-ch_0.4.2-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-stat-ch postgresql-16-pg-stat-ch_0.4.2-1PGSTY~jammy_arm64.deb pigsty 0.4.2 5.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-stat-ch/postgresql-16-pg-stat-ch_0.4.2-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-stat-ch postgresql-16-pg-stat-ch_0.4.2-1PGSTY~noble_amd64.deb pigsty 0.4.2 6.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-stat-ch/postgresql-16-pg-stat-ch_0.4.2-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-stat-ch postgresql-16-pg-stat-ch_0.4.2-1PGSTY~noble_arm64.deb pigsty 0.4.2 5.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-stat-ch/postgresql-16-pg-stat-ch_0.4.2-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-stat-ch postgresql-16-pg-stat-ch_0.4.2-1PGSTY~resolute_amd64.deb pigsty 0.4.2 6.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-stat-ch/postgresql-16-pg-stat-ch_0.4.2-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-stat-ch postgresql-16-pg-stat-ch_0.4.2-1PGSTY~resolute_arm64.deb pigsty 0.4.2 5.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-stat-ch/postgresql-16-pg-stat-ch_0.4.2-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_stat_ch_16 pg_stat_ch_16-0.4.3-1PGSTY.el9.x86_64.rpm pigsty 0.4.3 6.4MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_stat_ch_16-0.4.3-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_stat_ch_16 pg_stat_ch_16-0.4.3-1PGSTY.el9.aarch64.rpm pigsty 0.4.3 6.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_stat_ch_16-0.4.3-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_stat_ch_16 pg_stat_ch_16-0.4.3-1PGSTY.el10.x86_64.rpm pigsty 0.4.3 6.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_stat_ch_16-0.4.3-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_stat_ch_16 pg_stat_ch_16-0.4.3-1PGSTY.el10.aarch64.rpm pigsty 0.4.3 6.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_stat_ch_16-0.4.3-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-stat-ch postgresql-16-pg-stat-ch_0.4.3-1PGSTY~bookworm_amd64.deb pigsty 0.4.3 7.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-stat-ch/postgresql-16-pg-stat-ch_0.4.3-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-stat-ch postgresql-16-pg-stat-ch_0.4.3-1PGSTY~bookworm_arm64.deb pigsty 0.4.3 6.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-stat-ch/postgresql-16-pg-stat-ch_0.4.3-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-stat-ch postgresql-16-pg-stat-ch_0.4.3-1PGSTY~trixie_amd64.deb pigsty 0.4.3 7.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-stat-ch/postgresql-16-pg-stat-ch_0.4.3-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-stat-ch postgresql-16-pg-stat-ch_0.4.3-1PGSTY~trixie_arm64.deb pigsty 0.4.3 6.4MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-stat-ch/postgresql-16-pg-stat-ch_0.4.3-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-stat-ch postgresql-16-pg-stat-ch_0.4.3-1PGSTY~jammy_amd64.deb pigsty 0.4.3 6.0MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-stat-ch/postgresql-16-pg-stat-ch_0.4.3-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-stat-ch postgresql-16-pg-stat-ch_0.4.3-1PGSTY~jammy_arm64.deb pigsty 0.4.3 5.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-stat-ch/postgresql-16-pg-stat-ch_0.4.3-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-stat-ch postgresql-16-pg-stat-ch_0.4.3-1PGSTY~noble_amd64.deb pigsty 0.4.3 6.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-stat-ch/postgresql-16-pg-stat-ch_0.4.3-1PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-stat-ch postgresql-16-pg-stat-ch_0.4.3-1PGSTY~noble_arm64.deb pigsty 0.4.3 5.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-stat-ch/postgresql-16-pg-stat-ch_0.4.3-1PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-stat-ch postgresql-16-pg-stat-ch_0.4.3-1PGSTY~resolute_amd64.deb pigsty 0.4.3 6.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-stat-ch/postgresql-16-pg-stat-ch_0.4.3-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-stat-ch postgresql-16-pg-stat-ch_0.4.3-1PGSTY~resolute_arm64.deb pigsty 0.4.3 5.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-stat-ch/postgresql-16-pg-stat-ch_0.4.3-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -181,27 +181,24 @@ apt install -y postgresql-16-pg-stat-ch   # PG 16
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pg_stat_ch';
+shared_preload_libraries = 'pg_stat_ch'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_stat_ch;
+CREATE EXTENSION "pg_stat_ch";
 ```
-
-
-
 
 ## 用法
 
 来源：
 
-- [PGXN 元数据](https://api.pgxn.org/dist/pg_stat_ch/0.4.1/META.json)
-- [官方 README](https://api.pgxn.org/src/pg_stat_ch/pg_stat_ch-0.4.1/README.md)
-- [控制文件](https://api.pgxn.org/src/pg_stat_ch/pg_stat_ch-0.4.1/pg_stat_ch.control)
-- [安装指南](https://api.pgxn.org/src/pg_stat_ch/pg_stat_ch-0.4.1/INSTALL.md)
+- [PGXN 元数据](https://api.pgxn.org/dist/pg_stat_ch/0.4.3/META.json)
+- [官方 README](https://api.pgxn.org/src/pg_stat_ch/pg_stat_ch-0.4.3/README.md)
+- [控制文件](https://api.pgxn.org/src/pg_stat_ch/pg_stat_ch-0.4.3/pg_stat_ch.control)
+- [安装指南](https://api.pgxn.org/src/pg_stat_ch/pg_stat_ch-0.4.3/INSTALL.md)
 
 `pg_stat_ch` 会捕获 PostgreSQL 的逐查询执行遥测，并通过共享内存队列和后台工作进程将原始事件导出到 ClickHouse。上游将它定位为 `pg_stat_statements` 的原始事件替代方案：聚合与看板交给 ClickHouse 处理，而不是留在 PostgreSQL 内部。
 
@@ -224,7 +221,7 @@ pg_stat_ch.clickhouse_use_tls = on
 pg_stat_ch.clickhouse_skip_tls_verify = off
 ```
 
-README 说明 PostgreSQL 16、17 和 18 已完整支持；`0.4.1` 发行版仍使用 SQL/控制文件版本 `0.4`，但调整了导出器默认值和 ClickHouse 模式初始化方式。
+README 将 PostgreSQL 16–18 列为完整支持范围，本次发布还在开发配置中加入 PostgreSQL 19。发行版 `0.4.3` 保留 SQL/控制文件版本 `0.4`。修改预加载列表后需要重启服务器，待库加载后由超级用户创建扩展。
 
 ### SQL API
 
@@ -257,12 +254,12 @@ SELECT pg_stat_ch_flush();
 
 `0.3.6` 发行版将规范化缓存替换为以 queryId 为键的 LRU 缓存，并将 OpenTelemetry SDK 替换为直接使用 protobuf 的导出器和采样支持。现有 SQL 用法仍围绕事件表、汇总视图，以及上面的重置/版本辅助函数。
 
-### 0.4.1 发行版
+### 0.4.3 发行版
 
-`0.4.1` README 将 `pg_stat_ch.queue_capacity` 默认值提高到 `131072`，将 `flush_interval_ms` 设为 `500`，并让 `batch_max` 受队列容量限制。手动部署 ClickHouse 时应先创建 `pg_stat_ch` 数据库，再执行 Goose 迁移；近期事件查询使用 `ts` 列。
+`0.4.3` README 将 `pg_stat_ch.queue_capacity` 默认值提高到 `131072`，将 `flush_interval_ms` 设为 `500`，并让 `batch_max` 受队列容量限制。手动部署 ClickHouse 时应先创建 `pg_stat_ch` 数据库，再执行 Goose 迁移；近期事件查询使用 `ts` 列。
 
 ### 注意事项
 
 - 该设计在队列溢出时会主动丢弃事件，而不是阻塞前台查询路径。
 - 创建 ClickHouse 模式是必需的部署步骤；上游快速入门脚本会自动加载，但手工部署必须单独加载该模式。
-- 在 Pigsty 当前这次 RPM 刷新中，`pg_stat_ch` 面向 PostgreSQL 16-18，且仅覆盖 EL9/EL10；Debian/Ubuntu 包仍覆盖活跃目标上的 PostgreSQL 16-18。
+- 发行版 0.4.3 修复错误捕获崩溃、分配边界、字符串拆分及队列锁清理问题。仅凭 SQL 版本 0.4 无法确认这些二进制修复，须替换匹配库并重启预加载该库的服务器。

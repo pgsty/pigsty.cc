@@ -55,10 +55,10 @@ weight: 2180
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 3.1.1 5 | AVAIL PIGSTY 3.1.1 5 | AVAIL PIGSTY 3.1.1 5 | N/A PIGSTY - 0 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 3.1.1 5 | AVAIL PIGSTY 3.1.1 5 | AVAIL PIGSTY 3.1.1 5 | N/A PIGSTY - 0 |
-| el9.x86_64 | AVAIL PIGSTY 3.1.1 3 | AVAIL PIGSTY 3.1.1 2 | AVAIL PIGSTY 3.1.1 2 | AVAIL PIGSTY 3.1.1 2 | N/A PIGSTY - 0 |
-| el9.aarch64 | AVAIL PIGSTY 3.1.1 3 | AVAIL PIGSTY 3.1.1 2 | AVAIL PIGSTY 3.1.1 2 | AVAIL PIGSTY 3.1.1 2 | N/A PIGSTY - 0 |
-| el10.x86_64 | AVAIL PIGSTY 3.1.1 3 | AVAIL PIGSTY 3.1.1 2 | AVAIL PIGSTY 3.1.1 2 | AVAIL PIGSTY 3.1.1 2 | N/A PIGSTY - 0 |
-| el10.aarch64 | AVAIL PIGSTY 3.1.1 3 | AVAIL PIGSTY 3.1.1 8 | AVAIL PIGSTY 3.1.1 8 | AVAIL PIGSTY 3.1.1 8 | N/A PIGSTY - 0 |
+| el9.x86_64 | AVAIL PIGSTY 3.1.1 7 | AVAIL PIGSTY 3.1.1 11 | AVAIL PIGSTY 3.1.1 11 | AVAIL PIGSTY 3.1.1 11 | N/A PIGSTY - 0 |
+| el9.aarch64 | AVAIL PIGSTY 3.1.1 7 | AVAIL PIGSTY 3.1.1 11 | AVAIL PIGSTY 3.1.1 11 | AVAIL PIGSTY 3.1.1 11 | N/A PIGSTY - 0 |
+| el10.x86_64 | AVAIL PIGSTY 3.1.1 7 | AVAIL PIGSTY 3.1.1 11 | AVAIL PIGSTY 3.1.1 11 | AVAIL PIGSTY 3.1.1 11 | N/A PIGSTY - 0 |
+| el10.aarch64 | AVAIL PIGSTY 3.1.1 7 | AVAIL PIGSTY 3.1.1 11 | AVAIL PIGSTY 3.1.1 11 | AVAIL PIGSTY 3.1.1 11 | N/A PIGSTY - 0 |
 | d12.x86_64 | AVAIL PIGSTY 3.1.1 1 | AVAIL PIGSTY 3.1.1 1 | AVAIL PIGSTY 3.1.1 1 | AVAIL PIGSTY 3.1.1 1 | N/A PIGSTY - 0 |
 | d12.aarch64 | AVAIL PIGSTY 3.1.1 1 | AVAIL PIGSTY 3.1.1 1 | AVAIL PIGSTY 3.1.1 1 | AVAIL PIGSTY 3.1.1 1 | N/A PIGSTY - 0 |
 | d13.x86_64 | AVAIL PIGSTY 3.1.1 1 | AVAIL PIGSTY 3.1.1 1 | AVAIL PIGSTY 3.1.1 1 | AVAIL PIGSTY 3.1.1 1 | N/A PIGSTY - 0 |
@@ -71,16 +71,32 @@ weight: 2180
 | u26.aarch64 | AVAIL PIGSTY 3.1.1 1 | AVAIL PIGSTY 3.1.1 1 | AVAIL PIGSTY 3.1.1 1 | AVAIL PIGSTY 3.1.1 1 | N/A PIGSTY - 0 |
 @ el9.x86_64 19 biscuit_19 biscuit_19-3.1.1-1PGSTY.el9.x86_64.rpm pigsty 3.1.1 266.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/biscuit_19-3.1.1-1PGSTY.el9.x86_64.rpm
 @ el9.x86_64 19 biscuit_19 biscuit_19-3.1.1-1PGDG.rhel9.9.x86_64.rpm pgdg 3.1.1 102.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/biscuit_19-3.1.1-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 biscuit_19 biscuit_19-3.1.1-1PGDG.rhel9.8.x86_64.rpm pgdg 3.1.1 102.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/biscuit_19-3.1.1-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 biscuit_19 biscuit_19-3.1.1-1PGDG.rhel9.7.x86_64.rpm pgdg 3.1.1 102.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/biscuit_19-3.1.1-1PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 19 biscuit_19 biscuit_19-3.0.0-2PGDG.rhel9.9.x86_64.rpm pgdg 3.0.0 97.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/biscuit_19-3.0.0-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 biscuit_19 biscuit_19-3.0.0-2PGDG.rhel9.8.x86_64.rpm pgdg 3.0.0 97.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/biscuit_19-3.0.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 biscuit_19 biscuit_19-3.0.0-2PGDG.rhel9.7.x86_64.rpm pgdg 3.0.0 97.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/biscuit_19-3.0.0-2PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 biscuit_19 biscuit_19-3.1.1-1PGSTY.el9.aarch64.rpm pigsty 3.1.1 260.5KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/biscuit_19-3.1.1-1PGSTY.el9.aarch64.rpm
 @ el9.aarch64 19 biscuit_19 biscuit_19-3.1.1-1PGDG.rhel9.9.aarch64.rpm pgdg 3.1.1 99.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/biscuit_19-3.1.1-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 biscuit_19 biscuit_19-3.1.1-1PGDG.rhel9.8.aarch64.rpm pgdg 3.1.1 99.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/biscuit_19-3.1.1-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 biscuit_19 biscuit_19-3.1.1-1PGDG.rhel9.7.aarch64.rpm pgdg 3.1.1 99.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/biscuit_19-3.1.1-1PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 19 biscuit_19 biscuit_19-3.0.0-2PGDG.rhel9.9.aarch64.rpm pgdg 3.0.0 94.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/biscuit_19-3.0.0-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 biscuit_19 biscuit_19-3.0.0-2PGDG.rhel9.8.aarch64.rpm pgdg 3.0.0 94.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/biscuit_19-3.0.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 biscuit_19 biscuit_19-3.0.0-2PGDG.rhel9.7.aarch64.rpm pgdg 3.0.0 94.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/biscuit_19-3.0.0-2PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 biscuit_19 biscuit_19-3.1.1-1PGSTY.el10.x86_64.rpm pigsty 3.1.1 269.9KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/biscuit_19-3.1.1-1PGSTY.el10.x86_64.rpm
 @ el10.x86_64 19 biscuit_19 biscuit_19-3.1.1-1PGDG.rhel10.3.x86_64.rpm pgdg 3.1.1 105.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/biscuit_19-3.1.1-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 biscuit_19 biscuit_19-3.1.1-1PGDG.rhel10.2.x86_64.rpm pgdg 3.1.1 105.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/biscuit_19-3.1.1-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 biscuit_19 biscuit_19-3.1.1-1PGDG.rhel10.1.x86_64.rpm pgdg 3.1.1 105.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/biscuit_19-3.1.1-1PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 19 biscuit_19 biscuit_19-3.0.0-2PGDG.rhel10.3.x86_64.rpm pgdg 3.0.0 100.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/biscuit_19-3.0.0-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 biscuit_19 biscuit_19-3.0.0-2PGDG.rhel10.2.x86_64.rpm pgdg 3.0.0 100.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/biscuit_19-3.0.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 biscuit_19 biscuit_19-3.0.0-2PGDG.rhel10.1.x86_64.rpm pgdg 3.0.0 100.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/biscuit_19-3.0.0-2PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 biscuit_19 biscuit_19-3.1.1-1PGSTY.el10.aarch64.rpm pigsty 3.1.1 263.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/biscuit_19-3.1.1-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 19 biscuit_19 biscuit_19-3.1.1-1PGDG.rhel10.3.aarch64.rpm pgdg 3.1.1 101.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/biscuit_19-3.1.1-1PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 biscuit_19 biscuit_19-3.1.1-1PGDG.rhel10.2.aarch64.rpm pgdg 3.1.1 101.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/biscuit_19-3.1.1-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 biscuit_19 biscuit_19-3.1.1-1PGDG.rhel10.1.aarch64.rpm pgdg 3.1.1 101.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/biscuit_19-3.1.1-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 19 biscuit_19 biscuit_19-3.0.0-2PGDG.rhel10.3.aarch64.rpm pgdg 3.0.0 96.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/biscuit_19-3.0.0-2PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 biscuit_19 biscuit_19-3.0.0-2PGDG.rhel10.2.aarch64.rpm pgdg 3.0.0 96.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/biscuit_19-3.0.0-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 biscuit_19 biscuit_19-3.0.0-2PGDG.rhel10.1.aarch64.rpm pgdg 3.0.0 96.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/biscuit_19-3.0.0-2PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-biscuit postgresql-19-biscuit_3.1.1-1PGSTY~bookworm_amd64.deb pigsty 3.1.1 269.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-biscuit/postgresql-19-biscuit_3.1.1-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 19 postgresql-19-biscuit postgresql-19-biscuit_3.1.1-1PGSTY~bookworm_arm64.deb pigsty 3.1.1 261.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-biscuit/postgresql-19-biscuit_3.1.1-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 19 postgresql-19-biscuit postgresql-19-biscuit_3.1.1-1PGSTY~trixie_amd64.deb pigsty 3.1.1 270.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-biscuit/postgresql-19-biscuit_3.1.1-1PGSTY~trixie_amd64.deb
@@ -103,15 +119,45 @@ weight: 2180
 @ el8.aarch64 18 biscuit_18 biscuit_18-2.2.2-1PGDG.rhel8.10.aarch64.rpm pgdg 2.2.2 59.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/biscuit_18-2.2.2-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 18 biscuit_18 biscuit_18-3.1.1-1PGSTY.el9.x86_64.rpm pigsty 3.1.1 265.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/biscuit_18-3.1.1-1PGSTY.el9.x86_64.rpm
 @ el9.x86_64 18 biscuit_18 biscuit_18-3.0.0-2PGDG.rhel9.9.x86_64.rpm pgdg 3.0.0 97.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/biscuit_18-3.0.0-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 biscuit_18 biscuit_18-3.0.0-2PGDG.rhel9.8.x86_64.rpm pgdg 3.0.0 97.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/biscuit_18-3.0.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 biscuit_18 biscuit_18-3.0.0-2PGDG.rhel9.7.x86_64.rpm pgdg 3.0.0 97.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/biscuit_18-3.0.0-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 biscuit_18 biscuit_18-3.0.0-1PGDG.rhel9.8.x86_64.rpm pgdg 3.0.0 97.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/biscuit_18-3.0.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 biscuit_18 biscuit_18-3.0.0-1PGDG.rhel9.7.x86_64.rpm pgdg 3.0.0 97.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/biscuit_18-3.0.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 biscuit_18 biscuit_18-2.4.0-1PGDG.rhel9.8.x86_64.rpm pgdg 2.4.0 62.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/biscuit_18-2.4.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 biscuit_18 biscuit_18-2.4.0-1PGDG.rhel9.7.x86_64.rpm pgdg 2.4.0 62.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/biscuit_18-2.4.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 biscuit_18 biscuit_18-2.2.2-1PGDG.rhel9.8.x86_64.rpm pgdg 2.2.2 65.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/biscuit_18-2.2.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 biscuit_18 biscuit_18-2.2.2-1PGDG.rhel9.7.x86_64.rpm pgdg 2.2.2 65.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/biscuit_18-2.2.2-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 biscuit_18 biscuit_18-2.2.2-1PGDG.rhel9.6.x86_64.rpm pgdg 2.2.2 65.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/biscuit_18-2.2.2-1PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 18 biscuit_18 biscuit_18-3.1.1-1PGSTY.el9.aarch64.rpm pigsty 3.1.1 260.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/biscuit_18-3.1.1-1PGSTY.el9.aarch64.rpm
 @ el9.aarch64 18 biscuit_18 biscuit_18-3.0.0-2PGDG.rhel9.9.aarch64.rpm pgdg 3.0.0 94.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/biscuit_18-3.0.0-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 biscuit_18 biscuit_18-3.0.0-2PGDG.rhel9.8.aarch64.rpm pgdg 3.0.0 95.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/biscuit_18-3.0.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 biscuit_18 biscuit_18-3.0.0-2PGDG.rhel9.7.aarch64.rpm pgdg 3.0.0 95.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/biscuit_18-3.0.0-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 biscuit_18 biscuit_18-3.0.0-1PGDG.rhel9.8.aarch64.rpm pgdg 3.0.0 94.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/biscuit_18-3.0.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 biscuit_18 biscuit_18-3.0.0-1PGDG.rhel9.7.aarch64.rpm pgdg 3.0.0 94.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/biscuit_18-3.0.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 biscuit_18 biscuit_18-2.4.0-1PGDG.rhel9.8.aarch64.rpm pgdg 2.4.0 61.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/biscuit_18-2.4.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 biscuit_18 biscuit_18-2.4.0-1PGDG.rhel9.7.aarch64.rpm pgdg 2.4.0 61.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/biscuit_18-2.4.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 biscuit_18 biscuit_18-2.2.2-1PGDG.rhel9.8.aarch64.rpm pgdg 2.2.2 62.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/biscuit_18-2.2.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 biscuit_18 biscuit_18-2.2.2-1PGDG.rhel9.7.aarch64.rpm pgdg 2.2.2 62.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/biscuit_18-2.2.2-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 biscuit_18 biscuit_18-2.2.2-1PGDG.rhel9.6.aarch64.rpm pgdg 2.2.2 62.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/biscuit_18-2.2.2-1PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 18 biscuit_18 biscuit_18-3.1.1-1PGSTY.el10.x86_64.rpm pigsty 3.1.1 269.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/biscuit_18-3.1.1-1PGSTY.el10.x86_64.rpm
 @ el10.x86_64 18 biscuit_18 biscuit_18-3.0.0-2PGDG.rhel10.3.x86_64.rpm pgdg 3.0.0 100.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/biscuit_18-3.0.0-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 biscuit_18 biscuit_18-3.0.0-2PGDG.rhel10.2.x86_64.rpm pgdg 3.0.0 100.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/biscuit_18-3.0.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 biscuit_18 biscuit_18-3.0.0-2PGDG.rhel10.1.x86_64.rpm pgdg 3.0.0 100.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/biscuit_18-3.0.0-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 biscuit_18 biscuit_18-3.0.0-1PGDG.rhel10.2.x86_64.rpm pgdg 3.0.0 100.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/biscuit_18-3.0.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 biscuit_18 biscuit_18-3.0.0-1PGDG.rhel10.1.x86_64.rpm pgdg 3.0.0 100.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/biscuit_18-3.0.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 biscuit_18 biscuit_18-2.4.0-1PGDG.rhel10.2.x86_64.rpm pgdg 2.4.0 64.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/biscuit_18-2.4.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 biscuit_18 biscuit_18-2.4.0-1PGDG.rhel10.1.x86_64.rpm pgdg 2.4.0 64.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/biscuit_18-2.4.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 biscuit_18 biscuit_18-2.2.2-1PGDG.rhel10.2.x86_64.rpm pgdg 2.2.2 67.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/biscuit_18-2.2.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 biscuit_18 biscuit_18-2.2.2-1PGDG.rhel10.1.x86_64.rpm pgdg 2.2.2 67.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/biscuit_18-2.2.2-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 biscuit_18 biscuit_18-2.2.2-1PGDG.rhel10.0.x86_64.rpm pgdg 2.2.2 68.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/biscuit_18-2.2.2-1PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 18 biscuit_18 biscuit_18-3.1.1-1PGSTY.el10.aarch64.rpm pigsty 3.1.1 263.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/biscuit_18-3.1.1-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 18 biscuit_18 biscuit_18-3.0.0-2PGDG.rhel10.3.aarch64.rpm pgdg 3.0.0 96.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/biscuit_18-3.0.0-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 biscuit_18 biscuit_18-3.0.0-2PGDG.rhel10.2.aarch64.rpm pgdg 3.0.0 96.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/biscuit_18-3.0.0-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 biscuit_18 biscuit_18-3.0.0-2PGDG.rhel10.1.aarch64.rpm pgdg 3.0.0 96.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/biscuit_18-3.0.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 biscuit_18 biscuit_18-3.0.0-1PGDG.rhel10.2.aarch64.rpm pgdg 3.0.0 96.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/biscuit_18-3.0.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 biscuit_18 biscuit_18-3.0.0-1PGDG.rhel10.1.aarch64.rpm pgdg 3.0.0 96.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/biscuit_18-3.0.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 biscuit_18 biscuit_18-2.4.0-1PGDG.rhel10.2.aarch64.rpm pgdg 2.4.0 63.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/biscuit_18-2.4.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 biscuit_18 biscuit_18-2.4.0-1PGDG.rhel10.1.aarch64.rpm pgdg 2.4.0 63.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/biscuit_18-2.4.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 biscuit_18 biscuit_18-2.2.2-1PGDG.rhel10.2.aarch64.rpm pgdg 2.2.2 64.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/biscuit_18-2.2.2-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 biscuit_18 biscuit_18-2.2.2-1PGDG.rhel10.1.aarch64.rpm pgdg 2.2.2 64.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/biscuit_18-2.2.2-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 biscuit_18 biscuit_18-2.2.2-1PGDG.rhel10.0.aarch64.rpm pgdg 2.2.2 64.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/biscuit_18-2.2.2-1PGDG.rhel10.0.aarch64.rpm
@@ -137,15 +183,45 @@ weight: 2180
 @ el8.aarch64 17 biscuit_17 biscuit_17-2.2.2-1PGDG.rhel8.10.aarch64.rpm pgdg 2.2.2 59.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/biscuit_17-2.2.2-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 17 biscuit_17 biscuit_17-3.1.1-1PGSTY.el9.x86_64.rpm pigsty 3.1.1 265.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/biscuit_17-3.1.1-1PGSTY.el9.x86_64.rpm
 @ el9.x86_64 17 biscuit_17 biscuit_17-3.0.0-2PGDG.rhel9.9.x86_64.rpm pgdg 3.0.0 97.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/biscuit_17-3.0.0-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 biscuit_17 biscuit_17-3.0.0-2PGDG.rhel9.8.x86_64.rpm pgdg 3.0.0 97.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/biscuit_17-3.0.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 biscuit_17 biscuit_17-3.0.0-2PGDG.rhel9.7.x86_64.rpm pgdg 3.0.0 97.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/biscuit_17-3.0.0-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 biscuit_17 biscuit_17-3.0.0-1PGDG.rhel9.8.x86_64.rpm pgdg 3.0.0 97.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/biscuit_17-3.0.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 biscuit_17 biscuit_17-3.0.0-1PGDG.rhel9.7.x86_64.rpm pgdg 3.0.0 97.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/biscuit_17-3.0.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 biscuit_17 biscuit_17-2.4.0-1PGDG.rhel9.8.x86_64.rpm pgdg 2.4.0 62.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/biscuit_17-2.4.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 biscuit_17 biscuit_17-2.4.0-1PGDG.rhel9.7.x86_64.rpm pgdg 2.4.0 62.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/biscuit_17-2.4.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 biscuit_17 biscuit_17-2.2.2-1PGDG.rhel9.8.x86_64.rpm pgdg 2.2.2 65.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/biscuit_17-2.2.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 biscuit_17 biscuit_17-2.2.2-1PGDG.rhel9.7.x86_64.rpm pgdg 2.2.2 65.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/biscuit_17-2.2.2-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 biscuit_17 biscuit_17-2.2.2-1PGDG.rhel9.6.x86_64.rpm pgdg 2.2.2 65.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/biscuit_17-2.2.2-1PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 17 biscuit_17 biscuit_17-3.1.1-1PGSTY.el9.aarch64.rpm pigsty 3.1.1 259.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/biscuit_17-3.1.1-1PGSTY.el9.aarch64.rpm
 @ el9.aarch64 17 biscuit_17 biscuit_17-3.0.0-2PGDG.rhel9.9.aarch64.rpm pgdg 3.0.0 94.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/biscuit_17-3.0.0-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 biscuit_17 biscuit_17-3.0.0-2PGDG.rhel9.8.aarch64.rpm pgdg 3.0.0 94.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/biscuit_17-3.0.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 biscuit_17 biscuit_17-3.0.0-2PGDG.rhel9.7.aarch64.rpm pgdg 3.0.0 94.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/biscuit_17-3.0.0-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 biscuit_17 biscuit_17-3.0.0-1PGDG.rhel9.8.aarch64.rpm pgdg 3.0.0 94.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/biscuit_17-3.0.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 biscuit_17 biscuit_17-3.0.0-1PGDG.rhel9.7.aarch64.rpm pgdg 3.0.0 94.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/biscuit_17-3.0.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 biscuit_17 biscuit_17-2.4.0-1PGDG.rhel9.8.aarch64.rpm pgdg 2.4.0 61.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/biscuit_17-2.4.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 biscuit_17 biscuit_17-2.4.0-1PGDG.rhel9.7.aarch64.rpm pgdg 2.4.0 61.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/biscuit_17-2.4.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 biscuit_17 biscuit_17-2.2.2-1PGDG.rhel9.8.aarch64.rpm pgdg 2.2.2 62.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/biscuit_17-2.2.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 biscuit_17 biscuit_17-2.2.2-1PGDG.rhel9.7.aarch64.rpm pgdg 2.2.2 62.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/biscuit_17-2.2.2-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 biscuit_17 biscuit_17-2.2.2-1PGDG.rhel9.6.aarch64.rpm pgdg 2.2.2 62.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/biscuit_17-2.2.2-1PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 17 biscuit_17 biscuit_17-3.1.1-1PGSTY.el10.x86_64.rpm pigsty 3.1.1 269.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/biscuit_17-3.1.1-1PGSTY.el10.x86_64.rpm
 @ el10.x86_64 17 biscuit_17 biscuit_17-3.0.0-2PGDG.rhel10.3.x86_64.rpm pgdg 3.0.0 100.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/biscuit_17-3.0.0-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 biscuit_17 biscuit_17-3.0.0-2PGDG.rhel10.2.x86_64.rpm pgdg 3.0.0 100.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/biscuit_17-3.0.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 biscuit_17 biscuit_17-3.0.0-2PGDG.rhel10.1.x86_64.rpm pgdg 3.0.0 100.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/biscuit_17-3.0.0-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 biscuit_17 biscuit_17-3.0.0-1PGDG.rhel10.2.x86_64.rpm pgdg 3.0.0 100.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/biscuit_17-3.0.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 biscuit_17 biscuit_17-3.0.0-1PGDG.rhel10.1.x86_64.rpm pgdg 3.0.0 100.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/biscuit_17-3.0.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 biscuit_17 biscuit_17-2.4.0-1PGDG.rhel10.2.x86_64.rpm pgdg 2.4.0 64.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/biscuit_17-2.4.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 biscuit_17 biscuit_17-2.4.0-1PGDG.rhel10.1.x86_64.rpm pgdg 2.4.0 64.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/biscuit_17-2.4.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 biscuit_17 biscuit_17-2.2.2-1PGDG.rhel10.2.x86_64.rpm pgdg 2.2.2 68.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/biscuit_17-2.2.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 biscuit_17 biscuit_17-2.2.2-1PGDG.rhel10.1.x86_64.rpm pgdg 2.2.2 68.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/biscuit_17-2.2.2-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 biscuit_17 biscuit_17-2.2.2-1PGDG.rhel10.0.x86_64.rpm pgdg 2.2.2 68.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/biscuit_17-2.2.2-1PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 17 biscuit_17 biscuit_17-3.1.1-1PGSTY.el10.aarch64.rpm pigsty 3.1.1 262.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/biscuit_17-3.1.1-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 17 biscuit_17 biscuit_17-3.0.0-2PGDG.rhel10.3.aarch64.rpm pgdg 3.0.0 96.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/biscuit_17-3.0.0-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 biscuit_17 biscuit_17-3.0.0-2PGDG.rhel10.2.aarch64.rpm pgdg 3.0.0 96.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/biscuit_17-3.0.0-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 biscuit_17 biscuit_17-3.0.0-2PGDG.rhel10.1.aarch64.rpm pgdg 3.0.0 96.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/biscuit_17-3.0.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 biscuit_17 biscuit_17-3.0.0-1PGDG.rhel10.2.aarch64.rpm pgdg 3.0.0 96.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/biscuit_17-3.0.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 biscuit_17 biscuit_17-3.0.0-1PGDG.rhel10.1.aarch64.rpm pgdg 3.0.0 96.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/biscuit_17-3.0.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 biscuit_17 biscuit_17-2.4.0-1PGDG.rhel10.2.aarch64.rpm pgdg 2.4.0 63.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/biscuit_17-2.4.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 biscuit_17 biscuit_17-2.4.0-1PGDG.rhel10.1.aarch64.rpm pgdg 2.4.0 63.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/biscuit_17-2.4.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 biscuit_17 biscuit_17-2.2.2-1PGDG.rhel10.2.aarch64.rpm pgdg 2.2.2 64.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/biscuit_17-2.2.2-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 biscuit_17 biscuit_17-2.2.2-1PGDG.rhel10.1.aarch64.rpm pgdg 2.2.2 64.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/biscuit_17-2.2.2-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 biscuit_17 biscuit_17-2.2.2-1PGDG.rhel10.0.aarch64.rpm pgdg 2.2.2 64.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/biscuit_17-2.2.2-1PGDG.rhel10.0.aarch64.rpm
@@ -171,15 +247,45 @@ weight: 2180
 @ el8.aarch64 16 biscuit_16 biscuit_16-2.2.2-1PGDG.rhel8.10.aarch64.rpm pgdg 2.2.2 59.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/biscuit_16-2.2.2-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 16 biscuit_16 biscuit_16-3.1.1-1PGSTY.el9.x86_64.rpm pigsty 3.1.1 265.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/biscuit_16-3.1.1-1PGSTY.el9.x86_64.rpm
 @ el9.x86_64 16 biscuit_16 biscuit_16-3.0.0-2PGDG.rhel9.9.x86_64.rpm pgdg 3.0.0 97.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/biscuit_16-3.0.0-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 biscuit_16 biscuit_16-3.0.0-2PGDG.rhel9.8.x86_64.rpm pgdg 3.0.0 97.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/biscuit_16-3.0.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 biscuit_16 biscuit_16-3.0.0-2PGDG.rhel9.7.x86_64.rpm pgdg 3.0.0 97.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/biscuit_16-3.0.0-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 biscuit_16 biscuit_16-3.0.0-1PGDG.rhel9.8.x86_64.rpm pgdg 3.0.0 97.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/biscuit_16-3.0.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 biscuit_16 biscuit_16-3.0.0-1PGDG.rhel9.7.x86_64.rpm pgdg 3.0.0 97.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/biscuit_16-3.0.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 biscuit_16 biscuit_16-2.4.0-1PGDG.rhel9.8.x86_64.rpm pgdg 2.4.0 62.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/biscuit_16-2.4.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 biscuit_16 biscuit_16-2.4.0-1PGDG.rhel9.7.x86_64.rpm pgdg 2.4.0 62.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/biscuit_16-2.4.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 biscuit_16 biscuit_16-2.2.2-1PGDG.rhel9.8.x86_64.rpm pgdg 2.2.2 65.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/biscuit_16-2.2.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 biscuit_16 biscuit_16-2.2.2-1PGDG.rhel9.7.x86_64.rpm pgdg 2.2.2 65.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/biscuit_16-2.2.2-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 biscuit_16 biscuit_16-2.2.2-1PGDG.rhel9.6.x86_64.rpm pgdg 2.2.2 65.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/biscuit_16-2.2.2-1PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 16 biscuit_16 biscuit_16-3.1.1-1PGSTY.el9.aarch64.rpm pigsty 3.1.1 259.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/biscuit_16-3.1.1-1PGSTY.el9.aarch64.rpm
 @ el9.aarch64 16 biscuit_16 biscuit_16-3.0.0-2PGDG.rhel9.9.aarch64.rpm pgdg 3.0.0 94.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/biscuit_16-3.0.0-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 biscuit_16 biscuit_16-3.0.0-2PGDG.rhel9.8.aarch64.rpm pgdg 3.0.0 94.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/biscuit_16-3.0.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 biscuit_16 biscuit_16-3.0.0-2PGDG.rhel9.7.aarch64.rpm pgdg 3.0.0 94.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/biscuit_16-3.0.0-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 biscuit_16 biscuit_16-3.0.0-1PGDG.rhel9.8.aarch64.rpm pgdg 3.0.0 94.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/biscuit_16-3.0.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 biscuit_16 biscuit_16-3.0.0-1PGDG.rhel9.7.aarch64.rpm pgdg 3.0.0 94.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/biscuit_16-3.0.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 biscuit_16 biscuit_16-2.4.0-1PGDG.rhel9.8.aarch64.rpm pgdg 2.4.0 61.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/biscuit_16-2.4.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 biscuit_16 biscuit_16-2.4.0-1PGDG.rhel9.7.aarch64.rpm pgdg 2.4.0 61.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/biscuit_16-2.4.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 biscuit_16 biscuit_16-2.2.2-1PGDG.rhel9.8.aarch64.rpm pgdg 2.2.2 62.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/biscuit_16-2.2.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 biscuit_16 biscuit_16-2.2.2-1PGDG.rhel9.7.aarch64.rpm pgdg 2.2.2 62.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/biscuit_16-2.2.2-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 biscuit_16 biscuit_16-2.2.2-1PGDG.rhel9.6.aarch64.rpm pgdg 2.2.2 62.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/biscuit_16-2.2.2-1PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 16 biscuit_16 biscuit_16-3.1.1-1PGSTY.el10.x86_64.rpm pigsty 3.1.1 269.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/biscuit_16-3.1.1-1PGSTY.el10.x86_64.rpm
 @ el10.x86_64 16 biscuit_16 biscuit_16-3.0.0-2PGDG.rhel10.3.x86_64.rpm pgdg 3.0.0 100.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/biscuit_16-3.0.0-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 biscuit_16 biscuit_16-3.0.0-2PGDG.rhel10.2.x86_64.rpm pgdg 3.0.0 100.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/biscuit_16-3.0.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 biscuit_16 biscuit_16-3.0.0-2PGDG.rhel10.1.x86_64.rpm pgdg 3.0.0 100.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/biscuit_16-3.0.0-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 biscuit_16 biscuit_16-3.0.0-1PGDG.rhel10.2.x86_64.rpm pgdg 3.0.0 100.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/biscuit_16-3.0.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 biscuit_16 biscuit_16-3.0.0-1PGDG.rhel10.1.x86_64.rpm pgdg 3.0.0 100.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/biscuit_16-3.0.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 biscuit_16 biscuit_16-2.4.0-1PGDG.rhel10.2.x86_64.rpm pgdg 2.4.0 64.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/biscuit_16-2.4.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 biscuit_16 biscuit_16-2.4.0-1PGDG.rhel10.1.x86_64.rpm pgdg 2.4.0 64.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/biscuit_16-2.4.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 biscuit_16 biscuit_16-2.2.2-1PGDG.rhel10.2.x86_64.rpm pgdg 2.2.2 68.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/biscuit_16-2.2.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 biscuit_16 biscuit_16-2.2.2-1PGDG.rhel10.1.x86_64.rpm pgdg 2.2.2 68.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/biscuit_16-2.2.2-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 biscuit_16 biscuit_16-2.2.2-1PGDG.rhel10.0.x86_64.rpm pgdg 2.2.2 68.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/biscuit_16-2.2.2-1PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 16 biscuit_16 biscuit_16-3.1.1-1PGSTY.el10.aarch64.rpm pigsty 3.1.1 262.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/biscuit_16-3.1.1-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 16 biscuit_16 biscuit_16-3.0.0-2PGDG.rhel10.3.aarch64.rpm pgdg 3.0.0 96.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/biscuit_16-3.0.0-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 biscuit_16 biscuit_16-3.0.0-2PGDG.rhel10.2.aarch64.rpm pgdg 3.0.0 96.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/biscuit_16-3.0.0-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 biscuit_16 biscuit_16-3.0.0-2PGDG.rhel10.1.aarch64.rpm pgdg 3.0.0 96.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/biscuit_16-3.0.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 biscuit_16 biscuit_16-3.0.0-1PGDG.rhel10.2.aarch64.rpm pgdg 3.0.0 96.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/biscuit_16-3.0.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 biscuit_16 biscuit_16-3.0.0-1PGDG.rhel10.1.aarch64.rpm pgdg 3.0.0 96.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/biscuit_16-3.0.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 biscuit_16 biscuit_16-2.4.0-1PGDG.rhel10.2.aarch64.rpm pgdg 2.4.0 63.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/biscuit_16-2.4.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 biscuit_16 biscuit_16-2.4.0-1PGDG.rhel10.1.aarch64.rpm pgdg 2.4.0 63.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/biscuit_16-2.4.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 biscuit_16 biscuit_16-2.2.2-1PGDG.rhel10.2.aarch64.rpm pgdg 2.2.2 64.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/biscuit_16-2.2.2-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 biscuit_16 biscuit_16-2.2.2-1PGDG.rhel10.1.aarch64.rpm pgdg 2.2.2 64.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/biscuit_16-2.2.2-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 biscuit_16 biscuit_16-2.2.2-1PGDG.rhel10.0.aarch64.rpm pgdg 2.2.2 64.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/biscuit_16-2.2.2-1PGDG.rhel10.0.aarch64.rpm
@@ -243,7 +349,7 @@ apt install -y postgresql-16-biscuit   # PG 16
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION biscuit CASCADE;  -- 依赖: plpgsql
+CREATE EXTENSION "biscuit" CASCADE;  -- 依赖: plpgsql
 ```
 
 ## 用法

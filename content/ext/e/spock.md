@@ -45,9 +45,9 @@ weight: 9570
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#etl) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `5.0.15` | {{< pgvers "18,17,16,15" >}} | `spock` | - |
-| [**RPM**](/ext/rpm#etl) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `18.7` | {{< pgvers "18,17,16,15" >}} | `pgedge-$v` | - |
-| [**DEB**](/ext/deb#etl) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `18.7` | {{< pgvers "18,17,16,15" >}} | `pgedge-$v` | - |
+| [**EXT**](/ext/list#etl) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `5.0.15` | {{< pgvers "19,18,17,16,15" >}} | `spock` | - |
+| [**RPM**](/ext/rpm#etl) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `19.0` | {{< pgvers "19,18,17,16,15" >}} | `pgedge-$v` | - |
+| [**DEB**](/ext/deb#etl) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `19.0` | {{< pgvers "19,18,17,16,15" >}} | `pgedge-$v` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,20 +55,34 @@ weight: 9570
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | AVAIL PIGSTY 17.11 1 | AVAIL PIGSTY 16.15 1 | AVAIL PIGSTY 15.19 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.6 1 | AVAIL PIGSTY 17.11 1 | AVAIL PIGSTY 16.15 1 | AVAIL PIGSTY 15.19 1 |
-| el9.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
-| el9.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
-| el10.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
-| el10.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
-| d12.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
-| d12.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
-| d13.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
-| d13.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
-| u22.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
-| u22.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
-| u24.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
-| u24.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
-| u26.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
-| u26.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| el9.x86_64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| el9.aarch64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| el10.x86_64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| el10.aarch64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| d12.x86_64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| d12.aarch64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| d13.x86_64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| d13.aarch64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| u22.x86_64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| u22.aarch64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| u24.x86_64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| u24.aarch64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| u26.x86_64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+| u26.aarch64 | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | AVAIL PIGSTY 17.12 1 | AVAIL PIGSTY 16.16 1 | AVAIL PIGSTY 15.20 1 |
+@ el9.x86_64 19 pgedge-19 pgedge-19-19.0-1PGSTY.el9.x86_64.rpm pigsty 19.0 23.4MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgedge-19-19.0-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pgedge-19 pgedge-19-19.0-1PGSTY.el9.aarch64.rpm pigsty 19.0 23.0MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgedge-19-19.0-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pgedge-19 pgedge-19-19.0-1PGSTY.el10.x86_64.rpm pigsty 19.0 23.4MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgedge-19-19.0-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pgedge-19 pgedge-19-19.0-1PGSTY.el10.aarch64.rpm pigsty 19.0 23.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgedge-19-19.0-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 pgedge-19 pgedge-19_19.0-1PGSTY~bookworm_amd64.deb pigsty 19.0 23.2MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgedge-19/pgedge-19_19.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 pgedge-19 pgedge-19_19.0-1PGSTY~bookworm_arm64.deb pigsty 19.0 22.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgedge-19/pgedge-19_19.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 pgedge-19 pgedge-19_19.0-1PGSTY~trixie_amd64.deb pigsty 19.0 21.1MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgedge-19/pgedge-19_19.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 pgedge-19 pgedge-19_19.0-1PGSTY~trixie_arm64.deb pigsty 19.0 20.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgedge-19/pgedge-19_19.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 pgedge-19 pgedge-19_19.0-1PGSTY~jammy_amd64.deb pigsty 19.0 25.2MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgedge-19/pgedge-19_19.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 pgedge-19 pgedge-19_19.0-1PGSTY~jammy_arm64.deb pigsty 19.0 24.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgedge-19/pgedge-19_19.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 pgedge-19 pgedge-19_19.0-1PGSTY~noble_amd64.deb pigsty 19.0 23.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgedge-19/pgedge-19_19.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 pgedge-19 pgedge-19_19.0-1PGSTY~noble_arm64.deb pigsty 19.0 23.0MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgedge-19/pgedge-19_19.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 pgedge-19 pgedge-19_19.0-1PGSTY~resolute_amd64.deb pigsty 19.0 22.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgedge-19/pgedge-19_19.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 pgedge-19 pgedge-19_19.0-1PGSTY~resolute_arm64.deb pigsty 19.0 22.5MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgedge-19/pgedge-19_19.0-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pgedge-18 pgedge-18-18.6-3PGSTY.el8.x86_64.rpm pigsty 18.6 12.6MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgedge-18-18.6-3PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pgedge-18 pgedge-18-18.6-3PGSTY.el8.aarch64.rpm pigsty 18.6 12.2MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgedge-18-18.6-3PGSTY.el8.aarch64.rpm
 @ el9.x86_64 18 pgedge-18 pgedge-18-18.7-2PGSTY.el9.x86_64.rpm pigsty 18.7 22.4MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgedge-18-18.7-2PGSTY.el9.x86_64.rpm
@@ -87,10 +101,10 @@ weight: 9570
 @ u26.aarch64 18 pgedge-18 pgedge-18_18.7-2PGSTY~resolute_arm64.deb pigsty 18.7 21.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgedge-18/pgedge-18_18.7-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pgedge-17 pgedge-17-17.11-3PGSTY.el8.x86_64.rpm pigsty 17.11 12.2MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgedge-17-17.11-3PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pgedge-17 pgedge-17-17.11-3PGSTY.el8.aarch64.rpm pigsty 17.11 11.7MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgedge-17-17.11-3PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pgedge-17 pgedge-17-17.12-2PGSTY.el9.x86_64.rpm pigsty 17.12 21.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgedge-17-17.12-2PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pgedge-17 pgedge-17-17.12-2PGSTY.el9.aarch64.rpm pigsty 17.12 21.4MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgedge-17-17.12-2PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pgedge-17 pgedge-17-17.12-2PGSTY.el10.x86_64.rpm pigsty 17.12 21.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgedge-17-17.12-2PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pgedge-17 pgedge-17-17.12-2PGSTY.el10.aarch64.rpm pigsty 17.12 21.5MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgedge-17-17.12-2PGSTY.el10.aarch64.rpm
+@ el9.x86_64 17 pgedge-17 pgedge-17-17.12-3PGSTY.el9.x86_64.rpm pigsty 17.12 21.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgedge-17-17.12-3PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pgedge-17 pgedge-17-17.12-3PGSTY.el9.aarch64.rpm pigsty 17.12 21.4MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgedge-17-17.12-3PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pgedge-17 pgedge-17-17.12-3PGSTY.el10.x86_64.rpm pigsty 17.12 21.7MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgedge-17-17.12-3PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pgedge-17 pgedge-17-17.12-3PGSTY.el10.aarch64.rpm pigsty 17.12 21.4MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgedge-17-17.12-3PGSTY.el10.aarch64.rpm
 @ d12.x86_64 17 pgedge-17 pgedge-17_17.12-2PGSTY~bookworm_amd64.deb pigsty 17.12 21.5MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgedge-17/pgedge-17_17.12-2PGSTY~bookworm_amd64.deb
 @ d12.aarch64 17 pgedge-17 pgedge-17_17.12-2PGSTY~bookworm_arm64.deb pigsty 17.12 21.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgedge-17/pgedge-17_17.12-2PGSTY~bookworm_arm64.deb
 @ d13.x86_64 17 pgedge-17 pgedge-17_17.12-2PGSTY~trixie_amd64.deb pigsty 17.12 19.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgedge-17/pgedge-17_17.12-2PGSTY~trixie_amd64.deb
@@ -159,6 +173,7 @@ pig install spock
 ```
 
 ```bash {tab="pig" value="pig"}
+pig ext install -y spock -v 19  # PG 19
 pig ext install -y spock -v 18  # PG 18
 pig ext install -y spock -v 17  # PG 17
 pig ext install -y spock -v 16  # PG 16
@@ -166,6 +181,7 @@ pig ext install -y spock -v 15  # PG 15
 ```
 
 ```bash {tab="dnf" value="dnf"}
+dnf install -y pgedge-19       # PG 19
 dnf install -y pgedge-18       # PG 18
 dnf install -y pgedge-17       # PG 17
 dnf install -y pgedge-16       # PG 16
@@ -173,6 +189,7 @@ dnf install -y pgedge-15       # PG 15
 ```
 
 ```bash {tab="apt" value="apt"}
+apt install -y pgedge-19   # PG 19
 apt install -y pgedge-18   # PG 18
 apt install -y pgedge-17   # PG 17
 apt install -y pgedge-16   # PG 16
@@ -183,14 +200,14 @@ apt install -y pgedge-15   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'spock';
+shared_preload_libraries = 'spock'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION spock;
+CREATE EXTENSION "spock";
 ```
 
 ## 用法

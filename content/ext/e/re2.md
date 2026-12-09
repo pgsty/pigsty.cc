@@ -181,7 +181,7 @@ apt install -y postgresql-16-re2   # PG 16
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION re2;
+CREATE EXTENSION "re2";
 ```
 
 ## 用法

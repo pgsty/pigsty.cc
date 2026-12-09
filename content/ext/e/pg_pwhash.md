@@ -50,10 +50,10 @@ weight: 7330
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.0 4 | AVAIL PGDG 1.0 4 | AVAIL PGDG 1.0 4 | AVAIL PGDG 1.0 4 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.0 4 | AVAIL PGDG 1.0 4 | AVAIL PGDG 1.0 4 | AVAIL PGDG 1.0 4 |
-| el9.x86_64 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 |
-| el9.aarch64 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 |
-| el10.x86_64 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 1 |
-| el10.aarch64 | AVAIL PGDG 1.0 1 | AVAIL PGDG 1.0 7 | AVAIL PGDG 1.0 7 | AVAIL PGDG 1.0 7 | AVAIL PGDG 1.0 7 |
+| el9.x86_64 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 10 | AVAIL PGDG 1.0 10 | AVAIL PGDG 1.0 10 | AVAIL PGDG 1.0 10 |
+| el9.aarch64 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 10 | AVAIL PGDG 1.0 10 | AVAIL PGDG 1.0 10 | AVAIL PGDG 1.0 10 |
+| el10.x86_64 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 10 | AVAIL PGDG 1.0 10 | AVAIL PGDG 1.0 10 | AVAIL PGDG 1.0 10 |
+| el10.aarch64 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 10 | AVAIL PGDG 1.0 10 | AVAIL PGDG 1.0 10 | AVAIL PGDG 1.0 10 |
 | d12.x86_64 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 3 |
 | d12.aarch64 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 3 |
 | d13.x86_64 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 3 |
@@ -65,9 +65,17 @@ weight: 7330
 | u26.x86_64 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 3 |
 | u26.aarch64 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 3 |
 @ el9.x86_64 19 pg_pwhash_19 pg_pwhash_19-1.0-6PGDG.rhel9.9.x86_64.rpm pgdg 1.0 34.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_pwhash_19-1.0-6PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 pg_pwhash_19 pg_pwhash_19-1.0-6PGDG.rhel9.8.x86_64.rpm pgdg 1.0 34.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_pwhash_19-1.0-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 pg_pwhash_19 pg_pwhash_19-1.0-6PGDG.rhel9.7.x86_64.rpm pgdg 1.0 34.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_pwhash_19-1.0-6PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 pg_pwhash_19 pg_pwhash_19-1.0-6PGDG.rhel9.9.aarch64.rpm pgdg 1.0 33.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_pwhash_19-1.0-6PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 pg_pwhash_19 pg_pwhash_19-1.0-6PGDG.rhel9.8.aarch64.rpm pgdg 1.0 33.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_pwhash_19-1.0-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 pg_pwhash_19 pg_pwhash_19-1.0-6PGDG.rhel9.7.aarch64.rpm pgdg 1.0 33.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_pwhash_19-1.0-6PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 pg_pwhash_19 pg_pwhash_19-1.0-6PGDG.rhel10.3.x86_64.rpm pgdg 1.0 34.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_pwhash_19-1.0-6PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 pg_pwhash_19 pg_pwhash_19-1.0-6PGDG.rhel10.2.x86_64.rpm pgdg 1.0 34.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_pwhash_19-1.0-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 pg_pwhash_19 pg_pwhash_19-1.0-6PGDG.rhel10.1.x86_64.rpm pgdg 1.0 34.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_pwhash_19-1.0-6PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 pg_pwhash_19 pg_pwhash_19-1.0-6PGDG.rhel10.3.aarch64.rpm pgdg 1.0 33.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_pwhash_19-1.0-6PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 pg_pwhash_19 pg_pwhash_19-1.0-6PGDG.rhel10.2.aarch64.rpm pgdg 1.0 33.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_pwhash_19-1.0-6PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 pg_pwhash_19 pg_pwhash_19-1.0-6PGDG.rhel10.1.aarch64.rpm pgdg 1.0 33.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_pwhash_19-1.0-6PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-pg-pwhash postgresql-19-pg-pwhash_1.0-3.pgdg12+1_amd64.deb pgdg 1.0 56.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-pwhash/postgresql-19-pg-pwhash_1.0-3.pgdg12+1_amd64.deb
 @ d12.x86_64 19 postgresql-19-pg-pwhash postgresql-19-pg-pwhash_1.0-2.pgdg12+4_amd64.deb pgdg 1.0 56.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-pwhash/postgresql-19-pg-pwhash_1.0-2.pgdg12+4_amd64.deb
 @ d12.x86_64 19 postgresql-19-pg-pwhash postgresql-19-pg-pwhash_1.0-2.pgdg12+3_amd64.deb pgdg 1.0 56.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-pwhash/postgresql-19-pg-pwhash_1.0-2.pgdg12+3_amd64.deb
@@ -107,12 +115,42 @@ weight: 7330
 @ el8.aarch64 18 pg_pwhash_18 pg_pwhash_18-1.0-4PGDG.rhel8.10.aarch64.rpm pgdg 1.0 31.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_pwhash_18-1.0-4PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pg_pwhash_18 pg_pwhash_18-1.0-1PGDG.rhel8.10.aarch64.rpm pgdg 1.0 30.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_pwhash_18-1.0-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 18 pg_pwhash_18 pg_pwhash_18-1.0-6PGDG.rhel9.9.x86_64.rpm pgdg 1.0 34.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_pwhash_18-1.0-6PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pg_pwhash_18 pg_pwhash_18-1.0-6PGDG.rhel9.8.x86_64.rpm pgdg 1.0 34.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_pwhash_18-1.0-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_pwhash_18 pg_pwhash_18-1.0-6PGDG.rhel9.7.x86_64.rpm pgdg 1.0 34.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_pwhash_18-1.0-6PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_pwhash_18 pg_pwhash_18-1.0-5PGDG.rhel9.8.x86_64.rpm pgdg 1.0 34.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_pwhash_18-1.0-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_pwhash_18 pg_pwhash_18-1.0-5PGDG.rhel9.7.x86_64.rpm pgdg 1.0 34.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_pwhash_18-1.0-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_pwhash_18 pg_pwhash_18-1.0-4PGDG.rhel9.8.x86_64.rpm pgdg 1.0 33.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_pwhash_18-1.0-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_pwhash_18 pg_pwhash_18-1.0-4PGDG.rhel9.7.x86_64.rpm pgdg 1.0 33.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_pwhash_18-1.0-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_pwhash_18 pg_pwhash_18-1.0-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_pwhash_18-1.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_pwhash_18 pg_pwhash_18-1.0-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_pwhash_18-1.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_pwhash_18 pg_pwhash_18-1.0-1PGDG.rhel9.6.x86_64.rpm pgdg 1.0 33.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_pwhash_18-1.0-1PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 18 pg_pwhash_18 pg_pwhash_18-1.0-6PGDG.rhel9.9.aarch64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_pwhash_18-1.0-6PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pg_pwhash_18 pg_pwhash_18-1.0-6PGDG.rhel9.8.aarch64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_pwhash_18-1.0-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_pwhash_18 pg_pwhash_18-1.0-6PGDG.rhel9.7.aarch64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_pwhash_18-1.0-6PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_pwhash_18 pg_pwhash_18-1.0-5PGDG.rhel9.8.aarch64.rpm pgdg 1.0 32.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_pwhash_18-1.0-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_pwhash_18 pg_pwhash_18-1.0-5PGDG.rhel9.7.aarch64.rpm pgdg 1.0 32.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_pwhash_18-1.0-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_pwhash_18 pg_pwhash_18-1.0-4PGDG.rhel9.8.aarch64.rpm pgdg 1.0 32.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_pwhash_18-1.0-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_pwhash_18 pg_pwhash_18-1.0-4PGDG.rhel9.7.aarch64.rpm pgdg 1.0 32.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_pwhash_18-1.0-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_pwhash_18 pg_pwhash_18-1.0-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_pwhash_18-1.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_pwhash_18 pg_pwhash_18-1.0-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_pwhash_18-1.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_pwhash_18 pg_pwhash_18-1.0-1PGDG.rhel9.6.aarch64.rpm pgdg 1.0 31.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_pwhash_18-1.0-1PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 18 pg_pwhash_18 pg_pwhash_18-1.0-6PGDG.rhel10.3.x86_64.rpm pgdg 1.0 34.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_pwhash_18-1.0-6PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pg_pwhash_18 pg_pwhash_18-1.0-6PGDG.rhel10.2.x86_64.rpm pgdg 1.0 34.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_pwhash_18-1.0-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_pwhash_18 pg_pwhash_18-1.0-6PGDG.rhel10.1.x86_64.rpm pgdg 1.0 34.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_pwhash_18-1.0-6PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_pwhash_18 pg_pwhash_18-1.0-5PGDG.rhel10.2.x86_64.rpm pgdg 1.0 34.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_pwhash_18-1.0-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_pwhash_18 pg_pwhash_18-1.0-5PGDG.rhel10.1.x86_64.rpm pgdg 1.0 34.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_pwhash_18-1.0-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_pwhash_18 pg_pwhash_18-1.0-4PGDG.rhel10.2.x86_64.rpm pgdg 1.0 34.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_pwhash_18-1.0-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_pwhash_18 pg_pwhash_18-1.0-4PGDG.rhel10.1.x86_64.rpm pgdg 1.0 34.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_pwhash_18-1.0-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_pwhash_18 pg_pwhash_18-1.0-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_pwhash_18-1.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_pwhash_18 pg_pwhash_18-1.0-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_pwhash_18-1.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_pwhash_18 pg_pwhash_18-1.0-1PGDG.rhel10.0.x86_64.rpm pgdg 1.0 33.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_pwhash_18-1.0-1PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 18 pg_pwhash_18 pg_pwhash_18-1.0-6PGDG.rhel10.3.aarch64.rpm pgdg 1.0 33.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_pwhash_18-1.0-6PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pg_pwhash_18 pg_pwhash_18-1.0-6PGDG.rhel10.2.aarch64.rpm pgdg 1.0 33.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_pwhash_18-1.0-6PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_pwhash_18 pg_pwhash_18-1.0-6PGDG.rhel10.1.aarch64.rpm pgdg 1.0 33.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_pwhash_18-1.0-6PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_pwhash_18 pg_pwhash_18-1.0-5PGDG.rhel10.2.aarch64.rpm pgdg 1.0 33.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_pwhash_18-1.0-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_pwhash_18 pg_pwhash_18-1.0-5PGDG.rhel10.1.aarch64.rpm pgdg 1.0 33.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_pwhash_18-1.0-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_pwhash_18 pg_pwhash_18-1.0-4PGDG.rhel10.2.aarch64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_pwhash_18-1.0-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_pwhash_18 pg_pwhash_18-1.0-4PGDG.rhel10.1.aarch64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_pwhash_18-1.0-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_pwhash_18 pg_pwhash_18-1.0-1PGDG.rhel10.2.aarch64.rpm pgdg 1.0 31.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_pwhash_18-1.0-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pg_pwhash_18 pg_pwhash_18-1.0-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0 31.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_pwhash_18-1.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_pwhash_18 pg_pwhash_18-1.0-1PGDG.rhel10.0.aarch64.rpm pgdg 1.0 31.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_pwhash_18-1.0-1PGDG.rhel10.0.aarch64.rpm
@@ -155,12 +193,42 @@ weight: 7330
 @ el8.aarch64 17 pg_pwhash_17 pg_pwhash_17-1.0-4PGDG.rhel8.10.aarch64.rpm pgdg 1.0 31.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_pwhash_17-1.0-4PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 pg_pwhash_17 pg_pwhash_17-1.0-1PGDG.rhel8.10.aarch64.rpm pgdg 1.0 30.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_pwhash_17-1.0-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 17 pg_pwhash_17 pg_pwhash_17-1.0-6PGDG.rhel9.9.x86_64.rpm pgdg 1.0 34.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_pwhash_17-1.0-6PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pg_pwhash_17 pg_pwhash_17-1.0-6PGDG.rhel9.8.x86_64.rpm pgdg 1.0 34.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_pwhash_17-1.0-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_pwhash_17 pg_pwhash_17-1.0-6PGDG.rhel9.7.x86_64.rpm pgdg 1.0 34.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_pwhash_17-1.0-6PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_pwhash_17 pg_pwhash_17-1.0-5PGDG.rhel9.8.x86_64.rpm pgdg 1.0 34.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_pwhash_17-1.0-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_pwhash_17 pg_pwhash_17-1.0-5PGDG.rhel9.7.x86_64.rpm pgdg 1.0 34.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_pwhash_17-1.0-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_pwhash_17 pg_pwhash_17-1.0-4PGDG.rhel9.8.x86_64.rpm pgdg 1.0 33.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_pwhash_17-1.0-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_pwhash_17 pg_pwhash_17-1.0-4PGDG.rhel9.7.x86_64.rpm pgdg 1.0 33.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_pwhash_17-1.0-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_pwhash_17 pg_pwhash_17-1.0-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_pwhash_17-1.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_pwhash_17 pg_pwhash_17-1.0-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_pwhash_17-1.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_pwhash_17 pg_pwhash_17-1.0-1PGDG.rhel9.6.x86_64.rpm pgdg 1.0 33.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_pwhash_17-1.0-1PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 17 pg_pwhash_17 pg_pwhash_17-1.0-6PGDG.rhel9.9.aarch64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_pwhash_17-1.0-6PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pg_pwhash_17 pg_pwhash_17-1.0-6PGDG.rhel9.8.aarch64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_pwhash_17-1.0-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_pwhash_17 pg_pwhash_17-1.0-6PGDG.rhel9.7.aarch64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_pwhash_17-1.0-6PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_pwhash_17 pg_pwhash_17-1.0-5PGDG.rhel9.8.aarch64.rpm pgdg 1.0 32.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_pwhash_17-1.0-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_pwhash_17 pg_pwhash_17-1.0-5PGDG.rhel9.7.aarch64.rpm pgdg 1.0 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_pwhash_17-1.0-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_pwhash_17 pg_pwhash_17-1.0-4PGDG.rhel9.8.aarch64.rpm pgdg 1.0 32.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_pwhash_17-1.0-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_pwhash_17 pg_pwhash_17-1.0-4PGDG.rhel9.7.aarch64.rpm pgdg 1.0 32.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_pwhash_17-1.0-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_pwhash_17 pg_pwhash_17-1.0-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_pwhash_17-1.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_pwhash_17 pg_pwhash_17-1.0-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_pwhash_17-1.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_pwhash_17 pg_pwhash_17-1.0-1PGDG.rhel9.6.aarch64.rpm pgdg 1.0 31.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_pwhash_17-1.0-1PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 17 pg_pwhash_17 pg_pwhash_17-1.0-6PGDG.rhel10.3.x86_64.rpm pgdg 1.0 34.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_pwhash_17-1.0-6PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pg_pwhash_17 pg_pwhash_17-1.0-6PGDG.rhel10.2.x86_64.rpm pgdg 1.0 34.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_pwhash_17-1.0-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_pwhash_17 pg_pwhash_17-1.0-6PGDG.rhel10.1.x86_64.rpm pgdg 1.0 34.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_pwhash_17-1.0-6PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_pwhash_17 pg_pwhash_17-1.0-5PGDG.rhel10.2.x86_64.rpm pgdg 1.0 34.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_pwhash_17-1.0-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_pwhash_17 pg_pwhash_17-1.0-5PGDG.rhel10.1.x86_64.rpm pgdg 1.0 34.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_pwhash_17-1.0-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_pwhash_17 pg_pwhash_17-1.0-4PGDG.rhel10.2.x86_64.rpm pgdg 1.0 34.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_pwhash_17-1.0-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_pwhash_17 pg_pwhash_17-1.0-4PGDG.rhel10.1.x86_64.rpm pgdg 1.0 34.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_pwhash_17-1.0-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_pwhash_17 pg_pwhash_17-1.0-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_pwhash_17-1.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_pwhash_17 pg_pwhash_17-1.0-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_pwhash_17-1.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_pwhash_17 pg_pwhash_17-1.0-1PGDG.rhel10.0.x86_64.rpm pgdg 1.0 33.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_pwhash_17-1.0-1PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 17 pg_pwhash_17 pg_pwhash_17-1.0-6PGDG.rhel10.3.aarch64.rpm pgdg 1.0 33.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_pwhash_17-1.0-6PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pg_pwhash_17 pg_pwhash_17-1.0-6PGDG.rhel10.2.aarch64.rpm pgdg 1.0 33.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_pwhash_17-1.0-6PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_pwhash_17 pg_pwhash_17-1.0-6PGDG.rhel10.1.aarch64.rpm pgdg 1.0 33.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_pwhash_17-1.0-6PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_pwhash_17 pg_pwhash_17-1.0-5PGDG.rhel10.2.aarch64.rpm pgdg 1.0 33.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_pwhash_17-1.0-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_pwhash_17 pg_pwhash_17-1.0-5PGDG.rhel10.1.aarch64.rpm pgdg 1.0 33.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_pwhash_17-1.0-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_pwhash_17 pg_pwhash_17-1.0-4PGDG.rhel10.2.aarch64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_pwhash_17-1.0-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_pwhash_17 pg_pwhash_17-1.0-4PGDG.rhel10.1.aarch64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_pwhash_17-1.0-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_pwhash_17 pg_pwhash_17-1.0-1PGDG.rhel10.2.aarch64.rpm pgdg 1.0 31.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_pwhash_17-1.0-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pg_pwhash_17 pg_pwhash_17-1.0-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0 31.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_pwhash_17-1.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_pwhash_17 pg_pwhash_17-1.0-1PGDG.rhel10.0.aarch64.rpm pgdg 1.0 31.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_pwhash_17-1.0-1PGDG.rhel10.0.aarch64.rpm
@@ -203,12 +271,42 @@ weight: 7330
 @ el8.aarch64 16 pg_pwhash_16 pg_pwhash_16-1.0-4PGDG.rhel8.10.aarch64.rpm pgdg 1.0 31.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_pwhash_16-1.0-4PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 pg_pwhash_16 pg_pwhash_16-1.0-1PGDG.rhel8.10.aarch64.rpm pgdg 1.0 30.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_pwhash_16-1.0-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 16 pg_pwhash_16 pg_pwhash_16-1.0-6PGDG.rhel9.9.x86_64.rpm pgdg 1.0 34.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_pwhash_16-1.0-6PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pg_pwhash_16 pg_pwhash_16-1.0-6PGDG.rhel9.8.x86_64.rpm pgdg 1.0 34.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_pwhash_16-1.0-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_pwhash_16 pg_pwhash_16-1.0-6PGDG.rhel9.7.x86_64.rpm pgdg 1.0 34.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_pwhash_16-1.0-6PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_pwhash_16 pg_pwhash_16-1.0-5PGDG.rhel9.8.x86_64.rpm pgdg 1.0 34.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_pwhash_16-1.0-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_pwhash_16 pg_pwhash_16-1.0-5PGDG.rhel9.7.x86_64.rpm pgdg 1.0 34.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_pwhash_16-1.0-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_pwhash_16 pg_pwhash_16-1.0-4PGDG.rhel9.8.x86_64.rpm pgdg 1.0 33.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_pwhash_16-1.0-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_pwhash_16 pg_pwhash_16-1.0-4PGDG.rhel9.7.x86_64.rpm pgdg 1.0 33.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_pwhash_16-1.0-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_pwhash_16 pg_pwhash_16-1.0-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_pwhash_16-1.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_pwhash_16 pg_pwhash_16-1.0-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0 32.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_pwhash_16-1.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_pwhash_16 pg_pwhash_16-1.0-1PGDG.rhel9.6.x86_64.rpm pgdg 1.0 33.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_pwhash_16-1.0-1PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 16 pg_pwhash_16 pg_pwhash_16-1.0-6PGDG.rhel9.9.aarch64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_pwhash_16-1.0-6PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pg_pwhash_16 pg_pwhash_16-1.0-6PGDG.rhel9.8.aarch64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_pwhash_16-1.0-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_pwhash_16 pg_pwhash_16-1.0-6PGDG.rhel9.7.aarch64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_pwhash_16-1.0-6PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_pwhash_16 pg_pwhash_16-1.0-5PGDG.rhel9.8.aarch64.rpm pgdg 1.0 32.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_pwhash_16-1.0-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_pwhash_16 pg_pwhash_16-1.0-5PGDG.rhel9.7.aarch64.rpm pgdg 1.0 32.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_pwhash_16-1.0-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_pwhash_16 pg_pwhash_16-1.0-4PGDG.rhel9.8.aarch64.rpm pgdg 1.0 32.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_pwhash_16-1.0-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_pwhash_16 pg_pwhash_16-1.0-4PGDG.rhel9.7.aarch64.rpm pgdg 1.0 32.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_pwhash_16-1.0-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_pwhash_16 pg_pwhash_16-1.0-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_pwhash_16-1.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_pwhash_16 pg_pwhash_16-1.0-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_pwhash_16-1.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_pwhash_16 pg_pwhash_16-1.0-1PGDG.rhel9.6.aarch64.rpm pgdg 1.0 31.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_pwhash_16-1.0-1PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 16 pg_pwhash_16 pg_pwhash_16-1.0-6PGDG.rhel10.3.x86_64.rpm pgdg 1.0 34.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_pwhash_16-1.0-6PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pg_pwhash_16 pg_pwhash_16-1.0-6PGDG.rhel10.2.x86_64.rpm pgdg 1.0 34.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_pwhash_16-1.0-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_pwhash_16 pg_pwhash_16-1.0-6PGDG.rhel10.1.x86_64.rpm pgdg 1.0 34.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_pwhash_16-1.0-6PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_pwhash_16 pg_pwhash_16-1.0-5PGDG.rhel10.2.x86_64.rpm pgdg 1.0 34.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_pwhash_16-1.0-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_pwhash_16 pg_pwhash_16-1.0-5PGDG.rhel10.1.x86_64.rpm pgdg 1.0 34.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_pwhash_16-1.0-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_pwhash_16 pg_pwhash_16-1.0-4PGDG.rhel10.2.x86_64.rpm pgdg 1.0 34.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_pwhash_16-1.0-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_pwhash_16 pg_pwhash_16-1.0-4PGDG.rhel10.1.x86_64.rpm pgdg 1.0 34.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_pwhash_16-1.0-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_pwhash_16 pg_pwhash_16-1.0-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_pwhash_16-1.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_pwhash_16 pg_pwhash_16-1.0-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_pwhash_16-1.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_pwhash_16 pg_pwhash_16-1.0-1PGDG.rhel10.0.x86_64.rpm pgdg 1.0 33.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_pwhash_16-1.0-1PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 16 pg_pwhash_16 pg_pwhash_16-1.0-6PGDG.rhel10.3.aarch64.rpm pgdg 1.0 33.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_pwhash_16-1.0-6PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pg_pwhash_16 pg_pwhash_16-1.0-6PGDG.rhel10.2.aarch64.rpm pgdg 1.0 33.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_pwhash_16-1.0-6PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_pwhash_16 pg_pwhash_16-1.0-6PGDG.rhel10.1.aarch64.rpm pgdg 1.0 33.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_pwhash_16-1.0-6PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_pwhash_16 pg_pwhash_16-1.0-5PGDG.rhel10.2.aarch64.rpm pgdg 1.0 33.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_pwhash_16-1.0-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_pwhash_16 pg_pwhash_16-1.0-5PGDG.rhel10.1.aarch64.rpm pgdg 1.0 33.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_pwhash_16-1.0-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_pwhash_16 pg_pwhash_16-1.0-4PGDG.rhel10.2.aarch64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_pwhash_16-1.0-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_pwhash_16 pg_pwhash_16-1.0-4PGDG.rhel10.1.aarch64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_pwhash_16-1.0-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_pwhash_16 pg_pwhash_16-1.0-1PGDG.rhel10.2.aarch64.rpm pgdg 1.0 31.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_pwhash_16-1.0-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pg_pwhash_16 pg_pwhash_16-1.0-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0 31.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_pwhash_16-1.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_pwhash_16 pg_pwhash_16-1.0-1PGDG.rhel10.0.aarch64.rpm pgdg 1.0 31.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_pwhash_16-1.0-1PGDG.rhel10.0.aarch64.rpm
@@ -251,12 +349,42 @@ weight: 7330
 @ el8.aarch64 15 pg_pwhash_15 pg_pwhash_15-1.0-4PGDG.rhel8.10.aarch64.rpm pgdg 1.0 31.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_pwhash_15-1.0-4PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 pg_pwhash_15 pg_pwhash_15-1.0-1PGDG.rhel8.10.aarch64.rpm pgdg 1.0 30.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_pwhash_15-1.0-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 15 pg_pwhash_15 pg_pwhash_15-1.0-6PGDG.rhel9.9.x86_64.rpm pgdg 1.0 34.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_pwhash_15-1.0-6PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pg_pwhash_15 pg_pwhash_15-1.0-6PGDG.rhel9.8.x86_64.rpm pgdg 1.0 34.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_pwhash_15-1.0-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_pwhash_15 pg_pwhash_15-1.0-6PGDG.rhel9.7.x86_64.rpm pgdg 1.0 34.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_pwhash_15-1.0-6PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_pwhash_15 pg_pwhash_15-1.0-5PGDG.rhel9.8.x86_64.rpm pgdg 1.0 34.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_pwhash_15-1.0-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_pwhash_15 pg_pwhash_15-1.0-5PGDG.rhel9.7.x86_64.rpm pgdg 1.0 34.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_pwhash_15-1.0-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_pwhash_15 pg_pwhash_15-1.0-4PGDG.rhel9.8.x86_64.rpm pgdg 1.0 33.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_pwhash_15-1.0-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_pwhash_15 pg_pwhash_15-1.0-4PGDG.rhel9.7.x86_64.rpm pgdg 1.0 33.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_pwhash_15-1.0-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_pwhash_15 pg_pwhash_15-1.0-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_pwhash_15-1.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_pwhash_15 pg_pwhash_15-1.0-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_pwhash_15-1.0-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_pwhash_15 pg_pwhash_15-1.0-1PGDG.rhel9.6.x86_64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_pwhash_15-1.0-1PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 15 pg_pwhash_15 pg_pwhash_15-1.0-6PGDG.rhel9.9.aarch64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_pwhash_15-1.0-6PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pg_pwhash_15 pg_pwhash_15-1.0-6PGDG.rhel9.8.aarch64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_pwhash_15-1.0-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_pwhash_15 pg_pwhash_15-1.0-6PGDG.rhel9.7.aarch64.rpm pgdg 1.0 33.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_pwhash_15-1.0-6PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_pwhash_15 pg_pwhash_15-1.0-5PGDG.rhel9.8.aarch64.rpm pgdg 1.0 32.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_pwhash_15-1.0-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_pwhash_15 pg_pwhash_15-1.0-5PGDG.rhel9.7.aarch64.rpm pgdg 1.0 32.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_pwhash_15-1.0-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_pwhash_15 pg_pwhash_15-1.0-4PGDG.rhel9.8.aarch64.rpm pgdg 1.0 32.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_pwhash_15-1.0-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_pwhash_15 pg_pwhash_15-1.0-4PGDG.rhel9.7.aarch64.rpm pgdg 1.0 32.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_pwhash_15-1.0-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_pwhash_15 pg_pwhash_15-1.0-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_pwhash_15-1.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_pwhash_15 pg_pwhash_15-1.0-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0 31.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_pwhash_15-1.0-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_pwhash_15 pg_pwhash_15-1.0-1PGDG.rhel9.6.aarch64.rpm pgdg 1.0 31.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_pwhash_15-1.0-1PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 15 pg_pwhash_15 pg_pwhash_15-1.0-6PGDG.rhel10.3.x86_64.rpm pgdg 1.0 34.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_pwhash_15-1.0-6PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pg_pwhash_15 pg_pwhash_15-1.0-6PGDG.rhel10.2.x86_64.rpm pgdg 1.0 34.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_pwhash_15-1.0-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_pwhash_15 pg_pwhash_15-1.0-6PGDG.rhel10.1.x86_64.rpm pgdg 1.0 34.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_pwhash_15-1.0-6PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_pwhash_15 pg_pwhash_15-1.0-5PGDG.rhel10.2.x86_64.rpm pgdg 1.0 34.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_pwhash_15-1.0-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_pwhash_15 pg_pwhash_15-1.0-5PGDG.rhel10.1.x86_64.rpm pgdg 1.0 34.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_pwhash_15-1.0-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_pwhash_15 pg_pwhash_15-1.0-4PGDG.rhel10.2.x86_64.rpm pgdg 1.0 34.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_pwhash_15-1.0-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_pwhash_15 pg_pwhash_15-1.0-4PGDG.rhel10.1.x86_64.rpm pgdg 1.0 34.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_pwhash_15-1.0-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_pwhash_15 pg_pwhash_15-1.0-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_pwhash_15-1.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_pwhash_15 pg_pwhash_15-1.0-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_pwhash_15-1.0-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_pwhash_15 pg_pwhash_15-1.0-1PGDG.rhel10.0.x86_64.rpm pgdg 1.0 33.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_pwhash_15-1.0-1PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 15 pg_pwhash_15 pg_pwhash_15-1.0-6PGDG.rhel10.3.aarch64.rpm pgdg 1.0 33.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_pwhash_15-1.0-6PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pg_pwhash_15 pg_pwhash_15-1.0-6PGDG.rhel10.2.aarch64.rpm pgdg 1.0 33.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_pwhash_15-1.0-6PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_pwhash_15 pg_pwhash_15-1.0-6PGDG.rhel10.1.aarch64.rpm pgdg 1.0 33.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_pwhash_15-1.0-6PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_pwhash_15 pg_pwhash_15-1.0-5PGDG.rhel10.2.aarch64.rpm pgdg 1.0 33.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_pwhash_15-1.0-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_pwhash_15 pg_pwhash_15-1.0-5PGDG.rhel10.1.aarch64.rpm pgdg 1.0 33.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_pwhash_15-1.0-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_pwhash_15 pg_pwhash_15-1.0-4PGDG.rhel10.2.aarch64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_pwhash_15-1.0-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_pwhash_15 pg_pwhash_15-1.0-4PGDG.rhel10.1.aarch64.rpm pgdg 1.0 33.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_pwhash_15-1.0-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_pwhash_15 pg_pwhash_15-1.0-1PGDG.rhel10.2.aarch64.rpm pgdg 1.0 31.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_pwhash_15-1.0-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pg_pwhash_15 pg_pwhash_15-1.0-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0 31.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_pwhash_15-1.0-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_pwhash_15 pg_pwhash_15-1.0-1PGDG.rhel10.0.aarch64.rpm pgdg 1.0 31.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_pwhash_15-1.0-1PGDG.rhel10.0.aarch64.rpm
@@ -335,7 +463,7 @@ apt install -y postgresql-15-pg-pwhash   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_pwhash;
+CREATE EXTENSION "pg_pwhash";
 ```
 
 

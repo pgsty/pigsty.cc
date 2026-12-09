@@ -200,14 +200,14 @@ apt install -y postgresql-15-pgmonitor   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pgmonitor_bgw';
+shared_preload_libraries = 'pgmonitor_bgw'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pgmonitor;
+CREATE EXTENSION "pgmonitor";
 ```
 
 ## 用法

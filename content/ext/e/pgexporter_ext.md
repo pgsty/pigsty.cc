@@ -55,10 +55,10 @@ weight: 6430
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 0.2.5 2 | AVAIL PGDG 0.2.5 2 | AVAIL PGDG 0.2.5 2 | AVAIL PGDG 0.2.5 3 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 0.2.5 2 | AVAIL PGDG 0.2.5 2 | AVAIL PGDG 0.2.5 2 | AVAIL PGDG 0.2.5 2 |
-| el9.x86_64 | AVAIL PGDG 0.2.5 1 | AVAIL PGDG 0.2.5 1 | AVAIL PGDG 0.2.5 1 | AVAIL PGDG 0.2.5 1 | AVAIL PGDG 0.2.5 1 |
-| el9.aarch64 | AVAIL PGDG 0.2.5 1 | AVAIL PGDG 0.2.5 1 | AVAIL PGDG 0.2.5 1 | AVAIL PGDG 0.2.5 1 | AVAIL PGDG 0.2.5 1 |
-| el10.x86_64 | AVAIL PGDG 0.2.5 1 | AVAIL PGDG 0.2.5 1 | AVAIL PGDG 0.2.5 1 | AVAIL PGDG 0.2.5 1 | AVAIL PGDG 0.2.5 1 |
-| el10.aarch64 | AVAIL PGDG 0.2.5 1 | AVAIL PGDG 0.2.5 4 | AVAIL PGDG 0.2.5 4 | AVAIL PGDG 0.2.5 4 | AVAIL PGDG 0.2.5 4 |
+| el9.x86_64 | AVAIL PGDG 0.2.5 3 | AVAIL PGDG 0.2.5 5 | AVAIL PGDG 0.2.5 5 | AVAIL PGDG 0.2.5 5 | AVAIL PGDG 0.2.5 6 |
+| el9.aarch64 | AVAIL PGDG 0.2.5 3 | AVAIL PGDG 0.2.5 5 | AVAIL PGDG 0.2.5 5 | AVAIL PGDG 0.2.5 5 | AVAIL PGDG 0.2.5 5 |
+| el10.x86_64 | AVAIL PGDG 0.2.5 3 | AVAIL PGDG 0.2.5 5 | AVAIL PGDG 0.2.5 5 | AVAIL PGDG 0.2.5 5 | AVAIL PGDG 0.2.5 5 |
+| el10.aarch64 | AVAIL PGDG 0.2.5 3 | AVAIL PGDG 0.2.5 5 | AVAIL PGDG 0.2.5 5 | AVAIL PGDG 0.2.5 5 | AVAIL PGDG 0.2.5 5 |
 | d12.x86_64 | AVAIL PIGSTY 0.2.5 1 | AVAIL PIGSTY 0.2.5 1 | AVAIL PIGSTY 0.2.5 1 | AVAIL PIGSTY 0.2.5 1 | AVAIL PIGSTY 0.2.5 1 |
 | d12.aarch64 | AVAIL PIGSTY 0.2.5 1 | AVAIL PIGSTY 0.2.5 1 | AVAIL PIGSTY 0.2.5 1 | AVAIL PIGSTY 0.2.5 1 | AVAIL PIGSTY 0.2.5 1 |
 | d13.x86_64 | AVAIL PIGSTY 0.2.5 1 | AVAIL PIGSTY 0.2.5 1 | AVAIL PIGSTY 0.2.5 1 | AVAIL PIGSTY 0.2.5 1 | AVAIL PIGSTY 0.2.5 1 |
@@ -70,9 +70,17 @@ weight: 6430
 | u26.x86_64 | AVAIL PIGSTY 0.2.5 1 | AVAIL PIGSTY 0.2.5 1 | AVAIL PIGSTY 0.2.5 1 | AVAIL PIGSTY 0.2.5 1 | AVAIL PIGSTY 0.2.5 1 |
 | u26.aarch64 | AVAIL PIGSTY 0.2.5 1 | AVAIL PIGSTY 0.2.5 1 | AVAIL PIGSTY 0.2.5 1 | AVAIL PIGSTY 0.2.5 1 | AVAIL PIGSTY 0.2.5 1 |
 @ el9.x86_64 19 pgexporter_ext_19 pgexporter_ext_19-0.2.5-2PGDG.rhel9.9.x86_64.rpm pgdg 0.2.5 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgexporter_ext_19-0.2.5-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 pgexporter_ext_19 pgexporter_ext_19-0.2.5-2PGDG.rhel9.8.x86_64.rpm pgdg 0.2.5 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgexporter_ext_19-0.2.5-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 pgexporter_ext_19 pgexporter_ext_19-0.2.5-2PGDG.rhel9.7.x86_64.rpm pgdg 0.2.5 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgexporter_ext_19-0.2.5-2PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 pgexporter_ext_19 pgexporter_ext_19-0.2.5-2PGDG.rhel9.9.aarch64.rpm pgdg 0.2.5 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgexporter_ext_19-0.2.5-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 pgexporter_ext_19 pgexporter_ext_19-0.2.5-2PGDG.rhel9.8.aarch64.rpm pgdg 0.2.5 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgexporter_ext_19-0.2.5-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 pgexporter_ext_19 pgexporter_ext_19-0.2.5-2PGDG.rhel9.7.aarch64.rpm pgdg 0.2.5 23.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgexporter_ext_19-0.2.5-2PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 pgexporter_ext_19 pgexporter_ext_19-0.2.5-2PGDG.rhel10.3.x86_64.rpm pgdg 0.2.5 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgexporter_ext_19-0.2.5-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 pgexporter_ext_19 pgexporter_ext_19-0.2.5-2PGDG.rhel10.2.x86_64.rpm pgdg 0.2.5 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgexporter_ext_19-0.2.5-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 pgexporter_ext_19 pgexporter_ext_19-0.2.5-2PGDG.rhel10.1.x86_64.rpm pgdg 0.2.5 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgexporter_ext_19-0.2.5-2PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 pgexporter_ext_19 pgexporter_ext_19-0.2.5-2PGDG.rhel10.3.aarch64.rpm pgdg 0.2.5 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgexporter_ext_19-0.2.5-2PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 pgexporter_ext_19 pgexporter_ext_19-0.2.5-2PGDG.rhel10.2.aarch64.rpm pgdg 0.2.5 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgexporter_ext_19-0.2.5-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 pgexporter_ext_19 pgexporter_ext_19-0.2.5-2PGDG.rhel10.1.aarch64.rpm pgdg 0.2.5 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgexporter_ext_19-0.2.5-2PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-pgexporter-ext postgresql-19-pgexporter-ext_0.2.5-2PGSTY~bookworm_amd64.deb pigsty 0.2.5 11.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgexporter-ext/postgresql-19-pgexporter-ext_0.2.5-2PGSTY~bookworm_amd64.deb
 @ d12.aarch64 19 postgresql-19-pgexporter-ext postgresql-19-pgexporter-ext_0.2.5-2PGSTY~bookworm_arm64.deb pigsty 0.2.5 11.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgexporter-ext/postgresql-19-pgexporter-ext_0.2.5-2PGSTY~bookworm_arm64.deb
 @ d13.x86_64 19 postgresql-19-pgexporter-ext postgresql-19-pgexporter-ext_0.2.5-2PGSTY~trixie_amd64.deb pigsty 0.2.5 11.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgexporter-ext/postgresql-19-pgexporter-ext_0.2.5-2PGSTY~trixie_amd64.deb
@@ -88,10 +96,23 @@ weight: 6430
 @ el8.aarch64 18 pgexporter_ext_18 pgexporter_ext_18-0.2.5-2PGDG.rhel8.10.aarch64.rpm pgdg 0.2.5 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgexporter_ext_18-0.2.5-2PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pgexporter_ext_18 pgexporter_ext_18-0.2.4-1PGDG.rhel8.aarch64.rpm pgdg 0.2.4 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgexporter_ext_18-0.2.4-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 18 pgexporter_ext_18 pgexporter_ext_18-0.2.5-2PGDG.rhel9.9.x86_64.rpm pgdg 0.2.5 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgexporter_ext_18-0.2.5-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pgexporter_ext_18 pgexporter_ext_18-0.2.5-2PGDG.rhel9.8.x86_64.rpm pgdg 0.2.5 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgexporter_ext_18-0.2.5-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pgexporter_ext_18 pgexporter_ext_18-0.2.5-2PGDG.rhel9.7.x86_64.rpm pgdg 0.2.5 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgexporter_ext_18-0.2.5-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pgexporter_ext_18 pgexporter_ext_18-0.2.4-2PGDG.rhel9.8.x86_64.rpm pgdg 0.2.4 23.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgexporter_ext_18-0.2.4-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pgexporter_ext_18 pgexporter_ext_18-0.2.4-1PGDG.rhel9.x86_64.rpm pgdg 0.2.4 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgexporter_ext_18-0.2.4-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 18 pgexporter_ext_18 pgexporter_ext_18-0.2.5-2PGDG.rhel9.9.aarch64.rpm pgdg 0.2.5 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgexporter_ext_18-0.2.5-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pgexporter_ext_18 pgexporter_ext_18-0.2.5-2PGDG.rhel9.8.aarch64.rpm pgdg 0.2.5 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgexporter_ext_18-0.2.5-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pgexporter_ext_18 pgexporter_ext_18-0.2.5-2PGDG.rhel9.7.aarch64.rpm pgdg 0.2.5 23.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgexporter_ext_18-0.2.5-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pgexporter_ext_18 pgexporter_ext_18-0.2.4-2PGDG.rhel9.8.aarch64.rpm pgdg 0.2.4 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgexporter_ext_18-0.2.4-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pgexporter_ext_18 pgexporter_ext_18-0.2.4-1PGDG.rhel9.aarch64.rpm pgdg 0.2.4 23.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgexporter_ext_18-0.2.4-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 18 pgexporter_ext_18 pgexporter_ext_18-0.2.5-2PGDG.rhel10.3.x86_64.rpm pgdg 0.2.5 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgexporter_ext_18-0.2.5-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pgexporter_ext_18 pgexporter_ext_18-0.2.5-2PGDG.rhel10.2.x86_64.rpm pgdg 0.2.5 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgexporter_ext_18-0.2.5-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgexporter_ext_18 pgexporter_ext_18-0.2.5-2PGDG.rhel10.1.x86_64.rpm pgdg 0.2.5 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgexporter_ext_18-0.2.5-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pgexporter_ext_18 pgexporter_ext_18-0.2.4-2PGDG.rhel10.2.x86_64.rpm pgdg 0.2.4 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgexporter_ext_18-0.2.4-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgexporter_ext_18 pgexporter_ext_18-0.2.4-1PGDG.rhel10.x86_64.rpm pgdg 0.2.4 24.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgexporter_ext_18-0.2.4-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 18 pgexporter_ext_18 pgexporter_ext_18-0.2.5-2PGDG.rhel10.3.aarch64.rpm pgdg 0.2.5 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgexporter_ext_18-0.2.5-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pgexporter_ext_18 pgexporter_ext_18-0.2.5-2PGDG.rhel10.2.aarch64.rpm pgdg 0.2.5 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgexporter_ext_18-0.2.5-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pgexporter_ext_18 pgexporter_ext_18-0.2.5-2PGDG.rhel10.1.aarch64.rpm pgdg 0.2.5 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgexporter_ext_18-0.2.5-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pgexporter_ext_18 pgexporter_ext_18-0.2.4-2PGDG.rhel10.2.aarch64.rpm pgdg 0.2.4 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgexporter_ext_18-0.2.4-2PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pgexporter_ext_18 pgexporter_ext_18-0.2.4-1PGDG.rhel10.aarch64.rpm pgdg 0.2.4 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgexporter_ext_18-0.2.4-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 18 postgresql-18-pgexporter-ext postgresql-18-pgexporter-ext_0.2.5-2PGSTY~bookworm_amd64.deb pigsty 0.2.5 11.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgexporter-ext/postgresql-18-pgexporter-ext_0.2.5-2PGSTY~bookworm_amd64.deb
@@ -109,10 +130,23 @@ weight: 6430
 @ el8.aarch64 17 pgexporter_ext_17 pgexporter_ext_17-0.2.5-2PGDG.rhel8.10.aarch64.rpm pgdg 0.2.5 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgexporter_ext_17-0.2.5-2PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 pgexporter_ext_17 pgexporter_ext_17-0.2.4-1PGDG.rhel8.aarch64.rpm pgdg 0.2.4 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgexporter_ext_17-0.2.4-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 pgexporter_ext_17 pgexporter_ext_17-0.2.5-2PGDG.rhel9.9.x86_64.rpm pgdg 0.2.5 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgexporter_ext_17-0.2.5-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pgexporter_ext_17 pgexporter_ext_17-0.2.5-2PGDG.rhel9.8.x86_64.rpm pgdg 0.2.5 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgexporter_ext_17-0.2.5-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pgexporter_ext_17 pgexporter_ext_17-0.2.5-2PGDG.rhel9.7.x86_64.rpm pgdg 0.2.5 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgexporter_ext_17-0.2.5-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pgexporter_ext_17 pgexporter_ext_17-0.2.4-2PGDG.rhel9.8.x86_64.rpm pgdg 0.2.4 23.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgexporter_ext_17-0.2.4-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pgexporter_ext_17 pgexporter_ext_17-0.2.4-1PGDG.rhel9.x86_64.rpm pgdg 0.2.4 23.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgexporter_ext_17-0.2.4-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 pgexporter_ext_17 pgexporter_ext_17-0.2.5-2PGDG.rhel9.9.aarch64.rpm pgdg 0.2.5 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgexporter_ext_17-0.2.5-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pgexporter_ext_17 pgexporter_ext_17-0.2.5-2PGDG.rhel9.8.aarch64.rpm pgdg 0.2.5 23.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgexporter_ext_17-0.2.5-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pgexporter_ext_17 pgexporter_ext_17-0.2.5-2PGDG.rhel9.7.aarch64.rpm pgdg 0.2.5 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgexporter_ext_17-0.2.5-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pgexporter_ext_17 pgexporter_ext_17-0.2.4-2PGDG.rhel9.8.aarch64.rpm pgdg 0.2.4 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgexporter_ext_17-0.2.4-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pgexporter_ext_17 pgexporter_ext_17-0.2.4-1PGDG.rhel9.aarch64.rpm pgdg 0.2.4 23.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgexporter_ext_17-0.2.4-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 pgexporter_ext_17 pgexporter_ext_17-0.2.5-2PGDG.rhel10.3.x86_64.rpm pgdg 0.2.5 24.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgexporter_ext_17-0.2.5-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pgexporter_ext_17 pgexporter_ext_17-0.2.5-2PGDG.rhel10.2.x86_64.rpm pgdg 0.2.5 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgexporter_ext_17-0.2.5-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgexporter_ext_17 pgexporter_ext_17-0.2.5-2PGDG.rhel10.1.x86_64.rpm pgdg 0.2.5 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgexporter_ext_17-0.2.5-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pgexporter_ext_17 pgexporter_ext_17-0.2.4-2PGDG.rhel10.2.x86_64.rpm pgdg 0.2.4 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgexporter_ext_17-0.2.4-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgexporter_ext_17 pgexporter_ext_17-0.2.4-1PGDG.rhel10.x86_64.rpm pgdg 0.2.4 24.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgexporter_ext_17-0.2.4-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 pgexporter_ext_17 pgexporter_ext_17-0.2.5-2PGDG.rhel10.3.aarch64.rpm pgdg 0.2.5 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgexporter_ext_17-0.2.5-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pgexporter_ext_17 pgexporter_ext_17-0.2.5-2PGDG.rhel10.2.aarch64.rpm pgdg 0.2.5 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgexporter_ext_17-0.2.5-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pgexporter_ext_17 pgexporter_ext_17-0.2.5-2PGDG.rhel10.1.aarch64.rpm pgdg 0.2.5 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgexporter_ext_17-0.2.5-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pgexporter_ext_17 pgexporter_ext_17-0.2.4-2PGDG.rhel10.2.aarch64.rpm pgdg 0.2.4 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgexporter_ext_17-0.2.4-2PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pgexporter_ext_17 pgexporter_ext_17-0.2.4-1PGDG.rhel10.aarch64.rpm pgdg 0.2.4 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgexporter_ext_17-0.2.4-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 17 postgresql-17-pgexporter-ext postgresql-17-pgexporter-ext_0.2.5-2PGSTY~bookworm_amd64.deb pigsty 0.2.5 11.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgexporter-ext/postgresql-17-pgexporter-ext_0.2.5-2PGSTY~bookworm_amd64.deb
@@ -130,10 +164,23 @@ weight: 6430
 @ el8.aarch64 16 pgexporter_ext_16 pgexporter_ext_16-0.2.5-2PGDG.rhel8.10.aarch64.rpm pgdg 0.2.5 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgexporter_ext_16-0.2.5-2PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 pgexporter_ext_16 pgexporter_ext_16-0.2.3-1PGDG.rhel8.aarch64.rpm pgdg 0.2.3 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgexporter_ext_16-0.2.3-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 pgexporter_ext_16 pgexporter_ext_16-0.2.5-2PGDG.rhel9.9.x86_64.rpm pgdg 0.2.5 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgexporter_ext_16-0.2.5-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pgexporter_ext_16 pgexporter_ext_16-0.2.5-2PGDG.rhel9.8.x86_64.rpm pgdg 0.2.5 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgexporter_ext_16-0.2.5-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pgexporter_ext_16 pgexporter_ext_16-0.2.5-2PGDG.rhel9.7.x86_64.rpm pgdg 0.2.5 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgexporter_ext_16-0.2.5-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pgexporter_ext_16 pgexporter_ext_16-0.2.4-2PGDG.rhel9.8.x86_64.rpm pgdg 0.2.4 23.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgexporter_ext_16-0.2.4-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pgexporter_ext_16 pgexporter_ext_16-0.2.3-1PGDG.rhel9.x86_64.rpm pgdg 0.2.3 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgexporter_ext_16-0.2.3-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 pgexporter_ext_16 pgexporter_ext_16-0.2.5-2PGDG.rhel9.9.aarch64.rpm pgdg 0.2.5 23.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgexporter_ext_16-0.2.5-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pgexporter_ext_16 pgexporter_ext_16-0.2.5-2PGDG.rhel9.8.aarch64.rpm pgdg 0.2.5 23.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgexporter_ext_16-0.2.5-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pgexporter_ext_16 pgexporter_ext_16-0.2.5-2PGDG.rhel9.7.aarch64.rpm pgdg 0.2.5 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgexporter_ext_16-0.2.5-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pgexporter_ext_16 pgexporter_ext_16-0.2.4-2PGDG.rhel9.8.aarch64.rpm pgdg 0.2.4 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgexporter_ext_16-0.2.4-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pgexporter_ext_16 pgexporter_ext_16-0.2.3-1PGDG.rhel9.aarch64.rpm pgdg 0.2.3 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgexporter_ext_16-0.2.3-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 pgexporter_ext_16 pgexporter_ext_16-0.2.5-2PGDG.rhel10.3.x86_64.rpm pgdg 0.2.5 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgexporter_ext_16-0.2.5-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pgexporter_ext_16 pgexporter_ext_16-0.2.5-2PGDG.rhel10.2.x86_64.rpm pgdg 0.2.5 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgexporter_ext_16-0.2.5-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgexporter_ext_16 pgexporter_ext_16-0.2.5-2PGDG.rhel10.1.x86_64.rpm pgdg 0.2.5 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgexporter_ext_16-0.2.5-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pgexporter_ext_16 pgexporter_ext_16-0.2.4-2PGDG.rhel10.2.x86_64.rpm pgdg 0.2.4 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgexporter_ext_16-0.2.4-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgexporter_ext_16 pgexporter_ext_16-0.2.4-1PGDG.rhel10.x86_64.rpm pgdg 0.2.4 24.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgexporter_ext_16-0.2.4-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 pgexporter_ext_16 pgexporter_ext_16-0.2.5-2PGDG.rhel10.3.aarch64.rpm pgdg 0.2.5 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgexporter_ext_16-0.2.5-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pgexporter_ext_16 pgexporter_ext_16-0.2.5-2PGDG.rhel10.2.aarch64.rpm pgdg 0.2.5 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgexporter_ext_16-0.2.5-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pgexporter_ext_16 pgexporter_ext_16-0.2.5-2PGDG.rhel10.1.aarch64.rpm pgdg 0.2.5 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgexporter_ext_16-0.2.5-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pgexporter_ext_16 pgexporter_ext_16-0.2.4-2PGDG.rhel10.2.aarch64.rpm pgdg 0.2.4 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgexporter_ext_16-0.2.4-2PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pgexporter_ext_16 pgexporter_ext_16-0.2.4-1PGDG.rhel10.aarch64.rpm pgdg 0.2.4 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgexporter_ext_16-0.2.4-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 16 postgresql-16-pgexporter-ext postgresql-16-pgexporter-ext_0.2.5-2PGSTY~bookworm_amd64.deb pigsty 0.2.5 11.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgexporter-ext/postgresql-16-pgexporter-ext_0.2.5-2PGSTY~bookworm_amd64.deb
@@ -152,10 +199,24 @@ weight: 6430
 @ el8.aarch64 15 pgexporter_ext_15 pgexporter_ext_15-0.2.5-2PGDG.rhel8.10.aarch64.rpm pgdg 0.2.5 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgexporter_ext_15-0.2.5-2PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 pgexporter_ext_15 pgexporter_ext_15-0.2.3-1PGDG.rhel8.aarch64.rpm pgdg 0.2.3 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgexporter_ext_15-0.2.3-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 15 pgexporter_ext_15 pgexporter_ext_15-0.2.5-2PGDG.rhel9.9.x86_64.rpm pgdg 0.2.5 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgexporter_ext_15-0.2.5-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pgexporter_ext_15 pgexporter_ext_15-0.2.5-2PGDG.rhel9.8.x86_64.rpm pgdg 0.2.5 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgexporter_ext_15-0.2.5-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pgexporter_ext_15 pgexporter_ext_15-0.2.5-2PGDG.rhel9.7.x86_64.rpm pgdg 0.2.5 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgexporter_ext_15-0.2.5-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pgexporter_ext_15 pgexporter_ext_15-0.2.4-2PGDG.rhel9.8.x86_64.rpm pgdg 0.2.4 23.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgexporter_ext_15-0.2.4-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pgexporter_ext_15 pgexporter_ext_15-0.2.3-1PGDG.rhel9.x86_64.rpm pgdg 0.2.3 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgexporter_ext_15-0.2.3-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pgexporter_ext_15 pgexporter_ext_15-0.1.2-1.rhel9.x86_64.rpm pgdg 0.1.2 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgexporter_ext_15-0.1.2-1.rhel9.x86_64.rpm
 @ el9.aarch64 15 pgexporter_ext_15 pgexporter_ext_15-0.2.5-2PGDG.rhel9.9.aarch64.rpm pgdg 0.2.5 23.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgexporter_ext_15-0.2.5-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pgexporter_ext_15 pgexporter_ext_15-0.2.5-2PGDG.rhel9.8.aarch64.rpm pgdg 0.2.5 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgexporter_ext_15-0.2.5-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pgexporter_ext_15 pgexporter_ext_15-0.2.5-2PGDG.rhel9.7.aarch64.rpm pgdg 0.2.5 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgexporter_ext_15-0.2.5-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pgexporter_ext_15 pgexporter_ext_15-0.2.4-2PGDG.rhel9.8.aarch64.rpm pgdg 0.2.4 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgexporter_ext_15-0.2.4-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pgexporter_ext_15 pgexporter_ext_15-0.2.3-1PGDG.rhel9.aarch64.rpm pgdg 0.2.3 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgexporter_ext_15-0.2.3-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 15 pgexporter_ext_15 pgexporter_ext_15-0.2.5-2PGDG.rhel10.3.x86_64.rpm pgdg 0.2.5 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgexporter_ext_15-0.2.5-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pgexporter_ext_15 pgexporter_ext_15-0.2.5-2PGDG.rhel10.2.x86_64.rpm pgdg 0.2.5 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgexporter_ext_15-0.2.5-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgexporter_ext_15 pgexporter_ext_15-0.2.5-2PGDG.rhel10.1.x86_64.rpm pgdg 0.2.5 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgexporter_ext_15-0.2.5-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pgexporter_ext_15 pgexporter_ext_15-0.2.4-2PGDG.rhel10.2.x86_64.rpm pgdg 0.2.4 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgexporter_ext_15-0.2.4-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgexporter_ext_15 pgexporter_ext_15-0.2.4-1PGDG.rhel10.x86_64.rpm pgdg 0.2.4 24.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgexporter_ext_15-0.2.4-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 pgexporter_ext_15 pgexporter_ext_15-0.2.5-2PGDG.rhel10.3.aarch64.rpm pgdg 0.2.5 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgexporter_ext_15-0.2.5-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pgexporter_ext_15 pgexporter_ext_15-0.2.5-2PGDG.rhel10.2.aarch64.rpm pgdg 0.2.5 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgexporter_ext_15-0.2.5-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pgexporter_ext_15 pgexporter_ext_15-0.2.5-2PGDG.rhel10.1.aarch64.rpm pgdg 0.2.5 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgexporter_ext_15-0.2.5-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pgexporter_ext_15 pgexporter_ext_15-0.2.4-2PGDG.rhel10.2.aarch64.rpm pgdg 0.2.4 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgexporter_ext_15-0.2.4-2PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pgexporter_ext_15 pgexporter_ext_15-0.2.4-1PGDG.rhel10.aarch64.rpm pgdg 0.2.4 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgexporter_ext_15-0.2.4-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 15 postgresql-15-pgexporter-ext postgresql-15-pgexporter-ext_0.2.5-2PGSTY~bookworm_amd64.deb pigsty 0.2.5 11.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgexporter-ext/postgresql-15-pgexporter-ext_0.2.5-2PGSTY~bookworm_amd64.deb
@@ -221,7 +282,7 @@ apt install -y postgresql-15-pgexporter-ext   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pgexporter_ext;
+CREATE EXTENSION "pgexporter_ext";
 ```
 
 ## 用法

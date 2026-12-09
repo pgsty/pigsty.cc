@@ -200,7 +200,7 @@ apt install -y postgresql-15-argm   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION argm;
+CREATE EXTENSION "argm";
 ```
 
 ## 用法

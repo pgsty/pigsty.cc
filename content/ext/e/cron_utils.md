@@ -200,7 +200,7 @@ apt install -y postgresql-15-cron-utils   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION cron_utils;
+CREATE EXTENSION "cron_utils";
 ```
 
 ## 用法

@@ -52,10 +52,10 @@ weight: 3640
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 0.2.0 2 | AVAIL PGDG 0.2.0 2 | AVAIL PGDG 0.2.0 2 | AVAIL PGDG 0.2.0 2 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 0.2.0 2 | AVAIL PGDG 0.2.0 2 | AVAIL PGDG 0.2.0 2 | AVAIL PGDG 0.2.0 2 |
-| el9.x86_64 | AVAIL PGDG 0.2.0 1 | AVAIL PGDG 0.2.0 1 | AVAIL PGDG 0.2.0 1 | AVAIL PGDG 0.2.0 1 | AVAIL PGDG 0.2.0 1 |
-| el9.aarch64 | AVAIL PGDG 0.2.0 1 | AVAIL PGDG 0.2.0 1 | AVAIL PGDG 0.2.0 1 | AVAIL PGDG 0.2.0 1 | AVAIL PGDG 0.2.0 1 |
-| el10.x86_64 | AVAIL PGDG 0.2.0 1 | AVAIL PGDG 0.2.0 1 | AVAIL PGDG 0.2.0 1 | AVAIL PGDG 0.2.0 1 | AVAIL PGDG 0.2.0 1 |
-| el10.aarch64 | AVAIL PGDG 0.2.0 1 | AVAIL PGDG 0.2.0 4 | AVAIL PGDG 0.2.0 4 | AVAIL PGDG 0.2.0 4 | AVAIL PGDG 0.2.0 4 |
+| el9.x86_64 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 5 | AVAIL PGDG 0.2.0 5 | AVAIL PGDG 0.2.0 5 | AVAIL PGDG 0.2.0 5 |
+| el9.aarch64 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 5 | AVAIL PGDG 0.2.0 5 | AVAIL PGDG 0.2.0 5 | AVAIL PGDG 0.2.0 5 |
+| el10.x86_64 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 5 | AVAIL PGDG 0.2.0 5 | AVAIL PGDG 0.2.0 5 | AVAIL PGDG 0.2.0 5 |
+| el10.aarch64 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 5 | AVAIL PGDG 0.2.0 5 | AVAIL PGDG 0.2.0 5 | AVAIL PGDG 0.2.0 5 |
 | d12.x86_64 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 3 |
 | d12.aarch64 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 3 |
 | d13.x86_64 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 3 |
@@ -67,9 +67,17 @@ weight: 3640
 | u26.x86_64 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 3 |
 | u26.aarch64 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 3 | AVAIL PGDG 0.2.0 3 |
 @ el9.x86_64 19 pgfaceting_19 pgfaceting_19-0.2.0-3PGDG.rhel9.9.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgfaceting_19-0.2.0-3PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 19 pgfaceting_19 pgfaceting_19-0.2.0-3PGDG.rhel9.8.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgfaceting_19-0.2.0-3PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 19 pgfaceting_19 pgfaceting_19-0.2.0-3PGDG.rhel9.7.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgfaceting_19-0.2.0-3PGDG.rhel9.7.noarch.rpm
 @ el9.aarch64 19 pgfaceting_19 pgfaceting_19-0.2.0-3PGDG.rhel9.9.noarch.rpm pgdg 0.2.0 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgfaceting_19-0.2.0-3PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 19 pgfaceting_19 pgfaceting_19-0.2.0-3PGDG.rhel9.8.noarch.rpm pgdg 0.2.0 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgfaceting_19-0.2.0-3PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 19 pgfaceting_19 pgfaceting_19-0.2.0-3PGDG.rhel9.7.noarch.rpm pgdg 0.2.0 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgfaceting_19-0.2.0-3PGDG.rhel9.7.noarch.rpm
 @ el10.x86_64 19 pgfaceting_19 pgfaceting_19-0.2.0-3PGDG.rhel10.3.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgfaceting_19-0.2.0-3PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 19 pgfaceting_19 pgfaceting_19-0.2.0-3PGDG.rhel10.2.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgfaceting_19-0.2.0-3PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 19 pgfaceting_19 pgfaceting_19-0.2.0-3PGDG.rhel10.1.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgfaceting_19-0.2.0-3PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 19 pgfaceting_19 pgfaceting_19-0.2.0-3PGDG.rhel10.3.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgfaceting_19-0.2.0-3PGDG.rhel10.3.noarch.rpm
+@ el10.aarch64 19 pgfaceting_19 pgfaceting_19-0.2.0-3PGDG.rhel10.2.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgfaceting_19-0.2.0-3PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 19 pgfaceting_19 pgfaceting_19-0.2.0-3PGDG.rhel10.1.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgfaceting_19-0.2.0-3PGDG.rhel10.1.noarch.rpm
 @ d12.x86_64 19 postgresql-19-pgfaceting postgresql-19-pgfaceting_0.2.0-7.pgdg12+1_all.deb pgdg 0.2.0 9.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgfaceting/postgresql-19-pgfaceting_0.2.0-7.pgdg12+1_all.deb
 @ d12.x86_64 19 postgresql-19-pgfaceting postgresql-19-pgfaceting_0.2.0-6.pgdg12+2_all.deb pgdg 0.2.0 9.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgfaceting/postgresql-19-pgfaceting_0.2.0-6.pgdg12+2_all.deb
 @ d12.x86_64 19 postgresql-19-pgfaceting postgresql-19-pgfaceting_0.2.0-6.pgdg12+1_all.deb pgdg 0.2.0 9.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgfaceting/postgresql-19-pgfaceting_0.2.0-6.pgdg12+1_all.deb
@@ -105,10 +113,23 @@ weight: 3640
 @ el8.aarch64 18 pgfaceting_18 pgfaceting_18-0.2.0-3PGDG.rhel8.10.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgfaceting_18-0.2.0-3PGDG.rhel8.10.noarch.rpm
 @ el8.aarch64 18 pgfaceting_18 pgfaceting_18-0.2.0-1PGDG.rhel8.noarch.rpm pgdg 0.2.0 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgfaceting_18-0.2.0-1PGDG.rhel8.noarch.rpm
 @ el9.x86_64 18 pgfaceting_18 pgfaceting_18-0.2.0-3PGDG.rhel9.9.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgfaceting_18-0.2.0-3PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 18 pgfaceting_18 pgfaceting_18-0.2.0-3PGDG.rhel9.8.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgfaceting_18-0.2.0-3PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 18 pgfaceting_18 pgfaceting_18-0.2.0-3PGDG.rhel9.7.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgfaceting_18-0.2.0-3PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 18 pgfaceting_18 pgfaceting_18-0.2.0-1PGDG.rhel9.8.noarch.rpm pgdg 0.2.0 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgfaceting_18-0.2.0-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 18 pgfaceting_18 pgfaceting_18-0.2.0-1PGDG.rhel9.noarch.rpm pgdg 0.2.0 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgfaceting_18-0.2.0-1PGDG.rhel9.noarch.rpm
 @ el9.aarch64 18 pgfaceting_18 pgfaceting_18-0.2.0-3PGDG.rhel9.9.noarch.rpm pgdg 0.2.0 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgfaceting_18-0.2.0-3PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 18 pgfaceting_18 pgfaceting_18-0.2.0-3PGDG.rhel9.8.noarch.rpm pgdg 0.2.0 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgfaceting_18-0.2.0-3PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 18 pgfaceting_18 pgfaceting_18-0.2.0-3PGDG.rhel9.7.noarch.rpm pgdg 0.2.0 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgfaceting_18-0.2.0-3PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 18 pgfaceting_18 pgfaceting_18-0.2.0-1PGDG.rhel9.8.noarch.rpm pgdg 0.2.0 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgfaceting_18-0.2.0-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 18 pgfaceting_18 pgfaceting_18-0.2.0-1PGDG.rhel9.noarch.rpm pgdg 0.2.0 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgfaceting_18-0.2.0-1PGDG.rhel9.noarch.rpm
 @ el10.x86_64 18 pgfaceting_18 pgfaceting_18-0.2.0-3PGDG.rhel10.3.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgfaceting_18-0.2.0-3PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 18 pgfaceting_18 pgfaceting_18-0.2.0-3PGDG.rhel10.2.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgfaceting_18-0.2.0-3PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 18 pgfaceting_18 pgfaceting_18-0.2.0-3PGDG.rhel10.1.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgfaceting_18-0.2.0-3PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 18 pgfaceting_18 pgfaceting_18-0.2.0-1PGDG.rhel10.2.noarch.rpm pgdg 0.2.0 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgfaceting_18-0.2.0-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 18 pgfaceting_18 pgfaceting_18-0.2.0-1PGDG.rhel10.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgfaceting_18-0.2.0-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 18 pgfaceting_18 pgfaceting_18-0.2.0-3PGDG.rhel10.3.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgfaceting_18-0.2.0-3PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 18 pgfaceting_18 pgfaceting_18-0.2.0-3PGDG.rhel10.2.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgfaceting_18-0.2.0-3PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 18 pgfaceting_18 pgfaceting_18-0.2.0-3PGDG.rhel10.1.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgfaceting_18-0.2.0-3PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 18 pgfaceting_18 pgfaceting_18-0.2.0-1PGDG.rhel10.2.noarch.rpm pgdg 0.2.0 15.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgfaceting_18-0.2.0-1PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 18 pgfaceting_18 pgfaceting_18-0.2.0-1PGDG.rhel10.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgfaceting_18-0.2.0-1PGDG.rhel10.noarch.rpm
 @ d12.x86_64 18 postgresql-18-pgfaceting postgresql-18-pgfaceting_0.2.0-7.pgdg12+1_all.deb pgdg 0.2.0 9.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgfaceting/postgresql-18-pgfaceting_0.2.0-7.pgdg12+1_all.deb
@@ -146,10 +167,23 @@ weight: 3640
 @ el8.aarch64 17 pgfaceting_17 pgfaceting_17-0.2.0-3PGDG.rhel8.10.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgfaceting_17-0.2.0-3PGDG.rhel8.10.noarch.rpm
 @ el8.aarch64 17 pgfaceting_17 pgfaceting_17-0.2.0-1PGDG.rhel8.noarch.rpm pgdg 0.2.0 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgfaceting_17-0.2.0-1PGDG.rhel8.noarch.rpm
 @ el9.x86_64 17 pgfaceting_17 pgfaceting_17-0.2.0-3PGDG.rhel9.9.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgfaceting_17-0.2.0-3PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 17 pgfaceting_17 pgfaceting_17-0.2.0-3PGDG.rhel9.8.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgfaceting_17-0.2.0-3PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 17 pgfaceting_17 pgfaceting_17-0.2.0-3PGDG.rhel9.7.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgfaceting_17-0.2.0-3PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 17 pgfaceting_17 pgfaceting_17-0.2.0-1PGDG.rhel9.8.noarch.rpm pgdg 0.2.0 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgfaceting_17-0.2.0-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 17 pgfaceting_17 pgfaceting_17-0.2.0-1PGDG.rhel9.noarch.rpm pgdg 0.2.0 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgfaceting_17-0.2.0-1PGDG.rhel9.noarch.rpm
 @ el9.aarch64 17 pgfaceting_17 pgfaceting_17-0.2.0-3PGDG.rhel9.9.noarch.rpm pgdg 0.2.0 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgfaceting_17-0.2.0-3PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 17 pgfaceting_17 pgfaceting_17-0.2.0-3PGDG.rhel9.8.noarch.rpm pgdg 0.2.0 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgfaceting_17-0.2.0-3PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 17 pgfaceting_17 pgfaceting_17-0.2.0-3PGDG.rhel9.7.noarch.rpm pgdg 0.2.0 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgfaceting_17-0.2.0-3PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 17 pgfaceting_17 pgfaceting_17-0.2.0-1PGDG.rhel9.8.noarch.rpm pgdg 0.2.0 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgfaceting_17-0.2.0-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 17 pgfaceting_17 pgfaceting_17-0.2.0-1PGDG.rhel9.noarch.rpm pgdg 0.2.0 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgfaceting_17-0.2.0-1PGDG.rhel9.noarch.rpm
 @ el10.x86_64 17 pgfaceting_17 pgfaceting_17-0.2.0-3PGDG.rhel10.3.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgfaceting_17-0.2.0-3PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 17 pgfaceting_17 pgfaceting_17-0.2.0-3PGDG.rhel10.2.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgfaceting_17-0.2.0-3PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 17 pgfaceting_17 pgfaceting_17-0.2.0-3PGDG.rhel10.1.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgfaceting_17-0.2.0-3PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 17 pgfaceting_17 pgfaceting_17-0.2.0-1PGDG.rhel10.2.noarch.rpm pgdg 0.2.0 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgfaceting_17-0.2.0-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 17 pgfaceting_17 pgfaceting_17-0.2.0-1PGDG.rhel10.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgfaceting_17-0.2.0-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 17 pgfaceting_17 pgfaceting_17-0.2.0-3PGDG.rhel10.3.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgfaceting_17-0.2.0-3PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 17 pgfaceting_17 pgfaceting_17-0.2.0-3PGDG.rhel10.2.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgfaceting_17-0.2.0-3PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 17 pgfaceting_17 pgfaceting_17-0.2.0-3PGDG.rhel10.1.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgfaceting_17-0.2.0-3PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 17 pgfaceting_17 pgfaceting_17-0.2.0-1PGDG.rhel10.2.noarch.rpm pgdg 0.2.0 15.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgfaceting_17-0.2.0-1PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 17 pgfaceting_17 pgfaceting_17-0.2.0-1PGDG.rhel10.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgfaceting_17-0.2.0-1PGDG.rhel10.noarch.rpm
 @ d12.x86_64 17 postgresql-17-pgfaceting postgresql-17-pgfaceting_0.2.0-7.pgdg12+1_all.deb pgdg 0.2.0 9.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgfaceting/postgresql-17-pgfaceting_0.2.0-7.pgdg12+1_all.deb
@@ -187,10 +221,23 @@ weight: 3640
 @ el8.aarch64 16 pgfaceting_16 pgfaceting_16-0.2.0-3PGDG.rhel8.10.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgfaceting_16-0.2.0-3PGDG.rhel8.10.noarch.rpm
 @ el8.aarch64 16 pgfaceting_16 pgfaceting_16-0.2.0-1PGDG.rhel8.noarch.rpm pgdg 0.2.0 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgfaceting_16-0.2.0-1PGDG.rhel8.noarch.rpm
 @ el9.x86_64 16 pgfaceting_16 pgfaceting_16-0.2.0-3PGDG.rhel9.9.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgfaceting_16-0.2.0-3PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 16 pgfaceting_16 pgfaceting_16-0.2.0-3PGDG.rhel9.8.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgfaceting_16-0.2.0-3PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 16 pgfaceting_16 pgfaceting_16-0.2.0-3PGDG.rhel9.7.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgfaceting_16-0.2.0-3PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 16 pgfaceting_16 pgfaceting_16-0.2.0-1PGDG.rhel9.8.noarch.rpm pgdg 0.2.0 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgfaceting_16-0.2.0-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 16 pgfaceting_16 pgfaceting_16-0.2.0-1PGDG.rhel9.noarch.rpm pgdg 0.2.0 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgfaceting_16-0.2.0-1PGDG.rhel9.noarch.rpm
 @ el9.aarch64 16 pgfaceting_16 pgfaceting_16-0.2.0-3PGDG.rhel9.9.noarch.rpm pgdg 0.2.0 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgfaceting_16-0.2.0-3PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 16 pgfaceting_16 pgfaceting_16-0.2.0-3PGDG.rhel9.8.noarch.rpm pgdg 0.2.0 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgfaceting_16-0.2.0-3PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 16 pgfaceting_16 pgfaceting_16-0.2.0-3PGDG.rhel9.7.noarch.rpm pgdg 0.2.0 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgfaceting_16-0.2.0-3PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 16 pgfaceting_16 pgfaceting_16-0.2.0-1PGDG.rhel9.8.noarch.rpm pgdg 0.2.0 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgfaceting_16-0.2.0-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 16 pgfaceting_16 pgfaceting_16-0.2.0-1PGDG.rhel9.noarch.rpm pgdg 0.2.0 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgfaceting_16-0.2.0-1PGDG.rhel9.noarch.rpm
 @ el10.x86_64 16 pgfaceting_16 pgfaceting_16-0.2.0-3PGDG.rhel10.3.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgfaceting_16-0.2.0-3PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 16 pgfaceting_16 pgfaceting_16-0.2.0-3PGDG.rhel10.2.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgfaceting_16-0.2.0-3PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 16 pgfaceting_16 pgfaceting_16-0.2.0-3PGDG.rhel10.1.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgfaceting_16-0.2.0-3PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 16 pgfaceting_16 pgfaceting_16-0.2.0-1PGDG.rhel10.2.noarch.rpm pgdg 0.2.0 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgfaceting_16-0.2.0-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 16 pgfaceting_16 pgfaceting_16-0.2.0-1PGDG.rhel10.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgfaceting_16-0.2.0-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 16 pgfaceting_16 pgfaceting_16-0.2.0-3PGDG.rhel10.3.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgfaceting_16-0.2.0-3PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 16 pgfaceting_16 pgfaceting_16-0.2.0-3PGDG.rhel10.2.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgfaceting_16-0.2.0-3PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 16 pgfaceting_16 pgfaceting_16-0.2.0-3PGDG.rhel10.1.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgfaceting_16-0.2.0-3PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 16 pgfaceting_16 pgfaceting_16-0.2.0-1PGDG.rhel10.2.noarch.rpm pgdg 0.2.0 15.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgfaceting_16-0.2.0-1PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 16 pgfaceting_16 pgfaceting_16-0.2.0-1PGDG.rhel10.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgfaceting_16-0.2.0-1PGDG.rhel10.noarch.rpm
 @ d12.x86_64 16 postgresql-16-pgfaceting postgresql-16-pgfaceting_0.2.0-7.pgdg12+1_all.deb pgdg 0.2.0 9.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgfaceting/postgresql-16-pgfaceting_0.2.0-7.pgdg12+1_all.deb
@@ -228,10 +275,23 @@ weight: 3640
 @ el8.aarch64 15 pgfaceting_15 pgfaceting_15-0.2.0-3PGDG.rhel8.10.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgfaceting_15-0.2.0-3PGDG.rhel8.10.noarch.rpm
 @ el8.aarch64 15 pgfaceting_15 pgfaceting_15-0.2.0-1PGDG.rhel8.noarch.rpm pgdg 0.2.0 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgfaceting_15-0.2.0-1PGDG.rhel8.noarch.rpm
 @ el9.x86_64 15 pgfaceting_15 pgfaceting_15-0.2.0-3PGDG.rhel9.9.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgfaceting_15-0.2.0-3PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 15 pgfaceting_15 pgfaceting_15-0.2.0-3PGDG.rhel9.8.noarch.rpm pgdg 0.2.0 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgfaceting_15-0.2.0-3PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 15 pgfaceting_15 pgfaceting_15-0.2.0-3PGDG.rhel9.7.noarch.rpm pgdg 0.2.0 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgfaceting_15-0.2.0-3PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 15 pgfaceting_15 pgfaceting_15-0.2.0-1PGDG.rhel9.8.noarch.rpm pgdg 0.2.0 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgfaceting_15-0.2.0-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 15 pgfaceting_15 pgfaceting_15-0.2.0-1PGDG.rhel9.noarch.rpm pgdg 0.2.0 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgfaceting_15-0.2.0-1PGDG.rhel9.noarch.rpm
 @ el9.aarch64 15 pgfaceting_15 pgfaceting_15-0.2.0-3PGDG.rhel9.9.noarch.rpm pgdg 0.2.0 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgfaceting_15-0.2.0-3PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 15 pgfaceting_15 pgfaceting_15-0.2.0-3PGDG.rhel9.8.noarch.rpm pgdg 0.2.0 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgfaceting_15-0.2.0-3PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 15 pgfaceting_15 pgfaceting_15-0.2.0-3PGDG.rhel9.7.noarch.rpm pgdg 0.2.0 15.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgfaceting_15-0.2.0-3PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 15 pgfaceting_15 pgfaceting_15-0.2.0-1PGDG.rhel9.8.noarch.rpm pgdg 0.2.0 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgfaceting_15-0.2.0-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 15 pgfaceting_15 pgfaceting_15-0.2.0-1PGDG.rhel9.noarch.rpm pgdg 0.2.0 15.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgfaceting_15-0.2.0-1PGDG.rhel9.noarch.rpm
 @ el10.x86_64 15 pgfaceting_15 pgfaceting_15-0.2.0-3PGDG.rhel10.3.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgfaceting_15-0.2.0-3PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 15 pgfaceting_15 pgfaceting_15-0.2.0-3PGDG.rhel10.2.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgfaceting_15-0.2.0-3PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 15 pgfaceting_15 pgfaceting_15-0.2.0-3PGDG.rhel10.1.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgfaceting_15-0.2.0-3PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 15 pgfaceting_15 pgfaceting_15-0.2.0-1PGDG.rhel10.2.noarch.rpm pgdg 0.2.0 15.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgfaceting_15-0.2.0-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 15 pgfaceting_15 pgfaceting_15-0.2.0-1PGDG.rhel10.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgfaceting_15-0.2.0-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 15 pgfaceting_15 pgfaceting_15-0.2.0-3PGDG.rhel10.3.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgfaceting_15-0.2.0-3PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 15 pgfaceting_15 pgfaceting_15-0.2.0-3PGDG.rhel10.2.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgfaceting_15-0.2.0-3PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 15 pgfaceting_15 pgfaceting_15-0.2.0-3PGDG.rhel10.1.noarch.rpm pgdg 0.2.0 15.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgfaceting_15-0.2.0-3PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 15 pgfaceting_15 pgfaceting_15-0.2.0-1PGDG.rhel10.2.noarch.rpm pgdg 0.2.0 15.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgfaceting_15-0.2.0-1PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 15 pgfaceting_15 pgfaceting_15-0.2.0-1PGDG.rhel10.noarch.rpm pgdg 0.2.0 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgfaceting_15-0.2.0-1PGDG.rhel10.noarch.rpm
 @ d12.x86_64 15 postgresql-15-pgfaceting postgresql-15-pgfaceting_0.2.0-7.pgdg12+1_all.deb pgdg 0.2.0 9.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgfaceting/postgresql-15-pgfaceting_0.2.0-7.pgdg12+1_all.deb
@@ -317,7 +377,7 @@ apt install -y postgresql-15-pgfaceting   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pgfaceting CASCADE;  -- 依赖: roaringbitmap
+CREATE EXTENSION "pgfaceting" CASCADE;  -- 依赖: roaringbitmap
 ```
 
 

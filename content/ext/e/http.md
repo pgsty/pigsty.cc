@@ -56,10 +56,10 @@ weight: 4070
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 6 | AVAIL PGDG 1.7.2 7 | AVAIL PGDG 1.7.2 7 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 6 | AVAIL PGDG 1.7.2 7 | AVAIL PGDG 1.7.2 7 |
-| el9.x86_64 | AVAIL PGDG 1.7.2 1 | AVAIL PGDG 1.7.2 1 | AVAIL PGDG 1.7.2 1 | AVAIL PGDG 1.7.2 1 | AVAIL PGDG 1.7.2 1 |
-| el9.aarch64 | AVAIL PGDG 1.7.2 1 | AVAIL PGDG 1.7.2 1 | AVAIL PGDG 1.7.2 1 | AVAIL PGDG 1.7.2 1 | AVAIL PGDG 1.7.2 1 |
-| el10.x86_64 | AVAIL PGDG 1.7.2 1 | AVAIL PGDG 1.7.2 1 | AVAIL PGDG 1.7.2 1 | AVAIL PGDG 1.7.2 1 | AVAIL PGDG 1.7.2 1 |
-| el10.aarch64 | AVAIL PGDG 1.7.2 1 | AVAIL PGDG 1.7.2 5 | AVAIL PGDG 1.7.2 6 | AVAIL PGDG 1.7.2 6 | AVAIL PGDG 1.7.2 6 |
+| el9.x86_64 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 7 | AVAIL PGDG 1.7.2 10 | AVAIL PGDG 1.7.2 11 | AVAIL PGDG 1.7.2 11 |
+| el9.aarch64 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 7 | AVAIL PGDG 1.7.2 10 | AVAIL PGDG 1.7.2 11 | AVAIL PGDG 1.7.2 11 |
+| el10.x86_64 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 7 | AVAIL PGDG 1.7.2 8 | AVAIL PGDG 1.7.2 8 | AVAIL PGDG 1.7.2 8 |
+| el10.aarch64 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 7 | AVAIL PGDG 1.7.2 8 | AVAIL PGDG 1.7.2 8 | AVAIL PGDG 1.7.2 8 |
 | d12.x86_64 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 3 |
 | d12.aarch64 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 3 |
 | d13.x86_64 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 3 |
@@ -71,9 +71,17 @@ weight: 4070
 | u26.x86_64 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 3 |
 | u26.aarch64 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.7.2 3 |
 @ el9.x86_64 19 pgsql_http_19 pgsql_http_19-1.7.2-6PGDG.rhel9.9.x86_64.rpm pgdg 1.7.2 26.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgsql_http_19-1.7.2-6PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 pgsql_http_19 pgsql_http_19-1.7.2-6PGDG.rhel9.8.x86_64.rpm pgdg 1.7.2 26.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgsql_http_19-1.7.2-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 pgsql_http_19 pgsql_http_19-1.7.2-6PGDG.rhel9.7.x86_64.rpm pgdg 1.7.2 26.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgsql_http_19-1.7.2-6PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 pgsql_http_19 pgsql_http_19-1.7.2-6PGDG.rhel9.9.aarch64.rpm pgdg 1.7.2 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgsql_http_19-1.7.2-6PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 pgsql_http_19 pgsql_http_19-1.7.2-6PGDG.rhel9.8.aarch64.rpm pgdg 1.7.2 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgsql_http_19-1.7.2-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 pgsql_http_19 pgsql_http_19-1.7.2-6PGDG.rhel9.7.aarch64.rpm pgdg 1.7.2 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgsql_http_19-1.7.2-6PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 pgsql_http_19 pgsql_http_19-1.7.2-6PGDG.rhel10.3.x86_64.rpm pgdg 1.7.2 26.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgsql_http_19-1.7.2-6PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 pgsql_http_19 pgsql_http_19-1.7.2-6PGDG.rhel10.2.x86_64.rpm pgdg 1.7.2 27.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgsql_http_19-1.7.2-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 pgsql_http_19 pgsql_http_19-1.7.2-6PGDG.rhel10.1.x86_64.rpm pgdg 1.7.2 27.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgsql_http_19-1.7.2-6PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 pgsql_http_19 pgsql_http_19-1.7.2-6PGDG.rhel10.3.aarch64.rpm pgdg 1.7.2 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgsql_http_19-1.7.2-6PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 pgsql_http_19 pgsql_http_19-1.7.2-6PGDG.rhel10.2.aarch64.rpm pgdg 1.7.2 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgsql_http_19-1.7.2-6PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 pgsql_http_19 pgsql_http_19-1.7.2-6PGDG.rhel10.1.aarch64.rpm pgdg 1.7.2 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgsql_http_19-1.7.2-6PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-http postgresql-19-http_1.7.2-3.pgdg12+1_amd64.deb pgdg 1.7.2 45.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsql-http/postgresql-19-http_1.7.2-3.pgdg12+1_amd64.deb
 @ d12.x86_64 19 postgresql-19-http postgresql-19-http_1.7.2-2.pgdg12+3_amd64.deb pgdg 1.7.2 45.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsql-http/postgresql-19-http_1.7.2-2.pgdg12+3_amd64.deb
 @ d12.x86_64 19 postgresql-19-http postgresql-19-http_1.7.2-2.pgdg12+2_amd64.deb pgdg 1.7.2 45.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsql-http/postgresql-19-http_1.7.2-2.pgdg12+2_amd64.deb
@@ -111,11 +119,31 @@ weight: 4070
 @ el8.aarch64 18 pgsql_http_18 pgsql_http_18-1.7.2-2PGDG.rhel8.10.aarch64.rpm pgdg 1.7.2 24.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgsql_http_18-1.7.2-2PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pgsql_http_18 pgsql_http_18-1.7.0-1PGDG.rhel8.aarch64.rpm pgdg 1.7.0 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgsql_http_18-1.7.0-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 18 pgsql_http_18 pgsql_http_18-1.7.2-6PGDG.rhel9.9.x86_64.rpm pgdg 1.7.2 26.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsql_http_18-1.7.2-6PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pgsql_http_18 pgsql_http_18-1.7.2-6PGDG.rhel9.8.x86_64.rpm pgdg 1.7.2 26.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsql_http_18-1.7.2-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pgsql_http_18 pgsql_http_18-1.7.2-6PGDG.rhel9.7.x86_64.rpm pgdg 1.7.2 26.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsql_http_18-1.7.2-6PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pgsql_http_18 pgsql_http_18-1.7.2-2PGDG.rhel9.8.x86_64.rpm pgdg 1.7.2 25.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsql_http_18-1.7.2-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pgsql_http_18 pgsql_http_18-1.7.2-2PGDG.rhel9.7.x86_64.rpm pgdg 1.7.2 25.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsql_http_18-1.7.2-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pgsql_http_18 pgsql_http_18-1.7.0-3PGDG.rhel9.8.x86_64.rpm pgdg 1.7.0 25.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsql_http_18-1.7.0-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pgsql_http_18 pgsql_http_18-1.7.0-1PGDG.rhel9.x86_64.rpm pgdg 1.7.0 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgsql_http_18-1.7.0-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 18 pgsql_http_18 pgsql_http_18-1.7.2-6PGDG.rhel9.9.aarch64.rpm pgdg 1.7.2 25.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsql_http_18-1.7.2-6PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pgsql_http_18 pgsql_http_18-1.7.2-6PGDG.rhel9.8.aarch64.rpm pgdg 1.7.2 25.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsql_http_18-1.7.2-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pgsql_http_18 pgsql_http_18-1.7.2-6PGDG.rhel9.7.aarch64.rpm pgdg 1.7.2 25.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsql_http_18-1.7.2-6PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pgsql_http_18 pgsql_http_18-1.7.2-2PGDG.rhel9.8.aarch64.rpm pgdg 1.7.2 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsql_http_18-1.7.2-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pgsql_http_18 pgsql_http_18-1.7.2-2PGDG.rhel9.7.aarch64.rpm pgdg 1.7.2 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsql_http_18-1.7.2-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pgsql_http_18 pgsql_http_18-1.7.0-3PGDG.rhel9.8.aarch64.rpm pgdg 1.7.0 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsql_http_18-1.7.0-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pgsql_http_18 pgsql_http_18-1.7.0-1PGDG.rhel9.aarch64.rpm pgdg 1.7.0 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgsql_http_18-1.7.0-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 18 pgsql_http_18 pgsql_http_18-1.7.2-6PGDG.rhel10.3.x86_64.rpm pgdg 1.7.2 27.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsql_http_18-1.7.2-6PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pgsql_http_18 pgsql_http_18-1.7.2-6PGDG.rhel10.2.x86_64.rpm pgdg 1.7.2 27.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsql_http_18-1.7.2-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgsql_http_18 pgsql_http_18-1.7.2-6PGDG.rhel10.1.x86_64.rpm pgdg 1.7.2 27.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsql_http_18-1.7.2-6PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pgsql_http_18 pgsql_http_18-1.7.2-2PGDG.rhel10.2.x86_64.rpm pgdg 1.7.2 26.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsql_http_18-1.7.2-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgsql_http_18 pgsql_http_18-1.7.2-2PGDG.rhel10.1.x86_64.rpm pgdg 1.7.2 26.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsql_http_18-1.7.2-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pgsql_http_18 pgsql_http_18-1.7.0-3PGDG.rhel10.2.x86_64.rpm pgdg 1.7.0 25.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsql_http_18-1.7.0-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgsql_http_18 pgsql_http_18-1.7.0-1PGDG.rhel10.x86_64.rpm pgdg 1.7.0 25.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgsql_http_18-1.7.0-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 18 pgsql_http_18 pgsql_http_18-1.7.2-6PGDG.rhel10.3.aarch64.rpm pgdg 1.7.2 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsql_http_18-1.7.2-6PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pgsql_http_18 pgsql_http_18-1.7.2-6PGDG.rhel10.2.aarch64.rpm pgdg 1.7.2 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsql_http_18-1.7.2-6PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pgsql_http_18 pgsql_http_18-1.7.2-6PGDG.rhel10.1.aarch64.rpm pgdg 1.7.2 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsql_http_18-1.7.2-6PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pgsql_http_18 pgsql_http_18-1.7.2-2PGDG.rhel10.2.aarch64.rpm pgdg 1.7.2 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsql_http_18-1.7.2-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pgsql_http_18 pgsql_http_18-1.7.2-2PGDG.rhel10.1.aarch64.rpm pgdg 1.7.2 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsql_http_18-1.7.2-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pgsql_http_18 pgsql_http_18-1.7.0-3PGDG.rhel10.2.aarch64.rpm pgdg 1.7.0 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsql_http_18-1.7.0-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pgsql_http_18 pgsql_http_18-1.7.0-1PGDG.rhel10.aarch64.rpm pgdg 1.7.0 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgsql_http_18-1.7.0-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 18 postgresql-18-http postgresql-18-http_1.7.2-3.pgdg12+1_amd64.deb pgdg 1.7.2 45.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgsql-http/postgresql-18-http_1.7.2-3.pgdg12+1_amd64.deb
@@ -161,11 +189,38 @@ weight: 4070
 @ el8.aarch64 17 pgsql_http_17 pgsql_http_17-1.6.2-1PGDG.rhel8.aarch64.rpm pgdg 1.6.2 22.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgsql_http_17-1.6.2-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 17 pgsql_http_17 pgsql_http_17-1.6.0-2PGDG.rhel8.aarch64.rpm pgdg 1.6.0 22.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgsql_http_17-1.6.0-2PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 pgsql_http_17 pgsql_http_17-1.7.2-6PGDG.rhel9.9.x86_64.rpm pgdg 1.7.2 26.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsql_http_17-1.7.2-6PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pgsql_http_17 pgsql_http_17-1.7.2-6PGDG.rhel9.8.x86_64.rpm pgdg 1.7.2 26.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsql_http_17-1.7.2-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pgsql_http_17 pgsql_http_17-1.7.2-6PGDG.rhel9.7.x86_64.rpm pgdg 1.7.2 26.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsql_http_17-1.7.2-6PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pgsql_http_17 pgsql_http_17-1.7.2-2PGDG.rhel9.8.x86_64.rpm pgdg 1.7.2 25.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsql_http_17-1.7.2-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pgsql_http_17 pgsql_http_17-1.7.2-2PGDG.rhel9.7.x86_64.rpm pgdg 1.7.2 25.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsql_http_17-1.7.2-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pgsql_http_17 pgsql_http_17-1.7.0-3PGDG.rhel9.8.x86_64.rpm pgdg 1.7.0 25.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsql_http_17-1.7.0-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pgsql_http_17 pgsql_http_17-1.7.0-1PGDG.rhel9.x86_64.rpm pgdg 1.7.0 25.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsql_http_17-1.7.0-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 17 pgsql_http_17 pgsql_http_17-1.6.3-1PGDG.rhel9.x86_64.rpm pgdg 1.6.3 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsql_http_17-1.6.3-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 17 pgsql_http_17 pgsql_http_17-1.6.2-1PGDG.rhel9.x86_64.rpm pgdg 1.6.2 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsql_http_17-1.6.2-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 17 pgsql_http_17 pgsql_http_17-1.6.0-2PGDG.rhel9.x86_64.rpm pgdg 1.6.0 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgsql_http_17-1.6.0-2PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 pgsql_http_17 pgsql_http_17-1.7.2-6PGDG.rhel9.9.aarch64.rpm pgdg 1.7.2 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsql_http_17-1.7.2-6PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pgsql_http_17 pgsql_http_17-1.7.2-6PGDG.rhel9.8.aarch64.rpm pgdg 1.7.2 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsql_http_17-1.7.2-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pgsql_http_17 pgsql_http_17-1.7.2-6PGDG.rhel9.7.aarch64.rpm pgdg 1.7.2 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsql_http_17-1.7.2-6PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pgsql_http_17 pgsql_http_17-1.7.2-2PGDG.rhel9.8.aarch64.rpm pgdg 1.7.2 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsql_http_17-1.7.2-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pgsql_http_17 pgsql_http_17-1.7.2-2PGDG.rhel9.7.aarch64.rpm pgdg 1.7.2 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsql_http_17-1.7.2-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pgsql_http_17 pgsql_http_17-1.7.0-3PGDG.rhel9.8.aarch64.rpm pgdg 1.7.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsql_http_17-1.7.0-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pgsql_http_17 pgsql_http_17-1.7.0-1PGDG.rhel9.aarch64.rpm pgdg 1.7.0 23.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsql_http_17-1.7.0-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 17 pgsql_http_17 pgsql_http_17-1.6.3-1PGDG.rhel9.aarch64.rpm pgdg 1.6.3 22.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsql_http_17-1.6.3-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 17 pgsql_http_17 pgsql_http_17-1.6.2-1PGDG.rhel9.aarch64.rpm pgdg 1.6.2 23.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsql_http_17-1.6.2-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 17 pgsql_http_17 pgsql_http_17-1.6.0-2PGDG.rhel9.aarch64.rpm pgdg 1.6.0 22.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgsql_http_17-1.6.0-2PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 pgsql_http_17 pgsql_http_17-1.7.2-6PGDG.rhel10.3.x86_64.rpm pgdg 1.7.2 26.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsql_http_17-1.7.2-6PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pgsql_http_17 pgsql_http_17-1.7.2-6PGDG.rhel10.2.x86_64.rpm pgdg 1.7.2 26.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsql_http_17-1.7.2-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgsql_http_17 pgsql_http_17-1.7.2-6PGDG.rhel10.1.x86_64.rpm pgdg 1.7.2 26.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsql_http_17-1.7.2-6PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pgsql_http_17 pgsql_http_17-1.7.2-2PGDG.rhel10.2.x86_64.rpm pgdg 1.7.2 26.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsql_http_17-1.7.2-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgsql_http_17 pgsql_http_17-1.7.2-2PGDG.rhel10.1.x86_64.rpm pgdg 1.7.2 26.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsql_http_17-1.7.2-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pgsql_http_17 pgsql_http_17-1.7.0-3PGDG.rhel10.2.x86_64.rpm pgdg 1.7.0 25.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsql_http_17-1.7.0-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgsql_http_17 pgsql_http_17-1.7.0-1PGDG.rhel10.x86_64.rpm pgdg 1.7.0 26.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsql_http_17-1.7.0-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 17 pgsql_http_17 pgsql_http_17-1.6.3-2PGDG.rhel10.x86_64.rpm pgdg 1.6.3 25.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgsql_http_17-1.6.3-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 pgsql_http_17 pgsql_http_17-1.7.2-6PGDG.rhel10.3.aarch64.rpm pgdg 1.7.2 25.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsql_http_17-1.7.2-6PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pgsql_http_17 pgsql_http_17-1.7.2-6PGDG.rhel10.2.aarch64.rpm pgdg 1.7.2 25.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsql_http_17-1.7.2-6PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pgsql_http_17 pgsql_http_17-1.7.2-6PGDG.rhel10.1.aarch64.rpm pgdg 1.7.2 25.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsql_http_17-1.7.2-6PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pgsql_http_17 pgsql_http_17-1.7.2-2PGDG.rhel10.2.aarch64.rpm pgdg 1.7.2 24.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsql_http_17-1.7.2-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pgsql_http_17 pgsql_http_17-1.7.2-2PGDG.rhel10.1.aarch64.rpm pgdg 1.7.2 24.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsql_http_17-1.7.2-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pgsql_http_17 pgsql_http_17-1.7.0-3PGDG.rhel10.2.aarch64.rpm pgdg 1.7.0 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsql_http_17-1.7.0-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pgsql_http_17 pgsql_http_17-1.7.0-1PGDG.rhel10.aarch64.rpm pgdg 1.7.0 24.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsql_http_17-1.7.0-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 17 pgsql_http_17 pgsql_http_17-1.6.3-2PGDG.rhel10.aarch64.rpm pgdg 1.6.3 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgsql_http_17-1.6.3-2PGDG.rhel10.aarch64.rpm
@@ -214,11 +269,40 @@ weight: 4070
 @ el8.aarch64 16 pgsql_http_16 pgsql_http_16-1.6.0-2PGDG.rhel8.aarch64.rpm pgdg 1.6.0 22.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgsql_http_16-1.6.0-2PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 16 pgsql_http_16 pgsql_http_16-1.6.0-1PGDG.rhel8.aarch64.rpm pgdg 1.6.0 21.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgsql_http_16-1.6.0-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 pgsql_http_16 pgsql_http_16-1.7.2-6PGDG.rhel9.9.x86_64.rpm pgdg 1.7.2 26.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsql_http_16-1.7.2-6PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pgsql_http_16 pgsql_http_16-1.7.2-6PGDG.rhel9.8.x86_64.rpm pgdg 1.7.2 26.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsql_http_16-1.7.2-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pgsql_http_16 pgsql_http_16-1.7.2-6PGDG.rhel9.7.x86_64.rpm pgdg 1.7.2 26.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsql_http_16-1.7.2-6PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pgsql_http_16 pgsql_http_16-1.7.2-2PGDG.rhel9.8.x86_64.rpm pgdg 1.7.2 25.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsql_http_16-1.7.2-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pgsql_http_16 pgsql_http_16-1.7.2-2PGDG.rhel9.7.x86_64.rpm pgdg 1.7.2 25.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsql_http_16-1.7.2-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pgsql_http_16 pgsql_http_16-1.7.0-3PGDG.rhel9.8.x86_64.rpm pgdg 1.7.0 25.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsql_http_16-1.7.0-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pgsql_http_16 pgsql_http_16-1.7.0-1PGDG.rhel9.x86_64.rpm pgdg 1.7.0 25.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsql_http_16-1.7.0-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pgsql_http_16 pgsql_http_16-1.6.3-1PGDG.rhel9.x86_64.rpm pgdg 1.6.3 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsql_http_16-1.6.3-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pgsql_http_16 pgsql_http_16-1.6.2-1PGDG.rhel9.x86_64.rpm pgdg 1.6.2 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsql_http_16-1.6.2-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pgsql_http_16 pgsql_http_16-1.6.0-2PGDG.rhel9.x86_64.rpm pgdg 1.6.0 23.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsql_http_16-1.6.0-2PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pgsql_http_16 pgsql_http_16-1.6.0-1PGDG.rhel9.x86_64.rpm pgdg 1.6.0 23.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgsql_http_16-1.6.0-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 pgsql_http_16 pgsql_http_16-1.7.2-6PGDG.rhel9.9.aarch64.rpm pgdg 1.7.2 25.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsql_http_16-1.7.2-6PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pgsql_http_16 pgsql_http_16-1.7.2-6PGDG.rhel9.8.aarch64.rpm pgdg 1.7.2 25.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsql_http_16-1.7.2-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pgsql_http_16 pgsql_http_16-1.7.2-6PGDG.rhel9.7.aarch64.rpm pgdg 1.7.2 25.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsql_http_16-1.7.2-6PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pgsql_http_16 pgsql_http_16-1.7.2-2PGDG.rhel9.8.aarch64.rpm pgdg 1.7.2 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsql_http_16-1.7.2-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pgsql_http_16 pgsql_http_16-1.7.2-2PGDG.rhel9.7.aarch64.rpm pgdg 1.7.2 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsql_http_16-1.7.2-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pgsql_http_16 pgsql_http_16-1.7.0-3PGDG.rhel9.8.aarch64.rpm pgdg 1.7.0 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsql_http_16-1.7.0-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pgsql_http_16 pgsql_http_16-1.7.0-1PGDG.rhel9.aarch64.rpm pgdg 1.7.0 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsql_http_16-1.7.0-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pgsql_http_16 pgsql_http_16-1.6.3-1PGDG.rhel9.aarch64.rpm pgdg 1.6.3 22.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsql_http_16-1.6.3-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pgsql_http_16 pgsql_http_16-1.6.2-1PGDG.rhel9.aarch64.rpm pgdg 1.6.2 23.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsql_http_16-1.6.2-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pgsql_http_16 pgsql_http_16-1.6.0-2PGDG.rhel9.aarch64.rpm pgdg 1.6.0 22.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsql_http_16-1.6.0-2PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pgsql_http_16 pgsql_http_16-1.6.0-1PGDG.rhel9.aarch64.rpm pgdg 1.6.0 22.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgsql_http_16-1.6.0-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 pgsql_http_16 pgsql_http_16-1.7.2-6PGDG.rhel10.3.x86_64.rpm pgdg 1.7.2 26.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsql_http_16-1.7.2-6PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pgsql_http_16 pgsql_http_16-1.7.2-6PGDG.rhel10.2.x86_64.rpm pgdg 1.7.2 26.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsql_http_16-1.7.2-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgsql_http_16 pgsql_http_16-1.7.2-6PGDG.rhel10.1.x86_64.rpm pgdg 1.7.2 26.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsql_http_16-1.7.2-6PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pgsql_http_16 pgsql_http_16-1.7.2-2PGDG.rhel10.2.x86_64.rpm pgdg 1.7.2 26.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsql_http_16-1.7.2-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgsql_http_16 pgsql_http_16-1.7.2-2PGDG.rhel10.1.x86_64.rpm pgdg 1.7.2 26.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsql_http_16-1.7.2-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pgsql_http_16 pgsql_http_16-1.7.0-3PGDG.rhel10.2.x86_64.rpm pgdg 1.7.0 25.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsql_http_16-1.7.0-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgsql_http_16 pgsql_http_16-1.7.0-1PGDG.rhel10.x86_64.rpm pgdg 1.7.0 25.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsql_http_16-1.7.0-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 16 pgsql_http_16 pgsql_http_16-1.6.3-2PGDG.rhel10.x86_64.rpm pgdg 1.6.3 25.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgsql_http_16-1.6.3-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 pgsql_http_16 pgsql_http_16-1.7.2-6PGDG.rhel10.3.aarch64.rpm pgdg 1.7.2 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsql_http_16-1.7.2-6PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pgsql_http_16 pgsql_http_16-1.7.2-6PGDG.rhel10.2.aarch64.rpm pgdg 1.7.2 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsql_http_16-1.7.2-6PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pgsql_http_16 pgsql_http_16-1.7.2-6PGDG.rhel10.1.aarch64.rpm pgdg 1.7.2 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsql_http_16-1.7.2-6PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pgsql_http_16 pgsql_http_16-1.7.2-2PGDG.rhel10.2.aarch64.rpm pgdg 1.7.2 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsql_http_16-1.7.2-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pgsql_http_16 pgsql_http_16-1.7.2-2PGDG.rhel10.1.aarch64.rpm pgdg 1.7.2 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsql_http_16-1.7.2-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pgsql_http_16 pgsql_http_16-1.7.0-3PGDG.rhel10.2.aarch64.rpm pgdg 1.7.0 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsql_http_16-1.7.0-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pgsql_http_16 pgsql_http_16-1.7.0-1PGDG.rhel10.aarch64.rpm pgdg 1.7.0 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsql_http_16-1.7.0-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 16 pgsql_http_16 pgsql_http_16-1.6.3-2PGDG.rhel10.aarch64.rpm pgdg 1.6.3 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgsql_http_16-1.6.3-2PGDG.rhel10.aarch64.rpm
@@ -267,11 +351,40 @@ weight: 4070
 @ el8.aarch64 15 pgsql_http_15 pgsql_http_15-1.6.0-2PGDG.rhel8.aarch64.rpm pgdg 1.6.0 22.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgsql_http_15-1.6.0-2PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 15 pgsql_http_15 pgsql_http_15-1.6.0-1PGDG.rhel8.aarch64.rpm pgdg 1.6.0 22.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgsql_http_15-1.6.0-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 15 pgsql_http_15 pgsql_http_15-1.7.2-6PGDG.rhel9.9.x86_64.rpm pgdg 1.7.2 26.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsql_http_15-1.7.2-6PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pgsql_http_15 pgsql_http_15-1.7.2-6PGDG.rhel9.8.x86_64.rpm pgdg 1.7.2 26.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsql_http_15-1.7.2-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pgsql_http_15 pgsql_http_15-1.7.2-6PGDG.rhel9.7.x86_64.rpm pgdg 1.7.2 26.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsql_http_15-1.7.2-6PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pgsql_http_15 pgsql_http_15-1.7.2-2PGDG.rhel9.8.x86_64.rpm pgdg 1.7.2 26.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsql_http_15-1.7.2-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pgsql_http_15 pgsql_http_15-1.7.2-2PGDG.rhel9.7.x86_64.rpm pgdg 1.7.2 25.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsql_http_15-1.7.2-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pgsql_http_15 pgsql_http_15-1.7.0-3PGDG.rhel9.8.x86_64.rpm pgdg 1.7.0 25.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsql_http_15-1.7.0-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pgsql_http_15 pgsql_http_15-1.7.0-1PGDG.rhel9.x86_64.rpm pgdg 1.7.0 25.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsql_http_15-1.7.0-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pgsql_http_15 pgsql_http_15-1.6.3-1PGDG.rhel9.x86_64.rpm pgdg 1.6.3 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsql_http_15-1.6.3-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pgsql_http_15 pgsql_http_15-1.6.2-1PGDG.rhel9.x86_64.rpm pgdg 1.6.2 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsql_http_15-1.6.2-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pgsql_http_15 pgsql_http_15-1.6.0-2PGDG.rhel9.x86_64.rpm pgdg 1.6.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsql_http_15-1.6.0-2PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pgsql_http_15 pgsql_http_15-1.6.0-1PGDG.rhel9.x86_64.rpm pgdg 1.6.0 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgsql_http_15-1.6.0-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 15 pgsql_http_15 pgsql_http_15-1.7.2-6PGDG.rhel9.9.aarch64.rpm pgdg 1.7.2 25.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsql_http_15-1.7.2-6PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pgsql_http_15 pgsql_http_15-1.7.2-6PGDG.rhel9.8.aarch64.rpm pgdg 1.7.2 25.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsql_http_15-1.7.2-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pgsql_http_15 pgsql_http_15-1.7.2-6PGDG.rhel9.7.aarch64.rpm pgdg 1.7.2 25.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsql_http_15-1.7.2-6PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pgsql_http_15 pgsql_http_15-1.7.2-2PGDG.rhel9.8.aarch64.rpm pgdg 1.7.2 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsql_http_15-1.7.2-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pgsql_http_15 pgsql_http_15-1.7.2-2PGDG.rhel9.7.aarch64.rpm pgdg 1.7.2 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsql_http_15-1.7.2-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pgsql_http_15 pgsql_http_15-1.7.0-3PGDG.rhel9.8.aarch64.rpm pgdg 1.7.0 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsql_http_15-1.7.0-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pgsql_http_15 pgsql_http_15-1.7.0-1PGDG.rhel9.aarch64.rpm pgdg 1.7.0 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsql_http_15-1.7.0-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pgsql_http_15 pgsql_http_15-1.6.3-1PGDG.rhel9.aarch64.rpm pgdg 1.6.3 23.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsql_http_15-1.6.3-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pgsql_http_15 pgsql_http_15-1.6.2-1PGDG.rhel9.aarch64.rpm pgdg 1.6.2 23.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsql_http_15-1.6.2-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pgsql_http_15 pgsql_http_15-1.6.0-2PGDG.rhel9.aarch64.rpm pgdg 1.6.0 23.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsql_http_15-1.6.0-2PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pgsql_http_15 pgsql_http_15-1.6.0-1PGDG.rhel9.aarch64.rpm pgdg 1.6.0 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgsql_http_15-1.6.0-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 15 pgsql_http_15 pgsql_http_15-1.7.2-6PGDG.rhel10.3.x86_64.rpm pgdg 1.7.2 27.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsql_http_15-1.7.2-6PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pgsql_http_15 pgsql_http_15-1.7.2-6PGDG.rhel10.2.x86_64.rpm pgdg 1.7.2 27.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsql_http_15-1.7.2-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgsql_http_15 pgsql_http_15-1.7.2-6PGDG.rhel10.1.x86_64.rpm pgdg 1.7.2 27.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsql_http_15-1.7.2-6PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pgsql_http_15 pgsql_http_15-1.7.2-2PGDG.rhel10.2.x86_64.rpm pgdg 1.7.2 26.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsql_http_15-1.7.2-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgsql_http_15 pgsql_http_15-1.7.2-2PGDG.rhel10.1.x86_64.rpm pgdg 1.7.2 26.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsql_http_15-1.7.2-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pgsql_http_15 pgsql_http_15-1.7.0-3PGDG.rhel10.2.x86_64.rpm pgdg 1.7.0 26.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsql_http_15-1.7.0-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgsql_http_15 pgsql_http_15-1.7.0-1PGDG.rhel10.x86_64.rpm pgdg 1.7.0 26.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsql_http_15-1.7.0-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 15 pgsql_http_15 pgsql_http_15-1.6.3-2PGDG.rhel10.x86_64.rpm pgdg 1.6.3 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgsql_http_15-1.6.3-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 pgsql_http_15 pgsql_http_15-1.7.2-6PGDG.rhel10.3.aarch64.rpm pgdg 1.7.2 25.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsql_http_15-1.7.2-6PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pgsql_http_15 pgsql_http_15-1.7.2-6PGDG.rhel10.2.aarch64.rpm pgdg 1.7.2 25.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsql_http_15-1.7.2-6PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pgsql_http_15 pgsql_http_15-1.7.2-6PGDG.rhel10.1.aarch64.rpm pgdg 1.7.2 25.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsql_http_15-1.7.2-6PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pgsql_http_15 pgsql_http_15-1.7.2-2PGDG.rhel10.2.aarch64.rpm pgdg 1.7.2 24.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsql_http_15-1.7.2-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pgsql_http_15 pgsql_http_15-1.7.2-2PGDG.rhel10.1.aarch64.rpm pgdg 1.7.2 24.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsql_http_15-1.7.2-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pgsql_http_15 pgsql_http_15-1.7.0-3PGDG.rhel10.2.aarch64.rpm pgdg 1.7.0 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsql_http_15-1.7.0-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pgsql_http_15 pgsql_http_15-1.7.0-1PGDG.rhel10.aarch64.rpm pgdg 1.7.0 24.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsql_http_15-1.7.0-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 15 pgsql_http_15 pgsql_http_15-1.6.3-2PGDG.rhel10.aarch64.rpm pgdg 1.6.3 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgsql_http_15-1.6.3-2PGDG.rhel10.aarch64.rpm
@@ -358,7 +471,7 @@ apt install -y postgresql-15-http   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION http;
+CREATE EXTENSION "http";
 ```
 
 ## 用法

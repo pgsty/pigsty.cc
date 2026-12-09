@@ -197,7 +197,7 @@ apt install -y postgresql-15-pg-ecdsa   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pguecc;
+CREATE EXTENSION "pguecc";
 ```
 
 

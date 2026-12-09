@@ -55,10 +55,10 @@ weight: 1040
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.2 1 | AVAIL PGDG 1.2.2 2 | AVAIL PGDG 1.2.2 3 | AVAIL PGDG 1.2.2 3 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.2 1 | AVAIL PGDG 1.2.2 2 | AVAIL PGDG 1.2.2 3 | AVAIL PGDG 1.2.2 3 |
-| el9.x86_64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PGDG 1.2.2 2 | AVAIL PGDG 1.2.2 2 | AVAIL PGDG 1.2.2 2 |
-| el9.aarch64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PGDG 1.2.2 2 | AVAIL PGDG 1.2.2 2 | AVAIL PGDG 1.2.2 2 |
-| el10.x86_64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PGDG 1.2.2 2 | AVAIL PGDG 1.2.2 2 | AVAIL PGDG 1.2.2 2 |
-| el10.aarch64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PGDG 1.2.2 5 | AVAIL PGDG 1.2.2 5 | AVAIL PGDG 1.2.2 5 |
+| el9.x86_64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PGDG 1.2.2 6 | AVAIL PGDG 1.2.2 6 | AVAIL PGDG 1.2.2 6 |
+| el9.aarch64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PGDG 1.2.2 6 | AVAIL PGDG 1.2.2 6 | AVAIL PGDG 1.2.2 6 |
+| el10.x86_64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PGDG 1.2.2 6 | AVAIL PGDG 1.2.2 6 | AVAIL PGDG 1.2.2 6 |
+| el10.aarch64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PGDG 1.2.2 6 | AVAIL PGDG 1.2.2 6 | AVAIL PGDG 1.2.2 6 |
 | d12.x86_64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 |
 | d12.aarch64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 |
 | d13.x86_64 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 | AVAIL PIGSTY 1.2.2 1 |
@@ -104,13 +104,26 @@ weight: 1040
 @ el8.aarch64 17 temporal_tables_17 temporal_tables_17-1.2.2-10PGDG.rhel8.10.aarch64.rpm pgdg 1.2.2 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/temporal_tables_17-1.2.2-10PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 temporal_tables_17 temporal_tables_17-1.2.2-1PGSTY.el8.aarch64.rpm pigsty 1.2.2 33.7KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/temporal_tables_17-1.2.2-1PGSTY.el8.aarch64.rpm
 @ el9.x86_64 17 temporal_tables_17 temporal_tables_17-1.2.2-10PGDG.rhel9.9.x86_64.rpm pgdg 1.2.2 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/temporal_tables_17-1.2.2-10PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 temporal_tables_17 temporal_tables_17-1.2.2-10PGDG.rhel9.8.x86_64.rpm pgdg 1.2.2 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/temporal_tables_17-1.2.2-10PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 temporal_tables_17 temporal_tables_17-1.2.2-10PGDG.rhel9.7.x86_64.rpm pgdg 1.2.2 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/temporal_tables_17-1.2.2-10PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 temporal_tables_17 temporal_tables_17-1.2.2-7PGDG.rhel9.8.x86_64.rpm pgdg 1.2.2 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/temporal_tables_17-1.2.2-7PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 temporal_tables_17 temporal_tables_17-1.2.2-4PGDG.rhel9.x86_64.rpm pgdg 1.2.2 24.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/temporal_tables_17-1.2.2-4PGDG.rhel9.x86_64.rpm
 @ el9.x86_64 17 temporal_tables_17 temporal_tables_17-1.2.2-1PGSTY.el9.x86_64.rpm pigsty 1.2.2 35.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/temporal_tables_17-1.2.2-1PGSTY.el9.x86_64.rpm
 @ el9.aarch64 17 temporal_tables_17 temporal_tables_17-1.2.2-10PGDG.rhel9.9.aarch64.rpm pgdg 1.2.2 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/temporal_tables_17-1.2.2-10PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 temporal_tables_17 temporal_tables_17-1.2.2-10PGDG.rhel9.8.aarch64.rpm pgdg 1.2.2 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/temporal_tables_17-1.2.2-10PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 temporal_tables_17 temporal_tables_17-1.2.2-10PGDG.rhel9.7.aarch64.rpm pgdg 1.2.2 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/temporal_tables_17-1.2.2-10PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 temporal_tables_17 temporal_tables_17-1.2.2-7PGDG.rhel9.8.aarch64.rpm pgdg 1.2.2 23.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/temporal_tables_17-1.2.2-7PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 temporal_tables_17 temporal_tables_17-1.2.2-4PGDG.rhel9.aarch64.rpm pgdg 1.2.2 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/temporal_tables_17-1.2.2-4PGDG.rhel9.aarch64.rpm
 @ el9.aarch64 17 temporal_tables_17 temporal_tables_17-1.2.2-1PGSTY.el9.aarch64.rpm pigsty 1.2.2 34.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/temporal_tables_17-1.2.2-1PGSTY.el9.aarch64.rpm
 @ el10.x86_64 17 temporal_tables_17 temporal_tables_17-1.2.2-10PGDG.rhel10.3.x86_64.rpm pgdg 1.2.2 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/temporal_tables_17-1.2.2-10PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 temporal_tables_17 temporal_tables_17-1.2.2-10PGDG.rhel10.2.x86_64.rpm pgdg 1.2.2 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/temporal_tables_17-1.2.2-10PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 temporal_tables_17 temporal_tables_17-1.2.2-10PGDG.rhel10.1.x86_64.rpm pgdg 1.2.2 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/temporal_tables_17-1.2.2-10PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 temporal_tables_17 temporal_tables_17-1.2.2-7PGDG.rhel10.2.x86_64.rpm pgdg 1.2.2 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/temporal_tables_17-1.2.2-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 temporal_tables_17 temporal_tables_17-1.2.2-5PGDG.rhel10.x86_64.rpm pgdg 1.2.2 24.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/temporal_tables_17-1.2.2-5PGDG.rhel10.x86_64.rpm
 @ el10.x86_64 17 temporal_tables_17 temporal_tables_17-1.2.2-1PGSTY.el10.x86_64.rpm pigsty 1.2.2 35.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/temporal_tables_17-1.2.2-1PGSTY.el10.x86_64.rpm
 @ el10.aarch64 17 temporal_tables_17 temporal_tables_17-1.2.2-10PGDG.rhel10.3.aarch64.rpm pgdg 1.2.2 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/temporal_tables_17-1.2.2-10PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 temporal_tables_17 temporal_tables_17-1.2.2-10PGDG.rhel10.2.aarch64.rpm pgdg 1.2.2 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/temporal_tables_17-1.2.2-10PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 temporal_tables_17 temporal_tables_17-1.2.2-10PGDG.rhel10.1.aarch64.rpm pgdg 1.2.2 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/temporal_tables_17-1.2.2-10PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 temporal_tables_17 temporal_tables_17-1.2.2-7PGDG.rhel10.2.aarch64.rpm pgdg 1.2.2 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/temporal_tables_17-1.2.2-7PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 temporal_tables_17 temporal_tables_17-1.2.2-5PGDG.rhel10.aarch64.rpm pgdg 1.2.2 24.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/temporal_tables_17-1.2.2-5PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 17 temporal_tables_17 temporal_tables_17-1.2.2-1PGSTY.el10.aarch64.rpm pigsty 1.2.2 34.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/temporal_tables_17-1.2.2-1PGSTY.el10.aarch64.rpm
@@ -131,13 +144,26 @@ weight: 1040
 @ el8.aarch64 16 temporal_tables_16 temporal_tables_16-1.2.2-2PGDG.rhel8.aarch64.rpm pgdg 1.2.2 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/temporal_tables_16-1.2.2-2PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 16 temporal_tables_16 temporal_tables_16-1.2.2-1PGSTY.el8.aarch64.rpm pigsty 1.2.2 33.7KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/temporal_tables_16-1.2.2-1PGSTY.el8.aarch64.rpm
 @ el9.x86_64 16 temporal_tables_16 temporal_tables_16-1.2.2-10PGDG.rhel9.9.x86_64.rpm pgdg 1.2.2 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/temporal_tables_16-1.2.2-10PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 temporal_tables_16 temporal_tables_16-1.2.2-10PGDG.rhel9.8.x86_64.rpm pgdg 1.2.2 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/temporal_tables_16-1.2.2-10PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 temporal_tables_16 temporal_tables_16-1.2.2-10PGDG.rhel9.7.x86_64.rpm pgdg 1.2.2 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/temporal_tables_16-1.2.2-10PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 temporal_tables_16 temporal_tables_16-1.2.2-7PGDG.rhel9.8.x86_64.rpm pgdg 1.2.2 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/temporal_tables_16-1.2.2-7PGDG.rhel9.8.x86_64.rpm
 @ el9.x86_64 16 temporal_tables_16 temporal_tables_16-1.2.2-1PGSTY.el9.x86_64.rpm pigsty 1.2.2 35.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/temporal_tables_16-1.2.2-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 16 temporal_tables_16 temporal_tables_16-1.2.2-1PGDG.rhel9.x86_64.rpm pgdg 1.2.2 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/temporal_tables_16-1.2.2-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 temporal_tables_16 temporal_tables_16-1.2.2-10PGDG.rhel9.9.aarch64.rpm pgdg 1.2.2 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/temporal_tables_16-1.2.2-10PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 temporal_tables_16 temporal_tables_16-1.2.2-10PGDG.rhel9.8.aarch64.rpm pgdg 1.2.2 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/temporal_tables_16-1.2.2-10PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 temporal_tables_16 temporal_tables_16-1.2.2-10PGDG.rhel9.7.aarch64.rpm pgdg 1.2.2 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/temporal_tables_16-1.2.2-10PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 temporal_tables_16 temporal_tables_16-1.2.2-7PGDG.rhel9.8.aarch64.rpm pgdg 1.2.2 23.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/temporal_tables_16-1.2.2-7PGDG.rhel9.8.aarch64.rpm
 @ el9.aarch64 16 temporal_tables_16 temporal_tables_16-1.2.2-1PGSTY.el9.aarch64.rpm pigsty 1.2.2 34.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/temporal_tables_16-1.2.2-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 16 temporal_tables_16 temporal_tables_16-1.2.2-1PGDG.rhel9.aarch64.rpm pgdg 1.2.2 22.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/temporal_tables_16-1.2.2-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 temporal_tables_16 temporal_tables_16-1.2.2-10PGDG.rhel10.3.x86_64.rpm pgdg 1.2.2 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/temporal_tables_16-1.2.2-10PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 temporal_tables_16 temporal_tables_16-1.2.2-10PGDG.rhel10.2.x86_64.rpm pgdg 1.2.2 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/temporal_tables_16-1.2.2-10PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 temporal_tables_16 temporal_tables_16-1.2.2-10PGDG.rhel10.1.x86_64.rpm pgdg 1.2.2 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/temporal_tables_16-1.2.2-10PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 temporal_tables_16 temporal_tables_16-1.2.2-7PGDG.rhel10.2.x86_64.rpm pgdg 1.2.2 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/temporal_tables_16-1.2.2-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 temporal_tables_16 temporal_tables_16-1.2.2-5PGDG.rhel10.x86_64.rpm pgdg 1.2.2 24.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/temporal_tables_16-1.2.2-5PGDG.rhel10.x86_64.rpm
 @ el10.x86_64 16 temporal_tables_16 temporal_tables_16-1.2.2-1PGSTY.el10.x86_64.rpm pigsty 1.2.2 35.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/temporal_tables_16-1.2.2-1PGSTY.el10.x86_64.rpm
 @ el10.aarch64 16 temporal_tables_16 temporal_tables_16-1.2.2-10PGDG.rhel10.3.aarch64.rpm pgdg 1.2.2 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/temporal_tables_16-1.2.2-10PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 temporal_tables_16 temporal_tables_16-1.2.2-10PGDG.rhel10.2.aarch64.rpm pgdg 1.2.2 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/temporal_tables_16-1.2.2-10PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 temporal_tables_16 temporal_tables_16-1.2.2-10PGDG.rhel10.1.aarch64.rpm pgdg 1.2.2 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/temporal_tables_16-1.2.2-10PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 temporal_tables_16 temporal_tables_16-1.2.2-7PGDG.rhel10.2.aarch64.rpm pgdg 1.2.2 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/temporal_tables_16-1.2.2-7PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 temporal_tables_16 temporal_tables_16-1.2.2-5PGDG.rhel10.aarch64.rpm pgdg 1.2.2 24.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/temporal_tables_16-1.2.2-5PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 16 temporal_tables_16 temporal_tables_16-1.2.2-1PGSTY.el10.aarch64.rpm pigsty 1.2.2 34.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/temporal_tables_16-1.2.2-1PGSTY.el10.aarch64.rpm
@@ -158,13 +184,26 @@ weight: 1040
 @ el8.aarch64 15 temporal_tables_15 temporal_tables_15-1.2.2-2PGDG.rhel8.aarch64.rpm pgdg 1.2.2 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/temporal_tables_15-1.2.2-2PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 15 temporal_tables_15 temporal_tables_15-1.2.2-1PGSTY.el8.aarch64.rpm pigsty 1.2.2 33.7KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/temporal_tables_15-1.2.2-1PGSTY.el8.aarch64.rpm
 @ el9.x86_64 15 temporal_tables_15 temporal_tables_15-1.2.2-10PGDG.rhel9.9.x86_64.rpm pgdg 1.2.2 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/temporal_tables_15-1.2.2-10PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 temporal_tables_15 temporal_tables_15-1.2.2-10PGDG.rhel9.8.x86_64.rpm pgdg 1.2.2 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/temporal_tables_15-1.2.2-10PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 temporal_tables_15 temporal_tables_15-1.2.2-10PGDG.rhel9.7.x86_64.rpm pgdg 1.2.2 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/temporal_tables_15-1.2.2-10PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 temporal_tables_15 temporal_tables_15-1.2.2-7PGDG.rhel9.8.x86_64.rpm pgdg 1.2.2 24.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/temporal_tables_15-1.2.2-7PGDG.rhel9.8.x86_64.rpm
 @ el9.x86_64 15 temporal_tables_15 temporal_tables_15-1.2.2-1PGSTY.el9.x86_64.rpm pigsty 1.2.2 35.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/temporal_tables_15-1.2.2-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 15 temporal_tables_15 temporal_tables_15-1.2.2-1PGDG.rhel9.x86_64.rpm pgdg 1.2.2 23.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/temporal_tables_15-1.2.2-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 15 temporal_tables_15 temporal_tables_15-1.2.2-10PGDG.rhel9.9.aarch64.rpm pgdg 1.2.2 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/temporal_tables_15-1.2.2-10PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 temporal_tables_15 temporal_tables_15-1.2.2-10PGDG.rhel9.8.aarch64.rpm pgdg 1.2.2 23.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/temporal_tables_15-1.2.2-10PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 temporal_tables_15 temporal_tables_15-1.2.2-10PGDG.rhel9.7.aarch64.rpm pgdg 1.2.2 23.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/temporal_tables_15-1.2.2-10PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 temporal_tables_15 temporal_tables_15-1.2.2-7PGDG.rhel9.8.aarch64.rpm pgdg 1.2.2 23.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/temporal_tables_15-1.2.2-7PGDG.rhel9.8.aarch64.rpm
 @ el9.aarch64 15 temporal_tables_15 temporal_tables_15-1.2.2-1PGSTY.el9.aarch64.rpm pigsty 1.2.2 34.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/temporal_tables_15-1.2.2-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 15 temporal_tables_15 temporal_tables_15-1.2.2-1PGDG.rhel9.aarch64.rpm pgdg 1.2.2 22.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/temporal_tables_15-1.2.2-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 15 temporal_tables_15 temporal_tables_15-1.2.2-10PGDG.rhel10.3.x86_64.rpm pgdg 1.2.2 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/temporal_tables_15-1.2.2-10PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 temporal_tables_15 temporal_tables_15-1.2.2-10PGDG.rhel10.2.x86_64.rpm pgdg 1.2.2 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/temporal_tables_15-1.2.2-10PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 temporal_tables_15 temporal_tables_15-1.2.2-10PGDG.rhel10.1.x86_64.rpm pgdg 1.2.2 24.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/temporal_tables_15-1.2.2-10PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 temporal_tables_15 temporal_tables_15-1.2.2-7PGDG.rhel10.2.x86_64.rpm pgdg 1.2.2 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/temporal_tables_15-1.2.2-7PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 temporal_tables_15 temporal_tables_15-1.2.2-5PGDG.rhel10.x86_64.rpm pgdg 1.2.2 24.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/temporal_tables_15-1.2.2-5PGDG.rhel10.x86_64.rpm
 @ el10.x86_64 15 temporal_tables_15 temporal_tables_15-1.2.2-1PGSTY.el10.x86_64.rpm pigsty 1.2.2 35.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/temporal_tables_15-1.2.2-1PGSTY.el10.x86_64.rpm
 @ el10.aarch64 15 temporal_tables_15 temporal_tables_15-1.2.2-10PGDG.rhel10.3.aarch64.rpm pgdg 1.2.2 24.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/temporal_tables_15-1.2.2-10PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 temporal_tables_15 temporal_tables_15-1.2.2-10PGDG.rhel10.2.aarch64.rpm pgdg 1.2.2 24.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/temporal_tables_15-1.2.2-10PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 temporal_tables_15 temporal_tables_15-1.2.2-10PGDG.rhel10.1.aarch64.rpm pgdg 1.2.2 24.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/temporal_tables_15-1.2.2-10PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 temporal_tables_15 temporal_tables_15-1.2.2-7PGDG.rhel10.2.aarch64.rpm pgdg 1.2.2 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/temporal_tables_15-1.2.2-7PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 temporal_tables_15 temporal_tables_15-1.2.2-5PGDG.rhel10.aarch64.rpm pgdg 1.2.2 24.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/temporal_tables_15-1.2.2-5PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 15 temporal_tables_15 temporal_tables_15-1.2.2-1PGSTY.el10.aarch64.rpm pigsty 1.2.2 34.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/temporal_tables_15-1.2.2-1PGSTY.el10.aarch64.rpm
@@ -231,7 +270,7 @@ apt install -y postgresql-15-temporal-tables   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION temporal_tables;
+CREATE EXTENSION "temporal_tables";
 ```
 
 ## 用法

@@ -11,10 +11,10 @@ weight: 8710
     <div class="ext-card__title">pg-redis-fdw/redis_fdw</div>
     <div class="ext-card__desc">https://github.com/pg-redis-fdw/redis_fdw</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/redis_fdw-2.0+git20260808.ff37a7c8.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/redis_fdw-3.0.0.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">redis_fdw-2.0+git20260808.ff37a7c8.tar.gz</div>
-    <div class="ext-card__desc">redis_fdw-2.0+git20260808.ff37a7c8.tar.gz</div>
+    <div class="ext-card__title">redis_fdw-3.0.0.tar.gz</div>
+    <div class="ext-card__desc">redis_fdw-3.0.0.tar.gz</div>
   </a>
 </div>
 
@@ -25,7 +25,7 @@ weight: 8710
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`redis_fdw`**](/ext/e/redis_fdw) | `2.0` | <a class="ext-badge ext-badge--cate fdw" href="/ext/cate/fdw">FDW</a> | <a class="ext-badge ext-badge--license postgresql" href="/ext/license#postgresql">PostgreSQL</a> | <a class="ext-badge ext-badge--lang c" href="/ext/language#c">C</a> |
+| [**`redis_fdw`**](/ext/e/redis_fdw) | `2.1` | <a class="ext-badge ext-badge--cate fdw" href="/ext/cate/fdw">FDW</a> | <a class="ext-badge ext-badge--license postgresql" href="/ext/license#postgresql">PostgreSQL</a> | <a class="ext-badge ext-badge--lang c" href="/ext/language#c">C</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -42,108 +42,136 @@ weight: 8710
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#fdw) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.0` | {{< pgvers "19,18,17,16,15" >}} | `redis_fdw` | - |
-| [**RPM**](/ext/rpm#fdw) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.0.0` | {{< pgvers "19,18,17,16,15" >}} | `redis_fdw_$v` | - |
-| [**DEB**](/ext/deb#fdw) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.0.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-redis-fdw` | - |
+| [**EXT**](/ext/list#fdw) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.1` | {{< pgvers "19,18,17,16,15" >}} | `redis_fdw` | - |
+| [**RPM**](/ext/rpm#fdw) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `3.0.0` | {{< pgvers "19,18,17,16,15" >}} | `redis_fdw_$v` | - |
+| [**DEB**](/ext/deb#fdw) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `3.0.0` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-redis-fdw` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
 | **OS / PG** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 2.0 1 | AVAIL PIGSTY 2.0 1 | AVAIL PIGSTY 2.0 1 | AVAIL PIGSTY 2.0 1 |
-| el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 2.0 1 | AVAIL PIGSTY 2.0 1 | AVAIL PIGSTY 2.0 1 | AVAIL PIGSTY 2.0 1 |
-| el9.x86_64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| el9.aarch64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| el10.x86_64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| el10.aarch64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| d12.x86_64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| d12.aarch64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| d13.x86_64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| d13.aarch64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| u22.x86_64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| u22.aarch64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| u24.x86_64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| u24.aarch64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| u26.x86_64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-| u26.aarch64 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 | AVAIL PIGSTY 2.0.0 1 |
-@ el9.x86_64 19 redis_fdw_19 redis_fdw_19-2.0.0-1PGSTY.el9.x86_64.rpm pigsty 2.0.0 96.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/redis_fdw_19-2.0.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 19 redis_fdw_19 redis_fdw_19-2.0.0-1PGSTY.el9.aarch64.rpm pigsty 2.0.0 95.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/redis_fdw_19-2.0.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 19 redis_fdw_19 redis_fdw_19-2.0.0-1PGSTY.el10.x86_64.rpm pigsty 2.0.0 98.0KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/redis_fdw_19-2.0.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 19 redis_fdw_19 redis_fdw_19-2.0.0-1PGSTY.el10.aarch64.rpm pigsty 2.0.0 96.5KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/redis_fdw_19-2.0.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 19 postgresql-19-redis-fdw postgresql-19-redis-fdw_2.0.0-1PGSTY~bookworm_amd64.deb pigsty 2.0.0 87.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/r/redis-fdw/postgresql-19-redis-fdw_2.0.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 19 postgresql-19-redis-fdw postgresql-19-redis-fdw_2.0.0-1PGSTY~bookworm_arm64.deb pigsty 2.0.0 85.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/r/redis-fdw/postgresql-19-redis-fdw_2.0.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 19 postgresql-19-redis-fdw postgresql-19-redis-fdw_2.0.0-1PGSTY~trixie_amd64.deb pigsty 2.0.0 88.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/r/redis-fdw/postgresql-19-redis-fdw_2.0.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 19 postgresql-19-redis-fdw postgresql-19-redis-fdw_2.0.0-1PGSTY~trixie_arm64.deb pigsty 2.0.0 85.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/r/redis-fdw/postgresql-19-redis-fdw_2.0.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 19 postgresql-19-redis-fdw postgresql-19-redis-fdw_2.0.0-1PGSTY~jammy_amd64.deb pigsty 2.0.0 94.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/r/redis-fdw/postgresql-19-redis-fdw_2.0.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 19 postgresql-19-redis-fdw postgresql-19-redis-fdw_2.0.0-1PGSTY~jammy_arm64.deb pigsty 2.0.0 92.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/r/redis-fdw/postgresql-19-redis-fdw_2.0.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 19 postgresql-19-redis-fdw postgresql-19-redis-fdw_2.0.0-1PGSTY~noble_amd64.deb pigsty 2.0.0 90.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/r/redis-fdw/postgresql-19-redis-fdw_2.0.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 19 postgresql-19-redis-fdw postgresql-19-redis-fdw_2.0.0-1PGSTY~noble_arm64.deb pigsty 2.0.0 89.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/r/redis-fdw/postgresql-19-redis-fdw_2.0.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 19 postgresql-19-redis-fdw postgresql-19-redis-fdw_2.0.0-1PGSTY~resolute_amd64.deb pigsty 2.0.0 89.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/r/redis-fdw/postgresql-19-redis-fdw_2.0.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 19 postgresql-19-redis-fdw postgresql-19-redis-fdw_2.0.0-1PGSTY~resolute_arm64.deb pigsty 2.0.0 88.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/r/redis-fdw/postgresql-19-redis-fdw_2.0.0-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 18 redis_fdw_18 redis_fdw_18-2.0-1.git20260808.ff37a7c8PGSTY.el8.x86_64.rpm pigsty 2.0 95.8KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/redis_fdw_18-2.0-1.git20260808.ff37a7c8PGSTY.el8.x86_64.rpm
-@ el8.aarch64 18 redis_fdw_18 redis_fdw_18-2.0-1.git20260808.ff37a7c8PGSTY.el8.aarch64.rpm pigsty 2.0 93.0KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/redis_fdw_18-2.0-1.git20260808.ff37a7c8PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 redis_fdw_18 redis_fdw_18-2.0.0-1PGSTY.el9.x86_64.rpm pigsty 2.0.0 96.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/redis_fdw_18-2.0.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 redis_fdw_18 redis_fdw_18-2.0.0-1PGSTY.el9.aarch64.rpm pigsty 2.0.0 95.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/redis_fdw_18-2.0.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 redis_fdw_18 redis_fdw_18-2.0.0-1PGSTY.el10.x86_64.rpm pigsty 2.0.0 97.9KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/redis_fdw_18-2.0.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 redis_fdw_18 redis_fdw_18-2.0.0-1PGSTY.el10.aarch64.rpm pigsty 2.0.0 96.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/redis_fdw_18-2.0.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-redis-fdw postgresql-18-redis-fdw_2.0.0-1PGSTY~bookworm_amd64.deb pigsty 2.0.0 88.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/r/redis-fdw/postgresql-18-redis-fdw_2.0.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-redis-fdw postgresql-18-redis-fdw_2.0.0-1PGSTY~bookworm_arm64.deb pigsty 2.0.0 84.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/r/redis-fdw/postgresql-18-redis-fdw_2.0.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-redis-fdw postgresql-18-redis-fdw_2.0.0-1PGSTY~trixie_amd64.deb pigsty 2.0.0 87.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/r/redis-fdw/postgresql-18-redis-fdw_2.0.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-redis-fdw postgresql-18-redis-fdw_2.0.0-1PGSTY~trixie_arm64.deb pigsty 2.0.0 85.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/r/redis-fdw/postgresql-18-redis-fdw_2.0.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-redis-fdw postgresql-18-redis-fdw_2.0.0-1PGSTY~jammy_amd64.deb pigsty 2.0.0 93.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/r/redis-fdw/postgresql-18-redis-fdw_2.0.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-redis-fdw postgresql-18-redis-fdw_2.0.0-1PGSTY~jammy_arm64.deb pigsty 2.0.0 92.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/r/redis-fdw/postgresql-18-redis-fdw_2.0.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-redis-fdw postgresql-18-redis-fdw_2.0.0-1PGSTY~noble_amd64.deb pigsty 2.0.0 90.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/r/redis-fdw/postgresql-18-redis-fdw_2.0.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-redis-fdw postgresql-18-redis-fdw_2.0.0-1PGSTY~noble_arm64.deb pigsty 2.0.0 89.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/r/redis-fdw/postgresql-18-redis-fdw_2.0.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-redis-fdw postgresql-18-redis-fdw_2.0.0-1PGSTY~resolute_amd64.deb pigsty 2.0.0 89.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/r/redis-fdw/postgresql-18-redis-fdw_2.0.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-redis-fdw postgresql-18-redis-fdw_2.0.0-1PGSTY~resolute_arm64.deb pigsty 2.0.0 88.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/r/redis-fdw/postgresql-18-redis-fdw_2.0.0-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 17 redis_fdw_17 redis_fdw_17-2.0-1.git20260808.ff37a7c8PGSTY.el8.x86_64.rpm pigsty 2.0 95.7KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/redis_fdw_17-2.0-1.git20260808.ff37a7c8PGSTY.el8.x86_64.rpm
-@ el8.aarch64 17 redis_fdw_17 redis_fdw_17-2.0-1.git20260808.ff37a7c8PGSTY.el8.aarch64.rpm pigsty 2.0 92.7KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/redis_fdw_17-2.0-1.git20260808.ff37a7c8PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 redis_fdw_17 redis_fdw_17-2.0.0-1PGSTY.el9.x86_64.rpm pigsty 2.0.0 96.4KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/redis_fdw_17-2.0.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 redis_fdw_17 redis_fdw_17-2.0.0-1PGSTY.el9.aarch64.rpm pigsty 2.0.0 95.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/redis_fdw_17-2.0.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 redis_fdw_17 redis_fdw_17-2.0.0-1PGSTY.el10.x86_64.rpm pigsty 2.0.0 97.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/redis_fdw_17-2.0.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 redis_fdw_17 redis_fdw_17-2.0.0-1PGSTY.el10.aarch64.rpm pigsty 2.0.0 96.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/redis_fdw_17-2.0.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-redis-fdw postgresql-17-redis-fdw_2.0.0-1PGSTY~bookworm_amd64.deb pigsty 2.0.0 87.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/r/redis-fdw/postgresql-17-redis-fdw_2.0.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-redis-fdw postgresql-17-redis-fdw_2.0.0-1PGSTY~bookworm_arm64.deb pigsty 2.0.0 84.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/r/redis-fdw/postgresql-17-redis-fdw_2.0.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-redis-fdw postgresql-17-redis-fdw_2.0.0-1PGSTY~trixie_amd64.deb pigsty 2.0.0 87.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/r/redis-fdw/postgresql-17-redis-fdw_2.0.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-redis-fdw postgresql-17-redis-fdw_2.0.0-1PGSTY~trixie_arm64.deb pigsty 2.0.0 85.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/r/redis-fdw/postgresql-17-redis-fdw_2.0.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-redis-fdw postgresql-17-redis-fdw_2.0.0-1PGSTY~jammy_amd64.deb pigsty 2.0.0 102.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/r/redis-fdw/postgresql-17-redis-fdw_2.0.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-redis-fdw postgresql-17-redis-fdw_2.0.0-1PGSTY~jammy_arm64.deb pigsty 2.0.0 101.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/r/redis-fdw/postgresql-17-redis-fdw_2.0.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-redis-fdw postgresql-17-redis-fdw_2.0.0-1PGSTY~noble_amd64.deb pigsty 2.0.0 90.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/r/redis-fdw/postgresql-17-redis-fdw_2.0.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-redis-fdw postgresql-17-redis-fdw_2.0.0-1PGSTY~noble_arm64.deb pigsty 2.0.0 89.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/r/redis-fdw/postgresql-17-redis-fdw_2.0.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-redis-fdw postgresql-17-redis-fdw_2.0.0-1PGSTY~resolute_amd64.deb pigsty 2.0.0 89.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/r/redis-fdw/postgresql-17-redis-fdw_2.0.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-redis-fdw postgresql-17-redis-fdw_2.0.0-1PGSTY~resolute_arm64.deb pigsty 2.0.0 88.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/r/redis-fdw/postgresql-17-redis-fdw_2.0.0-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 16 redis_fdw_16 redis_fdw_16-2.0-1.git20260808.ff37a7c8PGSTY.el8.x86_64.rpm pigsty 2.0 95.7KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/redis_fdw_16-2.0-1.git20260808.ff37a7c8PGSTY.el8.x86_64.rpm
-@ el8.aarch64 16 redis_fdw_16 redis_fdw_16-2.0-1.git20260808.ff37a7c8PGSTY.el8.aarch64.rpm pigsty 2.0 92.6KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/redis_fdw_16-2.0-1.git20260808.ff37a7c8PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 redis_fdw_16 redis_fdw_16-2.0.0-1PGSTY.el9.x86_64.rpm pigsty 2.0.0 96.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/redis_fdw_16-2.0.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 redis_fdw_16 redis_fdw_16-2.0.0-1PGSTY.el9.aarch64.rpm pigsty 2.0.0 95.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/redis_fdw_16-2.0.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 redis_fdw_16 redis_fdw_16-2.0.0-1PGSTY.el10.x86_64.rpm pigsty 2.0.0 97.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/redis_fdw_16-2.0.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 redis_fdw_16 redis_fdw_16-2.0.0-1PGSTY.el10.aarch64.rpm pigsty 2.0.0 96.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/redis_fdw_16-2.0.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-redis-fdw postgresql-16-redis-fdw_2.0.0-1PGSTY~bookworm_amd64.deb pigsty 2.0.0 87.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/r/redis-fdw/postgresql-16-redis-fdw_2.0.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-redis-fdw postgresql-16-redis-fdw_2.0.0-1PGSTY~bookworm_arm64.deb pigsty 2.0.0 84.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/r/redis-fdw/postgresql-16-redis-fdw_2.0.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-redis-fdw postgresql-16-redis-fdw_2.0.0-1PGSTY~trixie_amd64.deb pigsty 2.0.0 87.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/r/redis-fdw/postgresql-16-redis-fdw_2.0.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-redis-fdw postgresql-16-redis-fdw_2.0.0-1PGSTY~trixie_arm64.deb pigsty 2.0.0 85.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/r/redis-fdw/postgresql-16-redis-fdw_2.0.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-redis-fdw postgresql-16-redis-fdw_2.0.0-1PGSTY~jammy_amd64.deb pigsty 2.0.0 101.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/r/redis-fdw/postgresql-16-redis-fdw_2.0.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-redis-fdw postgresql-16-redis-fdw_2.0.0-1PGSTY~jammy_arm64.deb pigsty 2.0.0 100.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/r/redis-fdw/postgresql-16-redis-fdw_2.0.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-redis-fdw postgresql-16-redis-fdw_2.0.0-1PGSTY~noble_amd64.deb pigsty 2.0.0 90.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/r/redis-fdw/postgresql-16-redis-fdw_2.0.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-redis-fdw postgresql-16-redis-fdw_2.0.0-1PGSTY~noble_arm64.deb pigsty 2.0.0 88.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/r/redis-fdw/postgresql-16-redis-fdw_2.0.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-redis-fdw postgresql-16-redis-fdw_2.0.0-1PGSTY~resolute_amd64.deb pigsty 2.0.0 89.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/r/redis-fdw/postgresql-16-redis-fdw_2.0.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-redis-fdw postgresql-16-redis-fdw_2.0.0-1PGSTY~resolute_arm64.deb pigsty 2.0.0 88.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/r/redis-fdw/postgresql-16-redis-fdw_2.0.0-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 15 redis_fdw_15 redis_fdw_15-2.0-1.git20260808.ff37a7c8PGSTY.el8.x86_64.rpm pigsty 2.0 95.7KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/redis_fdw_15-2.0-1.git20260808.ff37a7c8PGSTY.el8.x86_64.rpm
-@ el8.aarch64 15 redis_fdw_15 redis_fdw_15-2.0-1.git20260808.ff37a7c8PGSTY.el8.aarch64.rpm pigsty 2.0 92.7KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/redis_fdw_15-2.0-1.git20260808.ff37a7c8PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 redis_fdw_15 redis_fdw_15-2.0.0-1PGSTY.el9.x86_64.rpm pigsty 2.0.0 96.2KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/redis_fdw_15-2.0.0-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 redis_fdw_15 redis_fdw_15-2.0.0-1PGSTY.el9.aarch64.rpm pigsty 2.0.0 95.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/redis_fdw_15-2.0.0-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 redis_fdw_15 redis_fdw_15-2.0.0-1PGSTY.el10.x86_64.rpm pigsty 2.0.0 97.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/redis_fdw_15-2.0.0-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 redis_fdw_15 redis_fdw_15-2.0.0-1PGSTY.el10.aarch64.rpm pigsty 2.0.0 95.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/redis_fdw_15-2.0.0-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-redis-fdw postgresql-15-redis-fdw_2.0.0-1PGSTY~bookworm_amd64.deb pigsty 2.0.0 87.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/r/redis-fdw/postgresql-15-redis-fdw_2.0.0-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-redis-fdw postgresql-15-redis-fdw_2.0.0-1PGSTY~bookworm_arm64.deb pigsty 2.0.0 84.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/r/redis-fdw/postgresql-15-redis-fdw_2.0.0-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-redis-fdw postgresql-15-redis-fdw_2.0.0-1PGSTY~trixie_amd64.deb pigsty 2.0.0 87.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/r/redis-fdw/postgresql-15-redis-fdw_2.0.0-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-redis-fdw postgresql-15-redis-fdw_2.0.0-1PGSTY~trixie_arm64.deb pigsty 2.0.0 84.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/r/redis-fdw/postgresql-15-redis-fdw_2.0.0-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-redis-fdw postgresql-15-redis-fdw_2.0.0-1PGSTY~jammy_amd64.deb pigsty 2.0.0 101.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/r/redis-fdw/postgresql-15-redis-fdw_2.0.0-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-redis-fdw postgresql-15-redis-fdw_2.0.0-1PGSTY~jammy_arm64.deb pigsty 2.0.0 100.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/r/redis-fdw/postgresql-15-redis-fdw_2.0.0-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-redis-fdw postgresql-15-redis-fdw_2.0.0-1PGSTY~noble_amd64.deb pigsty 2.0.0 90.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/r/redis-fdw/postgresql-15-redis-fdw_2.0.0-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-redis-fdw postgresql-15-redis-fdw_2.0.0-1PGSTY~noble_arm64.deb pigsty 2.0.0 88.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/r/redis-fdw/postgresql-15-redis-fdw_2.0.0-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-redis-fdw postgresql-15-redis-fdw_2.0.0-1PGSTY~resolute_amd64.deb pigsty 2.0.0 89.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/r/redis-fdw/postgresql-15-redis-fdw_2.0.0-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-redis-fdw postgresql-15-redis-fdw_2.0.0-1PGSTY~resolute_arm64.deb pigsty 2.0.0 88.1KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/r/redis-fdw/postgresql-15-redis-fdw_2.0.0-1PGSTY~resolute_arm64.deb
+| el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 |
+| el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 |
+| el9.x86_64 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 |
+| el9.aarch64 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 |
+| el10.x86_64 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 |
+| el10.aarch64 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 | AVAIL PIGSTY 3.0.0 2 |
+| d12.x86_64 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 |
+| d12.aarch64 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 |
+| d13.x86_64 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 |
+| d13.aarch64 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 |
+| u22.x86_64 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 |
+| u22.aarch64 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 |
+| u24.x86_64 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 |
+| u24.aarch64 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 |
+| u26.x86_64 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 |
+| u26.aarch64 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 | AVAIL PIGSTY 3.0.0 1 |
+@ el9.x86_64 19 redis_fdw_19 redis_fdw_19-3.0.0-1PGSTY.el9.x86_64.rpm pigsty 3.0.0 112.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/redis_fdw_19-3.0.0-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 19 redis_fdw_19 redis_fdw_19-3.0.0-1PGDG.rhel9.9.x86_64.rpm pgdg 3.0.0 52.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/redis_fdw_19-3.0.0-1PGDG.rhel9.9.x86_64.rpm
+@ el9.aarch64 19 redis_fdw_19 redis_fdw_19-3.0.0-1PGSTY.el9.aarch64.rpm pigsty 3.0.0 110.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/redis_fdw_19-3.0.0-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 19 redis_fdw_19 redis_fdw_19-3.0.0-1PGDG.rhel9.9.aarch64.rpm pgdg 3.0.0 50.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/redis_fdw_19-3.0.0-1PGDG.rhel9.9.aarch64.rpm
+@ el10.x86_64 19 redis_fdw_19 redis_fdw_19-3.0.0-1PGSTY.el10.x86_64.rpm pigsty 3.0.0 113.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/redis_fdw_19-3.0.0-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 19 redis_fdw_19 redis_fdw_19-3.0.0-1PGDG.rhel10.3.x86_64.rpm pgdg 3.0.0 53.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/redis_fdw_19-3.0.0-1PGDG.rhel10.3.x86_64.rpm
+@ el10.aarch64 19 redis_fdw_19 redis_fdw_19-3.0.0-1PGSTY.el10.aarch64.rpm pigsty 3.0.0 111.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/redis_fdw_19-3.0.0-1PGSTY.el10.aarch64.rpm
+@ el10.aarch64 19 redis_fdw_19 redis_fdw_19-3.0.0-1PGDG.rhel10.3.aarch64.rpm pgdg 3.0.0 51.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/redis_fdw_19-3.0.0-1PGDG.rhel10.3.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-redis-fdw postgresql-19-redis-fdw_3.0.0-1PGSTY~bookworm_amd64.deb pigsty 3.0.0 102.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/r/redis-fdw/postgresql-19-redis-fdw_3.0.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-redis-fdw postgresql-19-redis-fdw_3.0.0-1PGSTY~bookworm_arm64.deb pigsty 3.0.0 99.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/r/redis-fdw/postgresql-19-redis-fdw_3.0.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-redis-fdw postgresql-19-redis-fdw_3.0.0-1PGSTY~trixie_amd64.deb pigsty 3.0.0 103.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/r/redis-fdw/postgresql-19-redis-fdw_3.0.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-redis-fdw postgresql-19-redis-fdw_3.0.0-1PGSTY~trixie_arm64.deb pigsty 3.0.0 99.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/r/redis-fdw/postgresql-19-redis-fdw_3.0.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-redis-fdw postgresql-19-redis-fdw_3.0.0-1PGSTY~jammy_amd64.deb pigsty 3.0.0 110.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/r/redis-fdw/postgresql-19-redis-fdw_3.0.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-redis-fdw postgresql-19-redis-fdw_3.0.0-1PGSTY~jammy_arm64.deb pigsty 3.0.0 108.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/r/redis-fdw/postgresql-19-redis-fdw_3.0.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-redis-fdw postgresql-19-redis-fdw_3.0.0-1PGSTY~noble_amd64.deb pigsty 3.0.0 106.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/r/redis-fdw/postgresql-19-redis-fdw_3.0.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-redis-fdw postgresql-19-redis-fdw_3.0.0-1PGSTY~noble_arm64.deb pigsty 3.0.0 104.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/r/redis-fdw/postgresql-19-redis-fdw_3.0.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-redis-fdw postgresql-19-redis-fdw_3.0.0-1PGSTY~resolute_amd64.deb pigsty 3.0.0 105.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/r/redis-fdw/postgresql-19-redis-fdw_3.0.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-redis-fdw postgresql-19-redis-fdw_3.0.0-1PGSTY~resolute_arm64.deb pigsty 3.0.0 103.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/r/redis-fdw/postgresql-19-redis-fdw_3.0.0-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 18 redis_fdw_18 redis_fdw_18-3.0.0-1PGSTY.el8.x86_64.rpm pigsty 3.0.0 110.4KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/redis_fdw_18-3.0.0-1PGSTY.el8.x86_64.rpm
+@ el8.x86_64 18 redis_fdw_18 redis_fdw_18-3.0.0-1PGDG.rhel8.10.x86_64.rpm pgdg 3.0.0 52.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/redis_fdw_18-3.0.0-1PGDG.rhel8.10.x86_64.rpm
+@ el8.aarch64 18 redis_fdw_18 redis_fdw_18-3.0.0-1PGSTY.el8.aarch64.rpm pigsty 3.0.0 107.1KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/redis_fdw_18-3.0.0-1PGSTY.el8.aarch64.rpm
+@ el8.aarch64 18 redis_fdw_18 redis_fdw_18-3.0.0-1PGDG.rhel8.10.aarch64.rpm pgdg 3.0.0 49.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/redis_fdw_18-3.0.0-1PGDG.rhel8.10.aarch64.rpm
+@ el9.x86_64 18 redis_fdw_18 redis_fdw_18-3.0.0-1PGSTY.el9.x86_64.rpm pigsty 3.0.0 112.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/redis_fdw_18-3.0.0-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 18 redis_fdw_18 redis_fdw_18-3.0.0-1PGDG.rhel9.9.x86_64.rpm pgdg 3.0.0 52.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/redis_fdw_18-3.0.0-1PGDG.rhel9.9.x86_64.rpm
+@ el9.aarch64 18 redis_fdw_18 redis_fdw_18-3.0.0-1PGSTY.el9.aarch64.rpm pigsty 3.0.0 110.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/redis_fdw_18-3.0.0-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 18 redis_fdw_18 redis_fdw_18-3.0.0-1PGDG.rhel9.9.aarch64.rpm pgdg 3.0.0 50.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/redis_fdw_18-3.0.0-1PGDG.rhel9.9.aarch64.rpm
+@ el10.x86_64 18 redis_fdw_18 redis_fdw_18-3.0.0-1PGSTY.el10.x86_64.rpm pigsty 3.0.0 113.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/redis_fdw_18-3.0.0-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 18 redis_fdw_18 redis_fdw_18-3.0.0-1PGDG.rhel10.3.x86_64.rpm pgdg 3.0.0 53.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/redis_fdw_18-3.0.0-1PGDG.rhel10.3.x86_64.rpm
+@ el10.aarch64 18 redis_fdw_18 redis_fdw_18-3.0.0-1PGSTY.el10.aarch64.rpm pigsty 3.0.0 111.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/redis_fdw_18-3.0.0-1PGSTY.el10.aarch64.rpm
+@ el10.aarch64 18 redis_fdw_18 redis_fdw_18-3.0.0-1PGDG.rhel10.3.aarch64.rpm pgdg 3.0.0 51.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/redis_fdw_18-3.0.0-1PGDG.rhel10.3.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-redis-fdw postgresql-18-redis-fdw_3.0.0-1PGSTY~bookworm_amd64.deb pigsty 3.0.0 102.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/r/redis-fdw/postgresql-18-redis-fdw_3.0.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-redis-fdw postgresql-18-redis-fdw_3.0.0-1PGSTY~bookworm_arm64.deb pigsty 3.0.0 99.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/r/redis-fdw/postgresql-18-redis-fdw_3.0.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-redis-fdw postgresql-18-redis-fdw_3.0.0-1PGSTY~trixie_amd64.deb pigsty 3.0.0 103.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/r/redis-fdw/postgresql-18-redis-fdw_3.0.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-redis-fdw postgresql-18-redis-fdw_3.0.0-1PGSTY~trixie_arm64.deb pigsty 3.0.0 99.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/r/redis-fdw/postgresql-18-redis-fdw_3.0.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-redis-fdw postgresql-18-redis-fdw_3.0.0-1PGSTY~jammy_amd64.deb pigsty 3.0.0 110.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/r/redis-fdw/postgresql-18-redis-fdw_3.0.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-redis-fdw postgresql-18-redis-fdw_3.0.0-1PGSTY~jammy_arm64.deb pigsty 3.0.0 108.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/r/redis-fdw/postgresql-18-redis-fdw_3.0.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-redis-fdw postgresql-18-redis-fdw_3.0.0-1PGSTY~noble_amd64.deb pigsty 3.0.0 106.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/r/redis-fdw/postgresql-18-redis-fdw_3.0.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-redis-fdw postgresql-18-redis-fdw_3.0.0-1PGSTY~noble_arm64.deb pigsty 3.0.0 104.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/r/redis-fdw/postgresql-18-redis-fdw_3.0.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-redis-fdw postgresql-18-redis-fdw_3.0.0-1PGSTY~resolute_amd64.deb pigsty 3.0.0 105.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/r/redis-fdw/postgresql-18-redis-fdw_3.0.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-redis-fdw postgresql-18-redis-fdw_3.0.0-1PGSTY~resolute_arm64.deb pigsty 3.0.0 103.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/r/redis-fdw/postgresql-18-redis-fdw_3.0.0-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 17 redis_fdw_17 redis_fdw_17-3.0.0-1PGSTY.el8.x86_64.rpm pigsty 3.0.0 110.5KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/redis_fdw_17-3.0.0-1PGSTY.el8.x86_64.rpm
+@ el8.x86_64 17 redis_fdw_17 redis_fdw_17-3.0.0-1PGDG.rhel8.10.x86_64.rpm pgdg 3.0.0 52.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/redis_fdw_17-3.0.0-1PGDG.rhel8.10.x86_64.rpm
+@ el8.aarch64 17 redis_fdw_17 redis_fdw_17-3.0.0-1PGSTY.el8.aarch64.rpm pigsty 3.0.0 107.0KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/redis_fdw_17-3.0.0-1PGSTY.el8.aarch64.rpm
+@ el8.aarch64 17 redis_fdw_17 redis_fdw_17-3.0.0-1PGDG.rhel8.10.aarch64.rpm pgdg 3.0.0 49.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/redis_fdw_17-3.0.0-1PGDG.rhel8.10.aarch64.rpm
+@ el9.x86_64 17 redis_fdw_17 redis_fdw_17-3.0.0-1PGSTY.el9.x86_64.rpm pigsty 3.0.0 112.5KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/redis_fdw_17-3.0.0-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 17 redis_fdw_17 redis_fdw_17-3.0.0-1PGDG.rhel9.9.x86_64.rpm pgdg 3.0.0 52.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/redis_fdw_17-3.0.0-1PGDG.rhel9.9.x86_64.rpm
+@ el9.aarch64 17 redis_fdw_17 redis_fdw_17-3.0.0-1PGSTY.el9.aarch64.rpm pigsty 3.0.0 110.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/redis_fdw_17-3.0.0-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 17 redis_fdw_17 redis_fdw_17-3.0.0-1PGDG.rhel9.9.aarch64.rpm pgdg 3.0.0 50.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/redis_fdw_17-3.0.0-1PGDG.rhel9.9.aarch64.rpm
+@ el10.x86_64 17 redis_fdw_17 redis_fdw_17-3.0.0-1PGSTY.el10.x86_64.rpm pigsty 3.0.0 113.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/redis_fdw_17-3.0.0-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 17 redis_fdw_17 redis_fdw_17-3.0.0-1PGDG.rhel10.3.x86_64.rpm pgdg 3.0.0 53.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/redis_fdw_17-3.0.0-1PGDG.rhel10.3.x86_64.rpm
+@ el10.aarch64 17 redis_fdw_17 redis_fdw_17-3.0.0-1PGSTY.el10.aarch64.rpm pigsty 3.0.0 111.4KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/redis_fdw_17-3.0.0-1PGSTY.el10.aarch64.rpm
+@ el10.aarch64 17 redis_fdw_17 redis_fdw_17-3.0.0-1PGDG.rhel10.3.aarch64.rpm pgdg 3.0.0 51.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/redis_fdw_17-3.0.0-1PGDG.rhel10.3.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-redis-fdw postgresql-17-redis-fdw_3.0.0-1PGSTY~bookworm_amd64.deb pigsty 3.0.0 102.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/r/redis-fdw/postgresql-17-redis-fdw_3.0.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-redis-fdw postgresql-17-redis-fdw_3.0.0-1PGSTY~bookworm_arm64.deb pigsty 3.0.0 99.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/r/redis-fdw/postgresql-17-redis-fdw_3.0.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-redis-fdw postgresql-17-redis-fdw_3.0.0-1PGSTY~trixie_amd64.deb pigsty 3.0.0 103.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/r/redis-fdw/postgresql-17-redis-fdw_3.0.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-redis-fdw postgresql-17-redis-fdw_3.0.0-1PGSTY~trixie_arm64.deb pigsty 3.0.0 99.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/r/redis-fdw/postgresql-17-redis-fdw_3.0.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-redis-fdw postgresql-17-redis-fdw_3.0.0-1PGSTY~jammy_amd64.deb pigsty 3.0.0 119.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/r/redis-fdw/postgresql-17-redis-fdw_3.0.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-redis-fdw postgresql-17-redis-fdw_3.0.0-1PGSTY~jammy_arm64.deb pigsty 3.0.0 118.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/r/redis-fdw/postgresql-17-redis-fdw_3.0.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-redis-fdw postgresql-17-redis-fdw_3.0.0-1PGSTY~noble_amd64.deb pigsty 3.0.0 106.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/r/redis-fdw/postgresql-17-redis-fdw_3.0.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-redis-fdw postgresql-17-redis-fdw_3.0.0-1PGSTY~noble_arm64.deb pigsty 3.0.0 104.5KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/r/redis-fdw/postgresql-17-redis-fdw_3.0.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-redis-fdw postgresql-17-redis-fdw_3.0.0-1PGSTY~resolute_amd64.deb pigsty 3.0.0 105.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/r/redis-fdw/postgresql-17-redis-fdw_3.0.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-redis-fdw postgresql-17-redis-fdw_3.0.0-1PGSTY~resolute_arm64.deb pigsty 3.0.0 103.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/r/redis-fdw/postgresql-17-redis-fdw_3.0.0-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 16 redis_fdw_16 redis_fdw_16-3.0.0-1PGSTY.el8.x86_64.rpm pigsty 3.0.0 110.2KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/redis_fdw_16-3.0.0-1PGSTY.el8.x86_64.rpm
+@ el8.x86_64 16 redis_fdw_16 redis_fdw_16-3.0.0-1PGDG.rhel8.10.x86_64.rpm pgdg 3.0.0 52.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/redis_fdw_16-3.0.0-1PGDG.rhel8.10.x86_64.rpm
+@ el8.aarch64 16 redis_fdw_16 redis_fdw_16-3.0.0-1PGSTY.el8.aarch64.rpm pigsty 3.0.0 106.9KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/redis_fdw_16-3.0.0-1PGSTY.el8.aarch64.rpm
+@ el8.aarch64 16 redis_fdw_16 redis_fdw_16-3.0.0-1PGDG.rhel8.10.aarch64.rpm pgdg 3.0.0 49.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/redis_fdw_16-3.0.0-1PGDG.rhel8.10.aarch64.rpm
+@ el9.x86_64 16 redis_fdw_16 redis_fdw_16-3.0.0-1PGSTY.el9.x86_64.rpm pigsty 3.0.0 112.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/redis_fdw_16-3.0.0-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 16 redis_fdw_16 redis_fdw_16-3.0.0-1PGDG.rhel9.9.x86_64.rpm pgdg 3.0.0 52.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/redis_fdw_16-3.0.0-1PGDG.rhel9.9.x86_64.rpm
+@ el9.aarch64 16 redis_fdw_16 redis_fdw_16-3.0.0-1PGSTY.el9.aarch64.rpm pigsty 3.0.0 110.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/redis_fdw_16-3.0.0-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 16 redis_fdw_16 redis_fdw_16-3.0.0-1PGDG.rhel9.9.aarch64.rpm pgdg 3.0.0 50.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/redis_fdw_16-3.0.0-1PGDG.rhel9.9.aarch64.rpm
+@ el10.x86_64 16 redis_fdw_16 redis_fdw_16-3.0.0-1PGSTY.el10.x86_64.rpm pigsty 3.0.0 113.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/redis_fdw_16-3.0.0-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 16 redis_fdw_16 redis_fdw_16-3.0.0-1PGDG.rhel10.3.x86_64.rpm pgdg 3.0.0 53.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/redis_fdw_16-3.0.0-1PGDG.rhel10.3.x86_64.rpm
+@ el10.aarch64 16 redis_fdw_16 redis_fdw_16-3.0.0-1PGSTY.el10.aarch64.rpm pigsty 3.0.0 111.2KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/redis_fdw_16-3.0.0-1PGSTY.el10.aarch64.rpm
+@ el10.aarch64 16 redis_fdw_16 redis_fdw_16-3.0.0-1PGDG.rhel10.3.aarch64.rpm pgdg 3.0.0 51.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/redis_fdw_16-3.0.0-1PGDG.rhel10.3.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-redis-fdw postgresql-16-redis-fdw_3.0.0-1PGSTY~bookworm_amd64.deb pigsty 3.0.0 102.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/r/redis-fdw/postgresql-16-redis-fdw_3.0.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-redis-fdw postgresql-16-redis-fdw_3.0.0-1PGSTY~bookworm_arm64.deb pigsty 3.0.0 99.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/r/redis-fdw/postgresql-16-redis-fdw_3.0.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-redis-fdw postgresql-16-redis-fdw_3.0.0-1PGSTY~trixie_amd64.deb pigsty 3.0.0 103.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/r/redis-fdw/postgresql-16-redis-fdw_3.0.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-redis-fdw postgresql-16-redis-fdw_3.0.0-1PGSTY~trixie_arm64.deb pigsty 3.0.0 99.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/r/redis-fdw/postgresql-16-redis-fdw_3.0.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-redis-fdw postgresql-16-redis-fdw_3.0.0-1PGSTY~jammy_amd64.deb pigsty 3.0.0 119.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/r/redis-fdw/postgresql-16-redis-fdw_3.0.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-redis-fdw postgresql-16-redis-fdw_3.0.0-1PGSTY~jammy_arm64.deb pigsty 3.0.0 117.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/r/redis-fdw/postgresql-16-redis-fdw_3.0.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-redis-fdw postgresql-16-redis-fdw_3.0.0-1PGSTY~noble_amd64.deb pigsty 3.0.0 106.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/r/redis-fdw/postgresql-16-redis-fdw_3.0.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-redis-fdw postgresql-16-redis-fdw_3.0.0-1PGSTY~noble_arm64.deb pigsty 3.0.0 104.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/r/redis-fdw/postgresql-16-redis-fdw_3.0.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-redis-fdw postgresql-16-redis-fdw_3.0.0-1PGSTY~resolute_amd64.deb pigsty 3.0.0 105.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/r/redis-fdw/postgresql-16-redis-fdw_3.0.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-redis-fdw postgresql-16-redis-fdw_3.0.0-1PGSTY~resolute_arm64.deb pigsty 3.0.0 103.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/r/redis-fdw/postgresql-16-redis-fdw_3.0.0-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 15 redis_fdw_15 redis_fdw_15-3.0.0-1PGSTY.el8.x86_64.rpm pigsty 3.0.0 109.8KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/redis_fdw_15-3.0.0-1PGSTY.el8.x86_64.rpm
+@ el8.x86_64 15 redis_fdw_15 redis_fdw_15-3.0.0-1PGDG.rhel8.10.x86_64.rpm pgdg 3.0.0 52.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/redis_fdw_15-3.0.0-1PGDG.rhel8.10.x86_64.rpm
+@ el8.aarch64 15 redis_fdw_15 redis_fdw_15-3.0.0-1PGSTY.el8.aarch64.rpm pigsty 3.0.0 106.6KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/redis_fdw_15-3.0.0-1PGSTY.el8.aarch64.rpm
+@ el8.aarch64 15 redis_fdw_15 redis_fdw_15-3.0.0-1PGDG.rhel8.10.aarch64.rpm pgdg 3.0.0 49.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/redis_fdw_15-3.0.0-1PGDG.rhel8.10.aarch64.rpm
+@ el9.x86_64 15 redis_fdw_15 redis_fdw_15-3.0.0-1PGSTY.el9.x86_64.rpm pigsty 3.0.0 111.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/redis_fdw_15-3.0.0-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 15 redis_fdw_15 redis_fdw_15-3.0.0-1PGDG.rhel9.9.x86_64.rpm pgdg 3.0.0 52.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/redis_fdw_15-3.0.0-1PGDG.rhel9.9.x86_64.rpm
+@ el9.aarch64 15 redis_fdw_15 redis_fdw_15-3.0.0-1PGSTY.el9.aarch64.rpm pigsty 3.0.0 109.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/redis_fdw_15-3.0.0-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 15 redis_fdw_15 redis_fdw_15-3.0.0-1PGDG.rhel9.9.aarch64.rpm pgdg 3.0.0 50.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/redis_fdw_15-3.0.0-1PGDG.rhel9.9.aarch64.rpm
+@ el10.x86_64 15 redis_fdw_15 redis_fdw_15-3.0.0-1PGSTY.el10.x86_64.rpm pigsty 3.0.0 112.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/redis_fdw_15-3.0.0-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 15 redis_fdw_15 redis_fdw_15-3.0.0-1PGDG.rhel10.3.x86_64.rpm pgdg 3.0.0 53.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/redis_fdw_15-3.0.0-1PGDG.rhel10.3.x86_64.rpm
+@ el10.aarch64 15 redis_fdw_15 redis_fdw_15-3.0.0-1PGSTY.el10.aarch64.rpm pigsty 3.0.0 110.7KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/redis_fdw_15-3.0.0-1PGSTY.el10.aarch64.rpm
+@ el10.aarch64 15 redis_fdw_15 redis_fdw_15-3.0.0-1PGDG.rhel10.3.aarch64.rpm pgdg 3.0.0 51.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/redis_fdw_15-3.0.0-1PGDG.rhel10.3.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-redis-fdw postgresql-15-redis-fdw_3.0.0-1PGSTY~bookworm_amd64.deb pigsty 3.0.0 102.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/r/redis-fdw/postgresql-15-redis-fdw_3.0.0-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-redis-fdw postgresql-15-redis-fdw_3.0.0-1PGSTY~bookworm_arm64.deb pigsty 3.0.0 98.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/r/redis-fdw/postgresql-15-redis-fdw_3.0.0-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-redis-fdw postgresql-15-redis-fdw_3.0.0-1PGSTY~trixie_amd64.deb pigsty 3.0.0 102.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/r/redis-fdw/postgresql-15-redis-fdw_3.0.0-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-redis-fdw postgresql-15-redis-fdw_3.0.0-1PGSTY~trixie_arm64.deb pigsty 3.0.0 99.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/r/redis-fdw/postgresql-15-redis-fdw_3.0.0-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-redis-fdw postgresql-15-redis-fdw_3.0.0-1PGSTY~jammy_amd64.deb pigsty 3.0.0 119.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/r/redis-fdw/postgresql-15-redis-fdw_3.0.0-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-redis-fdw postgresql-15-redis-fdw_3.0.0-1PGSTY~jammy_arm64.deb pigsty 3.0.0 116.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/r/redis-fdw/postgresql-15-redis-fdw_3.0.0-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-redis-fdw postgresql-15-redis-fdw_3.0.0-1PGSTY~noble_amd64.deb pigsty 3.0.0 106.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/r/redis-fdw/postgresql-15-redis-fdw_3.0.0-1PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-redis-fdw postgresql-15-redis-fdw_3.0.0-1PGSTY~noble_arm64.deb pigsty 3.0.0 104.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/r/redis-fdw/postgresql-15-redis-fdw_3.0.0-1PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-redis-fdw postgresql-15-redis-fdw_3.0.0-1PGSTY~resolute_amd64.deb pigsty 3.0.0 104.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/r/redis-fdw/postgresql-15-redis-fdw_3.0.0-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-redis-fdw postgresql-15-redis-fdw_3.0.0-1PGSTY~resolute_arm64.deb pigsty 3.0.0 103.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/r/redis-fdw/postgresql-15-redis-fdw_3.0.0-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -197,13 +225,18 @@ apt install -y postgresql-15-redis-fdw   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION redis_fdw;
+CREATE EXTENSION "redis_fdw";
 ```
 
-
-
-
 ## 用法
+
+来源：
+
+- [README.md](https://api.pgxn.org/src/redis_fdw/redis_fdw-3.0.0/README.md)
+- [redis_fdw.control](https://api.pgxn.org/src/redis_fdw/redis_fdw-3.0.0/redis_fdw.control)
+- [redis_fdw--2.1.sql](https://api.pgxn.org/src/redis_fdw/redis_fdw-3.0.0/redis_fdw--2.1.sql)
+- [redis_fdw--2.0--2.1.sql](https://api.pgxn.org/src/redis_fdw/redis_fdw-3.0.0/redis_fdw--2.0--2.1.sql)
+- [v3.0.0 release](https://github.com/pg-redis-fdw/redis_fdw/releases/tag/v3.0.0)
 
 > [redis_fdw: 查询 Redis 服务器的外部数据包装器](https://github.com/pg-redis-fdw/redis_fdw)
 
@@ -282,3 +315,7 @@ DELETE FROM redis_singleton WHERE key = 'field1';
 只能使用 `tablekeyset` 或 `tablekeyprefix` 其中之一。不要与 `singleton_key` 组合使用。
 
 哈希值以交替键值对的形式在 `text[]` 数组中返回。列表、集合和有序集合也以数组形式返回值。
+
+### 升级至 3.0.0
+
+3.0.0 发行包装载 SQL 版本 `2.1`，面向 Redis 6 及更新版本或 Valkey。读取值的命令被拒绝时会报错。`tablekeyprefix` 按字面匹配，并且包装器会检查各表类型的列数。替换共享库并升级 SQL 前，检查 ACL 和前缀过滤。

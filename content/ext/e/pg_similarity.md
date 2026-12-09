@@ -52,10 +52,10 @@ weight: 1840
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PGDG 1.0 3 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
-| el9.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
-| el9.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
-| el10.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
-| el10.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 5 | AVAIL PGDG 1.0 5 | AVAIL PGDG 1.0 5 | AVAIL PGDG 1.0 5 |
+| el9.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 6 | AVAIL PGDG 1.0 5 | AVAIL PGDG 1.0 5 | AVAIL PGDG 1.0 5 |
+| el9.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 6 | AVAIL PGDG 1.0 5 | AVAIL PGDG 1.0 5 | AVAIL PGDG 1.0 5 |
+| el10.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 6 | AVAIL PGDG 1.0 6 | AVAIL PGDG 1.0 6 | AVAIL PGDG 1.0 6 |
+| el10.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 6 | AVAIL PGDG 1.0 6 | AVAIL PGDG 1.0 6 | AVAIL PGDG 1.0 6 |
 | d12.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
 | d12.aarch64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
 | d13.x86_64 | AVAIL PIGSTY 1.0 1 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 | AVAIL PGDG 1.0 2 |
@@ -87,13 +87,26 @@ weight: 1840
 @ el8.aarch64 18 pg_similarity_18 pg_similarity_18-1.0-3PGDG.rhel8.aarch64.rpm pgdg 1.0 40.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_similarity_18-1.0-3PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 18 pg_similarity_18 pg_similarity_18-1.0-1PGSTY.el8.aarch64.rpm pigsty 1.0 106.6KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_similarity_18-1.0-1PGSTY.el8.aarch64.rpm
 @ el9.x86_64 18 pg_similarity_18 pg_similarity_18-1.0-9PGDG.rhel9.9.x86_64.rpm pgdg 1.0 43.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_similarity_18-1.0-9PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pg_similarity_18 pg_similarity_18-1.0-9PGDG.rhel9.8.x86_64.rpm pgdg 1.0 43.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_similarity_18-1.0-9PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_similarity_18 pg_similarity_18-1.0-9PGDG.rhel9.7.x86_64.rpm pgdg 1.0 43.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_similarity_18-1.0-9PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_similarity_18 pg_similarity_18-1.0-5PGDG.rhel9.8.x86_64.rpm pgdg 1.0 42.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_similarity_18-1.0-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_similarity_18 pg_similarity_18-1.0-3PGDG.rhel9.x86_64.rpm pgdg 1.0 42.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_similarity_18-1.0-3PGDG.rhel9.x86_64.rpm
 @ el9.x86_64 18 pg_similarity_18 pg_similarity_18-1.0-1PGSTY.el9.x86_64.rpm pigsty 1.0 109.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_similarity_18-1.0-1PGSTY.el9.x86_64.rpm
 @ el9.aarch64 18 pg_similarity_18 pg_similarity_18-1.0-9PGDG.rhel9.9.aarch64.rpm pgdg 1.0 42.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_similarity_18-1.0-9PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pg_similarity_18 pg_similarity_18-1.0-9PGDG.rhel9.8.aarch64.rpm pgdg 1.0 42.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_similarity_18-1.0-9PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_similarity_18 pg_similarity_18-1.0-9PGDG.rhel9.7.aarch64.rpm pgdg 1.0 42.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_similarity_18-1.0-9PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_similarity_18 pg_similarity_18-1.0-5PGDG.rhel9.8.aarch64.rpm pgdg 1.0 41.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_similarity_18-1.0-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_similarity_18 pg_similarity_18-1.0-3PGDG.rhel9.aarch64.rpm pgdg 1.0 41.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_similarity_18-1.0-3PGDG.rhel9.aarch64.rpm
 @ el9.aarch64 18 pg_similarity_18 pg_similarity_18-1.0-1PGSTY.el9.aarch64.rpm pigsty 1.0 107.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_similarity_18-1.0-1PGSTY.el9.aarch64.rpm
 @ el10.x86_64 18 pg_similarity_18 pg_similarity_18-1.0-9PGDG.rhel10.3.x86_64.rpm pgdg 1.0 44.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_similarity_18-1.0-9PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pg_similarity_18 pg_similarity_18-1.0-9PGDG.rhel10.2.x86_64.rpm pgdg 1.0 44.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_similarity_18-1.0-9PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_similarity_18 pg_similarity_18-1.0-9PGDG.rhel10.1.x86_64.rpm pgdg 1.0 44.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_similarity_18-1.0-9PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_similarity_18 pg_similarity_18-1.0-5PGDG.rhel10.2.x86_64.rpm pgdg 1.0 43.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_similarity_18-1.0-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_similarity_18 pg_similarity_18-1.0-3PGDG.rhel10.x86_64.rpm pgdg 1.0 43.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_similarity_18-1.0-3PGDG.rhel10.x86_64.rpm
 @ el10.x86_64 18 pg_similarity_18 pg_similarity_18-1.0-1PGSTY.el10.x86_64.rpm pigsty 1.0 109.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_similarity_18-1.0-1PGSTY.el10.x86_64.rpm
 @ el10.aarch64 18 pg_similarity_18 pg_similarity_18-1.0-9PGDG.rhel10.3.aarch64.rpm pgdg 1.0 42.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_similarity_18-1.0-9PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pg_similarity_18 pg_similarity_18-1.0-9PGDG.rhel10.2.aarch64.rpm pgdg 1.0 42.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_similarity_18-1.0-9PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_similarity_18 pg_similarity_18-1.0-9PGDG.rhel10.1.aarch64.rpm pgdg 1.0 42.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_similarity_18-1.0-9PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_similarity_18 pg_similarity_18-1.0-5PGDG.rhel10.2.aarch64.rpm pgdg 1.0 42.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_similarity_18-1.0-5PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pg_similarity_18 pg_similarity_18-1.0-3PGDG.rhel10.aarch64.rpm pgdg 1.0 42.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_similarity_18-1.0-3PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 18 pg_similarity_18 pg_similarity_18-1.0-1PGSTY.el10.aarch64.rpm pigsty 1.0 108.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_similarity_18-1.0-1PGSTY.el10.aarch64.rpm
@@ -122,13 +135,24 @@ weight: 1840
 @ el8.aarch64 17 pg_similarity_17 pg_similarity_17-1.0-9PGDG.rhel8.10.aarch64.rpm pgdg 1.0 41.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_similarity_17-1.0-9PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 pg_similarity_17 pg_similarity_17-1.0-1PGSTY.el8.aarch64.rpm pigsty 1.0 106.5KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_similarity_17-1.0-1PGSTY.el8.aarch64.rpm
 @ el9.x86_64 17 pg_similarity_17 pg_similarity_17-1.0-9PGDG.rhel9.9.x86_64.rpm pgdg 1.0 43.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_similarity_17-1.0-9PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pg_similarity_17 pg_similarity_17-1.0-9PGDG.rhel9.8.x86_64.rpm pgdg 1.0 43.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_similarity_17-1.0-9PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_similarity_17 pg_similarity_17-1.0-9PGDG.rhel9.7.x86_64.rpm pgdg 1.0 43.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_similarity_17-1.0-9PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_similarity_17 pg_similarity_17-1.0-5PGDG.rhel9.8.x86_64.rpm pgdg 1.0 42.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_similarity_17-1.0-5PGDG.rhel9.8.x86_64.rpm
 @ el9.x86_64 17 pg_similarity_17 pg_similarity_17-1.0-1PGSTY.el9.x86_64.rpm pigsty 1.0 109.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_similarity_17-1.0-1PGSTY.el9.x86_64.rpm
 @ el9.aarch64 17 pg_similarity_17 pg_similarity_17-1.0-9PGDG.rhel9.9.aarch64.rpm pgdg 1.0 42.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_similarity_17-1.0-9PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pg_similarity_17 pg_similarity_17-1.0-9PGDG.rhel9.8.aarch64.rpm pgdg 1.0 42.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_similarity_17-1.0-9PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_similarity_17 pg_similarity_17-1.0-9PGDG.rhel9.7.aarch64.rpm pgdg 1.0 42.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_similarity_17-1.0-9PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_similarity_17 pg_similarity_17-1.0-5PGDG.rhel9.8.aarch64.rpm pgdg 1.0 41.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_similarity_17-1.0-5PGDG.rhel9.8.aarch64.rpm
 @ el9.aarch64 17 pg_similarity_17 pg_similarity_17-1.0-1PGSTY.el9.aarch64.rpm pigsty 1.0 107.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_similarity_17-1.0-1PGSTY.el9.aarch64.rpm
 @ el10.x86_64 17 pg_similarity_17 pg_similarity_17-1.0-9PGDG.rhel10.3.x86_64.rpm pgdg 1.0 44.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_similarity_17-1.0-9PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pg_similarity_17 pg_similarity_17-1.0-9PGDG.rhel10.2.x86_64.rpm pgdg 1.0 44.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_similarity_17-1.0-9PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_similarity_17 pg_similarity_17-1.0-9PGDG.rhel10.1.x86_64.rpm pgdg 1.0 44.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_similarity_17-1.0-9PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_similarity_17 pg_similarity_17-1.0-5PGDG.rhel10.2.x86_64.rpm pgdg 1.0 43.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_similarity_17-1.0-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_similarity_17 pg_similarity_17-1.0-3PGDG.rhel10.x86_64.rpm pgdg 1.0 43.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_similarity_17-1.0-3PGDG.rhel10.x86_64.rpm
 @ el10.x86_64 17 pg_similarity_17 pg_similarity_17-1.0-1PGSTY.el10.x86_64.rpm pigsty 1.0 109.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_similarity_17-1.0-1PGSTY.el10.x86_64.rpm
 @ el10.aarch64 17 pg_similarity_17 pg_similarity_17-1.0-9PGDG.rhel10.3.aarch64.rpm pgdg 1.0 42.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_similarity_17-1.0-9PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pg_similarity_17 pg_similarity_17-1.0-9PGDG.rhel10.2.aarch64.rpm pgdg 1.0 42.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_similarity_17-1.0-9PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_similarity_17 pg_similarity_17-1.0-9PGDG.rhel10.1.aarch64.rpm pgdg 1.0 42.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_similarity_17-1.0-9PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_similarity_17 pg_similarity_17-1.0-5PGDG.rhel10.2.aarch64.rpm pgdg 1.0 42.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_similarity_17-1.0-5PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pg_similarity_17 pg_similarity_17-1.0-3PGDG.rhel10.aarch64.rpm pgdg 1.0 42.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_similarity_17-1.0-3PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 17 pg_similarity_17 pg_similarity_17-1.0-1PGSTY.el10.aarch64.rpm pigsty 1.0 108.0KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_similarity_17-1.0-1PGSTY.el10.aarch64.rpm
@@ -157,13 +181,24 @@ weight: 1840
 @ el8.aarch64 16 pg_similarity_16 pg_similarity_16-1.0-9PGDG.rhel8.10.aarch64.rpm pgdg 1.0 41.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_similarity_16-1.0-9PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 pg_similarity_16 pg_similarity_16-1.0-1PGSTY.el8.aarch64.rpm pigsty 1.0 106.5KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_similarity_16-1.0-1PGSTY.el8.aarch64.rpm
 @ el9.x86_64 16 pg_similarity_16 pg_similarity_16-1.0-9PGDG.rhel9.9.x86_64.rpm pgdg 1.0 43.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_similarity_16-1.0-9PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pg_similarity_16 pg_similarity_16-1.0-9PGDG.rhel9.8.x86_64.rpm pgdg 1.0 43.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_similarity_16-1.0-9PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_similarity_16 pg_similarity_16-1.0-9PGDG.rhel9.7.x86_64.rpm pgdg 1.0 43.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_similarity_16-1.0-9PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_similarity_16 pg_similarity_16-1.0-5PGDG.rhel9.8.x86_64.rpm pgdg 1.0 42.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_similarity_16-1.0-5PGDG.rhel9.8.x86_64.rpm
 @ el9.x86_64 16 pg_similarity_16 pg_similarity_16-1.0-1PGSTY.el9.x86_64.rpm pigsty 1.0 109.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_similarity_16-1.0-1PGSTY.el9.x86_64.rpm
 @ el9.aarch64 16 pg_similarity_16 pg_similarity_16-1.0-9PGDG.rhel9.9.aarch64.rpm pgdg 1.0 42.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_similarity_16-1.0-9PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pg_similarity_16 pg_similarity_16-1.0-9PGDG.rhel9.8.aarch64.rpm pgdg 1.0 42.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_similarity_16-1.0-9PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_similarity_16 pg_similarity_16-1.0-9PGDG.rhel9.7.aarch64.rpm pgdg 1.0 42.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_similarity_16-1.0-9PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_similarity_16 pg_similarity_16-1.0-5PGDG.rhel9.8.aarch64.rpm pgdg 1.0 41.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_similarity_16-1.0-5PGDG.rhel9.8.aarch64.rpm
 @ el9.aarch64 16 pg_similarity_16 pg_similarity_16-1.0-1PGSTY.el9.aarch64.rpm pigsty 1.0 107.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_similarity_16-1.0-1PGSTY.el9.aarch64.rpm
 @ el10.x86_64 16 pg_similarity_16 pg_similarity_16-1.0-9PGDG.rhel10.3.x86_64.rpm pgdg 1.0 44.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_similarity_16-1.0-9PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pg_similarity_16 pg_similarity_16-1.0-9PGDG.rhel10.2.x86_64.rpm pgdg 1.0 44.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_similarity_16-1.0-9PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_similarity_16 pg_similarity_16-1.0-9PGDG.rhel10.1.x86_64.rpm pgdg 1.0 44.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_similarity_16-1.0-9PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_similarity_16 pg_similarity_16-1.0-5PGDG.rhel10.2.x86_64.rpm pgdg 1.0 43.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_similarity_16-1.0-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_similarity_16 pg_similarity_16-1.0-3PGDG.rhel10.x86_64.rpm pgdg 1.0 43.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_similarity_16-1.0-3PGDG.rhel10.x86_64.rpm
 @ el10.x86_64 16 pg_similarity_16 pg_similarity_16-1.0-1PGSTY.el10.x86_64.rpm pigsty 1.0 109.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_similarity_16-1.0-1PGSTY.el10.x86_64.rpm
 @ el10.aarch64 16 pg_similarity_16 pg_similarity_16-1.0-9PGDG.rhel10.3.aarch64.rpm pgdg 1.0 42.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_similarity_16-1.0-9PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pg_similarity_16 pg_similarity_16-1.0-9PGDG.rhel10.2.aarch64.rpm pgdg 1.0 42.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_similarity_16-1.0-9PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_similarity_16 pg_similarity_16-1.0-9PGDG.rhel10.1.aarch64.rpm pgdg 1.0 42.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_similarity_16-1.0-9PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_similarity_16 pg_similarity_16-1.0-5PGDG.rhel10.2.aarch64.rpm pgdg 1.0 42.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_similarity_16-1.0-5PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pg_similarity_16 pg_similarity_16-1.0-3PGDG.rhel10.aarch64.rpm pgdg 1.0 42.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_similarity_16-1.0-3PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 16 pg_similarity_16 pg_similarity_16-1.0-1PGSTY.el10.aarch64.rpm pigsty 1.0 108.0KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_similarity_16-1.0-1PGSTY.el10.aarch64.rpm
@@ -192,13 +227,24 @@ weight: 1840
 @ el8.aarch64 15 pg_similarity_15 pg_similarity_15-1.0-9PGDG.rhel8.10.aarch64.rpm pgdg 1.0 42.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_similarity_15-1.0-9PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 pg_similarity_15 pg_similarity_15-1.0-1PGSTY.el8.aarch64.rpm pigsty 1.0 107.3KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_similarity_15-1.0-1PGSTY.el8.aarch64.rpm
 @ el9.x86_64 15 pg_similarity_15 pg_similarity_15-1.0-9PGDG.rhel9.9.x86_64.rpm pgdg 1.0 45.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_similarity_15-1.0-9PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pg_similarity_15 pg_similarity_15-1.0-9PGDG.rhel9.8.x86_64.rpm pgdg 1.0 45.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_similarity_15-1.0-9PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_similarity_15 pg_similarity_15-1.0-9PGDG.rhel9.7.x86_64.rpm pgdg 1.0 45.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_similarity_15-1.0-9PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_similarity_15 pg_similarity_15-1.0-5PGDG.rhel9.8.x86_64.rpm pgdg 1.0 45.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_similarity_15-1.0-5PGDG.rhel9.8.x86_64.rpm
 @ el9.x86_64 15 pg_similarity_15 pg_similarity_15-1.0-1PGSTY.el9.x86_64.rpm pigsty 1.0 111.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_similarity_15-1.0-1PGSTY.el9.x86_64.rpm
 @ el9.aarch64 15 pg_similarity_15 pg_similarity_15-1.0-9PGDG.rhel9.9.aarch64.rpm pgdg 1.0 43.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_similarity_15-1.0-9PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pg_similarity_15 pg_similarity_15-1.0-9PGDG.rhel9.8.aarch64.rpm pgdg 1.0 43.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_similarity_15-1.0-9PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_similarity_15 pg_similarity_15-1.0-9PGDG.rhel9.7.aarch64.rpm pgdg 1.0 44.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_similarity_15-1.0-9PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_similarity_15 pg_similarity_15-1.0-5PGDG.rhel9.8.aarch64.rpm pgdg 1.0 43.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_similarity_15-1.0-5PGDG.rhel9.8.aarch64.rpm
 @ el9.aarch64 15 pg_similarity_15 pg_similarity_15-1.0-1PGSTY.el9.aarch64.rpm pigsty 1.0 109.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_similarity_15-1.0-1PGSTY.el9.aarch64.rpm
 @ el10.x86_64 15 pg_similarity_15 pg_similarity_15-1.0-9PGDG.rhel10.3.x86_64.rpm pgdg 1.0 46.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_similarity_15-1.0-9PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pg_similarity_15 pg_similarity_15-1.0-9PGDG.rhel10.2.x86_64.rpm pgdg 1.0 46.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_similarity_15-1.0-9PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_similarity_15 pg_similarity_15-1.0-9PGDG.rhel10.1.x86_64.rpm pgdg 1.0 46.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_similarity_15-1.0-9PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_similarity_15 pg_similarity_15-1.0-5PGDG.rhel10.2.x86_64.rpm pgdg 1.0 45.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_similarity_15-1.0-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_similarity_15 pg_similarity_15-1.0-3PGDG.rhel10.x86_64.rpm pgdg 1.0 45.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_similarity_15-1.0-3PGDG.rhel10.x86_64.rpm
 @ el10.x86_64 15 pg_similarity_15 pg_similarity_15-1.0-1PGSTY.el10.x86_64.rpm pigsty 1.0 111.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_similarity_15-1.0-1PGSTY.el10.x86_64.rpm
 @ el10.aarch64 15 pg_similarity_15 pg_similarity_15-1.0-9PGDG.rhel10.3.aarch64.rpm pgdg 1.0 44.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_similarity_15-1.0-9PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pg_similarity_15 pg_similarity_15-1.0-9PGDG.rhel10.2.aarch64.rpm pgdg 1.0 44.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_similarity_15-1.0-9PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_similarity_15 pg_similarity_15-1.0-9PGDG.rhel10.1.aarch64.rpm pgdg 1.0 44.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_similarity_15-1.0-9PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_similarity_15 pg_similarity_15-1.0-5PGDG.rhel10.2.aarch64.rpm pgdg 1.0 44.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_similarity_15-1.0-5PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pg_similarity_15 pg_similarity_15-1.0-3PGDG.rhel10.aarch64.rpm pgdg 1.0 44.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_similarity_15-1.0-3PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 15 pg_similarity_15 pg_similarity_15-1.0-1PGSTY.el10.aarch64.rpm pigsty 1.0 109.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_similarity_15-1.0-1PGSTY.el10.aarch64.rpm
@@ -275,7 +321,7 @@ apt install -y postgresql-15-similarity   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_similarity;
+CREATE EXTENSION "pg_similarity";
 ```
 
 

@@ -300,7 +300,7 @@ apt install -y postgresql-15-mimeo   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION mimeo CASCADE;  -- 依赖: dblink
+CREATE EXTENSION "mimeo" CASCADE;  -- 依赖: dblink
 ```
 
 

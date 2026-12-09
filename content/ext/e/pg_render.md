@@ -197,7 +197,7 @@ apt install -y postgresql-15-pg-render   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_render;
+CREATE EXTENSION "pg_render";
 ```
 
 ## 用法

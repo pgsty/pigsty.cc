@@ -48,10 +48,10 @@ weight: 3200
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 4 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 | AVAIL PGDG 1.3.4 2 |
-| el9.x86_64 | AVAIL PGDG 1.3.4 1 | AVAIL PGDG 1.3.4 1 | AVAIL PGDG 1.3.4 1 | AVAIL PGDG 1.3.4 1 | AVAIL PGDG 1.3.4 1 |
-| el9.aarch64 | AVAIL PGDG 1.3.4 1 | AVAIL PGDG 1.3.4 1 | AVAIL PGDG 1.3.4 1 | AVAIL PGDG 1.3.4 1 | AVAIL PGDG 1.3.4 1 |
-| el10.x86_64 | AVAIL PGDG 1.3.4 1 | AVAIL PGDG 1.3.4 1 | AVAIL PGDG 1.3.4 1 | AVAIL PGDG 1.3.4 1 | AVAIL PGDG 1.3.4 1 |
-| el10.aarch64 | AVAIL PGDG 1.3.4 1 | AVAIL PGDG 1.3.4 5 | AVAIL PGDG 1.3.4 5 | AVAIL PGDG 1.3.4 5 | AVAIL PGDG 1.3.4 5 |
+| el9.x86_64 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 6 | AVAIL PGDG 1.3.4 6 | AVAIL PGDG 1.3.4 6 | AVAIL PGDG 1.3.4 6 |
+| el9.aarch64 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 6 | AVAIL PGDG 1.3.4 6 | AVAIL PGDG 1.3.4 7 | AVAIL PGDG 1.3.4 7 |
+| el10.x86_64 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 6 | AVAIL PGDG 1.3.4 6 | AVAIL PGDG 1.3.4 6 | AVAIL PGDG 1.3.4 6 |
+| el10.aarch64 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 6 | AVAIL PGDG 1.3.4 6 | AVAIL PGDG 1.3.4 6 | AVAIL PGDG 1.3.4 6 |
 | d12.x86_64 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 |
 | d12.aarch64 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 |
 | d13.x86_64 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 |
@@ -63,9 +63,17 @@ weight: 3200
 | u26.x86_64 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 |
 | u26.aarch64 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 | AVAIL PGDG 1.3.4 3 |
 @ el9.x86_64 19 pgtap_19 pgtap_19-1.3.4-4PGDG.rhel9.9.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgtap_19-1.3.4-4PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 19 pgtap_19 pgtap_19-1.3.4-4PGDG.rhel9.8.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgtap_19-1.3.4-4PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 19 pgtap_19 pgtap_19-1.3.4-4PGDG.rhel9.7.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgtap_19-1.3.4-4PGDG.rhel9.7.noarch.rpm
 @ el9.aarch64 19 pgtap_19 pgtap_19-1.3.4-4PGDG.rhel9.9.noarch.rpm pgdg 1.3.4 106.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgtap_19-1.3.4-4PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 19 pgtap_19 pgtap_19-1.3.4-4PGDG.rhel9.8.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgtap_19-1.3.4-4PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 19 pgtap_19 pgtap_19-1.3.4-4PGDG.rhel9.7.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgtap_19-1.3.4-4PGDG.rhel9.7.noarch.rpm
 @ el10.x86_64 19 pgtap_19 pgtap_19-1.3.4-4PGDG.rhel10.3.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgtap_19-1.3.4-4PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 19 pgtap_19 pgtap_19-1.3.4-4PGDG.rhel10.2.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgtap_19-1.3.4-4PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 19 pgtap_19 pgtap_19-1.3.4-4PGDG.rhel10.1.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgtap_19-1.3.4-4PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 19 pgtap_19 pgtap_19-1.3.4-4PGDG.rhel10.3.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgtap_19-1.3.4-4PGDG.rhel10.3.noarch.rpm
+@ el10.aarch64 19 pgtap_19 pgtap_19-1.3.4-4PGDG.rhel10.2.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgtap_19-1.3.4-4PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 19 pgtap_19 pgtap_19-1.3.4-4PGDG.rhel10.1.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgtap_19-1.3.4-4PGDG.rhel10.1.noarch.rpm
 @ d12.x86_64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-2.pgdg12+1_all.deb pgdg 1.3.4 62.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-2.pgdg12+1_all.deb
 @ d12.x86_64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-1.pgdg12+2_all.deb pgdg 1.3.4 62.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-1.pgdg12+2_all.deb
 @ d12.x86_64 19 postgresql-19-pgtap postgresql-19-pgtap_1.3.4-1.pgdg12+1_all.deb pgdg 1.3.4 62.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgtap/postgresql-19-pgtap_1.3.4-1.pgdg12+1_all.deb
@@ -103,10 +111,26 @@ weight: 3200
 @ el8.aarch64 18 pgtap_18 pgtap_18-1.3.4-1PGDG.rhel8.noarch.rpm pgdg 1.3.4 118.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgtap_18-1.3.4-1PGDG.rhel8.noarch.rpm
 @ el8.aarch64 18 pgtap_18 pgtap_18-1.3.3-1PGDG.rhel8.noarch.rpm pgdg 1.3.3 117.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgtap_18-1.3.3-1PGDG.rhel8.noarch.rpm
 @ el9.x86_64 18 pgtap_18 pgtap_18-1.3.4-4PGDG.rhel9.9.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgtap_18-1.3.4-4PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 18 pgtap_18 pgtap_18-1.3.4-4PGDG.rhel9.8.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgtap_18-1.3.4-4PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 18 pgtap_18 pgtap_18-1.3.4-4PGDG.rhel9.7.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgtap_18-1.3.4-4PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 18 pgtap_18 pgtap_18-1.3.4-1PGDG.rhel9.8.noarch.rpm pgdg 1.3.4 106.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgtap_18-1.3.4-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 18 pgtap_18 pgtap_18-1.3.4-1PGDG.rhel9.noarch.rpm pgdg 1.3.4 106.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgtap_18-1.3.4-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 18 pgtap_18 pgtap_18-1.3.3-1PGDG.rhel9.noarch.rpm pgdg 1.3.3 106.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgtap_18-1.3.3-1PGDG.rhel9.noarch.rpm
 @ el9.aarch64 18 pgtap_18 pgtap_18-1.3.4-4PGDG.rhel9.9.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgtap_18-1.3.4-4PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 18 pgtap_18 pgtap_18-1.3.4-4PGDG.rhel9.8.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgtap_18-1.3.4-4PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 18 pgtap_18 pgtap_18-1.3.4-4PGDG.rhel9.7.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgtap_18-1.3.4-4PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 18 pgtap_18 pgtap_18-1.3.4-1PGDG.rhel9.8.noarch.rpm pgdg 1.3.4 106.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgtap_18-1.3.4-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 18 pgtap_18 pgtap_18-1.3.4-1PGDG.rhel9.noarch.rpm pgdg 1.3.4 106.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgtap_18-1.3.4-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 18 pgtap_18 pgtap_18-1.3.3-1PGDG.rhel9.noarch.rpm pgdg 1.3.3 106.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgtap_18-1.3.3-1PGDG.rhel9.noarch.rpm
 @ el10.x86_64 18 pgtap_18 pgtap_18-1.3.4-4PGDG.rhel10.3.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgtap_18-1.3.4-4PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 18 pgtap_18 pgtap_18-1.3.4-4PGDG.rhel10.2.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgtap_18-1.3.4-4PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 18 pgtap_18 pgtap_18-1.3.4-4PGDG.rhel10.1.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgtap_18-1.3.4-4PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 18 pgtap_18 pgtap_18-1.3.4-1PGDG.rhel10.2.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgtap_18-1.3.4-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 18 pgtap_18 pgtap_18-1.3.4-1PGDG.rhel10.noarch.rpm pgdg 1.3.4 107.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgtap_18-1.3.4-1PGDG.rhel10.noarch.rpm
+@ el10.x86_64 18 pgtap_18 pgtap_18-1.3.3-1PGDG.rhel10.noarch.rpm pgdg 1.3.3 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgtap_18-1.3.3-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 18 pgtap_18 pgtap_18-1.3.4-4PGDG.rhel10.3.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgtap_18-1.3.4-4PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 18 pgtap_18 pgtap_18-1.3.4-4PGDG.rhel10.2.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgtap_18-1.3.4-4PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 18 pgtap_18 pgtap_18-1.3.4-4PGDG.rhel10.1.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgtap_18-1.3.4-4PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 18 pgtap_18 pgtap_18-1.3.4-1PGDG.rhel10.2.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgtap_18-1.3.4-1PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 18 pgtap_18 pgtap_18-1.3.4-1PGDG.rhel10.noarch.rpm pgdg 1.3.4 107.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgtap_18-1.3.4-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 18 pgtap_18 pgtap_18-1.3.3-1PGDG.rhel10.noarch.rpm pgdg 1.3.3 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgtap_18-1.3.3-1PGDG.rhel10.noarch.rpm
@@ -146,10 +170,26 @@ weight: 3200
 @ el8.aarch64 17 pgtap_17 pgtap_17-1.3.4-4PGDG.rhel8.10.noarch.rpm pgdg 1.3.4 118.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgtap_17-1.3.4-4PGDG.rhel8.10.noarch.rpm
 @ el8.aarch64 17 pgtap_17 pgtap_17-1.3.4-1PGDG.rhel8.noarch.rpm pgdg 1.3.4 118.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgtap_17-1.3.4-1PGDG.rhel8.noarch.rpm
 @ el9.x86_64 17 pgtap_17 pgtap_17-1.3.4-4PGDG.rhel9.9.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgtap_17-1.3.4-4PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 17 pgtap_17 pgtap_17-1.3.4-4PGDG.rhel9.8.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgtap_17-1.3.4-4PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 17 pgtap_17 pgtap_17-1.3.4-4PGDG.rhel9.7.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgtap_17-1.3.4-4PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 17 pgtap_17 pgtap_17-1.3.4-1PGDG.rhel9.8.noarch.rpm pgdg 1.3.4 106.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgtap_17-1.3.4-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 17 pgtap_17 pgtap_17-1.3.4-1PGDG.rhel9.noarch.rpm pgdg 1.3.4 106.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgtap_17-1.3.4-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 17 pgtap_17 pgtap_17-1.3.3-1PGDG.rhel9.noarch.rpm pgdg 1.3.3 106.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgtap_17-1.3.3-1PGDG.rhel9.noarch.rpm
 @ el9.aarch64 17 pgtap_17 pgtap_17-1.3.4-4PGDG.rhel9.9.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgtap_17-1.3.4-4PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 17 pgtap_17 pgtap_17-1.3.4-4PGDG.rhel9.8.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgtap_17-1.3.4-4PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 17 pgtap_17 pgtap_17-1.3.4-4PGDG.rhel9.7.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgtap_17-1.3.4-4PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 17 pgtap_17 pgtap_17-1.3.4-1PGDG.rhel9.8.noarch.rpm pgdg 1.3.4 106.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgtap_17-1.3.4-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 17 pgtap_17 pgtap_17-1.3.4-1PGDG.rhel9.noarch.rpm pgdg 1.3.4 106.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgtap_17-1.3.4-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 17 pgtap_17 pgtap_17-1.3.3-1PGDG.rhel9.noarch.rpm pgdg 1.3.3 106.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgtap_17-1.3.3-1PGDG.rhel9.noarch.rpm
 @ el10.x86_64 17 pgtap_17 pgtap_17-1.3.4-4PGDG.rhel10.3.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgtap_17-1.3.4-4PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 17 pgtap_17 pgtap_17-1.3.4-4PGDG.rhel10.2.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgtap_17-1.3.4-4PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 17 pgtap_17 pgtap_17-1.3.4-4PGDG.rhel10.1.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgtap_17-1.3.4-4PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 17 pgtap_17 pgtap_17-1.3.4-1PGDG.rhel10.2.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgtap_17-1.3.4-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 17 pgtap_17 pgtap_17-1.3.4-1PGDG.rhel10.noarch.rpm pgdg 1.3.4 107.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgtap_17-1.3.4-1PGDG.rhel10.noarch.rpm
+@ el10.x86_64 17 pgtap_17 pgtap_17-1.3.3-1PGDG.rhel10.noarch.rpm pgdg 1.3.3 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgtap_17-1.3.3-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 17 pgtap_17 pgtap_17-1.3.4-4PGDG.rhel10.3.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgtap_17-1.3.4-4PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 17 pgtap_17 pgtap_17-1.3.4-4PGDG.rhel10.2.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgtap_17-1.3.4-4PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 17 pgtap_17 pgtap_17-1.3.4-4PGDG.rhel10.1.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgtap_17-1.3.4-4PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 17 pgtap_17 pgtap_17-1.3.4-1PGDG.rhel10.2.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgtap_17-1.3.4-1PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 17 pgtap_17 pgtap_17-1.3.4-1PGDG.rhel10.noarch.rpm pgdg 1.3.4 107.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgtap_17-1.3.4-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 17 pgtap_17 pgtap_17-1.3.3-1PGDG.rhel10.noarch.rpm pgdg 1.3.3 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgtap_17-1.3.3-1PGDG.rhel10.noarch.rpm
@@ -189,10 +229,27 @@ weight: 3200
 @ el8.aarch64 16 pgtap_16 pgtap_16-1.3.4-4PGDG.rhel8.10.noarch.rpm pgdg 1.3.4 118.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgtap_16-1.3.4-4PGDG.rhel8.10.noarch.rpm
 @ el8.aarch64 16 pgtap_16 pgtap_16-1.3.4-1PGDG.rhel8.noarch.rpm pgdg 1.3.4 118.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgtap_16-1.3.4-1PGDG.rhel8.noarch.rpm
 @ el9.x86_64 16 pgtap_16 pgtap_16-1.3.4-4PGDG.rhel9.9.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgtap_16-1.3.4-4PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 16 pgtap_16 pgtap_16-1.3.4-4PGDG.rhel9.8.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgtap_16-1.3.4-4PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 16 pgtap_16 pgtap_16-1.3.4-4PGDG.rhel9.7.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgtap_16-1.3.4-4PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 16 pgtap_16 pgtap_16-1.3.4-1PGDG.rhel9.8.noarch.rpm pgdg 1.3.4 106.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgtap_16-1.3.4-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 16 pgtap_16 pgtap_16-1.3.4-1PGDG.rhel9.noarch.rpm pgdg 1.3.4 106.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgtap_16-1.3.4-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 16 pgtap_16 pgtap_16-1.3.1-1PGDG.rhel9.x86_64.rpm pgdg 1.3.1 109.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgtap_16-1.3.1-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 pgtap_16 pgtap_16-1.3.4-4PGDG.rhel9.9.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgtap_16-1.3.4-4PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 16 pgtap_16 pgtap_16-1.3.4-4PGDG.rhel9.8.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgtap_16-1.3.4-4PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 16 pgtap_16 pgtap_16-1.3.4-4PGDG.rhel9.7.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgtap_16-1.3.4-4PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 16 pgtap_16 pgtap_16-1.3.4-1PGDG.rhel9.8.noarch.rpm pgdg 1.3.4 106.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgtap_16-1.3.4-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 16 pgtap_16 pgtap_16-1.3.4-1PGDG.rhel9.noarch.rpm pgdg 1.3.4 106.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgtap_16-1.3.4-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 16 pgtap_16 pgtap_16-1.3.3-1PGDG.rhel9.noarch.rpm pgdg 1.3.3 106.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgtap_16-1.3.3-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 16 pgtap_16 pgtap_16-1.3.1-1PGDG.rhel9.aarch64.rpm pgdg 1.3.1 109.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgtap_16-1.3.1-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 pgtap_16 pgtap_16-1.3.4-4PGDG.rhel10.3.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgtap_16-1.3.4-4PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 16 pgtap_16 pgtap_16-1.3.4-4PGDG.rhel10.2.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgtap_16-1.3.4-4PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 16 pgtap_16 pgtap_16-1.3.4-4PGDG.rhel10.1.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgtap_16-1.3.4-4PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 16 pgtap_16 pgtap_16-1.3.4-1PGDG.rhel10.2.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgtap_16-1.3.4-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 16 pgtap_16 pgtap_16-1.3.4-1PGDG.rhel10.noarch.rpm pgdg 1.3.4 107.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgtap_16-1.3.4-1PGDG.rhel10.noarch.rpm
+@ el10.x86_64 16 pgtap_16 pgtap_16-1.3.3-1PGDG.rhel10.noarch.rpm pgdg 1.3.3 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgtap_16-1.3.3-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 16 pgtap_16 pgtap_16-1.3.4-4PGDG.rhel10.3.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgtap_16-1.3.4-4PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 16 pgtap_16 pgtap_16-1.3.4-4PGDG.rhel10.2.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgtap_16-1.3.4-4PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 16 pgtap_16 pgtap_16-1.3.4-4PGDG.rhel10.1.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgtap_16-1.3.4-4PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 16 pgtap_16 pgtap_16-1.3.4-1PGDG.rhel10.2.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgtap_16-1.3.4-1PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 16 pgtap_16 pgtap_16-1.3.4-1PGDG.rhel10.noarch.rpm pgdg 1.3.4 107.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgtap_16-1.3.4-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 16 pgtap_16 pgtap_16-1.3.3-1PGDG.rhel10.noarch.rpm pgdg 1.3.3 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgtap_16-1.3.3-1PGDG.rhel10.noarch.rpm
@@ -233,10 +290,27 @@ weight: 3200
 @ el8.aarch64 15 pgtap_15 pgtap_15-1.3.4-4PGDG.rhel8.10.noarch.rpm pgdg 1.3.4 118.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgtap_15-1.3.4-4PGDG.rhel8.10.noarch.rpm
 @ el8.aarch64 15 pgtap_15 pgtap_15-1.3.4-1PGDG.rhel8.noarch.rpm pgdg 1.3.4 118.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgtap_15-1.3.4-1PGDG.rhel8.noarch.rpm
 @ el9.x86_64 15 pgtap_15 pgtap_15-1.3.4-4PGDG.rhel9.9.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgtap_15-1.3.4-4PGDG.rhel9.9.noarch.rpm
+@ el9.x86_64 15 pgtap_15 pgtap_15-1.3.4-4PGDG.rhel9.8.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgtap_15-1.3.4-4PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 15 pgtap_15 pgtap_15-1.3.4-4PGDG.rhel9.7.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgtap_15-1.3.4-4PGDG.rhel9.7.noarch.rpm
+@ el9.x86_64 15 pgtap_15 pgtap_15-1.3.4-1PGDG.rhel9.8.noarch.rpm pgdg 1.3.4 106.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgtap_15-1.3.4-1PGDG.rhel9.8.noarch.rpm
+@ el9.x86_64 15 pgtap_15 pgtap_15-1.3.4-1PGDG.rhel9.noarch.rpm pgdg 1.3.4 106.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgtap_15-1.3.4-1PGDG.rhel9.noarch.rpm
+@ el9.x86_64 15 pgtap_15 pgtap_15-1.3.1-1PGDG.rhel9.x86_64.rpm pgdg 1.3.1 109.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgtap_15-1.3.1-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 15 pgtap_15 pgtap_15-1.3.4-4PGDG.rhel9.9.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgtap_15-1.3.4-4PGDG.rhel9.9.noarch.rpm
+@ el9.aarch64 15 pgtap_15 pgtap_15-1.3.4-4PGDG.rhel9.8.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgtap_15-1.3.4-4PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 15 pgtap_15 pgtap_15-1.3.4-4PGDG.rhel9.7.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgtap_15-1.3.4-4PGDG.rhel9.7.noarch.rpm
+@ el9.aarch64 15 pgtap_15 pgtap_15-1.3.4-1PGDG.rhel9.8.noarch.rpm pgdg 1.3.4 106.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgtap_15-1.3.4-1PGDG.rhel9.8.noarch.rpm
+@ el9.aarch64 15 pgtap_15 pgtap_15-1.3.4-1PGDG.rhel9.noarch.rpm pgdg 1.3.4 106.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgtap_15-1.3.4-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 15 pgtap_15 pgtap_15-1.3.3-1PGDG.rhel9.noarch.rpm pgdg 1.3.3 106.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgtap_15-1.3.3-1PGDG.rhel9.noarch.rpm
+@ el9.aarch64 15 pgtap_15 pgtap_15-1.3.1-1PGDG.rhel9.aarch64.rpm pgdg 1.3.1 109.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgtap_15-1.3.1-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 15 pgtap_15 pgtap_15-1.3.4-4PGDG.rhel10.3.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgtap_15-1.3.4-4PGDG.rhel10.3.noarch.rpm
+@ el10.x86_64 15 pgtap_15 pgtap_15-1.3.4-4PGDG.rhel10.2.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgtap_15-1.3.4-4PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 15 pgtap_15 pgtap_15-1.3.4-4PGDG.rhel10.1.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgtap_15-1.3.4-4PGDG.rhel10.1.noarch.rpm
+@ el10.x86_64 15 pgtap_15 pgtap_15-1.3.4-1PGDG.rhel10.2.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgtap_15-1.3.4-1PGDG.rhel10.2.noarch.rpm
+@ el10.x86_64 15 pgtap_15 pgtap_15-1.3.4-1PGDG.rhel10.noarch.rpm pgdg 1.3.4 107.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgtap_15-1.3.4-1PGDG.rhel10.noarch.rpm
+@ el10.x86_64 15 pgtap_15 pgtap_15-1.3.3-1PGDG.rhel10.noarch.rpm pgdg 1.3.3 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgtap_15-1.3.3-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 15 pgtap_15 pgtap_15-1.3.4-4PGDG.rhel10.3.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgtap_15-1.3.4-4PGDG.rhel10.3.noarch.rpm
 @ el10.aarch64 15 pgtap_15 pgtap_15-1.3.4-4PGDG.rhel10.2.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgtap_15-1.3.4-4PGDG.rhel10.2.noarch.rpm
+@ el10.aarch64 15 pgtap_15 pgtap_15-1.3.4-4PGDG.rhel10.1.noarch.rpm pgdg 1.3.4 107.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgtap_15-1.3.4-4PGDG.rhel10.1.noarch.rpm
 @ el10.aarch64 15 pgtap_15 pgtap_15-1.3.4-1PGDG.rhel10.2.noarch.rpm pgdg 1.3.4 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgtap_15-1.3.4-1PGDG.rhel10.2.noarch.rpm
 @ el10.aarch64 15 pgtap_15 pgtap_15-1.3.4-1PGDG.rhel10.noarch.rpm pgdg 1.3.4 107.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgtap_15-1.3.4-1PGDG.rhel10.noarch.rpm
 @ el10.aarch64 15 pgtap_15 pgtap_15-1.3.3-1PGDG.rhel10.noarch.rpm pgdg 1.3.3 106.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgtap_15-1.3.3-1PGDG.rhel10.noarch.rpm
@@ -315,7 +389,7 @@ apt install -y postgresql-15-pgtap   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pgtap CASCADE;  -- 依赖: plpgsql
+CREATE EXTENSION "pgtap" CASCADE;  -- 依赖: plpgsql
 ```
 
 ## 用法

@@ -200,7 +200,7 @@ apt install -y postgresql-15-pgmemento   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pgmemento;
+CREATE EXTENSION "pgmemento";
 ```
 
 ## 用法

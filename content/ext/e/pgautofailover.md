@@ -47,10 +47,10 @@ weight: 5150
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PIGSTY 2.2 1 | AVAIL PGDG 2.2 2 | AVAIL PGDG 2.2 3 | AVAIL PGDG 2.2 4 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PIGSTY 2.2 1 | AVAIL PGDG 2.2 2 | AVAIL PGDG 2.2 3 | AVAIL PGDG 2.2 4 |
-| el9.x86_64 | N/A PGDG - 0 | AVAIL PIGSTY 2.2 1 | AVAIL PGDG 2.2 1 | AVAIL PGDG 2.2 1 | AVAIL PGDG 2.2 1 |
-| el9.aarch64 | N/A PGDG - 0 | AVAIL PIGSTY 2.2 1 | AVAIL PGDG 2.2 1 | AVAIL PGDG 2.2 1 | AVAIL PGDG 2.2 1 |
-| el10.x86_64 | N/A PGDG - 0 | AVAIL PIGSTY 2.2 1 | AVAIL PGDG 2.2 1 | AVAIL PGDG 2.2 1 | AVAIL PGDG 2.2 1 |
-| el10.aarch64 | N/A PGDG - 0 | AVAIL PIGSTY 2.2 1 | AVAIL PGDG 2.2 4 | AVAIL PGDG 2.2 4 | AVAIL PGDG 2.2 4 |
+| el9.x86_64 | N/A PGDG - 0 | AVAIL PIGSTY 2.2 1 | AVAIL PGDG 2.2 5 | AVAIL PGDG 2.2 6 | AVAIL PGDG 2.2 7 |
+| el9.aarch64 | N/A PGDG - 0 | AVAIL PIGSTY 2.2 1 | AVAIL PGDG 2.2 5 | AVAIL PGDG 2.2 6 | AVAIL PGDG 2.2 7 |
+| el10.x86_64 | N/A PGDG - 0 | AVAIL PIGSTY 2.2 1 | AVAIL PGDG 2.2 5 | AVAIL PGDG 2.2 5 | AVAIL PGDG 2.2 5 |
+| el10.aarch64 | N/A PGDG - 0 | AVAIL PIGSTY 2.2 1 | AVAIL PGDG 2.2 5 | AVAIL PGDG 2.2 5 | AVAIL PGDG 2.2 5 |
 | d12.x86_64 | N/A PGDG - 0 | AVAIL PGDG 2.2 3 | AVAIL PGDG 2.2 3 | AVAIL PGDG 2.2 3 | AVAIL PGDG 2.2 3 |
 | d12.aarch64 | N/A PGDG - 0 | AVAIL PGDG 2.2 3 | AVAIL PGDG 2.2 3 | AVAIL PGDG 2.2 3 | AVAIL PGDG 2.2 3 |
 | d13.x86_64 | N/A PGDG - 0 | AVAIL PGDG 2.2 3 | AVAIL PGDG 2.2 3 | AVAIL PGDG 2.2 3 | AVAIL PGDG 2.2 3 |
@@ -102,10 +102,23 @@ weight: 5150
 @ el8.aarch64 17 pg_auto_failover_17 pg_auto_failover_17-2.2-9PGDG.rhel8.10.aarch64.rpm pgdg 2.2 812.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_auto_failover_17-2.2-9PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 pg_auto_failover_17 pg_auto_failover_17-2.2-1PGDG.rhel8.aarch64.rpm pgdg 2.2 809.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_auto_failover_17-2.2-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 pg_auto_failover_17 pg_auto_failover_17-2.2-9PGDG.rhel9.9.x86_64.rpm pgdg 2.2 784.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_auto_failover_17-2.2-9PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pg_auto_failover_17 pg_auto_failover_17-2.2-9PGDG.rhel9.8.x86_64.rpm pgdg 2.2 784.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_auto_failover_17-2.2-9PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_auto_failover_17 pg_auto_failover_17-2.2-9PGDG.rhel9.7.x86_64.rpm pgdg 2.2 784.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_auto_failover_17-2.2-9PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_auto_failover_17 pg_auto_failover_17-2.2-4PGDG.rhel9.8.x86_64.rpm pgdg 2.2 786.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_auto_failover_17-2.2-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_auto_failover_17 pg_auto_failover_17-2.2-1PGDG.rhel9.x86_64.rpm pgdg 2.2 786.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_auto_failover_17-2.2-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 pg_auto_failover_17 pg_auto_failover_17-2.2-9PGDG.rhel9.9.aarch64.rpm pgdg 2.2 787.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_auto_failover_17-2.2-9PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pg_auto_failover_17 pg_auto_failover_17-2.2-9PGDG.rhel9.8.aarch64.rpm pgdg 2.2 787.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_auto_failover_17-2.2-9PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_auto_failover_17 pg_auto_failover_17-2.2-9PGDG.rhel9.7.aarch64.rpm pgdg 2.2 787.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_auto_failover_17-2.2-9PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_auto_failover_17 pg_auto_failover_17-2.2-4PGDG.rhel9.8.aarch64.rpm pgdg 2.2 789.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_auto_failover_17-2.2-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_auto_failover_17 pg_auto_failover_17-2.2-1PGDG.rhel9.aarch64.rpm pgdg 2.2 789.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_auto_failover_17-2.2-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 pg_auto_failover_17 pg_auto_failover_17-2.2-9PGDG.rhel10.3.x86_64.rpm pgdg 2.2 789.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_auto_failover_17-2.2-9PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pg_auto_failover_17 pg_auto_failover_17-2.2-9PGDG.rhel10.2.x86_64.rpm pgdg 2.2 789.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_auto_failover_17-2.2-9PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_auto_failover_17 pg_auto_failover_17-2.2-9PGDG.rhel10.1.x86_64.rpm pgdg 2.2 789.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_auto_failover_17-2.2-9PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_auto_failover_17 pg_auto_failover_17-2.2-4PGDG.rhel10.2.x86_64.rpm pgdg 2.2 788.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_auto_failover_17-2.2-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_auto_failover_17 pg_auto_failover_17-2.2-1PGDG.rhel10.x86_64.rpm pgdg 2.2 788.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_auto_failover_17-2.2-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 pg_auto_failover_17 pg_auto_failover_17-2.2-9PGDG.rhel10.3.aarch64.rpm pgdg 2.2 787.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_auto_failover_17-2.2-9PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pg_auto_failover_17 pg_auto_failover_17-2.2-9PGDG.rhel10.2.aarch64.rpm pgdg 2.2 787.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_auto_failover_17-2.2-9PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_auto_failover_17 pg_auto_failover_17-2.2-9PGDG.rhel10.1.aarch64.rpm pgdg 2.2 787.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_auto_failover_17-2.2-9PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_auto_failover_17 pg_auto_failover_17-2.2-4PGDG.rhel10.2.aarch64.rpm pgdg 2.2 785.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_auto_failover_17-2.2-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pg_auto_failover_17 pg_auto_failover_17-2.2-1PGDG.rhel10.aarch64.rpm pgdg 2.2 785.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_auto_failover_17-2.2-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 17 postgresql-17-auto-failover postgresql-17-auto-failover_2.2-4.pgdg12+2_amd64.deb pgdg 2.2 374.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-auto-failover/postgresql-17-auto-failover_2.2-4.pgdg12+2_amd64.deb
@@ -145,10 +158,25 @@ weight: 5150
 @ el8.aarch64 16 pg_auto_failover_16 pg_auto_failover_16-2.2-1PGDG.rhel8.aarch64.rpm pgdg 2.2 809.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_auto_failover_16-2.2-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 16 pg_auto_failover_16 pg_auto_failover_16-2.1-1PGDG.rhel8.aarch64.rpm pgdg 2.1 843.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_auto_failover_16-2.1-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 pg_auto_failover_16 pg_auto_failover_16-2.2-9PGDG.rhel9.9.x86_64.rpm pgdg 2.2 784.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_auto_failover_16-2.2-9PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pg_auto_failover_16 pg_auto_failover_16-2.2-9PGDG.rhel9.8.x86_64.rpm pgdg 2.2 784.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_auto_failover_16-2.2-9PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_auto_failover_16 pg_auto_failover_16-2.2-9PGDG.rhel9.7.x86_64.rpm pgdg 2.2 784.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_auto_failover_16-2.2-9PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_auto_failover_16 pg_auto_failover_16-2.2-4PGDG.rhel9.8.x86_64.rpm pgdg 2.2 786.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_auto_failover_16-2.2-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_auto_failover_16 pg_auto_failover_16-2.2-1PGDG.rhel9.x86_64.rpm pgdg 2.2 786.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_auto_failover_16-2.2-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pg_auto_failover_16 pg_auto_failover_16-2.1-1PGDG.rhel9.x86_64.rpm pgdg 2.1 807.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_auto_failover_16-2.1-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 pg_auto_failover_16 pg_auto_failover_16-2.2-9PGDG.rhel9.9.aarch64.rpm pgdg 2.2 787.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_auto_failover_16-2.2-9PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pg_auto_failover_16 pg_auto_failover_16-2.2-9PGDG.rhel9.8.aarch64.rpm pgdg 2.2 787.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_auto_failover_16-2.2-9PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_auto_failover_16 pg_auto_failover_16-2.2-9PGDG.rhel9.7.aarch64.rpm pgdg 2.2 787.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_auto_failover_16-2.2-9PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_auto_failover_16 pg_auto_failover_16-2.2-4PGDG.rhel9.8.aarch64.rpm pgdg 2.2 789.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_auto_failover_16-2.2-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_auto_failover_16 pg_auto_failover_16-2.2-1PGDG.rhel9.aarch64.rpm pgdg 2.2 789.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_auto_failover_16-2.2-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pg_auto_failover_16 pg_auto_failover_16-2.1-1PGDG.rhel9.aarch64.rpm pgdg 2.1 817.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_auto_failover_16-2.1-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 pg_auto_failover_16 pg_auto_failover_16-2.2-9PGDG.rhel10.3.x86_64.rpm pgdg 2.2 789.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_auto_failover_16-2.2-9PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pg_auto_failover_16 pg_auto_failover_16-2.2-9PGDG.rhel10.2.x86_64.rpm pgdg 2.2 789.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_auto_failover_16-2.2-9PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_auto_failover_16 pg_auto_failover_16-2.2-9PGDG.rhel10.1.x86_64.rpm pgdg 2.2 789.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_auto_failover_16-2.2-9PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_auto_failover_16 pg_auto_failover_16-2.2-4PGDG.rhel10.2.x86_64.rpm pgdg 2.2 787.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_auto_failover_16-2.2-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_auto_failover_16 pg_auto_failover_16-2.2-1PGDG.rhel10.x86_64.rpm pgdg 2.2 788.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_auto_failover_16-2.2-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 pg_auto_failover_16 pg_auto_failover_16-2.2-9PGDG.rhel10.3.aarch64.rpm pgdg 2.2 787.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_auto_failover_16-2.2-9PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pg_auto_failover_16 pg_auto_failover_16-2.2-9PGDG.rhel10.2.aarch64.rpm pgdg 2.2 787.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_auto_failover_16-2.2-9PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_auto_failover_16 pg_auto_failover_16-2.2-9PGDG.rhel10.1.aarch64.rpm pgdg 2.2 786.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_auto_failover_16-2.2-9PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_auto_failover_16 pg_auto_failover_16-2.2-4PGDG.rhel10.2.aarch64.rpm pgdg 2.2 785.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_auto_failover_16-2.2-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pg_auto_failover_16 pg_auto_failover_16-2.2-1PGDG.rhel10.aarch64.rpm pgdg 2.2 785.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_auto_failover_16-2.2-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 16 postgresql-16-auto-failover postgresql-16-auto-failover_2.2-4.pgdg12+2_amd64.deb pgdg 2.2 371.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-auto-failover/postgresql-16-auto-failover_2.2-4.pgdg12+2_amd64.deb
@@ -190,10 +218,27 @@ weight: 5150
 @ el8.aarch64 15 pg_auto_failover_15 pg_auto_failover_15-2.1-1PGDG.rhel8.aarch64.rpm pgdg 2.1 843.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_auto_failover_15-2.1-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 15 pg_auto_failover_15 pg_auto_failover_15-2.0-1.rhel8.aarch64.rpm pgdg 2.0 841.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_auto_failover_15-2.0-1.rhel8.aarch64.rpm
 @ el9.x86_64 15 pg_auto_failover_15 pg_auto_failover_15-2.2-9PGDG.rhel9.9.x86_64.rpm pgdg 2.2 790.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_auto_failover_15-2.2-9PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pg_auto_failover_15 pg_auto_failover_15-2.2-9PGDG.rhel9.8.x86_64.rpm pgdg 2.2 790.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_auto_failover_15-2.2-9PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_auto_failover_15 pg_auto_failover_15-2.2-9PGDG.rhel9.7.x86_64.rpm pgdg 2.2 790.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_auto_failover_15-2.2-9PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_auto_failover_15 pg_auto_failover_15-2.2-4PGDG.rhel9.8.x86_64.rpm pgdg 2.2 789.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_auto_failover_15-2.2-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_auto_failover_15 pg_auto_failover_15-2.2-1PGDG.rhel9.x86_64.rpm pgdg 2.2 789.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_auto_failover_15-2.2-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_auto_failover_15 pg_auto_failover_15-2.1-1PGDG.rhel9.x86_64.rpm pgdg 2.1 811.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_auto_failover_15-2.1-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_auto_failover_15 pg_auto_failover_15-2.0-1.rhel9.x86_64.rpm pgdg 2.0 812.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_auto_failover_15-2.0-1.rhel9.x86_64.rpm
 @ el9.aarch64 15 pg_auto_failover_15 pg_auto_failover_15-2.2-9PGDG.rhel9.9.aarch64.rpm pgdg 2.2 793.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_auto_failover_15-2.2-9PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pg_auto_failover_15 pg_auto_failover_15-2.2-9PGDG.rhel9.8.aarch64.rpm pgdg 2.2 793.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_auto_failover_15-2.2-9PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_auto_failover_15 pg_auto_failover_15-2.2-9PGDG.rhel9.7.aarch64.rpm pgdg 2.2 793.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_auto_failover_15-2.2-9PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_auto_failover_15 pg_auto_failover_15-2.2-4PGDG.rhel9.8.aarch64.rpm pgdg 2.2 792.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_auto_failover_15-2.2-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_auto_failover_15 pg_auto_failover_15-2.2-1PGDG.rhel9.aarch64.rpm pgdg 2.2 792.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_auto_failover_15-2.2-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_auto_failover_15 pg_auto_failover_15-2.1-1PGDG.rhel9.aarch64.rpm pgdg 2.1 820.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_auto_failover_15-2.1-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_auto_failover_15 pg_auto_failover_15-2.0-1.rhel9.aarch64.rpm pgdg 2.0 821.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_auto_failover_15-2.0-1.rhel9.aarch64.rpm
 @ el10.x86_64 15 pg_auto_failover_15 pg_auto_failover_15-2.2-9PGDG.rhel10.3.x86_64.rpm pgdg 2.2 792.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_auto_failover_15-2.2-9PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pg_auto_failover_15 pg_auto_failover_15-2.2-9PGDG.rhel10.2.x86_64.rpm pgdg 2.2 792.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_auto_failover_15-2.2-9PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_auto_failover_15 pg_auto_failover_15-2.2-9PGDG.rhel10.1.x86_64.rpm pgdg 2.2 792.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_auto_failover_15-2.2-9PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_auto_failover_15 pg_auto_failover_15-2.2-4PGDG.rhel10.2.x86_64.rpm pgdg 2.2 791.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_auto_failover_15-2.2-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_auto_failover_15 pg_auto_failover_15-2.2-1PGDG.rhel10.x86_64.rpm pgdg 2.2 791.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_auto_failover_15-2.2-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 pg_auto_failover_15 pg_auto_failover_15-2.2-9PGDG.rhel10.3.aarch64.rpm pgdg 2.2 790.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_auto_failover_15-2.2-9PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pg_auto_failover_15 pg_auto_failover_15-2.2-9PGDG.rhel10.2.aarch64.rpm pgdg 2.2 790.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_auto_failover_15-2.2-9PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_auto_failover_15 pg_auto_failover_15-2.2-9PGDG.rhel10.1.aarch64.rpm pgdg 2.2 790.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_auto_failover_15-2.2-9PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_auto_failover_15 pg_auto_failover_15-2.2-4PGDG.rhel10.2.aarch64.rpm pgdg 2.2 789.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_auto_failover_15-2.2-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pg_auto_failover_15 pg_auto_failover_15-2.2-1PGDG.rhel10.aarch64.rpm pgdg 2.2 788.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_auto_failover_15-2.2-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 15 postgresql-15-auto-failover postgresql-15-auto-failover_2.2-4.pgdg12+2_amd64.deb pgdg 2.2 361.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-auto-failover/postgresql-15-auto-failover_2.2-4.pgdg12+2_amd64.deb
@@ -276,14 +321,14 @@ apt install -y postgresql-15-auto-failover   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pgautofailover';
+shared_preload_libraries = 'pgautofailover'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pgautofailover CASCADE;  -- 依赖: btree_gist
+CREATE EXTENSION "pgautofailover" CASCADE;  -- 依赖: btree_gist
 ```
 
 

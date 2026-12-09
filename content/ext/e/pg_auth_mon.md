@@ -55,10 +55,10 @@ weight: 7150
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 5.0 2 | AVAIL PGDG 5.0 2 | AVAIL PGDG 5.0 2 | AVAIL PGDG 5.0 3 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 5.0 2 | AVAIL PGDG 5.0 2 | AVAIL PGDG 5.0 2 | AVAIL PGDG 5.0 3 |
-| el9.x86_64 | AVAIL PGDG 5.0 1 | AVAIL PGDG 5.0 1 | AVAIL PGDG 5.0 1 | AVAIL PGDG 5.0 1 | AVAIL PGDG 5.0 1 |
-| el9.aarch64 | AVAIL PGDG 5.0 1 | AVAIL PGDG 5.0 1 | AVAIL PGDG 5.0 1 | AVAIL PGDG 5.0 1 | AVAIL PGDG 5.0 1 |
-| el10.x86_64 | AVAIL PGDG 5.0 1 | AVAIL PGDG 5.0 1 | AVAIL PGDG 5.0 1 | AVAIL PGDG 5.0 1 | AVAIL PGDG 5.0 1 |
-| el10.aarch64 | AVAIL PGDG 5.0 1 | AVAIL PGDG 5.0 4 | AVAIL PGDG 5.0 4 | AVAIL PGDG 5.0 4 | AVAIL PGDG 5.0 4 |
+| el9.x86_64 | AVAIL PGDG 5.0 3 | AVAIL PGDG 5.0 5 | AVAIL PGDG 5.0 5 | AVAIL PGDG 5.0 5 | AVAIL PGDG 5.0 6 |
+| el9.aarch64 | AVAIL PGDG 5.0 3 | AVAIL PGDG 5.0 5 | AVAIL PGDG 5.0 5 | AVAIL PGDG 5.0 5 | AVAIL PGDG 5.0 6 |
+| el10.x86_64 | AVAIL PGDG 5.0 3 | AVAIL PGDG 5.0 5 | AVAIL PGDG 5.0 5 | AVAIL PGDG 5.0 5 | AVAIL PGDG 5.0 5 |
+| el10.aarch64 | AVAIL PGDG 5.0 3 | AVAIL PGDG 5.0 5 | AVAIL PGDG 5.0 5 | AVAIL PGDG 5.0 5 | AVAIL PGDG 5.0 5 |
 | d12.x86_64 | AVAIL PIGSTY 5.0 1 | AVAIL PIGSTY 5.0 1 | AVAIL PIGSTY 5.0 1 | AVAIL PIGSTY 5.0 1 | AVAIL PIGSTY 5.0 1 |
 | d12.aarch64 | AVAIL PIGSTY 5.0 1 | AVAIL PIGSTY 5.0 1 | AVAIL PIGSTY 5.0 1 | AVAIL PIGSTY 5.0 1 | AVAIL PIGSTY 5.0 1 |
 | d13.x86_64 | AVAIL PIGSTY 5.0 1 | AVAIL PIGSTY 5.0 1 | AVAIL PIGSTY 5.0 1 | AVAIL PIGSTY 5.0 1 | AVAIL PIGSTY 5.0 1 |
@@ -70,9 +70,17 @@ weight: 7150
 | u26.x86_64 | AVAIL PIGSTY 5.0 1 | AVAIL PIGSTY 5.0 1 | AVAIL PIGSTY 5.0 1 | AVAIL PIGSTY 5.0 1 | AVAIL PIGSTY 5.0 1 |
 | u26.aarch64 | AVAIL PIGSTY 5.0 1 | AVAIL PIGSTY 5.0 1 | AVAIL PIGSTY 5.0 1 | AVAIL PIGSTY 5.0 1 | AVAIL PIGSTY 5.0 1 |
 @ el9.x86_64 19 pg_auth_mon_19 pg_auth_mon_19-5.0-5PGDG.rhel9.9.x86_64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_auth_mon_19-5.0-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 pg_auth_mon_19 pg_auth_mon_19-5.0-5PGDG.rhel9.8.x86_64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_auth_mon_19-5.0-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 pg_auth_mon_19 pg_auth_mon_19-5.0-5PGDG.rhel9.7.x86_64.rpm pgdg 5.0 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_auth_mon_19-5.0-5PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 pg_auth_mon_19 pg_auth_mon_19-5.0-5PGDG.rhel9.9.aarch64.rpm pgdg 5.0 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_auth_mon_19-5.0-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 pg_auth_mon_19 pg_auth_mon_19-5.0-5PGDG.rhel9.8.aarch64.rpm pgdg 5.0 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_auth_mon_19-5.0-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 pg_auth_mon_19 pg_auth_mon_19-5.0-5PGDG.rhel9.7.aarch64.rpm pgdg 5.0 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_auth_mon_19-5.0-5PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 pg_auth_mon_19 pg_auth_mon_19-5.0-5PGDG.rhel10.3.x86_64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_auth_mon_19-5.0-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 pg_auth_mon_19 pg_auth_mon_19-5.0-5PGDG.rhel10.2.x86_64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_auth_mon_19-5.0-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 pg_auth_mon_19 pg_auth_mon_19-5.0-5PGDG.rhel10.1.x86_64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_auth_mon_19-5.0-5PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 pg_auth_mon_19 pg_auth_mon_19-5.0-5PGDG.rhel10.3.aarch64.rpm pgdg 5.0 18.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_auth_mon_19-5.0-5PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 pg_auth_mon_19 pg_auth_mon_19-5.0-5PGDG.rhel10.2.aarch64.rpm pgdg 5.0 18.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_auth_mon_19-5.0-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 pg_auth_mon_19 pg_auth_mon_19-5.0-5PGDG.rhel10.1.aarch64.rpm pgdg 5.0 18.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_auth_mon_19-5.0-5PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-pg-auth-mon postgresql-19-pg-auth-mon_5.0-1PGSTY~bookworm_amd64.deb pigsty 5.0 16.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-auth-mon/postgresql-19-pg-auth-mon_5.0-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 19 postgresql-19-pg-auth-mon postgresql-19-pg-auth-mon_5.0-1PGSTY~bookworm_arm64.deb pigsty 5.0 17.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-auth-mon/postgresql-19-pg-auth-mon_5.0-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 19 postgresql-19-pg-auth-mon postgresql-19-pg-auth-mon_5.0-1PGSTY~trixie_amd64.deb pigsty 5.0 16.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-auth-mon/postgresql-19-pg-auth-mon_5.0-1PGSTY~trixie_amd64.deb
@@ -88,10 +96,23 @@ weight: 7150
 @ el8.aarch64 18 pg_auth_mon_18 pg_auth_mon_18-5.0-5PGDG.rhel8.10.aarch64.rpm pgdg 5.0 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_auth_mon_18-5.0-5PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pg_auth_mon_18 pg_auth_mon_18-3.0-3PGDG.rhel8.aarch64.rpm pgdg 3.0 17.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_auth_mon_18-3.0-3PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 18 pg_auth_mon_18 pg_auth_mon_18-5.0-5PGDG.rhel9.9.x86_64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_auth_mon_18-5.0-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pg_auth_mon_18 pg_auth_mon_18-5.0-5PGDG.rhel9.8.x86_64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_auth_mon_18-5.0-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_auth_mon_18 pg_auth_mon_18-5.0-5PGDG.rhel9.7.x86_64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_auth_mon_18-5.0-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_auth_mon_18 pg_auth_mon_18-3.0-6PGDG.rhel9.8.x86_64.rpm pgdg 3.0 17.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_auth_mon_18-3.0-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_auth_mon_18 pg_auth_mon_18-3.0-3PGDG.rhel9.x86_64.rpm pgdg 3.0 16.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_auth_mon_18-3.0-3PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 18 pg_auth_mon_18 pg_auth_mon_18-5.0-5PGDG.rhel9.9.aarch64.rpm pgdg 5.0 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_auth_mon_18-5.0-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pg_auth_mon_18 pg_auth_mon_18-5.0-5PGDG.rhel9.8.aarch64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_auth_mon_18-5.0-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_auth_mon_18 pg_auth_mon_18-5.0-5PGDG.rhel9.7.aarch64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_auth_mon_18-5.0-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_auth_mon_18 pg_auth_mon_18-3.0-6PGDG.rhel9.8.aarch64.rpm pgdg 3.0 17.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_auth_mon_18-3.0-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_auth_mon_18 pg_auth_mon_18-3.0-3PGDG.rhel9.aarch64.rpm pgdg 3.0 16.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_auth_mon_18-3.0-3PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 18 pg_auth_mon_18 pg_auth_mon_18-5.0-5PGDG.rhel10.3.x86_64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_auth_mon_18-5.0-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pg_auth_mon_18 pg_auth_mon_18-5.0-5PGDG.rhel10.2.x86_64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_auth_mon_18-5.0-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_auth_mon_18 pg_auth_mon_18-5.0-5PGDG.rhel10.1.x86_64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_auth_mon_18-5.0-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_auth_mon_18 pg_auth_mon_18-3.0-6PGDG.rhel10.2.x86_64.rpm pgdg 3.0 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_auth_mon_18-3.0-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_auth_mon_18 pg_auth_mon_18-3.0-3PGDG.rhel10.x86_64.rpm pgdg 3.0 17.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_auth_mon_18-3.0-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 18 pg_auth_mon_18 pg_auth_mon_18-5.0-5PGDG.rhel10.3.aarch64.rpm pgdg 5.0 18.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_auth_mon_18-5.0-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pg_auth_mon_18 pg_auth_mon_18-5.0-5PGDG.rhel10.2.aarch64.rpm pgdg 5.0 18.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_auth_mon_18-5.0-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_auth_mon_18 pg_auth_mon_18-5.0-5PGDG.rhel10.1.aarch64.rpm pgdg 5.0 18.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_auth_mon_18-5.0-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_auth_mon_18 pg_auth_mon_18-3.0-6PGDG.rhel10.2.aarch64.rpm pgdg 3.0 17.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_auth_mon_18-3.0-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pg_auth_mon_18 pg_auth_mon_18-3.0-3PGDG.rhel10.aarch64.rpm pgdg 3.0 17.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_auth_mon_18-3.0-3PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 18 postgresql-18-pg-auth-mon postgresql-18-pg-auth-mon_5.0-1PGSTY~bookworm_amd64.deb pigsty 5.0 16.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-auth-mon/postgresql-18-pg-auth-mon_5.0-1PGSTY~bookworm_amd64.deb
@@ -109,10 +130,23 @@ weight: 7150
 @ el8.aarch64 17 pg_auth_mon_17 pg_auth_mon_17-5.0-5PGDG.rhel8.10.aarch64.rpm pgdg 5.0 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_auth_mon_17-5.0-5PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 pg_auth_mon_17 pg_auth_mon_17-3.0-1PGDG.rhel8.aarch64.rpm pgdg 3.0 16.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_auth_mon_17-3.0-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 pg_auth_mon_17 pg_auth_mon_17-5.0-5PGDG.rhel9.9.x86_64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_auth_mon_17-5.0-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pg_auth_mon_17 pg_auth_mon_17-5.0-5PGDG.rhel9.8.x86_64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_auth_mon_17-5.0-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_auth_mon_17 pg_auth_mon_17-5.0-5PGDG.rhel9.7.x86_64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_auth_mon_17-5.0-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_auth_mon_17 pg_auth_mon_17-3.0-6PGDG.rhel9.8.x86_64.rpm pgdg 3.0 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_auth_mon_17-3.0-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_auth_mon_17 pg_auth_mon_17-3.0-1PGDG.rhel9.x86_64.rpm pgdg 3.0 16.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_auth_mon_17-3.0-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 pg_auth_mon_17 pg_auth_mon_17-5.0-5PGDG.rhel9.9.aarch64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_auth_mon_17-5.0-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pg_auth_mon_17 pg_auth_mon_17-5.0-5PGDG.rhel9.8.aarch64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_auth_mon_17-5.0-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_auth_mon_17 pg_auth_mon_17-5.0-5PGDG.rhel9.7.aarch64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_auth_mon_17-5.0-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_auth_mon_17 pg_auth_mon_17-3.0-6PGDG.rhel9.8.aarch64.rpm pgdg 3.0 17.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_auth_mon_17-3.0-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_auth_mon_17 pg_auth_mon_17-3.0-1PGDG.rhel9.aarch64.rpm pgdg 3.0 16.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_auth_mon_17-3.0-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 pg_auth_mon_17 pg_auth_mon_17-5.0-5PGDG.rhel10.3.x86_64.rpm pgdg 5.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_auth_mon_17-5.0-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pg_auth_mon_17 pg_auth_mon_17-5.0-5PGDG.rhel10.2.x86_64.rpm pgdg 5.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_auth_mon_17-5.0-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_auth_mon_17 pg_auth_mon_17-5.0-5PGDG.rhel10.1.x86_64.rpm pgdg 5.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_auth_mon_17-5.0-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_auth_mon_17 pg_auth_mon_17-3.0-6PGDG.rhel10.2.x86_64.rpm pgdg 3.0 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_auth_mon_17-3.0-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_auth_mon_17 pg_auth_mon_17-3.0-3PGDG.rhel10.x86_64.rpm pgdg 3.0 17.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_auth_mon_17-3.0-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 pg_auth_mon_17 pg_auth_mon_17-5.0-5PGDG.rhel10.3.aarch64.rpm pgdg 5.0 18.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_auth_mon_17-5.0-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pg_auth_mon_17 pg_auth_mon_17-5.0-5PGDG.rhel10.2.aarch64.rpm pgdg 5.0 18.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_auth_mon_17-5.0-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_auth_mon_17 pg_auth_mon_17-5.0-5PGDG.rhel10.1.aarch64.rpm pgdg 5.0 18.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_auth_mon_17-5.0-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_auth_mon_17 pg_auth_mon_17-3.0-6PGDG.rhel10.2.aarch64.rpm pgdg 3.0 17.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_auth_mon_17-3.0-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pg_auth_mon_17 pg_auth_mon_17-3.0-3PGDG.rhel10.aarch64.rpm pgdg 3.0 17.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_auth_mon_17-3.0-3PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 17 postgresql-17-pg-auth-mon postgresql-17-pg-auth-mon_5.0-1PGSTY~bookworm_amd64.deb pigsty 5.0 16.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-auth-mon/postgresql-17-pg-auth-mon_5.0-1PGSTY~bookworm_amd64.deb
@@ -130,10 +164,23 @@ weight: 7150
 @ el8.aarch64 16 pg_auth_mon_16 pg_auth_mon_16-5.0-5PGDG.rhel8.10.aarch64.rpm pgdg 5.0 18.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_auth_mon_16-5.0-5PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 pg_auth_mon_16 pg_auth_mon_16-2.0-1.rhel8.aarch64.rpm pgdg 2.0 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_auth_mon_16-2.0-1.rhel8.aarch64.rpm
 @ el9.x86_64 16 pg_auth_mon_16 pg_auth_mon_16-5.0-5PGDG.rhel9.9.x86_64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_auth_mon_16-5.0-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pg_auth_mon_16 pg_auth_mon_16-5.0-5PGDG.rhel9.8.x86_64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_auth_mon_16-5.0-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_auth_mon_16 pg_auth_mon_16-5.0-5PGDG.rhel9.7.x86_64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_auth_mon_16-5.0-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_auth_mon_16 pg_auth_mon_16-3.0-6PGDG.rhel9.8.x86_64.rpm pgdg 3.0 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_auth_mon_16-3.0-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_auth_mon_16 pg_auth_mon_16-2.0-1.rhel9.x86_64.rpm pgdg 2.0 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_auth_mon_16-2.0-1.rhel9.x86_64.rpm
 @ el9.aarch64 16 pg_auth_mon_16 pg_auth_mon_16-5.0-5PGDG.rhel9.9.aarch64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_auth_mon_16-5.0-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pg_auth_mon_16 pg_auth_mon_16-5.0-5PGDG.rhel9.8.aarch64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_auth_mon_16-5.0-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_auth_mon_16 pg_auth_mon_16-5.0-5PGDG.rhel9.7.aarch64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_auth_mon_16-5.0-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_auth_mon_16 pg_auth_mon_16-3.0-6PGDG.rhel9.8.aarch64.rpm pgdg 3.0 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_auth_mon_16-3.0-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_auth_mon_16 pg_auth_mon_16-2.0-1.rhel9.aarch64.rpm pgdg 2.0 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_auth_mon_16-2.0-1.rhel9.aarch64.rpm
 @ el10.x86_64 16 pg_auth_mon_16 pg_auth_mon_16-5.0-5PGDG.rhel10.3.x86_64.rpm pgdg 5.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_auth_mon_16-5.0-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pg_auth_mon_16 pg_auth_mon_16-5.0-5PGDG.rhel10.2.x86_64.rpm pgdg 5.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_auth_mon_16-5.0-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_auth_mon_16 pg_auth_mon_16-5.0-5PGDG.rhel10.1.x86_64.rpm pgdg 5.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_auth_mon_16-5.0-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_auth_mon_16 pg_auth_mon_16-3.0-6PGDG.rhel10.2.x86_64.rpm pgdg 3.0 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_auth_mon_16-3.0-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_auth_mon_16 pg_auth_mon_16-3.0-3PGDG.rhel10.x86_64.rpm pgdg 3.0 17.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_auth_mon_16-3.0-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 pg_auth_mon_16 pg_auth_mon_16-5.0-5PGDG.rhel10.3.aarch64.rpm pgdg 5.0 18.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_auth_mon_16-5.0-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pg_auth_mon_16 pg_auth_mon_16-5.0-5PGDG.rhel10.2.aarch64.rpm pgdg 5.0 18.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_auth_mon_16-5.0-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_auth_mon_16 pg_auth_mon_16-5.0-5PGDG.rhel10.1.aarch64.rpm pgdg 5.0 18.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_auth_mon_16-5.0-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_auth_mon_16 pg_auth_mon_16-3.0-6PGDG.rhel10.2.aarch64.rpm pgdg 3.0 17.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_auth_mon_16-3.0-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pg_auth_mon_16 pg_auth_mon_16-3.0-3PGDG.rhel10.aarch64.rpm pgdg 3.0 17.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_auth_mon_16-3.0-3PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 16 postgresql-16-pg-auth-mon postgresql-16-pg-auth-mon_5.0-1PGSTY~bookworm_amd64.deb pigsty 5.0 16.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-auth-mon/postgresql-16-pg-auth-mon_5.0-1PGSTY~bookworm_amd64.deb
@@ -153,10 +200,25 @@ weight: 7150
 @ el8.aarch64 15 pg_auth_mon_15 pg_auth_mon_15-2.0-1.rhel8.aarch64.rpm pgdg 2.0 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_auth_mon_15-2.0-1.rhel8.aarch64.rpm
 @ el8.aarch64 15 pg_auth_mon_15 pg_auth_mon_15-1.0-1.rhel8.aarch64.rpm pgdg 1.0 23.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_auth_mon_15-1.0-1.rhel8.aarch64.rpm
 @ el9.x86_64 15 pg_auth_mon_15 pg_auth_mon_15-5.0-5PGDG.rhel9.9.x86_64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_auth_mon_15-5.0-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pg_auth_mon_15 pg_auth_mon_15-5.0-5PGDG.rhel9.8.x86_64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_auth_mon_15-5.0-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_auth_mon_15 pg_auth_mon_15-5.0-5PGDG.rhel9.7.x86_64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_auth_mon_15-5.0-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_auth_mon_15 pg_auth_mon_15-3.0-6PGDG.rhel9.8.x86_64.rpm pgdg 3.0 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_auth_mon_15-3.0-6PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_auth_mon_15 pg_auth_mon_15-2.0-1.rhel9.x86_64.rpm pgdg 2.0 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_auth_mon_15-2.0-1.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_auth_mon_15 pg_auth_mon_15-1.0-1.rhel9.x86_64.rpm pgdg 1.0 23.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_auth_mon_15-1.0-1.rhel9.x86_64.rpm
 @ el9.aarch64 15 pg_auth_mon_15 pg_auth_mon_15-5.0-5PGDG.rhel9.9.aarch64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_auth_mon_15-5.0-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pg_auth_mon_15 pg_auth_mon_15-5.0-5PGDG.rhel9.8.aarch64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_auth_mon_15-5.0-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_auth_mon_15 pg_auth_mon_15-5.0-5PGDG.rhel9.7.aarch64.rpm pgdg 5.0 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_auth_mon_15-5.0-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_auth_mon_15 pg_auth_mon_15-3.0-6PGDG.rhel9.8.aarch64.rpm pgdg 3.0 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_auth_mon_15-3.0-6PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_auth_mon_15 pg_auth_mon_15-2.0-1.rhel9.aarch64.rpm pgdg 2.0 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_auth_mon_15-2.0-1.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_auth_mon_15 pg_auth_mon_15-1.0-1.rhel9.aarch64.rpm pgdg 1.0 23.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_auth_mon_15-1.0-1.rhel9.aarch64.rpm
 @ el10.x86_64 15 pg_auth_mon_15 pg_auth_mon_15-5.0-5PGDG.rhel10.3.x86_64.rpm pgdg 5.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_auth_mon_15-5.0-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pg_auth_mon_15 pg_auth_mon_15-5.0-5PGDG.rhel10.2.x86_64.rpm pgdg 5.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_auth_mon_15-5.0-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_auth_mon_15 pg_auth_mon_15-5.0-5PGDG.rhel10.1.x86_64.rpm pgdg 5.0 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_auth_mon_15-5.0-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_auth_mon_15 pg_auth_mon_15-3.0-6PGDG.rhel10.2.x86_64.rpm pgdg 3.0 17.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_auth_mon_15-3.0-6PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_auth_mon_15 pg_auth_mon_15-3.0-3PGDG.rhel10.x86_64.rpm pgdg 3.0 17.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_auth_mon_15-3.0-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 pg_auth_mon_15 pg_auth_mon_15-5.0-5PGDG.rhel10.3.aarch64.rpm pgdg 5.0 18.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_auth_mon_15-5.0-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pg_auth_mon_15 pg_auth_mon_15-5.0-5PGDG.rhel10.2.aarch64.rpm pgdg 5.0 18.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_auth_mon_15-5.0-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_auth_mon_15 pg_auth_mon_15-5.0-5PGDG.rhel10.1.aarch64.rpm pgdg 5.0 18.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_auth_mon_15-5.0-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_auth_mon_15 pg_auth_mon_15-3.0-6PGDG.rhel10.2.aarch64.rpm pgdg 3.0 17.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_auth_mon_15-3.0-6PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pg_auth_mon_15 pg_auth_mon_15-3.0-3PGDG.rhel10.aarch64.rpm pgdg 3.0 17.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_auth_mon_15-3.0-3PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 15 postgresql-15-pg-auth-mon postgresql-15-pg-auth-mon_5.0-1PGSTY~bookworm_amd64.deb pigsty 5.0 16.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-auth-mon/postgresql-15-pg-auth-mon_5.0-1PGSTY~bookworm_amd64.deb
@@ -222,14 +284,14 @@ apt install -y postgresql-15-pg-auth-mon   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pg_auth_mon';
+shared_preload_libraries = 'pg_auth_mon'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_auth_mon;
+CREATE EXTENSION "pg_auth_mon";
 ```
 
 

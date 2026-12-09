@@ -196,7 +196,7 @@ apt install -y postgresql-15-hdr-histogram   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION hdr_histogram;
+CREATE EXTENSION "hdr_histogram";
 ```
 
 ## 用法

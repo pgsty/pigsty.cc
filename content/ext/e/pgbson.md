@@ -55,10 +55,10 @@ weight: 3910
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 2.2.0 4 | AVAIL PGDG 2.2.0 4 | AVAIL PGDG 2.2.0 4 | AVAIL PGDG 2.2.0 4 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 2.2.0 4 | AVAIL PGDG 2.2.0 4 | AVAIL PGDG 2.2.0 4 | AVAIL PGDG 2.2.0 4 |
-| el9.x86_64 | AVAIL PGDG 2.2.0 1 | AVAIL PGDG 2.2.0 2 | AVAIL PGDG 2.2.0 2 | AVAIL PGDG 2.2.0 2 | AVAIL PGDG 2.2.0 2 |
-| el9.aarch64 | AVAIL PGDG 2.2.0 1 | AVAIL PGDG 2.2.0 2 | AVAIL PGDG 2.2.0 2 | AVAIL PGDG 2.2.0 2 | AVAIL PGDG 2.2.0 2 |
-| el10.x86_64 | AVAIL PGDG 2.2.0 1 | AVAIL PGDG 2.2.0 2 | AVAIL PGDG 2.2.0 2 | AVAIL PGDG 2.2.0 2 | AVAIL PGDG 2.2.0 2 |
-| el10.aarch64 | AVAIL PGDG 2.2.0 1 | AVAIL PGDG 2.2.0 5 | AVAIL PGDG 2.2.0 5 | AVAIL PGDG 2.2.0 5 | AVAIL PGDG 2.2.0 5 |
+| el9.x86_64 | AVAIL PGDG 2.2.0 3 | AVAIL PGDG 2.2.0 8 | AVAIL PGDG 2.2.0 8 | AVAIL PGDG 2.2.0 8 | AVAIL PGDG 2.2.0 8 |
+| el9.aarch64 | AVAIL PGDG 2.2.0 3 | AVAIL PGDG 2.2.0 8 | AVAIL PGDG 2.2.0 8 | AVAIL PGDG 2.2.0 8 | AVAIL PGDG 2.2.0 8 |
+| el10.x86_64 | AVAIL PGDG 2.2.0 3 | AVAIL PGDG 2.2.0 8 | AVAIL PGDG 2.2.0 8 | AVAIL PGDG 2.2.0 8 | AVAIL PGDG 2.2.0 8 |
+| el10.aarch64 | AVAIL PGDG 2.2.0 3 | AVAIL PGDG 2.2.0 8 | AVAIL PGDG 2.2.0 8 | AVAIL PGDG 2.2.0 8 | AVAIL PGDG 2.2.0 8 |
 | d12.x86_64 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
 | d12.aarch64 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
 | d13.x86_64 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
@@ -70,9 +70,17 @@ weight: 3910
 | u26.x86_64 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
 | u26.aarch64 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 | AVAIL PIGSTY 2.2.0 1 |
 @ el9.x86_64 19 postgresbson_19 postgresbson_19-2.2.0-3PGDG.rhel9.9.x86_64.rpm pgdg 2.2.0 37.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/postgresbson_19-2.2.0-3PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 postgresbson_19 postgresbson_19-2.2.0-3PGDG.rhel9.8.x86_64.rpm pgdg 2.2.0 37.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/postgresbson_19-2.2.0-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 postgresbson_19 postgresbson_19-2.2.0-3PGDG.rhel9.7.x86_64.rpm pgdg 2.2.0 37.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/postgresbson_19-2.2.0-3PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 postgresbson_19 postgresbson_19-2.2.0-3PGDG.rhel9.9.aarch64.rpm pgdg 2.2.0 36.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/postgresbson_19-2.2.0-3PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 postgresbson_19 postgresbson_19-2.2.0-3PGDG.rhel9.8.aarch64.rpm pgdg 2.2.0 36.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/postgresbson_19-2.2.0-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 postgresbson_19 postgresbson_19-2.2.0-3PGDG.rhel9.7.aarch64.rpm pgdg 2.2.0 36.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/postgresbson_19-2.2.0-3PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 postgresbson_19 postgresbson_19-2.2.0-3PGDG.rhel10.3.x86_64.rpm pgdg 2.2.0 37.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/postgresbson_19-2.2.0-3PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 postgresbson_19 postgresbson_19-2.2.0-3PGDG.rhel10.2.x86_64.rpm pgdg 2.2.0 37.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/postgresbson_19-2.2.0-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 postgresbson_19 postgresbson_19-2.2.0-3PGDG.rhel10.1.x86_64.rpm pgdg 2.2.0 37.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/postgresbson_19-2.2.0-3PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 postgresbson_19 postgresbson_19-2.2.0-3PGDG.rhel10.3.aarch64.rpm pgdg 2.2.0 37.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/postgresbson_19-2.2.0-3PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 postgresbson_19 postgresbson_19-2.2.0-3PGDG.rhel10.2.aarch64.rpm pgdg 2.2.0 37.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/postgresbson_19-2.2.0-3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 postgresbson_19 postgresbson_19-2.2.0-3PGDG.rhel10.1.aarch64.rpm pgdg 2.2.0 37.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/postgresbson_19-2.2.0-3PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-pgbson postgresql-19-pgbson_2.2.0-1PGSTY~bookworm_amd64.deb pigsty 2.2.0 46.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgresbson/postgresql-19-pgbson_2.2.0-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 19 postgresql-19-pgbson postgresql-19-pgbson_2.2.0-1PGSTY~bookworm_arm64.deb pigsty 2.2.0 45.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgresbson/postgresql-19-pgbson_2.2.0-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 19 postgresql-19-pgbson postgresql-19-pgbson_2.2.0-1PGSTY~trixie_amd64.deb pigsty 2.2.0 46.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/postgresbson/postgresql-19-pgbson_2.2.0-1PGSTY~trixie_amd64.deb
@@ -92,16 +100,37 @@ weight: 3910
 @ el8.aarch64 18 postgresbson_18 postgresbson_18-2.2.0-1PGSTY.el8.aarch64.rpm pigsty 2.2.0 54.0KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/postgresbson_18-2.2.0-1PGSTY.el8.aarch64.rpm
 @ el8.aarch64 18 postgresbson_18 postgresbson_18-2.2.0-1PGDG.rhel8.10.aarch64.rpm pgdg 2.2.0 36.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/postgresbson_18-2.2.0-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 18 postgresbson_18 postgresbson_18-2.2.0-3PGDG.rhel9.9.x86_64.rpm pgdg 2.2.0 37.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/postgresbson_18-2.2.0-3PGDG.rhel9.9.x86_64.rpm
-@ el9.x86_64 18 postgresbson_18 postgresbson_18-2.2.0-1PGSTY.el9.x86_64.rpm pigsty 2.2.0 55.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/postgresbson_18-2.2.0-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 18 postgresbson_18 postgresbson_18-2.2.0-3PGDG.rhel9.8.x86_64.rpm pgdg 2.2.0 37.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/postgresbson_18-2.2.0-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 postgresbson_18 postgresbson_18-2.2.0-3PGDG.rhel9.7.x86_64.rpm pgdg 2.2.0 37.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/postgresbson_18-2.2.0-3PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 postgresbson_18 postgresbson_18-2.2.0-2PGSTY.el9.x86_64.rpm pigsty 2.2.0 54.9KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/postgresbson_18-2.2.0-2PGSTY.el9.x86_64.rpm
+@ el9.x86_64 18 postgresbson_18 postgresbson_18-2.2.0-2PGDG.rhel9.8.x86_64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/postgresbson_18-2.2.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 postgresbson_18 postgresbson_18-2.2.0-2PGDG.rhel9.7.x86_64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/postgresbson_18-2.2.0-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 postgresbson_18 postgresbson_18-2.2.0-1PGDG.rhel9.8.x86_64.rpm pgdg 2.2.0 36.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/postgresbson_18-2.2.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 postgresbson_18 postgresbson_18-2.2.0-1PGDG.rhel9.7.x86_64.rpm pgdg 2.2.0 36.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/postgresbson_18-2.2.0-1PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 18 postgresbson_18 postgresbson_18-2.2.0-3PGDG.rhel9.9.aarch64.rpm pgdg 2.2.0 36.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/postgresbson_18-2.2.0-3PGDG.rhel9.9.aarch64.rpm
-@ el9.aarch64 18 postgresbson_18 postgresbson_18-2.2.0-1PGSTY.el9.aarch64.rpm pigsty 2.2.0 54.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/postgresbson_18-2.2.0-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 18 postgresbson_18 postgresbson_18-2.2.0-3PGDG.rhel9.8.aarch64.rpm pgdg 2.2.0 36.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/postgresbson_18-2.2.0-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 postgresbson_18 postgresbson_18-2.2.0-3PGDG.rhel9.7.aarch64.rpm pgdg 2.2.0 36.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/postgresbson_18-2.2.0-3PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 postgresbson_18 postgresbson_18-2.2.0-2PGSTY.el9.aarch64.rpm pigsty 2.2.0 54.1KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/postgresbson_18-2.2.0-2PGSTY.el9.aarch64.rpm
+@ el9.aarch64 18 postgresbson_18 postgresbson_18-2.2.0-2PGDG.rhel9.8.aarch64.rpm pgdg 2.2.0 36.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/postgresbson_18-2.2.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 postgresbson_18 postgresbson_18-2.2.0-2PGDG.rhel9.7.aarch64.rpm pgdg 2.2.0 36.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/postgresbson_18-2.2.0-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 postgresbson_18 postgresbson_18-2.2.0-1PGDG.rhel9.8.aarch64.rpm pgdg 2.2.0 36.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/postgresbson_18-2.2.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 postgresbson_18 postgresbson_18-2.2.0-1PGDG.rhel9.7.aarch64.rpm pgdg 2.2.0 36.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/postgresbson_18-2.2.0-1PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 18 postgresbson_18 postgresbson_18-2.2.0-3PGDG.rhel10.3.x86_64.rpm pgdg 2.2.0 37.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/postgresbson_18-2.2.0-3PGDG.rhel10.3.x86_64.rpm
-@ el10.x86_64 18 postgresbson_18 postgresbson_18-2.2.0-1PGSTY.el10.x86_64.rpm pigsty 2.2.0 55.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/postgresbson_18-2.2.0-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 18 postgresbson_18 postgresbson_18-2.2.0-3PGDG.rhel10.2.x86_64.rpm pgdg 2.2.0 37.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/postgresbson_18-2.2.0-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 postgresbson_18 postgresbson_18-2.2.0-3PGDG.rhel10.1.x86_64.rpm pgdg 2.2.0 37.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/postgresbson_18-2.2.0-3PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 postgresbson_18 postgresbson_18-2.2.0-2PGSTY.el10.x86_64.rpm pigsty 2.2.0 55.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/postgresbson_18-2.2.0-2PGSTY.el10.x86_64.rpm
+@ el10.x86_64 18 postgresbson_18 postgresbson_18-2.2.0-2PGDG.rhel10.2.x86_64.rpm pgdg 2.2.0 37.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/postgresbson_18-2.2.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 postgresbson_18 postgresbson_18-2.2.0-2PGDG.rhel10.1.x86_64.rpm pgdg 2.2.0 37.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/postgresbson_18-2.2.0-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 postgresbson_18 postgresbson_18-2.2.0-1PGDG.rhel10.2.x86_64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/postgresbson_18-2.2.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 postgresbson_18 postgresbson_18-2.2.0-1PGDG.rhel10.1.x86_64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/postgresbson_18-2.2.0-1PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 18 postgresbson_18 postgresbson_18-2.2.0-3PGDG.rhel10.3.aarch64.rpm pgdg 2.2.0 37.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/postgresbson_18-2.2.0-3PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 postgresbson_18 postgresbson_18-2.2.0-3PGDG.rhel10.2.aarch64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/postgresbson_18-2.2.0-3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 postgresbson_18 postgresbson_18-2.2.0-3PGDG.rhel10.1.aarch64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/postgresbson_18-2.2.0-3PGDG.rhel10.1.aarch64.rpm
+@ el10.aarch64 18 postgresbson_18 postgresbson_18-2.2.0-2PGSTY.el10.aarch64.rpm pigsty 2.2.0 55.0KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/postgresbson_18-2.2.0-2PGSTY.el10.aarch64.rpm
 @ el10.aarch64 18 postgresbson_18 postgresbson_18-2.2.0-2PGDG.rhel10.2.aarch64.rpm pgdg 2.2.0 36.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/postgresbson_18-2.2.0-2PGDG.rhel10.2.aarch64.rpm
-@ el10.aarch64 18 postgresbson_18 postgresbson_18-2.2.0-1PGSTY.el10.aarch64.rpm pigsty 2.2.0 54.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/postgresbson_18-2.2.0-1PGSTY.el10.aarch64.rpm
+@ el10.aarch64 18 postgresbson_18 postgresbson_18-2.2.0-2PGDG.rhel10.1.aarch64.rpm pgdg 2.2.0 36.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/postgresbson_18-2.2.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 postgresbson_18 postgresbson_18-2.2.0-1PGDG.rhel10.2.aarch64.rpm pgdg 2.2.0 36.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/postgresbson_18-2.2.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 postgresbson_18 postgresbson_18-2.2.0-1PGDG.rhel10.1.aarch64.rpm pgdg 2.2.0 36.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/postgresbson_18-2.2.0-1PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 18 postgresql-18-pgbson postgresql-18-pgbson_2.2.0-1PGSTY~bookworm_amd64.deb pigsty 2.2.0 46.0KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgresbson/postgresql-18-pgbson_2.2.0-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 18 postgresql-18-pgbson postgresql-18-pgbson_2.2.0-1PGSTY~bookworm_arm64.deb pigsty 2.2.0 45.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgresbson/postgresql-18-pgbson_2.2.0-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 18 postgresql-18-pgbson postgresql-18-pgbson_2.2.0-1PGSTY~trixie_amd64.deb pigsty 2.2.0 46.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/postgresbson/postgresql-18-pgbson_2.2.0-1PGSTY~trixie_amd64.deb
@@ -121,16 +150,37 @@ weight: 3910
 @ el8.aarch64 17 postgresbson_17 postgresbson_17-2.2.0-1PGSTY.el8.aarch64.rpm pigsty 2.2.0 54.0KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/postgresbson_17-2.2.0-1PGSTY.el8.aarch64.rpm
 @ el8.aarch64 17 postgresbson_17 postgresbson_17-2.2.0-1PGDG.rhel8.10.aarch64.rpm pgdg 2.2.0 36.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/postgresbson_17-2.2.0-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 17 postgresbson_17 postgresbson_17-2.2.0-3PGDG.rhel9.9.x86_64.rpm pgdg 2.2.0 37.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/postgresbson_17-2.2.0-3PGDG.rhel9.9.x86_64.rpm
-@ el9.x86_64 17 postgresbson_17 postgresbson_17-2.2.0-1PGSTY.el9.x86_64.rpm pigsty 2.2.0 55.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/postgresbson_17-2.2.0-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 17 postgresbson_17 postgresbson_17-2.2.0-3PGDG.rhel9.8.x86_64.rpm pgdg 2.2.0 37.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/postgresbson_17-2.2.0-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 postgresbson_17 postgresbson_17-2.2.0-3PGDG.rhel9.7.x86_64.rpm pgdg 2.2.0 37.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/postgresbson_17-2.2.0-3PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 postgresbson_17 postgresbson_17-2.2.0-2PGSTY.el9.x86_64.rpm pigsty 2.2.0 55.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/postgresbson_17-2.2.0-2PGSTY.el9.x86_64.rpm
+@ el9.x86_64 17 postgresbson_17 postgresbson_17-2.2.0-2PGDG.rhel9.8.x86_64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/postgresbson_17-2.2.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 postgresbson_17 postgresbson_17-2.2.0-2PGDG.rhel9.7.x86_64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/postgresbson_17-2.2.0-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 postgresbson_17 postgresbson_17-2.2.0-1PGDG.rhel9.8.x86_64.rpm pgdg 2.2.0 36.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/postgresbson_17-2.2.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 postgresbson_17 postgresbson_17-2.2.0-1PGDG.rhel9.7.x86_64.rpm pgdg 2.2.0 36.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/postgresbson_17-2.2.0-1PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 17 postgresbson_17 postgresbson_17-2.2.0-3PGDG.rhel9.9.aarch64.rpm pgdg 2.2.0 36.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/postgresbson_17-2.2.0-3PGDG.rhel9.9.aarch64.rpm
-@ el9.aarch64 17 postgresbson_17 postgresbson_17-2.2.0-1PGSTY.el9.aarch64.rpm pigsty 2.2.0 54.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/postgresbson_17-2.2.0-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 17 postgresbson_17 postgresbson_17-2.2.0-3PGDG.rhel9.8.aarch64.rpm pgdg 2.2.0 36.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/postgresbson_17-2.2.0-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 postgresbson_17 postgresbson_17-2.2.0-3PGDG.rhel9.7.aarch64.rpm pgdg 2.2.0 36.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/postgresbson_17-2.2.0-3PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 postgresbson_17 postgresbson_17-2.2.0-2PGSTY.el9.aarch64.rpm pigsty 2.2.0 54.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/postgresbson_17-2.2.0-2PGSTY.el9.aarch64.rpm
+@ el9.aarch64 17 postgresbson_17 postgresbson_17-2.2.0-2PGDG.rhel9.8.aarch64.rpm pgdg 2.2.0 36.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/postgresbson_17-2.2.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 postgresbson_17 postgresbson_17-2.2.0-2PGDG.rhel9.7.aarch64.rpm pgdg 2.2.0 36.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/postgresbson_17-2.2.0-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 postgresbson_17 postgresbson_17-2.2.0-1PGDG.rhel9.8.aarch64.rpm pgdg 2.2.0 36.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/postgresbson_17-2.2.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 postgresbson_17 postgresbson_17-2.2.0-1PGDG.rhel9.7.aarch64.rpm pgdg 2.2.0 36.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/postgresbson_17-2.2.0-1PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 17 postgresbson_17 postgresbson_17-2.2.0-3PGDG.rhel10.3.x86_64.rpm pgdg 2.2.0 37.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/postgresbson_17-2.2.0-3PGDG.rhel10.3.x86_64.rpm
-@ el10.x86_64 17 postgresbson_17 postgresbson_17-2.2.0-1PGSTY.el10.x86_64.rpm pigsty 2.2.0 55.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/postgresbson_17-2.2.0-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 17 postgresbson_17 postgresbson_17-2.2.0-3PGDG.rhel10.2.x86_64.rpm pgdg 2.2.0 37.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/postgresbson_17-2.2.0-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 postgresbson_17 postgresbson_17-2.2.0-3PGDG.rhel10.1.x86_64.rpm pgdg 2.2.0 37.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/postgresbson_17-2.2.0-3PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 postgresbson_17 postgresbson_17-2.2.0-2PGSTY.el10.x86_64.rpm pigsty 2.2.0 55.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/postgresbson_17-2.2.0-2PGSTY.el10.x86_64.rpm
+@ el10.x86_64 17 postgresbson_17 postgresbson_17-2.2.0-2PGDG.rhel10.2.x86_64.rpm pgdg 2.2.0 37.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/postgresbson_17-2.2.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 postgresbson_17 postgresbson_17-2.2.0-2PGDG.rhel10.1.x86_64.rpm pgdg 2.2.0 37.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/postgresbson_17-2.2.0-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 postgresbson_17 postgresbson_17-2.2.0-1PGDG.rhel10.2.x86_64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/postgresbson_17-2.2.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 postgresbson_17 postgresbson_17-2.2.0-1PGDG.rhel10.1.x86_64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/postgresbson_17-2.2.0-1PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 17 postgresbson_17 postgresbson_17-2.2.0-3PGDG.rhel10.3.aarch64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/postgresbson_17-2.2.0-3PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 postgresbson_17 postgresbson_17-2.2.0-3PGDG.rhel10.2.aarch64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/postgresbson_17-2.2.0-3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 postgresbson_17 postgresbson_17-2.2.0-3PGDG.rhel10.1.aarch64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/postgresbson_17-2.2.0-3PGDG.rhel10.1.aarch64.rpm
+@ el10.aarch64 17 postgresbson_17 postgresbson_17-2.2.0-2PGSTY.el10.aarch64.rpm pigsty 2.2.0 55.0KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/postgresbson_17-2.2.0-2PGSTY.el10.aarch64.rpm
 @ el10.aarch64 17 postgresbson_17 postgresbson_17-2.2.0-2PGDG.rhel10.2.aarch64.rpm pgdg 2.2.0 36.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/postgresbson_17-2.2.0-2PGDG.rhel10.2.aarch64.rpm
-@ el10.aarch64 17 postgresbson_17 postgresbson_17-2.2.0-1PGSTY.el10.aarch64.rpm pigsty 2.2.0 54.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/postgresbson_17-2.2.0-1PGSTY.el10.aarch64.rpm
+@ el10.aarch64 17 postgresbson_17 postgresbson_17-2.2.0-2PGDG.rhel10.1.aarch64.rpm pgdg 2.2.0 36.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/postgresbson_17-2.2.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 postgresbson_17 postgresbson_17-2.2.0-1PGDG.rhel10.2.aarch64.rpm pgdg 2.2.0 36.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/postgresbson_17-2.2.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 postgresbson_17 postgresbson_17-2.2.0-1PGDG.rhel10.1.aarch64.rpm pgdg 2.2.0 36.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/postgresbson_17-2.2.0-1PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 17 postgresql-17-pgbson postgresql-17-pgbson_2.2.0-1PGSTY~bookworm_amd64.deb pigsty 2.2.0 45.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgresbson/postgresql-17-pgbson_2.2.0-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 17 postgresql-17-pgbson postgresql-17-pgbson_2.2.0-1PGSTY~bookworm_arm64.deb pigsty 2.2.0 45.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgresbson/postgresql-17-pgbson_2.2.0-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 17 postgresql-17-pgbson postgresql-17-pgbson_2.2.0-1PGSTY~trixie_amd64.deb pigsty 2.2.0 46.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/postgresbson/postgresql-17-pgbson_2.2.0-1PGSTY~trixie_amd64.deb
@@ -150,16 +200,37 @@ weight: 3910
 @ el8.aarch64 16 postgresbson_16 postgresbson_16-2.2.0-1PGSTY.el8.aarch64.rpm pigsty 2.2.0 54.0KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/postgresbson_16-2.2.0-1PGSTY.el8.aarch64.rpm
 @ el8.aarch64 16 postgresbson_16 postgresbson_16-2.2.0-1PGDG.rhel8.10.aarch64.rpm pgdg 2.2.0 36.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/postgresbson_16-2.2.0-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 16 postgresbson_16 postgresbson_16-2.2.0-3PGDG.rhel9.9.x86_64.rpm pgdg 2.2.0 37.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/postgresbson_16-2.2.0-3PGDG.rhel9.9.x86_64.rpm
-@ el9.x86_64 16 postgresbson_16 postgresbson_16-2.2.0-1PGSTY.el9.x86_64.rpm pigsty 2.2.0 55.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/postgresbson_16-2.2.0-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 16 postgresbson_16 postgresbson_16-2.2.0-3PGDG.rhel9.8.x86_64.rpm pgdg 2.2.0 37.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/postgresbson_16-2.2.0-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 postgresbson_16 postgresbson_16-2.2.0-3PGDG.rhel9.7.x86_64.rpm pgdg 2.2.0 37.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/postgresbson_16-2.2.0-3PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 postgresbson_16 postgresbson_16-2.2.0-2PGSTY.el9.x86_64.rpm pigsty 2.2.0 55.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/postgresbson_16-2.2.0-2PGSTY.el9.x86_64.rpm
+@ el9.x86_64 16 postgresbson_16 postgresbson_16-2.2.0-2PGDG.rhel9.8.x86_64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/postgresbson_16-2.2.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 postgresbson_16 postgresbson_16-2.2.0-2PGDG.rhel9.7.x86_64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/postgresbson_16-2.2.0-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 postgresbson_16 postgresbson_16-2.2.0-1PGDG.rhel9.8.x86_64.rpm pgdg 2.2.0 36.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/postgresbson_16-2.2.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 postgresbson_16 postgresbson_16-2.2.0-1PGDG.rhel9.7.x86_64.rpm pgdg 2.2.0 36.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/postgresbson_16-2.2.0-1PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 16 postgresbson_16 postgresbson_16-2.2.0-3PGDG.rhel9.9.aarch64.rpm pgdg 2.2.0 36.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/postgresbson_16-2.2.0-3PGDG.rhel9.9.aarch64.rpm
-@ el9.aarch64 16 postgresbson_16 postgresbson_16-2.2.0-1PGSTY.el9.aarch64.rpm pigsty 2.2.0 54.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/postgresbson_16-2.2.0-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 16 postgresbson_16 postgresbson_16-2.2.0-3PGDG.rhel9.8.aarch64.rpm pgdg 2.2.0 36.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/postgresbson_16-2.2.0-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 postgresbson_16 postgresbson_16-2.2.0-3PGDG.rhel9.7.aarch64.rpm pgdg 2.2.0 36.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/postgresbson_16-2.2.0-3PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 postgresbson_16 postgresbson_16-2.2.0-2PGSTY.el9.aarch64.rpm pigsty 2.2.0 54.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/postgresbson_16-2.2.0-2PGSTY.el9.aarch64.rpm
+@ el9.aarch64 16 postgresbson_16 postgresbson_16-2.2.0-2PGDG.rhel9.8.aarch64.rpm pgdg 2.2.0 36.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/postgresbson_16-2.2.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 postgresbson_16 postgresbson_16-2.2.0-2PGDG.rhel9.7.aarch64.rpm pgdg 2.2.0 36.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/postgresbson_16-2.2.0-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 postgresbson_16 postgresbson_16-2.2.0-1PGDG.rhel9.8.aarch64.rpm pgdg 2.2.0 36.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/postgresbson_16-2.2.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 postgresbson_16 postgresbson_16-2.2.0-1PGDG.rhel9.7.aarch64.rpm pgdg 2.2.0 36.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/postgresbson_16-2.2.0-1PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 16 postgresbson_16 postgresbson_16-2.2.0-3PGDG.rhel10.3.x86_64.rpm pgdg 2.2.0 37.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/postgresbson_16-2.2.0-3PGDG.rhel10.3.x86_64.rpm
-@ el10.x86_64 16 postgresbson_16 postgresbson_16-2.2.0-1PGSTY.el10.x86_64.rpm pigsty 2.2.0 55.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/postgresbson_16-2.2.0-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 16 postgresbson_16 postgresbson_16-2.2.0-3PGDG.rhel10.2.x86_64.rpm pgdg 2.2.0 37.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/postgresbson_16-2.2.0-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 postgresbson_16 postgresbson_16-2.2.0-3PGDG.rhel10.1.x86_64.rpm pgdg 2.2.0 37.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/postgresbson_16-2.2.0-3PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 postgresbson_16 postgresbson_16-2.2.0-2PGSTY.el10.x86_64.rpm pigsty 2.2.0 55.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/postgresbson_16-2.2.0-2PGSTY.el10.x86_64.rpm
+@ el10.x86_64 16 postgresbson_16 postgresbson_16-2.2.0-2PGDG.rhel10.2.x86_64.rpm pgdg 2.2.0 37.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/postgresbson_16-2.2.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 postgresbson_16 postgresbson_16-2.2.0-2PGDG.rhel10.1.x86_64.rpm pgdg 2.2.0 37.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/postgresbson_16-2.2.0-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 postgresbson_16 postgresbson_16-2.2.0-1PGDG.rhel10.2.x86_64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/postgresbson_16-2.2.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 postgresbson_16 postgresbson_16-2.2.0-1PGDG.rhel10.1.x86_64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/postgresbson_16-2.2.0-1PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 16 postgresbson_16 postgresbson_16-2.2.0-3PGDG.rhel10.3.aarch64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/postgresbson_16-2.2.0-3PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 postgresbson_16 postgresbson_16-2.2.0-3PGDG.rhel10.2.aarch64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/postgresbson_16-2.2.0-3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 postgresbson_16 postgresbson_16-2.2.0-3PGDG.rhel10.1.aarch64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/postgresbson_16-2.2.0-3PGDG.rhel10.1.aarch64.rpm
+@ el10.aarch64 16 postgresbson_16 postgresbson_16-2.2.0-2PGSTY.el10.aarch64.rpm pigsty 2.2.0 55.0KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/postgresbson_16-2.2.0-2PGSTY.el10.aarch64.rpm
 @ el10.aarch64 16 postgresbson_16 postgresbson_16-2.2.0-2PGDG.rhel10.2.aarch64.rpm pgdg 2.2.0 36.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/postgresbson_16-2.2.0-2PGDG.rhel10.2.aarch64.rpm
-@ el10.aarch64 16 postgresbson_16 postgresbson_16-2.2.0-1PGSTY.el10.aarch64.rpm pigsty 2.2.0 54.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/postgresbson_16-2.2.0-1PGSTY.el10.aarch64.rpm
+@ el10.aarch64 16 postgresbson_16 postgresbson_16-2.2.0-2PGDG.rhel10.1.aarch64.rpm pgdg 2.2.0 36.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/postgresbson_16-2.2.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 postgresbson_16 postgresbson_16-2.2.0-1PGDG.rhel10.2.aarch64.rpm pgdg 2.2.0 36.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/postgresbson_16-2.2.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 postgresbson_16 postgresbson_16-2.2.0-1PGDG.rhel10.1.aarch64.rpm pgdg 2.2.0 36.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/postgresbson_16-2.2.0-1PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 16 postgresql-16-pgbson postgresql-16-pgbson_2.2.0-1PGSTY~bookworm_amd64.deb pigsty 2.2.0 45.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgresbson/postgresql-16-pgbson_2.2.0-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 16 postgresql-16-pgbson postgresql-16-pgbson_2.2.0-1PGSTY~bookworm_arm64.deb pigsty 2.2.0 45.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgresbson/postgresql-16-pgbson_2.2.0-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 16 postgresql-16-pgbson postgresql-16-pgbson_2.2.0-1PGSTY~trixie_amd64.deb pigsty 2.2.0 46.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/postgresbson/postgresql-16-pgbson_2.2.0-1PGSTY~trixie_amd64.deb
@@ -179,16 +250,37 @@ weight: 3910
 @ el8.aarch64 15 postgresbson_15 postgresbson_15-2.2.0-1PGSTY.el8.aarch64.rpm pigsty 2.2.0 53.9KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/postgresbson_15-2.2.0-1PGSTY.el8.aarch64.rpm
 @ el8.aarch64 15 postgresbson_15 postgresbson_15-2.2.0-1PGDG.rhel8.10.aarch64.rpm pgdg 2.2.0 36.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/postgresbson_15-2.2.0-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 15 postgresbson_15 postgresbson_15-2.2.0-3PGDG.rhel9.9.x86_64.rpm pgdg 2.2.0 37.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/postgresbson_15-2.2.0-3PGDG.rhel9.9.x86_64.rpm
-@ el9.x86_64 15 postgresbson_15 postgresbson_15-2.2.0-1PGSTY.el9.x86_64.rpm pigsty 2.2.0 55.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/postgresbson_15-2.2.0-1PGSTY.el9.x86_64.rpm
+@ el9.x86_64 15 postgresbson_15 postgresbson_15-2.2.0-3PGDG.rhel9.8.x86_64.rpm pgdg 2.2.0 37.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/postgresbson_15-2.2.0-3PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 postgresbson_15 postgresbson_15-2.2.0-3PGDG.rhel9.7.x86_64.rpm pgdg 2.2.0 37.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/postgresbson_15-2.2.0-3PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 postgresbson_15 postgresbson_15-2.2.0-2PGSTY.el9.x86_64.rpm pigsty 2.2.0 55.1KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/postgresbson_15-2.2.0-2PGSTY.el9.x86_64.rpm
+@ el9.x86_64 15 postgresbson_15 postgresbson_15-2.2.0-2PGDG.rhel9.8.x86_64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/postgresbson_15-2.2.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 postgresbson_15 postgresbson_15-2.2.0-2PGDG.rhel9.7.x86_64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/postgresbson_15-2.2.0-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 postgresbson_15 postgresbson_15-2.2.0-1PGDG.rhel9.8.x86_64.rpm pgdg 2.2.0 36.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/postgresbson_15-2.2.0-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 postgresbson_15 postgresbson_15-2.2.0-1PGDG.rhel9.7.x86_64.rpm pgdg 2.2.0 36.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/postgresbson_15-2.2.0-1PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 15 postgresbson_15 postgresbson_15-2.2.0-3PGDG.rhel9.9.aarch64.rpm pgdg 2.2.0 36.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/postgresbson_15-2.2.0-3PGDG.rhel9.9.aarch64.rpm
-@ el9.aarch64 15 postgresbson_15 postgresbson_15-2.2.0-1PGSTY.el9.aarch64.rpm pigsty 2.2.0 54.4KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/postgresbson_15-2.2.0-1PGSTY.el9.aarch64.rpm
+@ el9.aarch64 15 postgresbson_15 postgresbson_15-2.2.0-3PGDG.rhel9.8.aarch64.rpm pgdg 2.2.0 36.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/postgresbson_15-2.2.0-3PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 postgresbson_15 postgresbson_15-2.2.0-3PGDG.rhel9.7.aarch64.rpm pgdg 2.2.0 36.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/postgresbson_15-2.2.0-3PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 postgresbson_15 postgresbson_15-2.2.0-2PGSTY.el9.aarch64.rpm pigsty 2.2.0 54.2KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/postgresbson_15-2.2.0-2PGSTY.el9.aarch64.rpm
+@ el9.aarch64 15 postgresbson_15 postgresbson_15-2.2.0-2PGDG.rhel9.8.aarch64.rpm pgdg 2.2.0 36.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/postgresbson_15-2.2.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 postgresbson_15 postgresbson_15-2.2.0-2PGDG.rhel9.7.aarch64.rpm pgdg 2.2.0 36.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/postgresbson_15-2.2.0-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 postgresbson_15 postgresbson_15-2.2.0-1PGDG.rhel9.8.aarch64.rpm pgdg 2.2.0 36.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/postgresbson_15-2.2.0-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 postgresbson_15 postgresbson_15-2.2.0-1PGDG.rhel9.7.aarch64.rpm pgdg 2.2.0 36.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/postgresbson_15-2.2.0-1PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 15 postgresbson_15 postgresbson_15-2.2.0-3PGDG.rhel10.3.x86_64.rpm pgdg 2.2.0 37.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/postgresbson_15-2.2.0-3PGDG.rhel10.3.x86_64.rpm
-@ el10.x86_64 15 postgresbson_15 postgresbson_15-2.2.0-1PGSTY.el10.x86_64.rpm pigsty 2.2.0 55.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/postgresbson_15-2.2.0-1PGSTY.el10.x86_64.rpm
+@ el10.x86_64 15 postgresbson_15 postgresbson_15-2.2.0-3PGDG.rhel10.2.x86_64.rpm pgdg 2.2.0 37.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/postgresbson_15-2.2.0-3PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 postgresbson_15 postgresbson_15-2.2.0-3PGDG.rhel10.1.x86_64.rpm pgdg 2.2.0 37.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/postgresbson_15-2.2.0-3PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 postgresbson_15 postgresbson_15-2.2.0-2PGSTY.el10.x86_64.rpm pigsty 2.2.0 55.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/postgresbson_15-2.2.0-2PGSTY.el10.x86_64.rpm
+@ el10.x86_64 15 postgresbson_15 postgresbson_15-2.2.0-2PGDG.rhel10.2.x86_64.rpm pgdg 2.2.0 37.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/postgresbson_15-2.2.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 postgresbson_15 postgresbson_15-2.2.0-2PGDG.rhel10.1.x86_64.rpm pgdg 2.2.0 37.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/postgresbson_15-2.2.0-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 postgresbson_15 postgresbson_15-2.2.0-1PGDG.rhel10.2.x86_64.rpm pgdg 2.2.0 37.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/postgresbson_15-2.2.0-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 postgresbson_15 postgresbson_15-2.2.0-1PGDG.rhel10.1.x86_64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/postgresbson_15-2.2.0-1PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 15 postgresbson_15 postgresbson_15-2.2.0-3PGDG.rhel10.3.aarch64.rpm pgdg 2.2.0 37.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/postgresbson_15-2.2.0-3PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 postgresbson_15 postgresbson_15-2.2.0-3PGDG.rhel10.2.aarch64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/postgresbson_15-2.2.0-3PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 postgresbson_15 postgresbson_15-2.2.0-3PGDG.rhel10.1.aarch64.rpm pgdg 2.2.0 37.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/postgresbson_15-2.2.0-3PGDG.rhel10.1.aarch64.rpm
+@ el10.aarch64 15 postgresbson_15 postgresbson_15-2.2.0-2PGSTY.el10.aarch64.rpm pigsty 2.2.0 54.9KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/postgresbson_15-2.2.0-2PGSTY.el10.aarch64.rpm
 @ el10.aarch64 15 postgresbson_15 postgresbson_15-2.2.0-2PGDG.rhel10.2.aarch64.rpm pgdg 2.2.0 36.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/postgresbson_15-2.2.0-2PGDG.rhel10.2.aarch64.rpm
-@ el10.aarch64 15 postgresbson_15 postgresbson_15-2.2.0-1PGSTY.el10.aarch64.rpm pigsty 2.2.0 54.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/postgresbson_15-2.2.0-1PGSTY.el10.aarch64.rpm
+@ el10.aarch64 15 postgresbson_15 postgresbson_15-2.2.0-2PGDG.rhel10.1.aarch64.rpm pgdg 2.2.0 36.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/postgresbson_15-2.2.0-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 postgresbson_15 postgresbson_15-2.2.0-1PGDG.rhel10.2.aarch64.rpm pgdg 2.2.0 36.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/postgresbson_15-2.2.0-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 postgresbson_15 postgresbson_15-2.2.0-1PGDG.rhel10.1.aarch64.rpm pgdg 2.2.0 36.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/postgresbson_15-2.2.0-1PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 15 postgresql-15-pgbson postgresql-15-pgbson_2.2.0-1PGSTY~bookworm_amd64.deb pigsty 2.2.0 45.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgresbson/postgresql-15-pgbson_2.2.0-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 15 postgresql-15-pgbson postgresql-15-pgbson_2.2.0-1PGSTY~bookworm_arm64.deb pigsty 2.2.0 45.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgresbson/postgresql-15-pgbson_2.2.0-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 15 postgresql-15-pgbson postgresql-15-pgbson_2.2.0-1PGSTY~trixie_amd64.deb pigsty 2.2.0 45.9KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/postgresbson/postgresql-15-pgbson_2.2.0-1PGSTY~trixie_amd64.deb
@@ -252,7 +344,7 @@ apt install -y postgresql-15-pgbson   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pgbson;
+CREATE EXTENSION "pgbson";
 ```
 
 ## 用法

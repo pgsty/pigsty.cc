@@ -55,10 +55,10 @@ weight: 5120
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.0.6 5 | AVAIL PGDG 1.0.6 5 | AVAIL PGDG 1.0.6 5 | AVAIL PGDG 1.0.6 6 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.0.6 5 | AVAIL PGDG 1.0.6 5 | AVAIL PGDG 1.0.6 5 | AVAIL PGDG 1.0.6 5 |
-| el9.x86_64 | AVAIL PGDG 1.0.6 1 | AVAIL PGDG 1.0.6 1 | AVAIL PGDG 1.0.6 1 | AVAIL PGDG 1.0.6 1 | AVAIL PGDG 1.0.6 1 |
-| el9.aarch64 | AVAIL PGDG 1.0.6 1 | AVAIL PGDG 1.0.6 1 | AVAIL PGDG 1.0.6 1 | AVAIL PGDG 1.0.6 1 | AVAIL PGDG 1.0.6 1 |
-| el10.x86_64 | AVAIL PGDG 1.0.6 1 | AVAIL PGDG 1.0.6 1 | AVAIL PGDG 1.0.6 1 | AVAIL PGDG 1.0.6 1 | AVAIL PGDG 1.0.6 1 |
-| el10.aarch64 | AVAIL PGDG 1.0.6 1 | AVAIL PGDG 1.0.6 8 | AVAIL PGDG 1.0.6 8 | AVAIL PGDG 1.0.6 8 | AVAIL PGDG 1.0.6 8 |
+| el9.x86_64 | AVAIL PGDG 1.0.6 3 | AVAIL PGDG 1.0.6 11 | AVAIL PGDG 1.0.6 11 | AVAIL PGDG 1.0.6 11 | AVAIL PGDG 1.0.6 12 |
+| el9.aarch64 | AVAIL PGDG 1.0.6 3 | AVAIL PGDG 1.0.6 11 | AVAIL PGDG 1.0.6 11 | AVAIL PGDG 1.0.6 11 | AVAIL PGDG 1.0.6 11 |
+| el10.x86_64 | AVAIL PGDG 1.0.6 3 | AVAIL PGDG 1.0.6 11 | AVAIL PGDG 1.0.6 11 | AVAIL PGDG 1.0.6 11 | AVAIL PGDG 1.0.6 11 |
+| el10.aarch64 | AVAIL PGDG 1.0.6 3 | AVAIL PGDG 1.0.6 11 | AVAIL PGDG 1.0.6 11 | AVAIL PGDG 1.0.6 11 | AVAIL PGDG 1.0.6 11 |
 | d12.x86_64 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 |
 | d12.aarch64 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 |
 | d13.x86_64 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 |
@@ -70,9 +70,17 @@ weight: 5120
 | u26.x86_64 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 |
 | u26.aarch64 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 | AVAIL PIGSTY 1.0.6 1 |
 @ el9.x86_64 19 pg_readonly_19 pg_readonly_19-1.0.6-5PGDG.rhel9.9.x86_64.rpm pgdg 1.0.6 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_readonly_19-1.0.6-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 pg_readonly_19 pg_readonly_19-1.0.6-5PGDG.rhel9.8.x86_64.rpm pgdg 1.0.6 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_readonly_19-1.0.6-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 pg_readonly_19 pg_readonly_19-1.0.6-5PGDG.rhel9.7.x86_64.rpm pgdg 1.0.6 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_readonly_19-1.0.6-5PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 pg_readonly_19 pg_readonly_19-1.0.6-5PGDG.rhel9.9.aarch64.rpm pgdg 1.0.6 17.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_readonly_19-1.0.6-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 pg_readonly_19 pg_readonly_19-1.0.6-5PGDG.rhel9.8.aarch64.rpm pgdg 1.0.6 17.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_readonly_19-1.0.6-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 pg_readonly_19 pg_readonly_19-1.0.6-5PGDG.rhel9.7.aarch64.rpm pgdg 1.0.6 17.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_readonly_19-1.0.6-5PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 pg_readonly_19 pg_readonly_19-1.0.6-5PGDG.rhel10.3.x86_64.rpm pgdg 1.0.6 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_readonly_19-1.0.6-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 pg_readonly_19 pg_readonly_19-1.0.6-5PGDG.rhel10.2.x86_64.rpm pgdg 1.0.6 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_readonly_19-1.0.6-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 pg_readonly_19 pg_readonly_19-1.0.6-5PGDG.rhel10.1.x86_64.rpm pgdg 1.0.6 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_readonly_19-1.0.6-5PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 pg_readonly_19 pg_readonly_19-1.0.6-5PGDG.rhel10.3.aarch64.rpm pgdg 1.0.6 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_readonly_19-1.0.6-5PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 pg_readonly_19 pg_readonly_19-1.0.6-5PGDG.rhel10.2.aarch64.rpm pgdg 1.0.6 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_readonly_19-1.0.6-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 pg_readonly_19 pg_readonly_19-1.0.6-5PGDG.rhel10.1.aarch64.rpm pgdg 1.0.6 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_readonly_19-1.0.6-5PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-pg-readonly postgresql-19-pg-readonly_1.0.6-1PGSTY~bookworm_amd64.deb pigsty 1.0.6 16.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-readonly/postgresql-19-pg-readonly_1.0.6-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 19 postgresql-19-pg-readonly postgresql-19-pg-readonly_1.0.6-1PGSTY~bookworm_arm64.deb pigsty 1.0.6 16.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-readonly/postgresql-19-pg-readonly_1.0.6-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 19 postgresql-19-pg-readonly postgresql-19-pg-readonly_1.0.6-1PGSTY~trixie_amd64.deb pigsty 1.0.6 16.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-readonly/postgresql-19-pg-readonly_1.0.6-1PGSTY~trixie_amd64.deb
@@ -94,12 +102,45 @@ weight: 5120
 @ el8.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.4-1PGDG.rhel8.10.aarch64.rpm pgdg 1.0.4 16.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_readonly_18-1.0.4-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.3-5PGDG.rhel8.aarch64.rpm pgdg 1.0.3 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_readonly_18-1.0.3-5PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 18 pg_readonly_18 pg_readonly_18-1.0.6-5PGDG.rhel9.9.x86_64.rpm pgdg 1.0.6 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_readonly_18-1.0.6-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pg_readonly_18 pg_readonly_18-1.0.6-5PGDG.rhel9.8.x86_64.rpm pgdg 1.0.6 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_readonly_18-1.0.6-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_readonly_18 pg_readonly_18-1.0.6-5PGDG.rhel9.7.x86_64.rpm pgdg 1.0.6 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_readonly_18-1.0.6-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_readonly_18 pg_readonly_18-1.0.6-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0.6 16.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_readonly_18-1.0.6-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_readonly_18 pg_readonly_18-1.0.6-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0.6 16.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_readonly_18-1.0.6-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_readonly_18 pg_readonly_18-1.0.5-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0.5 16.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_readonly_18-1.0.5-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_readonly_18 pg_readonly_18-1.0.5-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0.5 16.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_readonly_18-1.0.5-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_readonly_18 pg_readonly_18-1.0.4-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0.4 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_readonly_18-1.0.4-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_readonly_18 pg_readonly_18-1.0.4-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0.4 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_readonly_18-1.0.4-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_readonly_18 pg_readonly_18-1.0.4-1PGDG.rhel9.6.x86_64.rpm pgdg 1.0.4 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_readonly_18-1.0.4-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 18 pg_readonly_18 pg_readonly_18-1.0.3-5PGDG.rhel9.x86_64.rpm pgdg 1.0.3 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_readonly_18-1.0.3-5PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.6-5PGDG.rhel9.9.aarch64.rpm pgdg 1.0.6 17.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_readonly_18-1.0.6-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.6-5PGDG.rhel9.8.aarch64.rpm pgdg 1.0.6 17.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_readonly_18-1.0.6-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.6-5PGDG.rhel9.7.aarch64.rpm pgdg 1.0.6 17.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_readonly_18-1.0.6-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.6-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0.6 16.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_readonly_18-1.0.6-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.6-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0.6 16.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_readonly_18-1.0.6-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.5-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0.5 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_readonly_18-1.0.5-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.5-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0.5 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_readonly_18-1.0.5-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.4-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0.4 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_readonly_18-1.0.4-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.4-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0.4 15.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_readonly_18-1.0.4-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.4-1PGDG.rhel9.6.aarch64.rpm pgdg 1.0.4 15.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_readonly_18-1.0.4-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.3-5PGDG.rhel9.aarch64.rpm pgdg 1.0.3 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_readonly_18-1.0.3-5PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 18 pg_readonly_18 pg_readonly_18-1.0.6-5PGDG.rhel10.3.x86_64.rpm pgdg 1.0.6 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_readonly_18-1.0.6-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pg_readonly_18 pg_readonly_18-1.0.6-5PGDG.rhel10.2.x86_64.rpm pgdg 1.0.6 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_readonly_18-1.0.6-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_readonly_18 pg_readonly_18-1.0.6-5PGDG.rhel10.1.x86_64.rpm pgdg 1.0.6 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_readonly_18-1.0.6-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_readonly_18 pg_readonly_18-1.0.6-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0.6 17.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_readonly_18-1.0.6-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_readonly_18 pg_readonly_18-1.0.6-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0.6 17.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_readonly_18-1.0.6-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_readonly_18 pg_readonly_18-1.0.5-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0.5 16.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_readonly_18-1.0.5-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_readonly_18 pg_readonly_18-1.0.5-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0.5 16.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_readonly_18-1.0.5-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_readonly_18 pg_readonly_18-1.0.4-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0.4 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_readonly_18-1.0.4-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_readonly_18 pg_readonly_18-1.0.4-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0.4 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_readonly_18-1.0.4-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_readonly_18 pg_readonly_18-1.0.4-1PGDG.rhel10.0.x86_64.rpm pgdg 1.0.4 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_readonly_18-1.0.4-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 18 pg_readonly_18 pg_readonly_18-1.0.3-5PGDG.rhel10.x86_64.rpm pgdg 1.0.3 16.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_readonly_18-1.0.3-5PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.6-5PGDG.rhel10.3.aarch64.rpm pgdg 1.0.6 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_readonly_18-1.0.6-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.6-5PGDG.rhel10.2.aarch64.rpm pgdg 1.0.6 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_readonly_18-1.0.6-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.6-5PGDG.rhel10.1.aarch64.rpm pgdg 1.0.6 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_readonly_18-1.0.6-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.6-1PGDG.rhel10.2.aarch64.rpm pgdg 1.0.6 17.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_readonly_18-1.0.6-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.6-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0.6 17.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_readonly_18-1.0.6-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.5-1PGDG.rhel10.2.aarch64.rpm pgdg 1.0.5 16.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_readonly_18-1.0.5-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.5-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0.5 16.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_readonly_18-1.0.5-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.4-1PGDG.rhel10.2.aarch64.rpm pgdg 1.0.4 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_readonly_18-1.0.4-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.4-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0.4 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_readonly_18-1.0.4-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_readonly_18 pg_readonly_18-1.0.4-1PGDG.rhel10.0.aarch64.rpm pgdg 1.0.4 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_readonly_18-1.0.4-1PGDG.rhel10.0.aarch64.rpm
@@ -125,12 +166,45 @@ weight: 5120
 @ el8.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.4-1PGDG.rhel8.10.aarch64.rpm pgdg 1.0.4 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_readonly_17-1.0.4-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.3-4PGDG.rhel8.aarch64.rpm pgdg 1.0.3 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_readonly_17-1.0.3-4PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 pg_readonly_17 pg_readonly_17-1.0.6-5PGDG.rhel9.9.x86_64.rpm pgdg 1.0.6 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_readonly_17-1.0.6-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pg_readonly_17 pg_readonly_17-1.0.6-5PGDG.rhel9.8.x86_64.rpm pgdg 1.0.6 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_readonly_17-1.0.6-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_readonly_17 pg_readonly_17-1.0.6-5PGDG.rhel9.7.x86_64.rpm pgdg 1.0.6 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_readonly_17-1.0.6-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_readonly_17 pg_readonly_17-1.0.6-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0.6 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_readonly_17-1.0.6-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_readonly_17 pg_readonly_17-1.0.6-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0.6 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_readonly_17-1.0.6-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_readonly_17 pg_readonly_17-1.0.5-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0.5 16.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_readonly_17-1.0.5-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_readonly_17 pg_readonly_17-1.0.5-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0.5 16.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_readonly_17-1.0.5-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_readonly_17 pg_readonly_17-1.0.4-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0.4 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_readonly_17-1.0.4-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_readonly_17 pg_readonly_17-1.0.4-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0.4 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_readonly_17-1.0.4-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_readonly_17 pg_readonly_17-1.0.4-1PGDG.rhel9.6.x86_64.rpm pgdg 1.0.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_readonly_17-1.0.4-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 17 pg_readonly_17 pg_readonly_17-1.0.3-4PGDG.rhel9.x86_64.rpm pgdg 1.0.3 16.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_readonly_17-1.0.3-4PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.6-5PGDG.rhel9.9.aarch64.rpm pgdg 1.0.6 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_readonly_17-1.0.6-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.6-5PGDG.rhel9.8.aarch64.rpm pgdg 1.0.6 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_readonly_17-1.0.6-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.6-5PGDG.rhel9.7.aarch64.rpm pgdg 1.0.6 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_readonly_17-1.0.6-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.6-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0.6 16.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_readonly_17-1.0.6-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.6-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0.6 16.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_readonly_17-1.0.6-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.5-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0.5 16.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_readonly_17-1.0.5-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.5-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0.5 16.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_readonly_17-1.0.5-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.4-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0.4 15.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_readonly_17-1.0.4-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.4-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0.4 15.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_readonly_17-1.0.4-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.4-1PGDG.rhel9.6.aarch64.rpm pgdg 1.0.4 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_readonly_17-1.0.4-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.3-4PGDG.rhel9.aarch64.rpm pgdg 1.0.3 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_readonly_17-1.0.3-4PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 pg_readonly_17 pg_readonly_17-1.0.6-5PGDG.rhel10.3.x86_64.rpm pgdg 1.0.6 18.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_readonly_17-1.0.6-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pg_readonly_17 pg_readonly_17-1.0.6-5PGDG.rhel10.2.x86_64.rpm pgdg 1.0.6 18.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_readonly_17-1.0.6-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_readonly_17 pg_readonly_17-1.0.6-5PGDG.rhel10.1.x86_64.rpm pgdg 1.0.6 18.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_readonly_17-1.0.6-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_readonly_17 pg_readonly_17-1.0.6-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0.6 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_readonly_17-1.0.6-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_readonly_17 pg_readonly_17-1.0.6-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0.6 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_readonly_17-1.0.6-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_readonly_17 pg_readonly_17-1.0.5-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0.5 16.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_readonly_17-1.0.5-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_readonly_17 pg_readonly_17-1.0.5-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0.5 16.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_readonly_17-1.0.5-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_readonly_17 pg_readonly_17-1.0.4-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_readonly_17-1.0.4-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_readonly_17 pg_readonly_17-1.0.4-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_readonly_17-1.0.4-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_readonly_17 pg_readonly_17-1.0.4-1PGDG.rhel10.0.x86_64.rpm pgdg 1.0.4 16.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_readonly_17-1.0.4-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 17 pg_readonly_17 pg_readonly_17-1.0.3-5PGDG.rhel10.x86_64.rpm pgdg 1.0.3 17.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_readonly_17-1.0.3-5PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.6-5PGDG.rhel10.3.aarch64.rpm pgdg 1.0.6 18.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_readonly_17-1.0.6-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.6-5PGDG.rhel10.2.aarch64.rpm pgdg 1.0.6 18.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_readonly_17-1.0.6-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.6-5PGDG.rhel10.1.aarch64.rpm pgdg 1.0.6 18.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_readonly_17-1.0.6-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.6-1PGDG.rhel10.2.aarch64.rpm pgdg 1.0.6 17.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_readonly_17-1.0.6-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.6-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0.6 17.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_readonly_17-1.0.6-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.5-1PGDG.rhel10.2.aarch64.rpm pgdg 1.0.5 16.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_readonly_17-1.0.5-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.5-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0.5 16.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_readonly_17-1.0.5-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.4-1PGDG.rhel10.2.aarch64.rpm pgdg 1.0.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_readonly_17-1.0.4-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.4-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_readonly_17-1.0.4-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_readonly_17 pg_readonly_17-1.0.4-1PGDG.rhel10.0.aarch64.rpm pgdg 1.0.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_readonly_17-1.0.4-1PGDG.rhel10.0.aarch64.rpm
@@ -156,12 +230,45 @@ weight: 5120
 @ el8.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.4-1PGDG.rhel8.10.aarch64.rpm pgdg 1.0.4 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_readonly_16-1.0.4-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.3-2.rhel8.1.aarch64.rpm pgdg 1.0.3 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_readonly_16-1.0.3-2.rhel8.1.aarch64.rpm
 @ el9.x86_64 16 pg_readonly_16 pg_readonly_16-1.0.6-5PGDG.rhel9.9.x86_64.rpm pgdg 1.0.6 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_readonly_16-1.0.6-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pg_readonly_16 pg_readonly_16-1.0.6-5PGDG.rhel9.8.x86_64.rpm pgdg 1.0.6 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_readonly_16-1.0.6-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_readonly_16 pg_readonly_16-1.0.6-5PGDG.rhel9.7.x86_64.rpm pgdg 1.0.6 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_readonly_16-1.0.6-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_readonly_16 pg_readonly_16-1.0.6-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0.6 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_readonly_16-1.0.6-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_readonly_16 pg_readonly_16-1.0.6-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0.6 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_readonly_16-1.0.6-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_readonly_16 pg_readonly_16-1.0.5-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0.5 16.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_readonly_16-1.0.5-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_readonly_16 pg_readonly_16-1.0.5-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0.5 16.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_readonly_16-1.0.5-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_readonly_16 pg_readonly_16-1.0.4-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0.4 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_readonly_16-1.0.4-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_readonly_16 pg_readonly_16-1.0.4-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0.4 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_readonly_16-1.0.4-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_readonly_16 pg_readonly_16-1.0.4-1PGDG.rhel9.6.x86_64.rpm pgdg 1.0.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_readonly_16-1.0.4-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 16 pg_readonly_16 pg_readonly_16-1.0.3-2.rhel9.1.x86_64.rpm pgdg 1.0.3 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_readonly_16-1.0.3-2.rhel9.1.x86_64.rpm
 @ el9.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.6-5PGDG.rhel9.9.aarch64.rpm pgdg 1.0.6 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_readonly_16-1.0.6-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.6-5PGDG.rhel9.8.aarch64.rpm pgdg 1.0.6 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_readonly_16-1.0.6-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.6-5PGDG.rhel9.7.aarch64.rpm pgdg 1.0.6 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_readonly_16-1.0.6-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.6-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0.6 16.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_readonly_16-1.0.6-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.6-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0.6 16.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_readonly_16-1.0.6-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.5-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0.5 16.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_readonly_16-1.0.5-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.5-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0.5 16.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_readonly_16-1.0.5-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.4-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0.4 15.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_readonly_16-1.0.4-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.4-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0.4 15.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_readonly_16-1.0.4-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.4-1PGDG.rhel9.6.aarch64.rpm pgdg 1.0.4 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_readonly_16-1.0.4-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.3-2.rhel9.1.aarch64.rpm pgdg 1.0.3 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_readonly_16-1.0.3-2.rhel9.1.aarch64.rpm
 @ el10.x86_64 16 pg_readonly_16 pg_readonly_16-1.0.6-5PGDG.rhel10.3.x86_64.rpm pgdg 1.0.6 18.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_readonly_16-1.0.6-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pg_readonly_16 pg_readonly_16-1.0.6-5PGDG.rhel10.2.x86_64.rpm pgdg 1.0.6 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_readonly_16-1.0.6-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_readonly_16 pg_readonly_16-1.0.6-5PGDG.rhel10.1.x86_64.rpm pgdg 1.0.6 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_readonly_16-1.0.6-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_readonly_16 pg_readonly_16-1.0.6-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0.6 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_readonly_16-1.0.6-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_readonly_16 pg_readonly_16-1.0.6-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0.6 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_readonly_16-1.0.6-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_readonly_16 pg_readonly_16-1.0.5-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0.5 16.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_readonly_16-1.0.5-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_readonly_16 pg_readonly_16-1.0.5-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0.5 16.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_readonly_16-1.0.5-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_readonly_16 pg_readonly_16-1.0.4-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_readonly_16-1.0.4-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_readonly_16 pg_readonly_16-1.0.4-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_readonly_16-1.0.4-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_readonly_16 pg_readonly_16-1.0.4-1PGDG.rhel10.0.x86_64.rpm pgdg 1.0.4 16.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_readonly_16-1.0.4-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 16 pg_readonly_16 pg_readonly_16-1.0.3-5PGDG.rhel10.x86_64.rpm pgdg 1.0.3 17.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_readonly_16-1.0.3-5PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.6-5PGDG.rhel10.3.aarch64.rpm pgdg 1.0.6 18.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_readonly_16-1.0.6-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.6-5PGDG.rhel10.2.aarch64.rpm pgdg 1.0.6 18.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_readonly_16-1.0.6-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.6-5PGDG.rhel10.1.aarch64.rpm pgdg 1.0.6 18.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_readonly_16-1.0.6-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.6-1PGDG.rhel10.2.aarch64.rpm pgdg 1.0.6 17.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_readonly_16-1.0.6-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.6-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0.6 17.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_readonly_16-1.0.6-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.5-1PGDG.rhel10.2.aarch64.rpm pgdg 1.0.5 16.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_readonly_16-1.0.5-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.5-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0.5 16.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_readonly_16-1.0.5-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.4-1PGDG.rhel10.2.aarch64.rpm pgdg 1.0.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_readonly_16-1.0.4-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.4-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_readonly_16-1.0.4-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_readonly_16 pg_readonly_16-1.0.4-1PGDG.rhel10.0.aarch64.rpm pgdg 1.0.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_readonly_16-1.0.4-1PGDG.rhel10.0.aarch64.rpm
@@ -188,12 +295,46 @@ weight: 5120
 @ el8.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.4-1PGDG.rhel8.10.aarch64.rpm pgdg 1.0.4 16.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_readonly_15-1.0.4-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.3-1.rhel8.aarch64.rpm pgdg 1.0.3 30.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_readonly_15-1.0.3-1.rhel8.aarch64.rpm
 @ el9.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.6-5PGDG.rhel9.9.x86_64.rpm pgdg 1.0.6 18.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_readonly_15-1.0.6-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.6-5PGDG.rhel9.8.x86_64.rpm pgdg 1.0.6 18.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_readonly_15-1.0.6-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.6-5PGDG.rhel9.7.x86_64.rpm pgdg 1.0.6 18.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_readonly_15-1.0.6-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.6-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0.6 17.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_readonly_15-1.0.6-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.6-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0.6 17.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_readonly_15-1.0.6-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.5-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0.5 17.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_readonly_15-1.0.5-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.5-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0.5 17.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_readonly_15-1.0.5-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.4-1PGDG.rhel9.8.x86_64.rpm pgdg 1.0.4 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_readonly_15-1.0.4-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.4-1PGDG.rhel9.7.x86_64.rpm pgdg 1.0.4 16.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_readonly_15-1.0.4-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.4-1PGDG.rhel9.6.x86_64.rpm pgdg 1.0.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_readonly_15-1.0.4-1PGDG.rhel9.6.x86_64.rpm
+@ el9.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.3-1.rhel9.x86_64.rpm pgdg 1.0.3 31.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_readonly_15-1.0.3-1.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.1-1.rhel9.x86_64.rpm pgdg 1.0.1 29.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_readonly_15-1.0.1-1.rhel9.x86_64.rpm
 @ el9.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.6-5PGDG.rhel9.9.aarch64.rpm pgdg 1.0.6 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_readonly_15-1.0.6-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.6-5PGDG.rhel9.8.aarch64.rpm pgdg 1.0.6 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_readonly_15-1.0.6-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.6-5PGDG.rhel9.7.aarch64.rpm pgdg 1.0.6 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_readonly_15-1.0.6-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.6-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0.6 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_readonly_15-1.0.6-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.6-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0.6 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_readonly_15-1.0.6-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.5-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0.5 16.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_readonly_15-1.0.5-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.5-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0.5 16.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_readonly_15-1.0.5-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.4-1PGDG.rhel9.8.aarch64.rpm pgdg 1.0.4 15.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_readonly_15-1.0.4-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.4-1PGDG.rhel9.7.aarch64.rpm pgdg 1.0.4 15.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_readonly_15-1.0.4-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.4-1PGDG.rhel9.6.aarch64.rpm pgdg 1.0.4 16.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_readonly_15-1.0.4-1PGDG.rhel9.6.aarch64.rpm
+@ el9.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.3-1.rhel9.aarch64.rpm pgdg 1.0.3 31.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_readonly_15-1.0.3-1.rhel9.aarch64.rpm
 @ el10.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.6-5PGDG.rhel10.3.x86_64.rpm pgdg 1.0.6 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_readonly_15-1.0.6-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.6-5PGDG.rhel10.2.x86_64.rpm pgdg 1.0.6 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_readonly_15-1.0.6-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.6-5PGDG.rhel10.1.x86_64.rpm pgdg 1.0.6 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_readonly_15-1.0.6-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.6-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0.6 17.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_readonly_15-1.0.6-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.6-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0.6 17.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_readonly_15-1.0.6-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.5-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0.5 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_readonly_15-1.0.5-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.5-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0.5 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_readonly_15-1.0.5-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.4-1PGDG.rhel10.2.x86_64.rpm pgdg 1.0.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_readonly_15-1.0.4-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.4-1PGDG.rhel10.1.x86_64.rpm pgdg 1.0.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_readonly_15-1.0.4-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.4-1PGDG.rhel10.0.x86_64.rpm pgdg 1.0.4 16.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_readonly_15-1.0.4-1PGDG.rhel10.0.x86_64.rpm
+@ el10.x86_64 15 pg_readonly_15 pg_readonly_15-1.0.3-5PGDG.rhel10.x86_64.rpm pgdg 1.0.3 17.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_readonly_15-1.0.3-5PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.6-5PGDG.rhel10.3.aarch64.rpm pgdg 1.0.6 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_readonly_15-1.0.6-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.6-5PGDG.rhel10.2.aarch64.rpm pgdg 1.0.6 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_readonly_15-1.0.6-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.6-5PGDG.rhel10.1.aarch64.rpm pgdg 1.0.6 18.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_readonly_15-1.0.6-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.6-1PGDG.rhel10.2.aarch64.rpm pgdg 1.0.6 17.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_readonly_15-1.0.6-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.6-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0.6 17.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_readonly_15-1.0.6-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.5-1PGDG.rhel10.2.aarch64.rpm pgdg 1.0.5 17.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_readonly_15-1.0.5-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.5-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0.5 17.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_readonly_15-1.0.5-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.4-1PGDG.rhel10.2.aarch64.rpm pgdg 1.0.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_readonly_15-1.0.4-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.4-1PGDG.rhel10.1.aarch64.rpm pgdg 1.0.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_readonly_15-1.0.4-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_readonly_15 pg_readonly_15-1.0.4-1PGDG.rhel10.0.aarch64.rpm pgdg 1.0.4 16.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_readonly_15-1.0.4-1PGDG.rhel10.0.aarch64.rpm
@@ -261,14 +402,14 @@ apt install -y postgresql-15-pg-readonly   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pg_readonly';
+shared_preload_libraries = 'pg_readonly'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_readonly;
+CREATE EXTENSION "pg_readonly";
 ```
 
 

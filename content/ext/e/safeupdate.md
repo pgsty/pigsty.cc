@@ -52,10 +52,10 @@ weight: 5820
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.7 2 | AVAIL PGDG 1.7 2 | AVAIL PGDG 1.7 3 | AVAIL PGDG 1.7 3 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.7 2 | AVAIL PGDG 1.7 2 | AVAIL PGDG 1.7 3 | AVAIL PGDG 1.7 4 |
-| el9.x86_64 | AVAIL PGDG 1.7 1 | AVAIL PGDG 1.7 1 | AVAIL PGDG 1.7 1 | AVAIL PGDG 1.7 1 | AVAIL PGDG 1.7 1 |
-| el9.aarch64 | AVAIL PGDG 1.7 1 | AVAIL PGDG 1.7 1 | AVAIL PGDG 1.7 1 | AVAIL PGDG 1.7 1 | AVAIL PGDG 1.7 1 |
-| el10.x86_64 | AVAIL PGDG 1.7 1 | AVAIL PGDG 1.7 1 | AVAIL PGDG 1.7 1 | AVAIL PGDG 1.7 1 | AVAIL PGDG 1.7 1 |
-| el10.aarch64 | AVAIL PGDG 1.7 1 | AVAIL PGDG 1.7 4 | AVAIL PGDG 1.7 4 | AVAIL PGDG 1.7 4 | AVAIL PGDG 1.7 4 |
+| el9.x86_64 | AVAIL PGDG 1.7 3 | AVAIL PGDG 1.7 5 | AVAIL PGDG 1.7 5 | AVAIL PGDG 1.7 6 | AVAIL PGDG 1.7 7 |
+| el9.aarch64 | AVAIL PGDG 1.7 3 | AVAIL PGDG 1.7 5 | AVAIL PGDG 1.7 5 | AVAIL PGDG 1.7 6 | AVAIL PGDG 1.7 7 |
+| el10.x86_64 | AVAIL PGDG 1.7 3 | AVAIL PGDG 1.7 5 | AVAIL PGDG 1.7 5 | AVAIL PGDG 1.7 5 | AVAIL PGDG 1.7 5 |
+| el10.aarch64 | AVAIL PGDG 1.7 3 | AVAIL PGDG 1.7 5 | AVAIL PGDG 1.7 5 | AVAIL PGDG 1.7 5 | AVAIL PGDG 1.7 5 |
 | d12.x86_64 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 |
 | d12.aarch64 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 |
 | d13.x86_64 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 |
@@ -67,9 +67,17 @@ weight: 5820
 | u26.x86_64 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 |
 | u26.aarch64 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 | AVAIL PIGSTY 1.7 1 |
 @ el9.x86_64 19 safeupdate_19 safeupdate_19-1.7-4PGDG.rhel9.9.x86_64.rpm pgdg 1.7 13.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/safeupdate_19-1.7-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 safeupdate_19 safeupdate_19-1.7-4PGDG.rhel9.8.x86_64.rpm pgdg 1.7 13.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/safeupdate_19-1.7-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 safeupdate_19 safeupdate_19-1.7-4PGDG.rhel9.7.x86_64.rpm pgdg 1.7 13.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/safeupdate_19-1.7-4PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 safeupdate_19 safeupdate_19-1.7-4PGDG.rhel9.9.aarch64.rpm pgdg 1.7 13.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/safeupdate_19-1.7-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 safeupdate_19 safeupdate_19-1.7-4PGDG.rhel9.8.aarch64.rpm pgdg 1.7 13.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/safeupdate_19-1.7-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 safeupdate_19 safeupdate_19-1.7-4PGDG.rhel9.7.aarch64.rpm pgdg 1.7 13.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/safeupdate_19-1.7-4PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 safeupdate_19 safeupdate_19-1.7-4PGDG.rhel10.3.x86_64.rpm pgdg 1.7 13.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/safeupdate_19-1.7-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 safeupdate_19 safeupdate_19-1.7-4PGDG.rhel10.2.x86_64.rpm pgdg 1.7 13.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/safeupdate_19-1.7-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 safeupdate_19 safeupdate_19-1.7-4PGDG.rhel10.1.x86_64.rpm pgdg 1.7 13.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/safeupdate_19-1.7-4PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 safeupdate_19 safeupdate_19-1.7-4PGDG.rhel10.3.aarch64.rpm pgdg 1.7 13.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/safeupdate_19-1.7-4PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 safeupdate_19 safeupdate_19-1.7-4PGDG.rhel10.2.aarch64.rpm pgdg 1.7 13.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/safeupdate_19-1.7-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 safeupdate_19 safeupdate_19-1.7-4PGDG.rhel10.1.aarch64.rpm pgdg 1.7 13.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/safeupdate_19-1.7-4PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-pg-safeupdate postgresql-19-pg-safeupdate_1.7-1PGSTY~bookworm_amd64.deb pigsty 1.7 8.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-safeupdate/postgresql-19-pg-safeupdate_1.7-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 19 postgresql-19-pg-safeupdate postgresql-19-pg-safeupdate_1.7-1PGSTY~bookworm_arm64.deb pigsty 1.7 8.9KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-safeupdate/postgresql-19-pg-safeupdate_1.7-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 19 postgresql-19-pg-safeupdate postgresql-19-pg-safeupdate_1.7-1PGSTY~trixie_amd64.deb pigsty 1.7 8.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-safeupdate/postgresql-19-pg-safeupdate_1.7-1PGSTY~trixie_amd64.deb
@@ -85,10 +93,23 @@ weight: 5820
 @ el8.aarch64 18 safeupdate_18 safeupdate_18-1.7-4PGDG.rhel8.10.aarch64.rpm pgdg 1.7 14.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/safeupdate_18-1.7-4PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 safeupdate_18 safeupdate_18-1.5-2PGDG.rhel8.aarch64.rpm pgdg 1.5 13.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/safeupdate_18-1.5-2PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 18 safeupdate_18 safeupdate_18-1.7-4PGDG.rhel9.9.x86_64.rpm pgdg 1.7 13.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/safeupdate_18-1.7-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 safeupdate_18 safeupdate_18-1.7-4PGDG.rhel9.8.x86_64.rpm pgdg 1.7 13.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/safeupdate_18-1.7-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 safeupdate_18 safeupdate_18-1.7-4PGDG.rhel9.7.x86_64.rpm pgdg 1.7 13.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/safeupdate_18-1.7-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 safeupdate_18 safeupdate_18-1.5-4PGDG.rhel9.8.x86_64.rpm pgdg 1.5 12.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/safeupdate_18-1.5-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 safeupdate_18 safeupdate_18-1.5-2PGDG.rhel9.x86_64.rpm pgdg 1.5 12.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/safeupdate_18-1.5-2PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 18 safeupdate_18 safeupdate_18-1.7-4PGDG.rhel9.9.aarch64.rpm pgdg 1.7 13.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/safeupdate_18-1.7-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 safeupdate_18 safeupdate_18-1.7-4PGDG.rhel9.8.aarch64.rpm pgdg 1.7 13.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/safeupdate_18-1.7-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 safeupdate_18 safeupdate_18-1.7-4PGDG.rhel9.7.aarch64.rpm pgdg 1.7 13.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/safeupdate_18-1.7-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 safeupdate_18 safeupdate_18-1.5-4PGDG.rhel9.8.aarch64.rpm pgdg 1.5 12.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/safeupdate_18-1.5-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 safeupdate_18 safeupdate_18-1.5-2PGDG.rhel9.aarch64.rpm pgdg 1.5 12.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/safeupdate_18-1.5-2PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 18 safeupdate_18 safeupdate_18-1.7-4PGDG.rhel10.3.x86_64.rpm pgdg 1.7 13.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/safeupdate_18-1.7-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 safeupdate_18 safeupdate_18-1.7-4PGDG.rhel10.2.x86_64.rpm pgdg 1.7 13.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/safeupdate_18-1.7-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 safeupdate_18 safeupdate_18-1.7-4PGDG.rhel10.1.x86_64.rpm pgdg 1.7 13.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/safeupdate_18-1.7-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 safeupdate_18 safeupdate_18-1.5-4PGDG.rhel10.2.x86_64.rpm pgdg 1.5 12.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/safeupdate_18-1.5-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 safeupdate_18 safeupdate_18-1.5-2PGDG.rhel10.x86_64.rpm pgdg 1.5 13.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/safeupdate_18-1.5-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 18 safeupdate_18 safeupdate_18-1.7-4PGDG.rhel10.3.aarch64.rpm pgdg 1.7 13.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/safeupdate_18-1.7-4PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 safeupdate_18 safeupdate_18-1.7-4PGDG.rhel10.2.aarch64.rpm pgdg 1.7 13.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/safeupdate_18-1.7-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 safeupdate_18 safeupdate_18-1.7-4PGDG.rhel10.1.aarch64.rpm pgdg 1.7 13.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/safeupdate_18-1.7-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 safeupdate_18 safeupdate_18-1.5-4PGDG.rhel10.2.aarch64.rpm pgdg 1.5 13.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/safeupdate_18-1.5-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 safeupdate_18 safeupdate_18-1.5-2PGDG.rhel10.aarch64.rpm pgdg 1.5 13.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/safeupdate_18-1.5-2PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 18 postgresql-18-pg-safeupdate postgresql-18-pg-safeupdate_1.7-1PGSTY~bookworm_amd64.deb pigsty 1.7 8.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-safeupdate/postgresql-18-pg-safeupdate_1.7-1PGSTY~bookworm_amd64.deb
@@ -106,10 +127,23 @@ weight: 5820
 @ el8.aarch64 17 safeupdate_17 safeupdate_17-1.7-4PGDG.rhel8.10.aarch64.rpm pgdg 1.7 14.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/safeupdate_17-1.7-4PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 safeupdate_17 safeupdate_17-1.5-1PGDG.rhel8.aarch64.rpm pgdg 1.5 13.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/safeupdate_17-1.5-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 safeupdate_17 safeupdate_17-1.7-4PGDG.rhel9.9.x86_64.rpm pgdg 1.7 13.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/safeupdate_17-1.7-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 safeupdate_17 safeupdate_17-1.7-4PGDG.rhel9.8.x86_64.rpm pgdg 1.7 13.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/safeupdate_17-1.7-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 safeupdate_17 safeupdate_17-1.7-4PGDG.rhel9.7.x86_64.rpm pgdg 1.7 13.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/safeupdate_17-1.7-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 safeupdate_17 safeupdate_17-1.5-4PGDG.rhel9.8.x86_64.rpm pgdg 1.5 12.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/safeupdate_17-1.5-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 safeupdate_17 safeupdate_17-1.5-1PGDG.rhel9.x86_64.rpm pgdg 1.5 12.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/safeupdate_17-1.5-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 safeupdate_17 safeupdate_17-1.7-4PGDG.rhel9.9.aarch64.rpm pgdg 1.7 13.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/safeupdate_17-1.7-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 safeupdate_17 safeupdate_17-1.7-4PGDG.rhel9.8.aarch64.rpm pgdg 1.7 13.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/safeupdate_17-1.7-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 safeupdate_17 safeupdate_17-1.7-4PGDG.rhel9.7.aarch64.rpm pgdg 1.7 13.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/safeupdate_17-1.7-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 safeupdate_17 safeupdate_17-1.5-4PGDG.rhel9.8.aarch64.rpm pgdg 1.5 12.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/safeupdate_17-1.5-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 safeupdate_17 safeupdate_17-1.5-1PGDG.rhel9.aarch64.rpm pgdg 1.5 12.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/safeupdate_17-1.5-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 safeupdate_17 safeupdate_17-1.7-4PGDG.rhel10.3.x86_64.rpm pgdg 1.7 13.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/safeupdate_17-1.7-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 safeupdate_17 safeupdate_17-1.7-4PGDG.rhel10.2.x86_64.rpm pgdg 1.7 13.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/safeupdate_17-1.7-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 safeupdate_17 safeupdate_17-1.7-4PGDG.rhel10.1.x86_64.rpm pgdg 1.7 13.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/safeupdate_17-1.7-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 safeupdate_17 safeupdate_17-1.5-4PGDG.rhel10.2.x86_64.rpm pgdg 1.5 12.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/safeupdate_17-1.5-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 safeupdate_17 safeupdate_17-1.5-2PGDG.rhel10.x86_64.rpm pgdg 1.5 13.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/safeupdate_17-1.5-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 safeupdate_17 safeupdate_17-1.7-4PGDG.rhel10.3.aarch64.rpm pgdg 1.7 13.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/safeupdate_17-1.7-4PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 safeupdate_17 safeupdate_17-1.7-4PGDG.rhel10.2.aarch64.rpm pgdg 1.7 13.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/safeupdate_17-1.7-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 safeupdate_17 safeupdate_17-1.7-4PGDG.rhel10.1.aarch64.rpm pgdg 1.7 13.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/safeupdate_17-1.7-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 safeupdate_17 safeupdate_17-1.5-4PGDG.rhel10.2.aarch64.rpm pgdg 1.5 13.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/safeupdate_17-1.5-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 safeupdate_17 safeupdate_17-1.5-2PGDG.rhel10.aarch64.rpm pgdg 1.5 13.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/safeupdate_17-1.5-2PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 17 postgresql-17-pg-safeupdate postgresql-17-pg-safeupdate_1.7-1PGSTY~bookworm_amd64.deb pigsty 1.7 8.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-safeupdate/postgresql-17-pg-safeupdate_1.7-1PGSTY~bookworm_amd64.deb
@@ -129,10 +163,25 @@ weight: 5820
 @ el8.aarch64 16 safeupdate_16 safeupdate_16-1.5-1PGDG.rhel8.aarch64.rpm pgdg 1.5 13.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/safeupdate_16-1.5-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 16 safeupdate_16 safeupdate_16-1.4.2-2PGDG.rhel8.aarch64.rpm pgdg 1.4.2 13.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/safeupdate_16-1.4.2-2PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 safeupdate_16 safeupdate_16-1.7-4PGDG.rhel9.9.x86_64.rpm pgdg 1.7 13.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/safeupdate_16-1.7-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 safeupdate_16 safeupdate_16-1.7-4PGDG.rhel9.8.x86_64.rpm pgdg 1.7 13.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/safeupdate_16-1.7-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 safeupdate_16 safeupdate_16-1.7-4PGDG.rhel9.7.x86_64.rpm pgdg 1.7 13.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/safeupdate_16-1.7-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 safeupdate_16 safeupdate_16-1.5-4PGDG.rhel9.8.x86_64.rpm pgdg 1.5 12.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/safeupdate_16-1.5-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 safeupdate_16 safeupdate_16-1.5-1PGDG.rhel9.x86_64.rpm pgdg 1.5 12.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/safeupdate_16-1.5-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 safeupdate_16 safeupdate_16-1.4.2-2PGDG.rhel9.x86_64.rpm pgdg 1.4.2 12.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/safeupdate_16-1.4.2-2PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 safeupdate_16 safeupdate_16-1.7-4PGDG.rhel9.9.aarch64.rpm pgdg 1.7 13.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/safeupdate_16-1.7-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 safeupdate_16 safeupdate_16-1.7-4PGDG.rhel9.8.aarch64.rpm pgdg 1.7 13.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/safeupdate_16-1.7-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 safeupdate_16 safeupdate_16-1.7-4PGDG.rhel9.7.aarch64.rpm pgdg 1.7 13.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/safeupdate_16-1.7-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 safeupdate_16 safeupdate_16-1.5-4PGDG.rhel9.8.aarch64.rpm pgdg 1.5 12.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/safeupdate_16-1.5-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 safeupdate_16 safeupdate_16-1.5-1PGDG.rhel9.aarch64.rpm pgdg 1.5 12.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/safeupdate_16-1.5-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 safeupdate_16 safeupdate_16-1.4.2-2PGDG.rhel9.aarch64.rpm pgdg 1.4.2 12.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/safeupdate_16-1.4.2-2PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 safeupdate_16 safeupdate_16-1.7-4PGDG.rhel10.3.x86_64.rpm pgdg 1.7 13.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/safeupdate_16-1.7-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 safeupdate_16 safeupdate_16-1.7-4PGDG.rhel10.2.x86_64.rpm pgdg 1.7 13.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/safeupdate_16-1.7-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 safeupdate_16 safeupdate_16-1.7-4PGDG.rhel10.1.x86_64.rpm pgdg 1.7 13.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/safeupdate_16-1.7-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 safeupdate_16 safeupdate_16-1.5-4PGDG.rhel10.2.x86_64.rpm pgdg 1.5 12.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/safeupdate_16-1.5-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 safeupdate_16 safeupdate_16-1.5-2PGDG.rhel10.x86_64.rpm pgdg 1.5 13.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/safeupdate_16-1.5-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 safeupdate_16 safeupdate_16-1.7-4PGDG.rhel10.3.aarch64.rpm pgdg 1.7 13.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/safeupdate_16-1.7-4PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 safeupdate_16 safeupdate_16-1.7-4PGDG.rhel10.2.aarch64.rpm pgdg 1.7 13.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/safeupdate_16-1.7-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 safeupdate_16 safeupdate_16-1.7-4PGDG.rhel10.1.aarch64.rpm pgdg 1.7 13.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/safeupdate_16-1.7-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 safeupdate_16 safeupdate_16-1.5-4PGDG.rhel10.2.aarch64.rpm pgdg 1.5 13.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/safeupdate_16-1.5-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 safeupdate_16 safeupdate_16-1.5-2PGDG.rhel10.aarch64.rpm pgdg 1.5 13.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/safeupdate_16-1.5-2PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 16 postgresql-16-pg-safeupdate postgresql-16-pg-safeupdate_1.7-1PGSTY~bookworm_amd64.deb pigsty 1.7 8.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-safeupdate/postgresql-16-pg-safeupdate_1.7-1PGSTY~bookworm_amd64.deb
@@ -153,10 +202,27 @@ weight: 5820
 @ el8.aarch64 15 safeupdate_15 safeupdate_15-1.4.2-1.rhel8.aarch64.rpm pgdg 1.4.2 13.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/safeupdate_15-1.4.2-1.rhel8.aarch64.rpm
 @ el8.aarch64 15 safeupdate_15 safeupdate_15-1.4-1.rhel8.aarch64.rpm pgdg 1.4 17.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/safeupdate_15-1.4-1.rhel8.aarch64.rpm
 @ el9.x86_64 15 safeupdate_15 safeupdate_15-1.7-4PGDG.rhel9.9.x86_64.rpm pgdg 1.7 13.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/safeupdate_15-1.7-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 safeupdate_15 safeupdate_15-1.7-4PGDG.rhel9.8.x86_64.rpm pgdg 1.7 13.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/safeupdate_15-1.7-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 safeupdate_15 safeupdate_15-1.7-4PGDG.rhel9.7.x86_64.rpm pgdg 1.7 13.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/safeupdate_15-1.7-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 safeupdate_15 safeupdate_15-1.5-4PGDG.rhel9.8.x86_64.rpm pgdg 1.5 12.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/safeupdate_15-1.5-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 safeupdate_15 safeupdate_15-1.5-1PGDG.rhel9.x86_64.rpm pgdg 1.5 12.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/safeupdate_15-1.5-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 safeupdate_15 safeupdate_15-1.4.2-1.rhel9.x86_64.rpm pgdg 1.4.2 12.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/safeupdate_15-1.4.2-1.rhel9.x86_64.rpm
+@ el9.x86_64 15 safeupdate_15 safeupdate_15-1.4-1.rhel9.x86_64.rpm pgdg 1.4 17.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/safeupdate_15-1.4-1.rhel9.x86_64.rpm
 @ el9.aarch64 15 safeupdate_15 safeupdate_15-1.7-4PGDG.rhel9.9.aarch64.rpm pgdg 1.7 13.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/safeupdate_15-1.7-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 safeupdate_15 safeupdate_15-1.7-4PGDG.rhel9.8.aarch64.rpm pgdg 1.7 13.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/safeupdate_15-1.7-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 safeupdate_15 safeupdate_15-1.7-4PGDG.rhel9.7.aarch64.rpm pgdg 1.7 13.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/safeupdate_15-1.7-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 safeupdate_15 safeupdate_15-1.5-4PGDG.rhel9.8.aarch64.rpm pgdg 1.5 12.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/safeupdate_15-1.5-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 safeupdate_15 safeupdate_15-1.5-1PGDG.rhel9.aarch64.rpm pgdg 1.5 12.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/safeupdate_15-1.5-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 safeupdate_15 safeupdate_15-1.4.2-1.rhel9.aarch64.rpm pgdg 1.4.2 12.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/safeupdate_15-1.4.2-1.rhel9.aarch64.rpm
+@ el9.aarch64 15 safeupdate_15 safeupdate_15-1.4-1.rhel9.aarch64.rpm pgdg 1.4 17.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/safeupdate_15-1.4-1.rhel9.aarch64.rpm
 @ el10.x86_64 15 safeupdate_15 safeupdate_15-1.7-4PGDG.rhel10.3.x86_64.rpm pgdg 1.7 13.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/safeupdate_15-1.7-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 safeupdate_15 safeupdate_15-1.7-4PGDG.rhel10.2.x86_64.rpm pgdg 1.7 13.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/safeupdate_15-1.7-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 safeupdate_15 safeupdate_15-1.7-4PGDG.rhel10.1.x86_64.rpm pgdg 1.7 13.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/safeupdate_15-1.7-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 safeupdate_15 safeupdate_15-1.5-4PGDG.rhel10.2.x86_64.rpm pgdg 1.5 13.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/safeupdate_15-1.5-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 safeupdate_15 safeupdate_15-1.5-2PGDG.rhel10.x86_64.rpm pgdg 1.5 13.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/safeupdate_15-1.5-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 safeupdate_15 safeupdate_15-1.7-4PGDG.rhel10.3.aarch64.rpm pgdg 1.7 13.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/safeupdate_15-1.7-4PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 safeupdate_15 safeupdate_15-1.7-4PGDG.rhel10.2.aarch64.rpm pgdg 1.7 13.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/safeupdate_15-1.7-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 safeupdate_15 safeupdate_15-1.7-4PGDG.rhel10.1.aarch64.rpm pgdg 1.7 13.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/safeupdate_15-1.7-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 safeupdate_15 safeupdate_15-1.5-4PGDG.rhel10.2.aarch64.rpm pgdg 1.5 13.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/safeupdate_15-1.5-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 safeupdate_15 safeupdate_15-1.5-2PGDG.rhel10.aarch64.rpm pgdg 1.5 13.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/safeupdate_15-1.5-2PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 15 postgresql-15-pg-safeupdate postgresql-15-pg-safeupdate_1.7-1PGSTY~bookworm_amd64.deb pigsty 1.7 8.8KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-safeupdate/postgresql-15-pg-safeupdate_1.7-1PGSTY~bookworm_amd64.deb
@@ -222,7 +288,7 @@ apt install -y postgresql-15-pg-safeupdate   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'safeupdate';
+shared_preload_libraries = 'safeupdate'
 ```
 
 

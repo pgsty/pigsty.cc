@@ -197,7 +197,7 @@ apt install -y postgresql-15-etcd-fdw   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION etcd_fdw;
+CREATE EXTENSION "etcd_fdw";
 ```
 
 

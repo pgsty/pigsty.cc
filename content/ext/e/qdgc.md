@@ -202,7 +202,7 @@ apt install -y postgresql-15-qdgc   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION qdgc;
+CREATE EXTENSION "qdgc";
 ```
 
 ## 用法

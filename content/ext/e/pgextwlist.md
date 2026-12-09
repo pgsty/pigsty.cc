@@ -52,10 +52,10 @@ weight: 7390
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 |
-| el9.x86_64 | AVAIL PGDG 1.20 1 | AVAIL PGDG 1.20 1 | AVAIL PGDG 1.20 1 | AVAIL PGDG 1.20 1 | AVAIL PGDG 1.20 1 |
-| el9.aarch64 | AVAIL PGDG 1.20 1 | AVAIL PGDG 1.20 1 | AVAIL PGDG 1.20 1 | AVAIL PGDG 1.20 1 | AVAIL PGDG 1.20 1 |
-| el10.x86_64 | AVAIL PGDG 1.20 1 | AVAIL PGDG 1.20 1 | AVAIL PGDG 1.20 1 | AVAIL PGDG 1.20 1 | AVAIL PGDG 1.20 1 |
-| el10.aarch64 | AVAIL PGDG 1.20 1 | AVAIL PGDG 1.20 6 | AVAIL PGDG 1.20 6 | AVAIL PGDG 1.20 6 | AVAIL PGDG 1.20 6 |
+| el9.x86_64 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 8 | AVAIL PGDG 1.20 8 | AVAIL PGDG 1.20 8 | AVAIL PGDG 1.20 8 |
+| el9.aarch64 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 8 | AVAIL PGDG 1.20 8 | AVAIL PGDG 1.20 8 | AVAIL PGDG 1.20 8 |
+| el10.x86_64 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 8 | AVAIL PGDG 1.20 8 | AVAIL PGDG 1.20 8 | AVAIL PGDG 1.20 8 |
+| el10.aarch64 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 8 | AVAIL PGDG 1.20 8 | AVAIL PGDG 1.20 8 | AVAIL PGDG 1.20 8 |
 | d12.x86_64 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 |
 | d12.aarch64 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 |
 | d13.x86_64 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 |
@@ -67,9 +67,17 @@ weight: 7390
 | u26.x86_64 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 |
 | u26.aarch64 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 | AVAIL PGDG 1.20 3 |
 @ el9.x86_64 19 pgextwlist_19 pgextwlist_19-1.20-5PGDG.rhel9.9.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgextwlist_19-1.20-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 pgextwlist_19 pgextwlist_19-1.20-5PGDG.rhel9.8.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgextwlist_19-1.20-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 pgextwlist_19 pgextwlist_19-1.20-5PGDG.rhel9.7.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgextwlist_19-1.20-5PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 pgextwlist_19 pgextwlist_19-1.20-5PGDG.rhel9.9.aarch64.rpm pgdg 1.20 22.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgextwlist_19-1.20-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 pgextwlist_19 pgextwlist_19-1.20-5PGDG.rhel9.8.aarch64.rpm pgdg 1.20 22.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgextwlist_19-1.20-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 pgextwlist_19 pgextwlist_19-1.20-5PGDG.rhel9.7.aarch64.rpm pgdg 1.20 22.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgextwlist_19-1.20-5PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 pgextwlist_19 pgextwlist_19-1.20-5PGDG.rhel10.3.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgextwlist_19-1.20-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 pgextwlist_19 pgextwlist_19-1.20-5PGDG.rhel10.2.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgextwlist_19-1.20-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 pgextwlist_19 pgextwlist_19-1.20-5PGDG.rhel10.1.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgextwlist_19-1.20-5PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 pgextwlist_19 pgextwlist_19-1.20-5PGDG.rhel10.3.aarch64.rpm pgdg 1.20 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgextwlist_19-1.20-5PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 pgextwlist_19 pgextwlist_19-1.20-5PGDG.rhel10.2.aarch64.rpm pgdg 1.20 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgextwlist_19-1.20-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 pgextwlist_19 pgextwlist_19-1.20-5PGDG.rhel10.1.aarch64.rpm pgdg 1.20 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgextwlist_19-1.20-5PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-pgextwlist postgresql-19-pgextwlist_1.20-2.pgdg12+1_amd64.deb pgdg 1.20 34.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgextwlist/postgresql-19-pgextwlist_1.20-2.pgdg12+1_amd64.deb
 @ d12.x86_64 19 postgresql-19-pgextwlist postgresql-19-pgextwlist_1.20-1.pgdg12+3_amd64.deb pgdg 1.20 34.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgextwlist/postgresql-19-pgextwlist_1.20-1.pgdg12+3_amd64.deb
 @ d12.x86_64 19 postgresql-19-pgextwlist postgresql-19-pgextwlist_1.20-1.pgdg12+2_amd64.deb pgdg 1.20 34.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgextwlist/postgresql-19-pgextwlist_1.20-1.pgdg12+2_amd64.deb
@@ -107,11 +115,34 @@ weight: 7390
 @ el8.aarch64 18 pgextwlist_18 pgextwlist_18-1.20-1PGDG.rhel8.10.aarch64.rpm pgdg 1.20 22.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgextwlist_18-1.20-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pgextwlist_18 pgextwlist_18-1.19-1PGDG.rhel8.10.aarch64.rpm pgdg 1.19 20.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgextwlist_18-1.19-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 18 pgextwlist_18 pgextwlist_18-1.20-5PGDG.rhel9.9.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgextwlist_18-1.20-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pgextwlist_18 pgextwlist_18-1.20-5PGDG.rhel9.8.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgextwlist_18-1.20-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pgextwlist_18 pgextwlist_18-1.20-5PGDG.rhel9.7.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgextwlist_18-1.20-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pgextwlist_18 pgextwlist_18-1.20-1PGDG.rhel9.8.x86_64.rpm pgdg 1.20 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgextwlist_18-1.20-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pgextwlist_18 pgextwlist_18-1.20-1PGDG.rhel9.7.x86_64.rpm pgdg 1.20 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgextwlist_18-1.20-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pgextwlist_18 pgextwlist_18-1.19-1PGDG.rhel9.8.x86_64.rpm pgdg 1.19 20.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgextwlist_18-1.19-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pgextwlist_18 pgextwlist_18-1.19-1PGDG.rhel9.7.x86_64.rpm pgdg 1.19 20.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgextwlist_18-1.19-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pgextwlist_18 pgextwlist_18-1.19-1PGDG.rhel9.6.x86_64.rpm pgdg 1.19 20.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgextwlist_18-1.19-1PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 18 pgextwlist_18 pgextwlist_18-1.20-5PGDG.rhel9.9.aarch64.rpm pgdg 1.20 22.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgextwlist_18-1.20-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pgextwlist_18 pgextwlist_18-1.20-5PGDG.rhel9.8.aarch64.rpm pgdg 1.20 22.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgextwlist_18-1.20-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pgextwlist_18 pgextwlist_18-1.20-5PGDG.rhel9.7.aarch64.rpm pgdg 1.20 22.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgextwlist_18-1.20-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pgextwlist_18 pgextwlist_18-1.20-1PGDG.rhel9.8.aarch64.rpm pgdg 1.20 21.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgextwlist_18-1.20-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pgextwlist_18 pgextwlist_18-1.20-1PGDG.rhel9.7.aarch64.rpm pgdg 1.20 21.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgextwlist_18-1.20-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pgextwlist_18 pgextwlist_18-1.19-1PGDG.rhel9.8.aarch64.rpm pgdg 1.19 20.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgextwlist_18-1.19-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pgextwlist_18 pgextwlist_18-1.19-1PGDG.rhel9.7.aarch64.rpm pgdg 1.19 20.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgextwlist_18-1.19-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pgextwlist_18 pgextwlist_18-1.19-1PGDG.rhel9.6.aarch64.rpm pgdg 1.19 20.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgextwlist_18-1.19-1PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 18 pgextwlist_18 pgextwlist_18-1.20-5PGDG.rhel10.3.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgextwlist_18-1.20-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pgextwlist_18 pgextwlist_18-1.20-5PGDG.rhel10.2.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgextwlist_18-1.20-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgextwlist_18 pgextwlist_18-1.20-5PGDG.rhel10.1.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgextwlist_18-1.20-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pgextwlist_18 pgextwlist_18-1.20-1PGDG.rhel10.2.x86_64.rpm pgdg 1.20 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgextwlist_18-1.20-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgextwlist_18 pgextwlist_18-1.20-1PGDG.rhel10.1.x86_64.rpm pgdg 1.20 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgextwlist_18-1.20-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pgextwlist_18 pgextwlist_18-1.19-1PGDG.rhel10.2.x86_64.rpm pgdg 1.19 20.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgextwlist_18-1.19-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pgextwlist_18 pgextwlist_18-1.19-1PGDG.rhel10.1.x86_64.rpm pgdg 1.19 20.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgextwlist_18-1.19-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pgextwlist_18 pgextwlist_18-1.19-1PGDG.rhel10.0.x86_64.rpm pgdg 1.19 21.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgextwlist_18-1.19-1PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 18 pgextwlist_18 pgextwlist_18-1.20-5PGDG.rhel10.3.aarch64.rpm pgdg 1.20 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgextwlist_18-1.20-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pgextwlist_18 pgextwlist_18-1.20-5PGDG.rhel10.2.aarch64.rpm pgdg 1.20 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgextwlist_18-1.20-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pgextwlist_18 pgextwlist_18-1.20-5PGDG.rhel10.1.aarch64.rpm pgdg 1.20 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgextwlist_18-1.20-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pgextwlist_18 pgextwlist_18-1.20-1PGDG.rhel10.2.aarch64.rpm pgdg 1.20 22.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgextwlist_18-1.20-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pgextwlist_18 pgextwlist_18-1.20-1PGDG.rhel10.1.aarch64.rpm pgdg 1.20 22.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgextwlist_18-1.20-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pgextwlist_18 pgextwlist_18-1.19-1PGDG.rhel10.2.aarch64.rpm pgdg 1.19 20.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgextwlist_18-1.19-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pgextwlist_18 pgextwlist_18-1.19-1PGDG.rhel10.1.aarch64.rpm pgdg 1.19 20.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgextwlist_18-1.19-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pgextwlist_18 pgextwlist_18-1.19-1PGDG.rhel10.0.aarch64.rpm pgdg 1.19 20.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgextwlist_18-1.19-1PGDG.rhel10.0.aarch64.rpm
@@ -152,11 +183,34 @@ weight: 7390
 @ el8.aarch64 17 pgextwlist_17 pgextwlist_17-1.20-1PGDG.rhel8.10.aarch64.rpm pgdg 1.20 22.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgextwlist_17-1.20-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 pgextwlist_17 pgextwlist_17-1.19-1PGDG.rhel8.10.aarch64.rpm pgdg 1.19 20.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgextwlist_17-1.19-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 17 pgextwlist_17 pgextwlist_17-1.20-5PGDG.rhel9.9.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgextwlist_17-1.20-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pgextwlist_17 pgextwlist_17-1.20-5PGDG.rhel9.8.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgextwlist_17-1.20-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pgextwlist_17 pgextwlist_17-1.20-5PGDG.rhel9.7.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgextwlist_17-1.20-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pgextwlist_17 pgextwlist_17-1.20-1PGDG.rhel9.8.x86_64.rpm pgdg 1.20 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgextwlist_17-1.20-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pgextwlist_17 pgextwlist_17-1.20-1PGDG.rhel9.7.x86_64.rpm pgdg 1.20 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgextwlist_17-1.20-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pgextwlist_17 pgextwlist_17-1.19-1PGDG.rhel9.8.x86_64.rpm pgdg 1.19 20.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgextwlist_17-1.19-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pgextwlist_17 pgextwlist_17-1.19-1PGDG.rhel9.7.x86_64.rpm pgdg 1.19 20.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgextwlist_17-1.19-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pgextwlist_17 pgextwlist_17-1.19-1PGDG.rhel9.6.x86_64.rpm pgdg 1.19 20.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgextwlist_17-1.19-1PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 17 pgextwlist_17 pgextwlist_17-1.20-5PGDG.rhel9.9.aarch64.rpm pgdg 1.20 22.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgextwlist_17-1.20-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pgextwlist_17 pgextwlist_17-1.20-5PGDG.rhel9.8.aarch64.rpm pgdg 1.20 22.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgextwlist_17-1.20-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pgextwlist_17 pgextwlist_17-1.20-5PGDG.rhel9.7.aarch64.rpm pgdg 1.20 22.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgextwlist_17-1.20-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pgextwlist_17 pgextwlist_17-1.20-1PGDG.rhel9.8.aarch64.rpm pgdg 1.20 21.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgextwlist_17-1.20-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pgextwlist_17 pgextwlist_17-1.20-1PGDG.rhel9.7.aarch64.rpm pgdg 1.20 21.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgextwlist_17-1.20-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pgextwlist_17 pgextwlist_17-1.19-1PGDG.rhel9.8.aarch64.rpm pgdg 1.19 20.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgextwlist_17-1.19-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pgextwlist_17 pgextwlist_17-1.19-1PGDG.rhel9.7.aarch64.rpm pgdg 1.19 20.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgextwlist_17-1.19-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pgextwlist_17 pgextwlist_17-1.19-1PGDG.rhel9.6.aarch64.rpm pgdg 1.19 20.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgextwlist_17-1.19-1PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 17 pgextwlist_17 pgextwlist_17-1.20-5PGDG.rhel10.3.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgextwlist_17-1.20-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pgextwlist_17 pgextwlist_17-1.20-5PGDG.rhel10.2.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgextwlist_17-1.20-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgextwlist_17 pgextwlist_17-1.20-5PGDG.rhel10.1.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgextwlist_17-1.20-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pgextwlist_17 pgextwlist_17-1.20-1PGDG.rhel10.2.x86_64.rpm pgdg 1.20 22.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgextwlist_17-1.20-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgextwlist_17 pgextwlist_17-1.20-1PGDG.rhel10.1.x86_64.rpm pgdg 1.20 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgextwlist_17-1.20-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pgextwlist_17 pgextwlist_17-1.19-1PGDG.rhel10.2.x86_64.rpm pgdg 1.19 20.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgextwlist_17-1.19-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pgextwlist_17 pgextwlist_17-1.19-1PGDG.rhel10.1.x86_64.rpm pgdg 1.19 20.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgextwlist_17-1.19-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pgextwlist_17 pgextwlist_17-1.19-1PGDG.rhel10.0.x86_64.rpm pgdg 1.19 21.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgextwlist_17-1.19-1PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 17 pgextwlist_17 pgextwlist_17-1.20-5PGDG.rhel10.3.aarch64.rpm pgdg 1.20 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgextwlist_17-1.20-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pgextwlist_17 pgextwlist_17-1.20-5PGDG.rhel10.2.aarch64.rpm pgdg 1.20 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgextwlist_17-1.20-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pgextwlist_17 pgextwlist_17-1.20-5PGDG.rhel10.1.aarch64.rpm pgdg 1.20 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgextwlist_17-1.20-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pgextwlist_17 pgextwlist_17-1.20-1PGDG.rhel10.2.aarch64.rpm pgdg 1.20 22.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgextwlist_17-1.20-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pgextwlist_17 pgextwlist_17-1.20-1PGDG.rhel10.1.aarch64.rpm pgdg 1.20 22.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgextwlist_17-1.20-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pgextwlist_17 pgextwlist_17-1.19-1PGDG.rhel10.2.aarch64.rpm pgdg 1.19 20.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgextwlist_17-1.19-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pgextwlist_17 pgextwlist_17-1.19-1PGDG.rhel10.1.aarch64.rpm pgdg 1.19 20.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgextwlist_17-1.19-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pgextwlist_17 pgextwlist_17-1.19-1PGDG.rhel10.0.aarch64.rpm pgdg 1.19 20.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgextwlist_17-1.19-1PGDG.rhel10.0.aarch64.rpm
@@ -197,11 +251,34 @@ weight: 7390
 @ el8.aarch64 16 pgextwlist_16 pgextwlist_16-1.20-1PGDG.rhel8.10.aarch64.rpm pgdg 1.20 22.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgextwlist_16-1.20-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 pgextwlist_16 pgextwlist_16-1.19-1PGDG.rhel8.10.aarch64.rpm pgdg 1.19 20.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgextwlist_16-1.19-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 16 pgextwlist_16 pgextwlist_16-1.20-5PGDG.rhel9.9.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgextwlist_16-1.20-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pgextwlist_16 pgextwlist_16-1.20-5PGDG.rhel9.8.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgextwlist_16-1.20-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pgextwlist_16 pgextwlist_16-1.20-5PGDG.rhel9.7.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgextwlist_16-1.20-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pgextwlist_16 pgextwlist_16-1.20-1PGDG.rhel9.8.x86_64.rpm pgdg 1.20 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgextwlist_16-1.20-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pgextwlist_16 pgextwlist_16-1.20-1PGDG.rhel9.7.x86_64.rpm pgdg 1.20 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgextwlist_16-1.20-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pgextwlist_16 pgextwlist_16-1.19-1PGDG.rhel9.8.x86_64.rpm pgdg 1.19 20.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgextwlist_16-1.19-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pgextwlist_16 pgextwlist_16-1.19-1PGDG.rhel9.7.x86_64.rpm pgdg 1.19 20.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgextwlist_16-1.19-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pgextwlist_16 pgextwlist_16-1.19-1PGDG.rhel9.6.x86_64.rpm pgdg 1.19 20.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgextwlist_16-1.19-1PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 16 pgextwlist_16 pgextwlist_16-1.20-5PGDG.rhel9.9.aarch64.rpm pgdg 1.20 22.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgextwlist_16-1.20-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pgextwlist_16 pgextwlist_16-1.20-5PGDG.rhel9.8.aarch64.rpm pgdg 1.20 22.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgextwlist_16-1.20-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pgextwlist_16 pgextwlist_16-1.20-5PGDG.rhel9.7.aarch64.rpm pgdg 1.20 22.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgextwlist_16-1.20-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pgextwlist_16 pgextwlist_16-1.20-1PGDG.rhel9.8.aarch64.rpm pgdg 1.20 21.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgextwlist_16-1.20-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pgextwlist_16 pgextwlist_16-1.20-1PGDG.rhel9.7.aarch64.rpm pgdg 1.20 21.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgextwlist_16-1.20-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pgextwlist_16 pgextwlist_16-1.19-1PGDG.rhel9.8.aarch64.rpm pgdg 1.19 20.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgextwlist_16-1.19-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pgextwlist_16 pgextwlist_16-1.19-1PGDG.rhel9.7.aarch64.rpm pgdg 1.19 20.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgextwlist_16-1.19-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pgextwlist_16 pgextwlist_16-1.19-1PGDG.rhel9.6.aarch64.rpm pgdg 1.19 20.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgextwlist_16-1.19-1PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 16 pgextwlist_16 pgextwlist_16-1.20-5PGDG.rhel10.3.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgextwlist_16-1.20-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pgextwlist_16 pgextwlist_16-1.20-5PGDG.rhel10.2.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgextwlist_16-1.20-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgextwlist_16 pgextwlist_16-1.20-5PGDG.rhel10.1.x86_64.rpm pgdg 1.20 23.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgextwlist_16-1.20-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pgextwlist_16 pgextwlist_16-1.20-1PGDG.rhel10.2.x86_64.rpm pgdg 1.20 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgextwlist_16-1.20-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgextwlist_16 pgextwlist_16-1.20-1PGDG.rhel10.1.x86_64.rpm pgdg 1.20 22.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgextwlist_16-1.20-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pgextwlist_16 pgextwlist_16-1.19-1PGDG.rhel10.2.x86_64.rpm pgdg 1.19 20.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgextwlist_16-1.19-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pgextwlist_16 pgextwlist_16-1.19-1PGDG.rhel10.1.x86_64.rpm pgdg 1.19 20.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgextwlist_16-1.19-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pgextwlist_16 pgextwlist_16-1.19-1PGDG.rhel10.0.x86_64.rpm pgdg 1.19 21.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgextwlist_16-1.19-1PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 16 pgextwlist_16 pgextwlist_16-1.20-5PGDG.rhel10.3.aarch64.rpm pgdg 1.20 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgextwlist_16-1.20-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pgextwlist_16 pgextwlist_16-1.20-5PGDG.rhel10.2.aarch64.rpm pgdg 1.20 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgextwlist_16-1.20-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pgextwlist_16 pgextwlist_16-1.20-5PGDG.rhel10.1.aarch64.rpm pgdg 1.20 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgextwlist_16-1.20-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pgextwlist_16 pgextwlist_16-1.20-1PGDG.rhel10.2.aarch64.rpm pgdg 1.20 22.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgextwlist_16-1.20-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pgextwlist_16 pgextwlist_16-1.20-1PGDG.rhel10.1.aarch64.rpm pgdg 1.20 22.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgextwlist_16-1.20-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pgextwlist_16 pgextwlist_16-1.19-1PGDG.rhel10.2.aarch64.rpm pgdg 1.19 20.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgextwlist_16-1.19-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pgextwlist_16 pgextwlist_16-1.19-1PGDG.rhel10.1.aarch64.rpm pgdg 1.19 20.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgextwlist_16-1.19-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pgextwlist_16 pgextwlist_16-1.19-1PGDG.rhel10.0.aarch64.rpm pgdg 1.19 20.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgextwlist_16-1.19-1PGDG.rhel10.0.aarch64.rpm
@@ -242,11 +319,34 @@ weight: 7390
 @ el8.aarch64 15 pgextwlist_15 pgextwlist_15-1.20-1PGDG.rhel8.10.aarch64.rpm pgdg 1.20 22.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgextwlist_15-1.20-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 pgextwlist_15 pgextwlist_15-1.19-1PGDG.rhel8.10.aarch64.rpm pgdg 1.19 20.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgextwlist_15-1.19-1PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 15 pgextwlist_15 pgextwlist_15-1.20-5PGDG.rhel9.9.x86_64.rpm pgdg 1.20 24.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgextwlist_15-1.20-5PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pgextwlist_15 pgextwlist_15-1.20-5PGDG.rhel9.8.x86_64.rpm pgdg 1.20 24.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgextwlist_15-1.20-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pgextwlist_15 pgextwlist_15-1.20-5PGDG.rhel9.7.x86_64.rpm pgdg 1.20 24.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgextwlist_15-1.20-5PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pgextwlist_15 pgextwlist_15-1.20-1PGDG.rhel9.8.x86_64.rpm pgdg 1.20 23.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgextwlist_15-1.20-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pgextwlist_15 pgextwlist_15-1.20-1PGDG.rhel9.7.x86_64.rpm pgdg 1.20 23.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgextwlist_15-1.20-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pgextwlist_15 pgextwlist_15-1.19-1PGDG.rhel9.8.x86_64.rpm pgdg 1.19 20.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgextwlist_15-1.19-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pgextwlist_15 pgextwlist_15-1.19-1PGDG.rhel9.7.x86_64.rpm pgdg 1.19 20.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgextwlist_15-1.19-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pgextwlist_15 pgextwlist_15-1.19-1PGDG.rhel9.6.x86_64.rpm pgdg 1.19 21.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgextwlist_15-1.19-1PGDG.rhel9.6.x86_64.rpm
 @ el9.aarch64 15 pgextwlist_15 pgextwlist_15-1.20-5PGDG.rhel9.9.aarch64.rpm pgdg 1.20 23.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgextwlist_15-1.20-5PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pgextwlist_15 pgextwlist_15-1.20-5PGDG.rhel9.8.aarch64.rpm pgdg 1.20 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgextwlist_15-1.20-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pgextwlist_15 pgextwlist_15-1.20-5PGDG.rhel9.7.aarch64.rpm pgdg 1.20 23.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgextwlist_15-1.20-5PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pgextwlist_15 pgextwlist_15-1.20-1PGDG.rhel9.8.aarch64.rpm pgdg 1.20 22.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgextwlist_15-1.20-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pgextwlist_15 pgextwlist_15-1.20-1PGDG.rhel9.7.aarch64.rpm pgdg 1.20 22.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgextwlist_15-1.20-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pgextwlist_15 pgextwlist_15-1.19-1PGDG.rhel9.8.aarch64.rpm pgdg 1.19 20.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgextwlist_15-1.19-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pgextwlist_15 pgextwlist_15-1.19-1PGDG.rhel9.7.aarch64.rpm pgdg 1.19 20.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgextwlist_15-1.19-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pgextwlist_15 pgextwlist_15-1.19-1PGDG.rhel9.6.aarch64.rpm pgdg 1.19 20.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgextwlist_15-1.19-1PGDG.rhel9.6.aarch64.rpm
 @ el10.x86_64 15 pgextwlist_15 pgextwlist_15-1.20-5PGDG.rhel10.3.x86_64.rpm pgdg 1.20 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgextwlist_15-1.20-5PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pgextwlist_15 pgextwlist_15-1.20-5PGDG.rhel10.2.x86_64.rpm pgdg 1.20 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgextwlist_15-1.20-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgextwlist_15 pgextwlist_15-1.20-5PGDG.rhel10.1.x86_64.rpm pgdg 1.20 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgextwlist_15-1.20-5PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pgextwlist_15 pgextwlist_15-1.20-1PGDG.rhel10.2.x86_64.rpm pgdg 1.20 23.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgextwlist_15-1.20-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgextwlist_15 pgextwlist_15-1.20-1PGDG.rhel10.1.x86_64.rpm pgdg 1.20 23.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgextwlist_15-1.20-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pgextwlist_15 pgextwlist_15-1.19-1PGDG.rhel10.2.x86_64.rpm pgdg 1.19 20.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgextwlist_15-1.19-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pgextwlist_15 pgextwlist_15-1.19-1PGDG.rhel10.1.x86_64.rpm pgdg 1.19 20.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgextwlist_15-1.19-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pgextwlist_15 pgextwlist_15-1.19-1PGDG.rhel10.0.x86_64.rpm pgdg 1.19 21.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgextwlist_15-1.19-1PGDG.rhel10.0.x86_64.rpm
 @ el10.aarch64 15 pgextwlist_15 pgextwlist_15-1.20-5PGDG.rhel10.3.aarch64.rpm pgdg 1.20 23.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgextwlist_15-1.20-5PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pgextwlist_15 pgextwlist_15-1.20-5PGDG.rhel10.2.aarch64.rpm pgdg 1.20 23.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgextwlist_15-1.20-5PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pgextwlist_15 pgextwlist_15-1.20-5PGDG.rhel10.1.aarch64.rpm pgdg 1.20 23.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgextwlist_15-1.20-5PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pgextwlist_15 pgextwlist_15-1.20-1PGDG.rhel10.2.aarch64.rpm pgdg 1.20 22.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgextwlist_15-1.20-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pgextwlist_15 pgextwlist_15-1.20-1PGDG.rhel10.1.aarch64.rpm pgdg 1.20 22.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgextwlist_15-1.20-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pgextwlist_15 pgextwlist_15-1.19-1PGDG.rhel10.2.aarch64.rpm pgdg 1.19 20.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgextwlist_15-1.19-1PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pgextwlist_15 pgextwlist_15-1.19-1PGDG.rhel10.1.aarch64.rpm pgdg 1.19 20.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgextwlist_15-1.19-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pgextwlist_15 pgextwlist_15-1.19-1PGDG.rhel10.0.aarch64.rpm pgdg 1.19 20.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgextwlist_15-1.19-1PGDG.rhel10.0.aarch64.rpm
@@ -333,7 +433,7 @@ apt install -y postgresql-15-pgextwlist   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pgextwlist';
+shared_preload_libraries = 'pgextwlist'
 ```
 
 

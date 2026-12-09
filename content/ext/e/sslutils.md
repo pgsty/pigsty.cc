@@ -52,10 +52,10 @@ weight: 7410
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.4.2 3 | AVAIL PIGSTY 1.4.2 4 | AVAIL PIGSTY 1.4.2 4 | AVAIL PIGSTY 1.4.2 4 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 1.4.2 3 | AVAIL PIGSTY 1.4.2 4 | AVAIL PIGSTY 1.4.2 4 | AVAIL PIGSTY 1.4.2 3 |
-| el9.x86_64 | AVAIL PIGSTY 1.4.2 3 | AVAIL PIGSTY 1.4.2 3 | AVAIL PIGSTY 1.4.2 3 | AVAIL PIGSTY 1.4.2 3 | AVAIL PIGSTY 1.4.2 3 |
-| el9.aarch64 | AVAIL PIGSTY 1.4.2 3 | AVAIL PIGSTY 1.4.2 3 | AVAIL PIGSTY 1.4.2 3 | AVAIL PIGSTY 1.4.2 3 | AVAIL PIGSTY 1.4.2 3 |
-| el10.x86_64 | AVAIL PIGSTY 1.4.2 3 | AVAIL PIGSTY 1.4.2 3 | AVAIL PIGSTY 1.4.2 3 | AVAIL PIGSTY 1.4.2 3 | AVAIL PIGSTY 1.4.2 3 |
-| el10.aarch64 | AVAIL PIGSTY 1.4.2 3 | AVAIL PIGSTY 1.4.2 7 | AVAIL PIGSTY 1.4.2 7 | AVAIL PIGSTY 1.4.2 7 | AVAIL PIGSTY 1.4.2 7 |
+| el9.x86_64 | AVAIL PIGSTY 1.4.2 7 | AVAIL PIGSTY 1.4.2 9 | AVAIL PIGSTY 1.4.2 9 | AVAIL PIGSTY 1.4.2 9 | AVAIL PIGSTY 1.4.2 8 |
+| el9.aarch64 | AVAIL PIGSTY 1.4.2 7 | AVAIL PIGSTY 1.4.2 9 | AVAIL PIGSTY 1.4.2 9 | AVAIL PIGSTY 1.4.2 9 | AVAIL PIGSTY 1.4.2 8 |
+| el10.x86_64 | AVAIL PIGSTY 1.4.2 7 | AVAIL PIGSTY 1.4.2 9 | AVAIL PIGSTY 1.4.2 9 | AVAIL PIGSTY 1.4.2 9 | AVAIL PIGSTY 1.4.2 9 |
+| el10.aarch64 | AVAIL PIGSTY 1.4.2 7 | AVAIL PIGSTY 1.4.2 9 | AVAIL PIGSTY 1.4.2 9 | AVAIL PIGSTY 1.4.2 9 | AVAIL PIGSTY 1.4.2 9 |
 | d12.x86_64 | AVAIL PIGSTY 1.4.2 1 | AVAIL PIGSTY 1.4.2 1 | AVAIL PIGSTY 1.4.2 1 | AVAIL PIGSTY 1.4.2 1 | AVAIL PIGSTY 1.4.2 1 |
 | d12.aarch64 | AVAIL PIGSTY 1.4.2 1 | AVAIL PIGSTY 1.4.2 1 | AVAIL PIGSTY 1.4.2 1 | AVAIL PIGSTY 1.4.2 1 | AVAIL PIGSTY 1.4.2 1 |
 | d13.x86_64 | AVAIL PIGSTY 1.4.2 1 | AVAIL PIGSTY 1.4.2 1 | AVAIL PIGSTY 1.4.2 1 | AVAIL PIGSTY 1.4.2 1 | AVAIL PIGSTY 1.4.2 1 |
@@ -68,16 +68,32 @@ weight: 7410
 | u26.aarch64 | AVAIL PIGSTY 1.4.2 1 | AVAIL PIGSTY 1.4.2 1 | AVAIL PIGSTY 1.4.2 1 | AVAIL PIGSTY 1.4.2 1 | AVAIL PIGSTY 1.4.2 1 |
 @ el9.x86_64 19 sslutils_19 sslutils_19-1.4.2-1PGSTY.el9.x86_64.rpm pigsty 1.4.2 57.3KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/sslutils_19-1.4.2-1PGSTY.el9.x86_64.rpm
 @ el9.x86_64 19 sslutils_19 sslutils_19-1.4.2-1PGDG.rhel9.9.x86_64.rpm pgdg 1.4.2 30.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/sslutils_19-1.4.2-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 sslutils_19 sslutils_19-1.4.2-1PGDG.rhel9.8.x86_64.rpm pgdg 1.4.2 30.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/sslutils_19-1.4.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 sslutils_19 sslutils_19-1.4.2-1PGDG.rhel9.7.x86_64.rpm pgdg 1.4.2 30.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/sslutils_19-1.4.2-1PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 19 sslutils_19 sslutils_19-1.4.1-4PGDG.rhel9.9.x86_64.rpm pgdg 1.4.1 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/sslutils_19-1.4.1-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 sslutils_19 sslutils_19-1.4.1-4PGDG.rhel9.8.x86_64.rpm pgdg 1.4.1 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/sslutils_19-1.4.1-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 sslutils_19 sslutils_19-1.4.1-4PGDG.rhel9.7.x86_64.rpm pgdg 1.4.1 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/sslutils_19-1.4.1-4PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 sslutils_19 sslutils_19-1.4.2-1PGSTY.el9.aarch64.rpm pigsty 1.4.2 55.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/sslutils_19-1.4.2-1PGSTY.el9.aarch64.rpm
 @ el9.aarch64 19 sslutils_19 sslutils_19-1.4.2-1PGDG.rhel9.9.aarch64.rpm pgdg 1.4.2 29.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/sslutils_19-1.4.2-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 sslutils_19 sslutils_19-1.4.2-1PGDG.rhel9.8.aarch64.rpm pgdg 1.4.2 29.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/sslutils_19-1.4.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 sslutils_19 sslutils_19-1.4.2-1PGDG.rhel9.7.aarch64.rpm pgdg 1.4.2 29.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/sslutils_19-1.4.2-1PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 19 sslutils_19 sslutils_19-1.4.1-4PGDG.rhel9.9.aarch64.rpm pgdg 1.4.1 26.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/sslutils_19-1.4.1-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 sslutils_19 sslutils_19-1.4.1-4PGDG.rhel9.8.aarch64.rpm pgdg 1.4.1 26.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/sslutils_19-1.4.1-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 sslutils_19 sslutils_19-1.4.1-4PGDG.rhel9.7.aarch64.rpm pgdg 1.4.1 26.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/sslutils_19-1.4.1-4PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 sslutils_19 sslutils_19-1.4.2-1PGSTY.el10.x86_64.rpm pigsty 1.4.2 58.3KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/sslutils_19-1.4.2-1PGSTY.el10.x86_64.rpm
 @ el10.x86_64 19 sslutils_19 sslutils_19-1.4.2-1PGDG.rhel10.3.x86_64.rpm pgdg 1.4.2 31.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/sslutils_19-1.4.2-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 sslutils_19 sslutils_19-1.4.2-1PGDG.rhel10.2.x86_64.rpm pgdg 1.4.2 31.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/sslutils_19-1.4.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 sslutils_19 sslutils_19-1.4.2-1PGDG.rhel10.1.x86_64.rpm pgdg 1.4.2 31.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/sslutils_19-1.4.2-1PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 19 sslutils_19 sslutils_19-1.4.1-4PGDG.rhel10.3.x86_64.rpm pgdg 1.4.1 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/sslutils_19-1.4.1-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 sslutils_19 sslutils_19-1.4.1-4PGDG.rhel10.2.x86_64.rpm pgdg 1.4.1 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/sslutils_19-1.4.1-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 sslutils_19 sslutils_19-1.4.1-4PGDG.rhel10.1.x86_64.rpm pgdg 1.4.1 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/sslutils_19-1.4.1-4PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 sslutils_19 sslutils_19-1.4.2-1PGSTY.el10.aarch64.rpm pigsty 1.4.2 57.0KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/sslutils_19-1.4.2-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 19 sslutils_19 sslutils_19-1.4.2-1PGDG.rhel10.3.aarch64.rpm pgdg 1.4.2 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/sslutils_19-1.4.2-1PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 sslutils_19 sslutils_19-1.4.2-1PGDG.rhel10.2.aarch64.rpm pgdg 1.4.2 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/sslutils_19-1.4.2-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 sslutils_19 sslutils_19-1.4.2-1PGDG.rhel10.1.aarch64.rpm pgdg 1.4.2 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/sslutils_19-1.4.2-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 19 sslutils_19 sslutils_19-1.4.1-4PGDG.rhel10.3.aarch64.rpm pgdg 1.4.1 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/sslutils_19-1.4.1-4PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 sslutils_19 sslutils_19-1.4.1-4PGDG.rhel10.2.aarch64.rpm pgdg 1.4.1 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/sslutils_19-1.4.1-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 sslutils_19 sslutils_19-1.4.1-4PGDG.rhel10.1.aarch64.rpm pgdg 1.4.1 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/sslutils_19-1.4.1-4PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-sslutils postgresql-19-sslutils_1.4.2-1PGSTY~bookworm_amd64.deb pigsty 1.4.2 45.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/s/sslutils/postgresql-19-sslutils_1.4.2-1PGSTY~bookworm_amd64.deb
 @ d12.aarch64 19 postgresql-19-sslutils postgresql-19-sslutils_1.4.2-1PGSTY~bookworm_arm64.deb pigsty 1.4.2 43.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/s/sslutils/postgresql-19-sslutils_1.4.2-1PGSTY~bookworm_arm64.deb
 @ d13.x86_64 19 postgresql-19-sslutils postgresql-19-sslutils_1.4.2-1PGSTY~trixie_amd64.deb pigsty 1.4.2 45.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/s/sslutils/postgresql-19-sslutils_1.4.2-1PGSTY~trixie_amd64.deb
@@ -96,18 +112,38 @@ weight: 7410
 @ el8.aarch64 18 sslutils_18 sslutils_18-1.4.1-4PGDG.rhel8.10.aarch64.rpm pgdg 1.4.1 26.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/sslutils_18-1.4.1-4PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 18 sslutils_18 sslutils_18-1.4.2-1PGSTY.el9.x86_64.rpm pigsty 1.4.2 57.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/sslutils_18-1.4.2-1PGSTY.el9.x86_64.rpm
 @ el9.x86_64 18 sslutils_18 sslutils_18-1.4.2-1PGDG.rhel9.9.x86_64.rpm pgdg 1.4.2 30.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/sslutils_18-1.4.2-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 sslutils_18 sslutils_18-1.4.2-1PGDG.rhel9.8.x86_64.rpm pgdg 1.4.2 30.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/sslutils_18-1.4.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 sslutils_18 sslutils_18-1.4.2-1PGDG.rhel9.7.x86_64.rpm pgdg 1.4.2 30.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/sslutils_18-1.4.2-1PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 18 sslutils_18 sslutils_18-1.4.1-4PGDG.rhel9.9.x86_64.rpm pgdg 1.4.1 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/sslutils_18-1.4.1-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 sslutils_18 sslutils_18-1.4.1-4PGDG.rhel9.8.x86_64.rpm pgdg 1.4.1 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/sslutils_18-1.4.1-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 sslutils_18 sslutils_18-1.4.1-4PGDG.rhel9.7.x86_64.rpm pgdg 1.4.1 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/sslutils_18-1.4.1-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 sslutils_18 sslutils_18-1.4-4PGDG.rhel9.8.x86_64.rpm pgdg 1.4 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/sslutils_18-1.4-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 sslutils_18 sslutils_18-1.4-2PGDG.rhel9.x86_64.rpm pgdg 1.4 24.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/sslutils_18-1.4-2PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 18 sslutils_18 sslutils_18-1.4.2-1PGSTY.el9.aarch64.rpm pigsty 1.4.2 55.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/sslutils_18-1.4.2-1PGSTY.el9.aarch64.rpm
 @ el9.aarch64 18 sslutils_18 sslutils_18-1.4.2-1PGDG.rhel9.9.aarch64.rpm pgdg 1.4.2 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/sslutils_18-1.4.2-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 sslutils_18 sslutils_18-1.4.2-1PGDG.rhel9.8.aarch64.rpm pgdg 1.4.2 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/sslutils_18-1.4.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 sslutils_18 sslutils_18-1.4.2-1PGDG.rhel9.7.aarch64.rpm pgdg 1.4.2 29.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/sslutils_18-1.4.2-1PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 18 sslutils_18 sslutils_18-1.4.1-4PGDG.rhel9.9.aarch64.rpm pgdg 1.4.1 26.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/sslutils_18-1.4.1-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 sslutils_18 sslutils_18-1.4.1-4PGDG.rhel9.8.aarch64.rpm pgdg 1.4.1 26.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/sslutils_18-1.4.1-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 sslutils_18 sslutils_18-1.4.1-4PGDG.rhel9.7.aarch64.rpm pgdg 1.4.1 26.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/sslutils_18-1.4.1-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 sslutils_18 sslutils_18-1.4-4PGDG.rhel9.8.aarch64.rpm pgdg 1.4 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/sslutils_18-1.4-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 sslutils_18 sslutils_18-1.4-2PGDG.rhel9.aarch64.rpm pgdg 1.4 23.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/sslutils_18-1.4-2PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 18 sslutils_18 sslutils_18-1.4.2-1PGSTY.el10.x86_64.rpm pigsty 1.4.2 58.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/sslutils_18-1.4.2-1PGSTY.el10.x86_64.rpm
 @ el10.x86_64 18 sslutils_18 sslutils_18-1.4.2-1PGDG.rhel10.3.x86_64.rpm pgdg 1.4.2 31.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/sslutils_18-1.4.2-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 sslutils_18 sslutils_18-1.4.2-1PGDG.rhel10.2.x86_64.rpm pgdg 1.4.2 31.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/sslutils_18-1.4.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 sslutils_18 sslutils_18-1.4.2-1PGDG.rhel10.1.x86_64.rpm pgdg 1.4.2 31.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/sslutils_18-1.4.2-1PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 18 sslutils_18 sslutils_18-1.4.1-4PGDG.rhel10.3.x86_64.rpm pgdg 1.4.1 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/sslutils_18-1.4.1-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 sslutils_18 sslutils_18-1.4.1-4PGDG.rhel10.2.x86_64.rpm pgdg 1.4.1 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/sslutils_18-1.4.1-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 sslutils_18 sslutils_18-1.4.1-4PGDG.rhel10.1.x86_64.rpm pgdg 1.4.1 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/sslutils_18-1.4.1-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 sslutils_18 sslutils_18-1.4-4PGDG.rhel10.2.x86_64.rpm pgdg 1.4 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/sslutils_18-1.4-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 sslutils_18 sslutils_18-1.4-2PGDG.rhel10.x86_64.rpm pgdg 1.4 25.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/sslutils_18-1.4-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 18 sslutils_18 sslutils_18-1.4.2-1PGSTY.el10.aarch64.rpm pigsty 1.4.2 56.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/sslutils_18-1.4.2-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 18 sslutils_18 sslutils_18-1.4.2-1PGDG.rhel10.3.aarch64.rpm pgdg 1.4.2 29.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/sslutils_18-1.4.2-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 sslutils_18 sslutils_18-1.4.2-1PGDG.rhel10.2.aarch64.rpm pgdg 1.4.2 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/sslutils_18-1.4.2-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 sslutils_18 sslutils_18-1.4.2-1PGDG.rhel10.1.aarch64.rpm pgdg 1.4.2 29.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/sslutils_18-1.4.2-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 sslutils_18 sslutils_18-1.4.1-4PGDG.rhel10.3.aarch64.rpm pgdg 1.4.1 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/sslutils_18-1.4.1-4PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 sslutils_18 sslutils_18-1.4.1-4PGDG.rhel10.2.aarch64.rpm pgdg 1.4.1 27.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/sslutils_18-1.4.1-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 sslutils_18 sslutils_18-1.4.1-4PGDG.rhel10.1.aarch64.rpm pgdg 1.4.1 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/sslutils_18-1.4.1-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 sslutils_18 sslutils_18-1.4-4PGDG.rhel10.2.aarch64.rpm pgdg 1.4 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/sslutils_18-1.4-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 sslutils_18 sslutils_18-1.4-2PGDG.rhel10.aarch64.rpm pgdg 1.4 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/sslutils_18-1.4-2PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 18 postgresql-18-sslutils postgresql-18-sslutils_1.4.2-1PGSTY~bookworm_amd64.deb pigsty 1.4.2 45.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/s/sslutils/postgresql-18-sslutils_1.4.2-1PGSTY~bookworm_amd64.deb
@@ -130,18 +166,38 @@ weight: 7410
 @ el8.aarch64 17 sslutils_17 sslutils_17-1.4-1PGDG.rhel8.aarch64.rpm pgdg 1.4 23.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/sslutils_17-1.4-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 sslutils_17 sslutils_17-1.4.2-1PGSTY.el9.x86_64.rpm pigsty 1.4.2 57.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/sslutils_17-1.4.2-1PGSTY.el9.x86_64.rpm
 @ el9.x86_64 17 sslutils_17 sslutils_17-1.4.2-1PGDG.rhel9.9.x86_64.rpm pgdg 1.4.2 30.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/sslutils_17-1.4.2-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 sslutils_17 sslutils_17-1.4.2-1PGDG.rhel9.8.x86_64.rpm pgdg 1.4.2 30.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/sslutils_17-1.4.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 sslutils_17 sslutils_17-1.4.2-1PGDG.rhel9.7.x86_64.rpm pgdg 1.4.2 30.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/sslutils_17-1.4.2-1PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 17 sslutils_17 sslutils_17-1.4.1-4PGDG.rhel9.9.x86_64.rpm pgdg 1.4.1 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/sslutils_17-1.4.1-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 sslutils_17 sslutils_17-1.4.1-4PGDG.rhel9.8.x86_64.rpm pgdg 1.4.1 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/sslutils_17-1.4.1-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 sslutils_17 sslutils_17-1.4.1-4PGDG.rhel9.7.x86_64.rpm pgdg 1.4.1 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/sslutils_17-1.4.1-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 sslutils_17 sslutils_17-1.4-4PGDG.rhel9.8.x86_64.rpm pgdg 1.4 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/sslutils_17-1.4-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 sslutils_17 sslutils_17-1.4-1PGDG.rhel9.x86_64.rpm pgdg 1.4 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/sslutils_17-1.4-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 sslutils_17 sslutils_17-1.4.2-1PGSTY.el9.aarch64.rpm pigsty 1.4.2 55.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/sslutils_17-1.4.2-1PGSTY.el9.aarch64.rpm
 @ el9.aarch64 17 sslutils_17 sslutils_17-1.4.2-1PGDG.rhel9.9.aarch64.rpm pgdg 1.4.2 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/sslutils_17-1.4.2-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 sslutils_17 sslutils_17-1.4.2-1PGDG.rhel9.8.aarch64.rpm pgdg 1.4.2 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/sslutils_17-1.4.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 sslutils_17 sslutils_17-1.4.2-1PGDG.rhel9.7.aarch64.rpm pgdg 1.4.2 29.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/sslutils_17-1.4.2-1PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 17 sslutils_17 sslutils_17-1.4.1-4PGDG.rhel9.9.aarch64.rpm pgdg 1.4.1 26.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/sslutils_17-1.4.1-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 sslutils_17 sslutils_17-1.4.1-4PGDG.rhel9.8.aarch64.rpm pgdg 1.4.1 26.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/sslutils_17-1.4.1-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 sslutils_17 sslutils_17-1.4.1-4PGDG.rhel9.7.aarch64.rpm pgdg 1.4.1 26.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/sslutils_17-1.4.1-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 sslutils_17 sslutils_17-1.4-4PGDG.rhel9.8.aarch64.rpm pgdg 1.4 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/sslutils_17-1.4-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 sslutils_17 sslutils_17-1.4-1PGDG.rhel9.aarch64.rpm pgdg 1.4 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/sslutils_17-1.4-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 sslutils_17 sslutils_17-1.4.2-1PGSTY.el10.x86_64.rpm pigsty 1.4.2 58.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/sslutils_17-1.4.2-1PGSTY.el10.x86_64.rpm
 @ el10.x86_64 17 sslutils_17 sslutils_17-1.4.2-1PGDG.rhel10.3.x86_64.rpm pgdg 1.4.2 31.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/sslutils_17-1.4.2-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 sslutils_17 sslutils_17-1.4.2-1PGDG.rhel10.2.x86_64.rpm pgdg 1.4.2 31.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/sslutils_17-1.4.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 sslutils_17 sslutils_17-1.4.2-1PGDG.rhel10.1.x86_64.rpm pgdg 1.4.2 31.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/sslutils_17-1.4.2-1PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 17 sslutils_17 sslutils_17-1.4.1-4PGDG.rhel10.3.x86_64.rpm pgdg 1.4.1 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/sslutils_17-1.4.1-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 sslutils_17 sslutils_17-1.4.1-4PGDG.rhel10.2.x86_64.rpm pgdg 1.4.1 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/sslutils_17-1.4.1-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 sslutils_17 sslutils_17-1.4.1-4PGDG.rhel10.1.x86_64.rpm pgdg 1.4.1 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/sslutils_17-1.4.1-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 sslutils_17 sslutils_17-1.4-4PGDG.rhel10.2.x86_64.rpm pgdg 1.4 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/sslutils_17-1.4-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 sslutils_17 sslutils_17-1.4-2PGDG.rhel10.x86_64.rpm pgdg 1.4 25.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/sslutils_17-1.4-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 sslutils_17 sslutils_17-1.4.2-1PGSTY.el10.aarch64.rpm pigsty 1.4.2 56.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/sslutils_17-1.4.2-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 17 sslutils_17 sslutils_17-1.4.2-1PGDG.rhel10.3.aarch64.rpm pgdg 1.4.2 29.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/sslutils_17-1.4.2-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 sslutils_17 sslutils_17-1.4.2-1PGDG.rhel10.2.aarch64.rpm pgdg 1.4.2 29.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/sslutils_17-1.4.2-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 sslutils_17 sslutils_17-1.4.2-1PGDG.rhel10.1.aarch64.rpm pgdg 1.4.2 29.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/sslutils_17-1.4.2-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 sslutils_17 sslutils_17-1.4.1-4PGDG.rhel10.3.aarch64.rpm pgdg 1.4.1 27.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/sslutils_17-1.4.1-4PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 sslutils_17 sslutils_17-1.4.1-4PGDG.rhel10.2.aarch64.rpm pgdg 1.4.1 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/sslutils_17-1.4.1-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 sslutils_17 sslutils_17-1.4.1-4PGDG.rhel10.1.aarch64.rpm pgdg 1.4.1 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/sslutils_17-1.4.1-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 sslutils_17 sslutils_17-1.4-4PGDG.rhel10.2.aarch64.rpm pgdg 1.4 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/sslutils_17-1.4-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 sslutils_17 sslutils_17-1.4-2PGDG.rhel10.aarch64.rpm pgdg 1.4 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/sslutils_17-1.4-2PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 17 postgresql-17-sslutils postgresql-17-sslutils_1.4.2-1PGSTY~bookworm_amd64.deb pigsty 1.4.2 45.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/s/sslutils/postgresql-17-sslutils_1.4.2-1PGSTY~bookworm_amd64.deb
@@ -164,18 +220,38 @@ weight: 7410
 @ el8.aarch64 16 sslutils_16 sslutils_16-1.4-1PGDG.rhel8.aarch64.rpm pgdg 1.4 23.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/sslutils_16-1.4-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 sslutils_16 sslutils_16-1.4.2-1PGSTY.el9.x86_64.rpm pigsty 1.4.2 57.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/sslutils_16-1.4.2-1PGSTY.el9.x86_64.rpm
 @ el9.x86_64 16 sslutils_16 sslutils_16-1.4.2-1PGDG.rhel9.9.x86_64.rpm pgdg 1.4.2 30.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/sslutils_16-1.4.2-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 sslutils_16 sslutils_16-1.4.2-1PGDG.rhel9.8.x86_64.rpm pgdg 1.4.2 30.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/sslutils_16-1.4.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 sslutils_16 sslutils_16-1.4.2-1PGDG.rhel9.7.x86_64.rpm pgdg 1.4.2 30.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/sslutils_16-1.4.2-1PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 16 sslutils_16 sslutils_16-1.4.1-4PGDG.rhel9.9.x86_64.rpm pgdg 1.4.1 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/sslutils_16-1.4.1-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 sslutils_16 sslutils_16-1.4.1-4PGDG.rhel9.8.x86_64.rpm pgdg 1.4.1 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/sslutils_16-1.4.1-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 sslutils_16 sslutils_16-1.4.1-4PGDG.rhel9.7.x86_64.rpm pgdg 1.4.1 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/sslutils_16-1.4.1-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 sslutils_16 sslutils_16-1.4-4PGDG.rhel9.8.x86_64.rpm pgdg 1.4 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/sslutils_16-1.4-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 sslutils_16 sslutils_16-1.4-1PGDG.rhel9.x86_64.rpm pgdg 1.4 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/sslutils_16-1.4-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 sslutils_16 sslutils_16-1.4.2-1PGSTY.el9.aarch64.rpm pigsty 1.4.2 55.6KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/sslutils_16-1.4.2-1PGSTY.el9.aarch64.rpm
 @ el9.aarch64 16 sslutils_16 sslutils_16-1.4.2-1PGDG.rhel9.9.aarch64.rpm pgdg 1.4.2 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/sslutils_16-1.4.2-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 sslutils_16 sslutils_16-1.4.2-1PGDG.rhel9.8.aarch64.rpm pgdg 1.4.2 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/sslutils_16-1.4.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 sslutils_16 sslutils_16-1.4.2-1PGDG.rhel9.7.aarch64.rpm pgdg 1.4.2 29.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/sslutils_16-1.4.2-1PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 16 sslutils_16 sslutils_16-1.4.1-4PGDG.rhel9.9.aarch64.rpm pgdg 1.4.1 26.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/sslutils_16-1.4.1-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 sslutils_16 sslutils_16-1.4.1-4PGDG.rhel9.8.aarch64.rpm pgdg 1.4.1 26.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/sslutils_16-1.4.1-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 sslutils_16 sslutils_16-1.4.1-4PGDG.rhel9.7.aarch64.rpm pgdg 1.4.1 26.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/sslutils_16-1.4.1-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 sslutils_16 sslutils_16-1.4-4PGDG.rhel9.8.aarch64.rpm pgdg 1.4 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/sslutils_16-1.4-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 sslutils_16 sslutils_16-1.4-1PGDG.rhel9.aarch64.rpm pgdg 1.4 23.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/sslutils_16-1.4-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 sslutils_16 sslutils_16-1.4.2-1PGSTY.el10.x86_64.rpm pigsty 1.4.2 58.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/sslutils_16-1.4.2-1PGSTY.el10.x86_64.rpm
 @ el10.x86_64 16 sslutils_16 sslutils_16-1.4.2-1PGDG.rhel10.3.x86_64.rpm pgdg 1.4.2 31.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/sslutils_16-1.4.2-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 sslutils_16 sslutils_16-1.4.2-1PGDG.rhel10.2.x86_64.rpm pgdg 1.4.2 31.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/sslutils_16-1.4.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 sslutils_16 sslutils_16-1.4.2-1PGDG.rhel10.1.x86_64.rpm pgdg 1.4.2 31.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/sslutils_16-1.4.2-1PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 16 sslutils_16 sslutils_16-1.4.1-4PGDG.rhel10.3.x86_64.rpm pgdg 1.4.1 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/sslutils_16-1.4.1-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 sslutils_16 sslutils_16-1.4.1-4PGDG.rhel10.2.x86_64.rpm pgdg 1.4.1 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/sslutils_16-1.4.1-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 sslutils_16 sslutils_16-1.4.1-4PGDG.rhel10.1.x86_64.rpm pgdg 1.4.1 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/sslutils_16-1.4.1-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 sslutils_16 sslutils_16-1.4-4PGDG.rhel10.2.x86_64.rpm pgdg 1.4 25.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/sslutils_16-1.4-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 sslutils_16 sslutils_16-1.4-2PGDG.rhel10.x86_64.rpm pgdg 1.4 25.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/sslutils_16-1.4-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 sslutils_16 sslutils_16-1.4.2-1PGSTY.el10.aarch64.rpm pigsty 1.4.2 56.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/sslutils_16-1.4.2-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 16 sslutils_16 sslutils_16-1.4.2-1PGDG.rhel10.3.aarch64.rpm pgdg 1.4.2 29.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/sslutils_16-1.4.2-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 sslutils_16 sslutils_16-1.4.2-1PGDG.rhel10.2.aarch64.rpm pgdg 1.4.2 29.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/sslutils_16-1.4.2-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 sslutils_16 sslutils_16-1.4.2-1PGDG.rhel10.1.aarch64.rpm pgdg 1.4.2 29.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/sslutils_16-1.4.2-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 sslutils_16 sslutils_16-1.4.1-4PGDG.rhel10.3.aarch64.rpm pgdg 1.4.1 27.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/sslutils_16-1.4.1-4PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 sslutils_16 sslutils_16-1.4.1-4PGDG.rhel10.2.aarch64.rpm pgdg 1.4.1 27.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/sslutils_16-1.4.1-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 sslutils_16 sslutils_16-1.4.1-4PGDG.rhel10.1.aarch64.rpm pgdg 1.4.1 27.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/sslutils_16-1.4.1-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 sslutils_16 sslutils_16-1.4-4PGDG.rhel10.2.aarch64.rpm pgdg 1.4 24.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/sslutils_16-1.4-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 sslutils_16 sslutils_16-1.4-2PGDG.rhel10.aarch64.rpm pgdg 1.4 24.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/sslutils_16-1.4-2PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 16 postgresql-16-sslutils postgresql-16-sslutils_1.4.2-1PGSTY~bookworm_amd64.deb pigsty 1.4.2 45.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/s/sslutils/postgresql-16-sslutils_1.4.2-1PGSTY~bookworm_amd64.deb
@@ -197,18 +273,36 @@ weight: 7410
 @ el8.aarch64 15 sslutils_15 sslutils_15-1.4.1-4PGDG.rhel8.10.aarch64.rpm pgdg 1.4.1 26.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/sslutils_15-1.4.1-4PGDG.rhel8.10.aarch64.rpm
 @ el9.x86_64 15 sslutils_15 sslutils_15-1.4.2-1PGSTY.el9.x86_64.rpm pigsty 1.4.2 57.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/sslutils_15-1.4.2-1PGSTY.el9.x86_64.rpm
 @ el9.x86_64 15 sslutils_15 sslutils_15-1.4.2-1PGDG.rhel9.9.x86_64.rpm pgdg 1.4.2 30.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/sslutils_15-1.4.2-1PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 sslutils_15 sslutils_15-1.4.2-1PGDG.rhel9.8.x86_64.rpm pgdg 1.4.2 30.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/sslutils_15-1.4.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 sslutils_15 sslutils_15-1.4.2-1PGDG.rhel9.7.x86_64.rpm pgdg 1.4.2 30.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/sslutils_15-1.4.2-1PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 15 sslutils_15 sslutils_15-1.4.1-4PGDG.rhel9.9.x86_64.rpm pgdg 1.4.1 27.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/sslutils_15-1.4.1-4PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 sslutils_15 sslutils_15-1.4.1-4PGDG.rhel9.8.x86_64.rpm pgdg 1.4.1 27.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/sslutils_15-1.4.1-4PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 sslutils_15 sslutils_15-1.4.1-4PGDG.rhel9.7.x86_64.rpm pgdg 1.4.1 27.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/sslutils_15-1.4.1-4PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 sslutils_15 sslutils_15-1.4-4PGDG.rhel9.8.x86_64.rpm pgdg 1.4 24.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/sslutils_15-1.4-4PGDG.rhel9.8.x86_64.rpm
 @ el9.aarch64 15 sslutils_15 sslutils_15-1.4.2-1PGSTY.el9.aarch64.rpm pigsty 1.4.2 55.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/sslutils_15-1.4.2-1PGSTY.el9.aarch64.rpm
 @ el9.aarch64 15 sslutils_15 sslutils_15-1.4.2-1PGDG.rhel9.9.aarch64.rpm pgdg 1.4.2 29.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/sslutils_15-1.4.2-1PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 sslutils_15 sslutils_15-1.4.2-1PGDG.rhel9.8.aarch64.rpm pgdg 1.4.2 29.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/sslutils_15-1.4.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 sslutils_15 sslutils_15-1.4.2-1PGDG.rhel9.7.aarch64.rpm pgdg 1.4.2 29.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/sslutils_15-1.4.2-1PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 15 sslutils_15 sslutils_15-1.4.1-4PGDG.rhel9.9.aarch64.rpm pgdg 1.4.1 26.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/sslutils_15-1.4.1-4PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 sslutils_15 sslutils_15-1.4.1-4PGDG.rhel9.8.aarch64.rpm pgdg 1.4.1 26.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/sslutils_15-1.4.1-4PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 sslutils_15 sslutils_15-1.4.1-4PGDG.rhel9.7.aarch64.rpm pgdg 1.4.1 26.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/sslutils_15-1.4.1-4PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 sslutils_15 sslutils_15-1.4-4PGDG.rhel9.8.aarch64.rpm pgdg 1.4 23.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/sslutils_15-1.4-4PGDG.rhel9.8.aarch64.rpm
 @ el10.x86_64 15 sslutils_15 sslutils_15-1.4.2-1PGSTY.el10.x86_64.rpm pigsty 1.4.2 58.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/sslutils_15-1.4.2-1PGSTY.el10.x86_64.rpm
 @ el10.x86_64 15 sslutils_15 sslutils_15-1.4.2-1PGDG.rhel10.3.x86_64.rpm pgdg 1.4.2 31.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/sslutils_15-1.4.2-1PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 sslutils_15 sslutils_15-1.4.2-1PGDG.rhel10.2.x86_64.rpm pgdg 1.4.2 31.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/sslutils_15-1.4.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 sslutils_15 sslutils_15-1.4.2-1PGDG.rhel10.1.x86_64.rpm pgdg 1.4.2 31.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/sslutils_15-1.4.2-1PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 15 sslutils_15 sslutils_15-1.4.1-4PGDG.rhel10.3.x86_64.rpm pgdg 1.4.1 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/sslutils_15-1.4.1-4PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 sslutils_15 sslutils_15-1.4.1-4PGDG.rhel10.2.x86_64.rpm pgdg 1.4.1 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/sslutils_15-1.4.1-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 sslutils_15 sslutils_15-1.4.1-4PGDG.rhel10.1.x86_64.rpm pgdg 1.4.1 29.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/sslutils_15-1.4.1-4PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 sslutils_15 sslutils_15-1.4-4PGDG.rhel10.2.x86_64.rpm pgdg 1.4 25.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/sslutils_15-1.4-4PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 sslutils_15 sslutils_15-1.4-2PGDG.rhel10.x86_64.rpm pgdg 1.4 25.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/sslutils_15-1.4-2PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 sslutils_15 sslutils_15-1.4.2-1PGSTY.el10.aarch64.rpm pigsty 1.4.2 56.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/sslutils_15-1.4.2-1PGSTY.el10.aarch64.rpm
 @ el10.aarch64 15 sslutils_15 sslutils_15-1.4.2-1PGDG.rhel10.3.aarch64.rpm pgdg 1.4.2 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/sslutils_15-1.4.2-1PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 sslutils_15 sslutils_15-1.4.2-1PGDG.rhel10.2.aarch64.rpm pgdg 1.4.2 30.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/sslutils_15-1.4.2-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 sslutils_15 sslutils_15-1.4.2-1PGDG.rhel10.1.aarch64.rpm pgdg 1.4.2 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/sslutils_15-1.4.2-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 sslutils_15 sslutils_15-1.4.1-4PGDG.rhel10.3.aarch64.rpm pgdg 1.4.1 27.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/sslutils_15-1.4.1-4PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 sslutils_15 sslutils_15-1.4.1-4PGDG.rhel10.2.aarch64.rpm pgdg 1.4.1 27.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/sslutils_15-1.4.1-4PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 sslutils_15 sslutils_15-1.4.1-4PGDG.rhel10.1.aarch64.rpm pgdg 1.4.1 27.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/sslutils_15-1.4.1-4PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 sslutils_15 sslutils_15-1.4-4PGDG.rhel10.2.aarch64.rpm pgdg 1.4 24.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/sslutils_15-1.4-4PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 sslutils_15 sslutils_15-1.4-2PGDG.rhel10.aarch64.rpm pgdg 1.4 24.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/sslutils_15-1.4-2PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 15 postgresql-15-sslutils postgresql-15-sslutils_1.4.2-1PGSTY~bookworm_amd64.deb pigsty 1.4.2 45.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/s/sslutils/postgresql-15-sslutils_1.4.2-1PGSTY~bookworm_amd64.deb
@@ -274,7 +368,7 @@ apt install -y postgresql-15-sslutils   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION sslutils;
+CREATE EXTENSION "sslutils";
 ```
 
 ## 用法

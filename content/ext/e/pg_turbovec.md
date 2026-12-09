@@ -11,10 +11,10 @@ weight: 1980
     <div class="ext-card__title">https://codeberg.org/gregburd/pg_turbovec</div>
     <div class="ext-card__desc">https://codeberg.org/gregburd/pg_turbovec</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_turbovec-2.16.4.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_turbovec-2.17.1.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">pg_turbovec-2.16.4.tar.gz</div>
-    <div class="ext-card__desc">pg_turbovec-2.16.4.tar.gz</div>
+    <div class="ext-card__title">pg_turbovec-2.17.1.tar.gz</div>
+    <div class="ext-card__desc">pg_turbovec-2.17.1.tar.gz</div>
   </a>
 </div>
 
@@ -25,7 +25,7 @@ weight: 1980
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`pg_turbovec`**](/ext/e/pg_turbovec) | `2.16.4` | <a class="ext-badge ext-badge--cate rag" href="/ext/cate/rag">RAG</a> | <a class="ext-badge ext-badge--license apache20" href="/ext/license#apache20">Apache-2.0</a> | <a class="ext-badge ext-badge--lang rust" href="/ext/language#rust">Rust</a> |
+| [**`pg_turbovec`**](/ext/e/pg_turbovec) | `2.17.1` | <a class="ext-badge ext-badge--cate rag" href="/ext/cate/rag">RAG</a> | <a class="ext-badge ext-badge--license apache20" href="/ext/license#apache20">Apache-2.0</a> | <a class="ext-badge ext-badge--lang rust" href="/ext/language#rust">Rust</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -45,108 +45,108 @@ weight: 1980
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#rag) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.16.4` | {{< pgvers "19,18,17,16,15" >}} | `pg_turbovec` | - |
-| [**RPM**](/ext/rpm#rag) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.16.4` | {{< pgvers "19,18,17,16,15" >}} | `pg_turbovec_$v` | - |
-| [**DEB**](/ext/deb#rag) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.16.4` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-turbovec` | - |
+| [**EXT**](/ext/list#rag) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.17.1` | {{< pgvers "19,18,17,16,15" >}} | `pg_turbovec` | - |
+| [**RPM**](/ext/rpm#rag) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.17.1` | {{< pgvers "19,18,17,16,15" >}} | `pg_turbovec_$v` | - |
+| [**DEB**](/ext/deb#rag) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.17.1` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-turbovec` | - |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
 | **OS / PG** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 2.15.0 1 | AVAIL PIGSTY 2.15.0 1 | AVAIL PIGSTY 2.15.0 1 | AVAIL PIGSTY 2.15.0 1 |
-| el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 2.15.0 1 | AVAIL PIGSTY 2.15.0 1 | AVAIL PIGSTY 2.15.0 1 | AVAIL PIGSTY 2.15.0 1 |
-| el9.x86_64 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 |
-| el9.aarch64 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 |
-| el10.x86_64 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 |
-| el10.aarch64 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 |
-| d12.x86_64 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 |
-| d12.aarch64 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 |
-| d13.x86_64 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 |
-| d13.aarch64 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 |
-| u22.x86_64 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 |
-| u22.aarch64 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 |
-| u24.x86_64 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 |
-| u24.aarch64 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 |
-| u26.x86_64 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 |
-| u26.aarch64 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 | AVAIL PIGSTY 2.16.4 1 |
-@ el9.x86_64 19 pg_turbovec_19 pg_turbovec_19-2.16.4-1PGSTY.el9.x86_64.rpm pigsty 2.16.4 1.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_turbovec_19-2.16.4-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 19 pg_turbovec_19 pg_turbovec_19-2.16.4-1PGSTY.el9.aarch64.rpm pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_turbovec_19-2.16.4-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 19 pg_turbovec_19 pg_turbovec_19-2.16.4-1PGSTY.el10.x86_64.rpm pigsty 2.16.4 1.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_turbovec_19-2.16.4-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 19 pg_turbovec_19 pg_turbovec_19-2.16.4-1PGSTY.el10.aarch64.rpm pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_turbovec_19-2.16.4-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 19 postgresql-19-pg-turbovec postgresql-19-pg-turbovec_2.16.4-1PGSTY~bookworm_amd64.deb pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.16.4-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 19 postgresql-19-pg-turbovec postgresql-19-pg-turbovec_2.16.4-1PGSTY~bookworm_arm64.deb pigsty 2.16.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.16.4-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 19 postgresql-19-pg-turbovec postgresql-19-pg-turbovec_2.16.4-1PGSTY~trixie_amd64.deb pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.16.4-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 19 postgresql-19-pg-turbovec postgresql-19-pg-turbovec_2.16.4-1PGSTY~trixie_arm64.deb pigsty 2.16.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.16.4-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 19 postgresql-19-pg-turbovec postgresql-19-pg-turbovec_2.16.4-1PGSTY~jammy_amd64.deb pigsty 2.16.4 1.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.16.4-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 19 postgresql-19-pg-turbovec postgresql-19-pg-turbovec_2.16.4-1PGSTY~jammy_arm64.deb pigsty 2.16.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.16.4-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 19 postgresql-19-pg-turbovec postgresql-19-pg-turbovec_2.16.4-1PGSTY~noble_amd64.deb pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.16.4-1PGSTY~noble_amd64.deb
-@ u24.aarch64 19 postgresql-19-pg-turbovec postgresql-19-pg-turbovec_2.16.4-1PGSTY~noble_arm64.deb pigsty 2.16.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.16.4-1PGSTY~noble_arm64.deb
-@ u26.x86_64 19 postgresql-19-pg-turbovec postgresql-19-pg-turbovec_2.16.4-1PGSTY~resolute_amd64.deb pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.16.4-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 19 postgresql-19-pg-turbovec postgresql-19-pg-turbovec_2.16.4-1PGSTY~resolute_arm64.deb pigsty 2.16.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.16.4-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 18 pg_turbovec_18 pg_turbovec_18-2.15.0-1PGSTY.el8.x86_64.rpm pigsty 2.15.0 2.1MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_turbovec_18-2.15.0-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 18 pg_turbovec_18 pg_turbovec_18-2.15.0-1PGSTY.el8.aarch64.rpm pigsty 2.15.0 1.7MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_turbovec_18-2.15.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_turbovec_18 pg_turbovec_18-2.16.4-1PGSTY.el9.x86_64.rpm pigsty 2.16.4 1.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_turbovec_18-2.16.4-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_turbovec_18 pg_turbovec_18-2.16.4-1PGSTY.el9.aarch64.rpm pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_turbovec_18-2.16.4-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_turbovec_18 pg_turbovec_18-2.16.4-1PGSTY.el10.x86_64.rpm pigsty 2.16.4 1.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_turbovec_18-2.16.4-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_turbovec_18 pg_turbovec_18-2.16.4-1PGSTY.el10.aarch64.rpm pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_turbovec_18-2.16.4-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-turbovec postgresql-18-pg-turbovec_2.16.4-1PGSTY~bookworm_amd64.deb pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.16.4-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-turbovec postgresql-18-pg-turbovec_2.16.4-1PGSTY~bookworm_arm64.deb pigsty 2.16.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.16.4-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-turbovec postgresql-18-pg-turbovec_2.16.4-1PGSTY~trixie_amd64.deb pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.16.4-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-turbovec postgresql-18-pg-turbovec_2.16.4-1PGSTY~trixie_arm64.deb pigsty 2.16.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.16.4-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-turbovec postgresql-18-pg-turbovec_2.16.4-1PGSTY~jammy_amd64.deb pigsty 2.16.4 1.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.16.4-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-turbovec postgresql-18-pg-turbovec_2.16.4-1PGSTY~jammy_arm64.deb pigsty 2.16.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.16.4-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-turbovec postgresql-18-pg-turbovec_2.16.4-1PGSTY~noble_amd64.deb pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.16.4-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-turbovec postgresql-18-pg-turbovec_2.16.4-1PGSTY~noble_arm64.deb pigsty 2.16.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.16.4-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-turbovec postgresql-18-pg-turbovec_2.16.4-1PGSTY~resolute_amd64.deb pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.16.4-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-turbovec postgresql-18-pg-turbovec_2.16.4-1PGSTY~resolute_arm64.deb pigsty 2.16.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.16.4-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 17 pg_turbovec_17 pg_turbovec_17-2.15.0-1PGSTY.el8.x86_64.rpm pigsty 2.15.0 2.1MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_turbovec_17-2.15.0-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 17 pg_turbovec_17 pg_turbovec_17-2.15.0-1PGSTY.el8.aarch64.rpm pigsty 2.15.0 1.7MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_turbovec_17-2.15.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_turbovec_17 pg_turbovec_17-2.16.4-1PGSTY.el9.x86_64.rpm pigsty 2.16.4 1.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_turbovec_17-2.16.4-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_turbovec_17 pg_turbovec_17-2.16.4-1PGSTY.el9.aarch64.rpm pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_turbovec_17-2.16.4-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_turbovec_17 pg_turbovec_17-2.16.4-1PGSTY.el10.x86_64.rpm pigsty 2.16.4 1.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_turbovec_17-2.16.4-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_turbovec_17 pg_turbovec_17-2.16.4-1PGSTY.el10.aarch64.rpm pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_turbovec_17-2.16.4-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-turbovec postgresql-17-pg-turbovec_2.16.4-1PGSTY~bookworm_amd64.deb pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.16.4-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-turbovec postgresql-17-pg-turbovec_2.16.4-1PGSTY~bookworm_arm64.deb pigsty 2.16.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.16.4-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-turbovec postgresql-17-pg-turbovec_2.16.4-1PGSTY~trixie_amd64.deb pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.16.4-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-turbovec postgresql-17-pg-turbovec_2.16.4-1PGSTY~trixie_arm64.deb pigsty 2.16.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.16.4-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-turbovec postgresql-17-pg-turbovec_2.16.4-1PGSTY~jammy_amd64.deb pigsty 2.16.4 1.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.16.4-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-turbovec postgresql-17-pg-turbovec_2.16.4-1PGSTY~jammy_arm64.deb pigsty 2.16.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.16.4-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-turbovec postgresql-17-pg-turbovec_2.16.4-1PGSTY~noble_amd64.deb pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.16.4-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-turbovec postgresql-17-pg-turbovec_2.16.4-1PGSTY~noble_arm64.deb pigsty 2.16.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.16.4-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-turbovec postgresql-17-pg-turbovec_2.16.4-1PGSTY~resolute_amd64.deb pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.16.4-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-turbovec postgresql-17-pg-turbovec_2.16.4-1PGSTY~resolute_arm64.deb pigsty 2.16.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.16.4-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 16 pg_turbovec_16 pg_turbovec_16-2.15.0-1PGSTY.el8.x86_64.rpm pigsty 2.15.0 2.1MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_turbovec_16-2.15.0-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 16 pg_turbovec_16 pg_turbovec_16-2.15.0-1PGSTY.el8.aarch64.rpm pigsty 2.15.0 1.7MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_turbovec_16-2.15.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_turbovec_16 pg_turbovec_16-2.16.4-1PGSTY.el9.x86_64.rpm pigsty 2.16.4 1.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_turbovec_16-2.16.4-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_turbovec_16 pg_turbovec_16-2.16.4-1PGSTY.el9.aarch64.rpm pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_turbovec_16-2.16.4-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_turbovec_16 pg_turbovec_16-2.16.4-1PGSTY.el10.x86_64.rpm pigsty 2.16.4 1.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_turbovec_16-2.16.4-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_turbovec_16 pg_turbovec_16-2.16.4-1PGSTY.el10.aarch64.rpm pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_turbovec_16-2.16.4-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-turbovec postgresql-16-pg-turbovec_2.16.4-1PGSTY~bookworm_amd64.deb pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.16.4-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-turbovec postgresql-16-pg-turbovec_2.16.4-1PGSTY~bookworm_arm64.deb pigsty 2.16.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.16.4-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-turbovec postgresql-16-pg-turbovec_2.16.4-1PGSTY~trixie_amd64.deb pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.16.4-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-turbovec postgresql-16-pg-turbovec_2.16.4-1PGSTY~trixie_arm64.deb pigsty 2.16.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.16.4-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-turbovec postgresql-16-pg-turbovec_2.16.4-1PGSTY~jammy_amd64.deb pigsty 2.16.4 1.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.16.4-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-turbovec postgresql-16-pg-turbovec_2.16.4-1PGSTY~jammy_arm64.deb pigsty 2.16.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.16.4-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-turbovec postgresql-16-pg-turbovec_2.16.4-1PGSTY~noble_amd64.deb pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.16.4-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-turbovec postgresql-16-pg-turbovec_2.16.4-1PGSTY~noble_arm64.deb pigsty 2.16.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.16.4-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-turbovec postgresql-16-pg-turbovec_2.16.4-1PGSTY~resolute_amd64.deb pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.16.4-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-turbovec postgresql-16-pg-turbovec_2.16.4-1PGSTY~resolute_arm64.deb pigsty 2.16.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.16.4-1PGSTY~resolute_arm64.deb
-@ el8.x86_64 15 pg_turbovec_15 pg_turbovec_15-2.15.0-1PGSTY.el8.x86_64.rpm pigsty 2.15.0 2.1MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_turbovec_15-2.15.0-1PGSTY.el8.x86_64.rpm
-@ el8.aarch64 15 pg_turbovec_15 pg_turbovec_15-2.15.0-1PGSTY.el8.aarch64.rpm pigsty 2.15.0 1.7MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_turbovec_15-2.15.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_turbovec_15 pg_turbovec_15-2.16.4-1PGSTY.el9.x86_64.rpm pigsty 2.16.4 1.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_turbovec_15-2.16.4-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_turbovec_15 pg_turbovec_15-2.16.4-1PGSTY.el9.aarch64.rpm pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_turbovec_15-2.16.4-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_turbovec_15 pg_turbovec_15-2.16.4-1PGSTY.el10.x86_64.rpm pigsty 2.16.4 1.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_turbovec_15-2.16.4-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_turbovec_15 pg_turbovec_15-2.16.4-1PGSTY.el10.aarch64.rpm pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_turbovec_15-2.16.4-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pg-turbovec postgresql-15-pg-turbovec_2.16.4-1PGSTY~bookworm_amd64.deb pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.16.4-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pg-turbovec postgresql-15-pg-turbovec_2.16.4-1PGSTY~bookworm_arm64.deb pigsty 2.16.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.16.4-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pg-turbovec postgresql-15-pg-turbovec_2.16.4-1PGSTY~trixie_amd64.deb pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.16.4-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pg-turbovec postgresql-15-pg-turbovec_2.16.4-1PGSTY~trixie_arm64.deb pigsty 2.16.4 1.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.16.4-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pg-turbovec postgresql-15-pg-turbovec_2.16.4-1PGSTY~jammy_amd64.deb pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.16.4-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pg-turbovec postgresql-15-pg-turbovec_2.16.4-1PGSTY~jammy_arm64.deb pigsty 2.16.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.16.4-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pg-turbovec postgresql-15-pg-turbovec_2.16.4-1PGSTY~noble_amd64.deb pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.16.4-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pg-turbovec postgresql-15-pg-turbovec_2.16.4-1PGSTY~noble_arm64.deb pigsty 2.16.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.16.4-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pg-turbovec postgresql-15-pg-turbovec_2.16.4-1PGSTY~resolute_amd64.deb pigsty 2.16.4 1.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.16.4-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pg-turbovec postgresql-15-pg-turbovec_2.16.4-1PGSTY~resolute_arm64.deb pigsty 2.16.4 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.16.4-1PGSTY~resolute_arm64.deb
+| el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 |
+| el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 |
+| el9.x86_64 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 |
+| el9.aarch64 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 |
+| el10.x86_64 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 |
+| el10.aarch64 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 |
+| d12.x86_64 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 |
+| d12.aarch64 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 |
+| d13.x86_64 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 |
+| d13.aarch64 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 |
+| u22.x86_64 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 |
+| u22.aarch64 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 |
+| u24.x86_64 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 |
+| u24.aarch64 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 |
+| u26.x86_64 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 |
+| u26.aarch64 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 |
+@ el9.x86_64 19 pg_turbovec_19 pg_turbovec_19-2.17.1-1PGSTY.el9.x86_64.rpm pigsty 2.17.1 1.9MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_turbovec_19-2.17.1-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_turbovec_19 pg_turbovec_19-2.17.1-1PGSTY.el9.aarch64.rpm pigsty 2.17.1 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_turbovec_19-2.17.1-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_turbovec_19 pg_turbovec_19-2.17.1-1PGSTY.el10.x86_64.rpm pigsty 2.17.1 1.9MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_turbovec_19-2.17.1-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_turbovec_19 pg_turbovec_19-2.17.1-1PGSTY.el10.aarch64.rpm pigsty 2.17.1 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_turbovec_19-2.17.1-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-turbovec postgresql-19-pg-turbovec_2.17.1-1PGSTY~bookworm_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.17.1-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-turbovec postgresql-19-pg-turbovec_2.17.1-1PGSTY~bookworm_arm64.deb pigsty 2.17.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.17.1-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-turbovec postgresql-19-pg-turbovec_2.17.1-1PGSTY~trixie_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.17.1-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-turbovec postgresql-19-pg-turbovec_2.17.1-1PGSTY~trixie_arm64.deb pigsty 2.17.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.17.1-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-turbovec postgresql-19-pg-turbovec_2.17.1-1PGSTY~jammy_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.17.1-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-turbovec postgresql-19-pg-turbovec_2.17.1-1PGSTY~jammy_arm64.deb pigsty 2.17.1 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.17.1-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-turbovec postgresql-19-pg-turbovec_2.17.1-1PGSTY~noble_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.17.1-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-turbovec postgresql-19-pg-turbovec_2.17.1-1PGSTY~noble_arm64.deb pigsty 2.17.1 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.17.1-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-turbovec postgresql-19-pg-turbovec_2.17.1-1PGSTY~resolute_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.17.1-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-turbovec postgresql-19-pg-turbovec_2.17.1-1PGSTY~resolute_arm64.deb pigsty 2.17.1 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.17.1-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 18 pg_turbovec_18 pg_turbovec_18-2.17.1-1PGSTY.el8.x86_64.rpm pigsty 2.17.1 1.8MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_turbovec_18-2.17.1-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 18 pg_turbovec_18 pg_turbovec_18-2.17.1-1PGSTY.el8.aarch64.rpm pigsty 2.17.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_turbovec_18-2.17.1-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 18 pg_turbovec_18 pg_turbovec_18-2.17.1-1PGSTY.el9.x86_64.rpm pigsty 2.17.1 1.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_turbovec_18-2.17.1-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_turbovec_18 pg_turbovec_18-2.17.1-1PGSTY.el9.aarch64.rpm pigsty 2.17.1 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_turbovec_18-2.17.1-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_turbovec_18 pg_turbovec_18-2.17.1-1PGSTY.el10.x86_64.rpm pigsty 2.17.1 1.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_turbovec_18-2.17.1-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_turbovec_18 pg_turbovec_18-2.17.1-1PGSTY.el10.aarch64.rpm pigsty 2.17.1 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_turbovec_18-2.17.1-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-turbovec postgresql-18-pg-turbovec_2.17.1-1PGSTY~bookworm_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.17.1-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-turbovec postgresql-18-pg-turbovec_2.17.1-1PGSTY~bookworm_arm64.deb pigsty 2.17.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.17.1-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-turbovec postgresql-18-pg-turbovec_2.17.1-1PGSTY~trixie_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.17.1-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-turbovec postgresql-18-pg-turbovec_2.17.1-1PGSTY~trixie_arm64.deb pigsty 2.17.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.17.1-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-turbovec postgresql-18-pg-turbovec_2.17.1-1PGSTY~jammy_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.17.1-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-turbovec postgresql-18-pg-turbovec_2.17.1-1PGSTY~jammy_arm64.deb pigsty 2.17.1 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.17.1-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-turbovec postgresql-18-pg-turbovec_2.17.1-1PGSTY~noble_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.17.1-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-turbovec postgresql-18-pg-turbovec_2.17.1-1PGSTY~noble_arm64.deb pigsty 2.17.1 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.17.1-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-turbovec postgresql-18-pg-turbovec_2.17.1-1PGSTY~resolute_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.17.1-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-turbovec postgresql-18-pg-turbovec_2.17.1-1PGSTY~resolute_arm64.deb pigsty 2.17.1 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.17.1-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 17 pg_turbovec_17 pg_turbovec_17-2.17.1-1PGSTY.el8.x86_64.rpm pigsty 2.17.1 1.8MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_turbovec_17-2.17.1-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 17 pg_turbovec_17 pg_turbovec_17-2.17.1-1PGSTY.el8.aarch64.rpm pigsty 2.17.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_turbovec_17-2.17.1-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 17 pg_turbovec_17 pg_turbovec_17-2.17.1-1PGSTY.el9.x86_64.rpm pigsty 2.17.1 1.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_turbovec_17-2.17.1-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_turbovec_17 pg_turbovec_17-2.17.1-1PGSTY.el9.aarch64.rpm pigsty 2.17.1 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_turbovec_17-2.17.1-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_turbovec_17 pg_turbovec_17-2.17.1-1PGSTY.el10.x86_64.rpm pigsty 2.17.1 1.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_turbovec_17-2.17.1-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_turbovec_17 pg_turbovec_17-2.17.1-1PGSTY.el10.aarch64.rpm pigsty 2.17.1 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_turbovec_17-2.17.1-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-turbovec postgresql-17-pg-turbovec_2.17.1-1PGSTY~bookworm_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.17.1-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-turbovec postgresql-17-pg-turbovec_2.17.1-1PGSTY~bookworm_arm64.deb pigsty 2.17.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.17.1-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-turbovec postgresql-17-pg-turbovec_2.17.1-1PGSTY~trixie_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.17.1-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-turbovec postgresql-17-pg-turbovec_2.17.1-1PGSTY~trixie_arm64.deb pigsty 2.17.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.17.1-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-turbovec postgresql-17-pg-turbovec_2.17.1-1PGSTY~jammy_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.17.1-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-turbovec postgresql-17-pg-turbovec_2.17.1-1PGSTY~jammy_arm64.deb pigsty 2.17.1 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.17.1-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-turbovec postgresql-17-pg-turbovec_2.17.1-1PGSTY~noble_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.17.1-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-turbovec postgresql-17-pg-turbovec_2.17.1-1PGSTY~noble_arm64.deb pigsty 2.17.1 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.17.1-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-turbovec postgresql-17-pg-turbovec_2.17.1-1PGSTY~resolute_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.17.1-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-turbovec postgresql-17-pg-turbovec_2.17.1-1PGSTY~resolute_arm64.deb pigsty 2.17.1 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.17.1-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 16 pg_turbovec_16 pg_turbovec_16-2.17.1-1PGSTY.el8.x86_64.rpm pigsty 2.17.1 1.8MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_turbovec_16-2.17.1-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 16 pg_turbovec_16 pg_turbovec_16-2.17.1-1PGSTY.el8.aarch64.rpm pigsty 2.17.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_turbovec_16-2.17.1-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 16 pg_turbovec_16 pg_turbovec_16-2.17.1-1PGSTY.el9.x86_64.rpm pigsty 2.17.1 1.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_turbovec_16-2.17.1-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_turbovec_16 pg_turbovec_16-2.17.1-1PGSTY.el9.aarch64.rpm pigsty 2.17.1 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_turbovec_16-2.17.1-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_turbovec_16 pg_turbovec_16-2.17.1-1PGSTY.el10.x86_64.rpm pigsty 2.17.1 1.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_turbovec_16-2.17.1-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_turbovec_16 pg_turbovec_16-2.17.1-1PGSTY.el10.aarch64.rpm pigsty 2.17.1 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_turbovec_16-2.17.1-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-turbovec postgresql-16-pg-turbovec_2.17.1-1PGSTY~bookworm_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.17.1-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-turbovec postgresql-16-pg-turbovec_2.17.1-1PGSTY~bookworm_arm64.deb pigsty 2.17.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.17.1-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-turbovec postgresql-16-pg-turbovec_2.17.1-1PGSTY~trixie_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.17.1-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-turbovec postgresql-16-pg-turbovec_2.17.1-1PGSTY~trixie_arm64.deb pigsty 2.17.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.17.1-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-turbovec postgresql-16-pg-turbovec_2.17.1-1PGSTY~jammy_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.17.1-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-turbovec postgresql-16-pg-turbovec_2.17.1-1PGSTY~jammy_arm64.deb pigsty 2.17.1 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.17.1-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-turbovec postgresql-16-pg-turbovec_2.17.1-1PGSTY~noble_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.17.1-1PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-turbovec postgresql-16-pg-turbovec_2.17.1-1PGSTY~noble_arm64.deb pigsty 2.17.1 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.17.1-1PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-turbovec postgresql-16-pg-turbovec_2.17.1-1PGSTY~resolute_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.17.1-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-turbovec postgresql-16-pg-turbovec_2.17.1-1PGSTY~resolute_arm64.deb pigsty 2.17.1 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.17.1-1PGSTY~resolute_arm64.deb
+@ el8.x86_64 15 pg_turbovec_15 pg_turbovec_15-2.17.1-1PGSTY.el8.x86_64.rpm pigsty 2.17.1 1.8MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_turbovec_15-2.17.1-1PGSTY.el8.x86_64.rpm
+@ el8.aarch64 15 pg_turbovec_15 pg_turbovec_15-2.17.1-1PGSTY.el8.aarch64.rpm pigsty 2.17.1 1.5MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_turbovec_15-2.17.1-1PGSTY.el8.aarch64.rpm
+@ el9.x86_64 15 pg_turbovec_15 pg_turbovec_15-2.17.1-1PGSTY.el9.x86_64.rpm pigsty 2.17.1 1.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_turbovec_15-2.17.1-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_turbovec_15 pg_turbovec_15-2.17.1-1PGSTY.el9.aarch64.rpm pigsty 2.17.1 1.6MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_turbovec_15-2.17.1-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_turbovec_15 pg_turbovec_15-2.17.1-1PGSTY.el10.x86_64.rpm pigsty 2.17.1 1.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_turbovec_15-2.17.1-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_turbovec_15 pg_turbovec_15-2.17.1-1PGSTY.el10.aarch64.rpm pigsty 2.17.1 1.6MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_turbovec_15-2.17.1-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pg-turbovec postgresql-15-pg-turbovec_2.17.1-1PGSTY~bookworm_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.17.1-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-turbovec postgresql-15-pg-turbovec_2.17.1-1PGSTY~bookworm_arm64.deb pigsty 2.17.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.17.1-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-turbovec postgresql-15-pg-turbovec_2.17.1-1PGSTY~trixie_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.17.1-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-turbovec postgresql-15-pg-turbovec_2.17.1-1PGSTY~trixie_arm64.deb pigsty 2.17.1 1.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.17.1-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-turbovec postgresql-15-pg-turbovec_2.17.1-1PGSTY~jammy_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.17.1-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-turbovec postgresql-15-pg-turbovec_2.17.1-1PGSTY~jammy_arm64.deb pigsty 2.17.1 1.4MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.17.1-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-turbovec postgresql-15-pg-turbovec_2.17.1-1PGSTY~noble_amd64.deb pigsty 2.17.1 1.7MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.17.1-1PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-turbovec postgresql-15-pg-turbovec_2.17.1-1PGSTY~noble_arm64.deb pigsty 2.17.1 1.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.17.1-1PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-turbovec postgresql-15-pg-turbovec_2.17.1-1PGSTY~resolute_amd64.deb pigsty 2.17.1 1.6MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.17.1-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-turbovec postgresql-15-pg-turbovec_2.17.1-1PGSTY~resolute_arm64.deb pigsty 2.17.1 1.4MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.17.1-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -200,16 +200,22 @@ apt install -y postgresql-15-pg-turbovec   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_turbovec;
+CREATE EXTENSION "pg_turbovec";
 ```
 
 ## 用法
 
 来源：
 
-- [2.16.4 变更日志](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.16.4/CHANGELOG.md)
-- [2.16.4 控制文件](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.16.4/pg_turbovec.control)
-- [2.16.4 README](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.16.4/README.md)
+- [CHANGELOG.md](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.17.1/CHANGELOG.md)
+- [pg_turbovec.control](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.17.1/pg_turbovec.control)
+- [Cargo.toml](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.17.1/Cargo.toml)
+- [2.17.0 filtering](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.17.0/docs/FILTERING.md)
+
+
+- [2.17.0 变更日志](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.17.0/CHANGELOG.md)
+- [2.17.0 控制文件](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.17.0/pg_turbovec.control)
+- [2.17.0 README](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.17.0/README.md)
 - [Threads per query](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.16.0/docs/PRODUCTION.md)
 - [v2.16.0 README](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.16.0/README.md)
 - [v2.16.0 变更日志](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.16.0/CHANGELOG.md)
@@ -217,7 +223,7 @@ CREATE EXTENSION pg_turbovec;
 - [控制文件](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.16.0/pg_turbovec.control)
 - [过滤指南](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.16.0/docs/FILTERING.md)
 
-`pg_turbovec` 2.16.4 提供 `turbovec.vector` 类型和紧凑向量索引，并用堆中的原始向量对候选项重新排序。平坦搜索扫描量化编码，IVF 则进一步只搜索选定的单元；除非候选集覆盖所有真实近邻，两者都属于近似搜索。**任何 1.x 索引升级到 2.x 都必须重建。**
+`pg_turbovec` 2.17.1 提供 `turbovec.vector` 类型和紧凑向量索引，并用堆中的原始向量对候选项重新排序。平坦搜索扫描量化编码，IVF 则进一步只搜索选定的单元；除非候选集覆盖所有真实近邻，两者都属于近似搜索。**任何 1.x 索引升级到 2.x 都必须重建。**
 
 ### 创建和查询向量
 
@@ -348,3 +354,13 @@ WHERE a.amname = 'turbovec';
 ### 2.16.4 的事务正确性修复
 
 2.16.4 修复保存点回滚后索引遗漏行、其他会话提交后仍读取旧索引内容，以及无日志索引的崩溃初始化问题。此次升级无需因格式变化重建索引，但不会自动修复已遗漏的行。曾发生相关保存点回滚或捕获 PL/pgSQL 异常时，应按上游步骤先执行 VACUUM 再核对计数，存在遗漏则执行 REINDEX。
+
+### 2.17.0：过滤列与可取消构建
+
+新索引可在向量列后添加一个普通过滤列。等值过滤可使用该列上有效、非部分、非表达式且排序规则与操作符族匹配的 B-tree。过滤值不存入向量索引。匹配数不超过 `turbovec.filter_exact_max`（默认 1024）时，会对所有匹配项计算距离并精确重排；更大的集合用于限制近似搜索。没有合适的 B-tree，或超过 `turbovec.filter_max_matches`（默认 1000000）时，扫描改为后过滤，可能返回较少行。`turbovec.last_filter_mode()` 显示实际路径。支持整数、文本、UUID、布尔和日期过滤；这是等值支持，不是通用谓词索引。
+
+IVF 训练现在能及时响应取消。本版新增 SQL 对象，保留格式 8，无需常规 REINDEX。安装匹配文件、替换已加载旧库的会话，再执行 `ALTER EXTENSION pg_turbovec UPDATE TO '2.17.0'`。此前的必要修复与 1.x 索引重建要求仍适用。
+
+### 升级至 2.17.1
+
+这一补丁修复同一事务中先插入后执行 DDL 时的提交期索引写入，也修复了 PostgreSQL 19 在并发写入时的 `REPACK (CONCURRENTLY)`。索引格式与 SQL 接口和 2.17.0 相同。这个补丁无需 `REINDEX`。

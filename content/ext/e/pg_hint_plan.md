@@ -55,10 +55,10 @@ weight: 2780
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 4 | AVAIL PGDG 1.6.3 5 | AVAIL PGDG 1.5.4 5 |
 | el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 4 | AVAIL PGDG 1.6.3 5 | AVAIL PGDG 1.5.4 5 |
-| el9.x86_64 | AVAIL PGDG 1.9.0 1 | AVAIL PGDG 1.8.1 1 | AVAIL PGDG 1.7.2 1 | AVAIL PGDG 1.6.3 1 | AVAIL PGDG 1.5.4 1 |
-| el9.aarch64 | AVAIL PGDG 1.9.0 1 | AVAIL PGDG 1.8.1 1 | AVAIL PGDG 1.7.2 1 | AVAIL PGDG 1.6.3 1 | AVAIL PGDG 1.5.4 1 |
-| el10.x86_64 | AVAIL PGDG 1.9.0 1 | AVAIL PGDG 1.8.1 1 | AVAIL PGDG 1.7.2 1 | AVAIL PGDG 1.6.3 1 | AVAIL PGDG 1.5.4 1 |
-| el10.aarch64 | AVAIL PGDG 1.9.0 1 | AVAIL PGDG 1.8.1 5 | AVAIL PGDG 1.7.2 6 | AVAIL PGDG 1.6.3 6 | AVAIL PGDG 1.5.4 6 |
+| el9.x86_64 | AVAIL PGDG 1.9.0 3 | AVAIL PGDG 1.8.1 7 | AVAIL PGDG 1.7.2 8 | AVAIL PGDG 1.6.3 9 | AVAIL PGDG 1.5.4 9 |
+| el9.aarch64 | AVAIL PGDG 1.9.0 3 | AVAIL PGDG 1.8.1 7 | AVAIL PGDG 1.7.2 8 | AVAIL PGDG 1.6.3 9 | AVAIL PGDG 1.5.4 9 |
+| el10.x86_64 | AVAIL PGDG 1.9.0 3 | AVAIL PGDG 1.8.1 7 | AVAIL PGDG 1.7.2 8 | AVAIL PGDG 1.6.3 8 | AVAIL PGDG 1.5.4 8 |
+| el10.aarch64 | AVAIL PGDG 1.9.0 3 | AVAIL PGDG 1.8.1 7 | AVAIL PGDG 1.7.2 8 | AVAIL PGDG 1.6.3 8 | AVAIL PGDG 1.5.4 8 |
 | d12.x86_64 | AVAIL PGDG 1.9.0 3 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
 | d12.aarch64 | AVAIL PGDG 1.9.0 3 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
 | d13.x86_64 | AVAIL PGDG 1.9.0 3 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
@@ -70,9 +70,17 @@ weight: 2780
 | u26.x86_64 | AVAIL PGDG 1.9.0 3 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
 | u26.aarch64 | AVAIL PGDG 1.9.0 3 | AVAIL PGDG 1.8.1 3 | AVAIL PGDG 1.7.2 3 | AVAIL PGDG 1.6.3 3 | AVAIL PGDG 1.5.4 3 |
 @ el9.x86_64 19 pg_hint_plan_19 pg_hint_plan_19-1.9.0-2PGDG.rhel9.9.x86_64.rpm pgdg 1.9.0 50.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_hint_plan_19-1.9.0-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 19 pg_hint_plan_19 pg_hint_plan_19-1.9.0-2PGDG.rhel9.8.x86_64.rpm pgdg 1.9.0 50.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_hint_plan_19-1.9.0-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 19 pg_hint_plan_19 pg_hint_plan_19-1.9.0-2PGDG.rhel9.7.x86_64.rpm pgdg 1.9.0 50.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_hint_plan_19-1.9.0-2PGDG.rhel9.7.x86_64.rpm
 @ el9.aarch64 19 pg_hint_plan_19 pg_hint_plan_19-1.9.0-2PGDG.rhel9.9.aarch64.rpm pgdg 1.9.0 49.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_hint_plan_19-1.9.0-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 19 pg_hint_plan_19 pg_hint_plan_19-1.9.0-2PGDG.rhel9.8.aarch64.rpm pgdg 1.9.0 49.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_hint_plan_19-1.9.0-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 19 pg_hint_plan_19 pg_hint_plan_19-1.9.0-2PGDG.rhel9.7.aarch64.rpm pgdg 1.9.0 49.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_hint_plan_19-1.9.0-2PGDG.rhel9.7.aarch64.rpm
 @ el10.x86_64 19 pg_hint_plan_19 pg_hint_plan_19-1.9.0-2PGDG.rhel10.3.x86_64.rpm pgdg 1.9.0 51.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_hint_plan_19-1.9.0-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 19 pg_hint_plan_19 pg_hint_plan_19-1.9.0-2PGDG.rhel10.2.x86_64.rpm pgdg 1.9.0 51.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_hint_plan_19-1.9.0-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 19 pg_hint_plan_19 pg_hint_plan_19-1.9.0-2PGDG.rhel10.1.x86_64.rpm pgdg 1.9.0 51.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_hint_plan_19-1.9.0-2PGDG.rhel10.1.x86_64.rpm
 @ el10.aarch64 19 pg_hint_plan_19 pg_hint_plan_19-1.9.0-2PGDG.rhel10.3.aarch64.rpm pgdg 1.9.0 50.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_hint_plan_19-1.9.0-2PGDG.rhel10.3.aarch64.rpm
+@ el10.aarch64 19 pg_hint_plan_19 pg_hint_plan_19-1.9.0-2PGDG.rhel10.2.aarch64.rpm pgdg 1.9.0 50.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_hint_plan_19-1.9.0-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 19 pg_hint_plan_19 pg_hint_plan_19-1.9.0-2PGDG.rhel10.1.aarch64.rpm pgdg 1.9.0 50.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_hint_plan_19-1.9.0-2PGDG.rhel10.1.aarch64.rpm
 @ d12.x86_64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-2.pgdg12+1_amd64.deb pgdg 1.9.0 115.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-2.pgdg12+1_amd64.deb
 @ d12.x86_64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-1.pgdg12+2_amd64.deb pgdg 1.9.0 115.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-1.pgdg12+2_amd64.deb
 @ d12.x86_64 19 postgresql-19-pg-hint-plan postgresql-19-pg-hint-plan_1.9.0-1.pgdg12+1_amd64.deb pgdg 1.9.0 115.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-19/postgresql-19-pg-hint-plan_1.9.0-1.pgdg12+1_amd64.deb
@@ -110,11 +118,31 @@ weight: 2780
 @ el8.aarch64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.1-1PGDG.rhel8.10.aarch64.rpm pgdg 1.8.1 54.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_hint_plan_18-1.8.1-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.0-1PGDG.rhel8.aarch64.rpm pgdg 1.8.0 51.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_hint_plan_18-1.8.0-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.1-2PGDG.rhel9.9.x86_64.rpm pgdg 1.8.1 56.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_hint_plan_18-1.8.1-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.1-2PGDG.rhel9.8.x86_64.rpm pgdg 1.8.1 56.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_hint_plan_18-1.8.1-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.1-2PGDG.rhel9.7.x86_64.rpm pgdg 1.8.1 56.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_hint_plan_18-1.8.1-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.1-1PGDG.rhel9.8.x86_64.rpm pgdg 1.8.1 56.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_hint_plan_18-1.8.1-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.1-1PGDG.rhel9.7.x86_64.rpm pgdg 1.8.1 56.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_hint_plan_18-1.8.1-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.0-5PGDG.rhel9.8.x86_64.rpm pgdg 1.8.0 54.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_hint_plan_18-1.8.0-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.0-1PGDG.rhel9.x86_64.rpm pgdg 1.8.0 54.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_hint_plan_18-1.8.0-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.1-2PGDG.rhel9.9.aarch64.rpm pgdg 1.8.1 54.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_hint_plan_18-1.8.1-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.1-2PGDG.rhel9.8.aarch64.rpm pgdg 1.8.1 54.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_hint_plan_18-1.8.1-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.1-2PGDG.rhel9.7.aarch64.rpm pgdg 1.8.1 54.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_hint_plan_18-1.8.1-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.1-1PGDG.rhel9.8.aarch64.rpm pgdg 1.8.1 54.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_hint_plan_18-1.8.1-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.1-1PGDG.rhel9.7.aarch64.rpm pgdg 1.8.1 54.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_hint_plan_18-1.8.1-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.0-5PGDG.rhel9.8.aarch64.rpm pgdg 1.8.0 53.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_hint_plan_18-1.8.0-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.0-1PGDG.rhel9.aarch64.rpm pgdg 1.8.0 52.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_hint_plan_18-1.8.0-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.1-2PGDG.rhel10.3.x86_64.rpm pgdg 1.8.1 56.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_hint_plan_18-1.8.1-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.1-2PGDG.rhel10.2.x86_64.rpm pgdg 1.8.1 57.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_hint_plan_18-1.8.1-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.1-2PGDG.rhel10.1.x86_64.rpm pgdg 1.8.1 57.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_hint_plan_18-1.8.1-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.1-1PGDG.rhel10.2.x86_64.rpm pgdg 1.8.1 56.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_hint_plan_18-1.8.1-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.1-1PGDG.rhel10.1.x86_64.rpm pgdg 1.8.1 56.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_hint_plan_18-1.8.1-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.0-5PGDG.rhel10.2.x86_64.rpm pgdg 1.8.0 55.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_hint_plan_18-1.8.0-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.0-1PGDG.rhel10.x86_64.rpm pgdg 1.8.0 55.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_hint_plan_18-1.8.0-1PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.1-2PGDG.rhel10.3.aarch64.rpm pgdg 1.8.1 55.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_hint_plan_18-1.8.1-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.1-2PGDG.rhel10.2.aarch64.rpm pgdg 1.8.1 55.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_hint_plan_18-1.8.1-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.1-2PGDG.rhel10.1.aarch64.rpm pgdg 1.8.1 55.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_hint_plan_18-1.8.1-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.1-1PGDG.rhel10.2.aarch64.rpm pgdg 1.8.1 55.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_hint_plan_18-1.8.1-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.1-1PGDG.rhel10.1.aarch64.rpm pgdg 1.8.1 55.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_hint_plan_18-1.8.1-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.0-5PGDG.rhel10.2.aarch64.rpm pgdg 1.8.0 53.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_hint_plan_18-1.8.0-5PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 pg_hint_plan_18 pg_hint_plan_18-1.8.0-1PGDG.rhel10.aarch64.rpm pgdg 1.8.0 53.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_hint_plan_18-1.8.0-1PGDG.rhel10.aarch64.rpm
 @ d12.x86_64 18 postgresql-18-pg-hint-plan postgresql-18-pg-hint-plan_1.8.1-1.pgdg12+2_amd64.deb pgdg 1.8.1 131.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-hint-plan-18/postgresql-18-pg-hint-plan_1.8.1-1.pgdg12+2_amd64.deb
@@ -156,11 +184,34 @@ weight: 2780
 @ el8.aarch64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.1-1PGDG.rhel8.aarch64.rpm pgdg 1.7.1 50.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_hint_plan_17-1.7.1-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.0-1PGDG.rhel8.aarch64.rpm pgdg 1.7.0 48.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_hint_plan_17-1.7.0-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.2-2PGDG.rhel9.9.x86_64.rpm pgdg 1.7.2 54.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_hint_plan_17-1.7.2-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.2-2PGDG.rhel9.8.x86_64.rpm pgdg 1.7.2 54.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_hint_plan_17-1.7.2-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.2-2PGDG.rhel9.7.x86_64.rpm pgdg 1.7.2 54.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_hint_plan_17-1.7.2-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.2-1PGDG.rhel9.8.x86_64.rpm pgdg 1.7.2 54.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_hint_plan_17-1.7.2-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.2-1PGDG.rhel9.7.x86_64.rpm pgdg 1.7.2 54.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_hint_plan_17-1.7.2-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.1-5PGDG.rhel9.8.x86_64.rpm pgdg 1.7.1 52.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_hint_plan_17-1.7.1-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.1-1PGDG.rhel9.x86_64.rpm pgdg 1.7.1 52.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_hint_plan_17-1.7.1-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.0-1PGDG.rhel9.x86_64.rpm pgdg 1.7.0 50.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_hint_plan_17-1.7.0-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.2-2PGDG.rhel9.9.aarch64.rpm pgdg 1.7.2 52.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_hint_plan_17-1.7.2-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.2-2PGDG.rhel9.8.aarch64.rpm pgdg 1.7.2 52.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_hint_plan_17-1.7.2-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.2-2PGDG.rhel9.7.aarch64.rpm pgdg 1.7.2 52.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_hint_plan_17-1.7.2-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.2-1PGDG.rhel9.8.aarch64.rpm pgdg 1.7.2 52.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_hint_plan_17-1.7.2-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.2-1PGDG.rhel9.7.aarch64.rpm pgdg 1.7.2 52.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_hint_plan_17-1.7.2-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.1-5PGDG.rhel9.8.aarch64.rpm pgdg 1.7.1 51.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_hint_plan_17-1.7.1-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.1-1PGDG.rhel9.aarch64.rpm pgdg 1.7.1 50.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_hint_plan_17-1.7.1-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.0-1PGDG.rhel9.aarch64.rpm pgdg 1.7.0 49.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_hint_plan_17-1.7.0-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.2-2PGDG.rhel10.3.x86_64.rpm pgdg 1.7.2 55.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_hint_plan_17-1.7.2-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.2-2PGDG.rhel10.2.x86_64.rpm pgdg 1.7.2 55.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_hint_plan_17-1.7.2-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.2-2PGDG.rhel10.1.x86_64.rpm pgdg 1.7.2 55.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_hint_plan_17-1.7.2-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.2-1PGDG.rhel10.2.x86_64.rpm pgdg 1.7.2 54.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_hint_plan_17-1.7.2-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.2-1PGDG.rhel10.1.x86_64.rpm pgdg 1.7.2 54.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_hint_plan_17-1.7.2-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.1-5PGDG.rhel10.2.x86_64.rpm pgdg 1.7.1 53.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_hint_plan_17-1.7.1-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.1-1PGDG.rhel10.x86_64.rpm pgdg 1.7.1 53.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_hint_plan_17-1.7.1-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.0-3PGDG.rhel10.x86_64.rpm pgdg 1.7.0 52.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_hint_plan_17-1.7.0-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.2-2PGDG.rhel10.3.aarch64.rpm pgdg 1.7.2 53.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_hint_plan_17-1.7.2-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.2-2PGDG.rhel10.2.aarch64.rpm pgdg 1.7.2 53.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_hint_plan_17-1.7.2-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.2-2PGDG.rhel10.1.aarch64.rpm pgdg 1.7.2 53.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_hint_plan_17-1.7.2-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.2-1PGDG.rhel10.2.aarch64.rpm pgdg 1.7.2 53.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_hint_plan_17-1.7.2-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.2-1PGDG.rhel10.1.aarch64.rpm pgdg 1.7.2 53.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_hint_plan_17-1.7.2-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.1-5PGDG.rhel10.2.aarch64.rpm pgdg 1.7.1 52.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_hint_plan_17-1.7.1-5PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.1-1PGDG.rhel10.aarch64.rpm pgdg 1.7.1 52.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_hint_plan_17-1.7.1-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 17 pg_hint_plan_17 pg_hint_plan_17-1.7.0-3PGDG.rhel10.aarch64.rpm pgdg 1.7.0 50.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_hint_plan_17-1.7.0-3PGDG.rhel10.aarch64.rpm
@@ -205,11 +256,36 @@ weight: 2780
 @ el8.aarch64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.1-1PGDG.rhel8.aarch64.rpm pgdg 1.6.1 41.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_hint_plan_16-1.6.1-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.0-1PGDG.rhel8.aarch64.rpm pgdg 1.6.0 40.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_hint_plan_16-1.6.0-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.3-2PGDG.rhel9.9.x86_64.rpm pgdg 1.6.3 48.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_hint_plan_16-1.6.3-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.3-2PGDG.rhel9.8.x86_64.rpm pgdg 1.6.3 48.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_hint_plan_16-1.6.3-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.3-2PGDG.rhel9.7.x86_64.rpm pgdg 1.6.3 48.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_hint_plan_16-1.6.3-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.3-1PGDG.rhel9.8.x86_64.rpm pgdg 1.6.3 48.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_hint_plan_16-1.6.3-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.3-1PGDG.rhel9.7.x86_64.rpm pgdg 1.6.3 48.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_hint_plan_16-1.6.3-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.2-5PGDG.rhel9.8.x86_64.rpm pgdg 1.6.2 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_hint_plan_16-1.6.2-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.2-1PGDG.rhel9.x86_64.rpm pgdg 1.6.2 46.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_hint_plan_16-1.6.2-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.1-1PGDG.rhel9.x86_64.rpm pgdg 1.6.1 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_hint_plan_16-1.6.1-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.0-1PGDG.rhel9.x86_64.rpm pgdg 1.6.0 43.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_hint_plan_16-1.6.0-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.3-2PGDG.rhel9.9.aarch64.rpm pgdg 1.6.3 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_hint_plan_16-1.6.3-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.3-2PGDG.rhel9.8.aarch64.rpm pgdg 1.6.3 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_hint_plan_16-1.6.3-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.3-2PGDG.rhel9.7.aarch64.rpm pgdg 1.6.3 47.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_hint_plan_16-1.6.3-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.3-1PGDG.rhel9.8.aarch64.rpm pgdg 1.6.3 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_hint_plan_16-1.6.3-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.3-1PGDG.rhel9.7.aarch64.rpm pgdg 1.6.3 46.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_hint_plan_16-1.6.3-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.2-5PGDG.rhel9.8.aarch64.rpm pgdg 1.6.2 45.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_hint_plan_16-1.6.2-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.2-1PGDG.rhel9.aarch64.rpm pgdg 1.6.2 45.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_hint_plan_16-1.6.2-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.1-1PGDG.rhel9.aarch64.rpm pgdg 1.6.1 43.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_hint_plan_16-1.6.1-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.0-1PGDG.rhel9.aarch64.rpm pgdg 1.6.0 41.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_hint_plan_16-1.6.0-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.3-2PGDG.rhel10.3.x86_64.rpm pgdg 1.6.3 49.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_hint_plan_16-1.6.3-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.3-2PGDG.rhel10.2.x86_64.rpm pgdg 1.6.3 49.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_hint_plan_16-1.6.3-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.3-2PGDG.rhel10.1.x86_64.rpm pgdg 1.6.3 49.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_hint_plan_16-1.6.3-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.3-1PGDG.rhel10.2.x86_64.rpm pgdg 1.6.3 49.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_hint_plan_16-1.6.3-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.3-1PGDG.rhel10.1.x86_64.rpm pgdg 1.6.3 49.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_hint_plan_16-1.6.3-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.2-5PGDG.rhel10.2.x86_64.rpm pgdg 1.6.2 47.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_hint_plan_16-1.6.2-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.2-1PGDG.rhel10.x86_64.rpm pgdg 1.6.2 47.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_hint_plan_16-1.6.2-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.1-3PGDG.rhel10.x86_64.rpm pgdg 1.6.1 46.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_hint_plan_16-1.6.1-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.3-2PGDG.rhel10.3.aarch64.rpm pgdg 1.6.3 47.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_hint_plan_16-1.6.3-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.3-2PGDG.rhel10.2.aarch64.rpm pgdg 1.6.3 47.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_hint_plan_16-1.6.3-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.3-2PGDG.rhel10.1.aarch64.rpm pgdg 1.6.3 47.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_hint_plan_16-1.6.3-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.3-1PGDG.rhel10.2.aarch64.rpm pgdg 1.6.3 47.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_hint_plan_16-1.6.3-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.3-1PGDG.rhel10.1.aarch64.rpm pgdg 1.6.3 47.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_hint_plan_16-1.6.3-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.2-5PGDG.rhel10.2.aarch64.rpm pgdg 1.6.2 46.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_hint_plan_16-1.6.2-5PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.2-1PGDG.rhel10.aarch64.rpm pgdg 1.6.2 46.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_hint_plan_16-1.6.2-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 16 pg_hint_plan_16 pg_hint_plan_16-1.6.1-3PGDG.rhel10.aarch64.rpm pgdg 1.6.1 44.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_hint_plan_16-1.6.1-3PGDG.rhel10.aarch64.rpm
@@ -254,11 +330,36 @@ weight: 2780
 @ el8.aarch64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.2-1PGDG.rhel8.aarch64.rpm pgdg 1.5.2 41.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_hint_plan_15-1.5.2-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.1-1PGDG.rhel8.aarch64.rpm pgdg 1.5.1 46.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_hint_plan_15-1.5.1-1PGDG.rhel8.aarch64.rpm
 @ el9.x86_64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.4-2PGDG.rhel9.9.x86_64.rpm pgdg 1.5.4 47.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_hint_plan_15-1.5.4-2PGDG.rhel9.9.x86_64.rpm
+@ el9.x86_64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.4-2PGDG.rhel9.8.x86_64.rpm pgdg 1.5.4 47.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_hint_plan_15-1.5.4-2PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.4-2PGDG.rhel9.7.x86_64.rpm pgdg 1.5.4 47.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_hint_plan_15-1.5.4-2PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.4-1PGDG.rhel9.8.x86_64.rpm pgdg 1.5.4 47.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_hint_plan_15-1.5.4-1PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.4-1PGDG.rhel9.7.x86_64.rpm pgdg 1.5.4 47.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_hint_plan_15-1.5.4-1PGDG.rhel9.7.x86_64.rpm
+@ el9.x86_64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.3-5PGDG.rhel9.8.x86_64.rpm pgdg 1.5.3 46.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_hint_plan_15-1.5.3-5PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.3-1PGDG.rhel9.x86_64.rpm pgdg 1.5.3 46.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_hint_plan_15-1.5.3-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.2-1PGDG.rhel9.x86_64.rpm pgdg 1.5.2 44.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_hint_plan_15-1.5.2-1PGDG.rhel9.x86_64.rpm
+@ el9.x86_64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.1-1PGDG.rhel9.x86_64.rpm pgdg 1.5.1 49.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_hint_plan_15-1.5.1-1PGDG.rhel9.x86_64.rpm
 @ el9.aarch64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.4-2PGDG.rhel9.9.aarch64.rpm pgdg 1.5.4 46.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_hint_plan_15-1.5.4-2PGDG.rhel9.9.aarch64.rpm
+@ el9.aarch64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.4-2PGDG.rhel9.8.aarch64.rpm pgdg 1.5.4 46.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_hint_plan_15-1.5.4-2PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.4-2PGDG.rhel9.7.aarch64.rpm pgdg 1.5.4 46.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_hint_plan_15-1.5.4-2PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.4-1PGDG.rhel9.8.aarch64.rpm pgdg 1.5.4 46.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_hint_plan_15-1.5.4-1PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.4-1PGDG.rhel9.7.aarch64.rpm pgdg 1.5.4 46.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_hint_plan_15-1.5.4-1PGDG.rhel9.7.aarch64.rpm
+@ el9.aarch64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.3-5PGDG.rhel9.8.aarch64.rpm pgdg 1.5.3 44.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_hint_plan_15-1.5.3-5PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.3-1PGDG.rhel9.aarch64.rpm pgdg 1.5.3 44.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_hint_plan_15-1.5.3-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.2-1PGDG.rhel9.aarch64.rpm pgdg 1.5.2 43.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_hint_plan_15-1.5.2-1PGDG.rhel9.aarch64.rpm
+@ el9.aarch64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.1-1PGDG.rhel9.aarch64.rpm pgdg 1.5.1 47.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_hint_plan_15-1.5.1-1PGDG.rhel9.aarch64.rpm
 @ el10.x86_64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.4-2PGDG.rhel10.3.x86_64.rpm pgdg 1.5.4 49.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_hint_plan_15-1.5.4-2PGDG.rhel10.3.x86_64.rpm
+@ el10.x86_64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.4-2PGDG.rhel10.2.x86_64.rpm pgdg 1.5.4 49.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_hint_plan_15-1.5.4-2PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.4-2PGDG.rhel10.1.x86_64.rpm pgdg 1.5.4 49.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_hint_plan_15-1.5.4-2PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.4-1PGDG.rhel10.2.x86_64.rpm pgdg 1.5.4 48.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_hint_plan_15-1.5.4-1PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.4-1PGDG.rhel10.1.x86_64.rpm pgdg 1.5.4 48.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_hint_plan_15-1.5.4-1PGDG.rhel10.1.x86_64.rpm
+@ el10.x86_64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.3-5PGDG.rhel10.2.x86_64.rpm pgdg 1.5.3 47.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_hint_plan_15-1.5.3-5PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.3-1PGDG.rhel10.x86_64.rpm pgdg 1.5.3 47.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_hint_plan_15-1.5.3-1PGDG.rhel10.x86_64.rpm
+@ el10.x86_64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.2-3PGDG.rhel10.x86_64.rpm pgdg 1.5.2 46.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_hint_plan_15-1.5.2-3PGDG.rhel10.x86_64.rpm
 @ el10.aarch64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.4-2PGDG.rhel10.3.aarch64.rpm pgdg 1.5.4 47.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_hint_plan_15-1.5.4-2PGDG.rhel10.3.aarch64.rpm
 @ el10.aarch64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.4-2PGDG.rhel10.2.aarch64.rpm pgdg 1.5.4 47.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_hint_plan_15-1.5.4-2PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.4-2PGDG.rhel10.1.aarch64.rpm pgdg 1.5.4 47.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_hint_plan_15-1.5.4-2PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.4-1PGDG.rhel10.2.aarch64.rpm pgdg 1.5.4 46.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_hint_plan_15-1.5.4-1PGDG.rhel10.2.aarch64.rpm
+@ el10.aarch64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.4-1PGDG.rhel10.1.aarch64.rpm pgdg 1.5.4 46.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_hint_plan_15-1.5.4-1PGDG.rhel10.1.aarch64.rpm
 @ el10.aarch64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.3-5PGDG.rhel10.2.aarch64.rpm pgdg 1.5.3 45.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_hint_plan_15-1.5.3-5PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.3-1PGDG.rhel10.aarch64.rpm pgdg 1.5.3 45.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_hint_plan_15-1.5.3-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 15 pg_hint_plan_15 pg_hint_plan_15-1.5.2-3PGDG.rhel10.aarch64.rpm pgdg 1.5.2 44.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_hint_plan_15-1.5.2-3PGDG.rhel10.aarch64.rpm
@@ -337,14 +438,14 @@ apt install -y postgresql-15-pg-hint-plan   # PG 15
 **预加载配置**：
 
 ```ini
-shared_preload_libraries = 'pg_hint_plan';
+shared_preload_libraries = 'pg_hint_plan'
 ```
 
 
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_hint_plan;
+CREATE EXTENSION "pg_hint_plan";
 ```
 
 ## 用法

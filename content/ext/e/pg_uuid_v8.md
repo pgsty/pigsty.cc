@@ -30,7 +30,7 @@ weight: 4530
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
 |:-----:|:-------------------------------------------------------------------------|:--------------------------------------------:|:---------------------------------------------:|:--------------------------------------------:|:---------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:----------|
-| 4530  | [**`pg_uuid_v8`**](/ext/e/pg_uuid_v8) | <span class="ext-flag ext-flag--no">否</span> | <span class="ext-flag ext-flag--yes">是</span> | <span class="ext-flag ext-flag--no">否</span> | <span class="ext-flag ext-flag--yes">是</span> | <span class="ext-flag ext-flag--no">否</span> | <span class="ext-flag ext-flag--no">否</span> | - |
+| 4530  | [**`pg_uuid_v8`**](/ext/e/pg_uuid_v8) | <span class="ext-flag ext-flag--no">否</span> | <span class="ext-flag ext-flag--yes">是</span> | <span class="ext-flag ext-flag--no">否</span> | <span class="ext-flag ext-flag--yes">是</span> | <span class="ext-flag ext-flag--no">否</span> | <span class="ext-flag ext-flag--no">否</span> | `public` |
 {.ext-table .wide .expand}
 
 | **相关扩展** | [`pg_uuidv7`](/ext/e/pg_uuidv7) [`sequential_uuids`](/ext/e/sequential_uuids) [`snowflake`](/ext/e/snowflake) [`pg_idkit`](/ext/e/pg_idkit) [`pgx_ulid`](/ext/e/pgx_ulid) [`uuid-ossp`](/ext/e/uuid-ossp) [`typeid`](/ext/e/typeid) [`permuteseq`](/ext/e/permuteseq) |
@@ -38,7 +38,7 @@ weight: 4530
 {.ext-table .ext-table--rel}
 
 
-> Upstream 1.1.0 ships on PGXN only; pinned to public so uuid operator commutators resolve on PostgreSQL 17 and 18.
+> Pigsty packages pin the public schema.
 
 
 ## 版本
@@ -200,7 +200,7 @@ apt install -y postgresql-15-pg-uuid-v8   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_uuid_v8;
+CREATE EXTENSION "pg_uuid_v8";
 ```
 
 ## 用法
@@ -289,4 +289,4 @@ ALTER EXTENSION pg_uuid_v8 UPDATE TO '1.1';
 
 1.1 版本把时间戳存储从微秒改为毫秒。旧的 48 位微秒字段大约每 8.9 年回绕一次，无法可靠恢复当前绝对日期；48 位毫秒字段约可持续 8,925 年。1.1 之前的值，其相对顺序不受影响；但升级不会重写既有编码，因此这些旧值的绝对时间提取与范围谓词仍不可靠。
 
-PGXN 元数据面向 PostgreSQL 12 或以上版本；当前 Pigsty 软件包覆盖 PostgreSQL 14–18。Pigsty 软件包把扩展固定在 `public` 并设为不可重定位，以便新增操作符一致解析。当数据来源审计、亚毫秒精度或跨 seed、跨模式迁移很重要时，应保留普通的 `created_at` 列。
+PGXN 元数据面向 PostgreSQL 12 或以上版本；当前 Pigsty 软件包覆盖 PostgreSQL 15–19。Pigsty 软件包把扩展固定在 `public` 并设为不可重定位，以便新增操作符一致解析。当数据来源审计、亚毫秒精度或跨 seed、跨模式迁移很重要时，应保留普通的 `created_at` 列。

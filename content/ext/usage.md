@@ -10,7 +10,7 @@ Pigsty 提供了三样基础设施，帮助用户利用 PostgreSQL 扩展生态�
 
 - [**已打包扩展目录**](/ext/list)：查阅 [**{{< param pgext_count >}} 个已打包扩展**](/ext/list) 的详细信息、使用方法、元数据、下载链接与文档
 - [**扩展仓库**](/docs/repo/pgsql)：获取预先打包的 RPM/DEB 二进制包，在 [**16 个 Linux 系统与架构组合**](/ext/os) 上可用
-- [**包管理器**](/docs/pig)：使用 [`pig`](/docs/pig) 命令行工具，屏蔽操作系统与架构差异，一键安装扩展
+- [**包管理器**](https://pig.pgsty.com/zh/docs/)：使用 [`pig`](https://pig.pgsty.com/zh/docs/) 命令行工具，屏蔽操作系统与架构差异，一键安装扩展
 
 [**PGEXT.CLOUD 总目录**](https://pgext.cloud/) 共收录 **{{< pgext-universe-count >}}** 个扩展，其中 **{{< param pgext_count >}}** 个已打包；本节介绍这 {{< param pgext_count >}} 个扩展的安装与使用。
 

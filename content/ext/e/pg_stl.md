@@ -181,7 +181,7 @@ apt install -y postgresql-16-pg-stl   # PG 16
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION pg_stl;
+CREATE EXTENSION "pg_stl";
 ```
 
 

@@ -197,7 +197,7 @@ apt install -y postgresql-15-base62   # PG 15
 **创建扩展**：
 
 ```sql
-CREATE EXTENSION base62;
+CREATE EXTENSION "base62";
 ```
 
 
