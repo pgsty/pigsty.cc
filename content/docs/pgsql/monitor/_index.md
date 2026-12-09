@@ -24,7 +24,7 @@ Pigsty 使用现代的可观测技术栈对 PostgreSQL 进行监控：
 
 **监控指标**
 
-PostgreSQL 本身的监控指标完全由 pg_exporter 配置文件所定义：[`roles/pg_monitor/templates/pg_exporter.yml`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml)。
+Pigsty 采集的 PostgreSQL 数据库指标来自 [PG Exporter](https://exp.pgsty.com/zh/docs/) 及其采集器模板 [`roles/pg_monitor/templates/pg_exporter.yml`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml)。
 它们会进一步由 VictoriaMetrics/vmalert 兼容的记录与告警规则加工处理：[`files/victoria/rules/pgsql.yml`](https://github.com/pgsty/pigsty/blob/main/files/victoria/rules/pgsql.yml)。
 
 Pigsty 使用三个身份标签：`cls`、`ins`、`ip`，它们将附加到所有指标和日志上。此外，Pgbouncer 的监控指标，主机节点 NODE，与负载均衡器的监控指标也会被 Pigsty 所使用，并尽可能地使用相同的标签以便于关联分析。

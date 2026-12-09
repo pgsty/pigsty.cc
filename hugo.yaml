@@ -160,7 +160,7 @@ menus:
   - identifier: docs-docs-pg-exporter
     parent: docs
     name: pg_exporter
-    url: /docs/pg_exporter/
+    url: https://exp.pgsty.com/zh/docs/
     weight: 120
     params:
       icon: fas fa-chart-line

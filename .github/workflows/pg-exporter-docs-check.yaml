@@ -1,10 +1,13 @@
-name: Check PG Exporter Docs
+name: Check PG Exporter documentation entry point
 
 on:
   pull_request:
     branches: ["main"]
     paths:
       - "content/docs/pg_exporter/**"
+      - "static/docs/pg_exporter/**"
+      - "hugo.yaml"
+      - "static/_redirects"
       - ".github/workflows/pg-exporter-docs-check.yaml"
 
 permissions:
@@ -32,3 +35,8 @@ jobs:
           HUGO_ENVIRONMENT: production
           HUGO_ENV: production
         run: make check
+      - name: Verify the root redirect
+        run: |
+          test "$(find public/docs/pg_exporter -type f)" = public/docs/pg_exporter/index.html
+          grep -Fq 'rel="canonical" href="https://exp.pgsty.com/zh/docs/"' public/docs/pg_exporter/index.html
+          grep -Fxq '/docs/pg_exporter/ https://exp.pgsty.com/zh/docs/ 301' public/_redirects

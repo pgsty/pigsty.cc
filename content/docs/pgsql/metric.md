@@ -9,6 +9,8 @@ categories: [参考]
 
 本页区分 **采集端点的原始指标** 与 **vmalert 计算生成的记录指标**。[**`files/victoria/rules/pgsql.yml`**](https://github.com/pgsty/pigsty/blob/main/files/victoria/rules/pgsql.yml) 定义了 **402 条记录规则**；常用示例见下表，完整名称与表达式见 [**记录指标索引**](#记录指标索引)。记录指标应在 VictoriaMetrics 中查询，不在 Exporter 的 `/metrics` 端点中。
 
+想从数据库仪表盘上的事务提交速率查到原始计数器，可参照 [PG Exporter 的指标追溯示例](https://exp.pgsty.com/zh/collectors/#find-a-metric)。
+
 原始指标会随软件版本、采集器、权限、实例角色与运行状态变化。页末保留历史抓取样本，仅供识别指标，不代表当前版本的完整接口。
 
 原始 PostgreSQL 与 PgBouncer 指标分别由 [`pg_exporter.yml`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml) 和 [`pgbouncer_exporter.yml`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pgbouncer_exporter.yml) 定义；Patroni、pgBackRest Exporter 与 Exporter 自身的运行时指标由各自实现提供。SQL 采集器按 `min_version` / `max_version`、角色标签及探测查询选择，不会在同一实例上全部同时生效。
@@ -963,4 +965,4 @@ categories: [参考]
 | [`pg_heartbeat`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L2504) | `pg_heartbeat` | 9.1 | — | `dbname:postgres, schema:monitor` | 3 |
 {.full-width .wide .expand}
 
-版本范围为左闭右开，见 [Exporter 版本匹配逻辑](https://github.com/pgsty/pg_exporter/blob/main/exporter/server.go)；无上界时以 `—` 表示。`predicate_queries` 会先探测 TimescaleDB、Citus、监控辅助视图等依赖是否存在；不能只凭 PostgreSQL 大版本就断定全部可选指标可采集。
+版本范围为左闭右开，见 [Exporter 版本匹配逻辑](https://exp.pgsty.com/zh/config/#version-compatibility)；无上界时以 `—` 表示。`predicate_queries` 会先探测 TimescaleDB、Citus、监控辅助视图等依赖是否存在；不能只凭 PostgreSQL 大版本就断定全部可选指标可采集。

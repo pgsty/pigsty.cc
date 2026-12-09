@@ -16,7 +16,7 @@ categories: [参考]
 - 配置名称：`demo/remote`
 - 本地节点数量：1 个 INFRA 节点
 - Exporter 示例端口：`20001`～`20016`
-- 相关文档：[PG Exporter](/docs/pg_exporter/)
+- 相关文档：[PG Exporter 部署指南](https://exp.pgsty.com/zh/deploy/#pigsty)
 
 ```bash
 ./configure -c demo/remote [-i <infra_ip>]

@@ -2581,7 +2581,7 @@ PG Exporter 用于监控 PostgreSQL 数据库实例，如果不想安装 pg_expo
 
 pg_exporter 的收集器配置文件名，默认值：`pg_exporter.yml`。Pgbouncer Exporter 使用独立且固定的 `pgbouncer_exporter.yml` 模板，不受此参数影响。
 
-默认模板位于 `roles/pg_monitor/templates/pg_exporter.yml`。若要使用自定义文件，需要将其放在 Ansible 的模板搜索路径中，并在这里填写对应模板名。
+默认模板位于 `roles/pg_monitor/templates/pg_exporter.yml`。若要使用自定义文件，需要将其放在 Ansible 的模板搜索路径中，并在这里填写对应模板名。模板选择、TTL 设置和应用改动的剧本命令见 [Pigsty 节点上的自定义采集器](https://exp.pgsty.com/zh/config/#custom-collectors-in-pigsty)。
 
 
 
