@@ -24,7 +24,7 @@ pig repo add pgdg -u                      # 添加 PGDG 仓库，并更新本地
 pig repo add pgdg -u --region=default     # 强制使用全球默认区域的仓库（postgresql.org）
 pig repo add pgdg -u --region=china       # 使用中国区域源（RPM 首选腾讯云）
 pig repo add pgsql -u                     # pgsql = pgdg + pigsty-pgsql (同时添加 Pigsty 与 PGDG 官方仓库)
-pig repo reload                             # 刷新 PIG 仓库目录
+pig repo reload                             # 如果还在使用 1.12.1 的仓库目录，先刷新
 pig repo add extra -u --region=default      # 启用可选仓库（含 pgdg19-nonfree）
 pig repo add -u                           # all = node + pgsql (pgdg + pigsty) + infra，一次性添加所有仓库
 ```
@@ -50,7 +50,7 @@ Pigsty 镜像同步 PGDG 仓库的子集。v4.7 的 `pgsql` 模块在 EL8 提供
 
 Pigsty 当前的 EL 部署基线为 9.9 和 10.3。PGDG 镜像继续为 9.8 和 10.2 主机同步兼容仓库。
 
-PIG 1.12.1 内置目录发布后才加入 `pgdg19-nonfree`。先运行 `pig repo reload` 刷新目录，再启用 `extra`。该条目适用于 EL9、EL10 的 `x86_64`，提供 `db2_fdw_19`、`oracle_fdw_19` 等 PG19 扩展。截至 12 月 9 日，Pigsty 镜像还没有发布这两个 non-free/19 目录，可用 `--region=default` 访问 PGDG 上游。 [**仓库目录**](https://github.com/pgsty/pig/blob/ca8933590bea462f0d6d5fcc91e1b90b695479dc/cli/repo/assets/repo.yml)
+PIG 1.12.2 的内置仓库目录已包含 `pgdg19-nonfree`。如果仍使用 1.12.1 的目录，先运行 `pig repo reload`，再启用 `extra`。该条目适用于 EL9、EL10 的 `x86_64`，提供 `db2_fdw_19`、`oracle_fdw_19` 等 PG19 扩展。截至 12 月 9 日，Pigsty 镜像还没有发布这两个 non-free/19 目录，可用 `--region=default` 访问 PGDG 上游。 [**仓库目录**](https://github.com/pgsty/pig/blob/v1.12.2/cli/repo/assets/repo.yml)
 
 ```yaml
 - { name: pgdg-common    ,description: 'PostgreSQL Common'  ,module: pgsql   ,releases: [8,9,10] ,arch: [x86_64, aarch64] ,baseurl: { default: 'https://download.postgresql.org/pub/repos/yum/common/redhat/rhel-$releasever-$basearch'      ,china: 'https://mirrors.cloud.tencent.com/postgresql/repos/yum/common/redhat/rhel-$releasever-$basearch https://repo.pigsty.cc/yum/pgdg/common/redhat/rhel-$releasever-$basearch' ,europe: 'https://mirrors.xtom.de/postgresql/repos/yum/common/redhat/rhel-$releasever-$basearch' } ,meta: { priority: 40 ,module_hotfixes: 1 }}
