@@ -48,7 +48,7 @@ Pigsty 的 `repo_modules` 与 `node_repo_modules` 按 `roles/node_id/vars/<os>.<
 
 ## 快速上手
 
-你可以使用 [**`pig`**](/docs/pig/) 命令行工具来方便地启用 infra 和 pgsql 仓库：
+你可以使用 [**`pig`**](https://pig.pgsty.com/zh/repo/#repo-add) 命令行工具来方便地启用 infra 和 pgsql 仓库：
 
 ```bash {tab="默认" group="tab1-tab2" value="tab1"}
 curl https://repo.pigsty.io/pig | bash      # 下载安装最新版本的 pig 命令行工具

@@ -106,7 +106,7 @@ bin/pgsql-ext pg-meta pg_duckdb pg_mooncake   # 在 pg-meta 集群上安装指�
 ./pgsql.yml -l pg-meta -t pg_ext -e '{"pg_extensions": ["pg_duckdb", "pg_mooncake"]}'
 ```
 
-您也可以使用 [**pig**](/docs/pig) 包管理器命令行工具在单个节点上安装扩展，同样会自动进行 [**包别名**](/docs/pgsql/config/alias) 解析。
+您也可以使用 [**pig**](https://pig.pgsty.com/zh/cmd/#pig-install) 包管理器命令行工具在单个节点上安装扩展，同样会自动进行 [**包别名**](/docs/pgsql/config/alias) 解析。
 
 ```bash
 pig install postgis timescaledb       # 安装多个扩展
@@ -454,5 +454,5 @@ SELECT * FROM pg_available_extension_versions WHERE name = 'vector';
 
 - [**扩展插件**](/docs/pgsql/ext/)：扩展管理的详细文档
 - [**扩展目录**](/ext/list/)：查阅 {{< param pgext_count >}} 可用扩展
-- [**pig 包管理器**](/ext/pig/)：扩展安装命令行工具
+- [**pig 包管理器**](https://pig.pgsty.com/zh/ext/#ext-add)：扩展安装命令行工具
 - [**数据库管理**](/docs/pgsql/admin/db/)：在数据库中启用扩展

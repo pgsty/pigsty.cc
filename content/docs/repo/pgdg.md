@@ -16,7 +16,7 @@ PGDG 提供原生 PostgreSQL 内核软件包。两个仓库合用时，可按平
 
 ## 快速上手
 
-您可以安装 [**`pig`**](/docs/pig/) CLI 工具，并使用它添加 pgdg / pigsty 仓库（推荐）：
+您可以安装 [**`pig`**](https://pig.pgsty.com/zh/repo/#repo-add) CLI 工具，并使用它添加 pgdg / pigsty 仓库（推荐）：
 
 ```bash
 pig repo add pgdg                         # 添加 PGDG 仓库

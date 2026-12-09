@@ -18,7 +18,7 @@ weight: 5460
 
 ### PIG
 
-您可以安装 [**`pig`**](/docs/pig/) CLI 工具，并使用它添加 pgdg / pigsty 仓库（推荐）：
+您可以安装 [**`pig`**](https://pig.pgsty.com/zh/repo/#repo-add) CLI 工具，并使用它添加 pgdg / pigsty 仓库（推荐）：
 
 ```bash
 pig repo add pigsty                         # 添加 pigsty-pgsql 仓库
@@ -127,7 +127,7 @@ sudo yum makecache;
 
 如果平台不受支持，您也可以自行从源代码构建软件包。
 
-[`pig build`](/docs/pig/build/) 提供了简便的扩展构建基础设施，您可以方便地在自己的系统上制作 RPM/DEB 包。
+[`pig build`](https://pig.pgsty.com/zh/build/) 提供了简便的扩展构建基础设施，您可以方便地在自己的系统上制作 RPM/DEB 包。
 
 
 

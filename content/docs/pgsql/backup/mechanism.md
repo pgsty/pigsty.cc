@@ -172,8 +172,8 @@ stanza: pg-meta
 | 层次   | 接口                                                   | 它实际做什么                                                                       |
 |:-----|:-----------------------------------------------------|:-----------------------------------------------------------------------------|
 | 集群编排 | `pg_pitr` + `pgsql-pitr.yml`                         | 编排整个集群的恢复：暂停 HA → 停库 → 渲染配置并调用 `pgbackrest restore` → 输出控制信息 → 清理 etcd → 拉起 HA |
-| 实例编排 | [**`pig pitr`**](/docs/pig/pitr)                     | 单节点编排：预检 → 停 Patroni/PG → 调用 `pgbackrest restore` → 可选启动 PG，Patroni 保持停止 |
-| 命令原语 | [**`pig pb`**](/docs/pig/pb) / `pb` 别名 / `pg-backup` | 自动填充 `--stanza` 与 DBSU 身份，转发给 pgbackrest 对应子命令                               |
+| 实例编排 | [**`pig pitr`**](https://pig.pgsty.com/zh/pitr/)                     | 单节点编排：预检 → 停 Patroni/PG → 调用 `pgbackrest restore` → 可选启动 PG，Patroni 保持停止 |
+| 命令原语 | [**`pig pb`**](https://pig.pgsty.com/zh/pb/) / `pb` 别名 / `pg-backup` | 自动填充 `--stanza` 与 DBSU 身份，转发给 pgbackrest 对应子命令                               |
 | 底层引擎 | [**`pgbackrest`**](https://doc.pg.center/pgbackrest/zh/v2.60/)                | 读取 `/etc/pgbackrest/pgbackrest.conf`，实际执行备份/归档/恢复                            |
 {.full-width .wide .expand}
 
@@ -198,7 +198,7 @@ pg-backup diff   # = pgbackrest --stanza=pg-meta --type=diff backup
 pg-backup incr   # = pgbackrest --stanza=pg-meta --type=incr backup（默认，无全量时自动升级为全量）
 ```
 
-[**`pig pb`**](/docs/pig/pb) 提供了更完善的封装：自动检测 stanza、自动以 DBSU 身份执行（root 下 `su`、普通用户 `sudo`）、
+[**`pig pb`**](https://pig.pgsty.com/zh/pb/) 提供了更完善的封装：自动检测 stanza、自动以 DBSU 身份执行（root 下 `su`、普通用户 `sudo`）、
 备份前检查主库角色、恢复前显示执行计划并要求确认。完整子命令表见 [**管理命令**](/docs/pgsql/backup/admin/#命令一览)。
 
 ### 参数如何映射

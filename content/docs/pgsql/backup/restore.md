@@ -252,7 +252,7 @@ pg_pitr:                         # 定义 PITR 恢复任务
 
 ## 单实例：pig pitr
 
-在数据库节点上，[**`pig pitr`**](/docs/pig/pitr) 无需 Ansible 环境即可执行单节点恢复编排：
+在数据库节点上，[**`pig pitr`**](https://pig.pgsty.com/zh/pitr/) 无需 Ansible 环境即可执行单节点恢复编排：
 预检（校验目标、stanza 与备份存在性）→ 停止 Patroni 与 PostgreSQL → 执行还原 → 按参数决定是否启动 PostgreSQL → 恢复后指引。
 
 ```bash
@@ -269,7 +269,7 @@ pig pitr -t "..." --plan                # 只显示执行计划，不实际执�
 默认只用安全的 fast 模式停库，失败即中止 —— 除非显式给出 `--force-stop`，才允许升级为强制停库。
 对于 Patroni 托管的数据目录，命令恢复后会让 Patroni 保持停止；验证数据后再执行 `pig pt start`。
 `pig pitr` 不清理 etcd、不重建副本，也不会自动把实例重新加入 HA 集群。
-完整选项参阅 [**pig pitr 命令手册**](/docs/pig/pitr)。
+完整选项参阅 [**pig pitr 命令手册**](https://pig.pgsty.com/zh/pitr/)。
 
 
 --------
@@ -293,7 +293,7 @@ pig pb restore -d                            # 恢复到归档末尾
 - **PostgreSQL 必须已停止**：实例仍在运行时拒绝执行。
 
 `--` 之后可透传原生 pgbackrest 选项（如 `--tablespace-map`、`--link-all`），
-但恢复目标、stanza、仓库等关键选项已被封装接管，不允许透传覆盖。详见 [**pig pb 命令手册**](/docs/pig/pb)。
+但恢复目标、stanza、仓库等关键选项已被封装接管，不允许透传覆盖。详见 [**pig pb 命令手册**](https://pig.pgsty.com/zh/pb/#pb-restore)。
 
 
 --------

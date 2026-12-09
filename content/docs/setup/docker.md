@@ -82,7 +82,7 @@ Pigsty 提供开箱即用的 Docker 镜像，发布在 [**Docker Hub**](https://
 - 镜像标签按 Pigsty 版本命名，当前默认版本为 `v4.6.0`（`{{< param version >}}`）；拉取或部署前仍应确认远端已有同名镜像
 - 镜像内已预生成 `docker` 配置模板，可直接执行 `./deploy.yml` 部署（默认安装 **PostgreSQL 18.7**）
 
-镜像基于 **Debian 13.7 (Trixie)** 构建，预装了 [**`pig`**](/docs/pig/) `v1.11.0` CLI 工具和 Ansible，并已初始化好 Pigsty 源码。
+镜像基于 **Debian 13.7 (Trixie)** 构建，预装了 [**`pig`**](https://pig.pgsty.com/zh/docs/) `v1.11.0` CLI 工具和 Ansible，并已初始化好 Pigsty 源码。
 
 
 ----------------

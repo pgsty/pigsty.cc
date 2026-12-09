@@ -97,5 +97,5 @@ Pigsty 将扩展划分为 16 个类别：
 
 - [**扩展目录**](/ext/list/)：查阅所有可用扩展的详细信息
 - [**扩展仓库**](/ext/repo/)：Pigsty 扩展软件仓库
-- [**pig 包管理器**](/ext/pig/)：命令行扩展管理工具
+- [**pig 包管理器**](https://pig.pgsty.com/zh/ext/)：命令行扩展管理工具
 - [**GitHub Pigsty**](https://github.com/pgsty/pigsty)：Pigsty 源代码仓库

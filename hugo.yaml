@@ -124,7 +124,7 @@ menus:
   - identifier: docs-docs-pig
     parent: docs
     name: PIG 命令行
-    url: /docs/pig/
+    url: https://pig.pgsty.com/zh/docs/
     weight: 80
     params:
       icon: fas fa-piggy-bank

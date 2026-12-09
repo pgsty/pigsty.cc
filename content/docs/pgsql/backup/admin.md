@@ -9,7 +9,7 @@ categories: [任务]
 备份管理命令应以数据库超级用户（[**`pg_dbsu`**](/docs/pgsql/param#pg_dbsu)，默认 `postgres`）身份在数据库节点上执行。
 您可以按习惯选择三种等价的入口：
 
-- **`pig pb`**：[**pig 命令行工具**](/docs/pig/pb) 的封装 —— 自动检测 stanza、自动切换 DBSU 身份、带安全检查，**推荐使用**
+- **`pig pb`**：[**pig 命令行工具**](https://pig.pgsty.com/zh/pb/) 的封装 —— 自动检测 stanza、自动切换 DBSU 身份、带安全检查，**推荐使用**
 - **`pb`**：登录 shell 的别名函数，自动填充 `--stanza` 后转发给 pgbackrest
 - **`pgbackrest`**：原生命令，完整选项参阅 [**pgBackRest 命令参考**](https://doc.pg.center/pgbackrest/zh/v2.60/command/)
 

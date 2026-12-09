@@ -25,7 +25,7 @@ Infra 仓库的更新记录可以参考 [**发布 - Infra 变更日志**](/docs/
 
 ## 快速上手
 
-您可以使用 [**`pig`**](/docs/pig/) CLI 工具添加 `pigsty-infra` 仓库，它会自动从 `apt/yum/dnf` 中选择合适的包管理器。
+您可以使用 [**`pig`**](https://pig.pgsty.com/zh/repo/#repo-add) CLI 工具添加 `pigsty-infra` 仓库，它会自动从 `apt/yum/dnf` 中选择合适的包管理器。
 
 ```bash {tab="默认" group="tab1-tab2-tab3" value="tab1"}
 curl https://repo.pigsty.io/pig | bash  # 下载并安装 pig CLI 工具

@@ -53,7 +53,7 @@ pg edit-config pg-meta --force -p shared_preload_libraries='timescaledb, pg_stat
 psql -d meta -c 'CREATE EXTENSION vector;'
 ```
 
-也可以使用 [pig](/ext/pig/) 包管理器安装扩展包，然后在数据库内执行 `CREATE EXTENSION`：
+也可以使用 [pig](https://pig.pgsty.com/zh/cmd/#pig-install) 包管理器安装扩展包，然后在数据库内执行 `CREATE EXTENSION`：
 
 ```bash
 pig install pgvector                         # 安装扩展包

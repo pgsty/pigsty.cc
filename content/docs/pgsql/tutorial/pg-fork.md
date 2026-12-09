@@ -13,7 +13,7 @@ Pigsty v4.6.0 提供两个本机 Shell 工具：
 - [`pg-fork`](#pg-fork)：复制一个 PostgreSQL 数据目录，并为副本设置独立端口。
 - [`pg-pitr`](#pg-pitr)：调用 pgBackRest，将一个 **已停止** 的数据目录恢复到指定目标。
 
-它们适合沙箱演练、旁路取证和临时测试，不是完整的 Patroni 集群恢复编排器。托管实例优先使用 [`pig pitr`](/docs/pig/pitr/)；多节点集群优先使用分阶段的 [`pgsql-pitr.yml`](/docs/pgsql/backup/restore/)。
+它们适合沙箱演练、旁路取证和临时测试，不是完整的 Patroni 集群恢复编排器。托管实例优先使用 [`pig pitr`](https://pig.pgsty.com/zh/pitr/)；多节点集群优先使用分阶段的 [`pgsql-pitr.yml`](/docs/pgsql/backup/restore/)。
 
 > [!CAUTION] 先确认路径、备份和停机状态
 > `pg-fork` 会递归删除已存在的目标目录；`pg-pitr` 会用备份覆盖目标目录。两者在非交互环境都可能不经确认直接执行。真实运行前必须核对源与目标的绝对路径、端口、表空间、精确集群/实例身份，并确认有独立、近期且经过验证的备份。不要把刚创建的 CoW 克隆当作独立备份。
@@ -186,5 +186,5 @@ psql -p 15432 -Atqc \
 
 - [PITR 手工演练](/docs/pgsql/tutorial/pitr/)
 - [恢复操作与 `pgsql-pitr.yml`](/docs/pgsql/backup/restore/)
-- [`pig pitr`](/docs/pig/pitr/)
-- [`pig pb restore`](/docs/pig/pb/#pb-restore)
+- [`pig pitr`](https://pig.pgsty.com/zh/pitr/)
+- [`pig pb restore`](https://pig.pgsty.com/zh/pb/#pb-restore)

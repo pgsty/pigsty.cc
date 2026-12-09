@@ -85,7 +85,7 @@ pg_pitr:                      # 恢复目标定义（按需声明，字段均可
 
 ## 命令行工具：pig
 
-除了 Ansible 剧本，[**pig**](/docs/pig/) 命令行工具提供了单实例粒度的 PITR 编排 ——
+除了 Ansible 剧本，[**pig**](https://pig.pgsty.com/zh/docs/) 命令行工具提供了单实例粒度的 PITR 编排 ——
 适合在数据库节点上直接操作，无需管理节点与剧本环境：
 
 ```bash
@@ -95,12 +95,12 @@ pig pitr -d                             # 重放到 WAL 归档末尾（灾难恢
 pig pitr -I --no-restart                # 只还原并准备 immediate 恢复，PostgreSQL 保持停止
 ```
 
-[**`pig pitr`**](/docs/pig/pitr) 执行单节点恢复编排：预检（校验目标、stanza、备份存在性）、
+[**`pig pitr`**](https://pig.pgsty.com/zh/pitr/) 执行单节点恢复编排：预检（校验目标、stanza、备份存在性）、
 停止 Patroni 与 PostgreSQL、执行还原、按参数决定是否启动 PostgreSQL、给出恢复后指引。对于 Patroni 托管的数据目录，
 恢复后 Patroni 会保持停止，验证数据后再用 `pig pt start` 恢复 HA 管理；它不会清理 etcd、重建副本或自动重入集群。
 默认拒绝任何破坏性的强制停库动作，除非显式指定 `--force-stop`。
 
-更底层的 [**`pig pb`**](/docs/pig/pb) 系列命令封装了 pgBackRest 本身：`pb info` 查看备份、
+更底层的 [**`pig pb`**](https://pig.pgsty.com/zh/pb/) 系列命令封装了 pgBackRest 本身：`pb info` 查看备份、
 `pb backup` 触发备份、`pb restore` 执行裸还原。这里有一道有意设置的硬边界：
 **当实例仍由 Patroni 托管时，`pig pb restore` 会直接拒绝执行** ——
 因为 Patroni 会立刻把恢复到一半的库重新拉起，酿成事故。托管实例的恢复，请始终使用 `pig pitr` 或 `pgsql-pitr.yml`。

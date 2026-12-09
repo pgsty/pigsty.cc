@@ -9,7 +9,7 @@ aliases: [/docs/pgsql/tutorial/example/]
 
 本教程在 Pigsty v4.6.0 的四节点沙箱中演练 PostgreSQL 时间点恢复。核心路径使用 [`pgsql-pitr.yml`](/docs/pgsql/backup/restore/) 的 `down → pitr → up` 三阶段，让操作者在覆盖数据、提升时间线和重建 HA 之前分别停下来验证。对于 `ivory`（IvorySQL）与 `agens`（AgensGraph）内核分支，剧本渲染的 `/pg/conf/pitr.conf` 也会按 `pg_mode` 自动补齐 `pg-version-force`、`archive-header-check=n` 等兼容项。
 
-如果只恢复当前节点，可使用 [`pig pitr`](/docs/pig/pitr/)；如果需要直接控制 pgBackRest，可参考 [`pg-pitr` 低层工具](/docs/pgsql/tutorial/pg-fork/#pg-pitr)。
+如果只恢复当前节点，可使用 [`pig pitr`](https://pig.pgsty.com/zh/pitr/)；如果需要直接控制 pgBackRest，可参考 [`pg-pitr` 低层工具](/docs/pgsql/tutorial/pg-fork/#pg-pitr)。
 
 > [!CAUTION] 只在可丢弃沙箱中照做
 > 恢复会停止 Patroni/PostgreSQL，并以 `pgbackrest --force restore` 覆盖目标 PGDATA；`up` 阶段还会删除目标集群的 etcd 前缀并重建 Patroni 状态。剧本会打印计划，但 **没有交互确认**。生产操作前必须由操作者明确说出并确认精确集群名与恢复点，核对近期可用且独立验证过的备份，使用完全相同的 `-l`、变量与标签先运行 `--check`，并安排维护窗口。本教程不授权在任何生产环境执行这些命令。
@@ -233,4 +233,4 @@ sudo -iu postgres pig pb info
 - [PITR 原理与目标语义](/docs/concept/pitr/)
 - [备份链与恢复窗口](/docs/pgsql/backup/mechanism/)
 - [克隆与低层 `pg-pitr`](/docs/pgsql/tutorial/pg-fork/)
-- [`pig pitr`](/docs/pig/pitr/)
+- [`pig pitr`](https://pig.pgsty.com/zh/pitr/)

@@ -106,7 +106,7 @@ Pigsty **v4.6.0** 发布于 **2026-11-13**，是一个涵盖新密钥管理模�
 
 - **PostgreSQL 18.7 与内核分支**：默认版本更新为 PostgreSQL **18.7**；内核模板统一归入 `conf/fork/<name>.yml`（使用 `./configure -c fork/<name>`），原 `conf/mysql.yml`（OpenHaloDB MySQL 兼容内核）重命名为 `conf/fork/halo.yml`，消除与原生 MySQL 模板 `demo/mysql` 的命名歧义；`./configure -v` 版本覆盖自动排除固定大版本的 `fork/mssql` 与 `fork/polar`。同时补齐各分支内核的 `pgbackrest` 备份兼容处理。
 - **PGSQL 角色与高可用细节**：新增第 125 项参数 [`pg_pitr`](/docs/pgsql/param/#pg_pitr)，用于声明式渲染 `/pg/bin/pg-pitr` 恢复脚本配置；PostgreSQL 服务端 TLS 证书自动将 `pg_vip_address` 纳入 SAN；`crit.yml` 模板在单主首次引导阶段先使用 `synchronous_commit: local`，待集群就绪后再切换同步提交仲裁，避免单节点初始化死锁；HAProxy 健康检查将 `pg_rto` 安全转换为合法时长。
-- **625 个已打包扩展**：基于 [`pig` v1.11.0](/docs/pig/release/) 目录快照与 v4.5.0（`pig` v1.7.0，575 项）对比，本版本新增 **52** 项、移除 **2** 项，净增 **50** 项至 **625** 项（含 **457** 个非 contrib 独立包族，在线总目录收录 **2740** 项）：
+- **625 个已打包扩展**：基于 [`pig` v1.11.0](https://pig.pgsty.com/zh/release/pig-1.11.0/) 目录快照与 v4.5.0（`pig` v1.7.0，575 项）对比，本版本新增 **52** 项、移除 **2** 项，净增 **50** 项至 **625** 项（含 **457** 个非 contrib 独立包族，在线总目录收录 **2740** 项）：
   - **新增 49 个主扩展与工具包**：`acdat`、`addressing_dictionary`、`codesystem`、`colnames`、`edtf_postgres`、`encsearch`、`hdr_histogram`、`is_jsonb_valid`、`istore`、`jev`、`kafgres`、`libx509pq`、`macavity`、`oai_fdw`、`opencc`、`pg_agent_gate`、`pg_circuit`、`pg_grammar_guard`、`pg_icu_parser`、`pg_improv`、`pg_integrity_checksums`、`pg_json_diff`、`pg_kv`、`pg_lease`、`pg_lexo`、`pg_lion`、`pg_living_assertions`、`pg_money`、`pg_nanotime`、`pg_relation_sql`、`pg_rusage`、`pg_stat_tcpinfo`、`pg_statecharts`、`pg_statkit`、`pg_statvfs`、`pg_synonym`、`pg_table_range`、`pg_tre`、`pg_try_cast`、`pg_vectorsearch`、`pg_warren`、`pgexporter_ext`、`pgs3`、`pgtelemetry`、`plphp`、`stannum`、`textsearch_intl`、`tin`、`vgram`。
   - **随主包新增 3 个子扩展**：`pg_lion_citext`、`pg_lion_vector`、`pg_statecharts_dev`。
   - **移除 2 个子扩展**：`documentdb_distributed`（上游 DocumentDB 1.0 移除）与 `pgcontext_pgvector`。
@@ -365,7 +365,7 @@ This table consolidates the RPM/DEB changes since v4.5.0, checked against the PG
 
 **INFRA、PIG 与上游仓库更新汇总 / INFRA, PIG and upstream updates**
 
-合并 v4.5.0 之后的 [Infra 变更日志](/docs/repo/infra/log/) 与 [PIG 版本发布](/docs/pig/release/)。`UPSTREAM` 行对应独立的 Docker/Nginx 上游仓库模块；工具链、应用与可选服务按需安装。
+合并 v4.5.0 之后的 [Infra 变更日志](/docs/repo/infra/log/) 与 [PIG 版本发布](https://pig.pgsty.com/zh/release/)。`UPSTREAM` 行对应独立的 Docker/Nginx 上游仓库模块；工具链、应用与可选服务按需安装。
 This table consolidates the INFRA and PIG changes since v4.5.0. `UPSTREAM` rows belong to the separate Docker/Nginx repository modules. Toolchains, applications and optional services remain opt-in.
 
 | 仓库 / Repo | 项目 / Package | 版本变化 / Versions | 说明 / Notes |
@@ -1018,7 +1018,7 @@ Pigsty v4.4.0 是一个维护版本，重点涵盖 PostgreSQL 18.4、PostgreSQL 
 - Patroni 日志改用 `/pg/log/patroni` 与 `job=patroni`；使用旧 syslog 选择器的自定义日志查询和告警规则需要同步更新。
 - VIP 接口默认值改为 `auto`，dnsmasq 记录迁移到 `/etc/dnsmasq.d/pigsty`，同时 Pigsty 开始管理 `/etc/default/haproxy`；非标准网络环境应保留显式覆盖配置。
 - etcd 默认后端配额从 16 GiB 降至 8 GiB；应用新配置前请先检查现有后端用量。
-- `pig` 自动化脚本执行破坏性命令时必须传入 `-y/--yes`；`pig pb restore` 与 `pig pitr` 均要求指定且仅指定一个恢复目标。参见 [`pig` v1.5](https://pigsty.cc/docs/pig/release/#v150) 发布说明。
+- `pig` 自动化脚本执行破坏性命令时必须传入 `-y/--yes`；`pig pb restore` 与 `pig pitr` 均要求指定且仅指定一个恢复目标。参见 [`pig` v1.5](https://pig.pgsty.com/zh/release/pig-1.5.0/) 发布说明。
 - Supabase Analytics 改用 `_supabase` 数据库与 `_analytics` 模式；现有部署切换新版栈前应先创建这些对象。
 
 **安全与运维**

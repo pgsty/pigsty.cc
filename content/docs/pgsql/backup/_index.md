@@ -18,8 +18,8 @@ Pigsty 使用 [**pgBackRest**](https://doc.pg.center/pgbackrest/zh/v2.60/) 管�
 | 层次   | 接口                                                                              | 形态            | 适用场景                   |
 |:-----|:--------------------------------------------------------------------------------|:--------------|:-----------------------|
 | 集群编排 | [**`pg_pitr`**](/docs/pgsql/backup/restore/#pitr-参数定义) 参数 + `pgsql-pitr.yml` 剧本 | Ansible 剧本    | 生产集群恢复：编排 HA、etcd 与多节点 |
-| 实例编排 | [**`pig pitr`**](/docs/pig/pitr)                                                | 命令行工具         | 单节点恢复：在数据库节点上直接编排执行    |
-| 命令原语 | [**`pig pb`**](/docs/pig/pb) / `pb` 别名 / `pg-backup` 脚本                         | pgBackRest 封装 | 备份、查询、清理，以及非托管实例的裸恢复   |
+| 实例编排 | [**`pig pitr`**](https://pig.pgsty.com/zh/pitr/)                                                | 命令行工具         | 单节点恢复：在数据库节点上直接编排执行    |
+| 命令原语 | [**`pig pb`**](https://pig.pgsty.com/zh/pb/) / `pb` 别名 / `pg-backup` 脚本                         | pgBackRest 封装 | 备份、查询、清理，以及非托管实例的裸恢复   |
 | 底层引擎 | [**`pgbackrest`**](https://doc.pg.center/pgbackrest/zh/v2.60/)                                           | 原生命令          | 一切封装的最终执行者             |
 {.full-width}
 
