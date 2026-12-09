@@ -135,11 +135,15 @@ v4.7 源码中的 `bin/get-pkg` 默认版本是 `v4.7.0`。以上命令显式选
 |:-----------------|:------------------------------------------|:-----------------------|
 | `cache_pkg_name` | `pigsty-pkg-${version}.${os}.${arch}.tgz` | 离线包文件名模板               |
 | `cache_pkg_dir`  | `dist/${version}`                         | 管理节点上的输出目录             |
-| `cache_tmp_dir`  | `/var/tmp`                                | 目标节点生成归档的临时目录，覆盖时需预先创建 |
+| `cache_tmp_dir`  | `/var/tmp`                                | 目标节点生成归档的临时目录，打包时自动创建 |
 | `cache_repo`     | `pigsty`                                  | 从目标节点打包的本地仓库；多个仓库用逗号分隔 |
 {.wide .expand}
 
-输出目录同时包含 MD5 格式的 `checksums` 校验文件。若管理节点的 `dist/<version>/pigsty-<version>.tgz` 存在，`cache_src` 步骤会将其一并拷入仓库目录；`cache.yml` 本身不会自动从工作树打包源码归档。
+若管理节点已备好 `dist/<version>/pigsty-<version>.tgz`，且打包范围包含主仓库，`cache_src` 会把这个源码归档一并拷入仓库目录。
+
+**校验自建归档。** v4.7 的 `cache_info` 为管理节点输出目录中的每个 `*.tgz` 计算 SHA-256，写入 `SHA256SUMS` 和内容相同的普通文件 `checksums`。在该目录运行 `sha256sum -c SHA256SUMS`，macOS 可用 `shasum -a 256 -c SHA256SUMS`。如果只传输一个包并改名为 `/var/tmp/pkg.tgz`，在目标节点运行 `sha256sum /var/tmp/pkg.tgz`，与清单中原文件名对应的摘要核对。
+
+`cache_create` 在目标仓库原地清理旧包。打包单个 DEB 主仓库时，它为 `gpg-agent` 保留 `pinentry-curses`，裁掉未被其他包或清单请求使用的备用前端及其独占依赖。多仓库打包保留全部前端。单独运行 `-t cache_tgz` 会按仓库现状打包，通过 `gzip -t` 后替换归档。
 
 我们也提供 [**付费服务**](/docs/about/service/)，按指定 Linux 基线制作并验证离线软件包，参考价格为 **¥300**，具体范围与报价请联系确认。
 
