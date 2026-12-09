@@ -92,6 +92,12 @@ git checkout {{< param stable_version >}};  # 使用 git 安装时，请务必�
 
 ### 从源码安装 v4.7 {#source-v47}
 
+在新的管理节点上，可以用 `beta` 脚本安装 v4.7.0 预览源码包：
+
+```bash
+curl -fsSL https://pigsty.cc/beta | bash -s v4.7.0
+```
+
 要复现本文档的 v4.7 配置，可在管理节点的新目录中检出以下提交，再继续执行后面的引导与配置步骤。
 
 ```bash

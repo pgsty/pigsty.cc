@@ -194,25 +194,25 @@ curl -fsSL https://repo.pigsty.io/get | bash;
 ```
 
 
-要 [**安装**](/docs/deploy/install#安装) 最新特定版本的 Pigsty，可以使用 **`-s <version>`** 参数：
+要安装指定版本，可以将版本号传给 `bash -s`。以下示例安装当前稳定版：
 
 ```bash {tab="pigsty.cc（中国）" group="pigstycc-pigstyio" value="pigstycc"}
-curl -fsSL https://repo.pigsty.cc/get | bash -s <version>  # 安装特定版本（当前稳定版：{{< param stable_version >}}）
+curl -fsSL https://repo.pigsty.cc/get | bash -s {{< param stable_version >}}
 ```
 
 ```bash {tab="pigsty.io（全球）" value="pigstyio"}
-curl -fsSL https://repo.pigsty.io/get | bash -s <version>  # 安装特定版本（当前稳定版：{{< param stable_version >}}）
+curl -fsSL https://repo.pigsty.io/get | bash -s {{< param stable_version >}}
 ```
 
 
-要 [**安装**](/docs/deploy/install#安装) 最新 Beta 版本的 Pigsty 源代码，可以使用 **`beta`** 脚本：
+要试用 [**v4.7 预览版**](/docs/deploy/install/#source-v47)，可以使用 `beta` 脚本并显式指定源码包版本：
 
 ```bash {tab="pigsty.cc（中国）" group="pigstycc-pigstyio" value="pigstycc"}
-curl -fsSL https://repo.pigsty.cc/beta | bash;
+curl -fsSL https://pigsty.cc/beta | bash -s v4.7.0
 ```
 
 ```bash {tab="pigsty.io（全球）" value="pigstyio"}
-curl -fsSL https://repo.pigsty.io/beta | bash;
+curl -fsSL https://repo.pigsty.io/beta | bash -s v4.7.0
 ```
 
 如果你是开发者，或者想要获取最新的开发版本，可以直接 git 克隆 Pigsty 代码仓库：

@@ -58,11 +58,12 @@ Pigsty 默认从互联网上游 [**安装**](/docs/setup/install/) 所需软件�
 
 ```bash
 bin/get-pkg -v v4.6.0                                   # 自动探测当前系统架构，从 GitHub 下载 v4.6.0 离线包到 /var/tmp/pkg.tgz
-bin/get-pkg -v v4.6.0 -c                                # 从中国镜像 CDN（repo.pigsty.cc）下载当前系统离线包
-bin/get-pkg -v v4.6.0 -c -o el9.x86_64 -p /var/tmp/pkg.tgz  # 下载指定系统与架构的离线包
+bin/get-pkg -v v4.6.0 -o el9.x86_64 -p /var/tmp/pkg.tgz  # 从 GitHub 下载指定系统与架构的离线包
 ```
 
 v4.7 源码中的 `bin/get-pkg` 默认版本是 `v4.7.0`。以上命令显式选择已发布的 `v4.6.0` 归档。请配套使用该版本源码、运行系统和 CPU 架构。
+
+在可联网的新管理节点上，运行 `curl -fsSL https://pigsty.cc/pkg | bash -s v4.6.0` 可安装已发布的 v4.6.0 源码并下载配套离线包。省略版本号时，`pkg` 默认选择待发布的 v4.7.0。脚本先尝试中国镜像，再尝试 GitHub Releases；两个来源都没有所选版本的离线包时，脚本会退出。
 
 发布页面同时提供源码包、`checksums` 校验文件及对应的 `.asc` GPG 签名，每个发布资产也在 [**GitHub 发布页面**](https://github.com/pgsty/pigsty/releases/tag/v4.6.0) 展示 SHA-256 摘要；验证方法详见 [**GPG 签名**](/docs/repo/gpg/#github-发布资产验证)。旧版离线包可从 [**历史发布页面**](https://github.com/pgsty/pigsty/releases) 获取。
 
