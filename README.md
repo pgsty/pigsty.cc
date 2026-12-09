@@ -40,7 +40,7 @@ dark, and system mode share `td-color-theme` across pages.
 
 Do not restore a copied `navbar.html`, global palette overrides, or a separate
 homepage theme controller. When upgrading OINK, review the small menu-body
-override and check both grouped menus, all four styles, language/search controls,
+override and check both grouped menus, each offered style, language/search controls,
 and mobile drawers on the homepage and documentation.
 
 OINK 1.9.0's Mermaid viewer and `.wide .expand` table reader are inherited by

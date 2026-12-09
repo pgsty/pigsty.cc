@@ -1,3 +1,4 @@
+{{- .Page.Store.Set "tdOutputFormat" "html" -}}
 <!DOCTYPE html>
 <html{{ partial "shell/document-attrs.html" (dict "page" . "theme_init" false) }} data-bs-theme="light" data-theme="light" class="no-js">
 <head>
@@ -37,7 +38,7 @@
     "applicationCategory": "DeveloperApplication",
     "operatingSystem": "Linux",
     "url": "https://pigsty.cc",
-    "softwareVersion": "{{ strings.TrimPrefix "v" .Site.Params.version }}",
+    "softwareVersion": "{{ strings.TrimPrefix "v" .Site.Params.stable_version }}",
     "license": "https://www.apache.org/licenses/LICENSE-2.0",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" },
     "description": "{{ .Site.Params.description }}"
@@ -87,22 +88,28 @@
   <!-- Landing Page CSS（指纹化：改动后 URL 变化，避免 CDN / 浏览器缓存旧样式） -->
   {{ $landingCss := resources.Get "css/landing-v3.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ $landingCss.RelPermalink }}" integrity="{{ $landingCss.Data.Integrity }}">
-  {{/* OINK 的 chrome 样式表（导航栏、外观菜单与四套配色），
-       加上本站的品牌色差异、首页令牌桥接和导航分组样式。
+  {{/* chrome 提供导航和外观菜单；独立首页还要加载共用的无障碍控件样式。
        发布在 css/ 下，样式内的 ../webfonts 相对路径才能解析。 */}}
   {{ $appearanceCss := slice
     (partial "css/bundle.html" "chrome")
+    (resources.Get "css/td/accessibility.css")
+    (resources.Get "css/project.css")
     (resources.Get "css/landing-appearance.css")
     (resources.Get "css/project/navbar.css")
     | resources.Concat "css/home-appearance.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ $appearanceCss.RelPermalink }}" integrity="{{ $appearanceCss.Data.Integrity }}">
-  {{ $localSearch := partial "shell/search-enabled.html" . }}
-  {{ if $localSearch }}
-  {{ $searchCss := slice
-    (resources.Get "css/landing-search.css")
-    (partial "css/bundle.html" "search")
-    | resources.Concat "css/home-search.css" | minify | fingerprint }}
-  <link rel="stylesheet" href="{{ $searchCss.RelPermalink }}" integrity="{{ $searchCss.Data.Integrity }}">
+  {{ $keyboardNav := ne (partial "ui-param.html" (dict "page" . "key" "keyboard_nav")) false }}
+  {{/* 即使本地搜索关闭，浏览历史弹窗也会使用搜索面板的样式。 */}}
+  {{ if or $keyboardNav (partial "shell/search-enabled.html" .) }}
+    {{ $layers := slice (partial "css/bundle.html" "search") }}
+    {{ if $keyboardNav }}
+      {{ $layers = $layers | append
+        (resources.Get "css/td/shortcodes/content-primitives.css")
+        (resources.Get "css/td/shell/kbd-nav.css") }}
+    {{ end }}
+    {{ $searchCss := $layers | append (resources.Get "css/landing-search.css")
+      | resources.Concat "css/home-search.css" | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ $searchCss.RelPermalink }}" integrity="{{ $searchCss.Data.Integrity }}">
   {{ end }}
 
   <!-- Analytics -->
@@ -116,11 +123,13 @@
   </script>
   {{ end }}
 </head>
-<body class="landing-page">
+{{ $navbar := partial "shell/navbar-enabled.html" . }}
+<body class="landing-page{{ if $navbar }} td-shell-chrome--navbar{{ end }}">
 
-  {{ partial "navbar.html" . }}
+  {{ partial "skip-link.html" . }}
+  {{ if $navbar }}{{ partial "navbar.html" . }}{{ end }}
 
-  <main>
+  <main id="td-main-content" tabindex="-1">
 
   <!-- ============================================
        Section 1: Hero — The Powered Board
