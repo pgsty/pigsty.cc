@@ -25,7 +25,7 @@ Pigsty 的 PGSQL 模块由多个组件构成，每个组件都以 systemd 服务
 | pgbouncer_exporter | **`9631`** | `pgbouncer_exporter` | Pgbouncer 监控指标导出器            |
 | pgbackrest_exporter | **`9854`** | `pgbackrest_exporter` | pgBackRest 备份监控指标导出器        |
 | vip-manager        | -          | `vip-manager`        | 可选，管理 L2 VIP 地址漂移            |
-{.full-width}
+{.full-width .wide .expand}
 
 > [!WARNING] 重要提示
 > **不要直接使用 systemctl 管理 PostgreSQL 服务**。PostgreSQL 由 Patroni 托管，应通过 [**`patronictl`**](/docs/pgsql/admin/patroni) 命令进行管理。

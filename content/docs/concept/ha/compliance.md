@@ -46,7 +46,7 @@ categories: [概念]
 | 最大可用同步（`norm` + `pg_rpo: 0`） | 目标 < 45s        | 正常 0；无同步副本时可降级   | 需结合完整架构评估 |
 | 快速严格同步（`fast` + `crit.yml`）  | 目标 < 30s        | 已确认事务 0          | 需结合完整架构评估 |
 | 两地三中心 + 同步                   | 取决于网络与所选 RTO 预设 | 取决于同步/严格模式       | 需结合完整架构评估 |
-{.full-width}
+{.full-width .wide}
 
 
 -----------
@@ -297,7 +297,7 @@ Basel III 是国际银行业监管的核心框架，由巴塞尔银行监管委�
 | HIPAA EHR       | ✅                 | ✅                             | ✅ 默认即满足        |
 | Basel III 核心银行  | 需配置同步             | `fast` + 严格同步目标 RTO<30s、RPO=0 | 需按监管与演练确认      |
 | SHARE 78 Tier 7 | Tier 6            | Tier 6-7                      | ✅ 配合连接池可达      |
-{.full-width}
+{.full-width .wide .expand}
 
 
 -----------

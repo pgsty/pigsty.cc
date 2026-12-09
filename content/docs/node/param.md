@@ -95,7 +95,7 @@ categories: [参考]
 | [`node_firewall_mode`](#node_firewall_mode)               |  `enum`  | `C` | 防火墙模式：zone（默认启用），off（关闭），none（自管）          |
 | [`node_firewall_intranet`](#node_firewall_intranet)       | `cidr[]` | `C` | 内网 CIDR 列表，用于配置防火墙规则                       |
 | [`node_firewall_public_port`](#node_firewall_public_port) | `port[]` | `C` | 公网开放端口列表，默认为 [22, 80, 443]                 |
-{.full-width}
+{.full-width .wide}
 
 [`NODE_ADMIN`](#node_admin) 参数组用于配置节点的管理员用户、数据目录与命令别名。
 
@@ -110,7 +110,7 @@ categories: [参考]
 | [`node_admin_pk_current`](#node_admin_pk_current)     |   `bool`   | `C` | 将当前用户的 ssh 公钥添加到管理员的 authorized_keys 中吗？ |
 | [`node_admin_pk_list`](#node_admin_pk_list)           | `string[]` | `C` | 要添加到管理员用户的 ssh 公钥                        |
 | [`node_aliases`](#node_aliases)                       |   `dict`   | `C` | 配置主机上的 Shell Alias 命令，KV 字典              |
-{.full-width}
+{.full-width .wide .expand}
 
 [`NODE_TIME`](#node_time) 参数组用于配置节点的时区、NTP 时间同步与定时任务。
 

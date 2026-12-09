@@ -226,9 +226,9 @@ curl -fsS http://<kafka-ip>:9404/metrics | head -n 40
 
 ## 为什么 SCRAM 凭据只重设密码而不删除？（KAFKA-20774）
 
-在 Apache Kafka 3.5 至 4.4 版本中（上游已在 4.5 作为 [KAFKA-20774](https://issues.apache.org/jira/browse/KAFKA-20774) 修复），通过 `--delete-config SCRAM-SHA-512` 删除 SCRAM 凭据可能触发元数据回放缺陷：任何从空基线重建元数据镜像的 Broker（在下一次元数据快照生成前重启——默认约一小时内——或空盘新加入集群）都可能加载出**零条** SCRAM 凭据，从而拒绝所有客户端、管理工具与节点间认证。
+在 Apache Kafka 3.5 至 4.4 版本中（上游已在 4.5 作为 [KAFKA-20774](https://issues.apache.org/jira/browse/KAFKA-20774) 修复），通过 `--delete-config SCRAM-SHA-512` 删除 SCRAM 凭据可能触发元数据回放缺陷：任何从空基线重建元数据镜像的 Broker（在下一次元数据快照生成前重启——默认约一小时内——或空盘新加入集群）都可能加载出 **零条** SCRAM 凭据，从而拒绝所有客户端、管理工具与节点间认证。
 
-因此 Pigsty 的 `kafka` 角色**从不删除** SCRAM 凭据：凭据轮换在全员切到新槽位后，将退下的备用槽位（`pigsty-broker-a|b`）重设为一个不落盘的随机密码。在升级到包含修复的 Kafka 版本之前，运维人员也应遵循同一原则——撤权时移除用户 ACL 并重设随机密码，切勿手工删除 SCRAM 记录。若误删已经导致 Broker 拒绝登录，需先把受影响 Broker 停服后（或全员故障时通过临时 mTLS 监听端口）为所有被删用户重新设置密码，再重启受影响节点（若节点已写出丢失凭据的新快照，则需通过 `kafka-rm.yml` + `kafka.yml` 替换重建），详细救援步骤见 `roles/kafka/README.md`。
+因此 Pigsty 的 `kafka` 角色 **从不删除** SCRAM 凭据：凭据轮换在全员切到新槽位后，将退下的备用槽位（`pigsty-broker-a|b`）重设为一个不落盘的随机密码。在升级到包含修复的 Kafka 版本之前，运维人员也应遵循同一原则——撤权时移除用户 ACL 并重设随机密码，切勿手工删除 SCRAM 记录。若误删已经导致 Broker 拒绝登录，需先把受影响 Broker 停服后（或全员故障时通过临时 mTLS 监听端口）为所有被删用户重新设置密码，再重启受影响节点（若节点已写出丢失凭据的新快照，则需通过 `kafka-rm.yml` + `kafka.yml` 替换重建），详细救援步骤见 `roles/kafka/README.md`。
 
 
 --------

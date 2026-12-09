@@ -33,7 +33,7 @@ Pigsty 默认创建四个 **业务角色** —— 它们不可登录，作为权
 | `dbrole_readwrite` | `NOLOGIN` | `dbrole_readonly`               | 全局读写（DML），业务账号的默认选择                                  |
 | `dbrole_admin`     | `NOLOGIN` | `dbrole_readwrite`、`pg_monitor` | 对象创建（DDL），管理与发布流程使用                                  |
 | `dbrole_offline`   | `NOLOGIN` | -                               | 独立只读角色，可配合 [**HBA**](/docs/concept/sec/auth) 限制到离线实例 |
-{.full-width}
+{.full-width .wide}
 
 以及四个 **系统用户**，各自只承担一种职责：
 

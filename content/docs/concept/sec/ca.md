@@ -81,7 +81,7 @@ psql "host=pg-meta dbname=postgres user=dbuser_dba sslmode=verify-full sslrootce
 | [**MySQL**](/docs/mysql/)                             | `<实例名>`             | `/etc/mysql/pki/server.{crt,key}`   | 强制安全传输；客户端与组复制校验证书链                                                            |
 | [**Nginx**](/docs/concept/arch/infra#nginx)           | `pigsty`（SAN 含门户域名与节点 IP/VIP） | `/etc/nginx/conf.d/cert/`           | HTTPS 默认开启（[`nginx_sslmode`](/docs/infra/param#nginx_sslmode)）                 |
 | [**INFRA 节点**](/docs/concept/arch/node#infra节点)       | `<节点 IP>`           | `/etc/pki/infra.{crt,key}`          | 供基础设施组件使用                                                                      |
-{.full-width}
+{.full-width .wide .expand}
 
 关键服务端证书的 **SAN（Subject Alternative Name）** 自动覆盖常见接入入口，便于客户端启用 `verify-full` 主机名校验：
 

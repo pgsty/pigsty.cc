@@ -186,7 +186,7 @@ kafka_users:
 完整剧本会幂等收敛密码、该用户的 ACL 集合与显式给出的 Quota 字段。密码不要以明文提交到仓库或输出到日志。移除用户条目不会自动删除 Principal/凭据。
 
 > [!WARNING] Kafka <= 4.4 切勿手工删除 SCRAM 凭据（KAFKA-20774）
-> 在 Kafka 4.4 及以前版本中（上游已在 4.5 作为 [KAFKA-20774](https://issues.apache.org/jira/browse/KAFKA-20774) 修复），执行 `--delete-config SCRAM-SHA-512` 删除 SCRAM 凭据后，任何从空基线重建元数据镜像的 Broker（在下一次元数据快照前重启，或空盘新加入）都可能丢失**全部** SCRAM 凭据并拒绝所有客户端与节点间认证。废止用户应清空其 ACL 并将密码重设为不落盘的随机串，而非删除凭据。详见 [常见问题：KAFKA-20774](/docs/kafka/faq#为什么-scram-凭据只重设密码而不删除kafka-20774)。
+> 在 Kafka 4.4 及以前版本中（上游已在 4.5 作为 [KAFKA-20774](https://issues.apache.org/jira/browse/KAFKA-20774) 修复），执行 `--delete-config SCRAM-SHA-512` 删除 SCRAM 凭据后，任何从空基线重建元数据镜像的 Broker（在下一次元数据快照前重启，或空盘新加入）都可能丢失 **全部** SCRAM 凭据并拒绝所有客户端与节点间认证。废止用户应清空其 ACL 并将密码重设为不落盘的随机串，而非删除凭据。详见 [常见问题：KAFKA-20774](/docs/kafka/faq#为什么-scram-凭据只重设密码而不删除kafka-20774)。
 
 
 --------
@@ -304,7 +304,7 @@ Reassignment，再规划 Controller 高可用或维护窗口，最后让新的�
 
 执行内容依次为：先在停服前通过幸存成员执行 `remove-controller` 摘除 KRaft Voter 条目（若该成员是 Voter；多成员退役时严格串行，若 Quorum 不可读或摘除失败会立即终止剧本而不停服删盘）→ 注销监控 Target → 停止服务 → 通过幸存成员执行 `kafka-cluster.sh unregister` 注销 Broker（仅对已未注册的幂等状态放行，其余错误失败中止）→ 清理本机配置与数据（受 `kafka_rm_data` 控制）。如果集群中同时存在已死节点与存活待缩容节点，必须先退役已死节点；只有在核对现场 Quorum、Broker 注册、副本健康以及目标本机状态后，才从 `pigsty.yml` 删除该成员条目。
 
-退役前请自行确认：剩余 Controller 仍构成多数派、保持奇数个 Controller、剩余 Broker 数不低于现有 Topic 的最大 RF。如果被退役 Broker 上仍有 Partition 副本，角色会在停服注销后打印警告：这些 Partition 将保持副本不足，直到同 `kafka_seq` 的替换节点重新加入（继承**副本分配**并仅从**幸存副本**补齐数据；若该盘保存了某分区的唯一副本，删盘后需依赖备份恢复），或你显式执行 Reassignment 将副本迁走。**计划内缩容应当先 Reassignment 排空、再退役**。
+退役前请自行确认：剩余 Controller 仍构成多数派、保持奇数个 Controller、剩余 Broker 数不低于现有 Topic 的最大 RF。如果被退役 Broker 上仍有 Partition 副本，角色会在停服注销后打印警告：这些 Partition 将保持副本不足，直到同 `kafka_seq` 的替换节点重新加入（继承 **副本分配** 并仅从 **幸存副本** 补齐数据；若该盘保存了某分区的唯一副本，删盘后需依赖备份恢复），或你显式执行 Reassignment 将副本迁走。**计划内缩容应当先 Reassignment 排空、再退役**。
 
 
 --------
