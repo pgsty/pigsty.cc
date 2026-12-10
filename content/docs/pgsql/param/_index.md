@@ -2165,25 +2165,27 @@ pgbackrest_repo:                  # pgbackrest 仓库：https://pgbackrest.org/c
 常用子字段示例：
 
 ```yaml
-pg_pitr:                          # 定义一个 PITR 恢复任务
-  cluster: pg-meta                # 备份源集群名（stanza），默认取当前 pg_cluster
-  type: time                      # 恢复目标类型：default, time, xid, name, lsn, immediate
-  time: "2026-08-13 10:00:00+08"  # 目标时间点（与 name / xid / lsn 互斥）
-  # name: "restore_point_name"    # 命名还原点
-  # xid: "100000"                 # 目标事务 ID
-  # lsn: "0/3000000"              # 目标 LSN
-  set: latest                     # 起始备份集，默认为 latest
-  timeline: latest                # 目标时间线，默认为 latest 或正整数
-  exclusive: false                # 是否排除恢复目标点本身，默认为 false
-  action: pause                   # 抵达恢复目标后的动作：pause, promote, shutdown
-  archive: true                   # 恢复后是否保留归档配置，默认为 true
-  db_include: []                  # 仅恢复指定数据库列表
-  db_exclude: []                  # 排除指定数据库列表
-  link_map: {}                    # 表空间软链接重映射
-  process: 4                      # 并行恢复进程数，默认取节点 CPU 核数
-  repo: {}                        # 覆盖恢复源仓库定义，默认使用 pgbackrest_repo[pgbackrest_method]
-  backup: false                   # 恢复前是否将原 PGDATA 移至 <pg_data>-backup（会覆盖已有备份目录）
+pg_pitr:
+  cluster: pg-meta                 # 源 stanza，默认取目标的 pg_cluster
+  time: "2025-07-13 10:00:00+00"   # 也可选择 name、xid、lsn 之一，或单独使用 type: immediate
+  set: latest                      # 起始备份标签，time 和 lsn 可由 pgBackRest 选取
+  timeline: latest                 # 目标时间线，可指定时间线编号
+  exclusive: false                 # 仅对 time、xid、lsn 有效
+  action: pause                    # 显式目标可选 pause、promote 或 shutdown
+  replica: preserve                # preserve、delta 或 basebackup
+  repo_shared: false               # 所有成员在同一路径挂载同一 POSIX 仓库时设为 true
+  archive: true                    # 保留归档配置，探索性恢复可设为 false
+  backup: false                    # 将主库自包含的数据目录改名为 <data>-backup，要求该路径空缺
+  db_include: []                   # 选择性恢复的数据库
+  db_exclude: []                   # 排除的数据库
+  link_map: {}                     # PGDATA 软链接映射，如 pg_wal
+  process: 4                       # 恢复并行度，默认取节点 CPU 核数
+  repo: {}                         # 临时恢复源仓库，默认使用 pgbackrest_repo[pgbackrest_method]
+  data: /pg/data                   # 恢复目录，默认取 pg_data
+  port: 5432                       # 恢复端口，默认取 pg_port
 ```
+
+`pg_pitr` 未定义时跳过恢复。空字典 `{}` 表示回放到连续可读 WAL 的末尾。`replica` 可按成员指定，所有成员须使用相同的恢复来源与目标。
 
 分阶段执行流程与安全注意事项请参见 [**恢复操作**](/docs/pgsql/backup/restore/) 与 [**手工 PITR 演练**](/docs/pgsql/tutorial/pitr/)。
 

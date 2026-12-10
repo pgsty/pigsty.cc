@@ -19,8 +19,8 @@ Pigsty 提供三个层次的恢复入口，共用 [**同一套参数语义**](/d
 用恢复克隆出新集群（不影响生产的推荐姿势）请参阅 [**克隆数据库集群**](/docs/pgsql/backup/cluster/)。
 
 > [!CAUTION] PITR 会覆盖目标集群
-> `pgsql-pitr.yml` 会暂停 HA、停止 Patroni/PostgreSQL、以 `pgbackrest --force restore` 覆盖目标数据目录，
-> 随后删除目标集群的 etcd 前缀并重建 HA；它只打印计划，**不会等待人工确认**。
+> `pgsql-pitr.yml` 会暂停 HA、停止 Patroni/PostgreSQL、以 `pgbackrest --delta restore` 还原目标数据目录，
+> 随后删除目标集群的 etcd 前缀并重建 HA；它打印计划后直接执行。
 > 执行任何实质恢复前，必须先用 `pig pg list <目标集群>` 核对当前拓扑、用 `pig pb info` 核对近期备份与恢复窗口，
 > 由操作者复述并确认精确的目标集群与恢复点。生产恢复仍应安排维护窗口并保留独立、已验证的备份。
 
@@ -52,16 +52,10 @@ pig pb info
 ```
 
 > [!NOTE] 命令行传参请使用合法 JSON
-> `-e` 传入的参数必须是合法 JSON：键与字符串值都要加双引号，例如 `{"pg_pitr": {"time": "...", "archive": true}}`。
+> 用 `-e` 在命令行传入内联 JSON 时，键与字符串值都要加双引号，例如 `{"pg_pitr": {"time": "...", "archive": true}}`。
 > 布尔值不加引号，字符串必须加 —— 引号缺失会导致参数解析失败或静默取错值。
 
-剧本会依次执行：暂停 Patroni 高可用 → 停止集群进程 → 执行 pgbackrest 增量还原 → 启动 PostgreSQL 并等待 WAL 重放到达恢复目标 →
-用 `pg_controldata` 打印控制信息 → 清理 etcd 元数据 → 在目标点提升主库 → 重新拉起集群与高可用。
-如果 PostgreSQL 在到达目标前退出或暂停（例如目标超出归档末尾），剧本会直接失败。
-Patroni 接管时会丢弃恢复目标，因此主库若仍暂停或停机在目标点，剧本会先在目标点提升它，再启动 Patroni。
-只有主库会执行还原与重放；从库在 `up` 之前保持原样，`up` 阶段待新主库可写后，逐个清空从库数据目录，由 Patroni 从新主库重新克隆。
-执行过程的第一步会打印完整的恢复计划（源集群、目标、还原命令），但不会暂停等待确认。
-如果需要在目标点检查数据，请使用下文的 [**分步执行**](#分步执行)，并显式选择 `action: pause`。
+剧本暂停 HA，停止所有成员，在清单指定的主库上按校验和还原文件并回放 WAL。显式目标不可达时，剧本报错，集群保持在维护状态。要在接管前查询数据，请按 [分步执行](#分步执行) 选择 `action: pause`。
 
 
 --------
@@ -71,7 +65,7 @@ Patroni 接管时会丢弃恢复目标，因此主库若仍暂停或停机在目
 `pg_pitr` 支持 [**六类恢复目标**](/docs/concept/pitr/mechanism/#目标恢复到哪一刻)，其中四类目标值互斥，只能指定一个：
 
 ```yaml {tab="default/latest"}
-pg_pitr: { }  # 恢复到最新状态（WAL 归档流末尾）
+pg_pitr: { }  # 回放到连续可读的 WAL 末尾
 ```
 
 ```yaml {tab="time"}
@@ -94,8 +88,7 @@ pg_pitr: { name: "some_restore_point" }
 pg_pitr: { type: "immediate" }
 ```
 
-未指定任何目标时，重放全部 WAL 归档恢复到最新状态（内部类型 `default`）；
-`immediate` 类型在到达第一个一致点后立即停止，用于最快恢复出可用实例（例如验证备份）。
+省略目标时，PostgreSQL 顺序回放连续可读的 WAL。达到一致点后，即使仓库还有更晚的 WAL，缺段也可能让恢复正常结束。必须恢复到某个业务位置时，使用已知的 LSN 或命名恢复点。`immediate` 在所选备份首次达到一致状态时停止。
 
 ### 按时间恢复
 
@@ -120,7 +113,7 @@ SELECT pg_create_restore_point('before_migration');
 ### 按事务 ID 恢复
 
 如果误删数据的事务号已知（从监控仪表盘或 CSVLOG 的 `TXID` 字段获取），
-配合 `exclusive` 精确停在该事务 **之前**，一条数据都不多丢：
+设置 `exclusive` 可停在该事务的提交记录之前：
 
 ```bash
 ./pgsql-pitr.yml -l pg-meta -e '{"pg_pitr": { "xid": "250000", "exclusive": true, "action": "promote" }}'
@@ -137,7 +130,7 @@ SELECT pg_create_restore_point('before_migration');
 
 > [!NOTE] 包含与排除
 > 恢复目标默认是"包含"（inclusive）的：目标点上的事务会被重放。
-> `exclusive: true` 排除目标点本身 —— 例如 `xid: 250000, exclusive: true` 时，最后被重放的是 249999 号之前已提交的事务。
+> 例如 `xid: "250000", exclusive: true` 会排除该事务的提交。其他事务是否保留取决于提交记录在 WAL 中的位置。
 > 仅适用于 `time`、`xid`、`lsn` 目标，对应 PostgreSQL 的 [`recovery_target_inclusive`](https://www.postgresql.org/docs/current/runtime-config-wal.html#RECOVERY-TARGET-INCLUSIVE)。
 
 
@@ -149,10 +142,10 @@ SELECT pg_create_restore_point('before_migration');
 
 - `cluster`：源 stanza —— 使用共享仓库中 **其他集群** 的备份恢复（[**克隆集群**](/docs/pgsql/backup/cluster/) 的基础）
 - `repo`：临时指定备份仓库定义（格式同 [**`pgbackrest_repo`**](/docs/pgsql/param#pgbackrest_repo) 的仓库条目），例如从旧仓库或异地仓库恢复
-- `set`：从指定的 [**备份标签**](/docs/pgsql/backup/mechanism/#备份链与备份标签) 开始还原（默认自动选择目标点前最近的备份集，用 `pb info` 查看可用标签）
+- `set` 指定起始备份标签。`time` 和 `lsn` 可让 pgBackRest 选取合适的备份。使用 `name`、`xid` 或恢复旧分支时，从 `pgbackrest info` 选择目标点之前已完成且位于其历史上的备份，必要时指定 `timeline`。
 
 ```bash
-./pgsql-pitr.yml -l pg-meta2 -e '{"pg_pitr": { "cluster": "pg-meta", "archive": false, "action": "promote" }}'           # 用 pg-meta 的备份恢复 pg-meta2
+./pgsql-pitr.yml -l pg-meta2 -e '{"pg_pitr": { "cluster": "pg-meta", "archive": false }}'           # 用 pg-meta 的备份恢复 pg-meta2
 ./pgsql-pitr.yml -l pg-meta2 -e '{"pg_pitr": { "cluster": "pg-meta", "time": "2025-07-14 08:00:00+00", "archive": false, "action": "promote" }}' # 并指定时间点
 ```
 
@@ -161,91 +154,80 @@ SELECT pg_create_restore_point('before_migration');
 
 ## 分步执行
 
-一步到位固然方便，但在生产事故中，您可能希望亲手控制每个阶段。剧本的任务树支持用 tags 三步走：
-
-```bash
-# 确认备份、恢复点和精确目标 pg-meta 后，按顺序执行；不要跳过阶段间检查
-./pgsql-pitr.yml -l pg-meta -t down     # 第一步：暂停 HA，停止 patroni 与 postgres
-./pgsql-pitr.yml -l pg-meta -t pitr     # 第二步：执行还原与重放，打印恢复控制信息
-./pgsql-pitr.yml -l pg-meta -t up       # 第三步：清理 etcd，拉起集群，恢复 HA
-```
+在管理节点将目标保存为 `pitr.yml`。三个阶段复用同一份文件，`-l` 选中目标集群的所有成员。
 
 ```yaml
-# down                 : # 停止高可用并关闭 patroni 和 postgres
-#   - pause            : # 暂停 patroni 自动故障切换
-#   - stop             : # 停止 patroni 和 postgres 服务
-#     - stop_patroni   : # 停止 patroni 服务
-#     - stop_postgres  : # 停止 postgres 服务
-# pitr                 : # 仅在主库上执行 PITR 过程
-#   - config           : # 生成 pgbackrest 配置和恢复脚本
-#   - backup           : # 可选：备份原有数据目录
-#   - restore          : # 运行 pgbackrest 恢复命令
-#   - recovery         : # 启动 postgres 并等待重放到达恢复目标
-#   - verify           : # 验证恢复后的集群控制数据
-# up:                  : # 启动 postgres / patroni 并恢复高可用
-#   - etcd             : # 启动前清理 etcd 元数据
-#   - start            : # 启动主库，恢复高可用，重建从库
-#     - primary        : # 在目标点提升主库，启动 patroni
-#     - resume         : # 恢复 patroni 自动故障切换
-#     - replica        : # 清空从库数据，从新主库重新克隆
-```
-
-每步之间您可以检查状态：`down` 之后确认进程已停；`pitr` 阶段只有在 WAL 重放到达目标后才会返回，返回后先查看 `/pg/tmp/recovery.log`，
-并用 `pg_is_in_recovery()`、`pg_is_wal_replay_paused()`、`pg_last_wal_replay_lsn()` 与 `pg_last_xact_replay_timestamp()`
-确认是否已经到达目标，再结合业务查询抽查数据。`pg_controldata /pg/data` 提供的是检查点与时间线摘要，不能单独证明时间、XID 或 LSN 目标已经命中。
-使用 `action: pause` 时，确认无误后执行 `up`：它会先在目标点提升主库，再启动 Patroni，手工提升不再是必需步骤；
-如果恢复目标选错了，可在 `up` 之前调整 `pg_pitr` 重跑 `pitr` 阶段。
-`pause` / `shutdown` 需要配合这种分阶段流程才能形成明确的人工门。
-
-```sql
-SELECT pg_is_in_recovery(), pg_is_wal_replay_paused(),
-       pg_last_wal_replay_lsn(), pg_last_xact_replay_timestamp();
+pg_pitr:
+  time: "2025-07-13 10:00:00+00"
+  action: pause
+  replica: preserve
 ```
 
 ```bash
-pg_ctl -D /pg/data promote              # 可选：action: pause 验证通过后执行
-./pgsql-pitr.yml -l pg-meta -t up       # 必要时在目标点提升，清理 etcd，拉起 Patroni，恢复 HA
+./pgsql-pitr.yml -i pigsty.yml -l pg-meta -e @pitr.yml --list-hosts
+./pgsql-pitr.yml -i pigsty.yml -l pg-meta -e @pitr.yml --check
+./pgsql-pitr.yml -i pigsty.yml -l pg-meta -e @pitr.yml -t down
+./pgsql-pitr.yml -i pigsty.yml -l pg-meta -e @pitr.yml -t pitr
 ```
 
-> [!WARNING] 重跑 pitr 阶段
-> `backup: true` 会把主库当前数据目录搬到 `/pg/data-backup`，而再次运行时会先删除已有的 `/pg/data-backup`。
-> 从库不保留副本：`up` 阶段会清空从库，并从新主库重新克隆。
-> 因此剧本支持分阶段执行，但不能把带 `backup: true` 的恢复笼统视为幂等操作。
+`down` 停止各成员的 Patroni 和 PostgreSQL。`pitr` 还原文件并验证 WAL 回放。显式目标默认暂停，在主库以 `postgres` 用户检查本次日志、回放状态及目标前后的业务记录。
+
+```bash
+tail -n 30 /pg/tmp/recovery.log
+psql -X -h /pg/tmp -p 5432 -d postgres -c \
+  'SELECT pg_is_in_recovery(), pg_get_wal_replay_pause_state(), pg_last_wal_replay_lsn()'
+```
+
+`action: shutdown` 在目标处停机，此时查看本次日志中的目标和停机记录。若目标有误，更新计划后重跑 `pitr`。确认目标正确后，保留当前恢复状态，回到管理节点执行接管。
+
+```bash
+./pgsql-pitr.yml -i pigsty.yml -l pg-meta -e @pitr.yml -t up
+```
+
+`up` 在验证过的目标处结束恢复，按需提升主库，清理目标集群的旧 etcd 元数据，然后启动 Patroni 并确认主库可写。主库的恢复目录与端口须与 Patroni 配置一致。
+
+从库策略可按成员配置。
+
+| `replica` | `pitr` 阶段 | `up` 阶段 |
+|:---|:---|:---|
+| `preserve`（默认） | 保留原数据 | 有兼容备份链时，按校验和从新时间线的备份还原 |
+| `delta` | 原地恢复并保留归档时，与主库并行还原同一源备份。有显式目标时回放到目标后停机 | 与 `preserve` 使用同一份新时间线备份 |
+| `basebackup` | 保留原数据 | 从新主库执行流式基备 |
+{.full-width}
+
+有兼容备份链时，新主库为所有走备份还原的从库做 **一次** 增量备份。各从库并行还原，剧本验证新时间线上的流复制和回放位置。重试 `up` 会复用本次恢复已生成的备份。目标缺少兼容备份链或关闭归档时，从库改用流式基备。使用其他主库目录或端口进行探索性恢复时，从库的旧数据保留到接管。
 
 
 --------
 
 ## PITR 参数定义
 
-`pg_pitr` 的完整字段如下。恢复目标、目标动作与原数据保留方式都建议显式声明：
+以下示例选择时间目标。`name`、`xid`、`lsn` 和 `time` 互斥。
 
 ```yaml
-pg_pitr:                         # 定义 PITR 恢复任务
-  cluster: pg-meta               # 恢复来源集群（源 stanza），默认为本集群 pg_cluster
-  type: default                  # 目标类型：default | time | xid | name | lsn | immediate
-  time: "2025-07-13 10:00:00+00" # 恢复目标：时间点（与 xid / name / lsn 互斥）
-  name: "some_restore_point"     # 恢复目标：命名恢复点（与 time / xid / lsn 互斥）
-  xid: "250000"                  # 恢复目标：事务 ID（与 time / name / lsn 互斥）
-  lsn: "0/4001C80"               # 恢复目标：日志序列号（与 time / xid / name 互斥）
-  exclusive: false               # 排除目标点本身，默认包含（仅 time / xid / lsn 有效）
-  timeline: latest               # 目标时间线，可为整数，默认 latest
-  set: latest                    # 从哪个备份标签开始还原，默认自动选择
-  action: pause                  # 到达目标后动作：pause / promote / shutdown
-                                 # 指定恢复目标时未声明 action，实际默认 pause
-  archive: true                  # 保留原归档配置；探索性恢复设为 false（archive-mode=off）
-  backup: false                  # 恢复前将原数据目录搬到 /pg/data-backup；重跑会覆盖已有备份目录
-  db_exclude: []                 # 排除的数据库（选择性恢复）
-  db_include: []                 # 只恢复指定数据库（选择性恢复）
-  link_map:                      # 目录软链接映射（表空间 / WAL 分盘）
-    pg_wal: '/data/wal'
-    pg_xact: '/data/pg_xact'
-  process: 4                     # 恢复并行进程数，默认为节点 CPU 核数
-  repo: {}                       # 临时指定恢复来源仓库（格式同 pgbackrest_repo 条目）
-  data: /pg/data                 # 恢复到的数据目录
-  port: 5432                     # 恢复实例的监听端口
+pg_pitr:
+  cluster: pg-meta                 # 源 stanza，默认取目标的 pg_cluster
+  time: "2025-07-13 10:00:00+00"   # 也可选择 name、xid、lsn 之一，或单独使用 type: immediate
+  set: latest                      # 起始备份标签，time 和 lsn 可由 pgBackRest 选取
+  timeline: latest                 # 目标时间线，可指定时间线编号
+  exclusive: false                 # 仅对 time、xid、lsn 有效
+  action: pause                    # 显式目标可选 pause、promote 或 shutdown
+  replica: preserve                # preserve、delta 或 basebackup
+  repo_shared: false               # 所有成员在同一路径挂载同一 POSIX 仓库时设为 true
+  archive: true                    # 保留归档配置，探索性恢复可设为 false
+  backup: false                    # 将主库自包含的数据目录改名为 <data>-backup，要求该路径空缺
+  db_include: []                   # 选择性恢复的数据库
+  db_exclude: []                   # 排除的数据库
+  link_map: {}                     # PGDATA 软链接映射，如 pg_wal
+  process: 4                       # 恢复并行度，默认取节点 CPU 核数
+  repo: {}                         # 临时恢复源仓库，默认使用 pgbackrest_repo[pgbackrest_method]
+  data: /pg/data                   # 恢复目录，默认取 pg_data
+  port: 5432                       # 恢复端口，默认取 pg_port
 ```
 
-每个字段与 pgbackrest 选项的对应关系，见 [**参数映射表**](/docs/pgsql/backup/mechanism/#参数如何映射)。
+`backup: true` 要求 `<data>-backup` 尚不存在。外置 WAL、表空间和挂载点需另行备份。节点本地 POSIX 仓库默认由从库通过 pgBackRest SSH 访问主库，对象仓库由各节点直接访问。
+
+[参数映射](/docs/pgsql/backup/mechanism/#参数如何映射)
 
 
 --------
@@ -259,7 +241,7 @@ pg_pitr:                         # 定义 PITR 恢复任务
 pig pitr -t "2025-07-13 10:00:00+00"    # 恢复到时间点
 pig pitr --xid 250000 -X                # 恢复到事务 250000 之前（-X = --exclusive）
 pig pitr --name before_migration        # 恢复到命名还原点
-pig pitr -d                             # 恢复到 WAL 归档末尾（--default）
+pig pitr -d                             # 回放到连续可读的 WAL 末尾（--default）
 pig pitr -I --no-restart                # 只还原并准备 immediate 恢复，PostgreSQL 保持停止
 pig pitr -t "..." --plan                # 只显示执行计划，不实际执行
 ```
@@ -283,7 +265,7 @@ pig pitr -t "..." --plan                # 只显示执行计划，不实际执�
 ```bash
 pig pb restore --time "2025-07-13 10:00"     # 时间可省略时区与秒，自动按本地时区规范化
 pig pb restore --set 20250715-013657F        # 从指定备份集恢复
-pig pb restore -d                            # 恢复到归档末尾
+pig pb restore -d                            # 回放到连续可读的 WAL 末尾
 ```
 
 两道内置的安全边界值得了解：
@@ -300,21 +282,12 @@ pig pb restore -d                            # 恢复到归档末尾
 
 ## 恢复后处理
 
-恢复完成后，剧本会打印控制信息并重建高可用，但仍有三件事需要确认：
+核对业务数据、Patroni 主库和每个从库的新时间线及复制状态。跨集群恢复时，先核对目标 stanza 与恢复后的 system identifier。若此前设置 `archive: false`，按 [克隆善后](/docs/pgsql/backup/cluster/#克隆善后) 恢复目标归档。
 
-1. **核对数据**：按 [**分步执行**](#分步执行) 中的方法检查恢复目标与业务数据。
-2. **重建备份**：如果是从其他集群克隆恢复，需要执行 [**stanza 善后**](/docs/pgsql/backup/cluster/#克隆善后)；
-   无论何种恢复，都建议尽快执行一次全量备份，在新时间线上重建恢复起点：
+在目标主库以 `postgres` 用户运行以下命令，将 `pg-meta` 替换为目标集群名。`check` 会实际检查 WAL 归档，再做全备，为新时间线建立恢复起点。
 
-   ```bash
-   pg-backup full
-   ```
-
-3. **恢复归档**：探索性恢复若设置了 `archive: false`，归档已被关闭，验证完成后必须恢复
-   （`archive_mode` 是 postmaster 参数，需要重启生效）。先确认维护窗口、当前主库和复制状态，再由操作者明确批准重启：
-
-   ```bash
-   psql -c 'ALTER SYSTEM RESET archive_mode;'
-   pg restart pg-meta   # 重启集群使归档配置生效
-   pg-backup full       # 执行新的全量备份
-   ```
+```bash
+pgbackrest --stanza=pg-meta check
+pgbackrest --stanza=pg-meta --type=full backup
+pgbackrest --stanza=pg-meta info
+```

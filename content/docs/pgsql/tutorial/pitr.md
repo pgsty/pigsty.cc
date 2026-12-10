@@ -7,222 +7,148 @@ categories: [任务]
 aliases: [/docs/pgsql/tutorial/example/]
 ---
 
-本教程在 Pigsty v4.6.0 的四节点沙箱中演练 PostgreSQL 时间点恢复。核心路径使用 [`pgsql-pitr.yml`](/docs/pgsql/backup/restore/) 的 `down → pitr → up` 三阶段，让操作者在覆盖数据、提升时间线和重建 HA 之前分别停下来验证。对于 `ivory`（IvorySQL）与 `agens`（AgensGraph）内核分支，剧本渲染的 `/pg/conf/pitr.conf` 也会按 `pg_mode` 自动补齐 `pg-version-force`、`archive-header-check=n` 等兼容项。
+在四节点沙箱的 `pg-test` 集群上运行 pgbench，记录一个命名恢复点，再把一主两从恢复到该点。用 `pgbench_history` 的行数检验恢复边界，并检查新时间线的复制和归档。
 
-如果只恢复当前节点，可使用 [`pig pitr`](https://pig.pgsty.com/zh/pitr/)；如果需要直接控制 pgBackRest，可参考 [`pg-pitr` 低层工具](/docs/pgsql/tutorial/pg-fork/#pg-pitr)。
-
-> [!CAUTION] 只在可丢弃沙箱中照做
-> 恢复会停止 Patroni/PostgreSQL，并以 `pgbackrest --force restore` 覆盖目标 PGDATA；`up` 阶段还会删除目标集群的 etcd 前缀并重建 Patroni 状态。剧本会打印计划，但 **没有交互确认**。生产操作前必须由操作者明确说出并确认精确集群名与恢复点，核对近期可用且独立验证过的备份，使用完全相同的 `-l`、变量与标签先运行 `--check`，并安排维护窗口。本教程不授权在任何生产环境执行这些命令。
+> [!CAUTION] 演练会覆盖 pg-test
+> 三个阶段都选中 `pg-test` 的全部成员。执行期间目标集群停服，恢复点之后的写入会被丢弃。
 
 
 --------
 
 ## 准备隔离沙箱
 
-使用 [Vagrant](/docs/deploy/vagrant/) 或其他可丢弃的四节点实验环境，并选用自带 Silo 备份仓库的 `ha/full` 模板：
+使用已部署的四节点沙箱。`ha/full` 清单中的 `pg-meta` 是单节点集群，`pg-test` 是一主两从，备份存放在 Silo 中。以下管理命令在管理节点的 `~/pigsty` 中执行。SQL、pgbench 和 pgBackRest 命令在 `pg-test` 当前主库以 `postgres` 用户执行。先核对清单中的主库与 Patroni Leader 一致。
 
 ```bash
-curl -fsSL https://repo.pigsty.io/get | bash
 cd ~/pigsty
-./configure -c ha/full
-./deploy.yml
+pig pg list pg-test
+./pgsql-pitr.yml -i pigsty.yml -l pg-test --list-hosts
 ```
-
-`ha/full` 定义单节点 `pg-meta`、三节点 `pg-test` 与 Silo/pgBackRest 仓库。本教程以下使用精确目标 `pg-meta`，避免把示例选择器复制到其他环境。
-
-初始部署和备份都会改变沙箱状态；生产环境必须另行履行部署与备份审批流程。
 
 
 --------
 
 ## 建立恢复证据
 
-先只读检查拓扑、备份链与 WAL 范围：
+在目标主库新建演练数据库，初始化 pgbench，做一次全备。从 `info` 记下本次全备的标签。
 
 ```bash
-pig pg list pg-meta
-sudo -iu postgres pig pb info
-sudo -iu postgres pig pb check
+createdb pitr_drill
+pgbench -i -s 1 pitr_drill
+pgbackrest --stanza=pg-test --type=full backup
+pgbackrest --stanza=pg-test info
 ```
 
-`info` 中至少应有 `status: ok` 的可用备份，并且归档 WAL 覆盖目标时间。`check` 能检查当前 stanza 与归档链路，但不能替代真实恢复演练或独立副本验证。
-
-在沙箱中，可以运行 Pigsty 心跳脚本生成易验证的时间序列：
+运行两批事务，在中间建立恢复点。`-n` 保留前一批的交易历史。每次演练使用新的恢复点名称。
 
 ```bash
-sudo -iu postgres /pg/bin/pg-heartbeat
+pgbench -n -c 2 -t 100 pitr_drill
+psql -X -d pitr_drill -c 'SELECT count(*) FROM pgbench_history'
+psql -X -d pitr_drill -c "SELECT pg_create_restore_point('drill_after_200')"
+pgbench -n -c 2 -t 150 pitr_drill
+psql -X -d pitr_drill -c 'SELECT count(*) FROM pgbench_history'
+psql -X -d postgres -c 'SELECT pg_switch_wal()'
+pgbackrest --stanza=pg-test check
 ```
 
-记录以下信息，随后停止负载：
-
-- 准备恢复到的带时区时间戳；
-- 该时刻前后的心跳、LSN 与事务边界；
-- 当前主库、时间线和备份标签；
-- 目标集群名 `pg-meta` 与目标节点。
-
-对真实业务表的检查需要单独授权；本教程只使用沙箱心跳数据。
+确认两批 pgbench 均为零失败。两次计数应分别是 **200** 和 **500**。
 
 
 --------
 
 ## 声明恢复任务
 
-在沙箱清单的 `pg-meta.vars` 中声明恢复目标：
+在管理节点创建 `pitr.yml`，将 `set` 替换为刚刚记录的全备标签。`action: pause` 让主库在命名恢复点暂停，`replica: preserve` 将两个从库的原数据保留到 `up`。
 
 ```yaml
 pg_pitr:
-  cluster: pg-meta
-  time: "2026-08-13 10:00:00+08"
+  set: "20261210-145322F"
+  name: drill_after_200
   action: pause
-  archive: true
-  backup: false
+  replica: preserve
 ```
-
-- `cluster` 是备份源 stanza；缺省为目标 `pg_cluster`。
-- `action: pause` 让 PostgreSQL 到达目标后暂停，给人工验证留下闸门。
-- `archive: true` 保留归档设置。
-- `backup: true` 不是安全备份替代品：它会先删除已有的 `<pg_data>-backup`，再移动当前 PGDATA，因此这里保持 `false`。
-
-也可以用 `-e` 临时传入同一对象，但三个阶段与预检必须逐字复用同一份有效 JSON，避免变量漂移。
 
 
 --------
 
 ## 完整预检
 
-在任何停服或写入动作前，对完整工作流执行同目标预检：
-
 ```bash
-./pgsql-pitr.yml -l pg-meta --check
+./pgsql-pitr.yml -i pigsty.yml -l pg-test -e @pitr.yml --list-tasks
+./pgsql-pitr.yml -i pigsty.yml -l pg-test -e @pitr.yml --check
 ```
 
-检查 Ansible 解析出的唯一目标确实是 `pg-meta`，并核对输出中的：
-
-- 源 stanza、恢复类型、时间、时间线与动作；
-- 目标 `pg_data`、端口和仓库；
-- 表空间/软链接映射；
-- `archive` 与 `backup` 行为。
-
-`--check` 只验证清单、变量和任务选择，不能证明 pgBackRest 备份能够恢复。目标、备份或变量一旦变化，就必须重新预检。
+核对三个成员、源 stanza、备份标签、恢复点和目录。`--check` 会渲染计划，实际还原与 WAL 回放在 `pitr` 阶段执行。
 
 
 --------
 
 ## 阶段一：停服
 
-只有在操作者再次确认精确目标 `pg-meta`、恢复点与维护窗口后，才执行：
-
 ```bash
-./pgsql-pitr.yml -l pg-meta -t down
+./pgsql-pitr.yml -i pigsty.yml -l pg-test -e @pitr.yml -t down
 ```
 
-`down` 会尝试暂停 Patroni 自动故障转移，停止所有目标成员的 Patroni，并在 PostgreSQL 仍运行时执行 immediate shutdown。随后在每个目标节点确认服务确实停止；不要只相信剧本返回码：
-
-```bash
-sudo systemctl is-active patroni
-sudo -iu postgres pg_ctl -D /pg/data status
-```
-
-预期分别为 `inactive` 和“server is not running”。如果任何成员仍在运行，停止流程并排障，不要进入恢复阶段。
+剧本暂停 HA，依次停止从库和主库的 Patroni。确认三个成员的 `systemctl is-active patroni` 均显示 `inactive`。
 
 
 --------
 
 ## 阶段二：恢复并验证
 
-再次核对 `pg_pitr` 与目标节点后执行破坏性的恢复阶段：
-
 ```bash
-./pgsql-pitr.yml -l pg-meta -t pitr
+./pgsql-pitr.yml -i pigsty.yml -l pg-test -e @pitr.yml -t pitr
 ```
 
-该阶段只在主库上执行；从库保持停止，并保留原有数据直到 `up`。
-
-1. 生成 `/pg/conf/pitr.conf`、`/pg/bin/pg-restore` 与 `/pg/bin/pg-recovery`；
-2. 根据 `backup` 决定是否移动原 PGDATA；
-3. 创建目标目录并运行带 `--force`、`delta=y` 的 pgBackRest restore；
-4. 直接启动 PostgreSQL，等待 WAL 重放到达目标；若在到达目标前退出或暂停则直接失败；
-5. 打印 `pg_controldata` 摘要。
-
-控制信息只能证明数据目录具有可读的控制状态，不能证明指定时间、XID 或业务状态正确。使用 `action: pause` 时，确认 WAL 已到达并暂停在目标附近：
+在清单指定的主库上检查本次启动的回放日志，再通过本地套接字查询。
 
 ```bash
-sudo -iu postgres psql -p 5432 -Atqc \
-  'SELECT pg_is_in_recovery(), pg_is_wal_replay_paused(), pg_last_wal_replay_lsn(), pg_last_xact_replay_timestamp()'
+tail -n 30 /pg/tmp/recovery.log
+psql -X -h /pg/tmp -p 5432 -d pitr_drill -c \
+  'SELECT pg_is_in_recovery(), pg_get_wal_replay_pause_state(), count(*) FROM pgbench_history'
 ```
 
-然后只检查获授权的最小数据范围；在沙箱中可检查心跳记录。若目标不对：
-
-1. 保持所有 Patroni 停止；
-2. 停止手工启动的 PostgreSQL；
-3. 修改恢复目标并重新运行完整 `--check`；
-4. 再执行 `pitr` 阶段。
-
-在确认恢复结果之前，不要运行 `up`。
+预期为 `t | paused | 200`。若指定的恢复点不可达，检查归档和备份标签，修正后重新执行 `pitr`。若选择 `action: shutdown`，主库在命中目标后停机，验证依据是本次回放日志中的目标名称和停机记录。
 
 
 --------
 
 ## 提升与阶段三：重建 HA
 
-只有操作者确认恢复结果正确且接受创建新时间线后，才提升恢复实例：
+核对 200 笔事务后，在管理节点用同一份计划执行接管。
 
 ```bash
-sudo -iu postgres pg_ctl -D /pg/data promote
-sudo -iu postgres psql -p 5432 -Atqc 'SELECT pg_is_in_recovery()'
+./pgsql-pitr.yml -i pigsty.yml -l pg-test -e @pitr.yml -t up
+pig pg list pg-test
 ```
 
-预期结果为 `f`。提升不是只读验证，也不能无损撤销。
-如果执行 `up` 时主库仍暂停在目标点，`up` 会先在目标点提升它，再启动 Patroni。
-
-在所有 Patroni 成员仍停止、精确目标仍为 `pg-meta` 的前提下，再执行：
-
-```bash
-./pgsql-pitr.yml -l pg-meta -t up
-```
-
-`up` 会在主库节点对应的 etcd 中删除 `/pg/pg-meta/` 前缀（实际前缀还受 `pg_namespace`/Citus 配置影响），停止手工 PostgreSQL，启动主库 Patroni 并恢复 HA，再逐个重建副本：等待新主库可写，清空副本数据目录，由 Patroni 从新主库重新克隆。etcd 删除任务设置了错误容忍，因此成功返回也不能证明旧 DCS 状态已正确清除。
+`up` 在已验证的位置结束主库恢复，清理目标集群的旧 etcd 元数据，并确认 Patroni 主库可写。有兼容备份链时，剧本在新时间线上做一次增量备份，两个从库从同一标签并行还原并加入流复制。
 
 
 --------
 
 ## 恢复后验收
 
-逐项验证，不要把“服务启动”当成恢复完成：
+在三个成员上分别执行第一条查询，历史记录都应为 **200**。再在主库检查两个复制连接、WAL 归档和新全备。
 
 ```bash
-pig pg list pg-meta
-sudo -iu postgres psql -Atqc \
-  "SELECT pg_is_in_recovery(), pg_current_wal_lsn(), current_setting('archive_mode')"
-sudo -iu postgres pig pb check
+psql -X -d pitr_drill -c 'SELECT count(*) FROM pgbench_history'
+psql -X -d postgres -c 'SELECT application_name, state, replay_lsn FROM pg_stat_replication'
+pgbackrest --stanza=pg-test check
+pgbackrest --stanza=pg-test --type=full backup
+pgbackrest --stanza=pg-test info
 ```
 
-还应确认：
-
-- 只有预期成员成为主库，副本来自新时间线且复制正常；
-- HAProxy/VIP/DNS 和应用流量只指向已验收的实例；
-- 恢复点附近的数据与事件边界正确；
-- `archive_mode`、`archive_command` 和新 WAL 归档正常；
-- 监控、告警与备份仓库没有旧集群残留。
-
-确认新时间线稳定后，按审批流程执行新的全量备份并再次核验：
-
-```bash
-sudo -iu postgres pg-backup full
-sudo -iu postgres pig pb info
-```
-
-如果本次恢复显式使用了 `archive: false`，它会写入 `archive-mode=off`。只有在验证恢复结果并确认维护窗口后，才重置该覆盖项并通过受控重启使 `archive_mode` 生效；默认 `archive: true` 不需要这一步。
+两条复制连接都应为 `streaming`，Patroni 应显示三个成员位于同一条新时间线。
 
 
 --------
 
 ## 多节点与跨集群恢复
 
-- 只有主库会被还原。副本保留旧数据直到 `up`，届时逐个清空并由 Patroni 从新主库重新克隆；每个副本都要完整执行一次 `pg_basebackup`，需预留时间与主库带宽，并监控每个克隆完成。
-- 从另一 stanza 恢复时，`pg_pitr.cluster` 是源，`-l` 仍是被覆盖的目标。把两者分别写进变更单并逐一复述。
-- 跨集群恢复通常应使用 `archive: false`，避免测试目标向源 stanza 写入 WAL；验收并完成 [stanza 善后](/docs/pgsql/backup/cluster/#克隆善后) 后再启用自己的归档。
-- `link_map`、`data`、`port` 与临时 `repo` 会改变真正的数据与存储目标，必须纳入 `--check` 和人工复核。
+在原地恢复且启用归档时，给从库设置 `replica: delta` 可在 `pitr` 阶段并行预还原，这会覆盖所选从库的旧数据。选择 `basebackup` 的从库在 `up` 时从新主库做流式基备。要观察其他路径或端口的恢复结果，可设置 `data`、`port`，执行到 `pitr` 后通过 `/pg/tmp` 和指定端口检查。Patroni 接管要求使用它配置的数据目录和端口。
+
+跨集群恢复时，`-l` 选择被覆盖的目标集群，`pg_pitr.cluster` 和 `repo` 选择备份来源。目标主库的日常归档使用自己的 stanza。按 [克隆善后](/docs/pgsql/backup/cluster/#克隆善后) 检查目标仓库并建立全备。
 
 
 --------

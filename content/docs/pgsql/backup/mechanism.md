@@ -22,8 +22,7 @@ Pigsty 将 stanza 直接映射为集群名 [**`pg_cluster`**](/docs/pgsql/param#
 集群 `pg-meta` 的备份就存储在仓库的 `backup/pg-meta/` 与 `archive/pg-meta/` 目录下，
 多套集群可以安全共享同一个仓库。
 
-Stanza 记录着源集群的 system-id 与主版本号，写入备份前会核对身份 —— 这正是
-[**克隆集群**](/docs/pgsql/backup/cluster) 后需要 `stanza-upgrade` 善后的原因。
+Stanza 记录数据库的 system identifier 与主版本号。跨集群恢复会继承源数据库的标识，需要检查目标 stanza 的归档和备份身份。见 [克隆善后](/docs/pgsql/backup/cluster/#克隆善后)。
 Stanza 由 [**`stanza-create`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/stanza-create/) 创建（Pigsty 在集群初始化时自动完成），
 版本升级后用 [**`stanza-upgrade`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/stanza-upgrade/) 更新。
 
@@ -48,7 +47,7 @@ pgBackRest 支持三种备份类型，后两种依赖前面的备份构成 **备
 每个备份都有唯一的 **备份标签**（label），命名规则本身就描述了备份链：
 `20250715-013657F` 是一个全量备份，`20250715-013657F_20250715-013724D` 是基于它的差异备份，
 `20250715-013657F_20250715-013730I` 是增量备份 —— 下划线前的部分标识它所依附的全量备份。
-恢复时用 `--set` 指定从哪个备份集开始还原，默认自动选择目标时间点前最近的一个。
+恢复时用 `--set` 指定从哪个备份集开始还原，`time` 与 `lsn` 可由 pgBackRest 选择合适的备份。`name`、`xid` 或旧时间线应选用目标之前已完成的备份。
 
 ### 保留策略：仓库如何不被撑爆
 
@@ -90,7 +89,7 @@ Pigsty 启用了异步归档（`archive-async=y`），经由 `/pg/spool` 假脱�
 可选的 `--target-exclusive` 控制边界、`--target-timeline` 选择时间线、`--set` 指定起点备份：
 
 ```bash
-pgbackrest --stanza=pg-meta restore                                        # 恢复到 WAL 归档末尾
+pgbackrest --stanza=pg-meta restore                                        # 回放到连续可读的 WAL 末尾
 pgbackrest --stanza=pg-meta --type=immediate restore                       # 恢复到最近一致点
 pgbackrest --stanza=pg-meta --type=time --target='2025-07-13 10:00:00+00' restore
 pgbackrest --stanza=pg-meta --type=xid  --target='250000' --target-exclusive restore
@@ -203,24 +202,28 @@ pg-backup incr   # = pgbackrest --stanza=pg-meta --type=incr backup（默认，�
 
 ### 参数如何映射
 
-Pigsty 恢复接口的每个参数，都对应一个 pgbackrest 选项 —— 三层接口共用同一套语义：
+恢复目标由 pgBackRest 和 PostgreSQL 执行。集群级的从库策略由 `pgsql-pitr.yml` 编排。
 
 | `pg_pitr` 字段                       | `pig pitr` 选项                     | pgbackrest 选项                   | 含义                               |
 |:-----------------------------------|:----------------------------------|:--------------------------------|:---------------------------------|
 | `cluster`                          | `--stanza`                        | `--stanza`                      | 从哪个集群的备份恢复（源 stanza）             |
 | `type` + `time`/`xid`/`lsn`/`name` | `--time`/`--xid`/`--lsn`/`--name` | `--type` + `--target`           | 恢复目标                             |
-| （type: default）                    | `--default`                       | 不传 `--type`/`--target`          | 重放到 WAL 归档末尾                     |
+| （type: default）                    | `--default`                       | 不传 `--type`/`--target`          | 回放到连续可读的 WAL 末尾                     |
 | （type: immediate）                  | `--immediate`                     | `--type=immediate`              | 恢复到最近一致点                         |
 | `exclusive`                        | `--exclusive` / `-X`              | `--target-exclusive`            | 停在目标之前（排除目标点）                    |
 | `action`                           | `--target-action`                 | `--target-action`               | 到达目标后：pause / promote / shutdown |
-| `timeline`                         | `--target-timeline` / `-T`        | `--target-timeline`             | 目标时间线，默认 latest                  |
+| `timeline`                         | `--target-timeline` / `-T`        | `--target-timeline`             | 恢复源时间线，默认 latest                  |
 | `set`                              | `--set` / `-b`                    | `--set`                         | 从哪个备份集开始还原                       |
 | `db_include` / `db_exclude`        | —                                 | `--db-include` / `--db-exclude` | 选择性恢复部分数据库                       |
-| `link_map`                         | —                                 | `--link-map`                    | 表空间/目录软链接映射                      |
+| `link_map`                         | —                                 | `--link-map`                    | PGDATA 软链接映射（例如 `pg_wal`）          |
 | `process`                          | —                                 | `process-max`                   | 恢复并行进程数                          |
 | `data`                             | `--data` / `-D`                   | `--pg1-path`                    | 恢复到哪个数据目录                        |
 | `repo`                             | —                                 | `repo1-*`（渲染临时配置）               | 覆盖备份仓库定义；`pig pitr --repo` 仅选择现有配置中的仓库编号 |
+| `replica` | — | — | 从库还原方式，可选 `preserve`、`delta`、`basebackup` |
+| `repo_shared` | — | — | 全部成员在同一路径挂载同一 POSIX 仓库时设为 `true` |
 {.full-width .wide .expand}
+
+在 `pgsql-pitr.yml` 中，主库确定起始备份标签和源时间线。对于 `immediate`，剧本向 pgBackRest 传入 `--type=immediate`，在 PostgreSQL 启动时指定源时间线。`pg_pitr.repo` 只为读取恢复源生成临时配置，恢复后的归档和备份使用目标 stanza 的日常配置。
 
 选择性恢复仍是物理恢复：未包含或被排除的数据库会以稀疏清零文件还原，以便 PostgreSQL 完成恢复，但这些数据库本身不可访问，
 恢复后需要显式删除。它不是 `pg_dump` 那样的逻辑子集恢复。

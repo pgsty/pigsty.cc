@@ -30,19 +30,10 @@ Pigsty 的答案与 [**声明式配置**](/docs/concept/iac/) 一脉相承：**�
 [**六类恢复目标**](/docs/concept/pitr/mechanism/#目标恢复到哪一刻) 与恢复行为的方方面面，都是这个参数的字段：
 
 ```yaml
-pg_pitr:                      # 恢复目标定义（按需声明，字段均可省略）
-  cluster: pg-meta            # 从哪个集群的备份恢复（源 stanza），默认为本集群
-  type: time                  # 目标类型：default | time | xid | lsn | name | immediate
-  time: '2026-07-11 10:00:00+08'  # 恢复到的时间点（与 xid / lsn / name 互斥）
-  exclusive: false            # 停在目标之前（排除目标点），默认包含
-  action: promote             # 显式提升；指定目标时未声明 action，实际默认为 pause
-  timeline: latest            # 目标时间线，默认 latest
-  set: latest                 # 从哪个备份集开始还原，默认自动选择
-  repo: { ... }               # 临时指定备份仓库（不使用本机配置时）
-  backup: false               # 恢复前是否把原数据目录搬到 /pg/data-backup 留作后悔药
-  archive: true               # 保留原有归档配置；探索性恢复可设为 false
-  db_include: [ ... ]         # 只恢复指定数据库（选择性恢复）
-  data: /pg/data              # 恢复到哪个数据目录
+pg_pitr:
+  time: "2026-07-11 10:00:00+08"
+  action: pause
+  replica: preserve
 ```
 
 完整的字段说明与用法示例请参阅 [**恢复操作**](/docs/pgsql/backup/restore/)。
@@ -52,33 +43,18 @@ pg_pitr:                      # 恢复目标定义（按需声明，字段均可
 
 ## 剧本如何执行
 
-`pgsql-pitr.yml` 把手工恢复的十几个步骤编排为六个阶段，并支持用 tags 分段执行：
+对目标集群的所有成员使用同一份计划。完整运行会依次执行三个阶段。要在恢复点检查业务记录，可以逐段执行。
 
-| 阶段        | 动作                                                              |
-|:----------|:----------------------------------------------------------------|
-| **print** | 汇总恢复计划：源集群、目标类型、还原命令；只打印，不会暂停等待确认                               |
-| **pause** | `patronictl pause`：让 Patroni 进入维护模式，暂停高可用自动干预                   |
-| **stop**  | 依次停止从库与主库的 Patroni 及 PostgreSQL 进程                              |
-| **pitr**  | 仅在主库上：渲染恢复配置，执行 `pgbackrest restore`（增量还原），启动进程重放 WAL，等待重放到达目标并打印控制信息 |
-| **etcd**  | 清除 etcd 中的旧集群元数据，避免新旧时间线的状态混淆                                   |
-| **start** | 必要时在目标点提升主库，重新拉起 Patroni，恢复高可用自动驾驶，清空从库并从新主库重新克隆               |
+| 阶段 | 操作 |
+|:---|:---|
+| `down` | 暂停 HA，关闭所有成员的 Patroni 和 PostgreSQL |
+| `pitr` | 在主库选定起始备份和源时间线，按校验和还原并回放 WAL。显式目标必须命中。`replica: delta` 可在此时并行预还原从库 |
+| `up` | 在验证过的位置结束恢复，清理目标的旧 etcd 元数据，将主库交还 Patroni，并让从库接入新时间线 |
 {.full-width}
 
-几处设计值得注意：
+显式目标默认 `action: pause`，可以通过主库本地套接字 `/pg/tmp` 查询恢复后的数据。`shutdown` 在目标处停机，`promote` 在该点提升。命中目标的依据是本次启动的回放日志和实际恢复状态。业务边界由操作者核对，确认后执行 `up`。
 
-* **增量还原**：还原使用 pgBackRest 的 `delta` 模式，只重写数据目录中与备份不一致的文件。
-  对大库而言，这往往把"还原全库"缩短为"还原变化的部分"，显著压缩 RTO。
-* **验证而非假设**：剧本用 `pg_controldata` 打印检查点 LSN、时间线与 NextXID；最终仍由人检查业务数据是否正确。
-* **后悔药**：声明 `backup: true` 时，恢复前会把主库原数据目录完整搬到 `/pg/data-backup`（从库会重新克隆，不保留副本）——
-  如果恢复目标选错了，原现场还在。再次以 `backup: true` 运行会先删除已有的 `/pg/data-backup`，不要把它当成可反复覆盖的快照。
-* **分阶段执行**：谨慎起见，可以用 tags 把恢复拆为三步走：`-t down`（停集群）、`-t pitr`（执行还原）、`-t up`（拉起集群），
-  每步之间人工检查。`pitr` 阶段只有在 WAL 重放到达目标后才会返回；PostgreSQL 在到达目标前退出或暂停时直接失败。
-
-恢复到达目标后的行为由 `action` 决定：`promote`（提升并开启新时间线）、
-`pause`（暂停在目标点，可检查数据后再决定；指定目标时的实际默认值）、`shutdown`（停机待命）。
-若要保留 `pause` / `shutdown` 的人工门，应分阶段执行并在确认后再运行 `up`；
-一步式执行时，Patroni 接管会丢弃恢复目标，因此 `up` 会先在目标点提升主库，再启动 Patroni。
-剧本不会替您做"数据对不对"的判断 —— 这是工程师保留的最终决定权。
+默认策略 `replica: preserve` 将从库旧数据保留到 `up`。有兼容备份链时，各从库使用新主库的一份增量备份并行还原，随后验证流复制。关闭归档、目标缺少兼容链，或显式选择 `basebackup` 时，从库通过流式基备接入。`backup: true` 只移动主库自包含的数据目录，并要求 `<data>-backup` 路径尚不存在。
 
 
 ----------------
@@ -91,7 +67,7 @@ pg_pitr:                      # 恢复目标定义（按需声明，字段均可
 ```bash
 pig pitr -t "2026-07-11 10:00:00+08"    # 恢复到指定时间点
 pig pitr --xid 250000 -X                # 恢复到事务 250000 之前（排除该事务）
-pig pitr -d                             # 重放到 WAL 归档末尾（灾难恢复）
+pig pitr -d                             # 回放到连续可读的 WAL 末尾（灾难恢复）
 pig pitr -I --no-restart                # 只还原并准备 immediate 恢复，PostgreSQL 保持停止
 ```
 
@@ -135,13 +111,6 @@ pig pitr -I --no-restart                # 只还原并准备 immediate 恢复，
 
 ## 恢复之后
 
-恢复完成不等于事情结束。有三件事应当纳入收尾清单：
+核对主库上的业务记录、各成员的时间线和流复制状态。跨集群克隆继承源数据库的 system identifier，应先核对目标 stanza。确认 `archive_mode` 与 `archive_command` 后，在目标主库运行 `pgbackrest --stanza=<目标集群> check` 和一次全备。详见 [恢复后处理](/docs/pgsql/backup/restore/#恢复后处理) 和 [克隆善后](/docs/pgsql/backup/cluster/#克隆善后)。
 
-1. **新时间线，新备份**：提升后集群运行在新时间线上。尽快执行一次全量备份（`pg-backup full`），
-   让恢复窗口在新时间线上重新建立。
-2. **归档状态**：探索性恢复后，按 [**恢复后处理**](/docs/pgsql/backup/restore/#恢复后处理) 恢复归档。
-3. **克隆善后**：克隆出的新集群与源集群的备份身份（stanza）不一致，需要重建 stanza 后再启用自身的备份，
-   详见 [**克隆数据库集群**](/docs/pgsql/backup/cluster/)。
-
-工具完成机械步骤，剩下的是判断：恢复到哪一刻、用原地还是克隆、数据对不对。
-这些决策的框架，请继续阅读 [**典型场景**](/docs/concept/pitr/scenarios/)。
+恢复目标与事故场景的选择见 [典型场景](/docs/concept/pitr/scenarios/)。

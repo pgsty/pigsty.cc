@@ -343,12 +343,12 @@ ansible pg-test -b -a 'systemctl reload patroni'    # 重载 Patroni 服务
 ## 克隆集群
 
 有两种克隆集群的方式：使用 [**备份集群**](/docs/pgsql/config/cluster#备份集群) 功能，或者使用 [**时间点恢复**](/docs/pgsql/backup/restore#快速上手) 功能。
-前者配置简单，无需备份仓库，但需要可达的复制上游，只能克隆指定集群的最新状态；后者依赖集中式的 [**备份仓库**](/docs/pgsql/backup/repository)（例如 Silo），可以克隆到恢复窗口内的任意时间点。
+前者配置简单，无需备份仓库，但需要可达的复制上游，只能克隆指定集群的最新状态；后者需要能读取源 [**备份仓库**](/docs/pgsql/backup/repository)（例如 Silo 或通过 SSH 访问的 POSIX 仓库），可以克隆到恢复窗口内的任意时间点。
 
 | 方式   | 优点          | 缺点              | 适用场景       |
 |:-----|:------------|:----------------|:-----------|
 | 备份集群 | 无需备份仓库      | 需要可达上游，只能克隆最新状态 | 灾备，读写分离，迁移 |
-| PITR | 可恢复到窗口内任意时点 | 依赖集中式备份仓库       | 误操作恢复，数据审计 |
+| PITR | 可恢复到窗口内任意时点 | 需要可访问的源备份和 WAL       | 误操作恢复，数据审计 |
 
 
 ### 使用备份集群克隆
@@ -419,7 +419,7 @@ bin/pgsql-add pg-test2    # 创建备份集群，自动从上游 pg-test 克隆�
 ### 使用 PITR 克隆
 
 [**时间点恢复**](/docs/pgsql/backup/restore)（PITR）允许您将集群恢复到恢复窗口内的任意时间点。
-此方式依赖集中式的 [**备份仓库**](/docs/pgsql/backup/repository)（如 Silo/S3），但功能更加强大。
+目标需要访问源 [**备份仓库**](/docs/pgsql/backup/repository) 及覆盖目标点的 WAL 归档。
 
 要使用 PITR 克隆集群，在配置中添加 [**`pg_pitr`**](/docs/pgsql/backup/restore#pitr-参数定义) 参数指定恢复目标：
 
@@ -455,9 +455,10 @@ PITR 支持多种恢复目标类型：
 | 事务 ID | `xid: "250000"`                  | 恢复到指定事务之前/之后 |
 | 恢复点   | `name: "before_migration"`       | 恢复到命名恢复点     |
 | LSN   | `lsn: "0/4001C80"`               | 恢复到指定 WAL 位置 |
-| 最新    | `pg_pitr: {}`                    | 恢复到 WAL 归档末尾 |
+| 默认    | `pg_pitr: {}`                    | 回放到连续可读的 WAL 末尾 |
+| 首个一致点 | `type: immediate`               | 恢复到所选备份的首个一致点 |
 
 > [!NOTE] PITR 恢复后处理
-> 跨集群恢复完成后，按 [**克隆善后**](/docs/pgsql/backup/cluster/#克隆善后) 处理归档与 stanza。
+> 检查目标 stanza 的 system identifier、WAL 归档和新全备。具体步骤见 [**克隆善后**](/docs/pgsql/backup/cluster/#克隆善后)。
 
-更多 PITR 的详细用法，请参考 [**恢复操作**](/docs/pgsql/backup/restore)；跨集群恢复后的归档与 stanza 处理见 [**克隆数据库集群**](/docs/pgsql/backup/cluster/)。
+完整参数和分阶段操作见 [**恢复操作**](/docs/pgsql/backup/restore/)。

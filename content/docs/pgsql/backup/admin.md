@@ -26,7 +26,7 @@ categories: [任务]
 | `pig pb restore`                 | `r`  | [**`restore`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/restore/)               | 恢复（显示计划并确认，详见 [**恢复操作**](/docs/pgsql/backup/restore/#原语pig-pb-restore)） |
 | `pig pb expire`                  | `e`  | [**`expire`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/expire/)                 | 按保留策略清理过期备份（`--plan` 预览）                                                |
 | `pig pb create`                  | `c`  | [**`stanza-create`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/stanza-create/)   | 创建 stanza                                                               |
-| `pig pb upgrade`                 | `u`  | [**`stanza-upgrade`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/stanza-upgrade/) | 升级 stanza（版本升级或克隆善后）                                                    |
+| `pig pb upgrade`                 | `u`  | [**`stanza-upgrade`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/stanza-upgrade/) | 升级 stanza（PostgreSQL 大版本升级）                                                    |
 | `pig pb delete`                  | `d`  | [**`stanza-delete`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/stanza-delete/)   | 删除 stanza 及其全部备份                                                        |
 | `pig pb check`                   | `ck` | [**`check`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/check/)                   | 校验备份配置与归档链路                                                             |
 | `pig pb start`                   | `up` | [**`start`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/start/)                   | 恢复 pgbackrest 操作                                                        |
@@ -140,13 +140,11 @@ pig pb expire           # 按保留策略执行清理
 
 ```bash
 pig pb create             # 创建 stanza：新仓库初始化（Pigsty 集群初始化时自动执行）
-pig pb upgrade            # 升级 stanza：PostgreSQL 大版本升级后，或克隆恢复出新集群后
+pig pb upgrade            # 升级 stanza：PostgreSQL 大版本升级后
 pig pb delete -s pg-meta  # 交互确认后删除全部备份与归档，危险操作！
 ```
 
-最常见的手动场景是 [**克隆集群的善后**](/docs/pgsql/backup/cluster/#克隆善后)：
-从其他集群的备份恢复出新集群后，stanza 中记录的 system-id 与新集群不符，
-必须执行 `stanza-upgrade` 之后，新集群的备份才能写入仓库。
+跨集群克隆继承源数据库的 system identifier。若与目标 stanza 的历史不符，可在独立仓库路径创建目标 stanza，然后校验 WAL 归档并做全备。见 [克隆善后](/docs/pgsql/backup/cluster/#克隆善后)。
 
 
 --------
