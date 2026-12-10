@@ -98,13 +98,15 @@ git checkout {{< param stable_version >}};  # 使用 git 安装时，请务必�
 curl -fsSL https://pigsty.cc/beta | bash -s v4.7.0
 ```
 
-要复现本文档的 v4.7 配置，可在管理节点的新目录中检出以下提交，再继续执行后面的引导与配置步骤。
+预览源码包会更新。12 月 11 日复核时，两个镜像提供相同的源码包，[**b1 的两份校验清单**](/docs/about/release/#v470-preview) 仍记录旧摘要。要复现公开预览标签 `v4.7.0-b1`，请在管理节点的新目录中检出该标签。它包含 PG19 稳定仓库、VAULT、Kafka 和 lego 门户证书。
 
 ```bash
 git clone https://github.com/pgsty/pigsty.git ~/pigsty
 cd ~/pigsty
-git checkout --detach 848ab4ac10978f82ac6460312c82ed28d8bb9e4d
+git checkout --detach v4.7.0-b1
 ```
+
+要复现本文档中的分阶段 PITR、Certbot 迁移和空 `pg_listen` 行为，请在克隆后改用 `git checkout --detach 3b8a69c73808f0462a4044c3d0dbb789265057b4`。两个版本都显示 `v4.7.0`，可用 `git rev-parse --short HEAD` 区分。
 
 手工下载克隆安装时，请额外执行 [**`bootstrap`**](/docs/setup/offline#bootstrap) 脚本以手动安装 Ansible 等部署依赖，您也可以 [**自行安装**](/docs/setup/playbook#安装-ansible)。
 
@@ -142,7 +144,7 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 > [!DETAILS]- 配置 / configure 过程的样例输出
 > ```bash
 > vagrant@meta:~/pigsty$ ./configure
-> configure pigsty v4.6.0 begin
+> configure pigsty v4.7.0 begin
 > [ OK ] region = china
 > [ OK ] kernel  = Linux
 > [ OK ] machine = x86_64

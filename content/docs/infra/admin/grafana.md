@@ -275,15 +275,16 @@ init dashboard: pglog / pglog-analysis.json
 init dashboard: pglog / pglog-session.json
 ```
 
-该脚本会通过 Grafana API 导入仪表盘。你可以使用环境变量显式指定 Grafana 访问参数：
+该脚本会通过 Grafana API 导入仪表盘。你可以使用环境变量显式指定 Grafana 访问参数，以及可选的文档版本基线 `PIGSTY_VERSION`（infra 节点默认读取 `/infra/dashboards/.pigsty-version`）：
 
 ```bash
 export GRAFANA_ENDPOINT=http://10.10.10.10:3000
 export GRAFANA_USERNAME=admin
 export GRAFANA_PASSWORD=pigsty
+# export PIGSTY_VERSION=v4.7.0
 ```
 
-题外话，使用 `grafana.py clean` 会清空目标监控面板，使用 `grafana.py load` 会加载当前目录下所有监控面板，当 Pigsty 的监控面板发生变更，可以使用这两个命令升级所有的监控面板。
+题外话，使用 `grafana.py clean` 会清空目标监控面板，使用 `grafana.py load` 会加载当前目录下所有监控面板（当 Pigsty 的监控面板发生变更，可以使用这两个命令升级所有的监控面板）；从主线提交 `ea5f3e0c` 起，使用 `./grafana.py render pigsty.json > /tmp/pigsty-home.json` 可离线渲染供 Grafana 界面直接导入的单文件 JSON（同样支持 `pgsql/pgsql-pitr.json`）。
 
 ## 管理Postgres数据源
 

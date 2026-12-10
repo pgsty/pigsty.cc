@@ -143,9 +143,11 @@ juice_instances:
 
 ## 部署步骤
 
+先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
+
 ```bash
-# 1. 下载 Pigsty
-curl -fsSL https://repo.pigsty.cc/get | bash; cd ~/pigsty
+# 1. 进入源码目录
+cd ~/pigsty
 
 # 2. 使用 vibe 配置模板
 ./configure -c vibe

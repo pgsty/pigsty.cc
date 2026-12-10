@@ -69,9 +69,9 @@ curl -fsSL https://repo.pigsty.cc/get | bash; cd ~/pigsty
 |:------------|:------------------------|:--------------------------------------------------------------------------------------|:---------------------------|
 | Code Server | `code_enabled: true`    | 浏览器版 VS Code，默认挂在 `/code`                                                             | `./vibe.yml -t code`       |
 | JupyterLab  | `jupyter_enabled: true` | Notebook 与交互式终端；角色默认关闭，但 `conf/vibe.yml` 沙箱模板会显式开启                                    | `./vibe.yml -t jupyter`    |
-| Node.js     | `nodejs_enabled: true`  | AI CLI 所需运行时；Claude/Codex 启用时会按需安装，`region=china` 时 npm 默认走 `npmmirror`               | `./vibe.yml -t nodejs`     |
-| Claude Code | `claude_enabled: true`  | 安装 `@anthropic-ai/claude-code`，渲染 `~/.claude.json` 与 `~/.claude/settings.json`，默认接入监控 | `./vibe.yml -t claude`     |
-| Codex CLI   | `codex_enabled: true`   | 仅执行 `npm install -g @openai/codex`；不托管 Codex 配置，也不接入 VIBE 观测                          | `./vibe.yml -t codex`      |
+| Node.js     | `nodejs_enabled: true`  | 独立的 Node.js 运行时与 npm（与 Claude/Codex 解耦）；`region=china` 时 npm 默认走 `npmmirror` | `./vibe.yml -t nodejs`     |
+| Claude Code | `claude_enabled: true`  | 从 `pigsty-infra` 安装原生包 `claude-code`（移除旧 `claude` 包），渲染 `~/.claude.json` 与 `~/.claude/settings.json`，默认接入监控 | `./vibe.yml -t claude`     |
+| Codex CLI   | `codex_enabled: true`   | 从 `pigsty-infra` 安装原生包 `codex`；不托管 Codex 配置，也不接入 VIBE 观测                     | `./vibe.yml -t codex`      |
 | 额外 npm 包    | `npm_packages: []`      | 只用于安装额外全局包；Claude 与 Codex 已由各自任务负责安装                                                  | `./vibe.yml -t nodejs_pkg` |
 {.full-width .wide .expand}
 

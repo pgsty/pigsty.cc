@@ -109,7 +109,7 @@ Pigsty 提供了三个与 INFRA 模块相关的剧本：
 #   - infra_pkg      : install infra packages
 #   - infra_cert     : issue cert for infra components
 #   - dns            : dns_config, dns_record, dns_launch
-#   - nginx          : nginx_dir, nginx_config, nginx_cert, nginx_static, nginx_launch, nginx_certbot, nginx_reload, nginx_exporter
+#   - nginx          : nginx_dir, nginx_clean, nginx_config, nginx_firewall, nginx_cert, nginx_static, nginx_launch, nginx_reload, nginx_acme, nginx_exporter
 #   - victoria       : vmetrics/vlogs/vtraces clean, config & launch; vmalert_config, vmalert_launch
 #   - alertmanager   : alertmanager_config, alertmanager_launch
 #   - blackbox       : blackbox_config, blackbox_launch
@@ -135,6 +135,8 @@ Pigsty 提供了三个与 INFRA 模块相关的剧本：
 ./infra-rm.yml -t data       # 移除 INFRA 数据
 ./infra-rm.yml -t package    # 卸载 INFRA 软件包
 ```
+
+`service` 阶段会停止 lego 的续期服务和定时器。`config` 阶段移除 Pigsty 部署的签发脚本、systemd 单元和 Nginx 证书副本；lego 账户及原始证书所在的 `/var/lib/lego/` 保留在节点上。
 
 > [!CAUTION] 全量移除会删除数据
 > `infra-rm.yml` 没有防误删开关；不带标签执行时会运行上面所有阶段。`data` 阶段会递归删除 `infra_data`（默认 `/data/infra`）、`nginx_data`（默认 `/data/nginx`）、`nginx_home`（默认 `/www`）与 `/var/lib/grafana`，其中包括监控/日志/追踪数据、软件仓库和 Grafana 本地数据。只想停服或注销时必须使用相应标签；全量执行前必须备份需要保留的数据，并核对精确的 `infra` 目标。

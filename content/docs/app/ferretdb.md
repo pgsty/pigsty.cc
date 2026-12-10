@@ -12,8 +12,10 @@ categories: [参考]
 
 以下命令使用 `mongo`（即 `conf/fork/mongo.yml`，亦支持显式路径 `-c fork/mongo`）配置模板：
 
+先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
+
 ```bash
-curl -fsSL https://repo.pigsty.cc/get | bash; cd ~/pigsty
+cd ~/pigsty
 ./bootstrap
 ./configure -c mongo
 ./deploy.yml

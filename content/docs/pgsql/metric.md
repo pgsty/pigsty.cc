@@ -874,96 +874,127 @@ categories: [参考]
 
 ## 当前 SQL 采集器
 
-当前 `pg_exporter.yml` 包含 **84 个采集器配置项**，覆盖 PostgreSQL 与可选扩展；PgBouncer 的独立模板另有 **12 个配置项**。表中同名指标空间的不同配置通常是版本或主从分支，不等于 84 个同时运行的采集任务。版本界限与 `tags` 原样取自配置；是否启用还受 Exporter 模式、`skip`、探测查询、扩展安装状态与权限影响。
+v4.7 在数据库节点使用 `pg_monitor` 角色，PostgreSQL 模板包含 **73 项**，PgBouncer 模板包含 **13 项**。监控远程 PostgreSQL 或 RDS 时，INFRA 节点使用 `pg_exporters` 角色的独立模板，共 **84 项**，保留旧版 PostgreSQL 的查询分支。同名指标可有多种查询，各实例根据版本、主备角色、扩展、权限和 `skip` 设置选择执行。
 
-点击采集器名可直接核对 SQL、输出字段、类型与 HELP 描述。字段数只计 `GAUGE`、`COUNTER`、`HISTOGRAM` 等值字段，不计 `LABEL` / `DISCARD`，且包含不同版本间的重复定义，因此不能相加作为原始指标总量。
+表中链接定位到对应模板的 SQL 定义。值字段数只计输出数值的列，排除 `LABEL` 和 `DISCARD`。
+
+### 本机 PostgreSQL
 
 | 采集器配置 | 指标空间 | 最低版本（含） | 版本上界（不含） | `tags` | 值字段数 |
 |:---|:---|:---|:---|:---|---:|
-| [`pg_primary_only`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L17) | `pg` | 10 | — | `cluster, primary` | 15 |
-| [`pg_replica_only`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L59) | `pg` | 10 | — | `cluster, replica` | 15 |
-| [`pg_meta_13`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L107) | `pg_meta` | 13 | — | `cluster` | 1 |
-| [`pg_meta_10`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L145) | `pg_meta` | 9.6 | 13 | `cluster` | 1 |
-| [`pg_setting`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L188) | `pg_setting` | 10 | — | `cluster` | 36 |
-| [`pg_repl_12`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L279) | `pg_repl` | 12 | — | `cluster` | 20 |
-| [`pg_repl_10`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L321) | `pg_repl` | 10 | 12 | `cluster` | 19 |
-| [`pg_sync_standby`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L367) | `pg_sync_standby` | 9.4 | — | `cluster` | 1 |
-| [`pg_downstream`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L383) | `pg_downstream` | 9.4 | — | `cluster` | 1 |
-| [`pg_slot_17`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L399) | `pg_slot` | 17 | — | `cluster` | 26 |
-| [`pg_slot_16`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L448) | `pg_slot` | 16 | 17 | `cluster` | 22 |
-| [`pg_slot_14`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L492) | `pg_slot` | 14 | 16 | `cluster, primary` | 21 |
-| [`pg_slot_13`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L535) | `pg_slot` | 13 | 14 | `cluster, primary` | 11 |
-| [`pg_slot_10`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L567) | `pg_slot` | 10 | 13 | `cluster, primary` | 9 |
-| [`pg_recv_13`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L600) | `pg_recv` | 13 | — | `cluster, replica` | 12 |
-| [`pg_recv_11`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L631) | `pg_recv` | 11 | 13 | `cluster, replica` | 11 |
-| [`pg_recv_10`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L662) | `pg_recv` | 10 | 11 | `cluster, replica` | 11 |
-| [`pg_sub_19`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L697) | `pg_sub` | 19 | — | `cluster` | 21 |
-| [`pg_sub_16`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L757) | `pg_sub` | 16 | 19 | `cluster` | 9 |
-| [`pg_sub_15`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L792) | `pg_sub` | 15 | 16 | `cluster` | 9 |
-| [`pg_sub_10`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L826) | `pg_sub` | 10 | 15 | `cluster` | 7 |
-| [`pg_origin`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L858) | `pg_origin` | 9.5 | — | `cluster` | 2 |
-| [`pg_io_18`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L875) | `pg_io` | 18 | — | `cluster` | 17 |
-| [`pg_io_16`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L908) | `pg_io` | 16 | 18 | `cluster` | 14 |
-| [`pg_size`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L943) | `pg_size` | 10 | — | `cluster` | 1 |
-| [`pg_archiver`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L963) | `pg_archiver` | 9.4 | — | `cluster` | 5 |
-| [`pg_bgwriter_17`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L988) | `pg_bgwriter` | 17 | — | `cluster` | 4 |
-| [`pg_bgwriter_10`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1001) | `pg_bgwriter` | 9.4 | 17 | `cluster` | 11 |
-| [`pg_checkpointer_18`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1026) | `pg_checkpointer` | 18 | — | `cluster` | 11 |
-| [`pg_checkpointer_17`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1046) | `pg_checkpointer` | 17 | 18 | `cluster` | 9 |
-| [`pg_checkpointer_10`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1065) | `pg_checkpointer` | 9.4 | 17 | `cluster` | 6 |
-| [`pg_ssl`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1085) | `pg_ssl` | 9.5 | — | `cluster` | 2 |
-| [`pg_checkpoint`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1101) | `pg_checkpoint` | 10 | — | `cluster` | 19 |
-| [`pg_timeline`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1155) | `pg_timeline` | 10 | — | `cluster` | 1 |
-| [`pg_recovery`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1173) | `pg_recovery` | 9.6 | — | `cluster, replica` | 5 |
-| [`pg_recovery_prefetch`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1193) | `pg_recovery_prefetch` | 15 | — | `cluster, replica` | 10 |
-| [`pg_recovery_state`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1216) | `pg_recovery_state` | 19 | — | `cluster, replica` | 9 |
-| [`pg_slru_13`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1245) | `pg_slru` | 13 | — | `cluster` | 8 |
-| [`pg_shmem`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1269) | `pg_shmem` | 13 | — | `cluster, schema:monitor` | 3 |
-| [`pg_wal_19`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1288) | `pg_wal` | 19 | — | `cluster` | 6 |
-| [`pg_wal_18`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1303) | `pg_wal` | 18 | 19 | `cluster` | 5 |
-| [`pg_wal_14`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1318) | `pg_wal` | 14 | 18 | `cluster` | 9 |
-| [`pg_activity`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1341) | `pg_activity` | 9.4 | — | `cluster` | 4 |
-| [`pg_wait`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1364) | `pg_wait` | 9.6 | — | `cluster` | 1 |
-| [`pg_backend`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1381) | `pg_backend` | 10 | — | `cluster` | 1 |
-| [`pg_xact`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1396) | `pg_xact` | 9.4 | — | `cluster` | 3 |
-| [`pg_xact_age`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1412) | `pg_xact_age` | 10 | — | `cluster` | 2 |
-| [`pg_lock`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1438) | `pg_lock` | 9.4 | — | `cluster` | 1 |
-| [`pg_lock_stat`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1457) | `pg_lock_stat` | 19 | — | `cluster` | 3 |
-| [`pg_query_17`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1475) | `pg_query` | 17 | — | `cluster, extension:pg_stat_statements` | 9 |
-| [`pg_query_13`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1500) | `pg_query` | 13 | 17 | `cluster, extension:pg_stat_statements` | 9 |
-| [`pg_query_10`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1526) | `pg_query` | 9.4 | 13 | `cluster, extension:pg_stat_statements` | 8 |
-| [`pg_vacuuming_18`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1555) | `pg_vacuuming` | 18 | — | `cluster, primary` | 5 |
-| [`pg_vacuuming_17`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1578) | `pg_vacuuming` | 17 | 18 | `cluster, primary` | 4 |
-| [`pg_vacuuming_12`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1601) | `pg_vacuuming` | 12 | 17 | `cluster, primary` | 1 |
-| [`pg_indexing`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1624) | `pg_indexing` | 12 | — | `cluster, primary` | 4 |
-| [`pg_clustering`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1651) | `pg_clustering` | 12 | — | `cluster, primary` | 2 |
-| [`pg_backup`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1669) | `pg_backup` | 13 | — | `cluster` | 3 |
-| [`pg_db_18`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1686) | `pg_db` | 18 | — | `cluster` | 37 |
-| [`pg_db_14`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1740) | `pg_db` | 14 | 18 | `cluster` | 35 |
-| [`pg_db_12`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1793) | `pg_db` | 12 | 14 | `cluster` | 28 |
-| [`pg_db_10`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1837) | `pg_db` | 9.2 | 12 | `cluster` | 26 |
-| [`pg_db_confl_16`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1883) | `pg_db_confl` | 16 | — | `cluster, replica` | 6 |
-| [`pg_db_confl_15`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1900) | `pg_db_confl` | 9.1 | 16 | `cluster, replica` | 5 |
-| [`pg_pubrel`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1921) | `pg_pubrel` | 10 | — | — | 1 |
-| [`pg_subrel`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1936) | `pg_subrel` | 10 | — | — | 1 |
-| [`pg_vacuum_score`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1952) | `pg_vacuum_score` | 19 | — | `primary` | 11 |
-| [`pg_table_18`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L1991) | `pg_table` | 18 | — | — | 35 |
-| [`pg_table_16`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L2060) | `pg_table` | 16 | 18 | — | 31 |
-| [`pg_table_13`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L2125) | `pg_table` | 13 | 16 | — | 30 |
-| [`pg_table_10`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L2188) | `pg_table` | 9.4 | 13 | — | 29 |
-| [`pg_index`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L2253) | `pg_index` | 9.4 | — | — | 7 |
-| [`pg_func`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L2284) | `pg_func` | 9.4 | — | — | 3 |
-| [`pg_seq`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L2300) | `pg_seq` | 10 | — | — | 3 |
-| [`pg_relkind`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L2316) | `pg_relkind` | 9.4 | — | — | 1 |
-| [`pg_defpart`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L2332) | `pg_defpart` | 11 | — | — | 1 |
-| [`pg_table_size`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L2348) | `pg_table_size` | 10 | — | — | 4 |
-| [`pg_table_bloat`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L2375) | `pg_table_bloat` | 9.4 | — | — | 2 |
-| [`pg_index_bloat`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L2394) | `pg_index_bloat` | 9.4 | — | — | 2 |
-| [`pg_wait_event`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L2414) | `pg_wait_event` | 10 | — | `cluster, extension:pg_wait_sampling` | 1 |
-| [`pg_wait_event_1s`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L2426) | `pg_wait_event_1s` | 10 | — | `cluster, extension:pg_wait_sampling` | 1 |
-| [`pg_tsdb_hypertable`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L2443) | `pg_tsdb_hypertable` | 10 | — | `extension:timescaledb, schema:timescaledb_information` | 4 |
-| [`pg_citus_node`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L2473) | `pg_citus_node` | 10 | — | `extension:citus` | 6 |
-| [`pg_heartbeat`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml#L2504) | `pg_heartbeat` | 9.1 | — | `dbname:postgres, schema:monitor` | 3 |
+| [`pg_primary_only`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L17) | `pg` | 10 | — | `cluster, primary` | 15 |
+| [`pg_replica_only`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L59) | `pg` | 10 | — | `cluster, replica` | 15 |
+| [`pg_meta_13`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L107) | `pg_meta` | 13 | — | `cluster` | 1 |
+| [`pg_setting`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L149) | `pg_setting` | 10 | — | `cluster` | 36 |
+| [`pg_repl_12`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L240) | `pg_repl` | 12 | — | `cluster` | 20 |
+| [`pg_sync_standby`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L286) | `pg_sync_standby` | 9.4 | — | `cluster` | 1 |
+| [`pg_downstream`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L302) | `pg_downstream` | 9.4 | — | `cluster` | 1 |
+| [`pg_slot_17`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L318) | `pg_slot` | 17 | — | `cluster` | 26 |
+| [`pg_slot_16`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L367) | `pg_slot` | 16 | 17 | `cluster` | 22 |
+| [`pg_slot_14`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L411) | `pg_slot` | 14 | 16 | `cluster, primary` | 21 |
+| [`pg_recv_13`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L458) | `pg_recv` | 13 | — | `cluster, replica` | 12 |
+| [`pg_sub_19`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L493) | `pg_sub` | 19 | — | `cluster` | 21 |
+| [`pg_sub_16`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L556) | `pg_sub` | 16 | 19 | `cluster` | 9 |
+| [`pg_sub_15`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L594) | `pg_sub` | 15 | 16 | `cluster` | 9 |
+| [`pg_origin`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L637) | `pg_origin` | 9.5 | — | `cluster` | 2 |
+| [`pg_io_18`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L654) | `pg_io` | 18 | — | `cluster` | 17 |
+| [`pg_io_16`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L687) | `pg_io` | 16 | 18 | `cluster` | 14 |
+| [`pg_size`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L722) | `pg_size` | 10 | — | `cluster` | 1 |
+| [`pg_archiver`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L742) | `pg_archiver` | 9.4 | — | `cluster` | 5 |
+| [`pg_bgwriter_17`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L767) | `pg_bgwriter` | 17 | — | `cluster` | 4 |
+| [`pg_bgwriter_10`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L780) | `pg_bgwriter` | 9.4 | 17 | `cluster` | 11 |
+| [`pg_checkpointer_18`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L805) | `pg_checkpointer` | 18 | — | `cluster` | 11 |
+| [`pg_checkpointer_17`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L825) | `pg_checkpointer` | 17 | 18 | `cluster` | 9 |
+| [`pg_checkpointer_10`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L844) | `pg_checkpointer` | 9.4 | 17 | `cluster` | 6 |
+| [`pg_ssl`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L864) | `pg_ssl` | 9.5 | — | `cluster` | 2 |
+| [`pg_checkpoint`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L880) | `pg_checkpoint` | 10 | — | `cluster` | 19 |
+| [`pg_timeline`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L934) | `pg_timeline` | 10 | — | `cluster` | 1 |
+| [`pg_recovery`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L952) | `pg_recovery` | 9.6 | — | `cluster, replica` | 5 |
+| [`pg_recovery_prefetch`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L972) | `pg_recovery_prefetch` | 15 | — | `cluster, replica` | 10 |
+| [`pg_recovery_state`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L995) | `pg_recovery_state` | 19 | — | `cluster, replica` | 9 |
+| [`pg_slru_13`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1024) | `pg_slru` | 13 | — | `cluster` | 8 |
+| [`pg_shmem`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1048) | `pg_shmem` | 13 | — | `cluster, schema:monitor` | 3 |
+| [`pg_wal_19`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1067) | `pg_wal` | 19 | — | `cluster` | 6 |
+| [`pg_wal_18`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1082) | `pg_wal` | 18 | 19 | `cluster` | 5 |
+| [`pg_wal_14`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1097) | `pg_wal` | 14 | 18 | `cluster` | 9 |
+| [`pg_activity`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1120) | `pg_activity` | 9.4 | — | `cluster` | 4 |
+| [`pg_wait`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1143) | `pg_wait` | 9.6 | — | `cluster` | 1 |
+| [`pg_backend`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1160) | `pg_backend` | 10 | — | `cluster` | 1 |
+| [`pg_xact`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1175) | `pg_xact` | 9.4 | — | `cluster` | 3 |
+| [`pg_xact_age`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1191) | `pg_xact_age` | 10 | — | `cluster` | 2 |
+| [`pg_lock`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1217) | `pg_lock` | 9.4 | — | `cluster` | 1 |
+| [`pg_lock_stat`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1236) | `pg_lock_stat` | 19 | — | `cluster` | 3 |
+| [`pg_query_17`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1254) | `pg_query` | 17 | — | `cluster, extension:pg_stat_statements` | 9 |
+| [`pg_query_13`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1279) | `pg_query` | 13 | 17 | `cluster, extension:pg_stat_statements` | 9 |
+| [`pg_vacuuming_18`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1309) | `pg_vacuuming` | 18 | — | `cluster, primary` | 5 |
+| [`pg_vacuuming_17`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1332) | `pg_vacuuming` | 17 | 18 | `cluster, primary` | 4 |
+| [`pg_vacuuming_12`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1355) | `pg_vacuuming` | 12 | 17 | `cluster, primary` | 1 |
+| [`pg_indexing`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1378) | `pg_indexing` | 12 | — | `cluster, primary` | 4 |
+| [`pg_clustering`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1405) | `pg_clustering` | 12 | — | `cluster, primary` | 2 |
+| [`pg_backup`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1423) | `pg_backup` | 13 | — | `cluster` | 3 |
+| [`pg_db_18`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1440) | `pg_db` | 18 | — | `cluster` | 37 |
+| [`pg_db_14`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1494) | `pg_db` | 14 | 18 | `cluster` | 35 |
+| [`pg_db_confl_16`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1553) | `pg_db_confl` | 16 | — | `cluster, replica` | 6 |
+| [`pg_db_confl_15`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1570) | `pg_db_confl` | 9.1 | 16 | `cluster, replica` | 5 |
+| [`pg_pubrel`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1591) | `pg_pubrel` | 10 | — | — | 1 |
+| [`pg_subrel`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1606) | `pg_subrel` | 10 | — | — | 1 |
+| [`pg_vacuum_score`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1622) | `pg_vacuum_score` | 19 | — | `primary` | 11 |
+| [`pg_table_18`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1661) | `pg_table` | 18 | — | — | 35 |
+| [`pg_table_16`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1742) | `pg_table` | 16 | 18 | — | 31 |
+| [`pg_table_13`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1817) | `pg_table` | 13 | 16 | — | 30 |
+| [`pg_index`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1895) | `pg_index` | 9.4 | — | — | 7 |
+| [`pg_func`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1933) | `pg_func` | 9.4 | — | — | 3 |
+| [`pg_seq`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1949) | `pg_seq` | 10 | — | — | 3 |
+| [`pg_relkind`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1972) | `pg_relkind` | 9.4 | — | — | 1 |
+| [`pg_defpart`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L1988) | `pg_defpart` | 11 | — | — | 1 |
+| [`pg_table_size`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L2004) | `pg_table_size` | 10 | — | — | 4 |
+| [`pg_table_bloat`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L2031) | `pg_table_bloat` | 9.4 | — | — | 2 |
+| [`pg_index_bloat`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L2050) | `pg_index_bloat` | 9.4 | — | — | 2 |
+| [`pg_wait_event`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L2070) | `pg_wait_event` | 10 | — | `cluster, extension:pg_wait_sampling` | 1 |
+| [`pg_wait_event_1s`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L2082) | `pg_wait_event_1s` | 10 | — | `cluster, extension:pg_wait_sampling` | 1 |
+| [`pg_tsdb_hypertable`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L2099) | `pg_tsdb_hypertable` | 10 | — | `extension:timescaledb, schema:timescaledb_information` | 4 |
+| [`pg_citus_node`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L2129) | `pg_citus_node` | 10 | — | `extension:citus` | 6 |
+| [`pg_heartbeat`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pg_exporter.yml#L2160) | `pg_heartbeat` | 9.1 | — | `dbname:postgres, schema:monitor` | 3 |
+{.full-width .wide .expand}
+
+### 远程 PostgreSQL
+
+下表列出远程模板独有的配置项。远程模板的版本下界和探测查询也可能与本机不同，接入已有数据库前请核对 [**远程采集模板**](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_exporters/templates/pg_exporter.yml) 与 [**监控用户权限**](/docs/pgsql/monitor/#监控用户)。
+
+| 采集器配置 | 指标空间 | 最低版本（含） | 版本上界（不含） | `tags` | 值字段数 |
+|:---|:---|:---|:---|:---|---:|
+| [`pg_meta_10`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_exporters/templates/pg_exporter.yml#L145) | `pg_meta` | 9.6 | 13 | `cluster` | 1 |
+| [`pg_repl_10`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_exporters/templates/pg_exporter.yml#L321) | `pg_repl` | 10 | 12 | `cluster` | 19 |
+| [`pg_slot_13`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_exporters/templates/pg_exporter.yml#L535) | `pg_slot` | 13 | 14 | `cluster, primary` | 11 |
+| [`pg_slot_10`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_exporters/templates/pg_exporter.yml#L567) | `pg_slot` | 10 | 13 | `cluster, primary` | 9 |
+| [`pg_recv_11`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_exporters/templates/pg_exporter.yml#L631) | `pg_recv` | 11 | 13 | `cluster, replica` | 11 |
+| [`pg_recv_10`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_exporters/templates/pg_exporter.yml#L662) | `pg_recv` | 10 | 11 | `cluster, replica` | 11 |
+| [`pg_sub_10`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_exporters/templates/pg_exporter.yml#L835) | `pg_sub` | 10 | 15 | `cluster` | 7 |
+| [`pg_query_10`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_exporters/templates/pg_exporter.yml#L1539) | `pg_query` | 9.4 | 13 | `cluster, extension:pg_stat_statements` | 8 |
+| [`pg_db_12`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_exporters/templates/pg_exporter.yml#L1806) | `pg_db` | 12 | 14 | `cluster` | 28 |
+| [`pg_db_10`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_exporters/templates/pg_exporter.yml#L1850) | `pg_db` | 9.2 | 12 | `cluster` | 26 |
+| [`pg_table_10`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_exporters/templates/pg_exporter.yml#L2234) | `pg_table` | 9.4 | 13 | — | 29 |
+{.full-width .wide .expand}
+
+### PgBouncer
+
+以下版本号指 PgBouncer 版本。
+
+| 采集器配置 | 指标空间 | 最低版本（含） | 版本上界（不含） | `tags` | 值字段数 |
+|:---|:---|:---|:---|:---|---:|
+| [`pgbouncer_list`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pgbouncer_exporter.yml#L18) | `pgbouncer_list` | 1.8 | — | `pgbouncer` | 1 |
+| [`pgbouncer_database_124`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pgbouncer_exporter.yml#L35) | `pgbouncer_database` | 1.24 | — | `pgbouncer` | 10 |
+| [`pgbouncer_database_123`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pgbouncer_exporter.yml#L61) | `pgbouncer_database` | 1.23 | 1.24 | `pgbouncer` | 8 |
+| [`pgbouncer_database_116`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pgbouncer_exporter.yml#L85) | `pgbouncer_database` | 1.16 | 1.23 | `pgbouncer` | 7 |
+| [`pgbouncer_database_108`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pgbouncer_exporter.yml#L108) | `pgbouncer_database` | 1.8 | 1.16 | `pgbouncer` | 6 |
+| [`pgbouncer_stat_126`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pgbouncer_exporter.yml#L135) | `pgbouncer_stat` | 1.26 | — | `pgbouncer` | 24 |
+| [`pgbouncer_stat_124`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pgbouncer_exporter.yml#L169) | `pgbouncer_stat` | 1.24 | 1.26 | `pgbouncer` | 22 |
+| [`pgbouncer_stat_123`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pgbouncer_exporter.yml#L202) | `pgbouncer_stat` | 1.23 | 1.24 | `pgbouncer` | 16 |
+| [`pgbouncer_stat_108`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pgbouncer_exporter.yml#L229) | `pgbouncer_stat` | 1.8 | 1.23 | `pgbouncer` | 14 |
+| [`pgbouncer_pool_124`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pgbouncer_exporter.yml#L259) | `pgbouncer_pool` | 1.24 | — | `pgbouncer` | 13 |
+| [`pgbouncer_pool_118`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pgbouncer_exporter.yml#L285) | `pgbouncer_pool` | 1.18 | 1.24 | `pgbouncer` | 13 |
+| [`pgbouncer_pool_116`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pgbouncer_exporter.yml#L311) | `pgbouncer_pool` | 1.16 | 1.18 | `pgbouncer` | 10 |
+| [`pgbouncer_pool_108`](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/pg_monitor/templates/pgbouncer_exporter.yml#L334) | `pgbouncer_pool` | 1.8 | 1.16 | `pgbouncer` | 9 |
 {.full-width .wide .expand}
 
 版本范围为左闭右开，见 [Exporter 版本匹配逻辑](https://exp.pgsty.com/zh/config/#version-compatibility)；无上界时以 `—` 表示。`predicate_queries` 会先探测 TimescaleDB、Citus、监控辅助视图等依赖是否存在；不能只凭 PostgreSQL 大版本就断定全部可选指标可采集。

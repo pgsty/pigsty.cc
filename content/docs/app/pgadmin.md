@@ -116,18 +116,20 @@ all:
 ./infra.yml -l infra -t nginx
 ```
 
-公网真实域名还需 DNS 指向服务器，并在 portal 条目中设置 `certbot`：
+公网真实域名只需将 DNS 指向服务器（公网 FQDN 域名默认自动启用 ACME；多门户共用证书时可设置相同的 `acme` 组名）：
 
 ```yaml
 infra_portal:
   pgadmin:
     domain: adm.example.com
     endpoint: "10.10.10.10:8885"
-    certbot: adm.example.com
 ```
 
 ```bash
-./infra.yml -l infra -t nginx_certbot,nginx_reload -e certbot_sign=true
+# 单节点可用 make cert；多节点请指定承接 HTTP-01 验证的清单地址。
+./infra.yml -i pigsty.yml -l 10.10.10.10 \
+  -t nginx_config,nginx_cert_copy,nginx_reload,nginx_acme \
+  --skip-tags nginx_clean,nginx_firewall -e acme_sign=true
 ```
 
 证书前置条件与续期方式参见 [CA 与证书](/docs/infra/admin/cert/)。不要把直接暴露的 `8885` 端口视为 HTTPS 入口。

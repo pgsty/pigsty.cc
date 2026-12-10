@@ -77,7 +77,7 @@ infra_portal:
 
 Pigsty 允许对 **Nginx** 进行丰富的定制，将其作为本地文件服务器，或者反向代理服务器，配置自签名或者真正的 HTTPS 证书。
 
-更多信息，请参阅：[**教程：Nginx：向外代理暴露Web服务**](/docs/infra/admin/portal/) 与 [**教程：Certbot：申请与更新HTTPS证书**](/docs/infra/admin/cert)
+更多信息，请参阅：[**教程：Nginx：向外代理暴露Web服务**](/docs/infra/admin/portal/) 与 [**申请与续期 Nginx HTTPS 证书**](/docs/infra/admin/cert)
 
 
 
@@ -367,7 +367,7 @@ all:
     etcd:    { hosts: { 10.10.10.10: { etcd_seq: 1 } }, vars: { etcd_cluster: etcd } }    # ssh 连接会使用 ssh your_ssh_alias
     pg-meta: { hosts: { 10.10.10.10: { pg_seq: 1, pg_role: primary } }, vars: { pg_cluster: pg-meta } }
   vars:
-    version: v4.6.0
+    version: v4.7.0
     admin_ip: 10.10.10.10
     region: default
 ```

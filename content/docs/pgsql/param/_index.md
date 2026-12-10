@@ -91,7 +91,7 @@ categories: [参考]
 | [`pg_dbsu_uid`](#pg_dbsu_uid)                   |   `int`    | `C` | 操作系统 dbsu uid 和 gid，对于默认的 postgres 用户和组为 26  |
 | [`pg_dbsu_sudo`](#pg_dbsu_sudo)                 |   `enum`   | `C` | dbsu sudo 权限，none,limit,all,nopass，默认为 limit |
 | [`pg_dbsu_home`](#pg_dbsu_home)                 |   `path`   | `C` | postgresql 主目录，默认为 `/var/lib/pgsql`          |
-| [`pg_dbsu_ssh_exchange`](#pg_dbsu_ssh_exchange) |   `bool`   | `C` | 在 pgsql 集群之间交换 postgres dbsu ssh 密钥          |
+| [`pg_dbsu_ssh_exchange`](#pg_dbsu_ssh_exchange) |   `bool`   | `C` | 在同一 pgsql 集群内交换 postgres dbsu ssh 密钥        |
 | [`pg_version`](#pg_version)                     |   `enum`   | `C` | 要安装的 postgres 主版本，默认为 18                     |
 | [`pg_bin_dir`](#pg_bin_dir)                     |   `path`   | `C` | postgres 二进制目录，默认为 `/usr/pgsql/bin`          |
 | [`pg_log_dir`](#pg_log_dir)                     |   `path`   | `C` | postgres 日志目录，默认为 `/pg/log/postgres`         |
@@ -910,9 +910,9 @@ postgresql 主目录，默认为 `/var/lib/pgsql`，与官方的 pgdg RPM 保持
 
 是否在同一 PostgreSQL 集群中交换操作系统 dbsu 的 ssh 密钥？
 
-默认值为 `true`，意味着同一集群中的数据库超级用户可以互相 ssh 访问。
+默认值为 `true`，意味着同一集群中的数据库超级用户可以互相 ssh 访问。无论是否启用，Pigsty 都会为数据库超级用户生成 ECDSA P-384 密钥（`~/.ssh/id_ecdsa`），只有启用此参数的主机参与交换。存量节点上原有的 `id_rsa` 保留不动，但不参与交换。v4.7 之前创建的集群，请先执行一次 `./pgsql.yml -l <cls> -t pg_dbsu_create,pg_ssh`，生成 `id_ecdsa` 并完成交换；缺少 `~/.ssh/id_ecdsa.pub` 的主机单独执行 `-t pg_ssh` 时会报错。
 
-交换范围由当前清单中实际匹配同一 `pg_cluster` 的 `pg_cluster_members` 决定，不依赖存在一个与集群同名的 Ansible Group。执行时的 `-l` 仍会限制本次剧本目标，请确保限域覆盖需要配置的成员。
+交换范围由当前清单中实际匹配同一 `pg_cluster` 的 `pg_cluster_members` 决定，不依赖存在一个与集群同名的 Ansible Group，不同集群之间不会交换公钥。交换只在本次剧本的目标主机之间进行，每台主机只写自己的 `authorized_keys`，不会改动 `-l` 范围之外的主机。当 `-l` 只覆盖集群的部分成员时（例如扩容从库），新老成员之间不会自动交换公钥。如有需要，请在扩容完成后对整个集群手工执行一次 `./pgsql.yml -l <cls> -t pg_ssh`；`bin/pgsql-add` 不会自动执行这一步，只在结束时提示该命令。
 
 
 
@@ -1147,9 +1147,9 @@ PostgreSQL 数据存储介质的类型：`SSD` 或 `HDD`，默认为 `SSD`。
 
 ### `pg_listen`
 
-参数名称： `pg_listen`， 类型： `ip`， 层次：`C`
+参数名称： `pg_listen`， 类型： `ip(s)`， 层次：`C/I`
 
-PostgreSQL / Pgbouncer 的监听地址，默认为 `0.0.0.0`（所有 ipv4 地址）。
+PostgreSQL / Pgbouncer 的监听地址（逗号分隔列表），默认为 `0.0.0.0`（所有 IPv4 地址）。
 
 您可以在此变量中使用占位符，例如：`'${ip},${lo}'` 或 `'${ip},${vip},${lo}'`：
 
@@ -1157,7 +1157,7 @@ PostgreSQL / Pgbouncer 的监听地址，默认为 `0.0.0.0`（所有 ipv4 地�
 - `${vip}`：如果启用了 [`pg_vip_enabled`](#pg_vip_enabled)，将使用 [`pg_vip_address`](#pg_vip_address) 的主机部分。
 - `${lo}`：将替换为 `127.0.0.1`
 
-对于高安全性要求的生产环境，建议限制监听的 IP 地址。
+v4.7 会剔除空地址和重复地址；若仅指定 `${vip}` 且没有可用 VIP，最终回退监听 `127.0.0.1`。在 `v4.7.0-b1` 标签中，显式设置 `pg_listen: ''` 会使 PostgreSQL 和 PgBouncer 都监听 `0.0.0.0`。若只允许本机 TCP 连接，请显式写 `127.0.0.1`。从主线提交 `daf31708` 起，空字符串才按服务分别处理：PgBouncer 渲染空 `listen_addr`（关闭 TCP 监听、仅保留 `/run/postgresql` Unix 套接字并经该套接字探活），而 Patroni 托管的 PostgreSQL 回退至 `127.0.0.1`。IvorySQL、OpenHalo 和 Babelfish 的兼容协议默认沿用同一组 PostgreSQL 监听地址；如需分别监听，可在 `pg_parameters` 中显式指定对应内核的 `ivorysql.listen_addresses`、`mysql.listen_addresses` 或 `babelfishpg_tds.listen_addresses`。
 
 
 
@@ -1348,7 +1348,7 @@ pg-test:
 
 在主从上最好保持一致的参数（考虑到主从切换的可能性）：
 
-- `listen_addresses`
+- 监听地址通过 [`pg_listen`](#pg_listen) 管理，渲染实例配置时会跳过 `pg_parameters.listen_addresses`。
 - `port`
 - `cluster_name`
 - `hot_standby`

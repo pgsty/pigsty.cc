@@ -273,7 +273,6 @@ infra_portal:
     domain: isf.pigsty
     endpoint: "10.10.10.10:7130"
     websocket: true
-    certbot: isf.pigsty
 ```
 
 如果您使用真实域名，例如 `insforge.example.com`，可以批量替换：
@@ -288,21 +287,19 @@ sed -ie 's/isf.pigsty/insforge.example.com/g' pigsty.yml
 ./infra.yml -t nginx
 ```
 
-如需申请 HTTPS 证书，请先确保域名解析到当前节点，再在 `infra_portal.insforge` 中加入或修改 `certbot`：
+如需申请公网 HTTPS 证书，请先确保域名解析到承接验证请求的节点（公网 FQDN 域名默认自动登记 ACME；如需与多个门户共享证书，可额外设置相同的 `acme` 组名）：
 
 ```yaml
 insforge:
   domain: insforge.example.com
   endpoint: "10.10.10.10:7130"
   websocket: true
-  certbot: insforge.example.com
 ```
 
-随后执行：
+随后执行（`make cert` 已包含配置渲染、Nginx 重载与证书签发）：
 
 ```bash
 make cert
-./infra.yml -t nginx
 ```
 
 ------

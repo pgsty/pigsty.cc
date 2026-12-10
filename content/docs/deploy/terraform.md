@@ -141,7 +141,7 @@ tofu init && tofu apply
 
 ## 变量配置
 
-各模板的变量并不完全相同。阿里云模板支持完整的多发行版矩阵，默认 `u26`；AWS 全球、Azure、GCP、腾讯云与 Hetzner 支持 Debian 12/13 并可选 AMD/ARM，默认 `d12`/`amd64`；Vultr 与 Linode 支持 Debian 12/13（默认 `d12`）且当前只提供 AMD 实例选择；DigitalOcean 已下线 Debian 12 镜像，默认且仅支持 `d13`（Debian 13）与 AMD 实例。
+各模板的变量并不完全相同。阿里云模板支持完整的多发行版矩阵，默认 `u26`；AWS 全球、Azure、GCP 与 Hetzner 支持 Debian 12/13 并可选 AMD/ARM，默认 `d12`/`amd64`；腾讯云还要求目标地域提供与实例规格兼容的 Debian 镜像。Vultr 与 Linode 支持 Debian 12/13（默认 `d12`）且当前只提供 AMD 实例选择；DigitalOcean 已下线 Debian 12 镜像，默认且仅支持 `d13`（Debian 13）与 AMD 实例。
 
 ### 架构与发行版
 
@@ -192,7 +192,7 @@ export ALICLOUD_REGION="cn-shanghai"
 
 Pigsty 当前推荐 Rocky Linux 10.3 / 9.9 和 Debian 13.8 / 12.15，完整列表见 [**Linux 兼容性**](/docs/ref/linux/)。
 
-下表列出上海地域的公共镜像前缀。本文档所用源码快照 `848ab4ac` 的阿里云模板仍匹配 Rocky 9.8 和 10.2。使用该快照创建 9.9 或 10.3 的主机时，请按表中的前缀更新所选模板。2026-12-09 在上海地域（`cn-shanghai`）核对，`el9` 和 `el10` 在两种架构上分别匹配 Rocky Linux 9.9 和 10.3，构建号均为 `20261126`。2026-11-27 核对时，`d13` 匹配 Debian 13.7，`al3` 在两种架构上均匹配 `20261119` 构建（ECS 镜像版本 `v2026.11.23`）。 [**阿里云公共镜像**](https://help.aliyun.com/zh/ecs/user-guide/public-mirroring-overview)
+阿里云模板先按实例规格筛选公共镜像。Rocky 固定到小版本；Debian 按所选大版本与架构取最高可用小版本，再取该版本最新的标准 20 GB `alibase` 构建。下表是源码记录的 2026-12-09 上海地域（`cn-shanghai`）匹配结果。Rocky 9.9、10.3 和 Debian 13.8 在两种架构上的构建号均为 `20261126`，Debian 12.15 为 `20261123`。 [**阿里云公共镜像**](https://help.aliyun.com/zh/ecs/user-guide/public-mirroring-overview)
 
 | 发行版                   | 代码     | x86_64 镜像前缀                       | aarch64 镜像前缀                        |
 |-----------------------|--------|-----------------------------------|-------------------------------------|
@@ -202,7 +202,7 @@ Pigsty 当前推荐 Rocky Linux 10.3 / 9.9 和 Debian 13.8 / 12.15，完整列�
 | Rocky 10.3            | `el10` | `rockylinux_10_3_x64`             | `rockylinux_10_3_arm64`             |
 | Debian 11.11          | `d11`  | `debian_11_11_x64`                | -                                   |
 | Debian 12.15          | `d12`  | `debian_12_15_x64`                | `debian_12_15_arm64`                |
-| Debian 13.7           | `d13`  | `debian_13_7_x64`                 | `debian_13_7_arm64`                 |
+| Debian 13.8           | `d13`  | `debian_13_8_x64`                 | `debian_13_8_arm64`                 |
 | Ubuntu 22.04 LTS      | `u22`  | `ubuntu_22_04_x64_20G`            | `ubuntu_22_04_arm64_20G`            |
 | Ubuntu 24.04 LTS      | `u24`  | `ubuntu_24_04_x64_20G`            | `ubuntu_24_04_arm64_20G`            |
 | Ubuntu 26.04 LTS      | `u26`  | `ubuntu_26_04_x64_20G`            | `ubuntu_26_04_arm64_20G`            |
@@ -250,7 +250,7 @@ aws_secret_access_key = <AWS_ACCESS_SECRET>
 ```
 
 > [!WARNING] AWS 模板需要调整
-> `aws.tf` 按发行版和架构选择最新的 Debian 官方 AMI。2026-11-27 核对时，`us-west-2` 的 Debian 12 和 13 构建号分别为 `20261117-2665` 和 `20261123-2671`。`aws-cn.tf` 使用中国区固定 AMI 和 `~/.aws/pigsty-key.pub`，部署前应核对目标区域、AMI 与密钥。
+> `aws.tf` 按 Debian 大版本、HVM 和 EC2 规格支持的架构选择最新官方 AMI。源码记录的 2026-12-09 快照中，`us-west-2` 的 Debian 12 和 13 构建号分别为 `20261130-2678` 和 `20261208-2686`。`aws-cn.tf` 使用中国区固定 AMI 和 `~/.aws/pigsty-key.pub`，部署前应核对目标区域、AMI 与密钥。
 
 
 ----------------
@@ -267,8 +267,9 @@ export TENCENTCLOUD_SECRET_KEY="<your_secret_key>"
 export TENCENTCLOUD_REGION="ap-beijing"
 ```
 
-> [!WARNING] 腾讯云模板需要调整
-> 腾讯云模板是社区贡献的示例，可能需要根据您的具体需求进行调整。
+腾讯云按实例规格、架构和就绪状态筛选 Debian 公共镜像，优先选择最高小版本，再取最新构建。目标地域若无匹配镜像，规划阶段会给出版本、架构、机型和地域。此项预检需要 OpenTofu 或 Terraform 1.2 及以上。
+
+Azure 根据 VM 规格选择 `gen2` 或 `arm64` SKU 的 `latest`，GCP 根据机型选择 `debian-cloud` 的 Debian 12/13 系列（Arm 使用 `-arm64`）。Hetzner 从服务器规格读取架构并匹配系统镜像。DigitalOcean 使用 `debian-13-x64`，Linode 与 Vultr 的模板使用 x86 规格与相应的大版本镜像。
 
 ### 其他云凭证
 
@@ -289,7 +290,7 @@ export DIGITALOCEAN_TOKEN="<api_token>"
 export LINODE_TOKEN="<api_token>"
 ```
 
-GCP 模板还要求提供 `project` 变量，例如 `tofu apply -var="project=my-project"`。除 AWS 中国区外，使用密钥认证的当前模板默认读取 `~/.ssh/id_rsa.pub`；如需其他公钥路径，请直接修改所选模板。
+GCP 模板还要求提供 `project` 变量，例如 `tofu apply -var="project=my-project"`。除 AWS 中国区外，使用密钥认证的当前模板默认读取 `~/.ssh/id_rsa.pub`（AWS EC2 与 Azure 建机接口不支持导入 ECDSA 公钥，跨云初始密钥建议使用 RSA-4096：`ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa -N ''`）；如需其他公钥路径，请直接修改所选模板。
 
 
 ----------------

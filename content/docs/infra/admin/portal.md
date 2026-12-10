@@ -14,7 +14,7 @@ Pigsty 在 INFRA 节点上安装 Nginx 作为所有 Web 服务的入口，默认
 - 对外暴露 Grafana、VictoriaMetrics（VMUI）、Alertmanager、VictoriaLogs 等监控组件的 Web 界面
 - 提供静态文件服务（如软件仓库、文档站，网站等）
 - 代理自定义的应用服务（如内部应用、数据库管理界面，Docker 应用的界面等）
-- 自动签发自签名的 HTTPS 证书，或者使用 certbot 申请免费的 Let's Encrypt 证书
+- 默认使用本地 CA 签发的 HTTPS 证书，或者使用 lego 申请免费的 Let's Encrypt 证书
 - 通过不同的子域名，使用单一端口对外暴露服务
 
 
@@ -56,7 +56,7 @@ infra_portal:
 
 | 参数              | 说明                           |
 |-----------------|------------------------------|
-| `certbot`       | 启用 Let's Encrypt 证书管理，值为证书名称 |
+| `acme`          | 公网域名默认自动启用 HTTP-01；可设为证书组名共用 SAN，或设为 `false` 关闭 |
 | `cert`          | 自定义证书文件路径                    |
 | `key`           | 自定义私钥文件路径                    |
 | `enforce_https` | 强制跳转 HTTPS（301 重定向）          |
@@ -112,7 +112,7 @@ grafana:
   domain: demo.pigsty.cc
   endpoint: "${admin_ip}:3000"
   websocket: true
-  certbot: pigsty.demo    # 证书名称，多个域名可共用同一证书
+  acme: pigsty.demo    # 证书名称，多个域名可共用同一证书
 ```
 
 ### 强制 HTTPS 跳转
@@ -121,7 +121,7 @@ grafana:
 web.io:
   domain: en.pigsty.cc
   path: "/www/web.io"
-  certbot: pigsty.doc
+  acme: pigsty.doc
   enforce_https: true
 ```
 
@@ -132,7 +132,7 @@ web.cc:
   domain: pigsty.cc
   path: "/www/web.cc"
   domains: [ zh.pigsty.cc ]
-  certbot: pigsty.doc
+  acme: pigsty.doc
   config: |
     # rewrite /zh/ to /
         location /zh/ {
@@ -148,9 +148,12 @@ web.cc:
 ```bash
 ./infra.yml -t nginx           # 完整重新配置 Nginx
 ./infra.yml -t nginx_config    # 重新生成配置文件
-./infra.yml -t nginx_launch    # 重启 Nginx 服务
+./infra.yml -t nginx_launch    # 启动 Nginx，已运行时加载配置
 ./infra.yml -t nginx_cert      # 重新生成 SSL 证书
-./infra.yml -t nginx_certbot   # 使用 certbot 签发证书
+# 单节点可用 make cert；多节点请指定承接 HTTP-01 验证的清单地址。
+./infra.yml -i pigsty.yml -l 10.10.10.10 \
+  -t nginx_config,nginx_cert_copy,nginx_reload,nginx_acme \
+  --skip-tags nginx_clean,nginx_firewall -e acme_sign=true
 ./infra.yml -t nginx_reload    # 重新加载 Nginx 配置
 ```
 
@@ -184,7 +187,7 @@ Pigsty 内置了 dnsmasq 服务，可以通过 [`dns_records`](/docs/infra/param
 |-----------|----------------------------------------|
 | `disable` | 仅监听 HTTP（`nginx_port`）                 |
 | `enable`  | 同时监听 HTTPS（`nginx_ssl_port`），默认签发自签名证书 |
-| `enforce` | 强制跳转到 HTTPS，非 `home` 门户的 80 端口请求会 301 重定向；默认 `home` 服务器仍同时监听 80 与 443 |
+| `enforce` | 强制跳转到 HTTPS，通用静态及反代门户对普通 HTTP 请求返回 301，保留 HTTP-01 验证路径；默认 `home` 服务器仍同时监听 80 与 443 |
 {.full-width}
 
 对于自签名证书，有以下几种访问方式：
@@ -196,36 +199,18 @@ Pigsty 内置了 dnsmasq 服务，可以通过 [`dns_records`](/docs/infra/param
 
 ----------------
 
-## Certbot 证书
+## ACME 证书 {#certbot-证书}
 
-Pigsty 支持使用 Certbot 申请免费的 Let's Encrypt 证书。
+未指定 `cert` / `key` 的公网 FQDN 门户默认使用 lego 为该域名申请 Let's Encrypt 证书（仍兼容显式 `acme: true`，设为 `acme: false` 可关闭）。使用同一字符串作为多个门户的 `acme` 值时，它们共享一张 SAN 证书。首次签发前，确认所有域名的公网 DNS 和 TCP 80 都能到达签发节点。
 
-### 启用 Certbot
-
-1. 在 `infra_portal` 中为服务添加 `certbot` 参数，指定证书名称
-2. 配置 [`certbot_email`](/docs/infra/param#certbot_email) 为有效的邮箱地址
-3. 设置 [`certbot_sign`](/docs/infra/param#certbot_sign) 为 `true` 在部署时自动签发
-
-```yaml
-certbot_sign: true
-certbot_email: your@email.com
-```
-
-### 手动签发证书
+单节点部署可直接执行 `make cert`；多节点部署请把下面的地址替换为承接验证请求的节点清单地址。部署期间自动签发可设置 [`acme_sign`](/docs/infra/param/#acme_sign)。首次签发后，`lego.timer` 每日检查两次。详见 [**证书验证与 v4.6 迁移**](/docs/infra/admin/cert/#nginx-与-lets-encrypt)。
 
 ```bash
-./infra.yml -t nginx_certbot   # 签发 Let's Encrypt 证书
+# 单节点可用 make cert；多节点请指定承接 HTTP-01 验证的清单地址。
+./infra.yml -i pigsty.yml -l 10.10.10.10 \
+  -t nginx_config,nginx_cert_copy,nginx_reload,nginx_acme \
+  --skip-tags nginx_clean,nginx_firewall -e acme_sign=true
 ```
-
-或直接运行服务器上的脚本：
-
-```bash
-/etc/nginx/sign-cert           # 签发证书
-/etc/nginx/link-cert           # 链接证书到 Nginx 配置目录
-```
-
-更多信息，请参阅 [Certbot：申请与更新 HTTPS 证书](/docs/infra/admin/cert)
-
 
 ----------------
 
@@ -319,7 +304,7 @@ infra_portal:
     domain: repo.example.com
     conf: repo.conf
     path: /data/nginx/repo
-    certbot: repo.example.com
+    acme: repo.example.com
 ```
 
 缓存目录只会在配置中显式提供非空 `cache_dir` 时由角色创建。使用 `beta.conf` 时建议显式配置该字段，例如 `/data/beta`；设置前需确认数据盘有足够空间。

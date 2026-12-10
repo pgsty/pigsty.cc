@@ -141,7 +141,7 @@ Pigsty 支持 Debian 12 和 13，新部署推荐使用 Debian 13.8（Trixie）�
 | Ubuntu 24.04   | `ubuntu_24_04_x64_20G` |
 | Ubuntu 26.04   | `ubuntu_26_04_x64_20G` |
 | Debian 12.15   | `debian_12_15_x64`     |
-| Debian 13.7    | `debian_13_7_x64`      |
+| Debian 13.8    | `debian_13_8_x64`      |
 {.full-width}
 
 
@@ -154,7 +154,7 @@ Pigsty 支持 Debian 12 和 13，新部署推荐使用 Debian 13.8（Trixie）�
 | Ubuntu 24.04   | `ubuntu_24_04_arm64_20G` |
 | Ubuntu 26.04   | `ubuntu_26_04_arm64_20G` |
 | Debian 12.15   | `debian_12_15_arm64`     |
-| Debian 13.7    | `debian_13_7_arm64`      |
+| Debian 13.8    | `debian_13_8_arm64`      |
 {.full-width}
 
-> 模板选取与前缀匹配的最新构建。例如，`d13` 在两个架构上分别匹配 `debian_13_7_x64_20G_alibase_20261019.vhd` 和 `debian_13_7_arm64_20G_alibase_20261019.vhd`。
+> 模板按实例规格与架构筛选 Debian 镜像，再选择最高小版本及其最新标准 20 GB 构建。例如，`d13` 在两个架构上分别匹配 `debian_13_8_x64_20G_alibase_20261126.vhd` 和 `debian_13_8_arm64_20G_alibase_20261126.vhd`。

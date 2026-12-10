@@ -52,7 +52,7 @@ Dify 启动后，您可以安装各种扩展、配置系统模型并开始使用
 自托管 Dify 有很多原因，但主要动机是数据安全。Dify 提供的 DockerCompose 模板使用基本的默认数据库镜像，缺乏企业级功能，如高可用性、灾难恢复、监控、IaC 和 PITR 能力。
 
 Pigsty 为 Dify 提供声明式部署，并可使用镜像解决中国地区的镜像访问问题。模板将 PostgreSQL 与 pgvector 交给 Pigsty 管理，
-部署 Compose Redis、VictoriaMetrics/Grafana 监控与 Nginx 反向代理；满足公网 DNS、端口和 Certbot 配置后，还可申请 Let's Encrypt 证书。
+部署 Compose Redis、VictoriaMetrics/Grafana 监控与 Nginx 反向代理；满足公网 DNS、端口和 ACME 配置后，还可申请 Let's Encrypt 证书。
 文件默认保存到 `DIFY_DATA`（`/data/dify`），也可按需接入 Silo/S3 对象存储。
 
 当前模板把 PostgreSQL/pgvector 放在 Pigsty 管理的外部数据库中，并把 API 文件、插件数据与 Compose 内置 Redis 的数据定向到 `DIFY_DATA`（默认 `/data/dify`）。但 Sandbox 依赖与 Certbot 数据仍位于 `/opt/dify/volumes/`，Agent 本地沙箱的 `/home/dify` 与 `/workspace` 还使用独立命名卷，因此备份时不能只保留数据库和宿主机目录。
@@ -134,7 +134,6 @@ vi pigsty.yml             # 编辑配置文件，修改域名和密码
 如果您想使用带有 HTTPS 证书的真实域名，需要在 `pigsty.yml` 配置文件中修改：
 
 - [`infra_portal`](/docs/infra/param/#infra_portal) 参数的 `dify` 域名
-- 最好指定一个邮箱地址 [`certbot_email`](/docs/infra/param/#certbot_email) 用于接收证书过期通知
 - 配置 Dify 的 `NGINX_SERVER_NAME` 参数来指定您的实际域名
 
 ```yaml
@@ -148,21 +147,21 @@ all:
               NGINX_SERVER_NAME: dify.pigsty
 
   vars:                                # 全局参数
-    #certbot_sign: true                # 使用 Certbot 申请免费 HTTPS 证书
-    certbot_email: your@email.com      # 证书申请邮箱，用于过期通知，可选
+    #acme_sign: true                # 使用 lego 申请免费 HTTPS 证书
     infra_portal:                      # 配置 Nginx 服务器
       dify:                            # Dify 服务器定义
-        domain: dify.pigsty            # 请在此处替换为您自己的域名！
+        domain: dify.pigsty            # 请在此处替换为您自己的公网域名！
         endpoint: "10.10.10.10:5001"   # 请在此处指定 Dify 的 IP 和端口（默认自动配置）
         websocket: true                # Dify 需要启用 websocket
-        certbot: dify.pigsty           # 指定 Certbot 证书名称
 ```
 
-使用以下命令申请 Nginx 证书：
+公网域名默认启用 ACME，使用以下命令申请 Nginx 证书：
 
 ```bash
-# 在明确限定的 infra 组上申请并加载证书
-./infra.yml -l infra -t nginx_certbot,nginx_reload -e certbot_sign=true
+# 单节点可用 make cert；多节点请指定承接 HTTP-01 验证的清单地址。
+./infra.yml -i pigsty.yml -l 10.10.10.10 \
+  -t nginx_config,nginx_cert_copy,nginx_reload,nginx_acme \
+  --skip-tags nginx_clean,nginx_firewall -e acme_sign=true
 ```
 
 执行 `app.yml` 剧本重新部署 Dify 服务以使 `NGINX_SERVER_NAME` 配置生效。
@@ -183,7 +182,7 @@ docker compose exec api flask db upgrade
 
 **升级到 1.20.0**
 
-使用配套 Compose 同步更新 API、worker、Beat、web、Agent backend、本地沙箱与 plugin daemon。模板补充了 web 的 URL 设置，并默认关闭 DeepEval 遥测。跨越 1.18/1.19 的安装还需完成下节的迁移。请查阅 [**Dify 1.20.0 发布说明**](https://github.com/langgenius/dify/releases/tag/1.20.0)。
+使用配套 Compose 同步更新 API、worker、Beat、web、Agent backend 和 Agent 本地沙箱（均至 `1.20.0`）、代码执行沙箱（`0.2.15`）与 plugin daemon（`0.6.15-local`）。模板补充了 web 的 URL 设置、移除已退役的 `EXPERIMENTAL_ENABLE_VINEXT`，并默认关闭 DeepEval 遥测。跨越 1.18/1.19 的安装还需完成下节的迁移。请查阅 [**Dify 1.20.0 发布说明**](https://github.com/langgenius/dify/releases/tag/1.20.0)。
 
 **从 1.17.x 升级到 1.19.0。** Dify 1.19.0 包含 1.18.0 的全部变更，请完整阅读 [1.18.0](https://github.com/langgenius/dify/releases/tag/1.18.0) 与 [1.19.0](https://github.com/langgenius/dify/releases/tag/1.19.0) 发布说明中的升级指南。对本模板而言：
 

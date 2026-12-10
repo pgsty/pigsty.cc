@@ -295,7 +295,7 @@ all:
     #-----------------------------------------------------------------
     infra_packages:                   # packages to be installed on infra nodes
       - grafana,grafana-plugins,grafana-victorialogs-ds,grafana-victoriametrics-ds,victoria-metrics,victoria-logs,victoria-traces,vmutils,vlogscli,alertmanager
-      - node-exporter,blackbox-exporter,nginx-exporter,pg-exporter,pev2,nginx,dnsmasq,ansible,etcd,python3-requests,redis,mcli,restic,certbot,python3-certbot-nginx
+      - node-exporter,blackbox-exporter,nginx-exporter,pg-exporter,pev2,nginx,dnsmasq,ansible,etcd,python3-requests,redis,mcli,restic,lego
 
     #-----------------------------------------------------------------
     # NGINX
@@ -311,9 +311,9 @@ all:
     nginx_users: { admin : pigsty }   # nginx basic auth users: name and pass dict
     nginx_port: 80                    # nginx listen port, 80 by default
     nginx_ssl_port: 443               # nginx ssl listen port, 443 by default
-    certbot_sign: false               # sign nginx cert with certbot during setup?
-    certbot_email: your@email.com     # certbot email address, used for free ssl
-    certbot_options: ''               # certbot extra options
+    acme_sign: false                  # request ACME certificates for portals during setup?
+    acme_curve: ec384                 # ACME certificate key type: ec384(default),ec256,rsa2048,rsa3072,rsa4096
+    acme_options: ''                  # extra CLI arguments for the current ACME client (lego)
 
     #-----------------------------------------------------------------
     # DNS
@@ -412,7 +412,7 @@ all:
     node_packages: [openssh-server]   # packages to be installed current nodes with latest version
     node_default_packages:            # default packages to be installed on all nodes
       - bash,python3,sudo,acl,ca-certificates,openssl,curl,wget,lz4,zstd,unzip,bzip2,gzip,tar,tzdata,chrony,openssh-server,util-linux,rsync,psmisc,logrotate
-      - pv,jq,git,make,patch,lsof,less,ncdu,htop,iotop,socat,net-tools,telnet,ipvsadm,tuned,numactl,nvme-cli,sysstat,keepalived,etcd,haproxy,vector,pig,uv
+      - pv,jq,git,make,patch,lsof,less,ncdu,htop,iotop,socat,net-tools,telnet,ipvsadm,tuned,numactl,nvme-cli,sysstat,keepalived,etcd,haproxy,vector,pig,uv,wg
       - zlib1g,libreadline-dev,xz-utils,locales,cron,openssh-client,node-exporter,bind9-dnsutils,iproute2,iputils-ping,netcat-openbsd,procps,vim-tiny
     node_uv_env: /data/venv           # uv venv path, empty string to skip
     node_pip_packages: ''             # pip packages to install in uv venv
@@ -455,7 +455,7 @@ all:
     node_admin_uid: 88                # uid and gid for node admin user
     node_admin_username: dba          # name of node admin user, `dba` by default
     node_admin_sudo: nopass           # admin sudo privilege, all,nopass. nopass by default
-    node_admin_ssh_exchange: true     # exchange admin ssh key among node cluster
+    node_admin_ssh_exchange: false    # exchange admin ssh key among node cluster
     node_admin_pk_current: true       # add current user's ssh pk to admin authorized_keys
     node_admin_pk_list: []            # ssh public keys to be added to admin user
     node_aliases: {}                  # extra shell aliases to be added, k:v dict

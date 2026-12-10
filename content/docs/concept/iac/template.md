@@ -172,6 +172,5 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 
 | 模板                                       | 说明                                                   |
 |------------------------------------------|------------------------------------------------------|
-| [**`build/oss.yml`**](/docs/conf/oss/)   | EL 9/10、Debian 12/13、Ubuntu 22.04/24.04/26.04 开源构建配置 |
-| [**`build/dev.yml`**](/docs/conf/dev/)   | 7 节点跨发行版本地开发测试构建配置                                   |
+| [**`build/oss.yml`**](/docs/conf/oss/)   | EL 9/10、Debian 12/13、Ubuntu 22.04/24.04/26.04 七节点开源构建配置 |
 {.full-width}

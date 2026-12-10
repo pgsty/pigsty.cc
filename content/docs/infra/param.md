@@ -100,9 +100,9 @@ INFRA 模块负责配置 Pigsty 的基础设施组件：本地软件源、Nginx�
 | [`nginx_users`](#nginx_users)                       |   `dict`   |  `G`  | nginx 基础认证用户：用户名和密码字典                 |
 | [`nginx_port`](#nginx_port)                         |   `port`   |  `G`  | nginx 监听端口，默认为 80                     |
 | [`nginx_ssl_port`](#nginx_ssl_port)                 |   `port`   |  `G`  | nginx SSL 监听端口，默认为 443                |
-| [`certbot_sign`](#certbot_sign)                     |   `bool`   | `G/A` | 是否使用 certbot 签署证书？                    |
-| [`certbot_email`](#certbot_email)                   |  `string`  | `G/A` | certbot 通知邮箱地址                        |
-| [`certbot_options`](#certbot_options)               |  `string`  | `G/A` | certbot 额外的命令行参数                      |
+| [`acme_sign`](#acme_sign) | `bool` | `G/A` | 部署时申请门户证书，默认关闭 |
+| [`acme_curve`](#acme_curve) | `string` | `G/A` | 证书密钥类型，默认 `ec384` |
+| [`acme_options`](#acme_options) | `arg` | `G/A` | lego 附加命令行选项 |
 {.full-width .wide .expand}
 
 [`DNS`](#dns) 参数组用于配置 DNSMasq 域名解析服务，包括启用开关、监听端口、动态 DNS 记录以及上游服务器。
@@ -275,7 +275,7 @@ proxy_env:
 
 请注意，如果使用了 Docker 模块，那么这里的代理服务器配置也会写入 Docker Daemon 配置文件中。
 
-请注意，如果在 `./configure` 过程中指定了 `-x` 参数，那么当前环境中的代理配置信息将会被自动填入到生成的 `pigsty.yaml` 文件中。
+v4.7 也会在更新节点软件源缓存、安装 MySQL 的 RPM 或 DEB 包时使用 `proxy_env`。运行 `./configure -x` 可将环境中的代理设置写入生成的 `pigsty.yml`。
 
 
 
@@ -420,8 +420,7 @@ Pigsty 会根据实际启用的组件自动配置相应的反向代理，用户�
 - `path`：通常作为 endpoint 的替代，指定本地文件服务器路径。设置 path 表示这是一个本地 Web 服务器
   - 本地 Web 服务器使用 [path.conf](https://github.com/pgsty/pigsty/blob/main/roles/infra/templates/nginx/path.conf) 作为配置模板
   - 本地 Web 服务器还可以配置 index 参数，是否启用文件索引页
-- `certbot`：Certbot 证书名称，如果配置，将使用 Certbot 申请证书
-  - 如果多个服务器指定相同的 certbot，Pigsty 会合并证书申请，最终证书名称为此 certbot 的值
+- `acme`：公网 FQDN 域名且未指定 `cert` / `key` 的门户默认以小写主域名登记 HTTP-01 证书组（仍兼容显式 `acme: true`）；设为字符串时按该组名合并多个门户的主域名和公网别名共用一张 SAN 证书；设为 `false`（或 `''`）可为公网域名关闭 ACME。保留或内网后缀（`*.pigsty` 始终跳过）需显式设置 `acme` 才会参与签发。显式指定 `cert` 或 `key` 的门户会跳过 ACME 管理。
 - `cert`：证书文件路径，如果配置，将覆盖默认证书路径
 - `key`：证书密钥文件路径，如果配置，将覆盖默认证书密钥路径
 - `websocket`：是否启用 WebSocket 支持
@@ -439,7 +438,7 @@ Pigsty 会根据实际启用的组件自动配置相应的反向代理，用户�
   - 优先于 `home` / `path` / `endpoint` 自动选择；除通用模板外，还提供 `repo.conf`、`beta.conf`、`demo.conf`、`pgext.conf`、`pgweb.conf` 等专用站点模板，见 [**专用站点模板**](/docs/infra/admin/portal#专用站点模板)
   - 如果未指定此参数，将使用默认配置模板
 - `cache_dir`：门户缓存目录；非空时角色会自动创建该目录，并设置所有者 `nginx:nginx`、权限 `0750`
-- `domains`：额外域名列表，会参与 Certbot 域名集合，并在签发自签名证书时自动加入 SAN。具体模板是否监听这些别名仍取决于模板的 `server_name`
+- `domains`：额外域名列表，会加入 ACME 证书组的域名集合，并在签发自签名证书时自动加入 SAN。内置门户模板也将别名加入 `server_name`，自定义模板需自行处理
 - `config`：Nginx 配置代码块
   - 直接注入到 Nginx Server 配置块中的配置文本
 - `enforce_https`：将 HTTP 重定向到 HTTPS
@@ -625,7 +624,7 @@ Pigsty 默认会在基础设施节点 80/443 端口启动 Nginx，对外提供�
 
 参数名称： `repo_upstream`， 类型： `upstream[]`， 层次：`G`
 
-构建本地软件源时，从哪里下载上游软件包？本参数没有默认值，如果用户不在配置文件中显式指定，则会从根据当前节点的操作系统族，从定义于 [`roles/node_id/vars`](https://github.com/pgsty/pigsty/blob/main/roles/node_id/vars/) 中的 `repo_upstream_default` 变量中加载获取。
+`repo_upstream` 列出可用的软件源。INFRA 构建本地仓库时按 `repo_modules` 筛选，受管节点直接使用上游时按 `node_repo_modules` 筛选。清单中未设置 `repo_upstream` 时，Pigsty 才按系统版本和 CPU 架构加载 `repo_upstream_default`。参见 [`repo_modules`](#repo_modules)、[`node_repo_modules`](/docs/node/param/#node_repo_modules) 和 [**各平台默认定义**](https://github.com/pgsty/pigsty/tree/main/roles/node_id/vars)。
 
 Pigsty 为当前支持的操作系统版本（EL 8/9/10、Debian 12/13、Ubuntu 22/24/26）预置了完整的上游仓库定义，包括：
 
@@ -650,7 +649,39 @@ Pigsty 为当前支持的操作系统版本（EL 8/9/10、Debian 12/13、Ubuntu 
 
 RPM 上游仓库默认保留系统原生 DNF 模块过滤；只有确实要替代模块流的软件源才应显式设置 `meta.module_hotfixes`。Pigsty 聚合本地仓库自身会以 `module_hotfixes=1` 使用，但不会生成伪造的 `modules.yaml` / ModuleMD 元数据。
 
-用户通常不需要修改此参数，除非有特殊的仓库需求。详细的仓库定义请参考 [`roles/node_id/vars/`](https://github.com/pgsty/pigsty/blob/main/roles/node_id/vars/) 目录下对应操作系统的配置文件。
+#### 在 AlmaLinux 10 上使用原生系统仓库
+
+Pigsty 的 EL10 默认定义为 AlmaLinux 和 Rocky Linux 选择同一组 Rocky 系统仓库。要让 DNF 从 AlmaLinux 安装系统包，同时继续使用 Pigsty 和 PGDG 仓库，可以在清单中覆盖这份列表。
+
+1. 在目标节点查看 `/etc/os-release` 中的 `ID`、`VERSION_ID`，用 `uname -m` 确认架构。在管理节点的 Pigsty 安装目录中打开 `roles/node_id/vars/el10.x86_64.yml` 或 `roles/node_id/vars/el10.aarch64.yml`。请以所安装版本的文件为准。可对照 v4.6.0 的 [**x86_64 默认列表**](https://github.com/pgsty/pigsty/blob/v4.6.0/roles/node_id/vars/el10.x86_64.yml#L41-L78) 和 [**aarch64 默认列表**](https://github.com/pgsty/pigsty/blob/v4.6.0/roles/node_id/vars/el10.aarch64.yml#L41-L78)。
+2. 将完整的 `repo_upstream_default` 列表复制到 `pigsty.yml` 的 `all.vars` 下，键名改为 `repo_upstream`。如果清单包含多种系统，只在对应的 AlmaLinux 10 主机或组上设置。显式配置会替换整份默认列表，只复制四个系统仓库会丢掉 Pigsty、PGDG 和 EPEL 等条目。
+
+   在 `~/pigsty` 下执行以下命令可以提取 x86_64 的完整列表，输出已按 `all.vars` 的层次缩进。
+
+   ```bash
+   sed -n '/^repo_upstream_default:/,/^$/p' roles/node_id/vars/el10.x86_64.yml |
+     sed -e '1s/_default//' -e '/^$/d' -e 's/^/    /'
+   ```
+
+3. 在下列四个条目中，把整个 `baseurl` 改为只含 `default` 的映射，或把 `china`、`europe` 也改成自己的 AlmaLinux 镜像。Pigsty 优先选择匹配 `region` 的地址，缺少该区域时才使用 `default`。保留原条目的其他字段，特别是 AppStream 的 `meta.excludepkgs`。
+
+| 条目名 | `baseurl.default` |
+|:---|:---|
+| `baseos` | `https://repo.almalinux.org/almalinux/$releasever/BaseOS/$basearch/os/` |
+| `appstream` | `https://repo.almalinux.org/almalinux/$releasever/AppStream/$basearch/os/` |
+| `crb` | `https://repo.almalinux.org/almalinux/$releasever/CRB/$basearch/os/` |
+| `extras` | `https://repo.almalinux.org/almalinux/$releasever/extras/$basearch/os/` |
+
+对直接访问上游的节点，在清单中设置 `node_repo_modules: 'node,infra,pgsql'`，按需加上其他模块。在管理节点运行以下命令，将 `10.10.10.10` 换成清单中的实际节点。
+
+```bash
+cd ~/pigsty
+./node.yml -i pigsty.yml -l 10.10.10.10 -t node_repo
+```
+
+默认的 `node_repo_remove: true` 会先将已有的 `.repo` 文件移到 `/etc/yum.repos.d/backup/`，再按清单生成仓库文件并刷新缓存。在目标节点用 `dnf repolist -v` 核对四个系统源的实际 URL。若管理节点运行过在线 `./bootstrap`，还要留意其在读取清单前生成的 `/etc/yum.repos.d/el10.repo`。已经安装的 RPM 需要单独核查。若冲突涉及 `libblockdev`，可用 `dnf --refresh --assumeno distro-sync 'libblockdev*'` 预览修复事务。
+
+使用 `node_repo_modules: local` 的节点从 INFRA 本地仓库取包。要为这些节点提供 AlmaLinux 系统包，在同版本、同架构的 AlmaLinux 构建节点上应用同一份覆盖，从空目录构建新的本地仓库，再切换下游节点。已有的 Rocky 离线包仍包含制作时下载的 RPM。参见 [**本地软件仓库**](/docs/infra/admin/repo/)。
 
 
 
@@ -671,7 +702,7 @@ RPM 上游仓库默认保留系统原生 DNF 模块过滤；只有确实要替�
 
 ```yaml
 node-bootstrap:          "ansible python3 python3-requests python3-jmespath python3-cryptography dnf-utils sow sshpass"
-infra-package:           "nginx dnsmasq etcd haproxy vip-manager node-exporter keepalived-exporter pg-exporter pgbackrest-exporter redis-exporter redis valkey silo mcli sow pig"
+infra-package:           "nginx dnsmasq etcd haproxy vip-manager node-exporter keepalived-exporter pg-exporter pgbackrest-exporter redis-exporter redis valkey silo mcli sow pig lego"
 infra-addons:            "grafana grafana-plugins grafana-victoriametrics-ds grafana-victorialogs-ds victoria-metrics victoria-logs victoria-traces vlogscli vmutils vector alertmanager"
 ```
 
@@ -746,7 +777,7 @@ postgresql$v postgresql$v-server postgresql$v-libs postgresql$v-contrib postgres
 ```yaml
 infra_packages_default:
   - grafana,grafana-plugins,grafana-victorialogs-ds,grafana-victoriametrics-ds,victoria-metrics,victoria-logs,victoria-traces,vmutils,vlogscli,alertmanager
-  - node-exporter,blackbox-exporter,nginx-exporter,pg-exporter,pev2,nginx,dnsmasq,ansible,etcd,python3-requests,redis,mcli,restic,certbot,python3-certbot-nginx
+  - node-exporter,blackbox-exporter,nginx-exporter,pg-exporter,pev2,nginx,dnsmasq,ansible,etcd,python3-requests,redis,mcli,restic,lego
 ```
 
 当前 `Debian 13 x86_64` 的平台映射值为：
@@ -754,7 +785,7 @@ infra_packages_default:
 ```yaml
 infra_packages_default:
   - grafana,grafana-plugins,grafana-victorialogs-ds,grafana-victoriametrics-ds,victoria-metrics,victoria-logs,victoria-traces,vmutils,vlogscli,alertmanager
-  - node-exporter,blackbox-exporter,nginx-exporter,pg-exporter,pev2,nginx,dnsmasq,ansible,etcd,python3-requests,redis,mcli,restic,certbot,python3-certbot-nginx
+  - node-exporter,blackbox-exporter,nginx-exporter,pg-exporter,pev2,nginx,dnsmasq,ansible,etcd,python3-requests,redis,mcli,restic,lego
 ```
 
 > 注意：v4.x 使用 VictoriaMetrics 套件替代了 Prometheus 和 Loki，因此软件包列表与 v3.x 有显著差异。
@@ -786,9 +817,9 @@ nginx_data: /data/nginx           # Nginx 实际数据目录
 nginx_users: {}                   # 基础认证用户字典
 nginx_port: 80                    # HTTP 端口
 nginx_ssl_port: 443               # HTTPS 端口
-certbot_sign: false               # 使用 certbot 签署证书？
-certbot_email: your@email.com     # certbot 邮箱
-certbot_options: ''               # certbot 额外选项
+acme_sign: false                  # 部署时申请公网证书
+acme_curve: ec384                 # 证书密钥类型
+acme_options: ''                  # lego 附加选项
 ```
 
 
@@ -853,7 +884,7 @@ Nginx 的 SSL 工作模式？有三种选择：`disable` , `enable` , `enforce`�
 * `disable`：只监听 [`nginx_port`](#nginx_port) 指定的端口服务 HTTP 请求。
 * `enable`：同时会监听 [`nginx_ssl_port`](#nginx_ssl_port) 指定的端口服务 HTTPS 请求。
 * `enforce`：所有链接都会被渲染为默认使用 `https://`
-  * 同时会将 [`infra_portal`](#infra_portal) 中非默认服务器的 80 端口重定向到 443 端口
+  * 通用静态与反代门户将普通 HTTP 请求重定向到 HTTPS，HTTP-01 验证路径仍通过 HTTP 提供。默认首页同时监听 HTTP 和 HTTPS。
 
 
 
@@ -936,48 +967,22 @@ Nginx SSL 默认监听的端口，默认为 `443`，最好不要修改这个参�
 
 
 
-### `certbot_sign`
+<a id="certbot_sign"></a>
 
-参数名称： `certbot_sign`， 类型： `bool`， 层次：`G/A`
+### `acme_sign`
 
-是否在安装过程中使用 certbot 签署 Nginx 证书？默认值为 `false`。
+布尔值，默认 `false`。设为 `true` 时，INFRA 角色会在部署期间为 [`infra_portal`](#infra_portal) 中纳入 ACME 的门户签发证书（由 `infra_pkg` 安装的 lego 5+ 执行）。也可在部署后单节点执行 `make cert`，或多节点通过 `./infra.yml -i pigsty.yml -l <ip> -t nginx_config,nginx_cert_copy,nginx_reload,nginx_acme --skip-tags nginx_clean,nginx_firewall -e acme_sign=true` 指定签发节点。兼容旧名 `certbot_sign`。参见 [**签发、续期与迁移**](/docs/infra/admin/cert/#nginx-与-lets-encrypt)。
 
-当设置为 `true` 时，Pigsty 会在执行 `infra.yml` 和 `deploy.yml` 剧本（`infra` 角色的 `nginx_certbot` 任务）期间使用 certbot 自动从 Let's Encrypt 申请免费 SSL 证书。
+### `acme_curve`
 
-在 [`infra_portal`](#infra_portal) 定义的域名中，如果定义了 `certbot` 参数，Pigsty 将使用 certbot 为 `domain` 域名申请证书，证书名称将是 `certbot` 参数的值。如果多个服务器/域名指定了相同的 `certbot` 参数，Pigsty 会合并并为这些域名申请一个证书，使用 `certbot` 参数的值作为证书名称。
+字符串，默认为 `ec384`（ECDSA P-384）。通过此参数指定证书密钥类型，例如 `ec256` 或 `rsa2048`。修改后在下次请求时生效。
 
-启用此选项需要：
+<a id="certbot_email"></a>
+<a id="certbot_options"></a>
 
-- 当前节点可以通过公共域名访问，并且 DNS 解析已正确指向当前节点的公网 IP
-- 当前节点可以访问 Let's Encrypt API 接口
+### `acme_options`
 
-此选项默认禁用，您可以在安装后手动执行 `make cert` 命令来手动执行，它实际上调用渲染好的 `/etc/nginx/sign-cert` 脚本，使用 certbot 更新或申请证书。
-
-
-
-
-### `certbot_email`
-
-参数名称： `certbot_email`， 类型： `string`， 层次：`G/A`
-
-用于接收证书过期提醒邮件的电子邮件地址，默认值为 `your@email.com`。
-
-当 `certbot_sign` 设置为 `true` 时，建议提供此参数。Let's Encrypt 会在证书即将过期时向此邮箱发送提醒邮件。
-
-
-
-
-### `certbot_options`
-
-参数名称： `certbot_options`， 类型： `string`， 层次：`G/A`
-
-传递给 certbot 的额外配置参数，默认值为空字符串。
-
-您可以通过此参数向 certbot 传递额外的命令行选项，例如 `--dry-run`，则 certbot 不会实际申请证书，而是进行预览和测试。
-
-
-
-
+字符串，默认为空。按 lego 命令行语法填写附加选项，带空格的值须用引号包裹。通过 `acme_curve` 设置密钥类型。显式设置 `acme_options: ''` 可清空覆盖项；v4.6 的 `certbot_email` 和 `certbot_options` 不会自动透传，需要按 lego 语法迁移。
 
 ------------------------------
 

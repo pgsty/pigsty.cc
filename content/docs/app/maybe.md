@@ -18,8 +18,10 @@ Pigsty 提供 `app/maybe` 模板，将 Maybe 的无状态 Web / Worker 容器接
 
 在运行 [兼容操作系统](/docs/deploy/prepare/) 的全新 Linux x86 / ARM 服务器上执行：
 
+先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
+
 ```bash
-curl -fsSL https://repo.pigsty.cc/get | bash; cd ~/pigsty
+cd ~/pigsty
 ./bootstrap                # 安装 Pigsty 依赖
 ./configure -c app/maybe   # 使用 Maybe 配置模板
 vi pigsty.yml              # 必改：SECRET_KEY_BASE、数据库密码、域名
@@ -175,21 +177,19 @@ sed -ie 's/maybe.pigsty/finance.example.com/g' pigsty.yml
 ./infra.yml -t nginx
 ```
 
-如需申请 HTTPS 证书，请先确保域名解析到当前节点，再在 `infra_portal.maybe` 中加入 `certbot`：
+如需申请公网 HTTPS 证书，请先确保域名解析到当前节点（公网 FQDN 域名默认自动启用 ACME；如需与其他门户共享证书，可设置相同的 `acme` 组名）：
 
 ```yaml
 maybe:
   domain: finance.example.com
   endpoint: "10.10.10.10:5002"
   websocket: true
-  certbot: finance.example.com
 ```
 
 随后执行：
 
 ```bash
 make cert
-./infra.yml -t nginx
 ```
 
 ------

@@ -77,13 +77,13 @@ Pigsty 提供开箱即用的 Docker 镜像，发布在 [**Docker Hub**](https://
 
 | 镜像             | 拉取大小   | 解压大小  | 内容                                               |
 |:---------------|:-------|:------|:-------------------------------------------------|
-| `pgsty/pigsty` | ~500MB | 1.3GB | Debian 13.7 + systemd + SSH + pig CLI + Ansible |
+| `pgsty/pigsty` | ~500MB | 1.3GB | Debian 13.8 + systemd + SSH + pig CLI + Ansible |
 
 - 同时支持 **amd64**（x86_64）和 **arm64**（Apple Silicon、AWS Graviton）架构
 - v4.7 源码的本地构建标签默认为 `v4.7.0`。拉取已发布镜像时请使用 Docker Hub 上已有的标签。
 - 镜像内已预生成 `docker` 配置模板，可直接执行 `./deploy.yml` 部署（默认安装 **PostgreSQL 18.7**）
 
-镜像基于 **Debian 13.7 (Trixie)** 构建，预装了 [**`pig`**](https://pig.pgsty.com/zh/docs/)（由 `PIG_VERSION` 指定版本）和 Ansible，并已初始化好 Pigsty 源码。
+镜像基于 **Debian 13.8 (Trixie)** 构建，预装了 [**`pig`**](https://pig.pgsty.com/zh/docs/)（由 `PIG_VERSION` 指定版本）和 Ansible，并已初始化好 Pigsty 源码。
 
 
 ----------------
@@ -221,8 +221,8 @@ make purge        # 停止并删除容器，然后直接删除当前目录的 ./
 
 ```bash
 mkdir -p ./data
-docker run -d --privileged --name pigsty \
-  -p 2222:22 -p 8080:80 -p 5432:5432 \
+docker run -d --privileged --name pigsty --hostname pigsty \
+  -p 2222:22 -p 8080:80 -p 8443:443 -p 5432:5432 \
   -v ./data:/data \
   pgsty/pigsty:<version>
 
@@ -244,7 +244,7 @@ make purge        # 删除容器并直接删除当前目录的 ./data
 
 ## 原理
 
-Pigsty Docker 镜像基于 **Debian 13.7 (Trixie)**，启用了 **systemd** 作为 init 系统。
+Pigsty Docker 镜像基于 **Debian 13.8 (Trixie)**，启用了 **systemd** 作为 init 系统。
 这使得容器内的服务管理方式与原生 Linux 系统保持一致，可以使用 `systemctl` 管理服务。
 
 镜像的关键特性：

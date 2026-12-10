@@ -106,7 +106,7 @@ categories: [参考]
 | [`node_admin_uid`](#node_admin_uid)                   |   `int`    | `C` | 节点管理员用户的 uid 和 gid                       |
 | [`node_admin_username`](#node_admin_username)         | `username` | `C` | 节点管理员用户的名称，默认为 `dba`                     |
 | [`node_admin_sudo`](#node_admin_sudo)                 |   `enum`   | `C` | 管理员用户的 sudo 权限：nopass, all, limit        |
-| [`node_admin_ssh_exchange`](#node_admin_ssh_exchange) |   `bool`   | `C` | 是否在节点集群之间交换管理员 ssh 密钥                    |
+| [`node_admin_ssh_exchange`](#node_admin_ssh_exchange) |   `bool`   | `C` | 是否在节点之间交换管理员 ssh 密钥                        |
 | [`node_admin_pk_current`](#node_admin_pk_current)     |   `bool`   | `C` | 将当前用户的 ssh 公钥添加到管理员的 authorized_keys 中吗？ |
 | [`node_admin_pk_list`](#node_admin_pk_list)           | `string[]` | `C` | 要添加到管理员用户的 ssh 公钥                        |
 | [`node_aliases`](#node_aliases)                       |   `dict`   | `C` | 配置主机上的 Shell Alias 命令，KV 字典              |
@@ -361,12 +361,14 @@ node_dns_options:                 # dns resolv options in `/etc/resolv.conf`
 
 如何配置 DNS 服务器？有三种选项：`add`、`none`、`overwrite`，默认值为 `add`。
 
-* `add`：将 [`node_dns_servers`](#node_dns_servers) 中的记录写入 `/etc/resolv.conf`，置于已有 DNS 服务器 **之前**，并保留已有 DNS 服务器。（默认）
+* `add`：将 [`node_dns_servers`](#node_dns_servers) 中的记录写入 `/etc/resolv.conf`，置于已有 DNS 服务器 **之前**，再从 `/etc/resolv.conf` 和 systemd-resolved 的上游列表中去重追加最多三个已有地址，排除 `127.0.0.53`、`127.0.0.54`、管理节点 IP 及已配置的服务器。（默认）
 * `overwrite`：使用将 [`node_dns_servers`](#node_dns_servers) 中的记录覆盖 `/etc/resolv.conf`
 * `none`：跳过 DNS 服务器配置，如果您的环境中已经配置有 DNS 服务器，则可以直接跳过 DNS 配置。
 
 
 
+
+在 `add` 与 `overwrite` 模式下，角色也会从 `/etc/nsswitch.conf` 的 `hosts:` 行移除 `resolve` 项。Debian 13 上的 `pg-meta` 等单标签名称即可经配置的 DNS 服务器解析。
 
 ### `node_dns_servers`
 
@@ -477,7 +479,7 @@ node_pip_packages: ''             # pip packages to be installed in uv venv
 
 ```yaml
 - bash,python3,sudo,acl,ca-certificates,openssl,curl,wget,lz4,zstd,unzip,bzip2,gzip,tar,tzdata,chrony,openssh-server,util-linux,rsync,psmisc,logrotate
-- pv,jq,git,make,patch,lsof,less,ncdu,htop,iotop,socat,net-tools,telnet,ipvsadm,tuned,numactl,nvme-cli,sysstat,keepalived,etcd,haproxy,vector,pig,uv
+- pv,jq,git,make,patch,lsof,less,ncdu,htop,iotop,socat,net-tools,telnet,ipvsadm,tuned,numactl,nvme-cli,sysstat,keepalived,etcd,haproxy,vector,pig,uv,wg
 - zlib,readline,xz,glibc-langpack-en,cronie,openssh-clients,node-exporter,bind-utils,iproute,iputils,nmap-ncat,procps-ng,vim-minimal,yum,audit,grubby,chkconfig
 ```
 
@@ -485,7 +487,7 @@ node_pip_packages: ''             # pip packages to be installed in uv venv
 
 ```yaml
 - bash,python3,sudo,acl,ca-certificates,openssl,curl,wget,lz4,zstd,unzip,bzip2,gzip,tar,tzdata,chrony,openssh-server,util-linux,rsync,psmisc,logrotate
-- pv,jq,git,make,patch,lsof,less,ncdu,htop,iotop,socat,net-tools,telnet,ipvsadm,tuned,numactl,nvme-cli,sysstat,keepalived,etcd,haproxy,vector,pig,uv
+- pv,jq,git,make,patch,lsof,less,ncdu,htop,iotop,socat,net-tools,telnet,ipvsadm,tuned,numactl,nvme-cli,sysstat,keepalived,etcd,haproxy,vector,pig,uv,wg
 - zlib1g,libreadline-dev,xz-utils,locales,cron,openssh-client,node-exporter,bind9-dnsutils,iproute2,iputils-ping,netcat-openbsd,procps,vim-tiny
 ```
 
@@ -846,7 +848,7 @@ node_admin_enabled: true          # create a admin user on target node?
 node_admin_uid: 88                # uid and gid for node admin user
 node_admin_username: dba          # name of node admin user, `dba` by default
 node_admin_sudo: nopass           # admin user's sudo privilege: nopass, all, limit
-node_admin_ssh_exchange: true     # exchange admin ssh key among node cluster
+node_admin_ssh_exchange: false    # exchange admin ssh key among node cluster
 node_admin_pk_current: true       # add current user's ssh pk to admin authorized_keys
 node_admin_pk_list: []            # ssh public keys to be added to admin user
 node_aliases: {}                  # shell aliases to write into `/etc/profile.d/node.alias.sh`
@@ -929,9 +931,13 @@ Pigsty 默认使用 `nopass` 模式，管理员用户可以无需密码执行任
 
 参数名称： `node_admin_ssh_exchange`， 类型： `bool`， 层次：`C`
 
-在节点集群间交换节点管理员 SSH 密钥，类型：`bool`，层级：C，默认值为：`true`
+是否在节点间交换管理员 SSH 公钥，默认为 `false`。
 
-启用时，Pigsty 会在执行剧本时，在成员间交换 SSH 公钥，允许管理员 [`node_admin_username`](#node_admin_username) 从不同节点上相互访问。
+无论是否启用互信，Pigsty 都会为节点管理员 [`node_admin_username`](#node_admin_username) 生成 ECDSA P-384 密钥（`~/.ssh/id_ecdsa`）。重复执行剧本时会复用已有密钥，旧节点上的 `id_rsa` 也会保留。
+
+在本次剧本运行的可达节点中，只有启用此参数的节点参与交换。每个参与节点都将这些节点的管理员公钥加入本机的 `~/.ssh/authorized_keys`，允许管理员在它们之间相互登录。
+
+管理员默认拥有免密 sudo 权限，一个参与节点失陷就可能危及其他参与节点，包括启用了互信的管理节点。控制机通过 [`node_admin_pk_current`](#node_admin_pk_current) 和 [`node_admin_pk_list`](#node_admin_pk_list) 单向下发公钥。若要从备用管理节点执行剧本，可将其公钥加入 `node_admin_pk_list`。关闭互信后，已有密钥和授权会保留。
 
 
 
@@ -945,7 +951,7 @@ Pigsty 默认使用 `nopass` 模式，管理员用户可以无需密码执行任
 
 启用时，将会把当前节点上执行此剧本的管理用户的 SSH 公钥（`~/.ssh/id*.pub`）拷贝至目标节点管理员用户的 `authorized_keys` 中。
 
-生产环境部署时，请务必注意此参数，此参数会将当前执行命令用户的默认公钥安装至所有机器的管理用户上。
+生产环境部署时，请务必注意此参数，此参数会将当前执行命令用户的默认公钥安装至所有机器的管理用户上。轮换或退役旧密钥时，请同步移走控制端 `~/.ssh/` 下对应的旧 `.pub` 文件，避免后续运行剧本时被重新授权。
 
 
 
@@ -1442,7 +1448,7 @@ Vector 是 Pigsty 自 v4 起使用的日志收集组件，会收集各个模块�
 
 * `INFRA`： 基础设施组件的日志只会在 Infra 节点上收集。
     * `nginx-access`: `/var/log/nginx/*.log`
-    * `nginx-error`: `/var/log/nginx-error.log`
+    * `nginx-error`：`/var/log/nginx/error.log`，同时兼容旧路径 `/var/log/nginx-error.log`。访问日志采集会排除 `error.log`。
     * `grafana`: `/var/log/grafana/*.log`
 
 * `NODES`：主机相关日志，所有节点上都会启用收集。

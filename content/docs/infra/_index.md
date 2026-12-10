@@ -270,7 +270,7 @@ infra:
 ./infra.yml -t infra_pkg       # 安装 INFRA 所需的软件包：infra_packages
 ./infra.yml -t infra_cert      # 为 infra 组件颁发证书
 ./infra.yml -t dns             # 配置 DNSMasq：dns_config, dns_record, dns_launch
-./infra.yml -t nginx           # 配置 Nginx：nginx_config, nginx_cert, nginx_static, nginx_launch, nginx_certbot, nginx_reload, nginx_exporter
+./infra.yml -t nginx           # 配置 Nginx：nginx_dir, nginx_clean, nginx_config, nginx_firewall, nginx_cert, nginx_static, nginx_launch, nginx_reload, nginx_acme, nginx_exporter
 ./infra.yml -t victoria        # 配置 VictoriaMetrics/Logs/Traces：vmetrics|vlogs|vtraces|vmalert
 ./infra.yml -t alertmanager    # 配置 AlertManager：alertmanager_config, alertmanager_launch
 ./infra.yml -t blackbox        # 配置 Blackbox Exporter：blackbox_config, blackbox_launch

@@ -14,8 +14,10 @@ Pigsty 提供 `app/mattermost` 配置模板（`conf/app/mattermost.yml`），默
 
 ## 快速开始
 
+先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
+
 ```bash
-curl -fsSL https://repo.pigsty.cc/get | bash; cd ~/pigsty
+cd ~/pigsty
 ./bootstrap
 ./configure -c app/mattermost
 vi pigsty.yml                 # 修改密码、域名

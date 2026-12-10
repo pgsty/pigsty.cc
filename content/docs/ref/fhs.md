@@ -196,7 +196,7 @@ rsync -avz ./ meta-2:~/pigsty
 
 当通过 `pgsql-monitor.yml`（`roles/pg_exporters`）在 INFRA 节点部署远程 PostgreSQL / RDS 监控采集器时，还会在 INFRA 节点上创建 `/etc/pg_exporter/`（`prometheus:infra 0755`），按单元存放 `/etc/pg_exporter/<unit>.yml`（`0644`）。该目录仅由远程监控角色使用；PGSQL 数据库节点本地的 `pg_exporter` 直接使用文件 `/etc/pg_exporter.yml`。
 
-Certbot 集成还会写入 `/etc/letsencrypt/renewal-hooks/deploy/10-reload-nginx`（`0755`），在证书续签完成后重载 Nginx。
+lego 使用 `/var/lib/lego/` 保存账户、私钥与证书（目录权限 `0700`）。Nginx 加载 `/etc/nginx/conf.d/cert/<域名>.crt` 和 `.key`。角色在 `/etc/nginx/` 安装 `sign-cert` 与 `link-cert`（`root:root 0700`），并通过 `/etc/systemd/system/lego.timer` 与 `lego.service` 检查续期。
 
 ----------------
 
@@ -368,6 +368,8 @@ Pigsty 自行渲染的 INFRA 单元统一位于 `/etc/systemd/system/`，包括 
 
 其中 `/etc/pgbackrest` 与 `/etc/pgbouncer` 目录均归属 `{{ pg_dbsu }}:postgres`，权限为 `0750`；备份主配置 `/etc/pgbackrest/pgbackrest.conf` 权限为 `0640`。本地数据库监控采集器的配置文件直接写入 `/etc/pg_exporter.yml`（不再在 PG 节点创建 `/etc/pg_exporter` 子目录）。
 
+
+Patroni 使用 `/pg/conf/pgpass` 管理自身连接凭据。数据库操作系统用户的 `~/.pgpass` 单独维护，供运维命令与 Citus 成员连接使用。
 
 **数据文件结构**
 

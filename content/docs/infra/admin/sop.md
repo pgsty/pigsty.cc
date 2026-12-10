@@ -105,7 +105,10 @@ Nginx 相关的管理任务：
 申请 HTTPS 证书：
 
 ```bash
-./infra.yml -t nginx_certbot,nginx_reload -e certbot_sign=true
+# 单节点可用 make cert；多节点请指定承接 HTTP-01 验证的清单地址。
+./infra.yml -i pigsty.yml -l 10.10.10.10 \
+  -t nginx_config,nginx_cert_copy,nginx_reload,nginx_acme \
+  --skip-tags nginx_clean,nginx_firewall -e acme_sign=true
 ```
 
 

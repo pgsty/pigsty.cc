@@ -294,6 +294,12 @@ ALTER USER dbuser_monitor SET search_path = monitor,public;       -- 建议设�
 
 ---------------------
 
+使用 v4.7 的远程采集模板监控 **PostgreSQL 10–13** 时，请先连接 Exporter 的主连接数据库（通常为 `postgres`），把订阅目录的 OID 列读取权限授给实际监控角色。PostgreSQL 14 及以上默认提供该列权限。采集表和索引膨胀率还需要监控角色能在其搜索路径上找到并读取相应的 Pigsty 视图。
+
+```sql
+GRANT SELECT (oid) ON pg_catalog.pg_subscription TO dbuser_monitor;
+```
+
 ### 监控认证
 
 配置数据库 `pg_hba.conf` 文件，添加以下规则以允许监控用户从本地，以及管理机使用密码访问所有数据库。

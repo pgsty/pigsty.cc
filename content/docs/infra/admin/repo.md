@@ -111,7 +111,7 @@ Pigsty 聚合本地仓库自身会以 `module_hotfixes=1` 配置，避免本地 
  node-package2, node-package3, pgsql-utility, extra-modules]
 ```
 
-其中 `node-bootstrap` 包含 Ansible、Python 依赖、SOW 与 SSH 工具；`infra-package` 包含 Nginx、etcd、HAProxy、Victoria exporters、Redis/Valkey、Silo、`mcli`、SOW 与 Pig。具体包名会随操作系统映射，始终以 `roles/node_id/vars/<os>.<arch>.yml` 为准。
+其中 `node-bootstrap` 包含 Ansible、Python 依赖、SOW 与 SSH 工具；`infra-package` 包含 Nginx、etcd、HAProxy、Victoria exporters、Redis/Valkey、Silo、`mcli`、SOW、Pig 与 lego。具体包名会随操作系统映射，始终以 `roles/node_id/vars/<os>.<arch>.yml` 为准。
 
 
 ----------------

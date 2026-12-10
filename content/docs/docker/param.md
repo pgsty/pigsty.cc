@@ -99,7 +99,7 @@ Docker 使用的 CGroup FS 驱动，可以是 `cgroupfs` 或 `systemd`，默认�
 
 集群级枚举参数，默认 `auto`。在 EL 10 及以上选择 `nftables`，其他平台使用 Docker 引擎的默认后端。显式指定 `iptables` 或 `nftables` 需要 Docker Engine 29 及以上版本。`none` 或空字符串让引擎自行选择。
 
-使用 `nftables` 时，角色会启用 IPv4 转发。已有自定义 `DOCKER-USER` 规则的主机可先设置 `none`，待规则迁移后再切换。
+使用 `nftables` 时，角色将 IPv4 转发设置写入 `/etc/sysctl.d/99-z-pigsty-docker.conf`。启动时若发现旧版 Docker 留下的默认 `FORWARD DROP` 策略，且转发链只有通往空白或仅含 `RETURN` 的 `DOCKER-USER` 链的跳转，角色会将策略恢复为 `ACCEPT`。双栈网桥还需在宿主机启用 IPv6 转发。已有自定义 `DOCKER-USER` 规则的主机可先设置 `none`，待规则迁移后再切换。
 
 
 ### `docker_registry_mirrors`

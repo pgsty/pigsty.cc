@@ -60,7 +60,7 @@ vibe
 
 - `jupyter_install` 在 `<jupyter_venv>/bin/python` 不存在时自动调用 `uv venv` 创建虚拟环境，并通过 `uv pip` 安装 `jupyterlab` 与 `ipykernel`
 - `nodejs_config` 自动探测全局 npm 配置路径并写入 `prefix=/usr/local`（及可选镜像源）；`nodejs_pkg` 只安装 `npm_packages` 中声明的额外包，默认列表为空
-- `claude_install` 通过系统包管理器安装 `claude_package`（默认原生包 `claude`），`claude_config` 非破坏性合并更新 `~/.claude/settings.json` 并初始化 `~/.claude.json`
+- `claude_install` 通过系统包管理器安装 `claude_package`（默认原生包 `claude-code`，安装前先移除旧 `claude` 包），`claude_config` 非破坏性合并更新 `~/.claude/settings.json` 并初始化 `~/.claude.json`
 - `codex_install` 通过系统包管理器安装原生软件包 `codex`，不托管 Codex 配置
 
 --------

@@ -257,7 +257,7 @@ all:
           max_connections: 500
 
   vars:
-    version: v4.6.0
+    version: v4.7.0
     admin_ip: 10.10.10.10
     region: china                        # 中国大陆使用 USTC/腾讯镜像
     node_repo_modules: node,infra,mysql

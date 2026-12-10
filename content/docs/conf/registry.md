@@ -93,7 +93,7 @@ docker pull nginx:latest
 **注意事项**：
 - 需要足够的磁盘空间存储缓存镜像
 - 默认缓存 7 天（`REGISTRY_PROXY_TTL: 168h`）
-- 可配置 HTTPS 证书（通过 certbot）
+- 可配置 HTTPS 证书（通过 lego）
 - `registry-mirrors` 不重定向 GHCR / Quay；容器出站代理使用 `REGISTRY_HTTP_PROXY` / `REGISTRY_HTTPS_PROXY`
 - Registry 启动仍依赖上游可用性；不能把已有缓存视为独立离线仓库
 - 升级前保留配置与缓存，升级后验证 manifest/blob digest 与冷、热拉取，见 [应用说明](/docs/app/registry/#代理与升级)

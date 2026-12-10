@@ -119,7 +119,7 @@ cd ~/pigsty
 | `-r, --region`          | 设置软件仓库镜像区域：`default`（默认）、`china`（中国镜像）、`europe`（欧洲镜像）             |
 | `-o, --output`          | 指定输出文件路径，默认为 `pigsty.yml`；相对路径基于 Pigsty 目录，绝对路径原样使用               |
 | `-s, --skip`            | 跳过 IP 探测、目标节点 SSH/Sudo 检查与实质 IP 替换，保留 `10.10.10.10` 占位符           |
-| `-x, --proxy`           | 将当前环境的代理变量（`HTTP_PROXY`、`HTTPS_PROXY`、`ALL_PROXY`、`NO_PROXY`）写入配置 |
+| `-x, --proxy`           | 导入 `HTTP_PROXY`、`HTTPS_PROXY`、`ALL_PROXY`、`NO_PROXY`；优先读大写，缺省时读对应小写变量 |
 | `-n, --non-interactive` | 非交互模式；单 IP 或演示 IP 可自动选择，多 IP 歧义时需配合 `-i`                          |
 | `-p, --port`            | 指定环境检查所用 SSH 端口；不会自动把 `ansible_port` 写入输出配置                       |
 | `-g, --generate`        | **为配置文件中的密码生成随机值，提高安全性（强烈推荐）**                                    |
@@ -193,7 +193,7 @@ curl -I -s --max-time 2 https://www.google.com
 
 ### IP 地址处理
 
-脚本按以下优先级确定主 IP 地址：
+脚本从主机地址中筛出 IPv4 候选项，按以下优先级确定主 IP 地址：
 
 1. **命令行参数**：如果通过 `-i` 指定了 IP，直接使用
 2. **单 IP 探测**：如果当前节点只有一个 IP，自动使用
@@ -306,6 +306,10 @@ conf/ → conf/ha/ → conf/fork/ → conf/app/ → conf/demo/ → conf/build/
 
 请注意区分 `-c halo`（OpenHalo，MySQL 协议兼容的 PostgreSQL 内核模板 `conf/fork/halo.yml`）与 `-c mysql`（原生 MySQL 8.4 模板 `conf/demo/mysql.yml`）。模板重名时，可通过显式目录路径固定选择。
 
+选择大版本时，`configure` 先按模板检查 `-v`。例如 `fork/mssql` 接受 17/18，`fork/halo` 只接受 19，`demo/kernel` 中各集群分别指定版本，不能统一传 `-v`。正常探测目标平台时，EL8 的原生 PostgreSQL 最高可选 18，IvorySQL 19 是例外。受支持的 RPM 和 DEB 平台会拒绝显式选择 PG14。`-s` 可离线生成清单，仍会检查模板自身的版本范围。
+
+生成后，可运行 `bin/validate pigsty.yml` 检查清单。校验器支持按分片或按独立集群组织的 Citus 清单、实例级 VIP 和 PG16+ 成员授权选项。`pg_services[].dest` 可填 `default`、`postgres`、`pgbouncer` 或 1–65535 的整数端口；端口和序号须使用 YAML 整数。
+
 ### 核心模板
 
 |    模板    | 说明                                            |
@@ -391,7 +395,6 @@ OpenHalo 使用 `halo` 或 `fork/halo`；其内部配置值仍为 `pg_mode: mysq
 |  `demo/saas`  | 传统单节点 SaaS 组件组合示例      |
 |  `demo/wool`  | 中国区低配云主机示例             |
 |  `build/oss`  | 跨发行版开源软件包构建环境          |
-|  `build/dev`  | 七节点开发与构建环境             |
 {.full-width .wide .expand}
 
 
@@ -401,7 +404,7 @@ OpenHalo 使用 `halo` 或 `fork/halo`；其内部配置值仍为 `pg_mode: mysq
 
 ```bash
 $ ./configure
-configure pigsty v4.6.0 begin
+configure pigsty v4.7.0 begin
 [ OK ] region = china
 [ OK ] kernel  = Linux
 [ OK ] machine = x86_64

@@ -365,7 +365,7 @@ sed -ie 's/supa.pigsty/supa.pigsty.cc/g' ~/pigsty/pigsty.yml
 如果你没有事先配置好，那么重载 Nginx 和 Supabase 的配置生效即可：
 
 ```bash
-make cert       # 申请 certbot 免费 HTTPS 证书
+make cert       # 通过 lego 申请免费 HTTPS 证书
 ./app.yml -l supabase -t app_config,app_launch  # 重载 Supabase 配置
 ```
 
@@ -374,14 +374,13 @@ make cert       # 申请 certbot 免费 HTTPS 证书
 ```yaml
 all:
   vars:
-    certbot_sign: true                # 使用 certbot 签发真实证书
+    acme_sign: true                # 部署期间使用 lego 签发公网证书
     infra_portal:
       home: { domain: i.pigsty.cc }   # 替换为你的域名！
       supa:
-        domain: supa.pigsty.cc        # 替换为你的域名！
+        domain: supa.pigsty.cc        # 替换为你的公网域名（默认自动启用 ACME）！
         endpoint: "10.10.10.10:8000"
         websocket: true
-        certbot: supa.pigsty.cc       # 证书名称，通常与域名一致即可
 
   children:
     supabase:

@@ -84,10 +84,9 @@ all:
     infra_portal:                     # domain names and upstream servers
       home : { domain: i.pigsty }
       electric:
-        domain: elec.pigsty
+        domain: elec.pigsty           # REPLACE WITH YOUR OWN DOMAIN! (run `make cert` for HTTPS)
         endpoint: "${admin_ip}:8002"
-        websocket: true               # apply free ssl cert with certbot: make cert
-        certbot: elec.pigsty          # <----- replace with your own domain name!
+        websocket: true               # add websocket support
 
     #----------------------------------#
     # Safe Guard

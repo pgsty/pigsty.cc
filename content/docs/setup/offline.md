@@ -63,7 +63,7 @@ bin/get-pkg -v v4.6.0 -o el9.x86_64 -p /var/tmp/pkg.tgz  # 从 GitHub 下载指�
 
 v4.7 源码中的 `bin/get-pkg` 默认版本是 `v4.7.0`。以上命令显式选择已发布的 `v4.6.0` 归档。请配套使用该版本源码、运行系统和 CPU 架构。
 
-在可联网的新管理节点上，运行 `curl -fsSL https://pigsty.cc/pkg | bash -s v4.6.0` 可安装已发布的 v4.6.0 源码并下载配套离线包。省略版本号时，`pkg` 默认选择待发布的 v4.7.0。脚本先尝试中国镜像，再尝试 GitHub Releases；两个来源都没有所选版本的离线包时，脚本会退出。
+在可联网的新管理节点上，运行 `curl -fsSL https://pigsty.cc/pkg | bash -s v4.6.0` 可安装 v4.6.0 源码并尝试下载配套离线包。本仓库的 `pkg` 脚本默认选择 v4.7.0，先从中国镜像下载，失败后尝试 GitHub Releases。旧版脚本可能在下载失败后继续引导。断网前请将 `/var/tmp/pkg.tgz` 的 SHA-256 与发布清单中对应平台的摘要核对。如果文件缺失或摘要不符，可在源码目录用上面的 `bin/get-pkg -v v4.6.0` 重新下载并核验。
 
 发布页面同时提供源码包、`checksums` 校验文件及对应的 `.asc` GPG 签名，每个发布资产也在 [**GitHub 发布页面**](https://github.com/pgsty/pigsty/releases/tag/v4.6.0) 展示 SHA-256 摘要；验证方法详见 [**GPG 签名**](/docs/repo/gpg/#github-发布资产验证)。旧版离线包可从 [**历史发布页面**](https://github.com/pgsty/pigsty/releases) 获取。
 
@@ -114,6 +114,8 @@ v4.7 源码中的 `bin/get-pkg` 默认版本是 `v4.7.0`。以上命令显式选
 -------
 
 ## 制作离线软件包
+
+为 v4.7 自建离线仓库时，请按目标系统、架构和启用的模块核对软件包。需要为 Nginx 门户申请公网证书时，仓库应提供 lego 5 或更高版本。VAULT 需要 OpenBao，`demo/vault` 清单通过 `repo_extra_packages: [openbao]` 将其加入缓存。使用 KES 或 JuiceFS 时，也要显式加入对应的软件包。 [**包别名**](/docs/pgsql/config/alias/) · [**VAULT 清单**](/docs/conf/vault/)
 
 如果您选择的操作系统不在默认列表中，您可以使用内置的 [**`cache.yml`**](https://github.com/pgsty/pigsty/blob/main/cache.yml) 剧本制作自己的离线软件包：
 
@@ -182,7 +184,7 @@ v4.7 源码中的 `bin/get-pkg` 默认版本是 `v4.7.0`。以上命令显式选
 在 Linux 上，脚本按以下顺序执行：
 
 1. 检查系统、架构和包管理器。当前用户须为 `root` 或具有免密 sudo 权限；脚本只检查 sudo 并在不满足要求时退出，不会自动修改 sudo 配置。
-2. 检查当前用户免密 SSH 到 `127.0.0.1` 的能力，必要时尝试生成 `~/.ssh/id_rsa` 并将公钥加入本机的 `~/.ssh/authorized_keys`。这不会向远程节点分发密钥。
+2. 检查当前用户免密 SSH 到 `127.0.0.1` 的能力，必要时优先复用已有的无口令密钥（`id_ecdsa`、`id_ed25519`、`id_rsa`）或生成 ECDSA P-384 密钥（`~/.ssh/id_ecdsa`），并将公钥加入本机的 `~/.ssh/authorized_keys`。这不会向远程节点分发密钥。
 3. 准备本地仓库：若 `/www/pigsty/repo_complete` 已存在，则直接复用，传入 `-p` 也不会重新解包。否则，若指定的离线包存在，则解压到 `/www`；解压失败或缺少完成标记时，清理不完整的 `/www/pigsty` 并报错退出。
 4. 若本地仓库已就绪，则配置指向 `/www/pigsty` 的本地文件软件源；否则，联网探测成功时配置所选区域的上游源，探测失败时保留现有源。随后刷新包管理器缓存。
 5. 若 `ansible-playbook` 已在 `PATH` 中，则跳过安装；否则从可用软件源安装 Ansible 及引导工具，如 `unzip`、`wget`、`sshpass` 和相应平台的依赖，并检查 Ansible 是否可用。已有 Ansible 不会跳过前面的 SSH、仓库准备和缓存刷新步骤。

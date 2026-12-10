@@ -11,7 +11,7 @@ categories: [参考]
 
 下表按 `files/cmdb.sql` 默认参数基线统计，12 个模块合计收录 **405** 个公开配置参数（包含各模块的部署与受保护移除参数）。各模块成熟度详见 [**模块列表**](/docs/ref/module/)。
 
-v4.7 新增的六个参数分别控制 [**PG 服务端证书的附加 SAN**](/docs/pgsql/param/#pg_sans)、[**dnsmasq 的上游 DNS**](/docs/infra/param/#dns_upstreams)、[**Grafana 的匿名访问开关**](/docs/infra/param/#grafana_anon_enabled)、[**PostgreSQL TLS 密钥交换组**](/docs/pgsql/param/#pg_ssl_groups)、[**Docker 防火墙后端**](/docs/docker/param/#docker_firewall_backend) 和 [**OpenBao 审计日志的轮转保留份数**](/docs/vault/param/#vault_audit_retention)。
+v4.7 新增的模块开关与配置项包括 [**PG 服务端证书的附加 SAN**](/docs/pgsql/param/#pg_sans)、[**dnsmasq 的上游 DNS**](/docs/infra/param/#dns_upstreams)、[**Grafana 的匿名访问开关**](/docs/infra/param/#grafana_anon_enabled)、[**PostgreSQL TLS 密钥交换组**](/docs/pgsql/param/#pg_ssl_groups)、[**Docker 防火墙后端**](/docs/docker/param/#docker_firewall_backend) 和 [**OpenBao 审计日志的轮转保留份数**](/docs/vault/param/#vault_audit_retention)。Nginx 的三项 Certbot 配置由 [`acme_sign`](/docs/infra/param/#acme_sign)、[`acme_curve`](/docs/infra/param/#acme_curve) 和 [`acme_options`](/docs/infra/param/#acme_options) 替换。Supabase Vault 与 pgsodium 共用 [`pg_secret_key`](/docs/pgsql/param/#pg_secret_key) 和 [`pg_getkey_script`](/docs/pgsql/param/#pg_getkey_script)。
 
 --------
 

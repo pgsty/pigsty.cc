@@ -27,7 +27,7 @@ categories: [参考]
 cp conf/build/oss.yml pigsty.yml
 ```
 
-> 备注：这是一个固定 IP 地址的构建模板，仅供内部使用
+> 模板中的 IP、`ansible_host` 和 `m0.vonng.com` 软件镜像属于维护者的构建环境。移植时请调整清单地址和 SSH 主机名，并将 `repo_upstream` 中的镜像替换为本地可达的软件源，或移除整个 `repo_upstream` 配置以使用各平台的默认源。
 
 
 --------

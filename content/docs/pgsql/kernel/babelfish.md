@@ -66,7 +66,9 @@ pg_databases:
     parameters: { 'babelfishpg_tsql.migration_mode': 'multi-db' }
 
 pg_hba_rules:
-  - { user: dbuser_mssql, db: mssql, addr: intra, auth: md5, order: 525 }
+  - { user: all, db: mssql, addr: localhost, auth: md5, order: 520 }
+  - { user: all, db: mssql, addr: intra, auth: md5, order: 525 }
+  - { user: all, db: all, addr: intra, auth: md5, order: 800 }
 
 pg_default_services:
   - { name: primary, port: 5433, dest: 1433 }
@@ -101,7 +103,7 @@ sqlcmd -S <任意节点IP>,5434 -U dbuser_mssql -P DBUser.MSSQL
 
 ## 注意事项
 
-- Babelfish 的 TDS 客户端使用 `mssql` 数据库对应的 `md5` 认证规则。
+- 本机与内网的 TDS 客户端连接 `mssql` 时可匹配顺序为 520、525 的 `md5` 规则。演示模板还保留了顺序为 800 的内网通用规则。
 - 默认迁移模式为 `multi-db`，如需 `single-db` 可修改 `babelfishpg_tsql.migration_mode`。
 - 并非所有原生 PostgreSQL 扩展都可直接在 Babelfish 内核使用；请以包可用性与兼容性测试为准。
 - 生产环境请收紧 HBA 与网络暴露策略，不要沿用演示级开放配置。

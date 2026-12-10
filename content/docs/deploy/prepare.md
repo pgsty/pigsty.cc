@@ -212,7 +212,7 @@ curl -fsSL https://pigsty.cc/beta | bash -s v4.7.0
 ```
 
 ```bash {tab="pigsty.io（全球）" value="pigstyio"}
-curl -fsSL https://repo.pigsty.io/beta | bash -s v4.7.0
+curl -fsSL https://pigsty.io/beta | bash -s v4.7.0
 ```
 
 如果你是开发者，或者想要获取最新的开发版本，可以直接 git 克隆 Pigsty 代码仓库：

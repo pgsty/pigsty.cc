@@ -684,9 +684,9 @@ params:
   stable_version: v4.6.0    # 公开稳定版，用于下载制品和 Git 标签示例
   stable_version_short: v4.6
   pg_version: '18.7'        # PostgreSQL 最新小版本，正文用 {{< param pg_version >}}
-  pgext_count: 632          # pgsty/pgext v1.9.0
+  pgext_count: 632          # pgsty/pgext v1.9.2
   pg_kernel_count: 12      # 首页列出的内核与方案，不含原生 PG，包含 Supabase、Citus、DocumentDB
-  # pgsty/pigsty 848ab4ac: files/grafana/**/*.json, files/victoria/rules/*.yml
+  # pgsty/pigsty v4.7.0-b1: files/grafana/**/*.json, files/victoria/rules/*.yml
   dashboard_count: 68
   recording_rule_count: 776
   alert_rule_count: 80

@@ -39,6 +39,8 @@ categories: [参考]
 | Patroni | REST API 启用 HTTPS，并限制监听地址 | 仍使用 Basic Auth，应轮换口令 |
 | 口令检查 | 在 `pg_libs` 中预加载 `$libdir/passwordcheck_cracklib` | 只影响新设置或修改的口令 |
 | 用户有效期 | 内置用户和示例业务用户设置 `expire_in: 7300` | 20 年不是轮换策略，应按组织要求缩短 |
+| TLS 密钥交换 | `pg_ssl_groups: auto` | PG18+ 在满足系统条件时启用混合后量子密钥交换，混用不同系统版本前应核对所有成员的支持情况 |
+| Grafana | `grafana_anon_enabled: false` | 访问面板需要登录，仍需更换管理员口令 |
 | 监听地址 | PostgreSQL 收敛到 `${ip},${vip},${lo}` | 仍需配合防火墙和 HBA |
 | 备份 | 使用 Silo，启用 AES-256-CBC | `pgBR.${pg_cluster}` 是可预测示例值，必须替换 |
 | PostgreSQL 参数 | `pg-meta` 使用 `crit.yml` | 严格同步模式可能在无同步副本时阻塞写入 |

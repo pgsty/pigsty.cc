@@ -116,10 +116,10 @@ SSH 配置是 Linux 101，但我们会在此处介绍基础知识，以防您不
 如果您没有 SSH 密钥对，请生成一个：
 
 ```bash
-ssh-keygen -t rsa -b 2048 -N '' -f ~/.ssh/id_rsa -q
+ssh-keygen -t ecdsa -b 384 -N '' -f ~/.ssh/id_ecdsa -q
 ```
 
-在 Linux 上，如果当前用户无法免密 SSH 到本机，[**`bootstrap`**](/docs/setup/offline#bootstrap) 会尝试修复：缺少 `~/.ssh/id_rsa` 时生成密钥，并将公钥加入本机的 `~/.ssh/authorized_keys`。远程节点的公钥分发仍需单独完成。
+在 Linux 上，如果当前用户无法免密 SSH 到本机，[**`bootstrap`**](/docs/setup/offline#bootstrap) 会尝试修复：优先复用已有的无口令密钥（`id_ecdsa`、`id_ed25519`、`id_rsa`），缺少密钥时生成 ECDSA P-384 密钥（`~/.ssh/id_ecdsa`），并将公钥加入本机的 `~/.ssh/authorized_keys`。远程节点的公钥分发仍需单独完成。
 
 
 ### 复制 SSH 密钥

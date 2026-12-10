@@ -90,12 +90,12 @@ all:
 ```yaml
 all:
   vars:
-    infra_portal:  # domain 指定域名  # certbot 参数指定证书名称
-      home : { domain: demo.pigsty.cc ,certbot: mycert }
+    infra_portal:  # 公网域名默认启用 ACME；可选 acme 参数指定共享证书组名或设为 false 关闭
+      home : { domain: demo.pigsty.cc }
 ```
 
-您可以在部署完成后，执行 `make cert` 命令为该域名申请免费的 Let's Encrypt 证书。
-如果您没有定义 `certbot` 字段，Pigsty 会默认使用本地 CA 签发自签名的 HTTPS 证书，
+公网 DNS 指向签发节点且 TCP 80 可达后，单节点部署可执行 `make cert` 申请 Let's Encrypt 证书；多节点部署应指定承接验证请求的节点，例如 `./infra.yml -i pigsty.yml -l 10.10.10.10 -t nginx_config,nginx_cert_copy,nginx_reload,nginx_acme --skip-tags nginx_clean,nginx_firewall -e acme_sign=true`。
+在尚未签发公网证书、使用内网域名（如 `i.pigsty`）或显式设置 `acme: false` 时，Pigsty 会使用本地 CA 签发的 HTTPS 证书；
 在这种情况下，您必须首先信任 Pigsty 的自签名 CA 才可以在浏览器中正常访问。
 
 您还可以将本地目录与其他上游服务挂载到 Nginx 上，更多管理预案，请参考 [**INFRA 管理 - Nginx**](/docs/infra/admin/portal)。

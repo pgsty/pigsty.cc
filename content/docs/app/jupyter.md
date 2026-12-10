@@ -7,7 +7,7 @@ module: [SOFTWARE]
 categories: [参考]
 ---
 
-[JupyterLab](https://jupyter.org/) 是交互式 Notebook、终端与数据分析环境。Pigsty `v4.6.0` 提供两种不同的部署方式：
+[JupyterLab](https://jupyter.org/) 是交互式 Notebook、终端与数据分析环境。Pigsty 提供两种不同的部署方式：
 
 - [`VIBE`](/docs/vibe/) 模块：由 Ansible 和 systemd 管理，适合完整 Web 开发沙箱。
 - `app/jupyter`：轻量的独立 Docker Compose 模板，本页介绍这一方式。

@@ -58,11 +58,10 @@ vault:
 
 ## 检查状态
 
-`bao` 客户端的环境变量由 `/etc/profile.d/bao.sh` 设置：`BAO_ADDR` 指向本机的 `https://127.0.0.1:8200`，`BAO_CACERT` 指向 `/etc/openbao/tls/ca.crt`。
-由于 TLS 目录只对 root 与 `openbao` 组可读，请在成员节点上以 root 身份执行 `bao` 命令：
+`bao` 客户端的环境变量由 `/etc/profile.d/bao.sh` 设置：`BAO_ADDR` 指向本机的 `https://127.0.0.1:8200`，`BAO_CACERT` 优先使用全局可读的 `/etc/pki/ca.crt`，缺失时回退到 `/etc/openbao/tls/ca.crt`。
+在已部署 NODE CA 的成员节点上，登录会话（如 `dba` 或 `root`）可直接执行无需令牌的状态检查：
 
 ```bash
-sudo -i                            # 切换到 root，自动加载 /etc/profile.d/bao.sh
 bao status                         # 无需令牌：初始化、封印、HA 角色与 Raft 索引
 ```
 
@@ -87,7 +86,7 @@ Raft Committed Index     1150
 Raft Applied Index       1150
 ```
 
-如果需要以普通用户执行，可以改用全局可读的 Pigsty CA：`export BAO_CACERT=/etc/pki/ca.crt`。
+若节点未安装全局 `/etc/pki/ca.crt`，`/etc/openbao/tls/ca.crt` 仅对 `root` 与 `openbao` 组可读，此时需切换到 `root`（`sudo -i`）执行。
 
 查看 Raft 成员与 Autopilot 健康状态需要管理员令牌（参见 [管理员凭据](#管理员凭据)）：
 

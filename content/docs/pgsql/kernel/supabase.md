@@ -33,8 +33,10 @@ Pigsty 默认提供的 [`supabase.yml`](https://github.com/pgsty/pigsty/blob/mai
 
 首先，使用 Pigsty [标准安装流程](/docs/setup/install) 安装 Supabase 所需的 Silo 与 PostgreSQL 实例：
 
+先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
+
 ```bash
-curl -fsSL https://repo.pigsty.cc/get | bash; cd ~/pigsty
+cd ~/pigsty
 ./configure -c supabase  # 重要：请在配置文件中修改密码等关键信息！
 ./deploy.yml         # 安装 Pigsty，拉起 PostgreSQL 与 Silo
 ```

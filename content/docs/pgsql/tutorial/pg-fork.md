@@ -8,7 +8,7 @@ categories: [任务]
 aliases: [/docs/pgsql/tutorial/instance/]
 ---
 
-Pigsty v4.6.0 提供两个本机 Shell 工具：
+Pigsty 提供两个本机 Shell 工具：
 
 - [`pg-fork`](#pg-fork)：复制一个 PostgreSQL 数据目录，并为副本设置独立端口。
 - [`pg-pitr`](#pg-pitr)：调用 pgBackRest，将一个 **已停止** 的数据目录恢复到指定目标。

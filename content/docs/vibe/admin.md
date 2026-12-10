@@ -127,7 +127,7 @@ systemctl restart jupyter
 
 ## Claude Code
 
-`claude_install` 子任务从 `pigsty-infra` 软件源安装原生系统包（默认 `claude_package: claude`），`claude_config` 子任务维护配置文件。
+`claude_install` 子任务从 `pigsty-infra` 软件源安装原生系统包（默认 `claude_package: claude-code`，安装前自动移除旧 `claude` 包），`claude_config` 子任务维护配置文件。
 
 ```bash
 which claude
@@ -150,11 +150,9 @@ claude --version
 ```bash
 ./vibe.yml -l <host> -t claude_install
 # 或通过系统包管理器升级（EL / Debian）
-yum install -y claude      # EL
-apt install -y claude      # Debian/Ubuntu
+yum install -y claude-code # EL
+apt install -y claude-code # Debian/Ubuntu
 ```
-
-软件源中亦提供新官方包名 `claude-code`，如需切换可配置 `claude_package: claude-code`。
 
 --------
 

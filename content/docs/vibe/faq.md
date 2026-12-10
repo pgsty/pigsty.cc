@@ -78,22 +78,20 @@ nginx -t
 
 ### CLI 找不到命令
 
-Claude Code 通过 `pigsty-infra` 原生系统包安装（默认包名 `claude`），请检查软件源与 `claude_install` 是否执行成功：
+Claude Code 通过 `pigsty-infra` 原生系统包安装（默认包名 `claude-code`，安装前会自动移除旧 `claude` 包），请检查软件源与 `claude_install` 是否执行成功：
 
 ```bash
 which claude
-rpm -q claude || dpkg -l claude
+rpm -q claude-code || dpkg -l claude-code
 ./vibe.yml -l <host> -t claude_install
 ```
 
 如果你禁用了 `claude_enabled`，可通过系统包管理器手工安装：
 
 ```bash
-yum install -y claude      # EL
-apt install -y claude      # Debian/Ubuntu
+yum install -y claude-code # EL
+apt install -y claude-code # Debian/Ubuntu
 ```
-
-如需切换为软件源提供的新官方包名，可在配置中设置 `claude_package: claude-code`。
 
 ### Codex CLI 找不到命令
 
