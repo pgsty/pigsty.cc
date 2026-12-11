@@ -19,7 +19,7 @@ IvorySQL 6.0 基于 PostgreSQL 19.0。Pigsty 的 `pgsql` 仓库为 EL 8/9/10、D
 
 ![IvorySQL](/img/pigsty/ivory.jpg)
 
-在 EL、Debian 和 Ubuntu 上，Pigsty 的 `ivorysql` 包别名随 `pg_version` 选择内核。
+`fork/ivory` 模板可选择下表的两个大版本。EL10 和 Debian 13 的仓库还提供 PG15、PG16 和 PG17 的内核包，分别对应 IvorySQL 2.3、3.4 和 4.6。 [**完整版本字符串**](/docs/pgsql/kernel/#ivorysql) · [**IvorySQL 中文手册**](https://doc.pg.center/ivorysql/zh/)
 
 | `pg_version` | IvorySQL | 安装的软件包 | 安装目录 |
 |:--|:--|:--|:--|
@@ -77,7 +77,7 @@ pg_extensions: [ ]                # do not install any vanilla postgresql extens
 
 ## 可用扩展
 
-`ivorysql-19` 内置 `ivorysql_ora`、`plisql`、`ora_btree_gin`、`ora_btree_gist` 等 Oracle 兼容扩展。PG19 提供原生 SQL 命令 `REPACK`，IvorySQL 6.0 的默认初始化清单会跳过外部扩展 `pg_repack`。可以通过 `pg_available_extensions` 查看当前实例提供的扩展。[查询示例](/docs/pgsql/kernel/#版本)
+`ivorysql-19` 内置 `ivorysql_ora`、`plisql`、`ora_btree_gin`、`ora_btree_gist` 等 Oracle 兼容扩展。PG19 提供原生 SQL 命令 `REPACK`，IvorySQL 6.0 的默认初始化清单会跳过外部扩展 `pg_repack`。可以通过 `pg_available_extensions` 查看当前实例提供的扩展。 [查询示例](/docs/pgsql/kernel/#extensions)
 
 下表供使用 **IvorySQL 5.6（PG18）** 的集群参考，其中包含 `ivorysql-18-contrib` 提供的第三方扩展。
 

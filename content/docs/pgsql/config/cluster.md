@@ -306,7 +306,7 @@ bin/pgsql-add pg-test2    # 创建备份集群
 
 延迟集群（Delayed Cluster）是一种特殊类型的 [备份集群](#备份集群)，用于尽快恢复"意外删除"的数据。
 
-例如，如果你希望有一个名为 `pg-testdelay` 的集群，其数据内容与一小时前的 `pg-test` 集群相同：
+例如，如果你希望有一个名为 `pg-testdelay` 的集群，其数据内容与一天前的 `pg-test` 集群相同：
 
 ```yaml
 # pg-test 是原始集群

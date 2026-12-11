@@ -19,7 +19,7 @@ Pigsty 通过 `pg_mode: agens` 接入 AgensGraph，并保留标准 PostgreSQL �
 - 内核包别名：`agensgraph`，在 PG18 模板中解析为 `agensgraph-18`
 - 模式标识：`pg_mode: agens`
 - 当前软件包基线：`AgensGraph 2.18.6.1`（基于 `PostgreSQL 18.6`，`agensgraph-18`）
-- 版本字符串示例：`PostgreSQL 18.6 (AgensGraph 2.18.6.1)`，实际补丁版本以安装包与 `SELECT version()` 为准
+- EL10 和 Debian 13 也提供 `agensgraph-17`，对应 AgensGraph 2.17.0 和 PostgreSQL 17.10。 [**完整版本字符串**](/docs/pgsql/kernel/#agensgraph) · [**AgensGraph 中文手册**](https://doc.pg.center/agensgraph/zh/)
 - 配置模板：[`fork/agens`](https://github.com/pgsty/pigsty/blob/main/conf/fork/agens.yml)（`-c agens` 与 `-c fork/agens` 等价）
 - 适用场景：关系数据之上叠加图关系分析、路径查询、知识图谱、风控关联
 
@@ -116,7 +116,7 @@ ORDER BY name;
 ## 注意事项
 
 - `fork/agens` 模板面向 AgensGraph 2.18 / PG18 部署。PG17 数据目录不能直接交给 PG18；现有集群应按 [**上游升级指南**](https://tech.skaiworldwide.com/docs/en/agensgraph/latest/release_notes/upgrade-to-2.18.html) 评估 `pg_upgrade` 或逻辑导出导入，并验证查询兼容性。
-- 若从早期未启用 `checksum-page=n` 的配置升级而来，且历史备份曾因 `AG_VERSION` 页校验产生异常或告警，升级配置后建议立即重新执行一次全量备份（`pg-backup full`）。
+- pgBackRest 的差异和增量备份继承之前的 `checksum-page` 设置。为已有备份链启用 `checksum-page=n` 后，在主库执行 `pg-backup full`。
 - `fork/agens` 默认模板为单节点快速启用，生产环境建议按需扩展为高可用拓扑。
 - 并非所有 PostgreSQL 三方扩展都保证可直接用于 AgensGraph 内核，建议先做兼容性验证。
 - 图对象与关系对象可以共存于同一数据库中，但生产上通常更建议规划清晰的数据库或命名约定，避免图模型与普通业务对象互相污染。
@@ -140,7 +140,7 @@ ORDER BY name;
 
 ## 可用扩展
 
-以下列出部分非 Contrib 扩展供参考；实际可用性与版本请在目标实例上 [**查询确认**](/docs/pgsql/kernel/#版本)。
+以下列出部分非 Contrib 扩展供参考；实际可用性与版本请在目标实例上 [**查询确认**](/docs/pgsql/kernel/#extensions)。
 
 | 扩展名                 | 版本号   | 说明                               |
 |:--------------------|:------|:---------------------------------|

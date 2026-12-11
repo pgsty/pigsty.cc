@@ -11,7 +11,7 @@ categories: [教程]
 除了使用 [**配置向导**](/docs/concept/iac/configure) 自动生成配置，您也可以从零开始手工编写 Pigsty 配置文件。
 本教程将指导您从头开始，逐步构建一个复杂的 [**配置清单**](/docs/concept/iac/inventory)。
 
-如果您事先在 [**配置清单**](/docs/concept/iac/inventory) 中定义好 NODE、INFRA、ETCD、MINIO 与 PGSQL，那么 `deploy.yml` 可以一次性完成这条核心链路的部署，但它隐藏了所有细节。Docker、Redis、Kafka、原生 MySQL、JUICE 与 VIBE 等可选模块需要另行执行各自的剧本。
+如果您事先在 [**配置清单**](/docs/concept/iac/inventory) 中定义好 NODE、INFRA、ETCD、VAULT、MINIO 与 PGSQL，那么 `deploy.yml` 可以一次性完成这条核心链路的部署，但它隐藏了所有细节。Docker、Redis、Kafka、原生 MySQL、JUICE 与 VIBE 等可选模块需要另行执行各自的剧本。
 
 所以本文档会把所有模块与剧本拆解开来，介绍如何从一个简单的配置，通过增量添加的方式，形成一套复杂完备的部署。
 
@@ -66,7 +66,7 @@ all:  # 不要忘了将 10.10.10.10 替换为您的实际 IP 地址
 以及使用哪个区域的镜像的 [**`region`**](/docs/infra/param/#region)。
 
 上面的两个参数能够让节点使用正确的软件仓库，安装默认指定的必须包。
-在 NODE 模块中有许多可用的 [**定制项**](/docs/node/param)：您可以定制节点的名称，DNS，软件仓库，要安装的软件包，DNS，NTP，内核参数，调优模板，监控，日志采集等各种细节。
+在 NODE 模块中有许多可用的 [**定制项**](/docs/node/param)：您可以定制节点的名称、DNS、软件仓库、要安装的软件包、NTP、内核参数、调优模板、监控、日志采集等各种细节。
 但即使您什么都不改，默认配置也足够了。
 
 接下来，执行 `deploy.yml` 剧本，或者更精确地执行 `node.yml` 剧本，将会把这里定义节点 “纳入 Pigsty 管理”，调整至默认配置描述的状态。
@@ -262,8 +262,8 @@ all:
 
 我们可以向部署中添加更多节点，将其纳入 Pigsty 的管理之中，部署监控，配置仓库，安装软件 ……
 
-```yaml
-一次添加整个集群，或者逐个添加节点
+```bash
+# 一次添加整个集群，或者逐个添加节点
 bin/node-add pg-test
 
 bin/node-add 10.10.10.11

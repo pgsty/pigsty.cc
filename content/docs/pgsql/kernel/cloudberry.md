@@ -19,9 +19,11 @@ categories: [概念]
 - 内核包名：`cloudberry`
 - 模式标识：`pg_mode: gpsql`
 - 角色标识：`gp_role: master | segment`
-- 当前仓库版本：`Cloudberry 2.1.0`
-- 当前主包版本：DEB `2.1.0-2PIGSTY`，RPM `2.1.0-3PIGSTY`
+- 内核版本为 Apache Cloudberry 2.2.0-incubating，基于 PostgreSQL 14.10，构建号为 `13d3c58eaa0`。
+- EL10 主包版本为 `2.2.0-1PGSTY.el10`，Debian 13 主包版本为 `2.2.0-1PGSTY~trixie`。
 - 默认二进制目录：`/usr/cloudberry`
+
+[**完整版本字符串**](/docs/pgsql/kernel/#cloudberry) · [**Cloudberry 2.2 中文手册**](https://doc.pg.center/cloudberry/zh/v2.2/)
 
 需要特别说明的是，Pigsty 当前对 Cloudberry 的支持重点在于：软件包交付、节点管理、监控纳管、访问控制与配置编排。
 对于 MPP 集群初始化、扩容、重平衡和上游专有运维动作，仍建议使用 Cloudberry 官方工具链完成。
@@ -88,7 +90,7 @@ all:
         gp_role: segment
         pg_preflight_skip: true
         pg_packages: [ cloudberry, pgsql-common ]
-        pg_exporter_config: pg_exporter_basic.yml
+        pg_exporter_config: pg_exporter.yml
         pg_exporter_params: 'options=-c%20gp_role%3Dutility&sslmode=disable'
 ```
 

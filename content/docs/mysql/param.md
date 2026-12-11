@@ -23,8 +23,8 @@ MYSQL 部署角色公开 **13 项** 参数，移除角色另有 **3 项** 受保
 | [`mysql_cluster_password`](#mysql_cluster_password) | 集群 | `DBUser.Cluster` | AdminAPI/Router/备份身份密码 |
 | [`mysql_databases`](#mysql_databases) | 集群 | `[]` | 增量收敛的业务数据库 |
 | [`mysql_users`](#mysql_users) | 集群 | `[]` | 增量收敛的业务用户与授权 |
-| [`mysql_parameters`](#mysql_parameters) | 集群/实例 | `{}` | `[mysqld]` 参数覆盖 |
-| [`mysql_data`](#mysql_data) | 集群/实例 | `/data/mysql` | MySQL 数据目录（含 `binlog/` 与 `tmp/`） |
+| [`mysql_parameters`](#mysql_parameters) | 集群 | `{}` | `[mysqld]` 参数覆盖 |
+| [`mysql_data`](#mysql_data) | 集群 | `/data/mysql` | MySQL 数据目录（含 `binlog/` 与 `tmp/`） |
 | [`mysql_backup_enabled`](#mysql_backup_enabled) | 集群 | `true` | 每日全量备份定时器 |
 | [`mysql_backup_dir`](#mysql_backup_dir) | 集群 | `/data/backups/mysql` | 本地物理备份根目录 |
 | [`mysql_backup_retention`](#mysql_backup_retention) | 集群 | `3` | 本地保留的全量备份份数 |

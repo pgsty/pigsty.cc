@@ -98,9 +98,9 @@ Patroni 会将 DCS 中的配置渲染到本地 PostgreSQL 配置文件，形成�
 
 **配置加载顺序**（优先级从低到高）：
 
-1. `postgresql.conf`：Patroni 动态生成，包含 DCS 中的集群参数
-2. `postgresql.base.conf`：通过 `include` 指令加载，包含静态基础配置
-3. `postgresql.auto.conf`：PostgreSQL 自动加载，用于实例级参数覆盖
+1. `postgresql.base.conf`：在 `postgresql.conf` 顶部通过 `include` 指令率先加载，包含静态基础配置
+2. `postgresql.conf`：Patroni 动态生成，包含 DCS 中的集群参数（覆盖 `postgresql.base.conf` 中的同名参数）
+3. `postgresql.auto.conf`：PostgreSQL 最后自动加载，用于实例级参数覆盖
 
 由于 `postgresql.auto.conf` **最后加载**，其中的参数会覆盖前面文件中的同名参数。
 
@@ -113,7 +113,7 @@ Patroni 会将 DCS 中的配置渲染到本地 PostgreSQL 配置文件，形成�
 ## 实例级参数
 
 实例级参数仅对单个 PostgreSQL 实例生效，用于覆盖集群级配置或设置实例特定的参数。
-实例级参数会写入 `postgresql.auto.conf` 文件，由于该文件最后加载，可以覆盖集群级的任何参数。
+`pg_param` 将清单中的实例参数写入 `/pg/data/postgresql.auto.conf`。PostgreSQL 最后加载该文件，其中的设置优先于 Patroni 生成的同名参数。
 
 这是一项非常有用的技术：您可以为特定实例设置不同于集群的参数值，例如：
 

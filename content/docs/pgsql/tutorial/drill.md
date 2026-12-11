@@ -44,7 +44,7 @@ listen pg-meta-primary
     #http-check expect status 200                 # <---- remove this
 
     default-server inter 2s fastinter 1s downinter 2s rise 3 fall 3 on-marked-down shutdown-sessions slowstart 30s maxconn 3000 maxqueue 128 weight 100
-    server pg-meta-1 10.10.10.10:6432 check port 8008 weight 100
+    server pg-meta-1 10.10.10.10:6432 weight 100 # <---- 移除 check port 8008，避免停掉 Patroni 后健康检查立刻失败
 
     # 注释掉其他两台故障的机器
     #server pg-meta-2 10.10.10.11:6432 check port 8008 weight 100 <---- comment this

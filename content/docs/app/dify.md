@@ -177,13 +177,13 @@ all:
 docker compose exec api flask db upgrade
 ```
 
-**升级到 1.20.0**
+**从 1.19.0 升级到 1.20.0**
 
-使用配套 Compose 同步更新 API、worker、Beat、web、Agent backend 和 Agent 本地沙箱（均至 `1.20.0`）、代码执行沙箱（`0.2.15`）与 plugin daemon（`0.6.15-local`）。模板补充了 web 的 URL 设置、移除已退役的 `EXPERIMENTAL_ENABLE_VINEXT`，并默认关闭 DeepEval 遥测。跨越 1.18/1.19 的安装还需完成下节的迁移。请查阅 [**Dify 1.20.0 发布说明**](https://github.com/langgenius/dify/releases/tag/1.20.0)。
+使用配套 Compose 同步更新 API、worker、Beat、web、Agent backend 和 Agent 本地沙箱（均至 `1.20.0`）、代码执行沙箱（`0.2.15`）与 plugin daemon（`0.6.15-local`）。模板补充了 web 的 URL 设置、移除已退役的 `EXPERIMENTAL_ENABLE_VINEXT`，并默认关闭 DeepEval 遥测。升级前核对近期 PostgreSQL 备份，并备份 `/data/dify`、`/opt/dify/.env`、`/opt/dify/volumes` 及两个 Agent 沙箱命名卷；可通过 `./app.yml -l dify -t app_install,app_config` 暂存新文件（按需在 `/opt/dify` 预拉取镜像），执行 `docker compose stop -t -1` 停栈后再运行 `./app.yml -l dify` 完成部署。跨越 1.18/1.19 的安装还需完成下节的迁移。请查阅 [**Dify 1.20.0 发布说明**](https://github.com/langgenius/dify/releases/tag/1.20.0)。
 
-**从 1.17.x 升级到 1.19.0。** Dify 1.19.0 包含 1.18.0 的全部变更，请完整阅读 [1.18.0](https://github.com/langgenius/dify/releases/tag/1.18.0) 与 [1.19.0](https://github.com/langgenius/dify/releases/tag/1.19.0) 发布说明中的升级指南。对本模板而言：
+**从 1.17.x 升级到 1.19.0（及 1.20.0）。** Dify 1.19.0（及当前 1.20.0 模板）包含 1.18.0 的全部变更，请完整阅读 [**1.18.0**](https://github.com/langgenius/dify/releases/tag/1.18.0)、[**1.19.0**](https://github.com/langgenius/dify/releases/tag/1.19.0) 与 [**1.20.0**](https://github.com/langgenius/dify/releases/tag/1.20.0) 发布说明中的升级指南。对本模板而言：
 
-- API、worker、Beat、web、Agent backend 与本地沙箱必须一起升级到 `1.19.0`，plugin daemon 同步升级到 `0.6.14-local`。Agent backend 使用新的运行协议，旧版 Agent 运行时无法读取 1.18 及以后保存的会话快照。请在维护窗口内操作：先在 `/opt/dify` 中执行 `docker compose stop -t -1` 停止旧服务，再重新运行 `./app.yml -l dify`。`app.yml` 会用模板重写 `/opt/dify/.env`，因此覆盖项应保存在 `apps.dify.conf` 中。
+- API、worker、Beat、web、Agent backend 与本地沙箱必须同步运行一致的版本（当前模板为 `1.20.0` 与 plugin daemon `0.6.15-local`；`1.19.0` 对应 `0.6.14-local`）。Agent backend 使用新的运行协议，旧版 Agent 运行时无法读取 1.18 及以后保存的会话快照。请在维护窗口内操作：先在 `/opt/dify` 中执行 `docker compose stop -t -1` 停止旧服务，再重新运行 `./app.yml -l dify`。`app.yml` 会用模板重写 `/opt/dify/.env`，因此覆盖项应保存在 `apps.dify.conf` 中。
 - plugin daemon 0.6.12 起以非 root 的 `dify` 用户（uid 1001）运行。模板中的 `init_permissions` 服务现在会在 `plugin_daemon` 启动前，把 `/data/dify/plugin_daemon` 一次性改为 `1001:1001`（并在该目录写入 `.init_permissions` 标记文件），否则安装插件会报 `permission denied`。插件目录较大时，升级后的首次启动可能较慢。
 - 本地沙箱现以 `--require-auth-token` 启动。Compose 会把 `.env` 中同一个 `DIFY_AGENT_LOCAL_SANDBOX_AUTH_TOKEN` 传给 `agent_backend` 与 `local_sandbox`，该值不能为空；已有部署请保持原值不变。
 - 模板不设置 `PASSWORD_PEPPER`。已有部署请保持不设置：设置、修改或移除它都会使已存储的全部密码哈希失效。

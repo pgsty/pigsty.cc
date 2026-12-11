@@ -83,14 +83,14 @@ sudo apt update
 # 将 Pigsty 的 GPG 公钥添加到您的系统密钥链以验证包签名
 curl -fsSL https://repo.pigsty.io/key | sudo tee /etc/pki/rpm-gpg/RPM-GPG-KEY-pigsty >/dev/null
 
-# 将 Pigsty 仓库定义文件添加到 /etc/yum.repos.d/ 目录，包括两个仓库
+# 将 Pigsty 仓库定义文件添加到 /etc/yum.repos.d/ 目录
 sudo tee /etc/yum.repos.d/pigsty-pgsql.repo > /dev/null <<-'EOF'
 [pigsty-pgsql]
 name=Pigsty PGSQL For el$releasever.$basearch
 baseurl=https://repo.pigsty.io/yum/pgsql/el$releasever.$basearch
 skip_if_unavailable = 1
 enabled = 1
-priority = 1
+priority = 10
 gpgcheck = 1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-pigsty
 module_hotfixes=1
@@ -112,7 +112,7 @@ name=Pigsty PGSQL For el$releasever.$basearch
 baseurl=https://repo.pigsty.cc/yum/pgsql/el$releasever.$basearch
 skip_if_unavailable = 1
 enabled = 1
-priority = 1
+priority = 10
 gpgcheck = 1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-pigsty
 module_hotfixes=1

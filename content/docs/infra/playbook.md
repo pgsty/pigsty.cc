@@ -80,10 +80,10 @@ Pigsty 提供了三个与 INFRA 模块相关的剧本：
 # id: generate node identity
 #
 # repo: bootstrap a local yum repo from internet or offline packages
-#   - repo_dir      : create repo directory
 #   - repo_check    : check repo exists
 #   - repo_prepare  : use existing repo if exists
 #   - repo_build    : build repo from upstream if not exists
+#     - repo_dir         : create repo and ACME directories
 #     - repo_upstream    : handle upstream repo files in /etc/yum.repos.d
 #       - repo_remove    : remove existing repo file if repo_remove == true
 #       - repo_add       : add upstream repo files to /etc/yum.repos.d
@@ -96,11 +96,11 @@ Pigsty 提供了三个与 INFRA 模块相关的剧本：
 #   - repo_nginx    : launch a nginx for repo if no nginx is serving
 #
 # node/haproxy/monitor: setup infra node as a common node
-#   - node_name, node_hosts, node_resolv, node_firewall, node_ca, node_repo, node_pkg
-#   - node_feature, node_kernel, node_tune, node_sysctl, node_profile, node_ulimit
+#   - node_name, node_hosts, node_resolv, node_sec (node_selinux, node_firewall), node_ca, node_repo, node_pkg, node_uv
+#   - node_feature, node_kernel, node_tune, node_sysctl, node_profile, node_alias, node_pip, node_ulimit
 #   - node_data, node_admin, node_timezone, node_ntp, node_crontab, node_vip
 #   - haproxy_install, haproxy_config, haproxy_launch, haproxy_reload
-#   - haproxy_register, node_exporter, node_register, vector
+#   - haproxy_register, vip_dns, node_exporter, vip_exporter, node_register, vector
 #
 # infra: setup infra components
 #   - infra_user     : setup infra os user group
@@ -108,7 +108,7 @@ Pigsty 提供了三个与 INFRA 模块相关的剧本：
 #   - infra_env      : env_patroni, env_pg, env_pgadmin, env_etcd, env_pglog, env_var
 #   - infra_pkg      : install infra packages
 #   - infra_cert     : issue cert for infra components
-#   - dns            : dns_config, dns_record, dns_launch
+#   - dns            : dns_dir, dns_config, dns_record, dns_selinux, dns_launch
 #   - nginx          : nginx_dir, nginx_clean, nginx_config, nginx_firewall, nginx_cert, nginx_static, nginx_launch, nginx_reload, nginx_acme, nginx_exporter
 #   - victoria       : vmetrics/vlogs/vtraces clean, config & launch; vmalert_config, vmalert_launch
 #   - alertmanager   : alertmanager_config, alertmanager_launch

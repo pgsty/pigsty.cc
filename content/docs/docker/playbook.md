@@ -17,15 +17,17 @@ Docker 模块提供了一个默认的剧本 [`docker.yml`](#dockeryml)，用于�
 
 执行本剧本，将会在带有 `docker_enabled: true` 标记的目标节点上安装 `docker-ce` 与 `docker-compose-plugin`，启用 `dockerd` 服务
 
-以下是 `docker.yml` 剧本中可用的任务子集：
+以下是 `docker.yml` 剧本中可用的任务子集（Play 级角色标签：`id` 执行 `node_id` 获取节点身份，`docker` 执行整个 Docker 角色）：
 
-- `docker_install`： 在节点上安装 Docker，Docker Compose 软件包
-- `docker_admin`： 将指定的用户加入 Docker 管理员用户组中
-- `docker_dir`： 创建 Docker 相关目录
-- `docker_config`： 生成 Docker 守护进程服务配置文件
-- `docker_launch`： 启动 Docker 守护进程服务
-- `docker_register`： 将 Docker 守护进程注册为监控目标（别名标签：`register` / `add_metrics`）
-- `docker_image`： 尝试从 `/tmp/docker/*.tgz` 加载预置镜像压缩包（如果存在）
+- `id`：通过 `node_id` 角色推导节点身份（总是执行）
+- `docker`：执行完整 Docker 角色（要求 `docker_enabled: true`）
+  - `docker_install`：在节点上安装 `docker-ce` 与 `docker-compose-plugin` 软件包
+  - `docker_admin`：将指定的管理员用户加入 `docker` 用户组
+  - `docker_dir`：创建 Docker 数据目录（`docker_data`）
+  - `docker_config`：校验 [`docker_firewall_backend`](/docs/docker/param#docker_firewall_backend)，在使用 `nftables` 时将 `net.ipv4.ip_forward=1` 持久化写入 `/etc/sysctl.d/99-z-pigsty-docker.conf`，并渲染 `/etc/docker/daemon.json`
+  - `docker_launch`：启动并启用 Docker 守护进程服务；使用 `nftables` 时若发现旧版 Docker 遗留的未修改 `iptables`/`ip6tables` `FORWARD DROP` 策略，将其重置为 `ACCEPT`
+  - `docker_register`：将 Docker 守护进程注册为 VictoriaMetrics 监控目标（别名标签：`register` / `add_metrics`）
+  - `docker_image`：按 [`docker_image`](/docs/docker/param#docker_image) 执行 `docker pull` 拉取镜像，并从 [`docker_image_cache`](/docs/docker/param#docker_image_cache)（默认 `/tmp/docker/*.tgz`）加载离线镜像压缩包（如果存在）
 
 Docker 模块没有提供专门的卸载剧本，如果您需要卸载 Docker，可以手工停止 docker 后卸载：
 

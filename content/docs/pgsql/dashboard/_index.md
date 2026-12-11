@@ -77,7 +77,7 @@ categories: [参考]
 
 -------------------
 
-## 总览
+## 全局总览
 
 [PGSQL Overview](https://demo.pigsty.cc/ui/d/pgsql-overview)：PGSQL 模块的主仪表板
 
@@ -145,7 +145,7 @@ categories: [参考]
 [PGSQL PITR](https://demo.pigsty.cc/ui/d/pgsql-pitr)：关注集群 PITR 过程的上下文，用于辅助时间点恢复
 
 > [!DETAILS]- PGSQL PITR
-> [![pgsql-patroni.jpg](/img/dashboard/pgsql-pitr.jpg)](https://demo.pigsty.cc/ui/d/pgsql-pitr)
+> [![pgsql-pitr.jpg](/img/dashboard/pgsql-pitr.jpg)](https://demo.pigsty.cc/ui/d/pgsql-pitr)
 
 
 

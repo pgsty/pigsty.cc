@@ -1,38 +1,54 @@
 ---
 title: 参数参考
 weight: 4903
-description: KAFKA 模块 16 项持久公开参数与临时受保护运维变量。
+description: KAFKA 模块 19 项公开参数（16 项部署配置 + 3 项下线移除）与临时受保护运维变量。
 icon: fa-solid fa-sliders
 module: [KAFKA]
 categories: [参考]
 aliases: [/docs/pilot/kafka/param]
 ---
 
-KAFKA 角色刻意只公开 16 项持久参数。拓扑、Listener、安全实现、存储子目录、复制安全与 Exporter 放置等细节由角色统一推导，不能作为额外持久变量覆盖。
+KAFKA 模块共有 **19** 项 CMDB 公开参数，分为两组：
+
+- [**`KAFKA`**](#参数概览)：16 项集群部署与配置参数，拓扑、Listener、安全实现、存储子目录、复制安全与 Exporter 放置等细节由角色统一推导，不能作为额外持久变量覆盖
+- [**`KAFKA_REMOVE`**](#移除参数)：3 项集群与成员下线参数（`kafka_safeguard`、`kafka_rm_data`、`kafka_rm_pkg`），可在 `pigsty.yml` 中配置，也可在执行 `kafka-rm.yml` 时通过 `-e` 覆盖
+
+此外还有若干一次性 [临时受保护运维变量](#临时受保护运维变量)（滚动重启、凭据/证书轮换），仅通过命令行 `-e` 传入。
 
 
 --------
 
 ## 参数概览
 
-| 参数                                                    |  层级   | 默认值             | 说明                                 |
-|:------------------------------------------------------|:-----:|:----------------|:-----------------------------------|
-| [`kafka_cluster`](#kafka_cluster)                     |  集群   | 必填              | Kafka 集群身份                         |
-| [`kafka_seq`](#kafka_seq)                             |  实例   | 必填              | 集群内唯一 KRaft `node.id`              |
-| [`kafka_role`](#kafka_role)                           |  实例   | `combined`      | `combined`、`broker` 或 `controller` |
-| [`kafka_cluster_id`](#kafka_cluster_id)               |  集群   | 未设置             | 接管/恢复断言；新集群随机生成                    |
-| [`kafka_data`](#kafka_data)                           |  实例   | `/data/kafka`   | 角色自有数据根目录                          |
-| [`kafka_heap_opts`](#kafka_heap_opts)                 |  实例   | `-Xms1G -Xmx1G` | Kafka JVM Heap                     |
-| [`kafka_port`](#kafka_port)                           |  实例   | `9092`          | Broker/client 端口                   |
-| [`kafka_controller_port`](#kafka_controller_port)     |  实例   | `9093`          | KRaft Controller 端口                |
-| [`kafka_rack`](#kafka_rack)                           |  实例   | 未设置             | Broker 故障域标签                       |
-| [`kafka_parameters`](#kafka_parameters)               | 集群/实例 | `{}`            | 非角色自有 Broker 参数                    |
-| [`kafka_jmx_exporter_enabled`](#kafka_jmx_exporter_enabled) | 实例 | `true` | 启用内嵌 JMX Exporter Java Agent |
-| [`kafka_jmx_exporter_port`](#kafka_jmx_exporter_port) |  实例   | `9404`          | JMX Exporter HTTP 端口               |
-| [`kafka_exporter_port`](#kafka_exporter_port)         |  实例   | `9308`          | 协议 Exporter HTTP 端口                |
-| [`kafka_security`](#kafka_security)                   |  集群   | `plaintext`     | `plaintext` 或生产 `scram` 档位         |
-| [`kafka_users`](#kafka_users)                         |  集群   | `[]`            | 用户凭据、ACL 与 Quota                   |
-| [`kafka_topics`](#kafka_topics)                       |  集群   | `[]`            | 声明式 Topic                          |
+`KAFKA` 参数组（16 项）：
+
+| 参数                                                         | 类型       | 层级    | 默认值             | 说明                                 |
+|:-----------------------------------------------------------|:---------|:-----:|:----------------|:-----------------------------------|
+| [`kafka_cluster`](#kafka_cluster)                          | `string` | `C`   | 必填              | Kafka 集群身份                         |
+| [`kafka_seq`](#kafka_seq)                                  | `int`    | `I`   | 必填              | 集群内唯一 KRaft `node.id`              |
+| [`kafka_role`](#kafka_role)                                | `enum`   | `I`   | `combined`      | `combined`、`broker` 或 `controller` |
+| [`kafka_cluster_id`](#kafka_cluster_id)                    | `string` | `C/A` | 未设置             | 接管/恢复断言；新集群随机生成                    |
+| [`kafka_data`](#kafka_data)                                | `path`   | `C`   | `/data/kafka`   | 角色自有数据根目录                          |
+| [`kafka_heap_opts`](#kafka_heap_opts)                      | `arg`    | `C/I` | `-Xms1G -Xmx1G` | Kafka JVM Heap                     |
+| [`kafka_port`](#kafka_port)                                | `port`   | `C`   | `9092`          | Broker/client 端口                   |
+| [`kafka_controller_port`](#kafka_controller_port)          | `port`   | `C`   | `9093`          | KRaft Controller 端口                |
+| [`kafka_parameters`](#kafka_parameters)                    | `dict`   | `C`   | `{}`            | 非角色自有服务端参数                         |
+| [`kafka_exporter_port`](#kafka_exporter_port)              | `port`   | `C`   | `9308`          | 协议 Exporter HTTP 端口                |
+| [`kafka_jmx_exporter_enabled`](#kafka_jmx_exporter_enabled)| `bool`   | `C`   | `true`          | 启用内嵌 JMX Exporter Java Agent       |
+| [`kafka_jmx_exporter_port`](#kafka_jmx_exporter_port)      | `port`   | `C`   | `9404`          | JMX Exporter HTTP 端口               |
+| [`kafka_security`](#kafka_security)                        | `enum`   | `C`   | `plaintext`     | `plaintext` 或生产 `scram` 档位         |
+| [`kafka_users`](#kafka_users)                              | `user[]` | `C`   | `[]`            | 用户凭据、ACL 与 Quota                   |
+| [`kafka_topics`](#kafka_topics)                            | `topic[]`| `C`   | `[]`            | 声明式 Topic                          |
+| [`kafka_rack`](#kafka_rack)                                | `string` | `I`   | 未设置             | Broker 故障域标签                       |
+{.full-width .wide .expand}
+
+`KAFKA_REMOVE` 参数组（3 项）：
+
+| 参数                                      | 类型     | 层级      | 默认值     | 说明                          |
+|:----------------------------------------|:-------|:-------:|:--------|:----------------------------|
+| [`kafka_safeguard`](#kafka_safeguard)   | `bool` | `G/C/A` | `false` | 防止误删运行中的 Kafka 集群           |
+| [`kafka_rm_data`](#kafka_rm_data)       | `bool` | `G/C/A` | `true`  | 移除时是否删除数据目录与 `/etc/kafka` 状态 |
+| [`kafka_rm_pkg`](#kafka_rm_pkg)         | `bool` | `G/C/A` | `false` | 移除时是否卸载 `kafka-stack` 软件包    |
 {.full-width .wide .expand}
 
 `kafka_cluster` 与 `kafka_seq` 必须定义；`kafka_role` 有真实默认值。集群角色要么全部省略，要么全部显式声明。
@@ -143,7 +159,7 @@ KRaft Controller 监听端口，默认 `9093`（Kafka KRaft 惯例端口），�
 
 ## `kafka_parameters`
 
-默认 `{}`，是唯一的 Kafka Broker 参数逃生舱，只渲染到 Broker-capable 节点：
+默认 `{}`，是唯一的 Kafka 服务端参数逃生舱。所有键值对都会渲染到 Broker-capable 节点（`combined` / `broker`）；若其中包含 `num.partitions`，该键也会同时渲染到纯 Controller 节点（`controller`），保证控制面创建 Topic 时的默认分区数一致：
 
 ```yaml
 kafka_parameters:
@@ -293,31 +309,37 @@ kafka_topics:
 
 --------
 
-## 临时受保护运维变量
+## 移除参数
 
-以下变量只通过命令行 `-e` 用于一次性运维动作，不属于 16 项持久 API，也不应写入 `pigsty.yml`：
-
-| 动作     | 剧本             | 临时变量                                                                                | 保护条件                                     |
-|:-------|:---------------|:------------------------------------------------------------------------------------|:-----------------------------------------|
-| 门控滚动重启 | `kafka.yml`    | `kafka_restart=true`（集群级 extra-var 或单主机变量）                                      | 完整集群；经 Quorum 与 minISR 前后置门禁逐节点滚动（如升级包后）  |
-| 轮换内部凭据 | `kafka.yml`    | `kafka_rotate_credentials=true`、`kafka_rotate_confirm=<cluster>`                    | 健康、全员已格式化且无未完成旧轮换的 `scram` 集群           |
-| 轮换证书   | `kafka.yml`    | `kafka_rotate_certificates=true`、`kafka_rotate_confirm=<cluster>`                   | 健康、全员已格式化的 `scram` 集群                    |
-| 下线集群   | `kafka-rm.yml` | `kafka_rm_data`（默认 `true`）、`kafka_rm_pkg`（默认 `false`）、`kafka_safeguard`（默认 `false`） | 强制显式 `-l`；`kafka_safeguard=true` 时中止一切删除 |
-{.full-width .wide .expand}
-
-两种轮换动作互斥，且必须以精确完整集群为目标。`kafka-rm.yml` 默认删除数据目录与节点上的 `/etc/kafka` 恢复状态；`kafka_rm_data=false` 会同时保留二者。执行前必须显式确认目标集群与备份/重建意图，命令与完整语义见 [预置剧本](/docs/kafka/playbook)。
+以下 3 项参数属于 `KAFKA_REMOVE` 参数组（层级 `G/C/A`），用于控制 `kafka-rm.yml` 的行为；既可以在 `pigsty.yml` 中持久化配置（例如全局或集群级启用 `kafka_safeguard: true`），也可以在命令行通过 `-e` 临时覆盖。执行前必须显式确认目标集群与备份/重建意图，命令与完整语义见 [预置剧本](/docs/kafka/playbook)。
 
 
 ### `kafka_safeguard`
 
-仅供 `kafka-rm.yml` 使用，默认 `false`。设为 `true` 时，移除角色会在注销、退群、停服和删除之前直接中止；这是布尔保护开关，不会探测集群是否存活。
+仅供 `kafka-rm.yml` 使用，层级 `G/C/A`，默认 `false`。设为 `true` 时，移除角色会在注销、退群、停服和删除之前直接中止；这是布尔保护开关，不会探测集群是否存活。
 
 
 ### `kafka_rm_data`
 
-仅供 `kafka-rm.yml` 使用，默认 `true`。启用时删除整个 `kafka_data` 和 `/etc/kafka`；后者包含 Manifest、凭据副本及重新接管保留存储所需的恢复状态。设为 `false` 会同时保留这两处，但仍会注销监控目标、停止服务并删除运行时集成配置。
+仅供 `kafka-rm.yml` 使用，层级 `G/C/A`，默认 `true`。启用时删除整个 `kafka_data` 和 `/etc/kafka`；后者包含 Manifest、凭据副本及重新接管保留存储所需的恢复状态。设为 `false` 会同时保留这两处，但仍会注销监控目标、停止服务并删除运行时集成配置。
 
 
 ### `kafka_rm_pkg`
 
-仅供 `kafka-rm.yml` 使用，默认 `false`。设为 `true` 时卸载平台映射中的 `kafka-stack` 软件包（Kafka、Kafka Exporter 与 JMX Exporter 载荷）；共享的 Java Runtime 不会被卸载。
+仅供 `kafka-rm.yml` 使用，层级 `G/C/A`，默认 `false`。设为 `true` 时卸载平台映射中的 `kafka-stack` 软件包（Kafka、Kafka Exporter 与 JMX Exporter 载荷）；共享的 Java Runtime 不会被卸载。
+
+
+--------
+
+## 临时受保护运维变量
+
+以下变量只通过命令行 `-e` 用于一次性运维动作，不属于持久配置参数，也不应写入 `pigsty.yml`：
+
+| 动作     | 剧本          | 临时变量                                                              | 保护条件                                    |
+|:-------|:------------|:------------------------------------------------------------------|:----------------------------------------|
+| 门控滚动重启 | `kafka.yml` | `kafka_restart=true`（集群级 extra-var 或单主机变量）                        | 完整集群；经 Quorum 与 minISR 前后置门禁逐节点滚动（如升级包后） |
+| 轮换内部凭据 | `kafka.yml` | `kafka_rotate_credentials=true`、`kafka_rotate_confirm=<cluster>`  | 健康、全员已格式化且无未完成旧轮换的 `scram` 集群          |
+| 轮换证书   | `kafka.yml` | `kafka_rotate_certificates=true`、`kafka_rotate_confirm=<cluster>` | 健康、全员已格式化的 `scram` 集群                   |
+{.full-width .wide .expand}
+
+两种轮换动作互斥，且必须以精确完整集群为目标。命令与完整语义见 [预置剧本](/docs/kafka/playbook)。

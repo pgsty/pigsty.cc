@@ -108,7 +108,7 @@ pg-meta:
 
 在 [`pg_databases`](/docs/pgsql/param#pg_databases) 中 [定义](#定义数据库) 的数据库将在集群初始化时自动创建。
 如果您希望在现有集群上 [创建数据库](/docs/pgsql/admin/db#创建数据库)，可以使用 `bin/pgsql-db` 包装脚本。
-将新的数据库定义添加到 `all.children.<cls>.pg_databases` 中，并使用以下命令创建该数据库：
+将新的数据库定义添加到 `all.children.<cls>.vars.pg_databases` 中，并使用以下命令创建该数据库：
 
 ```bash
 bin/pgsql-db <cls> <dbname>    # pgsql-db.yml -l <cls> -e dbname=<dbname>

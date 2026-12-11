@@ -131,19 +131,23 @@ proxy:
 
 # Task
 ./node.yml -t node-id        # 生成节点身份标识
-./node.yml -t node_name      # 设置主机名
+./node.yml -t node_name      # 设置主机名，并写入 /etc/sudoers.d/no-fqdn 停用 sudo 的 FQDN 查询
 ./node.yml -t node_hosts     # 配置节点 /etc/hosts 记录
-./node.yml -t node_resolv    # 配置节点 DNS 解析器 /etc/resolv.conf
-./node.yml -t node_firewall  # 配置防火墙 & selinux
+./node.yml -t node_resolv    # 配置节点 DNS 解析器 /etc/resolv.conf 与 /etc/nsswitch.conf
+./node.yml -t node_sec       # 配置安全策略（SELinux 与防火墙）
+./node.yml -t node_selinux   # 配置 SELinux 运行模式
+./node.yml -t node_firewall  # 配置系统防火墙（firewalld / ufw）
 ./node.yml -t node_ca        # 配置节点的CA证书
 ./node.yml -t node_repo      # 配置节点上游软件仓库
-./node.yml -t node_pkg       # 在节点上安装 yum 软件包
+./node.yml -t node_pkg       # 在节点上安装操作系统软件包（rpm/deb）
+./node.yml -t node_uv        # 配置 uv Python 虚拟环境
 ./node.yml -t node_feature   # 配置 numa、grub、静态网络等特性
 ./node.yml -t node_kernel    # 配置操作系统内核模块
 ./node.yml -t node_tune      # 配置 tuned 调优模板
 ./node.yml -t node_sysctl    # 设置额外的 sysctl 参数
 ./node.yml -t node_profile   # 配置节点环境变量：/etc/profile.d/node.sh
 ./node.yml -t node_alias     # 配置节点命令别名：/etc/profile.d/node.alias.sh
+./node.yml -t node_pip       # 配置 /etc/pip.conf（中国区域镜像）
 ./node.yml -t node_ulimit    # 配置节点资源限制
 ./node.yml -t node_data      # 配置节点首要数据目录
 ./node.yml -t node_admin     # 配置管理员用户和ssh密钥

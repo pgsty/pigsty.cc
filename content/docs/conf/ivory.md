@@ -60,4 +60,4 @@ categories: [参考]
 - 默认安装基于 PostgreSQL 19.0 的 IvorySQL 6.0。需要 IvorySQL 5.6 和专用扩展包时，使用 `./configure -c ivory -v 18`。
 - 模板通过 `shared_preload_libraries` 加载 Oracle 解析器 `liboracle_parser` 和 Oracle 兼容函数库 `ivorysql_ora`。
 - `pg_mode: ivory` 会为 pgBackRest 备份和 PITR 配置对应的 PostgreSQL 主版本。
-- 当前软件包矩阵覆盖 EL8/9/10、Debian 12/13、Ubuntu 22/24/26 与双架构；
+- 当前软件包矩阵覆盖 EL8/9/10、Debian 12/13、Ubuntu 22/24/26 与双架构。

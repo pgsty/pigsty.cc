@@ -16,7 +16,7 @@ categories: [参考]
 
 ## 价值主张
 
-- [**可扩展性**](/img/pigsty/ecosystem.png)：[**海量扩展**](/ext/list) 开箱即用：深度整合 **PostGIS**、**TimescaleDB**、**Citus**、**PGVector** 等 [**{{< param pgext_count >}}**](/ext/list/) 插件与 [**12 款 PG 内核**](/docs/pgsql/kernel)。
+- [**可扩展性**](/img/pigsty/ecosystem.png)：[**海量扩展**](/ext/list) 开箱即用：深度整合 **PostGIS**、**TimescaleDB**、**Citus**、**PGVector** 等 [**{{< param pgext_count >}}**](/ext/list/) 插件与 [**{{< param pg_kernel_count >}} 种内核与方案**](/docs/pgsql/kernel)。
 - [**可靠性**](/img/pigsty/arch.png)：快速创建 [**高可用**](/docs/concept/ha/)、故障自愈的 [**PostgreSQL**](/docs/pgsql) 集群，自动预置 [**时间点恢复**](/docs/concept/pitr/)、[**访问控制**](/docs/concept/sec/ac)、自签名 [**CA**](/docs/concept/sec/ca) 与 [**TLS**](/docs/concept/sec/ca)。
 - [**可观测性**](/img/pigsty/dashboard.jpg)：基于 [**Victoria**](/docs/infra#victoria-可观测性套件) 与 [**Grafana**](/docs/infra#grafana) 的可观测性技术栈，提供惊艳的监控最佳实践。模块化设计，可独立使用：[**画廊**](https://github.com/pgsty/pigsty/wiki/Gallery) & [**Demo**](https://demo.pigsty.cc)。
 - [**可用性**](/img/pigsty/ha.png)：交付稳定可靠，自动路由，事务池化、读写分离的高性能数据库 [**服务**](/docs/pgsql/service/#默认服务)，通过 HAProxy，Pgbouncer，VIP 提供灵活的 [**接入**](/docs/pgsql/service/#接入服务) 模式。

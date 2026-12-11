@@ -45,10 +45,10 @@ Pigsty 将使用 **`/data`** 作为默认数据目录，如果您有专用的主
 | [**`nginx_data`**](/docs/infra/param#nginx_data)       | Nginx 数据目录 | `/data/nginx`    |
 | [**`minio_data`**](/docs/minio/param#minio_data)       | Silo 数据目录  | `/data/minio`    |
 | [**`redis_fs_main`**](/docs/redis/param#redis_fs_main) | Redis 数据目录 | `/data/redis`    |
+| [**`vault_data`**](/docs/vault/param#vault_data)       | Vault 数据目录 | `/data/vault`    |
 | [**`kafka_data`**](/docs/kafka/param#kafka_data)       | Kafka 数据目录 | `/data/kafka`    |
+| [**`mysql_data`**](/docs/mysql/param#mysql_data)       | MySQL 数据目录 | `/data/mysql`    |
 {.full-width}
-
-原生 MySQL 8.4 试点模块当前不提供数据目录参数，固定使用 `/var/lib/mysql`。
 
 --------
 

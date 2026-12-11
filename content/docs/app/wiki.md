@@ -24,7 +24,7 @@ cd ~/pigsty/app/wiki && docker compose up -d
 
 ```yaml
 # postgres://dbuser_wiki:DBUser.Wiki@10.10.10.10:5432/wiki
-- { name: wiki, owner: dbuser_wiki, revokeconn: true , comment: wiki the api gateway database }
+- { name: wiki, owner: dbuser_wiki, revokeconn: true , comment: wiki meta database }
 - { name: dbuser_wiki, password: DBUser.Wiki , pgbouncer: true , roles: [ dbrole_admin ] }
 ```
 
@@ -52,9 +52,9 @@ services:
       - "9002:3000"
 ```
 
-## Access
+## 访问
 
-* Default Port for wiki: 9002
+* Wiki.js 默认端口：9002
 
 ```yaml
 infra_portal:

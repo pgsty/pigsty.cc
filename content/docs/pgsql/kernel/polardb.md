@@ -15,7 +15,7 @@ categories: [概念]
 
 Pigsty 允许使用 PolarDB 创建带有 “国产化信创资质” 的 PostgreSQL 集群！
 
-PolarDB for PostgreSQL 当前以 PostgreSQL 17 为基线，Pigsty 中的 `polar` 模板、默认路径与扩展说明也已经同步到 PG17。任何兼容 PostgreSQL 线缆协议的客户端工具都可以访问 PolarDB 集群。
+EL10 和 Debian 13 的 `polardb-17` 使用 PolarDB 17.12.1.0，基于 PostgreSQL 17.12，构建号为 `479fdbb0`。`polar` 模板固定使用 PG17。任何兼容 PostgreSQL 线缆协议的客户端工具都可以访问 PolarDB 集群。 [**完整版本字符串**](/docs/pgsql/kernel/#polardb) · [**PolarDB PG17 中文手册**](https://doc.pg.center/polardb/zh/v17/)
 
 Pigsty 的 PGSQL 仓库中提供了 PolarDB PG 开源版安装包，但不会在 Pigsty 安装时下载到本地软件仓库。
 
@@ -27,7 +27,7 @@ Pigsty 的 PGSQL 仓库中提供了 PolarDB PG 开源版安装包，但不会在
 
 ## 安装
 
-使用 Pigsty 内置的 [`fork/polar`](/docs/conf/polar/) 配置模板（[`conf/fork/polar.yml`](https://github.com/pgsty/pigsty/blob/main/conf/fork/polar.yml)，`-c polar` 与 `-c fork/polar` 等价；`configure` 对该模板显式忽略 `-v` 大版本覆盖，固定保持 `pg_version: 17`）：
+使用 Pigsty 内置的 [`fork/polar`](/docs/conf/polar/) 配置模板（[`conf/fork/polar.yml`](https://github.com/pgsty/pigsty/blob/main/conf/fork/polar.yml)，`-c polar` 与 `-c fork/polar` 等价；该模板使用 `pg_version: 17`，`configure` 会拒绝其他大版本）：
 
 ```bash
 ./configure -c fork/polar
@@ -85,7 +85,7 @@ pg_default_roles:
 
 ## 扩展列表
 
-以下列出部分非 Contrib 扩展供参考；实际可用性与版本请在目标实例上 [**查询确认**](/docs/pgsql/kernel/#版本)。
+以下列出部分非 Contrib 扩展供参考；实际可用性与版本请在目标实例上 [**查询确认**](/docs/pgsql/kernel/#extensions)。
 
 | 扩展名                                                       | 版本号       | 说明                                                                   |
 |:----------------------------------------------------------|:----------|:---------------------------------------------------------------------|

@@ -113,9 +113,12 @@ pg_extensions:
 
 - [EL8 扩展列表](https://github.com/pgsty/pigsty/blob/main/roles/node_id/vars/el8.x86_64.yml)
 - [EL9 扩展列表](https://github.com/pgsty/pigsty/blob/main/roles/node_id/vars/el9.x86_64.yml)
+- [EL10 扩展列表](https://github.com/pgsty/pigsty/blob/main/roles/node_id/vars/el10.x86_64.yml)
 - [D12 扩展列表](https://github.com/pgsty/pigsty/blob/main/roles/node_id/vars/d12.x86_64.yml)
+- [D13 扩展列表](https://github.com/pgsty/pigsty/blob/main/roles/node_id/vars/d13.x86_64.yml)
 - [U22 扩展列表](https://github.com/pgsty/pigsty/blob/main/roles/node_id/vars/u22.x86_64.yml)
 - [U24 扩展列表](https://github.com/pgsty/pigsty/blob/main/roles/node_id/vars/u24.x86_64.yml)
+- [U26 扩展列表](https://github.com/pgsty/pigsty/blob/main/roles/node_id/vars/u26.x86_64.yml)
 
 
 --------

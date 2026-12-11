@@ -11,8 +11,8 @@ aliases: [/docs/ferret/]
 [**DocumentDB**](/ext/e/documentdb) 是微软开源维护的 PostgreSQL 文档数据库扩展，[**FerretDB**](https://github.com/FerretDB/FerretDB) 是构建在其上的无状态协议转换代理。
 两者组合，让标准 PostgreSQL 内核对外提供 MongoDB 线协议兼容端点——使用 MongoDB 驱动的应用程序可以直接对接，请求被转换为对 PostgreSQL 的操作。
 
-与其他内核分支不同，这不是一个独立的 PostgreSQL 分叉：数据层运行原生 PostgreSQL 16 - 18 内核，由标准 `PGSQL` 模块管理，
-持久化、事务、高可用、备份、监控与访问控制均由 PostgreSQL 侧负责；FerretDB 以 Pigsty Docker APP 的形式部署，只承担协议转换。
+数据层运行原生 PostgreSQL，由标准 `PGSQL` 模块管理。`fork/mongo` 模板默认使用 PG18，可选 PG16–19，EL8 最高为 PG18。
+PostgreSQL 负责持久化、事务、高可用、备份、监控与访问控制。FerretDB 作为 Pigsty Docker APP 承担协议转换。 [**DocumentDB 1.2 中文手册**](https://doc.pg.center/documentdb/zh/v1.2/)
 
 Pigsty 是 FerretDB 社区的合作伙伴，提供 FerretDB 与 DocumentDB 扩展的二进制打包，
 并通过 [**`mongo`**](/docs/conf/mongo/) 配置模板开箱即用地交付整套组合。

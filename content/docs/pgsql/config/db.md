@@ -210,7 +210,6 @@ Pigsty 会在集群初始化阶段对 `template1` 进行定制配置，因此新
 {.full-width}
 
 使用 `icu` 或 `builtin` 本地化提供者时，必须指定 `template: template0`，因为 `template1` 已有本地化设置无法覆盖。
-使用其他
 
 ```yaml
 - name: myapp_icu

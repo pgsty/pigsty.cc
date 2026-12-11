@@ -71,7 +71,7 @@ code_gallery: openvsx
 说明：
 
 - 服务监听 `127.0.0.1:<code_port>`（默认 8443），通过 Nginx `/code/` 访问
-- 配置文件：`code_data/code-server/config.yaml`（默认 `/data/code/code-server/config.yaml`）
+- 配置文件：`code_data/code-server/config.yaml`（默认 `/data/code/code-server/config.yaml`，权限 `0600`，渲染任务启用 `no_log: true` 以保护登录密码）
 - 环境文件：`/etc/default/code`，用于配置扩展市场
 
 扩展市场：
@@ -94,9 +94,11 @@ jupyter_venv: /data/venv
 说明：
 
 - 服务监听 `0.0.0.0:<jupyter_port>`（默认 8888），基路径为 `/jupyter/`
-- 配置文件：`jupyter_data/jupyter_config.py`（默认 `/data/jupyter/jupyter_config.py`）
+- 配置文件：`jupyter_data/jupyter_config.py`（默认 `/data/jupyter/jupyter_config.py`，权限 `0600`，渲染任务启用 `no_log: true` 以保护访问 Token）
 - 登录 Token：`c.IdentityProvider.token`
-- 若 `<jupyter_venv>/bin/python` 不存在，`jupyter_install` 会自动调用 `uv venv` 创建虚拟环境，并在 `<jupyter_venv>/bin/jupyter` 不存在时自动安装 `jupyterlab` 与 `ipykernel`（也可配合 `NODE` 模块预置的 `/data/venv` 复用同一环境）
+- `jupyter_install` 会自动确保系统已安装 `uv` 软件包；若 `<jupyter_venv>/bin/python` 不存在，则自动调用 `uv venv` 创建虚拟环境，并在 `<jupyter_venv>/bin/jupyter` 不存在时自动安装 `jupyterlab` 与 `ipykernel`（也可复用 `NODE` 模块预置的 `/data/venv`）
+
+请务必设置高熵随机 Token，并将 TCP/8888 限制在可信网络或反向代理访问。`infra_portal.home` 默认未启用 Basic Auth；如需增加第二层认证，请配置 `nginx_users` 并在对应入口启用 `auth: true`。若进一步收紧 Jupyter 配置，上线前请验证 WebSocket、Origin 处理与登录流程。
 
 手工创建或复用 venv 示例：
 

@@ -54,7 +54,7 @@ Vault Overview：VAULT 集群概览，路径为 `/ui/d/vault-overview`，可以�
 
 ```yaml
 # /infra/targets/vault/vault-1.yml
-- labels: { ip: 10.10.10.11 , ins: vault-1 , cls: vault }
+- labels: { ip: 10.10.10.11 , ins: vault-1 , cls: vault , vip: 10.10.10.8 } # 仅启用 vip_enabled: true 时附带 vip 标签
   targets: [ 10.10.10.11:8200 ]
 ```
 
@@ -66,7 +66,7 @@ Vault Overview：VAULT 集群概览，路径为 `/ui/d/vault-overview`，可以�
 
 快照相关的两个指标由 `vault-backup` 脚本在每次成功后写入 `/var/lib/node_exporter/textfile/vault.prom`，经 node_exporter 的 textfile 采集器上报，再按 `ip` 关联到 VAULT 实例。
 
-所有 VAULT 指标都带有 `job="vault"`、`cls`、`ins`、`ip`、`instance` 标签，指标的完整说明参见 [指标列表](/docs/vault/metric)。
+所有 VAULT 指标都带有 `job="vault"`、`cls`、`ins`、`ip`、`instance` 标签（启用 `vip_enabled: true` 时还会附带 `vip` 标签），指标的完整说明参见 [指标列表](/docs/vault/metric)。
 
 
 --------
@@ -133,10 +133,10 @@ Pigsty 针对 VAULT 提供了以下七条预置告警规则，定义于 [`files/
       the member is sealed and can not serve keys: check `bao status` on {{ $labels.ip }}
       /ui/d/vault-overview?var-cls={{ $labels.cls }}
 
-# the member holding the node vip is down or sealed: clients using the vip are cut off,
+# the member holding the vault vip is down or sealed: clients using the vip are cut off,
 # because the vip is managed by keepalived (NODE) and does not follow openbao health
 - alert: VaultVipDown
-  expr: (vault_up < 1 or vault_core_unsealed{job="vault"} < 1) and on (ip) (keepalived_vrrp_state == 2)
+  expr: (vault_up{vip!=""} < 1 or vault_core_unsealed{job="vault",vip!=""} < 1) and on (ip, vip) (keepalived_vrrp_state == 2)
   for: 1m
   labels: { level: 0, severity: CRIT, category: vault }
   annotations:

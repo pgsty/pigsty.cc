@@ -149,7 +149,7 @@ web.cc:
 ./infra.yml -t nginx           # 完整重新配置 Nginx
 ./infra.yml -t nginx_config    # 重新生成配置文件
 ./infra.yml -t nginx_launch    # 启动 Nginx，已运行时加载配置
-./infra.yml -t nginx_cert      # 重新生成 SSL 证书
+./infra.yml -t nginx_cert      # 签发并分发自签名 SSL 证书（若控制节点已存在 files/pki/nginx/pigsty.{key,crt} 则跳过签发，强制重签需先删除）
 # 单节点可用 make cert；多节点请指定承接 HTTP-01 验证的清单地址。
 ./infra.yml -i pigsty.yml -l 10.10.10.10 \
   -t nginx_config,nginx_reload,nginx_acme -e acme_sign=true
@@ -227,11 +227,13 @@ Pigsty 的默认首页 `home` 服务器提供以下内置路由：
 | `/vmalert/`           | VMAlert 告警规则             |
 | `/alertmgr/`          | AlertManager 告警管理        |
 | `/blackbox/`          | Blackbox Exporter        |
+| `/code/`              | Code-Server（默认端口 8443）  |
+| `/jupyter/`           | JupyterLab（默认端口 8888）   |
 | `/pev`                | PostgreSQL Explain 可视化工具 |
 | `/haproxy/<cluster>/` | HAProxy 管理界面（如有）         |
 {.full-width .wide .expand}
 
-这些路由允许通过单一入口访问所有监控组件，无需配置多个域名。
+这些路由允许通过单一入口访问所有监控与开发组件，无需配置多个域名。自 v4.7.0 起，默认首页（`/` 与 `/zh`）还内置浅色/深色主题切换开关，并提供指向当前发行版对应的版本化文档与发布说明链接（`https://doc.pigsty.io/v4.7/...`）。
 
 
 ----------------

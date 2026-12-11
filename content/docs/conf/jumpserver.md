@@ -19,7 +19,7 @@ categories: [参考]
 - SSH 端口：`2222`
 - KoKo 网站代理端口：`5001`
 - 镜像命名空间：`registry.cn-beijing.aliyuncs.com/jumpservice`
-- 实测平台：Linux amd64；外部 PostgreSQL 18.6
+- 实测平台：Linux amd64；外部 PostgreSQL 18.7 启动检查（`v5.1.1-ce`），外部 PostgreSQL 18.6 完整 M3 实测（`v5.0.0-ce`）
 - 相关配置：[`meta`](/docs/conf/meta/)
 
 启用方式：

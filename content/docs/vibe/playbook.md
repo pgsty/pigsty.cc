@@ -33,18 +33,19 @@ VIBE 模块提供 `vibe.yml` 剧本，用于部署 Code-Server、JupyterLab、No
 ## 任务结构
 
 ```bash
-vibe
+id                    # 通过 node_id 角色获取节点身份（Play 级角色标签）
+vibe                  # 部署 VIBE 开发工具（Play 级角色标签）
 ├── vibe_dir          # 创建工作目录与上下文文件
 ├── code              # Code-Server
 │   ├── code_install
 │   ├── code_dir
-│   ├── code_config
-│   └── code_launch
+│   ├── code_config   # 渲染 config.yaml（0600，no_log: true）、unit 与 /etc/default/code
+│   └── code_launch   # 启动/按需重启 code-server（--check 模式自动跳过）
 ├── jupyter           # JupyterLab
 │   ├── jupyter_install
 │   ├── jupyter_dir
-│   ├── jupyter_config
-│   └── jupyter_launch
+│   ├── jupyter_config # 渲染 jupyter_config.py（0600，no_log: true）、unit 与 /etc/default/jupyter
+│   └── jupyter_launch # 启动/按需重启 jupyter（--check 模式自动跳过）
 ├── nodejs            # Node.js Runtime 与额外 npm 包
 │   ├── nodejs_install
 │   ├── nodejs_config
@@ -58,7 +59,8 @@ vibe
 
 说明：
 
-- `jupyter_install` 在 `<jupyter_venv>/bin/python` 不存在时自动调用 `uv venv` 创建虚拟环境，并通过 `uv pip` 安装 `jupyterlab` 与 `ipykernel`
+- `jupyter_install` 会自动确保已安装 `uv` 软件包，在 `<jupyter_venv>/bin/python` 不存在时调用 `uv venv` 创建虚拟环境，并通过 `uv pip` 安装 `jupyterlab` 与 `ipykernel`
+- `code_config` 与 `jupyter_config` 渲染的含密配置文件均为 `0600` 权限且启用 `no_log: true`；`code_launch` 与 `jupyter_launch` 在 `--check` 预检模式下会自动跳过服务启停与端口等待
 - `nodejs_config` 自动探测全局 npm 配置路径并写入 `prefix=/usr/local`（及可选镜像源）；`nodejs_pkg` 只安装 `npm_packages` 中声明的额外包，默认列表为空
 - `claude_install` 通过系统包管理器安装 `claude_package`（默认原生包 `claude-code`，安装前先移除旧 `claude` 包），`claude_config` 非破坏性合并更新 `~/.claude/settings.json` 并初始化 `~/.claude.json`
 - `codex_install` 通过系统包管理器安装原生软件包 `codex`，不托管 Codex 配置
@@ -70,7 +72,8 @@ vibe
 完整部署：
 
 ```bash
-./vibe.yml -l <host>
+./vibe.yml -l <host> --check   # 先预检（跳过服务启停）
+./vibe.yml -l <host>           # 确认目标后正式执行
 ```
 
 组件级部署（注意 `jupyter_enabled` 默认值为 `false`，若清单中未开启需显式传入 `-e jupyter_enabled=true`）：

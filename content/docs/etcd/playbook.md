@@ -28,8 +28,10 @@ Etcd 模块提供了两个核心剧本：[`etcd.yml`](#etcdyml) 用于安装与�
 - `etcd_install`：安装 etcd 软件包
 - `etcd_dir`：创建 etcd 数据和配置目录
 - `etcd_config`：生成 etcd 配置
-  - `etcd_conf`：生成 etcd 主配置文件 `/etc/etcd/etcd.conf`
-  - `etcd_cert`：生成 etcd TLS 证书（CA、服务器证书、私钥）
+  - `etcd_conf`：生成 etcd 配置文件（`/etc/etcd/etcd.conf`、`/etc/etcd/etcd.pass`、`/etc/systemd/system/etcd.service`、`/etc/profile.d/etcdctl.sh`）
+  - `etcd_cert`：生成并分发 etcd TLS 证书
+    - `etcd_cert_issue`：在本地控制节点签发 etcd 服务器证书与私钥
+    - `etcd_cert_copy`：分发 CA 证书与 etcd 服务器证书到目标节点
 - `etcd_member`：将新成员添加到现有集群（仅当 `etcd_init=existing` 时执行）
 - `etcd_launch`：启动 etcd 服务
 - `etcd_auth`：启用 RBAC 认证（创建 root 用户并启用认证）
@@ -49,8 +51,8 @@ Etcd 模块提供了两个核心剧本：[`etcd.yml`](#etcdyml) 用于安装与�
 - `etcd_pause`：暂停 3 秒，允许用户使用 Ctrl-C 中止执行
 - `etcd_deregister`：从 VictoriaMetrics 监控目标中移除 etcd 注册
 - `etcd_leave`：在清理前尝试优雅地离开 etcd 集群
-- `etcd_svc`：使用 systemd 停止并禁用 etcd 服务
-- `etcd_data`：移除 etcd 数据（可通过 `etcd_rm_data=false` 禁用）
+- `etcd_svc`：使用 systemd 停止并禁用 etcd 服务（别名 `etcd_stop`）
+- `etcd_data`：先停止 etcd 服务，再移除 etcd 数据与配置文件（可通过 `etcd_rm_data=false` 禁用删除数据）
 - `etcd_pkg`：卸载 etcd 软件包（需通过 `etcd_rm_pkg=true` 显式启用）
 
 移除剧本使用 [`etcd_remove`](https://github.com/pgsty/pigsty/blob/main/roles/etcd_remove) 角色，支持以下可配置参数：
@@ -99,6 +101,7 @@ Etcd 模块提供了两个核心剧本：[`etcd.yml`](#etcdyml) 用于安装与�
 **便捷脚本：**
 
 ```bash
+bin/etcd-add                                    # 创建整个 etcd 集群（等价于 ./etcd.yml -l etcd）
 bin/etcd-add <ip>                               # 向现有集群添加新成员（推荐）
 bin/etcd-rm <ip>                                # 从集群中移除指定成员（推荐）
 bin/etcd-rm                                     # 移除整个 etcd 集群

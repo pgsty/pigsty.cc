@@ -124,7 +124,7 @@ Pigsty 使用的 Shell 命令行提示符是由环境变量 `PS1` 指定，定�
 
 在两种情况下，Pigsty 会修改您的节点主机名：
 
-* 显式定义了 [`nodename`](/docs/node/param#nodename_overwrite) 的值（默认为空）
+* 显式定义了 [`nodename`](/docs/node/param#nodename) 的值（默认为空）
 * 节点上声明了 [**`PGSQL`**](/docs/pgsql) 模块，且启用了 [**`node_id_from_pg`**](/docs/node/param#node_id_from_pg) 参数（默认为 `true`）
 
 如果您不希望修改主机名，可以在全局/集群/实例层面修改 [**`nodename_overwrite`**](/docs/node/param#nodename_overwrite) 参数为 `false` （默认值为 `true`）。

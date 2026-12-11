@@ -56,7 +56,7 @@ v4.7.0 置备角色时只连接可写实例。生成的 SQL 根据角色是否�
 
 定义在 [**`pg_users`**](/docs/pgsql/param#pg_users) 里面的用户会在 PostgreSQL [**集群创建**](/docs/pgsql/admin/cluster#创建集群) 的时候在 `pg_user` 任务中自动创建。
 
-要在现有的 PostgreSQL 集群上创建新的业务用户，请将 [**用户定义**](/docs/pgsql/config/user) 添加到 `all.children.<cls>.pg_users`，然后执行：
+要在现有的 PostgreSQL 集群上创建新的业务用户，请将 [**用户定义**](/docs/pgsql/config/user) 添加到 `all.children.<cls>.vars.pg_users`，然后执行：
 
 ```bash {tab="脚本" group="tab1-tab2-tab3" value="tab1"}
 bin/pgsql-user <cls> <username>   # 创建用户 <username>

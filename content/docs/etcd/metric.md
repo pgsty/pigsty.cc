@@ -7,7 +7,7 @@ module: [ETCD]
 categories: [参考]
 ---
 
-本页区分 **采集端点的原始指标** 与 **vmalert 计算生成的记录指标**。截至 2026-10-13，当前源码的 [`files/victoria/rules/etcd.yml`](https://github.com/pgsty/pigsty/blob/main/files/victoria/rules/etcd.yml) 定义了 **9 条记录规则**；下表逐项列出名称与实际表达式。记录指标由规则求值得到，不应在 Exporter 的 `/metrics` 端点中查找。
+本页区分 **采集端点的原始指标** 与 **vmalert 计算生成的记录指标**。[`files/victoria/rules/etcd.yml`](https://github.com/pgsty/pigsty/blob/main/files/victoria/rules/etcd.yml) 定义了 **9 条记录规则**；下表逐项列出名称与实际表达式。记录指标由规则求值得到，不应在 Exporter 的 `/metrics` 端点中查找。
 
 原始指标会随软件版本、采集器、权限、实例角色与运行状态变化。页末保留历史抓取样本，仅供识别指标，不代表当前版本的完整接口。
 

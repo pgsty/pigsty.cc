@@ -175,11 +175,11 @@ ALTER USER "dbuser_app" PASSWORD 'xxx';
 SET log_statement TO DEFAULT;
 ```
 
-如果你不希望在配置文件中记录明文密码，可以使用 `SCRAM-SHA-256` 哈希字符串代替明文密码。生成 SCRAM-SHA-256 哈希的方法：
+如果你不希望在配置文件中记录明文密码，可以使用 PostgreSQL 格式的加盐 `SCRAM-SHA-256` 校验串（`SCRAM-SHA-256$<iterations>:<salt>$<StoredKey>:<ServerKey>`，而非原始 `sha256` 十六进制摘要）。你可以从已设置过密码的 PostgreSQL 实例的 `pg_authid.rolpassword` 读取，或使用 PostgreSQL / `pg_scram` 等兼容工具生成：
 
 ```bash
-# 使用 PostgreSQL 生成（需要先连接到数据库，数据库有 pgcrypto 扩展）
-psql -c "SELECT encode(digest('password' || 'username', 'sha256'), 'hex')"
+# 从已有 PostgreSQL 实例中导出 SCRAM-SHA-256 密码校验串（需超级用户权限）
+psql -Atc "SELECT rolpassword FROM pg_authid WHERE rolname = 'dbuser_app';"
 ```
 
 ### `comment`
@@ -471,7 +471,7 @@ PostgreSQL 16 引入了更细粒度的角色成员关系控制：
 ```sql
 ALTER USER "dbuser_analyst" SET "work_mem" = '256MB';
 ALTER USER "dbuser_analyst" SET "statement_timeout" = '5min';
-ALTER USER "dbuser_analyst" SET "search_path" = 'analytics,public';
+ALTER USER "dbuser_analyst" SET "search_path" = analytics,public;
 ALTER USER "dbuser_analyst" SET "log_statement" = 'all';
 ```
 

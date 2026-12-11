@@ -25,6 +25,7 @@ categories: [参考]
 | `ins` | 实例名，即 `<vault_cluster>-<vault_seq>` | `vault-1` |
 | `ip` | 成员地址 | `10.10.10.11` |
 | `instance` | 抓取地址 | `10.10.10.11:8200` |
+| `vip` | VAULT VIP 地址（仅在启用 `vip_enabled: true` 时附带） | `10.10.10.8` |
 {.full-width}
 
 记录规则以 `vault:ins:*`（实例级）与 `vault:cls:*`（集群级）命名。

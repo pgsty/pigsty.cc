@@ -8,6 +8,8 @@ categories: [参考]
 
 `docker` 配置模板用于在 Docker 容器内运行 Pigsty，提供最小可用的单节点基础设施与 PostgreSQL 能力。
 
+完整流程请参考 [**Docker 部署**](/docs/setup/docker/) 文档。
+
 
 --------
 

@@ -20,7 +20,7 @@ categories: [参考]
 - 配置说明：单节点安装扩展，构建覆盖 PG15–18 的本地软件源
 - 适用系统：`el8`, `el9`, `el10`, `d12`, `d13`, `u22`, `u24`, `u26`
 - 适用架构：`x86_64`, `aarch64`
-- 相关配置：[`meta`](/docs/conf/meta/)，[`slim`](/docs/conf/slim/)，[`fat`](/docs/conf/fat/)
+- 相关配置：[`meta`](/docs/conf/meta/)，[`slim`](/docs/conf/slim/)，[`rich`](/docs/conf/rich/)
 
 启用方式：
 

@@ -8,7 +8,7 @@ categories: [概念]
 ---
 
 
-Pigsty 原生支持 Citus。这是一个基于原生 PostgreSQL 内核的分布式水平扩展插件。
+Pigsty 原生支持 Citus。这是一个基于原生 PostgreSQL 内核的分布式水平扩展插件。 [**Citus 各版中文手册**](https://doc.pg.center/citus/zh/)
 
 ![Citus](/img/pigsty/citus.jpg)
 
@@ -71,7 +71,7 @@ all:
       - { user: 'all' ,db: all  ,addr: intra        ,auth: ssl ,title: 'all user ssl access from intranet'  }
 ```
 
-您也可以在一个分组内指定所有 Citus 集群成员的身份参数，例如下面的 10 节点示例（当前 [`conf/ha/citus.yml`](https://github.com/pgsty/pigsty/blob/main/conf/ha/citus.yml) 模板采用同样的单分组写法，包含 6 组主从共 12 个节点，`pg_primary_db` 为 `citus`）：
+您也可以在一个分组内指定所有 Citus 集群成员的身份参数，例如下面的 10 节点示例（当前 [`conf/ha/citus.yml`](https://github.com/pgsty/pigsty/blob/main/conf/ha/citus.yml) 模板采用同样的单分组写法，包含 6 组主从共 12 个节点 `pg-citus1..6`，`pg_primary_db` 为 `citus`）：
 
 ```yaml
 #==========================================================#
@@ -97,7 +97,7 @@ pg-citus: # citus group
     pg_vip_enabled: true
     pg_vip_interface: auto
     pg_extensions: [ 'citus postgis timescaledb pgvector' ]
-    pg_libs: 'citus, timescaledb, pg_stat_statements, auto_explain' # citus will be added by patroni automatically
+    pg_libs: 'citus, timescaledb, pg_stat_statements, auto_explain' # 必须显式预加载 citus，且置于首位
     pg_users: [ { name: test ,password: test ,pgbouncer: true ,roles: [ dbrole_admin ] } ]
     pg_databases: [ { name: test ,owner: test ,extensions: [ { name: citus }, { name: postgis } ] } ]
     pg_hba_rules:

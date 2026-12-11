@@ -130,7 +130,7 @@ Pigsty v4 使用 VictoriaMetrics 家族提供统一的监控、日志与链路�
 
 ### Grafana
 
-Grafana 是 Pigsty 的 WebUI 核心，默认监听 `3000` 端口，可以通过 `https://i.pigsty/ui/` 或直接访问 `IP:3000`；如在 `infra_portal` 中配置 `g.pigsty`，也可通过独立域名访问。
+Grafana 是 Pigsty 的 WebUI 核心，默认监听 `3000` 端口，可以通过 `https://i.pigsty/ui/` 或直接访问 `http://<ip>:3000/ui/`；如在 `infra_portal` 中配置 `g.pigsty`，也可通过独立域名访问。
 
 Pigsty 预置了针对 VictoriaMetrics / Logs / Traces 的数据源（`vmetrics-*`、`vlogs-*`、`vtraces-*`），以及大量 Dashboard，可通过 URL 进行联动跳转，快速定位问题。
 
@@ -230,10 +230,10 @@ infra:
 ```bash
 ./infra.yml -t repo              #从互联网或离线包中创建本地软件源
 
-./infra.yml -t repo_dir          # 创建本地软件源
 ./infra.yml -t repo_check        # 检查本地软件源是否已经存在？
 ./infra.yml -t repo_prepare      # 如果存在，直接使用已有的本地软件源
 ./infra.yml -t repo_build        # 如果不存在，从上游构建本地软件源
+./infra.yml     -t repo_dir          # 创建本地软件源目录与 ACME 目录
 ./infra.yml     -t repo_upstream     # 处理 /etc/yum.repos.d 中的上游仓库文件
 ./infra.yml     -t repo_remove       # 如果 repo_remove == true，则删除现有的仓库文件
 ./infra.yml     -t repo_add          # 将上游仓库文件添加到 /etc/yum.repos.d （或 /etc/apt/sources.list.d）
@@ -269,12 +269,12 @@ infra:
 ./infra.yml -t infra_env       # 配置管理节点环境：env_patroni, env_pg, env_pgadmin, env_etcd, env_pglog, env_var
 ./infra.yml -t infra_pkg       # 安装 INFRA 所需的软件包：infra_packages
 ./infra.yml -t infra_cert      # 为 infra 组件颁发证书
-./infra.yml -t dns             # 配置 DNSMasq：dns_config, dns_record, dns_launch
+./infra.yml -t dns             # 配置 DNSMasq：dns_dir, dns_config, dns_record, dns_selinux, dns_launch
 ./infra.yml -t nginx           # 配置 Nginx：nginx_dir, nginx_clean, nginx_config, nginx_firewall, nginx_cert, nginx_static, nginx_launch, nginx_reload, nginx_acme, nginx_exporter
 ./infra.yml -t victoria        # 配置 VictoriaMetrics/Logs/Traces：vmetrics|vlogs|vtraces|vmalert
 ./infra.yml -t alertmanager    # 配置 AlertManager：alertmanager_config, alertmanager_launch
 ./infra.yml -t blackbox        # 配置 Blackbox Exporter：blackbox_config, blackbox_launch
-./infra.yml -t grafana         # 配置 Grafana：grafana_clean, grafana_config, grafana_launch, grafana_provision
+./infra.yml -t grafana         # 配置 Grafana：grafana_clean, grafana_dir, grafana_config, grafana_launch, grafana_provision
 ./infra.yml -t infra_register  # 将 infra 组件注册到 VictoriaMetrics / Grafana
 ```
 
@@ -286,7 +286,7 @@ infra:
 ./infra.yml -t vmetrics_config,vmetrics_launch    # 重新生成 VictoriaMetrics 主配置文件，并重启服务
 ./infra.yml -t vlogs_config,vlogs_launch          # 重新渲染 VictoriaLogs 配置
 ./infra.yml -t vmetrics_clean                     # 清理 VictoriaMetrics 存储数据目录
-./infra.yml -t grafana_provision                  # 重新加载 Grafana 仪表盘与数据源定义
+./infra.yml -t grafana_provision                  # 同步并重新加载 Grafana 仪表盘（数据源请用 grafana_config,grafana_launch 与 add_ds）
 ```
 
 
@@ -298,7 +298,7 @@ Pigsty 提供了三个与 INFRA 模块相关的剧本：
 
 - [`infra.yml`](#infrayml)：在 infra 节点上初始化 pigsty 基础设施
 - [`infra-rm.yml`](#infra-rmyml)：从 infra 节点移除基础设施组件
-- [`deploy.yml`](#deployyml)：一次性部署 NODE、INFRA、ETCD、MINIO 与 PGSQL 核心链路
+- [`deploy.yml`](#deployyml)：一次性部署 NODE、INFRA、ETCD、VAULT、MINIO 与 PGSQL 核心链路
 
 ----------------
 
@@ -354,7 +354,7 @@ INFRA 模块剧本 [`infra-rm.yml`](https://github.com/pgsty/pigsty/blob/main/in
 
 ### `deploy.yml`
 
-INFRA 模块剧本 [`deploy.yml`](https://github.com/pgsty/pigsty/blob/main/deploy.yml) 用于在 **所有节点** 上一次性部署 NODE、INFRA、ETCD、MINIO 与 PGSQL 核心链路。Docker、Redis、Kafka、原生 MySQL、JUICE 与 VIBE 等可选模块需要另行执行各自的剧本。
+INFRA 模块剧本 [`deploy.yml`](https://github.com/pgsty/pigsty/blob/main/deploy.yml) 用于在 **所有节点** 上一次性部署 NODE、INFRA、ETCD、VAULT、MINIO 与 PGSQL 核心链路。Docker、Redis、Kafka、原生 MySQL、JUICE 与 VIBE 等可选模块需要另行执行各自的剧本。
 
 该剧本在 [剧本：一次性安装](/docs/setup/playbook#部署剧本) 中有更详细的介绍。
 

@@ -167,12 +167,12 @@ redis-ha:
     redis_password: 'ha.password'
     redis_max_memory: 8GB
 
-# 哨兵集群（管理上述主从集群）
+# 哨兵集群（独立节点，管理上述主从集群）
 redis-sentinel:
   hosts:
-    10.10.10.10: { redis_node: 1 , redis_instances: { 26379: { } } }
-    10.10.10.11: { redis_node: 2 , redis_instances: { 26379: { } } }
-    10.10.10.12: { redis_node: 3 , redis_instances: { 26379: { } } }
+    10.10.10.13: { redis_node: 1 , redis_instances: { 26379: { } } }
+    10.10.10.14: { redis_node: 2 , redis_instances: { 26379: { } } }
+    10.10.10.15: { redis_node: 3 , redis_instances: { 26379: { } } }
   vars:
     redis_cluster: redis-sentinel
     redis_password: 'sentinel.password'

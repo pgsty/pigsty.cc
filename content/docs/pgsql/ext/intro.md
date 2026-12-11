@@ -85,7 +85,7 @@ Pigsty 将扩展划分为 16 个类别：
 | `pgsql-main`                                | PostgreSQL 内核、过程语言，以及 pg_repack、wal2json、pgvector |
 | `pgsql-basic`                               | pg_repack、wal2json、pgvector              |
 | `pgsql-<类别>`                                | 上述 16 个类别的扩展包组，例如 `pgsql-gis`、`pgsql-rag` |
-| `pg18-<类别>`                                 | 绑定 PG 18 的类别包组，例如 `pg18-gis`、`pg18-rag` |
+| `pg18-<类别>` / `pg19-<类别>`                  | 绑定 PG 18 或 PG 19 的类别包组，例如 `pg18-gis`、`pg19-gis`、`pg18-rag`、`pg19-rag` |
 {.full-width}
 
 在 `pg_extensions` 中直接使用这些名称即可安装对应的包组。

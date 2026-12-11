@@ -28,7 +28,7 @@ Pigsty 采用模块化设计，基础架构通常围绕以下六个模块组合�
 * [**`REDIS`**](/docs/redis)：Redis / Valkey 服务器，支持独立主从、哨兵、集群模式，并带有完整的监控支持。
 * [**`MINIO`**](/docs/minio)：以 Silo 为后端的 S3 兼容对象存储服务器，可作为 PG 数据库备份的可选目的地。
 
-此外，还有 [**DOCKER**](/docs/docker)、[**JUICE**](/docs/juice)、[**VIBE**](/docs/vibe)、[**KAFKA**](/docs/kafka) 与 [**MYSQL**](/docs/mysql) 等扩展与试点模块，部署状态和成熟度见 [**模块列表**](/docs/ref/module/)。
+此外，还有 [**VAULT**](/docs/vault)、[**DOCKER**](/docs/docker)、[**JUICE**](/docs/juice)、[**VIBE**](/docs/vibe)、[**KAFKA**](/docs/kafka) 与 [**MYSQL**](/docs/mysql) 等扩展与试点模块，部署状态和成熟度见 [**模块列表**](/docs/ref/module/)。
 
 你可以声明式地自由组合它们。如果你想要主机监控，在基础设施节点上安装 [`INFRA`](/docs/infra) 模块，并在纳管节点上安装 [`NODE`](/docs/node) 模块就足够了。
 [`ETCD`](/docs/etcd) 和 [`PGSQL`](/docs/pgsql) 模块用于搭建高可用 PG 集群，将模块安装在多个节点上，可以自动形成一个高可用的数据库集群。
@@ -46,7 +46,7 @@ Pigsty 采用模块化设计，基础架构通常围绕以下六个模块组合�
 
 ## 单机安装
 
-默认情况下，Pigsty 将在单个 **节点** (物理机/虚拟机) 上安装。[`deploy.yml`](https://github.com/pgsty/pigsty/blob/main/deploy.yml) 剧本将在 **当前** 节点上安装 [`INFRA`](/docs/infra)、[`ETCD`](/docs/etcd)、[`PGSQL`](/docs/pgsql) 和可选的 [`MINIO`](/docs/minio) 模块，
+默认情况下，Pigsty 将在单个 **节点**（物理机/虚拟机）上安装。[`deploy.yml`](https://github.com/pgsty/pigsty/blob/main/deploy.yml) 剧本将在 **当前** 节点上安装 [`INFRA`](/docs/infra)、[`ETCD`](/docs/etcd)、[`PGSQL`](/docs/pgsql) 以及可选的 [`VAULT`](/docs/vault) 与 [`MINIO`](/docs/minio) 模块，
 这将为你提供一个功能完备的可观测性技术栈全家桶（VictoriaMetrics、VictoriaLogs、VictoriaTraces、Grafana、Alertmanager、Blackbox Exporter 等），以及一个内置的 PostgreSQL 单机实例作为 CMDB，也可以开箱即用。（集群名 `pg-meta`，库名为 `meta`）
 
 这个节点现在会有完整的自我监控系统、可视化工具集，以及一个自动配置有 PITR 的 Postgres 数据库（HA 不可用，因为你只有一个节点）。你可以使用此节点作为开发箱、测试、运行演示以及进行数据可视化和分析。或者，还可以把这个节点当作管理节点，部署纳管更多的节点！
@@ -62,7 +62,7 @@ Pigsty 采用模块化设计，基础架构通常围绕以下六个模块组合�
 安装的 [单机元节点](#单机安装) 可用作 **管理节点** 和 **监控中心**，以将更多节点和数据库服务器置于其监视和控制之下。
 
 Pigsty 的监控系统可以独立使用，如果你想安装 VictoriaMetrics / Grafana 可观测性全家桶，Pigsty 为你提供了最佳实践！
-它为 [主机节点](https://demo.pigsty.cc/d/node-overview) 和 [PostgreSQL数据库](https://demo.pigsty.cc/d/pgsql-overview) 提供了丰富的仪表盘。
+它为 [主机节点](https://demo.pigsty.cc/ui/d/node-overview) 和 [PostgreSQL 数据库](https://demo.pigsty.cc/ui/d/pgsql-overview) 提供了丰富的仪表盘。
 无论这些节点或 PostgreSQL 服务器是否由 Pigsty 管理，只需简单的配置，你就可以立即拥有生产级的监控和告警系统，并将现有的主机与 PostgreSQL 纳入监管。
 
 [![pigsty-dashboard.jpg](/img/pigsty/dashboard.jpg)](/docs/pgsql/dashboard/)

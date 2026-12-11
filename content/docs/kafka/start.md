@@ -49,7 +49,7 @@ cd ~/pigsty
 - 管理节点与 Kafka 节点时间同步；
 - `9092`、`9093`、`9308`、`9404` 没有端口冲突；
 - `/data/kafka` 对应专用数据盘或专用目录，且没有混放其他数据；
-- 每次 `kafka.yml` 都使用 `-l` 精确选择同一 Kafka 集群的全部成员；
+- 每次 `kafka.yml` 运行中被选中的每个 Kafka 集群都必须包含其全部成员（可选择单个或多个完整集群，也可不加 `-l` 裸跑全部集群；禁止部分选择成员）；
 - 真实变更前先执行 `--check`，审阅输出并取得变更批准。
 
 配置清单必须保留 `all.children` 层级。下面的组应合并到现有 `pigsty.yml`，不要用示例覆盖已有的 `all.vars`、`infra`、`etcd`、`pgsql` 等配置。
@@ -348,7 +348,7 @@ ssl.truststore.location=/etc/kafka-client/pigsty-ca.crt
 ssl.endpoint.identification.algorithm=https
 ```
 
-Kafka Java 客户端支持 `SASL_SSL` + SCRAM，并支持 PEM Truststore。实际应用应在运行时从 Secret Manager 注入密码，而不是把包含密码的文件提交到仓库。完整字段见 Kafka 4.3 [SASL/SCRAM](https://kafka.apache.org/43/security/authentication-using-sasl/) 与 [Producer 配置](https://kafka.apache.org/43/generated/producer_config.html)。
+Kafka Java 客户端支持 `SASL_SSL` + SCRAM，并支持 PEM Truststore。实际应用应在运行时从 Secret Manager 注入密码，而不是把包含密码的文件提交到仓库。完整字段见 Kafka 4.4 [SASL/SCRAM](https://kafka.apache.org/44/security/authentication-using-sasl/) 与 [Producer 配置](https://kafka.apache.org/44/generated/producer_config.html)。
 
 
 ### 3. 为什么应用应直连多个 Broker
@@ -365,7 +365,7 @@ Kafka 客户端本身就具备集群感知能力。`bootstrap.servers` 只用于
 
 ### 4. 用应用身份验证读写
 
-在安装了 Kafka 4.3 CLI 的应用主机上执行：
+在安装了 Kafka 4.4 CLI 的应用主机上执行：
 
 ```bash
 kafka-console-producer.sh \
@@ -474,7 +474,7 @@ kafka_parameters:
   listeners: ...                  # 错误：角色拥有
 ```
 
-全部 16 项公开参数、默认值和保留键见 [参数参考](/docs/kafka/param)。
+全部 19 项公开参数（16 项部署配置 + 3 项移除参数）、默认值和保留键见 [参数参考](/docs/kafka/param)。
 
 
 --------
@@ -524,7 +524,7 @@ kafka_parameters:
 | 您接下来要做什么                                           | 对应文档                         |
 |:---------------------------------------------------|:-----------------------------|
 | 规划 combined 或 Controller/Broker 分离拓扑、网络、Rack、存储与安全 | [集群配置](/docs/kafka/config)   |
-| 查找 16 项公开参数、默认值、Schema 和保留键                        | [参数参考](/docs/kafka/param)    |
+| 查找 19 项公开参数、默认值、Schema 和保留键                        | [参数参考](/docs/kafka/param)    |
 | 查看 Quorum、Topic、用户、消息、Consumer Group 与扩缩容操作        | [日常管理](/docs/kafka/admin)    |
 | 理解 `kafka.yml` 生命周期、严格滚动、轮换与集群下线                   | [预置剧本](/docs/kafka/playbook) |
 | 使用 Dashboard、告警、PromQL 和 VictoriaLogs              | [监控告警](/docs/kafka/monitor)  |

@@ -63,7 +63,7 @@ Pigsty 针对 INFRA 模块提供了以下两条告警规则：
     #==============================================================#
     #                       Infra Aliveness                        #
     #==============================================================#
-    # infra components (victoria,grafana) down for 1m triggers a P1 alert
+    # infra components (prometheus,grafana) down for 1m triggers a P1 alert
     - alert: InfraDown
       expr: infra_up < 1
       for: 1m

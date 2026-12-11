@@ -61,10 +61,10 @@ pg-meta:
   expire_at: '2030-12-31'         # 可选，此角色过期的时间点，使用 YYYY-MM-DD 格式的字符串指定一个特定日期（优先级没 expire_in 高）
   comment: pigsty admin user      # 可选，此用户/角色的说明与备注字符串
   roles: [dbrole_admin]           # 可选，默认角色为：dbrole_{admin,readonly,readwrite,offline}
-  parameters: {}                  # 可选，使用 `ALTER ROLE SET` 针对这个角色，配置角色级的数据库参数
+  parameters:                     # 可选，使用 `ALTER ROLE SET` 针对这个角色，配置角色级的数据库参数
+    search_path: public           # 示例：使用 public 作为默认 search_path
   pool_mode: transaction          # 可选，默认为 transaction 的 pgbouncer 池模式，用户级别
   pool_connlimit: 100             # 可选，用户级连接池最大连接数；省略时继承全局默认 100
-  search_path: public             # 可选，根据 postgresql 文档的键值配置参数（例如：使用 pigsty 作为默认 search_path）
 ```
 
 - 唯一必需的字段是 `name`，它应该是 PostgreSQL 集群中的一个有效且唯一的用户名。
@@ -98,7 +98,7 @@ Pigsty 提供一套内置的访问控制 / [ACL](/docs/concept/sec/ac#角色体�
 
 在 [`pg_default_roles`](/docs/pgsql/param#pg_default_roles) 和 [`pg_users`](/docs/pgsql/param#pg_users) 中 [定义](#定义用户) 的用户和角色，将在集群初始化的 PROVISION 阶段中自动逐一创建。
 如果您希望在现有的集群上 [创建用户](/docs/pgsql/admin/user#创建用户)，可以使用 `bin/pgsql-user` 工具。
-将新用户/角色定义添加到 `all.children.<cls>.pg_users`，并使用以下方法创建该数据库：
+将新用户/角色定义添加到 `all.children.<cls>.vars.pg_users`，并使用以下方法创建该用户：
 
 ```bash
 bin/pgsql-user <cls> <username>    # pgsql-user.yml -l <cls> -e username=<username>
@@ -125,7 +125,7 @@ bin/pgsql-user <cls> <username>    # pgsql-user.yml -l <cls> -e username=<userna
 bin/pgsql-user <cls> <username>    # pgsql-user.yml -l <cls> -e username=<username>
 ```
 
-请注意，修改用户不会删除用户，而是通过 `ALTER USER` 命令修改用户属性；也不会回收用户的权限与分组，并使用 `GRANT` 命令授予新的角色。
+默认（`state: create`）执行时，剧本通过 `ALTER USER` 修改用户属性，并通过 `GRANT` 授予新角色，不会自动删除用户或回收未列出的旧角色；如需删除业务用户，可显式设置 `state: absent`（剧本会调用 `/pg/bin/pg-drop-role` 转移名下对象并删除角色）；如需回收特定角色成员关系，可在 `roles` 中使用 `{ name: <role>, state: revoke }`（或 `state: absent`）。
 
 
 

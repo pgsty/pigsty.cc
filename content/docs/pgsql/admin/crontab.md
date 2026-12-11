@@ -39,7 +39,7 @@ pg-meta:
   vars:
     pg_cluster: pg-meta
     pg_crontab:
-      - '00 01 * * * /pg/bin/pg-backup'
+      - '00 01 * * * /pg/bin/pg-backup full'
 pg-test:
   hosts:
     10.10.10.11: { pg_seq: 1, pg_role: primary }
@@ -96,7 +96,7 @@ sudo vi /var/spool/cron/postgres           # EL 系列
 sudo vi /var/spool/cron/crontabs/postgres  # Debian/Ubuntu
 ```
 
-每次执行剧本都会 **全量覆盖刷新** 定时任务配置。
+当 `pg_crontab` 非空时，每次执行剧本都会 **全量覆盖刷新** 定时任务配置；如果将其设为空列表 `pg_crontab: []`，`pg_crontab` 任务会被跳过而 **不会** 清空主机上已有的 crontab。
 
 
 ----------------
@@ -112,7 +112,7 @@ crontab -l
 SHELL=/bin/bash
 PATH=/usr/pgsql/bin:/pg/bin:/usr/local/bin:/usr/bin:/usr/sbin:/bin:/sbin
 MAILTO=""
-00 01 * * * /pg/bin/pg-backup
+00 01 * * * /pg/bin/pg-backup full
 ```
 
 如果您不熟悉 Crontab 的语法，可以参考 [Crontab Guru](https://crontab.guru/) 的解释。

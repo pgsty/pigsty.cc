@@ -148,7 +148,7 @@ OpenBao 密钥管理集群，提供统一的 KMS、自动解封、TLS 与快照�
 {{< card title="参考手册" link="/docs/ref/" icon="fa-solid fa-map" >}}
 详尽的参考信息列表：操作系统、文件结构、参数、监控指标与同类产品对比。
 
-[操作系统](/docs/ref/linux) [模块列表](/docs/ref/module) [文件结构](/docs/ref/fhs) [同类产品](/docs/about/compare) [成本参考](/docs/about/compare/cost) [运维 SOP](/docs/sop/)
+[操作系统](/docs/ref/linux) [模块列表](/docs/ref/module) [文件结构](/docs/ref/fhs) [端口列表](/docs/ref/port) [同类产品](/docs/about/compare) [成本参考](/docs/about/compare/cost) [运维 SOP](/docs/sop/)
 {{< /card >}}
 {{< card title="已打包扩展" link="/ext/" icon="fa-solid fa-puzzle-piece" >}}
 {{< param pgext_count >}} 个已打包 PostgreSQL 生态扩展：元数据、文档、下载与支持矩阵。

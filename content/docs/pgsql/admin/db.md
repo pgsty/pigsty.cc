@@ -56,7 +56,7 @@ bin/pgsql-db pg-meta some_db    # 在 pg-meta 集群上创建/修改 some_db 数
 
 定义在 [**`pg_databases`**](/docs/pgsql/param#pg_databases) 里面的数据库会在 PostgreSQL [**集群创建**](/docs/pgsql/admin/cluster#创建集群) 的时候在 `pg_db` 任务中自动创建。
 
-要在现有的 PostgreSQL 集群上创建新的业务数据库，请将 [**数据库定义**](/docs/pgsql/config/db) 添加到 `all.children.<cls>.pg_databases`，然后执行：
+要在现有的 PostgreSQL 集群上创建新的业务数据库，请将 [**数据库定义**](/docs/pgsql/config/db) 添加到 `all.children.<cls>.vars.pg_databases`，然后执行：
 
 ```bash {tab="脚本" group="tab1-tab2-tab3" value="tab1"}
 bin/pgsql-db <cls> <dbname>   # 创建数据库 <dbname>

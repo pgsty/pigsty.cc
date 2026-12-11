@@ -96,18 +96,25 @@ etcd:
 
 当 etcd 集群的成员信息发生永久性变更时，您应当 [重载相关服务的配置](/docs/etcd/admin#重载配置)，以确保服务能够正确访问 Etcd 集群。
 
+**更新现有 etcd 成员的端点与配置**：
+
+每次只操作一个现有成员。将 `<member-ip>` 替换为该成员在清单中的 IP。每次重启后，在已配置 etcd 凭据的节点上运行 `etcdctl endpoint health --cluster`，确认所有端点健康后再操作下一个成员。
+
+```bash
+./etcd.yml -l '<member-ip>' -t etcd_conf,etcd_launch         # 刷新配置并重启这一个成员
+./infra.yml -t env_etcd,env_patroni                          # 刷新 INFRA 节点的 etcdctl 与 patronictl 配置
+```
+
 **更新 Patroni 的 etcd 端点引用**：
 
 ```bash
-./pgsql.yml -t pg_conf                            # 重新生成 patroni 配置
-ansible all -f 1 -b -a 'systemctl reload patroni' # 重新加载 patroni 配置
+./pgsql.yml -t pg_conf,patroni_reload -e pg_reload=true      # 重新生成并重载 patroni 配置
 ```
 
 **更新 VIP-Manager 的 etcd 端点引用**（仅当使用 PGSQL L2 VIP 时需要）：
 
 ```bash
-./pgsql.yml -t pg_vip_config                           # 重新生成 vip-manager 配置
-ansible all -f 1 -b -a 'systemctl restart vip-manager' # 重启 vip-manager
+./pgsql.yml -t pg_vip -e pg_reload=true                      # 重新生成并重启 vip-manager 配置
 ```
 
 

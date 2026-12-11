@@ -6,10 +6,9 @@ module: [SOFTWARE]
 categories: [参考]
 ---
 
-[**Immich**](https://github.com/immich-app/immich) 是高性能自托管照片与视频管理应用，也是最流行的 Google Photos 开源替代品之一。
+[**Immich**](https://github.com/immich-app/immich) 是高性能自托管照片与视频管理应用，也是最流行的 Google Photos 开源替代品之一。它提供 Web 与移动端上传、相册共享、时间线、地图、EXIF、RAW、LivePhoto、语义搜索、人脸识别与自动备份等能力，采用 AGPL-3.0 许可证。
 
 2026-11-30 在 arm64 上，`v3` 解析为 `v3.4.2`，Server 和 ML 服务均通过启动健康检查。
-它提供 Web 与移动端上传、相册共享、时间线、地图、EXIF、RAW、LivePhoto、语义搜索、人脸识别与自动备份等能力，采用 AGPL-3.0 许可证。
 
 Pigsty 的 `app/immich` 模板使用 Docker Compose 拉起 Immich 应用层，并使用 Pigsty 托管的 PostgreSQL 保存元数据。
 当前模板跟随 Immich `v3`，默认使用 VectorChord 作为相似图片、智能搜索与人脸检索的向量扩展。2026-10-08 验证时 Server/ML 均解析为 `3.3.0`，在 Linux amd64、PostgreSQL 18.6 的新媒体库上完成上传、缩略图和真实机器学习推理验证。

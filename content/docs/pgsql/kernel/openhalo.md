@@ -9,6 +9,8 @@ categories: [概念]
 
 OpenHalo 19 基于 PostgreSQL 19.0，通过与内核配套的 `aux_mysql` 2.0 提供 MySQL 协议与 SQL 方言支持。Pigsty 在 EL 9/10、Debian 12/13、Ubuntu 22.04/24.04/26.04 的 x86_64 和 aarch64 上提供 `openhalo-19` 包别名。
 
+EL10 和 Debian 13 仍可取得历史包 `openhalodb-14`（包版本 1.0），其 SQL 版本以 `openHalo 14.18` 开头。当前 `fork/halo` 模板使用 `openhalodb-19`。 [**完整版本字符串**](/docs/pgsql/kernel/#openhalo) · [**OpenHalo 19 中文手册**](https://doc.pg.center/openhalo/zh/v19.0/)
+
 ## 快速开始
 
 在 v4.7.0 源码目录生成 [**`fork/halo` 清单**](/docs/conf/mysql/)，核对清单后部署：

@@ -111,7 +111,7 @@ python3    -m venv /data/pgml           # 创建虚拟环境目录（Ubuntu 22.0
 source /data/pgml/bin/activate          # 激活虚拟环境
 
 # 写入 Python 依赖并使用 pip 安装
-cat > /data/pgml/requirments.txt <<EOF
+cat > /data/pgml/requirements.txt <<EOF
 accelerate==0.22.0
 auto-gptq==0.4.2
 bitsandbytes==0.41.1
@@ -144,7 +144,7 @@ pynvml==11.5.0
 EOF
 
 # 在虚拟环境中使用 pip 安装依赖
-python3 -m pip install -r /data/pgml/requirments.txt
+python3 -m pip install -r /data/pgml/requirements.txt
 python3 -m pip install xformers==0.0.21 --no-dependencies
 
 # 此外，有 3 个 Python 包需要使用 sudo 全局安装！

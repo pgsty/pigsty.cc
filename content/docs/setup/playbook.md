@@ -62,7 +62,7 @@ pip3 install jmespath
 ```
 
 
-> [!WARNING] 修改默认密码！
+> [!WARNING] EL 10 的 Ansible 软件包
 > 请注意，目前 EL10 EPEL 仓库尚未提供完整的 Ansible 包，[**Pigsty PGSQL**](/docs/repo/pgsql) EL10 仓库中补充了这个包。
 
 
@@ -158,7 +158,7 @@ Ansible 剧本（Playbook）是包含要执行的一系列任务定义的可执�
 ./node.yml -e ansible_user=admin -k -K -t node_admin
 
 # 初始化一个特定的 Redis 实例：10.10.10.11:6379
-./redis.yml -l 10.10.10.10 -e redis_port=6379 -t redis
+./redis.yml -l 10.10.10.11 -e redis_port=6379 -t redis
 
 # 删除 PostgreSQL，但保留软件包和数据
 ./pgsql-rm.yml -e pg_rm_pkg=false -e pg_rm_data=false
@@ -249,6 +249,6 @@ bin/redis-rm   <cls>            # 移除 Redis 集群：./redis-rm.yml -l <cls>
 |   [**VIBE**](/docs/vibe/playbook/)   | [**`vibe.yml`**](https://github.com/pgsty/pigsty/blob/main/vibe.yml)                       | 安装 Vibe 编码环境                 |
 |  [**KAFKA**](/docs/kafka/playbook/)  | [**`kafka.yml`**](https://github.com/pgsty/pigsty/blob/main/kafka.yml)                     | 创建或收敛 Kafka dynamic KRaft 集群 |
 |  [**KAFKA**](/docs/kafka/playbook/)  | [**`kafka-rm.yml`**](https://github.com/pgsty/pigsty/blob/main/kafka-rm.yml)               | 移除 Kafka 集群或成员               |
-|            **MYSQL（试点）**             | [**`mysql.yml`**](https://github.com/pgsty/pigsty/blob/main/mysql.yml)                     | 部署原生 MySQL 8.4 单节点或三节点集群     |
-|            **MYSQL（试点）**             | [**`mysql-rm.yml`**](https://github.com/pgsty/pigsty/blob/main/mysql-rm.yml)               | 停止并退役原生 MySQL，保留本地状态         |
+|  [**MYSQL（试点）**](/docs/mysql/playbook/)  | [**`mysql.yml`**](https://github.com/pgsty/pigsty/blob/main/mysql.yml)                     | 部署原生 MySQL 8.4 单节点或三节点集群     |
+|  [**MYSQL（试点）**](/docs/mysql/playbook/)  | [**`mysql-rm.yml`**](https://github.com/pgsty/pigsty/blob/main/mysql-rm.yml)               | 停止并移除原生 MySQL（默认清除 `/data/mysql` 与配置，保留备份） |
 {.full-width .wide .expand}

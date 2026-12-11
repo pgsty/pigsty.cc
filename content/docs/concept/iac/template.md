@@ -31,7 +31,7 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 ./configure -c slim             # 使用最小化的单节点模板
 
 # 使用不同的数据库内核与兼容栈
-./configure -c pgsql            # 原生 PostgreSQL 内核，基础功能 (15–19)
+./configure -c pgsql            # 原生 PostgreSQL 内核，基础功能（15–18）
 ./configure -c pg19             # PostgreSQL 19 单节点模板，含 PostGIS 与 pgvector
 ./configure -c mssql            # Babelfish 内核，兼容 SQL Server 协议 (17/18)
 ./configure -c polar            # PolarDB PG 内核，Aurora/RAC 风格 (17)
@@ -76,7 +76,7 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 
 | 模板                                           | 说明                                    |
 |----------------------------------------------|---------------------------------------|
-| [**`fork/pgsql.yml`**](/docs/conf/pgsql/)    | 原生 PostgreSQL 内核，基础功能 (15–19)         |
+| [**`fork/pgsql.yml`**](/docs/conf/pgsql/)    | 原生 PostgreSQL 内核，基础功能（15–18） |
 | [**`pg19.yml`**](/docs/conf/pg19/)           | PostgreSQL 19 单节点模板，含 PostGIS 与 pgvector             |
 | [**`fork/mssql.yml`**](/docs/conf/mssql/)    | Babelfish 内核，兼容 SQL Server 协议 (17/18) |
 | [**`fork/polar.yml`**](/docs/conf/polar/)    | PolarDB PG 内核，Aurora/RAC 风格 (17)      |
@@ -120,7 +120,7 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 | 模板                                                 | 说明                  |
 |----------------------------------------------------|---------------------|
 | [**`supabase.yml`**](/docs/conf/supabase/)         | 启动单节点 Supabase      |
-| [**`app/supa.yml`**](/docs/conf/supabase/)         | 启动精简版 Supabase 应用栈  |
+| [**`app/supa.yml`**](/docs/conf/supabase/)         | 指向 `supabase.yml` 的符号链接，完整单节点 Supabase 栈 |
 | [**`app/odoo.yml`**](/docs/conf/odoo/)             | 启动 Odoo ERP 系统      |
 | [**`app/dify.yml`**](/docs/conf/dify/)             | 启动 Dify AI 工作流系统    |
 | [**`app/electric.yml`**](/docs/conf/electric/)     | 启动 Electric 同步引擎    |
@@ -151,7 +151,7 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 | [**`demo/redis.yml`**](/docs/conf/redis/)    | Redis 集群示例配置                                            |
 | [**`demo/minio.yml`**](/docs/conf/minio/)    | 4 节点 Silo 多盘集群示例                                        |
 | [**`demo/kafka.yml`**](/docs/conf/kafka/)    | 单节点开发集群 + 三节点安全集群的 Kafka dynamic KRaft 示例               |
-| [**`demo/vault`**](/docs/conf/vault/) | 一个管理节点、三个 OpenBao Raft 成员与一个 VIP |
+| [**`demo/vault.yml`**](/docs/conf/vault/) | 一个管理节点、三个 OpenBao Raft 成员与一个 VIP |
 | [**`demo/mysql.yml`**](/docs/conf/mysql84/)  | 原生 MySQL 8.4 单节点/三节点试点示例（区别于 OpenHalo `fork/halo.yml`）  |
 | [**`demo/kernel.yml`**](/docs/conf/kernel/)  | 10 节点内核矩阵演示配置                                           |
 | [**`demo/saas.yml`**](/docs/conf/saas/)      | 含全部扩展的富功能单节点模板                                          |

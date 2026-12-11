@@ -117,11 +117,12 @@ JMX 不参与生命周期门禁：启动、准入与滚动的判定完全基于�
 
 | 标签                                              | 阶段/作用                                    |
 |:------------------------------------------------|:-----------------------------------------|
-| `kafka-id`                                      | 始终执行的身份、路径安全与防误删断言                       |
+| `kafka-id`                                      | 始终执行的身份与路径安全断言（`always`）                 |
+| `kafka_safeguard`                               | 始终执行的防误删保险检查（`always`）                   |
 | `kafka_retire`                                  | 真子集退役时经幸存成员摘除 KRaft Voter（停服前）与注销 Broker（停服后） |
 | `kafka_deregister` / `deregister` / `rm_metrics` | 移除 VictoriaMetrics 文件发现 Target           |
 | `kafka`                                         | 停止并禁用 `kafka_exporter` 与 `kafka` 服务      |
-| `kafka_config`                                  | 删除 Exporter 配置、Systemd 单元/环境文件与健康脚本      |
+| `kafka_config`                                  | 停止并禁用服务，并删除 Exporter 配置、Systemd 单元/环境文件与健康脚本 |
 | `kafka_data`                                    | 真子集时先执行 `kafka_retire`（Voter 与 Broker）并停服，再按 `kafka_rm_data` 删除数据根目录与 `/etc/kafka`（跳过 `kafka_retire` 时拒绝真子集删盘） |
 | `kafka_pkg`                                     | 按 `kafka_rm_pkg` 卸载 `kafka-stack` 软件包    |
 {.full-width}

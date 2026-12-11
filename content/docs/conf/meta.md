@@ -20,7 +20,7 @@ categories: [参考]
 - 配置说明：Pigsty 默认使用的单节点安装配置模板，带有较完善的关键配置参数说明，与最小可用功能集合。
 - 适用系统：`el8`, `el9`, `el10`, `d12`, `d13`, `u22`, `u24`, `u26`
 - 适用架构：`x86_64`, `aarch64`
-- 相关配置：[`meta`](/docs/conf/meta/)，[`slim`](/docs/conf/slim/)，[`fat`](/docs/conf/fat/)，
+- 相关配置：[`slim`](/docs/conf/slim/)，[`rich`](/docs/conf/rich/)，[`fat`](/docs/conf/fat/)
 
 使用方式：此配置模板为 Pigsty 默认配置模板，因此在 **[配置](/docs/setup/install#配置)** 时无需显式指定 `-c meta` 参数：
 

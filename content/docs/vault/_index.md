@@ -114,7 +114,7 @@ VAULT 是一个刻意保持简单的固定平台。以下事项 **当前不做**
 
 ## 平台支持
 
-`openbao` 软件包由 Pigsty Infra 仓库提供（当前版本 `2.7.3`，官方原生构建），包含在默认的 `infra-package` 软件包别名中，覆盖 Pigsty 支持的全部平台：
+`openbao` 软件包由 Pigsty Infra 仓库提供（当前版本 `2.7.3`，官方原生构建），包含在 `infra-extra` 软件包别名中（而非默认的 `infra-package`；如需打入离线本地仓库，请将 `openbao` 或 `infra-extra` 加入 [`repo_extra_packages`](/docs/infra/param#repo_extra_packages)），覆盖 Pigsty 支持的全部平台：
 
 | 架构 | 支持的系统 |
 |:---|:---|
@@ -165,10 +165,10 @@ all:
 
 如果只想单独部署 VAULT，可以使用四节点模板 [`demo/vault`](/docs/conf/vault/)：一个 INFRA 节点，加上三成员集群与 L2 VIP，执行 `./configure -c demo/vault` 与 `./deploy.yml` 即可。
 
-部署完成后，在成员节点上以 root 身份检查集群状态：
+部署完成后，在成员节点上直接执行 `bao status` 检查集群状态（`/etc/profile.d/bao.sh` 优先使用全局可读的 `/etc/pki/ca.crt`，`dba` 与 `root` 均可直接运行）：
 
 ```bash
-sudo -i bao status                 # Initialized=true, Sealed=false 即为正常
+bao status                         # Initialized=true, Sealed=false 即为正常
 ```
 
 集群的 root token 保存在管理节点的 `files/pki/vault/init.json` 中，请参考 [使用方法](/docs/vault/usage) 开始使用；在 Grafana 中打开 **Vault Overview** 面板即可查看集群状态。

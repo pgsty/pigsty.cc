@@ -119,9 +119,13 @@ Pigsty 自 v4.0 起默认启用 etcd 的 RBAC（基于角色的访问控制）�
 
 **root 用户密码** 由 [`etcd_root_password`](/docs/etcd/param#etcd_root_password) 参数指定，默认值为 `Etcd.Root`。密码存储在 `/etc/etcd/etcd.pass` 文件中，权限为 `0640`（root 所有，etcd 组可读）。
 
-**在生产环境中，强烈建议修改默认密码**：
+**在生产环境中，强烈建议在全局配置（`all.vars`）中修改默认密码**：
 
 ```yaml
+all:
+  vars:
+    etcd_root_password: 'YourSecurePassword'  # 全局参数（级别 G），修改默认密码
+
 etcd:
   hosts:
     10.10.10.10: { etcd_seq: 1 }
@@ -129,7 +133,6 @@ etcd:
     10.10.10.12: { etcd_seq: 3 }
   vars:
     etcd_cluster: etcd
-    etcd_root_password: 'YourSecurePassword'  # 修改默认密码
 ```
 
 **客户端认证方式**：
@@ -142,6 +145,10 @@ export ETCDCTL_USER="root:$(cat /etc/etcd/etcd.pass)"
 etcdctl --user root:YourSecurePassword member list
 ```
 
+**Patroni 与 etcd 认证**：
+
+Patroni 使用 [`pg_etcd_password`](/docs/pgsql/param#pg_etcd_password) 作为连接 etcd 的密码。如果留空，Citus 使用 `pg_shard` 作为密码，其他模式使用 `pg_cluster`。在生产环境中，建议为每个 PostgreSQL 集群单独设置 etcd 密码。
+
 
 
 ------
@@ -150,39 +157,39 @@ etcdctl --user root:YourSecurePassword member list
 
 如果 etcd 集群的成员发生变化（添加或移除成员），我们需要刷新对 etcd 服务端点的引用。目前 Pigsty 中有以下几处 etcd 引用需要更新：
 
-| 配置位置           | 配置文件                           | 更新方式                           |
-|:---------------|:-------------------------------|:-------------------------------|
-| etcd 成员配置      | `/etc/etcd/etcd.conf`          | `./etcd.yml -t etcd_conf`      |
-| etcdctl 环境变量   | `/etc/profile.d/etcdctl.sh`    | `./etcd.yml -t etcd_config`    |
-| Patroni DCS 配置 | `/etc/patroni/patroni.yml`     | `./pgsql.yml -t pg_conf`       |
-| VIP-Manager 配置 | `/etc/default/vip-manager.yml` | `./pgsql.yml -t pg_vip_config` |
+| 配置位置            | 配置文件                                               | 更新方式                                                         |
+|:----------------|:---------------------------------------------------|:-------------------------------------------------------------|
+| etcd 成员配置与环境变量  | `/etc/etcd/etcd.conf`、`/etc/profile.d/etcdctl.sh`  | `./etcd.yml -l '<member-ip>' -t etcd_conf,etcd_launch` |
+| INFRA 客户端配置     | `/etc/profile.d/etcdctl.sh`、`/infra/conf/patronictl.yml` | `./infra.yml -t env_etcd,env_patroni`                        |
+| Patroni DCS 配置  | `/etc/patroni/patroni.yml`                         | `./pgsql.yml -t pg_conf,patroni_reload -e pg_reload=true`    |
+| VIP-Manager 配置  | `/etc/default/vip-manager.yml`                     | `./pgsql.yml -t pg_vip -e pg_reload=true`                                      |
 {.full-width .wide .expand}
 
-**刷新 etcd 成员配置文件**：
+**刷新现有 etcd 成员配置与客户端环境变量**：
+
+每次只操作一个现有成员。将 `<member-ip>` 替换为该成员在清单中的 IP。每次重启后，在已配置 etcd 凭据的节点上运行 `etcdctl endpoint health --cluster`，确认所有端点健康后再操作下一个成员。
 
 ```bash
-./etcd.yml -t etcd_conf                           # 刷新 /etc/etcd/etcd.conf
-ansible etcd -f 1 -b -a 'systemctl restart etcd'  # 可选：逐一重启 etcd 实例
+./etcd.yml -l '<member-ip>' -t etcd_conf,etcd_launch         # 刷新配置并重启这一个成员
+./etcd.yml -t etcd_conf                                      # 仅刷新 /etc/etcd/etcd.conf、etcd.pass、etcd.service 与 /etc/profile.d/etcdctl.sh
 ```
 
-**刷新 etcdctl 客户端环境变量**：
+**刷新 INFRA 节点客户端配置**：
 
 ```bash
-./etcd.yml -t etcd_config                         # 刷新 /etc/profile.d/etcdctl.sh
+./infra.yml -t env_etcd,env_patroni                          # 刷新 INFRA 节点的 /etc/profile.d/etcdctl.sh 与 /infra/conf/patronictl.yml
 ```
 
 **更新 Patroni DCS 端点配置**：
 
 ```bash
-./pgsql.yml -t pg_conf                            # 重新生成 patroni 配置
-ansible all -f 1 -b -a 'systemctl reload patroni' # 重新加载 patroni 配置
+./pgsql.yml -t pg_conf,patroni_reload -e pg_reload=true      # 重新生成并重载 patroni 配置
 ```
 
 **更新 VIP-Manager 端点配置**（仅当使用 PGSQL L2 VIP 时需要）：
 
 ```bash
-./pgsql.yml -t pg_vip_config                           # 重新生成 vip-manager 配置
-ansible all -f 1 -b -a 'systemctl restart vip-manager' # 重启 vip-manager
+./pgsql.yml -t pg_vip -e pg_reload=true                      # 重新生成并重启 vip-manager
 ```
 
 > [!NOTE] 提示

@@ -48,7 +48,7 @@ categories: [任务]
 |--------------------------------------------------|---------|--------------------------------|
 | [`pg_safeguard`](/docs/pgsql/param#pg_safeguard) | `false` | 防误删保险，设为 `true` 时剧本会中止执行       |
 | `pg_rm_data`                                     | `true`  | 是否移除 PostgreSQL 数据目录           |
-| `pg_rm_backup`                                   | `true`  | 是否移除 pgBackRest 备份数据（仅主库移除时生效） |
+| `pg_rm_backup`                                   | `true`  | 是否移除 pgBackRest 备份（主库删除 stanza；所有被移除实例均会清理本地备份目录与 `/etc/pgbackrest/{pgbackrest.conf,initial.done}`） |
 | `pg_rm_pkg`                                      | `true`  | 是否卸载 PostgreSQL 软件包            |
 
 这些参数允许你根据实际需求精确控制移除行为：
@@ -82,7 +82,7 @@ categories: [任务]
 ./pgsql.yml -l pg-meta            # 初始化集群 pg-meta
 ./pgsql.yml -l 10.10.10.13        # 初始化/添加实例 10.10.10.13
 ./pgsql.yml -l pg-test -t pg_service  # 刷新集群 pg-test 的服务
-./pgsql.yml -l pg-test -t pg_hba,pgbouncer_hba,pgbouncer_reload -e pg_reload=true  # 重载HBA规则
+./pgsql.yml -l pg-test -t pg_hba,pg_reload,pgbouncer_hba,pgbouncer_reload  # 重载 HBA 规则
 ```
 
 **包装脚本**
@@ -122,7 +122,8 @@ bin/pgsql-hba pg-test             # 重载 pg-test 的 pg/pgb HBA 规则
 # pg_bootstrap            : 引导 postgres 集群
 #   - pg_config           : 生成 postgres 配置
 #     - pg_conf           : 生成 patroni 配置
-#     - pg_key            : 生成服务端根密钥 (pg-getkey)
+#       - pg_etcd         : 在主库创建 etcd 专属用户与角色
+#     - pg_key            : 生成服务端根密钥（pg-getkey）
 #   - pg_cert             : 为 postgres 签发证书
 #     - pg_cert_private   : 检查 pg 私钥是否存在
 #     - pg_cert_issue     : 签发 pg 服务端证书
@@ -130,24 +131,33 @@ bin/pgsql-hba pg-test             # 重载 pg-test 的 pg/pgb HBA 规则
 #   - pg_launch           : 启动 patroni 主库与从库
 #     - pg_watchdog       : 授予 postgres watchdog 权限
 #     - pg_primary        : 启动 patroni/postgres 主库
+#       - pg_restart      : 引导后通过 patroni 重启主库（也可单独执行）
 #     - pg_init           : 使用角色/模板初始化 pg 集群
+#       - pg_init_exec    : 执行 pg-init 初始化脚本
 #     - pg_pass           : 将 .pgpass 文件写入 pg 主目录
 #     - pg_replica        : 启动 patroni/postgres 从库
+#     - pg_file           : 复制 pg_files（如许可证/密钥）到 PGDATA
 #     - pg_hba            : 生成 pg HBA 规则
-#     - patroni_reload    : 重新加载 patroni 配置
+#     - pg_param          : 将 pg_parameters 写入 postgresql.auto.conf
+#     - pg_reload         : 重新加载 PostgreSQL 配置（pg_reload=true 时生效）
+#     - patroni_reload    : 重新加载 patroni 配置（pg_reload=true 时生效）
 #     - pg_patroni        : 必要时暂停或移除 patroni
 #
 # pg_provision            : 创建 postgres 业务用户与数据库
 #   - pg_user             : 创建 postgres 业务用户
+#     - pg_user_validate  : 校验用户定义
+#     - pg_user_drop      : 删除 state=absent 的用户
 #     - pg_user_config    : 渲染创建用户的 sql
 #     - pg_user_create    : 在 postgres 上创建用户
 #   - pg_db               : 创建 postgres 业务数据库
-#     - pg_db_drop        : 删除数据库（state=absent/recreate时）
+#     - pg_db_drop        : 删除数据库（state=absent/recreate 时）
 #     - pg_db_config      : 渲染创建数据库的 sql
 #     - pg_db_create      : 在 postgres 上创建数据库
+#     - pg_db_baseline    : 应用数据库基线 SQL
 #
 # pg_backup               : 初始化 postgres PITR 备份
 #   - pgbackrest          : 配置 pgbackrest 备份
+#     - pgbackrest_dir    : 创建 /etc/pgbackrest 目录
 #     - pgbackrest_config : 生成 pgbackrest 配置
 #     - pgbackrest_init   : 初始化 pgbackrest 仓库
 #     - pgbackrest_backup : 引导后进行初始备份
@@ -161,6 +171,7 @@ bin/pgsql-hba pg-test             # 重载 pg-test 的 pg/pgb HBA 规则
 #       - pgbouncer_hba   : 生成 pgbouncer hba 配置
 #       - pgbouncer_user  : 生成 pgbouncer 用户列表
 #     - pgbouncer_launch  : 启动 pgbouncer 服务
+#       - pgbouncer_restart : 重启 pgbouncer 服务（包含在每次 launch 中）
 #     - pgbouncer_reload  : 重载 pgbouncer 配置
 #   - pg_vip              : 使用 vip-manager 绑定 VIP 到主库
 #     - pg_vip_config     : 生成 vip-manager 配置
@@ -172,7 +183,9 @@ bin/pgsql-hba pg-test             # 重载 pg-test 的 pg/pgb HBA 规则
 #     - pg_service_config : 为 pg 服务生成本地 haproxy 配置
 #     - pg_service_reload : 使用 haproxy 暴露 postgres 服务
 #
-# pg_monitor              : 设置 pgsql 监控并注册到基础设施
+# pg_done                 : 打印部署摘要
+#
+# monitor                 : 设置 pgsql 监控并注册到基础设施
 #   - pg_exporter         : 配置并启动 pg_exporter
 #   - pgbouncer_exporter  : 配置并启动 pgbouncer_exporter
 #   - pgbackrest_exporter : 配置并启动 pgbackrest_exporter
@@ -192,7 +205,7 @@ bin/pgsql-hba pg-test             # 重载 pg-test 的 pg/pgb HBA 规则
 **注意事项**
 
 * 单独针对某一集群从库执行此剧本时，用户应当确保 **集群主库已经完成初始化！**
-* 扩容完成后，您需要 [重载服务](/docs/pgsql/admin/cluster#刷新服务)，包装脚本 `bin/pgsql-add` 会自动对已有成员执行 `-t pg_service`。默认 HBA 规则按 `intra` 等地址段授权，无需刷新；若自定义规则使用 `addr: cluster`，还需手工 [重载HBA](/docs/pgsql/admin/cluster#刷新hba)。
+* 扩容完成后，您需要 [重载服务](/docs/pgsql/admin/cluster#刷新服务)，包装脚本 `bin/pgsql-add` 会自动对已有成员执行 `-t pg_service`。如需在集群全部成员之间补齐 DBSU SSH 免密互信，请额外执行 `./pgsql.yml -l <cls> -t pg_ssh`。默认 HBA 规则按 `intra` 等地址段授权，无需刷新；若自定义规则使用 `addr: cluster`，还需手工 [重载HBA](/docs/pgsql/admin/cluster#刷新hba)。
 
 集群扩容时，如果 Patroni 拉起从库的时间过长，Ansible 剧本可能会因为超时而中止：
 * 典型错误信息为：`wait for postgres/patroni replica` 任务执行很长时间后中止
@@ -226,7 +239,7 @@ bin/pgsql-hba pg-test             # 重载 pg-test 的 pg/pgb HBA 规则
 ./pgsql-rm.yml -l pg-test          # 移除集群 pg-test
     -e pg_safeguard=false          # 防误删保险，默认关闭，开启时需强制覆盖
     -e pg_rm_data=true             # 是否一并移除 PostgreSQL 数据目录，默认移除
-    -e pg_rm_backup=true           # 是否一并移除 pgBackRest 备份（仅主库），默认移除
+    -e pg_rm_backup=true           # 是否一并移除 pgBackRest 备份（主库删 stanza；所有移除实例清本地备份目录与配置），默认移除
     -e pg_rm_pkg=true              # 是否卸载 PostgreSQL 软件包，默认卸载
 ```
 
@@ -242,34 +255,38 @@ bin/pgsql-rm pg-test 10.10.10.13   # 从集群 pg-test 移除实例 10.10.10.13
 本剧本包含以下子任务：
 
 ```yaml
-# pg_safeguard           : 如果 pg_safeguard 启用则中止执行
+# pg-id (always)           : 校验待移除实例的集群与身份标识
+# pg_safeguard (always)    : 如果 pg_safeguard 启用则中止执行
 #
-# pg_monitor             : 从监控系统移除注册
-#   - pg_deregister      : 从基础设施移除 pg 监控目标
-#     - rm_metrics       : 从 VictoriaMetrics 目标目录移除监控目标
-#     - rm_ds            : 从 grafana 移除数据源
-#     - rm_logs          : 从 vector 移除日志目标
-#   - pg_exporter        : 移除 pg_exporter
-#   - pgbouncer_exporter : 移除 pgbouncer_exporter
-#   - pgbackrest_exporter: 移除 pgbackrest_exporter
+# pg_monitor               : 从监控系统移除注册
+#   - pg_deregister        : 从基础设施移除 pg 监控目标
+#     - rm_metrics         : 从 VictoriaMetrics 目标目录移除监控目标
+#     - rm_ds              : 从 grafana 移除数据源
+#   - pg_exporter          : 移除 pg_exporter
+#   - pgbouncer_exporter   : 移除 pgbouncer_exporter
+#   - pgbackrest_exporter  : 移除 pgbackrest_exporter
 #
-# pg_access              : 移除 pg 服务访问层
-#   - dns                : 移除 pg DNS 记录
-#   - vip                : 移除 vip-manager
-#   - pg_service         : 从 haproxy 移除 pg 服务
-#   - pgbouncer          : 移除 pgbouncer 连接中间件
+# pg_access                : 移除 pg 服务访问层
+#   - dns / rm_dns         : 移除 pg DNS 记录
+#   - vip                  : 移除 vip-manager
+#   - pg_service / haproxy : 从 haproxy 移除 pg 服务
+#   - pgbouncer            : 移除 pgbouncer 连接中间件
 #
-# pg_crontab             : 移除 postgres dbsu 定时任务
+# pg_crontab               : 移除 postgres dbsu 定时任务
 #
-# postgres               : 移除 postgres 实例
-#   - pg_replica         : 移除所有从库
-#   - pg_primary         : 移除主库
-#   - pg_meta            : 从 etcd 移除元数据
+# pg_bootstrap             : 移除 postgres 实例
+#   - postgres / patroni   : 停止 Patroni 与 PostgreSQL
+#     - pg_replica         : 移除所有从库
+#     - pg_primary         : 移除主库
+#     - pg_meta            : 从 etcd 移除元数据
 #
-# pg_backup              : 移除备份仓库（使用 pg_rm_backup=false 禁用）
-# pg_data                : 移除 postgres 数据（使用 pg_rm_data=false 禁用）
-# pg_pkg                 : 卸载 pg 软件包（默认启用；使用 pg_rm_pkg=false 禁用）
-#   - pg_ext             : 单独卸载 postgres 扩展
+# pg_backup                : 移除备份仓库（使用 pg_rm_backup=false 禁用）
+#   - pgbackrest           : 删除 pgBackRest stanza（仅主库）及本地备份目录与配置
+# pg_data                  : 移除 postgres 数据（使用 pg_rm_data=false 禁用）
+# pg_pkg                   : 卸载 pg 软件包（默认启用；使用 pg_rm_pkg=false 禁用）
+#   - pg_ext               : 单独卸载 postgres 扩展
+#
+# rm_logs                  : 从 vector 移除日志目标（同时归属 pg_monitor / pg_deregister）
 ```
 
 **以下管理任务使用到了此剧本**

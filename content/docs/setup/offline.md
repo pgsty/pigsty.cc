@@ -138,6 +138,8 @@ sha256sum /var/tmp/pkg.tgz
 
 **校验自建归档。** v4.7.0 的 `cache_info` 为管理节点输出目录中的每个 `*.tgz` 计算 SHA-256，写入 `SHA256SUMS` 和内容相同的普通文件 `checksums`。在该目录运行 `sha256sum -c SHA256SUMS`，macOS 可用 `shasum -a 256 -c SHA256SUMS`。如果只传输一个包并改名为 `/var/tmp/pkg.tgz`，在目标节点运行 `sha256sum /var/tmp/pkg.tgz`，与清单中原文件名对应的摘要核对。
 
+若重新生成了源码包或替换了任何平台包，先把整套归档放入同一输出目录，再用原构建清单运行 `./cache.yml -i <inventory> -t cache_info --skip-tags always`。该命令跳过构建节点的信息采集，在管理节点重算摘要。最后执行 `sha256sum -c SHA256SUMS`。
+
 `cache_create` 在目标仓库原地清理旧包。打包单个 DEB 主仓库时，它为 `gpg-agent` 保留 `pinentry-curses`，裁掉未被其他包或清单请求使用的备用前端及其独占依赖。多仓库打包保留全部前端。单独运行 `-t cache_tgz` 会按仓库现状打包，通过 `gzip -t` 后替换归档。
 
 我们也提供 [**付费服务**](/docs/about/service/)，按指定 Linux 基线制作并验证离线软件包，参考价格为 **¥300**，具体范围与报价请联系确认。

@@ -23,6 +23,7 @@ REDIS 模块提供了两个剧本，用于部署/移除 Redis 集群/节点/实�
 用于部署 Redis 的 [`redis.yml`](https://github.com/pgsty/pigsty/blob/main/redis.yml) 剧本包含以下子任务：
 
 ```bash
+redis-id          : 校验并推导身份参数（always）
 redis_node        : 初始化redis节点
   - redis_install : 按 `redis_type` 安装 Redis 或 Valkey，并安装 `redis-exporter`
   - redis_user    : 创建操作系统用户 redis
@@ -34,7 +35,7 @@ redis_exporter    : 配置 redis_exporter 监控
 redis_instance    : 初始化并重启redis集群/节点/实例
   - redis_config  : 生成redis实例配置
   - redis_launch  : 启动redis实例
-redis_register    : 将redis注册到基础设施中
+redis_register    : 将redis注册到基础设施中（别名 register）
   - add_metrics   : 将redis监控目标注册到 VictoriaMetrics
   - add_logs      : 将redis日志注册到 Vector
 redis-ha          : 配置redis哨兵（仅sentinel模式）
@@ -148,7 +149,7 @@ redis-join        : 组建redis原生集群（仅cluster模式）
 
 > **提示**：如果只想更新配置而不想重启所有实例，可以使用 `-t redis_config` 仅渲染配置，然后手动重启需要的实例。
 
-Redis/Valkey 采用 `Type=notify`。实例启动时 systemd 最多等待 `1800s` 收到就绪通知，以覆盖大型 RDB/AOF 加载与恢复；
+Redis/Valkey 采用 `Type=notify`。实例启动时 systemd 最多等待 `1800s` 收到就绪通知，以覆盖大型 RDB/AOF 加载与恢复；如果启动超时，应优先检查实例日志、数据规模、磁盘 I/O 与内存，不要仅因超时就直接删除数据或强行停机。
 
 
 
@@ -159,8 +160,9 @@ Redis/Valkey 采用 `Type=notify`。实例启动时 systemd 最多等待 `1800s`
 用于移除 Redis 的 [`redis-rm.yml`](https://github.com/pgsty/pigsty/blob/main/redis-rm.yml) 剧本包含以下子任务：
 
 ```bash
-redis_safeguard  : 安全检查，当 redis_safeguard=true 时拒绝执行
-redis_deregister : 从监控系统移除注册信息
+redis-id         : 校验移除身份参数（always）
+redis_safeguard  : 安全检查，当 redis_safeguard=true 时拒绝执行（always）
+redis_deregister : 从监控系统移除注册信息（别名 deregister）
   - rm_metrics   : 删除 /infra/targets/redis/*.yml
   - rm_logs      : 撤销 /etc/vector/redis.yaml
 redis_exporter   : 停止并禁用 redis_exporter

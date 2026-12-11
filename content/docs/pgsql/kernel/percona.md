@@ -9,7 +9,7 @@ categories: [概念]
 
 [Percona Postgres](https://www.percona.com/postgresql/software/postgresql-distribution) 是一个带有 [`pg_tde`](https://docs.percona.com/pg-tde/index.html)（透明数据加密）扩展的补丁 Postgres 内核。
 
-`fork/pgtde` 默认安装 Percona Server for PostgreSQL 19.0.1（PG19，`pg_tde` 2.3）。需要 PG18 时使用 `./configure -c fork/pgtde -v 18`；在 EL8 上请选择 PG18。内核与 contrib 安装在 `/usr/pgtde-$v`，模板通过 `pgsql` 仓库获取配套包。
+`fork/pgtde` 默认安装 Percona Server for PostgreSQL 19.0.1（PG19，`pg_tde` 2.3）。需要 PG18 时使用 `./configure -c fork/pgtde -v 18`，在 EL8 上请选择 PG18。EL10 和 Debian 13 的 PG18 包对应 Percona Server for PostgreSQL 18.7.1。内核与 contrib 安装在 `/usr/pgtde-$v`，模板通过 `pgsql` 仓库获取配套包。 [**完整版本字符串**](/docs/pgsql/kernel/#percona) · [**pg_tde 2.3 中文手册**](https://doc.pg.center/pg_tde/zh/v2.3/)
 
 - [Percona 透明数据加密（TDE）性能测试](https://andreas.scherbaum.la/post/2025-06-30_performance-test-for-percona-transparent-data-encryption-tde/)
 
@@ -52,7 +52,7 @@ pg-meta:
         schemas: [pigsty]
         extensions: [ vector, postgis, pg_tde ,pgaudit, { name: pg_stat_monitor, schema: monitor } ]
     pg_hba_rules:
-      - { user: dbuser_view , db: all ,addr: infra ,auth: pwd ,title: 'allow grafana dashboard access cmdb from infra nodes' }
+      - { user: all ,db: all ,addr: intra ,auth: pwd ,title: 'everyone intranet access with password' ,order: 800 }
     pg_crontab: [ '00 01 * * * /pg/bin/pg-backup full' ] # 每天凌晨 1 点进行全量备份
 
     # Percona PostgreSQL TDE 内核设置
@@ -68,7 +68,7 @@ pg-meta:
 
 ## 可用扩展
 
-下表为早期 PG18 包的示例。请在目标实例 [**查询当前版本**](/docs/pgsql/kernel/#版本)。
+下表为早期 PG18 包的示例。请在目标实例 [**查询当前版本**](/docs/pgsql/kernel/#extensions)。
 
 | 扩展名                                                                 | 版本号     | 说明                                                                                                                                                                                                                                                        |
 |:--------------------------------------------------------------------|:--------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

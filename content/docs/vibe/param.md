@@ -26,12 +26,12 @@ VIBE 模块共有 **18** 个参数，分为：
 | [`code_enabled`](#code_enabled)         |   `bool`   | `C` | `true`                      | 启用 Code-Server    |
 | [`code_port`](#code_port)               |   `port`   | `C` | `8443`                      | Code-Server 端口    |
 | [`code_data`](#code_data)               |   `path`   | `C` | `/data/code`                | Code-Server 数据目录  |
-| [`code_password`](#code_password)       |  `string`  | `C` | `Vibe.Coding`               | Code-Server 密码    |
+| [`code_password`](#code_password)       | `password` | `C` | `Vibe.Coding`               | Code-Server 密码    |
 | [`code_gallery`](#code_gallery)         |   `enum`   | `C` | `openvsx`                   | 扩展市场              |
 | [`jupyter_enabled`](#jupyter_enabled)   |   `bool`   | `C` | `false`                     | 启用 JupyterLab     |
 | [`jupyter_port`](#jupyter_port)         |   `port`   | `C` | `8888`                      | JupyterLab 端口     |
 | [`jupyter_data`](#jupyter_data)         |   `path`   | `C` | `/data/jupyter`             | JupyterLab 数据目录   |
-| [`jupyter_password`](#jupyter_password) |  `string`  | `C` | `Vibe.Coding`               | JupyterLab Token  |
+| [`jupyter_password`](#jupyter_password) | `password` | `C` | `Vibe.Coding`               | JupyterLab Token  |
 | [`jupyter_venv`](#jupyter_venv)         |   `path`   | `C` | `/data/venv`                | Python venv 路径    |
 | [`nodejs_enabled`](#nodejs_enabled)     |   `bool`   | `C` | `true`                      | 启用 Node.js        |
 | [`nodejs_registry`](#nodejs_registry)   |   `url`    | `C` | `''`                        | npm 镜像地址          |
@@ -100,7 +100,7 @@ codex_enabled: true
 
 ### `code_password`
 
-登录密码，默认值为 `Vibe.Coding`，生产环境必须修改。
+登录密码，类型 `password`，默认值为 `Vibe.Coding`，生产环境必须修改。配置文件以 `0600` 权限写入，渲染任务启用 `no_log: true`。
 
 ### `code_gallery`
 
@@ -126,11 +126,11 @@ codex_enabled: true
 
 ### `jupyter_password`
 
-访问 Token，默认值为 `Vibe.Coding`，写入 `c.IdentityProvider.token`。
+访问 Token，类型 `password`，默认值为 `Vibe.Coding`，写入 `c.IdentityProvider.token`（配置文件权限 `0600`，渲染任务启用 `no_log: true`）。
 
 ### `jupyter_venv`
 
-JupyterLab 使用的 Python venv 路径，默认值为 `/data/venv`。若 `<jupyter_venv>/bin/python` 不存在，`jupyter_install` 任务会自动调用 `uv venv` 创建虚拟环境，并在 `<jupyter_venv>/bin/jupyter` 不存在时自动安装 `jupyterlab` 与 `ipykernel`。
+JupyterLab 使用的 Python venv 路径，默认值为 `/data/venv`。`jupyter_install` 会自动安装 `uv` 软件包，并在 `<jupyter_venv>/bin/python` 不存在时调用 `uv venv` 创建虚拟环境、在 `<jupyter_venv>/bin/jupyter` 不存在时安装 `jupyterlab` 与 `ipykernel`。
 
 --------
 
@@ -163,7 +163,7 @@ Claude Code 与 Codex CLI 均由各自的独立任务通过原生系统包安装
 
 ### `claude_env`
 
-额外环境变量，非破坏性合并至 `~/.claude/settings.json` 的 `env` 字典（优先级高于受管默认项，且保留文件中已有的其他用户自定义键）。
+额外环境变量，非破坏性合并至 `~/.claude/settings.json` 的 `env` 字典（优先级高于受管默认项，且保留文件中已有的其他用户自定义键）。将任一键的值设为 `null` 可从渲染后的 `env` 块中剔除该键。
 
 默认设置 `DISABLE_TELEMETRY=1` 和 `DISABLE_ERROR_REPORTING=1`，关闭厂商遥测与错误上报。仅当清单的 `infra` 组包含主机时，才添加下列用于本地 VictoriaMetrics 和 VictoriaLogs 的 OpenTelemetry 默认项。`claude_env` 的显式设置优先。
 

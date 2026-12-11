@@ -9,7 +9,7 @@ categories: [概念]
 
 [OrioleDB](https://orioledb.com/) 是一个 PostgreSQL 存储引擎扩展，支持将数据存储在 S3。其 MVCC 使用 UNDO 日志保存旧版本，减少主存储中的膨胀，并通过 64 位事务 ID 避免传统 XID 环绕问题；实现细节见 [**OrioleDB 上游说明**](https://github.com/orioledb/orioledb)。
 
-OrioleDB 当前在 Pigsty 中支持 PostgreSQL 16、17、18 三个兼容系，当前 PG18 包基线版本为 OrioleDB `1.10.3`（基于 PostgreSQL `18.6`）。
+EL10 和 Debian 13 的三个内核包均使用 OrioleDB 1.10.3。`orioledb-16`、`orioledb-17` 和 `orioledb-18` 的 PostgreSQL 基线分别为 16.15、17.11 和 18.6。 [**完整版本字符串**](/docs/pgsql/kernel/#orioledb) · [**OrioleDB 1.10 中文手册**](https://doc.pg.center/orioledb/zh/v1.10/)
 
 您可以使用 Pigsty 将 OrioleDB 作为 RDS 运行。`pg_mode` 仍使用 `oriole` 选择 `/usr/oriole-$v` 安装路径，
 `orioledb` 包别名会按 `pg_version` 解析为版本化内核包，例如 `orioledb-16`、`orioledb-17`、`orioledb-18`。
@@ -27,7 +27,7 @@ curl -fsSL https://repo.pigsty.io/get | bash -s {{< param version >}}; cd ~/pigs
 ./deploy.yml               # 使用 OrioleDB 安装 Pigsty
 ```
 
-对于生产部署，请确保在运行 `install` 剧本之前修改 `pigsty.yml` 配置中的密码参数。
+对于生产部署，请确保在运行 `deploy.yml` 剧本之前修改 `pigsty.yml` 配置中的密码参数。
 
 
 
@@ -47,7 +47,7 @@ pg-meta:
     pg_databases:
       - {name: meta ,baseline: cmdb.sql ,comment: pigsty meta database ,schemas: [pigsty], extensions: [orioledb]}
     pg_hba_rules:
-      - {user: dbuser_view , db: all ,addr: infra ,auth: pwd ,title: 'allow grafana dashboard access cmdb from infra nodes'}
+      - { user: all ,db: all ,addr: intra ,auth: pwd ,title: 'everyone intranet access with password' ,order: 800 }
     pg_crontab: [ '00 01 * * * /pg/bin/pg-backup full' ] # 每天凌晨 1 点进行全量备份
 
     # OrioleDB 临时设置
@@ -114,7 +114,7 @@ ALTER TABLE pgbench_tellers_o RENAME TO pgbench_tellers;
 
 ## 可用扩展
 
-以下列出部分非 Contrib 扩展供参考；实际可用性与版本请在目标实例上 [**查询确认**](/docs/pgsql/kernel/#版本)。
+以下列出部分非 Contrib 扩展供参考；实际可用性与版本请在目标实例上 [**查询确认**](/docs/pgsql/kernel/#extensions)。
 
 | 扩展名                         | 版本号   | 说明                                                   |
 |:----------------------------|:------|:-----------------------------------------------------|

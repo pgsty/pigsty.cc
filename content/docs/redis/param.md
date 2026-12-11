@@ -30,7 +30,7 @@ REDIS 模块的参数列表，共有 **22** 个参数，分为两个部分：
 | [`redis_exporter_enabled`](#redis_exporter_enabled) |   `bool`   |  `C`  | Redis Exporter 是否启用？                   |
 | [`redis_exporter_port`](#redis_exporter_port)       |   `port`   |  `C`  | Redis Exporter 监听端口                    |
 | [`redis_exporter_options`](#redis_exporter_options) |  `string`  | `C/I` | Redis Exporter 命令参数                    |
-| [`redis_type`](#redis_type)                         |   `enum`   | `G/C` | 服务端引擎：`redis`（默认）或 `valkey`            |
+| [`redis_type`](#redis_type)                         |   `enum`   |  `C`  | 服务端引擎：`redis`（默认）或 `valkey`            |
 | [`redis_mode`](#redis_mode)                         |   `enum`   |  `C`  | Redis 集群模式：sentinel，cluster，standalone |
 | [`redis_conf`](#redis_conf)                         |  `string`  |  `C`  | Redis 配置文件模板，sentinel 除外               |
 | [`redis_bind_address`](#redis_bind_address)         |    `ip`    |  `C`  | Redis 监听地址，默认值 `0.0.0.0`，留空则绑定主机 IP    |
@@ -213,7 +213,7 @@ Redis Exporter 监听端口，默认值为：`9121`
 
 ### `redis_type`
 
-参数名称：`redis_type`，类型：`enum`，层次：`G/C`
+参数名称：`redis_type`，类型：`enum`，层次：`C`
 
 选择 REDIS 模块使用的服务端实现，允许值为 `redis` 与 `valkey`，默认 `redis`。
 
@@ -312,7 +312,7 @@ Redis 内存回收策略，默认值：`allkeys-lru`，
 
 ### `redis_password`
 
-参数名称： `redis_password`， 类型： `password`， 层次：`C/N`
+参数名称： `redis_password`， 类型： `password`， 层次：`C`
 
 Redis 密码，空字符串将禁用密码，这是默认行为。
 

@@ -44,7 +44,7 @@ pig repo update                         # 使用 apt / dnf 更新本地仓库缓
 # 您可以使用以下命令管理 infra 仓库：
 pig repo add infra -u       # 添加仓库文件，并更新缓存
 pig repo add infra -ru      # 删除所有现有仓库，添加仓库并创建缓存
-pig repo set infra          # = pigsty repo add infra -ru
+pig repo set infra          # = pig repo add infra -ru
 
 pig repo add all            # 将 infra、node、pgsql 仓库添加到您的系统
 pig repo set all            # 删除现有仓库，添加上述仓库并更新缓存
@@ -122,7 +122,7 @@ name=Pigsty Infra for $basearch
 baseurl=https://repo.pigsty.io/yum/infra/$basearch
 skip_if_unavailable = 1
 enabled = 1
-priority = 1
+priority = 20
 gpgcheck = 1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-pigsty
 module_hotfixes=1
@@ -144,7 +144,7 @@ name=Pigsty Infra for $basearch
 baseurl=https://repo.pigsty.cc/yum/infra/$basearch
 skip_if_unavailable = 1
 enabled = 1
-priority = 1
+priority = 20
 gpgcheck = 1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-pigsty
 module_hotfixes=1
@@ -162,10 +162,30 @@ name=Pigsty Infra for $basearch
 baseurl=https://repo.pigsty.io/yum/infra/$basearch
 skip_if_unavailable = 1
 enabled = 1
-priority = 1
+priority = 20
 gpgcheck = 0
 module_hotfixes=1
 EOF
 
 sudo yum makecache;
 ```
+
+
+---------
+
+## 内容
+
+有关 Infra 仓库中所有可用软件包的详细列表，请参考 [**软件包列表**](/docs/repo/infra/list/)。
+
+有关变更日志和发布历史，请参考 [**发布日志**](/docs/repo/infra/log/)。
+
+
+---------
+
+## 来源
+
+此仓库的构建脚本与源代码在 GitHub 上开源：
+
+- https://github.com/pgsty/infra-pkg
+
+如果您的平台不受支持，也可以自行从源代码构建软件包。

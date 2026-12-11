@@ -1,7 +1,7 @@
 ---
 title: pgEdge
 weight: 2116
-description: 在 Pigsty 中使用 pgEdge（PG15~18）内核，借助 Spock 多主逻辑复制构建面向边缘场景的分布式 PostgreSQL。
+description: 在 Pigsty 中使用 pgEdge 内核，借助 Spock 多主逻辑复制构建面向边缘场景的分布式 PostgreSQL。
 icon: fa-solid fa-network-wired
 module: [PGSQL]
 categories: [概念]
@@ -16,12 +16,12 @@ categories: [概念]
 
 Pigsty 通过 `pg_mode: pgedge` 接入 pgEdge，并用标准 PG 集群编排流程交付其核心组件：
 
-- `pgedge`：PG15、PG16、PG17、PG18 兼容内核，模板默认使用 PG18
+- `fork/pgedge` 模板支持 PG15–18，默认使用 PG18。
 - [`spock`](/ext/e/spock/)：多主（active-active）逻辑复制
 - [`snowflake`](/ext/e/snowflake/)：分布式唯一序列
 - [`lolor`](/ext/e/lolor/)：大对象逻辑复制兼容层
 
-当前 Pigsty 仓库中提供 `pgedge-15`、`pgedge-16`、`pgedge-17`、`pgedge-18` 四个版本化内核包，模板默认使用 `pg_version: 18`。
+EL10 和 Debian 13 的仓库提供从 `pgedge-15` 到 `pgedge-19` 的五个内核包，SQL 产品标签均为 `pgEdge 5.0.15`，对应捆绑的 Spock 版本。 [**完整版本字符串**](/docs/pgsql/kernel/#pgedge) · [**Spock 5.0.15 中文手册**](https://doc.pg.center/pgedge/zh/v5.0/)
 `spock`、`snowflake` 与 `lolor` 的控制文件、SQL 文件和动态库随 `pgedge-$v` 内核包一起交付，不再作为独立 `pg_extensions` 包安装项。
 对客户端来说，pgEdge 仍然是 PostgreSQL 线缆协议，`psql`、JDBC/ODBC、DBeaver 等工具都可以直接接入。
 
@@ -40,7 +40,7 @@ Pigsty 提供的是“先验证单节点内核，再扩展到多节点复制拓�
 ./deploy.yml
 ```
 
-模板默认在 `meta` 数据库预装 `spock`、`snowflake`、`lolor`（当前 PG18 包基线为 `pgedge-18` `18.6-3PGSTY`，内置 `Spock 5.0.13`）。部署完成后可用以下命令核对版本和扩展：
+模板默认在 `meta` 数据库预装 `spock`、`snowflake`、`lolor`。EL10 和 Debian 13 的 `pgedge-18` 基于 PostgreSQL 18.7，包修订为 `2PGSTY`。部署完成后可用以下命令核对版本和扩展：
 
 ```bash
 psql -d meta -c "SELECT version();"
@@ -127,11 +127,11 @@ CREATE EXTENSION IF NOT EXISTS lolor;
 
 ## 可用扩展
 
-以下列出部分非 Contrib 扩展供参考；实际可用性与版本请在目标实例上 [**查询确认**](/docs/pgsql/kernel/#版本)。
+PG18 的 `pgedge-18` 包捆绑以下三个扩展。可在目标数据库 [**查询已安装的扩展版本**](/docs/pgsql/kernel/#extensions)。
 
 | 扩展名                           | 版本号      | 说明                                            |
 |:------------------------------|:---------|:----------------------------------------------|
-| [lolor](/ext/e/lolor)         | `1.2.2`  | Large Objects support for logical replication |
-| [snowflake](/ext/e/snowflake) | `2.5.0`  | Snowflake style IDs for PostgreSQL            |
-| [spock](/ext/e/spock)         | `5.0.10` | PostgreSQL Logical Replication                |
+| [lolor](/ext/e/lolor)         | `1.2.3`  | Large Objects support for logical replication |
+| [snowflake](/ext/e/snowflake) | `2.6.1`  | Snowflake style IDs for PostgreSQL            |
+| [spock](/ext/e/spock)         | `5.0.15` | PostgreSQL Logical Replication                |
 {.full-width}

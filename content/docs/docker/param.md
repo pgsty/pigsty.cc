@@ -15,15 +15,15 @@ DOCKER 模块提供了 9 个配置参数。
 
 | 参数                                                    |     类型     |    级别    | 说明                                         |
 |:------------------------------------------------------|:----------:|:--------:|:-------------------------------------------|
-| [`docker_enabled`](#docker_enabled)                   |   `bool`   | `G/C/I`  | 在当前节点上启用 Docker？默认不启用                      |
+| [`docker_enabled`](#docker_enabled)                   |   `bool`   |   `C`    | 在当前节点上启用 Docker？默认不启用                      |
 | [`docker_data`](#docker_data)                         |   `path`   | `G/C/I`  | Docker 数据目录，默认为 `/data/docker`             |
-| [`docker_storage_driver`](#docker_storage_driver)     |   `enum`   | `G/C/I`  | Docker 存储驱动，默认为 `overlay2`                 |
-| [`docker_cgroups_driver`](#docker_cgroups_driver)     |   `enum`   | `G/C/I`  | Docker CGroup 文件系统驱动：cgroupfs,systemd      |
-| [`docker_firewall_backend`](#docker_firewall_backend) | `enum` | `C` | Docker 防火墙后端，默认为 `auto` |
-| [`docker_registry_mirrors`](#docker_registry_mirrors) | `string[]` | `G/C/I`  | Docker 仓库镜像列表                              |
+| [`docker_storage_driver`](#docker_storage_driver)     |   `enum`   |   `C`    | Docker 存储驱动，默认为 `overlay2`                 |
+| [`docker_cgroups_driver`](#docker_cgroups_driver)     |   `enum`   |   `C`    | Docker CGroup 文件系统驱动：cgroupfs,systemd      |
+| [`docker_firewall_backend`](#docker_firewall_backend) |   `enum`   |   `C`    | Docker 防火墙后端，默认为 `auto`                     |
+| [`docker_registry_mirrors`](#docker_registry_mirrors) | `string[]` |   `C`    | Docker 仓库镜像列表                              |
 | [`docker_exporter_port`](#docker_exporter_port)       |   `port`   |   `G`    | Docker 监控指标导出端口，默认为 `9323`                 |
-| [`docker_image`](#docker_image)                       | `string[]` | `G/C/I`  | Docker 待拉取的镜像列表，默认为空列表                     |
-| [`docker_image_cache`](#docker_image_cache)           |   `path`   | `G/C/I`  | Docker 待导入的镜像压缩包路径，默认为 `/tmp/docker/*.tgz` |
+| [`docker_image`](#docker_image)                       | `string[]` |   `C`    | Docker 待拉取的镜像列表，默认为空列表                     |
+| [`docker_image_cache`](#docker_image_cache)           |   `path`   |   `C`    | Docker 待导入的镜像压缩包路径，默认为 `/tmp/docker/*.tgz` |
 {.full-width .wide .expand}
 
 
@@ -48,7 +48,7 @@ docker_image_cache: /tmp/docker/*.tgz # Docker 镜像缓存 tarball 匹配模式
 
 ### `docker_enabled`
 
-参数名称： `docker_enabled`， 类型： `bool`， 层次：`G/C/I`
+参数名称： `docker_enabled`， 类型： `bool`， 层次：`C`
 
 是否在当前节点启用 Docker？默认为： `false`，即不启用。
 
@@ -68,7 +68,7 @@ Docker 数据目录，默认为 `/data/docker`。
 
 ### `docker_storage_driver`
 
-参数名称： `docker_storage_driver`， 类型： `enum`， 层次：`G/C/I`
+参数名称： `docker_storage_driver`， 类型： `enum`， 层次：`C`
 
 Docker 存储驱动，默认为 `overlay2`。
 
@@ -87,7 +87,7 @@ Docker 存储驱动，默认为 `overlay2`。
 
 ### `docker_cgroups_driver`
 
-参数名称： `docker_cgroups_driver`， 类型： `enum`， 层次：`G/C/I`
+参数名称： `docker_cgroups_driver`， 类型： `enum`， 层次：`C`
 
 Docker 使用的 CGroup FS 驱动，可以是 `cgroupfs` 或 `systemd`，默认值为： `systemd`
 
@@ -97,6 +97,8 @@ Docker 使用的 CGroup FS 驱动，可以是 `cgroupfs` 或 `systemd`，默认�
 
 ### `docker_firewall_backend`
 
+参数名称： `docker_firewall_backend`， 类型： `enum`， 层次：`C`
+
 集群级枚举参数，默认 `auto`。在 EL 10 及以上选择 `nftables`，其他平台使用 Docker 引擎的默认后端。显式指定 `iptables` 或 `nftables` 需要 Docker Engine 29 及以上版本。`none` 或空字符串让引擎自行选择。
 
 使用 `nftables` 时，角色将 IPv4 转发设置写入 `/etc/sysctl.d/99-z-pigsty-docker.conf`。启动时若发现旧版 Docker 留下的默认 `FORWARD DROP` 策略，且转发链只有通往空白或仅含 `RETURN` 的 `DOCKER-USER` 链的跳转，角色会将策略恢复为 `ACCEPT`。双栈网桥还需在宿主机启用 IPv6 转发。已有自定义 `DOCKER-USER` 规则的主机可先设置 `none`，待规则迁移后再切换。
@@ -104,7 +106,7 @@ Docker 使用的 CGroup FS 驱动，可以是 `cgroupfs` 或 `systemd`，默认�
 
 ### `docker_registry_mirrors`
 
-参数名称： `docker_registry_mirrors`， 类型： `string[]`， 层次：`G/C/I`
+参数名称： `docker_registry_mirrors`， 类型： `string[]`， 层次：`C`
 
 Docker 镜像仓库加速地址列表，默认值为：`[]` 空数组。
 
@@ -138,7 +140,7 @@ Docker 守护进程会在此端口暴露 Prometheus 格式的监控指标，供�
 
 ### `docker_image`
 
-参数名称： `docker_image`， 类型： `string[]`， 层次：`G/C/I`
+参数名称： `docker_image`， 类型： `string[]`， 层次：`C`
 
 Docker 待拉取的镜像列表，默认为空列表 `[]`。
 
@@ -150,7 +152,7 @@ Docker 待拉取的镜像列表，默认为空列表 `[]`。
 
 ### `docker_image_cache`
 
-参数名称： `docker_image_cache`， 类型： `path`， 层次：`G/C/I`
+参数名称： `docker_image_cache`， 类型： `path`， 层次：`C`
 
 本地 Docker 镜像离线缓存包 glob 匹配模式，默认为 `/tmp/docker/*.tgz`。
 

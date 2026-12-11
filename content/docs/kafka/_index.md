@@ -67,7 +67,7 @@ flowchart LR
 |:-----------------------------|:--------------------------------------|
 | [快速上手](/docs/kafka/start)    | 从单节点到三节点安全集群、客户端接入、参数修改与上线检查          |
 | [集群配置](/docs/kafka/config)   | 拓扑、动态 KRaft、网络、存储、安全与资源声明             |
-| [参数参考](/docs/kafka/param)    | 16 项持久公开参数及临时运维变量                     |
+| [参数参考](/docs/kafka/param)    | 19 项公开参数（16 项部署 + 3 项移除）及临时运维变量        |
 | [日常管理](/docs/kafka/admin)    | 状态检查、Topic、消息、Consumer Group 与拓扑变更    |
 | [预置剧本](/docs/kafka/playbook) | `kafka.yml` 生命周期、任务标签、轮换与清理保护         |
 | [监控告警](/docs/kafka/monitor)  | 指标链路、Dashboard、日志查询与告警规则              |

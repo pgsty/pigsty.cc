@@ -220,7 +220,7 @@ Supabase 的部分功能需要发送邮件，所以要用到 SMTP 服务。除�
 
 `self-hosted/v0.8.4` 是安全更新：修复 Storage 签名断点续传（TUS）URL 绕过 RLS、分片上传解析拒绝服务与预签名 URL 重放，修复 Realtime 伪造广播与跨租户频道访问，并包含 Envoy、imgproxy 与 Edge Runtime 的漏洞修复。
 
-**先备份数据库。** Storage `v1.89.12` 启动时会对 `storage` 模式执行单向迁移，之后回退到 Storage `v1.74.0` 会导致所有上传失败。重建容器前用 `pb info` 确认存在最近一次可恢复备份。如果实例曾通过手工固定镜像运行过 Storage `v1.72.0`-`v1.72.3`，先应用 [storage#1394](https://github.com/supabase/storage/issues/1394) 中的修复。
+**先备份数据库。** Storage `v1.89.12` 启动时会对 `storage` 模式执行单向迁移，之后回退到 Storage `v1.74.0` 会导致所有上传失败。重建容器前用 `pig pb info` 确认存在最近一次可恢复备份。如果实例曾通过手工固定镜像运行过 Storage `v1.72.0`-`v1.72.3`，先应用 [storage#1394](https://github.com/supabase/storage/issues/1394) 中的修复。
 
 本次升级无需变更存量数据库 SQL：上游 `docker/volumes/db/` 与配套的 `supabase/postgres` 镜像在 0.8.2 与 0.8.4 之间完全相同，Auth、Storage 与 Realtime 会在启动时执行各自的模式迁移。全新部署现默认通过 `/pg/bin/pg-getkey` 预加载 `supabase_vault`（`0.3.2+`）替代 `pgsodium`，已运行 `pgsodium` 的存量集群升级 `0.8.4` 无需改动数据库扩展。尚未升级到 0.8.2 的数据库仍需先完成下方的 0.8.2 步骤。
 

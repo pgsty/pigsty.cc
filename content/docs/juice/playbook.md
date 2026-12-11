@@ -16,16 +16,18 @@ JUICE 模块提供 `juice.yml` 剧本，用于部署与移除 JuiceFS 实例。
 [`juice.yml`](https://github.com/pgsty/pigsty/blob/main/juice.yml) 的任务结构如下：
 
 ```bash
-juice_id        : 校验缓存目录、实例字段与冲突（always）
-juice_install   : 安装 juicefs 软件包
-juice_cache     : 创建共享缓存目录
-juice_clean     : 停止并移除实例（state=absent），校验卸载成功后刷新监控目标
-juice_instance  : 创建实例（state=create）
-  - juice_init  : 格式化文件系统（--no-update），并核验已有元数据的卷名一致性
-  - juice_config: 渲染环境文件（0600）与 systemd 服务单元（不重启）
-  - juice_launch: 启动服务并通过 findmnt 与 stat -f 等待真实挂载就绪
-  - juice_dir   : 核验挂载就绪后设置文件系统根目录的属主、属组与权限
-juice_register  : 注册到 VictoriaMetrics 目标文件（无活跃实例时删除目标文件）
+id              : 通过 node_id 角色获取节点身份（Play 级角色标签）
+juice           : 执行完整 JUICE 角色（Play 级角色标签）
+  juice_id      : 校验缓存目录、实例字段与冲突（always）
+  juice_install : 安装 juicefs 软件包
+  juice_cache   : 创建共享缓存目录
+  juice_clean   : 停止并移除实例（state=absent），校验卸载成功后刷新监控目标
+  juice_instance: 创建实例（state=create）
+    - juice_init  : 格式化文件系统（--no-update），并核验已有元数据的卷名一致性
+    - juice_config: 渲染环境文件（0600）与 systemd 服务单元（不重启）
+    - juice_launch: 启动服务并通过 findmnt 与 stat -f 等待真实挂载就绪
+    - juice_dir   : 核验挂载就绪后设置文件系统根目录的属主、属组与权限
+  juice_register: 注册到 VictoriaMetrics 目标文件（别名 register / add_metrics；juice_clean 也会触发；无活跃实例时删除目标文件）
 ```
 
 --------
@@ -53,7 +55,9 @@ juice_register  : 注册到 VictoriaMetrics 目标文件（无活跃实例时删
 
 | 标签               | 说明                                                    |
 |:-----------------|:------------------------------------------------------|
-| `juice_id`       | 校验缓存路径、实例字段与冲突，任何标签组合下都会执行                    |
+| `id`             | 通过 `node_id` 角色推导节点身份（Play 级角色标签）                      |
+| `juice`          | 执行完整 `juice` 角色（Play 级角色标签）                             |
+| `juice_id`       | 校验缓存路径、实例字段与冲突，任何标签组合下都会执行（`always`）                  |
 | `juice_install`  | 安装 `juicefs` 软件包                                      |
 | `juice_cache`    | 创建共享缓存目录                                              |
 | `juice_clean`    | 停止并移除 `state: absent` 的实例（卸载失败则中止并保留配置），同步刷新监控目标文件    |
@@ -62,7 +66,7 @@ juice_register  : 注册到 VictoriaMetrics 目标文件（无活跃实例时删
 | `juice_config`   | 渲染 `/etc/default/<unit>`（`0600`）与服务单元（`0644`），不重启服务   |
 | `juice_launch`   | 启动服务并通过 `findmnt` 与 `stat -f` 等待真实挂载就绪（最多 60 秒）       |
 | `juice_dir`      | 核验真实挂载就绪后设置文件系统根目录的属主、属组与权限                           |
-| `juice_register` | 写入或清理 VictoriaMetrics 目标文件                            |
+| `juice_register` | 写入或清理 VictoriaMetrics 目标文件（别名：`register`、`add_metrics`；`juice_clean` 也会触发） |
 {.full-width .wide .expand}
 
 --------

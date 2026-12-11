@@ -93,7 +93,7 @@ mysql -h <任一成员或VIP> -P 6447 -u app -pDBUser.App --ssl-mode=VERIFY_CA -
 
 ```bash
 ./mysql.yml -l my-test                      # 全量收敛（需全员在线）
-./mysql.yml -l my-test -t mysql_provision   # 只收敛业务库与用户（更快；也可单独用 -t mysql_db 或 -t mysql_user）
+./mysql.yml -l my-test -t mysql_provision   # 仅执行对象收敛阶段（mysql_db / mysql_user / mysql_platform_user 均是该完整阶段的别名）
 ```
 
 HA 集群的对象变更只会在当前运行时主库执行并经复制生效。若集群处于单节点故障降级期，`-t mysql_provision` / `-t mysql_db` / `-t mysql_user` 支持通过 `-l` 仅选中存活成员执行（前提是当前 `PRIMARY` 包含在 `-l` 范围内）。声明是增量语义：不会删库、删用户或回收授权；这三类操作请手工执行后同步清单。

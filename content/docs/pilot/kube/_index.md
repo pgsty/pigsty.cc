@@ -41,13 +41,13 @@ Pigsty 提供了原生的 [**`ETCD`**](/docs/etcd/) 集群支持，可以作为 
 Kubernetes 支持多种容器运行时，要使用 Containerd 容器运行时，请确保节点上已经安装了 Containerd 软件包。
 
 ```bash
-./node.yml -t node_install -e '{"node_repo_modules":"node,infra","node_packages":["containerd.io"]}'
+./node.yml -t node_install -e '{"node_repo_modules":"node,docker","node_packages":["containerd.io"]}'
 ```
 
 若要使用 Docker 作为容器运行时，您需要安装 Docker，并自行提供 `cri-dockerd` 桥接组件。当前默认包映射只内置 `containerd.io` 运行时：
 
 ```bash
-./node.yml -t node_install -e '{"node_repo_modules":"node,infra","node_packages":["docker-ce","docker-compose-plugin"]}'
+./node.yml -t node_install -e '{"node_repo_modules":"node,docker","node_packages":["docker-ce","docker-compose-plugin"]}'
 ```
 
 

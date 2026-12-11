@@ -7,9 +7,9 @@ module: [PGSQL]
 categories: [概念]
 ---
 
-[PostgreSQL](https://www.postgresql.org/) 是世界上最先进和最受欢迎的开源数据库。
+[PostgreSQL](https://www.postgresql.org/) 是世界上最先进和最受欢迎的开源数据库。 [**PostgreSQL 中文手册**](https://pg.center/zh/docs/)
 
-默认安装 PostgreSQL 18，v4.7.0 的小版本基线为 `18.7`。EL8 提供 PG15–18，其他受支持平台提供 PG15–19。已打包的 {{< param pgext_count >}} 个扩展中，各扩展可用的系统和大版本见 [**扩展矩阵**](https://pgext.cloud/matrix)。
+Pigsty v4.7.0 默认安装 PostgreSQL 18.7。EL8 提供 PG15–18，其他受支持平台提供 PG15–19。EL10 与 Debian 13 上的包修订号、目标架构和编译器信息见 [**完整的 SQL 版本字符串**](/docs/pgsql/kernel/#postgres-18)。已打包的 {{< param pgext_count >}} 个扩展中，各扩展可用的系统和大版本见 [**扩展矩阵**](https://pgext.cloud/matrix)。
 
 
 ------
@@ -50,7 +50,7 @@ pg-meta:
     pg_databases:
       - { name: meta, baseline: cmdb.sql ,comment: pigsty meta database ,schemas: [pigsty] ,extensions: [ vector ]}
     pg_hba_rules:
-      - { user: dbuser_view , db: all ,addr: infra ,auth: pwd ,title: 'allow grafana dashboard access cmdb from infra nodes' }
+      - { user: all ,db: all ,addr: intra ,auth: pwd ,title: 'everyone intranet access with password' ,order: 800 }
     pg_crontab: [ '00 01 * * * /pg/bin/pg-backup full' ] # 每天凌晨 1 点进行全量备份
     pg_packages: [ pgsql-main, pgsql-common ]   # pg 内核和通用工具
     #pg_extensions: [ pg18-time ,pg18-gis ,pg18-rag ,pg18-fts ,pg18-olap ,pg18-feat ,pg18-lang ,pg18-type ,pg18-util ,pg18-func ,pg18-admin ,pg18-stat ,pg18-sec ,pg18-fdw ,pg18-sim ,pg18-etl]
@@ -65,7 +65,7 @@ pg-meta:
 
 ```bash
 ./configure -c pgsql            # 默认就是 postgresql 18，无需显式指定
-./configure -c pgsql -v 19      # 使用 PostgreSQL 19（EL9/10、Debian 12/13、Ubuntu 22/24/26）
+./configure -c pg19             # 使用 PostgreSQL 19 模板（EL9/10、Debian 12/13、Ubuntu 22/24/26，亦可用 ./configure -c meta -v 19）
 ./configure -c pgsql -v 18      # 显式指定 postgresql 18
 ./configure -c pgsql -v 17      # 使用 postgresql 17
 ./configure -c pgsql -v 16      # 使用 postgresql 16

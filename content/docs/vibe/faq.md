@@ -24,7 +24,7 @@ apt update      # Debian/Ubuntu
 ### JupyterLab 未部署或安装失败
 
 1. `jupyter_enabled` 默认值为 `false`（仅 `conf/vibe.yml` 模板显式设为 `true`），单独执行 `-t jupyter` 时请确认已在清单开启或附带 `-e jupyter_enabled=true`
-2. 确认目标节点已由 [`NODE`](/docs/node) 模块安装 `uv`（`jupyter_install` 会自动调用 `uv venv` 创建 `jupyter_venv` 并安装 `jupyterlab` 与 `ipykernel`）
+2. `jupyter_install` 会先通过软件源自动安装 `uv` 软件包，再调用 `uv venv` 创建 `jupyter_venv` 并安装 `jupyterlab` 与 `ipykernel`；如果安装失败，请检查目标节点的软件源（`pigsty-infra`）及外网/PyPI 连通性
 
 ```bash
 which uv
@@ -60,16 +60,20 @@ nginx -t
 
 ### 修改 Code-Server 密码
 
+请先将新密码写入配置清单（避免留在 shell 历史中），再预检并应用：
+
 ```bash
-./vibe.yml -l <host> -e code_password='NewPass' -t code_config,code_launch
+./vibe.yml -l <host> -t code_config,code_launch --check
+./vibe.yml -l <host> -t code_config,code_launch
 ```
 
 ### 修改 JupyterLab Token
 
-`jupyter_launch` 在检测到配置文件变更时会自动重启 `jupyter` 服务（若清单中未开启 `jupyter_enabled: true`，需一并传入 `-e jupyter_enabled=true`）：
+请先在配置清单中设置高熵随机 Token（当前模板允许任意 Origin 并禁用 XSRF 校验，切勿使用示例 Token、通过命令行 `-e` 传入密码或直接暴露 TCP/8888）。`jupyter_launch` 在检测到配置文件变更时会自动重启 `jupyter` 服务（若清单中未开启 `jupyter_enabled: true`，附带 `-e jupyter_enabled=true`）：
 
 ```bash
-./vibe.yml -l <host> -e jupyter_enabled=true -e jupyter_password='NewToken' -t jupyter_config,jupyter_launch
+./vibe.yml -l <host> -e jupyter_enabled=true -t jupyter_config,jupyter_launch --check
+./vibe.yml -l <host> -e jupyter_enabled=true -t jupyter_config,jupyter_launch
 ```
 
 --------

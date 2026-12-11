@@ -54,27 +54,33 @@ vi /data/code/code-server/config.yaml
 systemctl restart code-server
 ```
 
-或通过 Ansible：
+或通过 Ansible（请先将新密码写入配置清单，避免凭据留在 shell 历史中）：
 
 ```bash
-./vibe.yml -l <host> -e code_password='NewPassword' -t code_config,code_launch
+./vibe.yml -l <host> -t code_config,code_launch --check
+./vibe.yml -l <host> -t code_config,code_launch
 ```
 
 ### JupyterLab
 
-配置文件位置：`/data/jupyter/jupyter_config.py`
+配置文件位置：`/data/jupyter/jupyter_config.py`（权限 `0600`）
 
 字段：`c.IdentityProvider.token`。
+
+当前模板允许任意 Origin 并禁用 XSRF 校验，因此 Token 是其主要的认证屏障。请设置高熵随机 Token、限制 TCP/8888 访问，并通过受信任的 TLS 反向代理访问 JupyterLab。
+
+请先将新 Token 保存到配置清单（避免通过命令行 `-e` 传入导致凭据进入 shell 历史），再预检并应用（若清单中未开启 `jupyter_enabled: true`，附带 `-e jupyter_enabled=true`）：
+
+```bash
+./vibe.yml -l <host> -e jupyter_enabled=true -t jupyter_config,jupyter_launch --check
+./vibe.yml -l <host> -e jupyter_enabled=true -t jupyter_config,jupyter_launch
+```
+
+如需仅手工修改配置文件后重启：
 
 ```bash
 vi /data/jupyter/jupyter_config.py
 systemctl restart jupyter
-```
-
-或通过 Ansible 更新并自动重启（若清单中未开启 `jupyter_enabled: true`，需附带 `-e jupyter_enabled=true`）：
-
-```bash
-./vibe.yml -l <host> -e jupyter_enabled=true -e jupyter_password='NewToken' -t jupyter_config,jupyter_launch
 ```
 
 --------
@@ -103,7 +109,7 @@ code_gallery: microsoft
 
 ## JupyterLab 环境管理
 
-若 `jupyter_venv`（默认 `/data/venv`）不存在，`jupyter_install` 任务会自动调用 `uv venv` 创建虚拟环境并安装 `jupyterlab` 与 `ipykernel`。如需手工初始化 venv：
+若 `jupyter_venv`（默认 `/data/venv`）不存在，`jupyter_install` 任务会自动安装 `uv` 软件包、调用 `uv venv` 创建虚拟环境并安装 `jupyterlab` 与 `ipykernel`。如需手工初始化 venv：
 
 ```bash
 uv venv /data/venv

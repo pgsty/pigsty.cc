@@ -151,18 +151,14 @@ infra_portal:
   supa         : { domain: supa.pigsty.cc ,endpoint: "127.0.0.1:8000", websocket: true }
 ```
 
-完成 Nginx 上游服务定义后，使用以下配置与命令，向 Nginx 注册新的服务。
+完成 Nginx 上游服务定义后，使用以下命令重新渲染配置并重载 Nginx：
 
 ```bash
-./infra.yml -t nginx_config           # 重新生成 Nginx 配置文件
-./infra.yml -t nginx_launch           # 更新并应用 Nginx 配置。
-
-# 您也可以使用 Ansible 手工重载 Nginx 配置
-ansible infra -b -a 'nginx -s reload'  # 重载Nginx配置
+./infra.yml -t nginx_config,nginx_reload  # 重新渲染 Nginx 配置并安全重载
 ```
 
-如果你希望通过 HTTPS 访问，你必须删除 `files/pki/csr/pigsty.csr` 和 `files/pki/nginx/pigsty.{key,crt}` 以强制重新生成 Nginx SSL/TLS 证书以包括新上游的域名。
-如果您希望使用权威机构签发的 SSL 证书，而不是 Pigsty 自签名 CA 颁发的证书，可以将其放置于 `/etc/nginx/conf.d/cert/` 目录中并修改相应配置：`/etc/nginx/conf.d/<name>.conf`。
+如果您希望通过自签名 HTTPS 访问新域名，需先删除控制节点上的 `files/pki/nginx/pigsty.{key,crt}`，再执行 `./infra.yml -t nginx_cert,nginx_reload` 重新签发包含新域名的证书。
+对于公网域名，推荐直接通过 lego ACME 自动签发 Let's Encrypt 证书（单节点执行 `make cert`，多节点执行 `./infra.yml -l <ip> -t nginx_config,nginx_reload,nginx_acme -e acme_sign=true`）；如需使用已有第三方 CA 证书，请不要手工修改 `/etc/nginx/conf.d/<name>.conf`，而应在 [`infra_portal`](/docs/infra/param#infra_portal) 中直接通过 `cert` 与 `key` 指定证书路径，再执行 `./infra.yml -t nginx_config,nginx_reload` 生效。
 
 
 
@@ -174,7 +170,7 @@ Pigsty 有一个内置的包装脚本 `bin/repo-add`，它将调用 ansible 剧�
 
 ```bash
 bin/repo-add <selector> [modules]
-bin/repo-add 10.10.10.10           # 为节点 10.10.10.10 添加 node 源
+bin/repo-add 10.10.10.10           # 为节点 10.10.10.10 添加 local 源（默认）
 bin/repo-add infra   node,infra    # 为 infra 分组添加 node 和 infra 源
 bin/repo-add infra   node,local    # 为 infra 分组添加节点仓库和本地pigsty源
 bin/repo-add pg-test node,pgsql    # 为 pg-test 分组添加 node 和 pgsql 源

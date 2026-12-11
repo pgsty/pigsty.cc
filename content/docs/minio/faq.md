@@ -131,7 +131,7 @@ Pigsty 将兼容的 MinIO 客户端以 `mcli` 命令和软件包名交付，而�
 
 Pigsty 为 Silo 提供了开箱即用的监控能力；面板与指标仍保留 MinIO 兼容命名：
 
-- **Grafana 面板**：[MinIO Overview](https://demo.pigsty.cc/d/minio-overview) 和 [MinIO Instance](https://demo.pigsty.cc/d/minio-instance)
+- **Grafana 面板**：[MinIO Overview](https://demo.pigsty.cc/ui/d/minio-overview) 和 [MinIO Instance](https://demo.pigsty.cc/ui/d/minio-instance)
 - **告警规则**：包括 MinIO 宕机、节点离线、磁盘离线等告警
 - **Silo 内置控制台**：通过 `https://<minio-ip>:9001` 访问
 

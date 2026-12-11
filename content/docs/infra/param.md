@@ -75,7 +75,7 @@ INFRA 模块负责配置 Pigsty 的基础设施组件：本地软件源、Nginx�
 | [`repo_upstream`](#repo_upstream)             | `upstream[]` |   `G`   | 上游仓库源定义：从哪里下载上游包？       |
 | [`repo_packages`](#repo_packages)             |  `string[]`  |   `G`   | 从上游仓库下载哪些软件包？           |
 | [`repo_extra_packages`](#repo_extra_packages) |  `string[]`  | `G/C/I` | 从上游仓库下载哪些额外的软件包？        |
-| [`repo_url_packages`](#repo_url_packages)     |  `string[]`  |   `G`   | 使用 URL 下载的额外软件包列表       |
+| [`repo_url_packages`](#repo_url_packages)     | `(string|dict)[]` |   `G`   | 使用 URL 下载的额外软件包列表       |
 {.full-width .wide .expand}
 
 [`INFRA_PACKAGE`](#infra_package) 参数组用于定义在基础设施节点上安装的软件包（RPM/DEB）。
@@ -94,7 +94,7 @@ INFRA 模块负责配置 Pigsty 的基础设施组件：本地软件源、Nginx�
 | [`nginx_exporter_enabled`](#nginx_exporter_enabled) |   `bool`   | `G/I` | 在此基础设施节点上启用 nginx_exporter？           |
 | [`nginx_exporter_port`](#nginx_exporter_port)       |   `port`   |  `G`  | nginx_exporter 监听端口，默认为 9113          |
 | [`nginx_sslmode`](#nginx_sslmode)                   |   `enum`   |  `G`  | nginx SSL 模式？disable,enable,enforce   |
-| [`nginx_cert_validity`](#nginx_cert_validity)       | `duration` |  `G`  | nginx 自签名证书有效期，默认为 397d               |
+| [`nginx_cert_validity`](#nginx_cert_validity)       | `interval` |  `G`  | nginx 自签名证书有效期，默认为 397d               |
 | [`nginx_home`](#nginx_home)                         |   `path`   |  `G`  | nginx 内容目录，默认为 `/www`，软链接到 nginx_data |
 | [`nginx_data`](#nginx_data)                         |   `path`   |  `G`  | nginx 实际数据目录，默认为 /data/nginx          |
 | [`nginx_users`](#nginx_users)                       |   `dict`   |  `G`  | nginx 基础认证用户：用户名和密码字典                 |
@@ -429,10 +429,9 @@ Pigsty 会根据实际启用的组件自动配置相应的反向代理，用户�
   - 默认为 http，如果配置为 https 将强制使用 HTTPS 连接到上游服务器
 - `index`：是否启用文件索引页
   - 只有本地 Web 服务器可以配置此参数，如果启用将启用 autoindex 配置自动生成目录索引页
-- `log`：Nginx 日志文件路径
-  - 如果指定，访问日志将写入此文件，否则根据服务器类型使用默认日志文件
-  - 反向代理服务器使用 `/var/log/nginx/<name>.log` 作为默认日志文件路径
-  - 本地 Web 服务器使用默认 Access 日志
+- `log`：Nginx 访问日志文件名（位于 `/var/log/nginx/` 下，**非完整路径**）
+  - 指定时模板会渲染为 `access_log /var/log/nginx/<log>;`；请仅填写文件名（例如 `app.log`），不要带目录前缀
+  - 未指定时，反向代理服务器默认写入 `/var/log/nginx/<name>.log`，本地静态 Web 服务器沿用全局默认访问日志
 - `conf`：Nginx 模板文件名
   - 显式指定使用的配置模板文件，位于 [roles/infra/templates/nginx](https://github.com/pgsty/pigsty/tree/main/roles/infra/templates/nginx) 或 [templates/nginx](https://github.com/pgsty/pigsty/tree/main/templates/nginx) 目录
   - 优先于 `home` / `path` / `endpoint` 自动选择；除通用模板外，还提供 `repo.conf`、`beta.conf`、`demo.conf`、`pgext.conf`、`pgweb.conf` 等专用站点模板，见 [**专用站点模板**](/docs/infra/admin/portal#专用站点模板)
@@ -644,7 +643,7 @@ Pigsty 为当前支持的操作系统版本（EL 8/9/10、Debian 12/13、Ubuntu 
   baseurl:                        # 仓库 URL，按区域配置
     default: 'https://repo.pigsty.io/yum/pgsql/el$releasever.$basearch'
     china: 'https://repo.pigsty.cc/yum/pgsql/el$releasever.$basearch'
-  # meta: { module_hotfixes: 1 } # 仅在明确替代 EL 模块流时启用
+  meta: { priority: 10, module_hotfixes: 1 } # 可选 DNF/YUM 元数据（按需替代 EL 模块流）
 ```
 
 RPM 上游仓库默认保留系统原生 DNF 模块过滤；只有确实要替代模块流的软件源才应显式设置 `meta.module_hotfixes`。Pigsty 聚合本地仓库自身会以 `module_hotfixes=1` 使用，但不会生成伪造的 `modules.yaml` / ModuleMD 元数据。
@@ -653,7 +652,7 @@ RPM 上游仓库默认保留系统原生 DNF 模块过滤；只有确实要替�
 
 Pigsty 的 EL10 默认定义为 AlmaLinux 和 Rocky Linux 选择同一组 Rocky 系统仓库。要让 DNF 从 AlmaLinux 安装系统包，同时继续使用 Pigsty 和 PGDG 仓库，可以在清单中覆盖这份列表。
 
-1. 在目标节点查看 `/etc/os-release` 中的 `ID`、`VERSION_ID`，用 `uname -m` 确认架构。在管理节点的 Pigsty 安装目录中打开 `roles/node_id/vars/el10.x86_64.yml` 或 `roles/node_id/vars/el10.aarch64.yml`。请以所安装版本的文件为准。可对照 [**x86_64 默认列表**](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/roles/node_id/vars/el10.x86_64.yml#L41) 和 [**aarch64 默认列表**](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/roles/node_id/vars/el10.aarch64.yml#L41)。
+1. 在目标节点查看 `/etc/os-release` 中的 `ID`、`VERSION_ID`，用 `uname -m` 确认架构。在管理节点的 Pigsty 安装目录中打开 `roles/node_id/vars/el10.x86_64.yml` 或 `roles/node_id/vars/el10.aarch64.yml`。请以所安装版本的文件为准。可对照 [**x86_64 默认列表**](https://github.com/pgsty/pigsty/blob/main/roles/node_id/vars/el10.x86_64.yml#L42) 和 [**aarch64 默认列表**](https://github.com/pgsty/pigsty/blob/main/roles/node_id/vars/el10.aarch64.yml#L42)。
 2. 将完整的 `repo_upstream_default` 列表复制到 `pigsty.yml` 的 `all.vars` 下，键名改为 `repo_upstream`。如果清单包含多种系统，只在对应的 AlmaLinux 10 主机或组上设置。显式配置会替换整份默认列表，只复制四个系统仓库会丢掉 Pigsty、PGDG 和 EPEL 等条目。
 
    在 `~/pigsty` 下执行以下命令可以提取 x86_64 的完整列表，输出已按 `all.vars` 的层次缩进。
@@ -743,7 +742,7 @@ postgresql$v postgresql$v-server postgresql$v-libs postgresql$v-contrib postgres
 
 ### `repo_url_packages`
 
-参数名称： `repo_url_packages`， 类型： `object[] | string[]`， 层次：`G`
+参数名称： `repo_url_packages`， 类型： `(string|dict)[]`， 层次：`G`
 
 直接使用 URL 从互联网上下载的软件包，默认为空数组： `[]`
 
@@ -767,7 +766,7 @@ postgresql$v postgresql$v-server postgresql$v-libs postgresql$v-contrib postgres
 
 参数名称： `infra_packages`， 类型： `string[]`， 层次：`G`
 
-字符串数组类型，每一行都是 **由空格分隔** 的软件包列表字符串，指定将要在 Infra 节点上安装的软件包列表。
+字符串数组类型，每一行都是 **由逗号分隔** 的软件包列表字符串，指定将要在 Infra 节点上安装的软件包列表。
 
 本参数没有单一的跨平台默认值。如果用户不显式指定，Pigsty 会根据操作系统版本与 CPU 架构，从
 [`roles/node_id/vars`](https://github.com/pgsty/pigsty/tree/main/roles/node_id/vars) 对应的平台文件中加载 `infra_packages_default`。
@@ -883,15 +882,14 @@ Nginx 的 SSL 工作模式？有三种选择：`disable` , `enable` , `enforce`�
 
 * `disable`：只监听 [`nginx_port`](#nginx_port) 指定的端口服务 HTTP 请求。
 * `enable`：同时会监听 [`nginx_ssl_port`](#nginx_ssl_port) 指定的端口服务 HTTPS 请求。
-* `enforce`：所有链接都会被渲染为默认使用 `https://`
-  * 通用静态与反代门户将普通 HTTP 请求重定向到 HTTPS，HTTP-01 验证路径仍通过 HTTP 提供。默认首页同时监听 HTTP 和 HTTPS。
+* `enforce`：强制重定向 HTTP 到 HTTPS——通用静态与反代门户会将普通 HTTP 请求 301 重定向到 HTTPS（保留 HTTP-01 验证路径，默认 `home` 首页仍同时监听 HTTP 与 HTTPS；门户模板内部链接统一使用相对路径）。
 
 
 
 
 ### `nginx_cert_validity`
 
-参数名称： `nginx_cert_validity`， 类型： `duration`， 层次：`G`
+参数名称： `nginx_cert_validity`， 类型： `interval`， 层次：`G`
 
 Nginx 自签名证书的有效期，默认值为 `397d`（约13个月）。
 
@@ -971,9 +969,13 @@ Nginx SSL 默认监听的端口，默认为 `443`，最好不要修改这个参�
 
 ### `acme_sign`
 
+参数名称： `acme_sign`， 类型： `bool`， 层次：`G/A`
+
 布尔值，默认 `false`。设为 `true` 时，INFRA 角色会在部署期间为 [`infra_portal`](#infra_portal) 中纳入 ACME 的门户签发证书（由 `infra_pkg` 安装的 lego 5+ 执行）。也可在部署后单节点执行 `make cert`，或多节点通过 `./infra.yml -i pigsty.yml -l <ip> -t nginx_config,nginx_reload,nginx_acme -e acme_sign=true` 指定签发节点。兼容旧名 `certbot_sign`。参见 [**签发、续期与迁移**](/docs/infra/admin/cert/#nginx-与-lets-encrypt)。
 
 ### `acme_curve`
+
+参数名称： `acme_curve`， 类型： `string`， 层次：`G/A`
 
 字符串，默认为 `ec384`（ECDSA P-384）。通过此参数指定证书密钥类型，例如 `ec256` 或 `rsa2048`。修改后在下次请求时生效。
 
@@ -981,6 +983,8 @@ Nginx SSL 默认监听的端口，默认为 `443`，最好不要修改这个参�
 <a id="certbot_options"></a>
 
 ### `acme_options`
+
+参数名称： `acme_options`， 类型： `arg`， 层次：`G/A`
 
 字符串，默认为空。按 lego 命令行语法填写附加选项，带空格的值须用引号包裹。通过 `acme_curve` 设置密钥类型。显式设置 `acme_options: ''` 可清空覆盖项；原有的 `certbot_email` 和 `certbot_options` 不会自动透传，需要按 lego 语法迁移。
 
@@ -1436,7 +1440,7 @@ Grafana 监听端口，默认值为 `3000`。
 
 是否在初始化 Grafana 时一并清理其数据文件？默认为：`false`。
 
-如果设置为 `true`，初始化 Grafana 时会移除 `/var/lib/grafana/grafana.db`，确保 Grafana 是一个全新安装。
+如果设置为 `true`，初始化 Grafana 时会停止服务并移除 `/var/lib/grafana/grafana.db` 以及 `/etc/grafana/provisioning/dashboards/pigsty.yml`，确保 Grafana 是一个全新安装。
 
 如果您希望保留现有的 Grafana 配置（如仪表盘、用户、数据源等），请将此参数保留为 `false`。
 

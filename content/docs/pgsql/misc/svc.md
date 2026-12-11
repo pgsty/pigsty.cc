@@ -146,7 +146,7 @@ Pigsty 允许您定义自己的服务：
   check: /sync                    # 可选，健康检查 URL 路径，默认为 /，这里使用 Patroni API：/sync ，只有同步备库和主库才会返回 200 健康状态码 
   maxconn: 5000                   # 可选，允许的前端连接最大数，默认为5000
   balance: roundrobin             # 可选，haproxy 负载均衡算法（默认为 roundrobin，其他选项：leastconn）
-  options: 'inter 3s fastinter 1s downinter 5s rise 3 fall 3 on-marked-down shutdown-sessions slowstart 30s maxconn 3000 maxqueue 128 weight 100'
+  options: 'inter 2s fastinter 1s downinter 2s rise 3 fall 3 on-marked-down shutdown-sessions slowstart 30s maxconn 3000 maxqueue 128 weight 100'
 ```
 
 而上面的服务定义，在样例的三节点 `pg-test` 上将会被转换为 HAProxy 配置文件 `/etc/haproxy/conf.d/pg-test-standby.cfg`：
@@ -166,7 +166,7 @@ listen pg-test-standby
     option http-keep-alive # <--- 保持HTTP连接
     http-check send meth OPTIONS uri /sync   # <---- 这里使用 /sync ，Patroni 健康检查 API ，只有同步备库和主库才会返回 200 健康状态码。 
     http-check expect status 200             # <---- 健康检查返回代码 200 代表正常
-    default-server inter 3s fastinter 1s downinter 5s rise 3 fall 3 on-marked-down shutdown-sessions slowstart 30s maxconn 3000 maxqueue 128 weight 100
+    default-server inter 2s fastinter 1s downinter 2s rise 3 fall 3 on-marked-down shutdown-sessions slowstart 30s maxconn 3000 maxqueue 128 weight 100
     # servers： # pg-test 集群全部三个实例都被 selector: "[]" 圈中，成为 pg-test-standby 服务的后端；/sync 健康检查只放行主库和同步备库。
     server pg-test-1 10.10.10.11:6432 check port 8008 weight 100 backup  # <----- 唯独主库满足条件 pg_role == `primary`， 被 backup selector 选中。
     server pg-test-3 10.10.10.13:6432 check port 8008 weight 100         #        因此作为服务的兜底实例：平时不承载请求，其他从库全部宕机后，才会承载只读请求，从而最大避免了读写服务受到只读服务的影响
@@ -415,7 +415,7 @@ postgres://test@pg-test-1:6432/test # DNS -> 连接池 -> 数据库
 postgres://test@pg-test-1:5433/test # DNS -> HAProxy -> 连接池 -> 数据库读/写
 postgres://test@pg-test-1:5434/test # DNS -> HAProxy -> 连接池 -> 数据库只读
 postgres://dbuser_dba@pg-test-1:5436/test # DNS -> HAProxy -> 数据库直接连接
-postgres://dbuser_stats@pg-test-1:5438/test # DNS -> HAProxy -> 数据库离线读/写
+postgres://dbuser_stats@pg-test-1:5438/test # DNS -> HAProxy -> 数据库离线只读
 
 # 直接指定任何集群实例 IP 访问
 postgres://test@10.10.10.11:5432/test # 数据库实例直接连接 (直接指定实例, 没有自动流量分配)
@@ -423,7 +423,7 @@ postgres://test@10.10.10.11:6432/test # 连接池 -> 数据库
 postgres://test@10.10.10.11:5433/test # HAProxy -> 连接池 -> 数据库读/写
 postgres://test@10.10.10.11:5434/test # HAProxy -> 连接池 -> 数据库只读
 postgres://dbuser_dba@10.10.10.11:5436/test # HAProxy -> 数据库直接连接
-postgres://dbuser_stats@10.10.10.11:5438/test # HAProxy -> 数据库离线读/写
+postgres://dbuser_stats@10.10.10.11:5438/test # HAProxy -> 数据库离线只读
 
 # 智能客户端：自动进行读写分离
 postgres://test@10.10.10.11:6432,10.10.10.12:6432,10.10.10.13:6432/test?target_session_attrs=primary
@@ -465,5 +465,7 @@ pg_default_services:  [{ name: primary ,port: 10013 ,dest: postgres  ,check: /pr
 ```
 
 用户需要确保每个委托服务的端口，在代理集群中都是 **唯一** 的。
+
+使用 `sslmode=verify-full` 时，HAProxy 透传后端的 PostgreSQL 证书。各成员证书自动包含专用代理节点的 IP 及已启用的节点 VIP。多个集群共用代理 IP 时，可为每个集群分配独立的业务域名，并将该域名加入对应集群的 [`pg_sans`](/docs/pgsql/param/#pg_sans)。
 
 在 20 节点生产环境仿真 [**沙箱**](/docs/deploy/sandbox) 中提供了一个使用专用负载均衡器集群的例子：[`conf/ha/simu.yml`](https://github.com/pgsty/pigsty/blob/main/conf/ha/simu.yml)

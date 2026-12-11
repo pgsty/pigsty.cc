@@ -7,7 +7,7 @@ module: [MYSQL]
 categories: [参考]
 ---
 
-MYSQL 模块提供两个剧本：[`mysql.yml`](https://github.com/pgsty/pigsty/blob/main/mysql.yml) 负责部署与收敛，[`mysql-rm.yml`](https://github.com/pgsty/pigsty/blob/main/mysql-rm.yml) 负责受保护的退役与下线。前者重复执行会向声明状态收敛；后者是独立的生命周期操作，每次真实执行前都必须重新核对范围、备份与精确确认值。
+MYSQL 模块提供两个剧本：[`mysql.yml`](https://github.com/pgsty/pigsty/blob/main/mysql.yml) 负责部署与收敛，[`mysql-rm.yml`](https://github.com/pgsty/pigsty/blob/main/mysql-rm.yml) 负责受保护的退役与下线。前者重复执行会向声明状态收敛；后者是独立的生命周期操作，每次真实执行前都必须重新核对目标范围、备份状态，并显式传入 `-e mysql_safeguard=false`。
 
 
 --------
@@ -39,15 +39,15 @@ MYSQL 模块提供两个剧本：[`mysql.yml`](https://github.com/pgsty/pigsty/b
 id (node-id)          # 计算节点身份与硬件规格事实
 mysql
 ├── mysql_check       # 校验身份、平台、凭据、参数与数据目录属主（always）
-├── mysql_install     # 安装固定的 MySQL 8.4 平台软件包与 /etc/profile.d/mysql.sh
+├── mysql_install     # 安装固定的 MySQL 8.4 平台软件包与目录（mysql_pkg / mysql_dir）
 ├── mysql_bootstrap
-│   ├── mysql_cert    # 签发并安装节点 TLS 叶证书（含可选 NODE VIP SAN）
+│   ├── mysql_cert    # 签发并安装节点 TLS 叶证书（mysql_cert_issue / mysql_cert_copy，含可选 NODE VIP SAN）
 │   ├── mysql_config  # 渲染配置（mysql_config_file）与初始化空数据目录（mysql_init）
-│   ├── mysql_launch  # 启动/滚动重启 mysqld，收敛 root 与 AdminAPI 身份
+│   ├── mysql_launch  # 启动/滚动重启 mysqld，收敛 root 与 AdminAPI 身份（mysql_safety / mysql_root / mysql_adminapi）
 │   └── mysql_cluster # 建立、自愈或收敛三节点 InnoDB Cluster（mysql_cluster_manage / mysql_cluster_verify）
 ├── mysql_access
-│   └── mysql_router  # 在 HA 成员上引导并校验 Router
-├── mysql_provision   # 收敛平台身份（mysql_platform_user）、业务库（mysql_db）与用户（mysql_user）
+│   └── mysql_router  # 在 HA 成员上引导并校验 Router（mysql_router_bootstrap / mysql_router_launch / mysql_router_verify）
+├── mysql_provision   # 完整收敛平台身份、业务库与用户（mysql_db / mysql_user / mysql_platform_user 为整个阶段的别名）
 ├── mysql_backup      # 安装脚本、渲染单元、启用定时器并完成首次基线备份（mysql_backup_install/config/timer/init）
 ├── mysql_monitor     # 配置 Exporter（mysql_exporter）并注册监控 Target（mysql_register / register / add_metrics；别名 monitor）
 └── mysql_done        # 输出实例与接入地址摘要
@@ -56,9 +56,9 @@ mysql
 常用标签化运行（以下局部标签均支持对降级集群的存活子集使用 `-l`）：
 
 ```bash
-./mysql.yml -l my-test -t mysql_provision    # 只收敛业务库与用户（局部 -l 需包含当前 PRIMARY）
-./mysql.yml -l my-test -t mysql_db           # 只收敛业务数据库
-./mysql.yml -l my-test -t mysql_user         # 只收敛业务用户与授权
+./mysql.yml -l my-test -t mysql_provision    # 仅执行完整的对象收敛阶段（平台身份 + 业务库 + 业务用户；局部 -l 需包含当前 PRIMARY）
+./mysql.yml -l my-test -t mysql_db           # 与 -t mysql_provision 等价（别名，不是仅收敛数据库的独立子集）
+./mysql.yml -l my-test -t mysql_user         # 与 -t mysql_provision 等价（别名，不是仅收敛用户的独立子集）
 ./mysql.yml -l my-test -t mysql_backup       # 只收敛备份脚本、定时器与初始备份
 ./mysql.yml -l my-test -t mysql_monitor      # 只收敛 Exporter 与监控注册
 ```
@@ -132,7 +132,7 @@ mysql
 | `mysql_safeguard` | 校验 `-l` 范围、`mysql_safeguard=false`、参数合法性与数据目录属主标记 |
 | `mysql_leave` | 单成员摘除：委派至存活成员执行 `cluster-leave.js`（若目标为 PRIMARY 先自动切主，再以 `force: false` 摘除） |
 | `mysql_deregister` | 从 Infra 节点删除 `/infra/targets/mysql/<ins>.yml`（别名：`deregister`、`rm_metrics`） |
-| `mysql` | 停止并禁用 `mysql-backup.timer/service`、`mysqlrouter`、`mysqld_exporter` 与 `mysqld` |
+| `mysql` | 停止并禁用 `mysql-backup.timer/service`、`mysqlrouter`、`mysqld_exporter` 与 `mysqld`（同时携带 `mysql_data`） |
 | `mysql_data` | 当 `mysql_rm_data=true` 时清理 `mysql_data` 与全部受管配置/证书/状态文件（单独指定 `-t mysql_data` 也会先执行属主检查、退群与停服） |
 | `mysql_pkg` | 当 `mysql_rm_pkg=true` 时卸载 MySQL / Router / XtraBackup / Exporter 软件包 |
 {.full-width .wide .expand}

@@ -238,13 +238,15 @@ Pigsty 自 v4.0 起默认启用 etcd 的 RBAC（基于角色的访问控制）�
 **安全建议**：
 
 > [!WARNING] 生产环境安全
-> 在生产环境中，**强烈建议修改默认密码** `Etcd.Root`。可以在全局配置或集群配置中设置：
+> 在生产环境中，**强烈建议修改默认密码** `Etcd.Root`。请在全局配置（`all.vars`）中设置（级别 `G`）：
 >
 > ```yaml
-> etcd_root_password: 'YourSecurePassword'
+> all:
+>   vars:
+>     etcd_root_password: 'YourSecurePassword'
 > ```
 >
-> 使用 `configure -g` 参数可以自动生成并替换 `etcd_root_password`
+> 使用 `configure -g` 参数可以自动生成并替换 `etcd_root_password`。
 
 
 

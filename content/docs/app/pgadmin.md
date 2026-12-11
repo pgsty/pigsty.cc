@@ -61,7 +61,7 @@ all:
 
 `app.yml` 会把模板复制到 `/opt/pgadmin` 并将覆盖项写入 `/opt/pgadmin/.env`。该文件包含登录密码，权限应保持为 `0600`。
 
-`PGADMIN_DEFAULT_EMAIL` 与 `PGADMIN_DEFAULT_PASSWORD` 只用于初始化，不会重置已有账号的密码。模板将服务器列表和密码文件分别挂载到 `/pgadmin4/servers.json` 与 `/pgadmin4/pgpass`；修改环境变量不会自动改变这些挂载路径。
+`PGADMIN_DEFAULT_EMAIL` 与 `PGADMIN_DEFAULT_PASSWORD` 只用于初始化，不会重置已有账号的密码。模板将宿主机固定路径 `/infra/pgadmin/servers.json` 与 `/infra/pgadmin/pgpass` 只读挂载到容器内由 `PGADMIN_SERVER_JSON_FILE`（默认 `/pgadmin4/servers.json`）和 `PGPASS_FILE`（默认 `/pgadmin4/pgpass`）指定的绝对路径；修改这两个环境变量会同步更新容器内挂载目标，但宿主机侧 `/infra/pgadmin/` 源路径仍保持固定。
 
 当前模板使用未固定标签的 `dpage/pgadmin4` 镜像。生产环境应在 `docker-compose.yml` 中固定经过验证的版本或镜像摘要，并把镜像升级当作独立变更验证。
 
@@ -93,7 +93,7 @@ all:
 
 首次初始化会自动导入服务器列表。模板默认设置 `PGADMIN_REPLACE_SERVERS_ON_STARTUP=False`，以保留用户在 Web 界面手工添加的服务器定义。`make list`、`make conf` 与 `make reload` 同样读取当前 `PGADMIN_DEFAULT_EMAIL`，且仅当 `PGADMIN_REPLACE_SERVERS_ON_STARTUP` 精确设为首字母大写的字符串 `'True'`（上游镜像不识别小写 `true`；在 `apps.pgadmin.conf` 中请写引号字符串 `'True'` 而非 YAML 布尔值 `true`）时才会附加 `--replace` 替换该用户的全部服务器定义。
 
-`pgpass` 只写入生成该文件时的 `pg_admin_username` / `pg_admin_password`，并使用主机、端口、数据库通配符；各集群使用不同管理员凭据时，需要补齐对应条目。请限制文件、备份和应用主机的访问范围；若不希望 pgAdmin 持有 DBA 凭据，应自行生成最小权限的连接定义。
+`env_pgadmin` 会为每个 PostgreSQL 服务器生成独立的 `host:port:*:user:password` 条目，使用各服务器自身配置的管理员凭据（未单独设置时回退到全局 `pg_admin_username` / `pg_admin_password`），仅数据库字段使用通配符 `*`，并对凭据中的冒号与反斜杠执行 libpq 转义。请限制文件、备份和应用主机的访问范围；若不希望 pgAdmin 持有 DBA 凭据，应自行生成最小权限的连接定义。
 
 --------
 

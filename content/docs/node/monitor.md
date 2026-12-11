@@ -145,7 +145,7 @@ Pigsty 针对 NODE 实现了以下告警规则：
 
 | 规则 | 级别 | 说明 |
 |---|:---:|---|
-| `NodeTcpErrHigh` | WARN | TCP 错误率超过 1/分钟 |
+| `NodeTcpErrHigh` | WARN | TCP 错误率超过 1/秒 |
 | `NodeTcpRetransHigh` | INFO | TCP 重传率超过 1% |
 {.full-width}
 

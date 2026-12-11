@@ -143,7 +143,7 @@ psql -h <host> -p 6432 -U <user> -d <database> -c "SELECT 1"
 psql -c "SELECT pg_reload_conf()"
 
 # 如果有语法错误，查看日志
-tail -f /pg/log/postgres/postgresql-*.log
+tail -f /pg/log/postgres/postgresql-*.csv
 ```
 
 
@@ -320,7 +320,7 @@ cat /etc/pgbouncer/pgb_hba.conf    # 查看 Pgbouncer HBA 规则
 3. **使用 order 控制优先级**：黑名单规则使用 `order: 0`，确保优先匹配
 4. **及时刷新**：添加/删除实例、主从切换后及时刷新 HBA
 5. **最小权限原则**：只开放必要的访问，避免使用 `addr: world` + `auth: trust`
-6. **监控认证失败**：关注 `pg_stat_activity` 中的认证失败记录
+6. **监控认证失败**：通过 PostgreSQL 日志（`/pg/log/postgres/`）或 VictoriaLogs 关注认证失败记录（`pg_stat_activity` 不保留登录失败历史）
 7. **备份配置**：重要变更前备份 `pigsty.yml`
 
 

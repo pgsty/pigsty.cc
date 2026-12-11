@@ -40,7 +40,7 @@ MINIO 模块共有 **22** 个公开参数，分为两个部分：
 | [`minio_extra_vars`](#minio_extra_vars) |  `string`  |  `C`  | minio 服务器的额外环境变量               |
 | [`minio_provision`](#minio_provision)   |   `bool`   | `G/C` | 是否执行 minio 资源置备任务？默认为 true     |
 | [`minio_alias`](#minio_alias)           |  `string`  |  `G`  | minio 部署的客户端别名                 |
-| [`minio_endpoint`](#minio_endpoint)     |  `string`  |  `C`  | minio 部署的客户端别名对应的端点            |
+| [`minio_endpoint`](#minio_endpoint)     |   `url`    | `G/C` | minio 部署的客户端别名对应的端点            |
 | [`minio_buckets`](#minio_buckets)       | `bucket[]` |  `C`  | 待创建的 minio 存储桶列表               |
 | [`minio_users`](#minio_users)           |  `user[]`  |  `C`  | 待创建的 minio 用户列表                |
 {.full-width .wide .expand}
@@ -349,13 +349,16 @@ Silo 控制台端口，默认为 `9001`。
 
 传递给 Silo 的额外环境变量。Silo 沿用 `MINIO_*` 变量名。
 
-默认值为空字符串，您可以使用多行字符串来传递多个环境变量。例如：
+默认值为空字符串，您可以使用多行字符串来传递多个环境变量（内容会追加到 `/etc/default/silo` 末尾）。例如：
 
 ```yaml
 minio_extra_vars: |
   MINIO_BROWSER_REDIRECT_URL=https://minio.example.com
   MINIO_SERVER_URL=https://s3.example.com
 ```
+
+> [!WARNING] 覆盖 `MINIO_PROMETHEUS_EXTRA_LABELS` 时的集群隔离
+> 角色默认在 `/etc/default/silo` 中写入 `MINIO_PROMETHEUS_EXTRA_LABELS='cls="<minio_cluster>"'`，使 Silo 内置控制台按 `{job="minio",cls="<minio_cluster>"}` 查询本集群指标。如果通过 `minio_extra_vars` 覆盖 `MINIO_PROMETHEUS_EXTRA_LABELS`，在多集群共用同一套指标后端时务必保留其中的 `cls` 匹配器，否则内置控制台会混入其他集群的数据。
 
 
 
@@ -398,7 +401,7 @@ Ansible 执行用户的 `mcli` 配置文件（`~/.mcli/config.json`）；分组�
 
 ### `minio_endpoint`
 
-参数名称：`minio_endpoint`， 类型： `string`， 层次：`C`
+参数名称：`minio_endpoint`， 类型： `url`， 层次：`G/C`
 
 部署的客户端别名对应的端点。如果指定，`minio_endpoint`（例如 `https://sss.pigsty:9002`）会替代自动拼接的
 `<scheme>://<minio_domain>:<minio_port>`，作为 Infra 节点与 Silo 成员上客户端别名的目标端点。

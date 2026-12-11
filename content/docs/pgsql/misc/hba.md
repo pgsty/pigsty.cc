@@ -25,7 +25,7 @@ categories: [参考]
 ```bash
 psql 'host=<host> port=<port> dbname=<dbname> user=<username> password=<password>'
 psql postgres://<username>:<password>@<host>:<port>/<dbname>
-PGPASSWORD=<password>; psql -U <username> -h <host> -p <port> -d <dbname>
+PGPASSWORD=<password> psql -U <username> -h <host> -p <port> -d <dbname>
 ```
 
 例如，连接 Pigsty 默认的 `meta` 数据库，可以使用以下连接串：
@@ -33,7 +33,7 @@ PGPASSWORD=<password>; psql -U <username> -h <host> -p <port> -d <dbname>
 ```bash
 psql 'host=10.10.10.10 port=5432 dbname=meta user=dbuser_dba password=DBUser.DBA'
 psql postgres://dbuser_dba:DBUser.DBA@10.10.10.10:5432/meta
-PGPASSWORD=DBUser.DBA; psql -U dbuser_dba -h 10.10.10.10 -p 5432 -d meta
+PGPASSWORD=DBUser.DBA psql -U dbuser_dba -h 10.10.10.10 -p 5432 -d meta
 ```
 
 默认配置下，Pigsty 会启用服务端 SSL 加密，但不验证客户端 SSL 证书。要使用客户端 SSL 证书连接，你可以使用 `PGSSLCERT` 和 `PGSSLKEY` 环境变量或 `sslkey` 和 `sslcert` 参数提供客户端参数。
@@ -155,7 +155,7 @@ pg-meta:
     pg_hba_rules:
       - { user: dbuser_view ,db: all    ,addr: infra        ,auth: pwd  ,title: '允许 dbuser_view 从基础设施节点密码访问所有库'}
       - { user: all         ,db: all    ,addr: 100.0.0.0/8  ,auth: pwd  ,title: '允许所有用户从K8S网段密码访问所有库'          }
-      - { user: '${admin}'  ,db: world  ,addr: 0.0.0.0/0    ,auth: cert ,title: '允许管理员用户从任何地方用客户端证书登陆'       }
+      - { user: '${admin}'  ,db: all    ,addr: 0.0.0.0/0    ,auth: cert ,title: '允许管理员用户从任何地方用客户端证书登陆'       }
 ```
 
 

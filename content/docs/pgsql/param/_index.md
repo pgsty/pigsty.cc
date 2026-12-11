@@ -126,7 +126,7 @@ categories: [参考]
 | [`pg_parameters`](#pg_parameters)                   |   `dict`   |  `C`  | 覆盖 postgresql.auto.conf 中的 PostgreSQL 参数              |
 | [`pg_files`](#pg_files)                             |  `path[]`  |  `C`  | 拷贝至 PGDATA 目录中的额外文件列表 (例如许可证文件)                       |
 | [`pg_conf`](#pg_conf)                               |   `enum`   |  `C`  | 配置模板：oltp,olap,crit,tiny，默认为 `oltp.yml`               |
-| [`pg_max_conn`](#pg_max_conn)                       |   `int`    |  `C`  | postgres 最大连接数，`auto` 将使用推荐值                          |
+| [`pg_max_conn`](#pg_max_conn)                       | `int\|string` |  `C`  | postgres 最大连接数，`auto` 将使用推荐值                          |
 | [`pg_shared_buffer_ratio`](#pg_shared_buffer_ratio) |  `float`   |  `C`  | postgres 共享缓冲区内存比率，默认为 0.25，范围 0.1~0.4                |
 | [`pg_rto`](#pg_rto)                                 |   `enum`   |  `C`  | RTO 模式：`fast`,`norm`,`safe`,`wide`，默认 `norm`          |
 | [`pg_rto_plan`](#pg_rto_plan)                       |   `dict`   | `G/C` | RTO 预设配置，定义 Patroni HA 与 HAProxy 健康检查的超时参数            |
@@ -244,7 +244,7 @@ categories: [参考]
 | 参数                              |      类型       |    级别    | 说明                               |
 |:--------------------------------|:-------------:|:--------:|:---------------------------------|
 | [`pg_rm_data`](#pg_rm_data)     |    `bool`     | `G/C/A`  | 删除 pgsql 实例时是否清理 postgres 数据目录？  |
-| [`pg_rm_backup`](#pg_rm_backup) |    `bool`     | `G/C/A`  | 删除主库时是否一并清理 pgbackrest 备份？       |
+| [`pg_rm_backup`](#pg_rm_backup) |    `bool`     | `G/C/A`  | 删除实例时是否清理 pgBackRest 备份与配置？（仅主库删除 stanza） |
 | [`pg_rm_pkg`](#pg_rm_pkg)       |    `bool`     | `G/C/A`  | 删除 pgsql 实例时是否卸载相关软件包？           |
 | [`pg_safeguard`](#pg_safeguard) |    `bool`     | `G/C/A`  | 防误删保险，阻止误执行 pgsql 清理操作？默认为 false |
 {.full-width}
@@ -269,19 +269,19 @@ categories: [参考]
 pg_offline_query: false #INSTANCE # 设置为 true 以在此实例上启用离线查询
 ```
 
-您必须显式指定这些 **身份参数**，它们没有默认值：
+前三个身份参数对每个实例都是必填项。分片集群还使用 `pg_shard` 与 `pg_group`。
 
 |             名称              |    类型    |  级别   | 扩展说明            |
 |:---------------------------:|:--------:|:-----:|-----------------|
 | [`pg_cluster`](#pg_cluster) | `string` | **C** | **PG 数据库集群名称**  |
-|     [`pg_seq`](#pg_seq)     | `number` | **I** | **PG 数据库实例 ID** |
+|     [`pg_seq`](#pg_seq)     |  `int`   | **I** | **PG 数据库实例 ID** |
 |    [`pg_role`](#pg_role)    |  `enum`  | **I** | **PG 数据库实例角色**  |
 |   [`pg_shard`](#pg_shard)   | `string` | **C** | **数据库分片名称**     |
-|   [`pg_group`](#pg_group)   | `number` | **C** | **数据库分片序号**     |
+|   [`pg_group`](#pg_group)   |  `int`   | **C** | **数据库分片序号**     |
 {.full-width}
 
 - [`pg_cluster`](#pg_cluster)：它标识集群的名称，该名称在集群级别配置。
-- [`pg_role`](#pg_role)：在实例级别配置，标识 ins 的角色。只有 `primary` 角色会特别处理。如果不填写，默认为 `replica` 角色和特殊的 `delayed` 和 `offline` 角色。
+- [`pg_role`](#pg_role) 指定实例角色。可以在集群变量中声明共同的角色，再在主机变量中覆盖，例如给主库单独设置 `primary`。
 - [`pg_seq`](#pg_seq)：用于在集群内标识 ins，通常是从 0 或 1 递增的整数，一旦分配就不会更改。
 - `{{ pg_cluster }}-{{ pg_seq }}` 用于唯一标识 ins，即 `pg_instance`。
 - `{{ pg_cluster }}-{{ pg_role }}` 用于标识集群内的服务，即 `pg_service`。
@@ -941,7 +941,7 @@ PostgreSQL 二进制程序目录，默认为 `/usr/pgsql/bin`。
 
 默认值是在安装过程中手动创建的软链接，指向安装的特定的 Postgres 版本目录。
 
-例如 `/usr/pgsql -> /usr/pgsql-15`。在 Ubuntu/Debian 上则指向 `/usr/lib/postgresql/15/bin`。
+例如在 EL 系统上 `/usr/pgsql -> /usr/pgsql-18`，在 Debian/Ubuntu 系统上 `/usr/pgsql -> /usr/lib/postgresql/18`（从而 `/usr/pgsql/bin` 对应实际版本的 `bin` 目录）。
 
 更多详细信息，请查看 [PGSQL 文件结构](/docs/ref/fhs#postgres-fhs)。
 
@@ -989,7 +989,7 @@ pg_packages:
 
 ### `pg_extensions`
 
-参数名称： `pg_extensions`， 类型： `string[]`， 层次：`G/C`
+参数名称： `pg_extensions`， 类型： `string[]`， 层次：`C`
 
 要安装的 PostgreSQL 扩展包（RPM/DEB），这是一个由扩展包名或别名组成的数组。
 
@@ -1256,7 +1256,7 @@ patroni 日志目录，默认为 `/pg/log/patroni`，由 Vector 日志代理收�
 
 ### `patroni_watchdog_mode`
 
-参数名称： `patroni_watchdog_mode`， 类型： `string`， 层次：`C`
+参数名称： `patroni_watchdog_mode`， 类型： `enum`， 层次：`C`
 
 patroni 看门狗模式：`automatic`，`required`，`off`，默认值为 `off`。
 
@@ -1406,7 +1406,7 @@ pg_files: [ license.lic ]
 
 ### `pg_max_conn`
 
-参数名称： `pg_max_conn`， 类型： `int`， 层次：`C`
+参数名称： `pg_max_conn`， 类型： `int|string`， 层次：`C`
 
 PostgreSQL 服务器最大连接数。你可以选择一个介于 50 到 5000 之间的值，或使用 `auto` 选择推荐值。
 
@@ -1987,9 +1987,9 @@ pg_default_hba_rules:             # postgres default host-based authentication r
 
 参数名称： `pgb_default_hba_rules`， 类型： `hba[]`， 层次：`G/C`
 
-pgbouncer default host-based authentication rules, array or [hba](/docs/pgsql/config/hba#规则字段) rule object.
+PgBouncer 默认基于主机的认证规则，由 [HBA](/docs/pgsql/config/hba#规则字段) 规则对象组成的数组。
 
-default value provides a fair enough security level for common scenarios, check [PGSQL Authentication](/docs/pgsql/config/hba) for details.
+默认值可为常见场景提供足够的安全级别，详见 [**PGSQL 身份认证**](/docs/pgsql/config/hba)。
 
 ```yaml
 pgb_default_hba_rules:            # pgbouncer default host-based authentication rules, order by `order`
@@ -2005,7 +2005,7 @@ pgb_default_hba_rules:            # pgbouncer default host-based authentication 
 默认的 Pgbouncer HBA 规则很简单：
 
 1. 允许从 **本地** 使用密码登陆
-2. 允许从内网网断使用密码登陆
+2. 允许从内网网段使用密码登陆
 
 用户可以按照自己的需求进行定制。
 
@@ -2258,7 +2258,7 @@ Pgbouncer 监听端口，默认为 `6432`。
 
 参数名称： `pgbouncer_log_dir`， 类型： `path`， 层次：`C`
 
-Pgbouncer 日志目录，默认为 `/pg/log/pgbouncer`，Vector 日志代理会根据此参数收集 Pgbouncer 日志。
+Pgbouncer 日志目录，默认为 `/pg/log/pgbouncer`。
 
 
 
@@ -2437,8 +2437,6 @@ L2 VIP 只能在相同的 L2 网络中使用，这可能会对您的网络拓扑
 
 参数名称： `pg_vip_interface`， 类型： `string`， 层次：`C/I`
 
-vip network interface to listen, `auto` by default.
-
 L2 VIP 监听的网卡接口，默认为 `auto`。Pigsty 会根据 inventory 中的实例 IP 自动探测对应网卡。
 
 它应该是您节点的首要网卡名，即您在配置清单中使用的 IP 地址。
@@ -2481,17 +2479,6 @@ PostgreSQL DNS 名称后缀，默认为空字符串。
 ### `pg_dns_target`
 
 参数名称： `pg_dns_target`， 类型： `enum`， 层次：`C`
-
-Could be: `auto`, `primary`, `vip`, `none`, or an ad hoc ip address, which will be the target IP address of cluster DNS record.
-
-default values: `auto` , which will bind to `pg_vip_address` if `pg_vip_enabled`, or fallback to cluster primary instance ip address.
-
-* `vip`：bind to `pg_vip_address`
-* `primary`：resolve to cluster primary instance ip address
-* `auto`：resolve to `pg_vip_address` if `pg_vip_enabled`, or fallback to cluster primary instance ip address.
-* `none`：do not bind to any ip address
-* `<ipv4>`：bind to the given IP address
-
 
 可以是：`auto`、`primary`、`vip`、`none` 或一个特定的 IP 地址，它将是集群 DNS 记录的解析目标 IP 地址。
 
@@ -2702,7 +2689,7 @@ PG Exporter 会自动发现目标 PostgreSQL 实例中的所有数据库，并�
 
 参数的形式是由逗号分隔的数据库名称列表，例如：`db1,db2,db3`。
 
-此参数相对于 [`pg_exporter_exclude_database`] 有更高的优先级，相当于白名单模式。如果您只希望监控特定的数据库，可以使用此参数。
+此参数相对于 [`pg_exporter_exclude_database`](#pg_exporter_exclude_database) 有更高的优先级，相当于白名单模式。如果您只希望监控特定的数据库，可以使用此参数。
 
 
 
@@ -2851,7 +2838,7 @@ pgbackrest_exporter_options: >-
 
 ```yaml
 pg_rm_data: true                  # remove postgres data during remove? true by default
-pg_rm_backup: true                # remove pgbackrest backup during primary remove? true by default
+pg_rm_backup: true                # remove pgbackrest stanza (primary) & local backup dir/config during remove? true by default
 pg_rm_pkg: true                   # uninstall postgres packages during remove? true by default
 pg_safeguard: false               # stop pg_remove running if pg_safeguard is enabled, false by default
 ```
@@ -2874,9 +2861,9 @@ pg_safeguard: false               # stop pg_remove running if pg_safeguard is en
 
 参数名称： `pg_rm_backup`， 类型： `bool`， 层次：`G/C/A`
 
-删除主库时是否一并清理 pgBackRest 仓库与配置，默认值 `true`。
+删除 PGSQL 实例时是否一并清理 pgBackRest 备份仓库与配置，默认值 `true`。
 
-该参数仅对 `pg_role=primary` 的主实例生效：`pg_remove` 会先停止 pgBackRest、删除当前集群的 stanza，并在 `pgbackrest_method == 'local'` 时移除 [`pg_fs_backup`](#pg_fs_backup) 中的数据。备用集群或上游备份不会受到影响。
+其中停止 pgBackRest 与删除当前集群 stanza（`stanza-delete`）仅在 `pg_role=primary` 的主实例上执行；而移除本地备份目录（`pgbackrest_method == 'local'` 时的 `{{ pg_fs_backup }}/{{ pg_cluster }}-{{ pg_version }}`）以及 `/etc/pgbackrest/pgbackrest.conf`、`/etc/pgbackrest/initial.done` 会在所有被移除的实例上执行。备用集群或上游备份不会受到影响。
 
 
 
@@ -2885,7 +2872,7 @@ pg_safeguard: false               # stop pg_remove running if pg_safeguard is en
 
 参数名称： `pg_rm_pkg`， 类型： `bool`， 层次：`G/C/A`
 
-在清理 PGSQL 实例时是否卸载 [`pg_packages`](#pg_packages) 安装的所有软件包，默认值 `true`。
+在清理 PGSQL 实例时是否卸载 [`pg_packages`](#pg_packages) 与 [`pg_extensions`](#pg_extensions) 安装的所有软件包，默认值 `true`。
 
 如果只想暂时停机并保留二进制文件，可将其设为 `false`，否则 `pg_remove` 会调用系统包管理器彻底卸载 PostgreSQL 相关组件。
 

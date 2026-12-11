@@ -1,7 +1,7 @@
 ---
 title: Babelfish
 weight: 2104
-description: 在 Pigsty 中使用 Babelfish（PG17/18）提供 SQL Server 协议与 T-SQL 兼容能力
+description: 使用 Babelfish 提供 SQL Server 协议与 T-SQL 兼容能力，了解部署模板与各内核包的版本
 icon: fab fa-microsoft
 module: [PGSQL]
 categories: [概念]
@@ -19,9 +19,9 @@ Pigsty 允许您使用 `mssql` 模式部署 Babelfish 内核，在 PostgreSQL �
 - T-SQL 语法兼容
 - 与 Pigsty 现有能力（高可用、备份、监控、IaC）统一集成
 
-Pigsty 提供 **PostgreSQL 17/18** 兼容的 Babelfish 软件包（当前 PG18 包基线为 Babelfish `6.2.0`，基于 PostgreSQL `18.6`），默认模板 `conf/fork/mssql.yml` 选择 `pg_version: 18`。版本与平台可用性见 [**软件包清单**](/docs/repo/pgsql/)。
+EL10 和 Debian 13 的仓库提供 Babelfish 5.7.0（PostgreSQL 17.11）、6.2.0（18.6）以及预发布的 7.0.0-alpha1（19.0）。 [**完整版本字符串**](/docs/pgsql/kernel/#babelfish) · [**Babelfish 中文手册**](https://doc.pg.center/babelfish/zh/)
 
-`./configure -c fork/mssql -v 17` 可选用 PG17。默认 PG18；两种写法（`mssql` 和 `fork/mssql`）都将所选大版本写入集群及全局清单。
+`fork/mssql` 模板支持 PG17 和 PG18，默认选用 PG18。使用 `./configure -c fork/mssql -v 17` 可生成 PG17 配置。其他平台的包见 [**软件包清单**](/docs/repo/pgsql/)。
 
 
 --------
@@ -122,12 +122,12 @@ sqlcmd -S <任意节点IP>,5434 -U dbuser_mssql -P DBUser.MSSQL
 
 ## 可用扩展
 
-以下列出部分非 Contrib 扩展供参考；实际可用性与版本请在目标实例上 [**查询确认**](/docs/pgsql/kernel/#版本)。
+下表列出 PG18 的 Babelfish 6.2.0 包捆绑的四个扩展。可在目标实例上 [**查询已安装的扩展版本**](/docs/pgsql/kernel/#extensions)。
 
 | 扩展名                                             | 版本号     | 说明                            |
 |:------------------------------------------------|:--------|:------------------------------|
-| [babelfishpg_common](/ext/e/babelfishpg_common) | `5.4.0` | Transact SQL Datatype Support |
+| [babelfishpg_common](/ext/e/babelfishpg_common) | `6.2.0` | Transact SQL Datatype Support |
 | [babelfishpg_money](/ext/e/babelfishpg_money)   | `1.1.0` | babelfishpg_money             |
 | [babelfishpg_tds](/ext/e/babelfishpg_tds)       | `1.0.0` | TDS protocol extension        |
-| [babelfishpg_tsql](/ext/e/babelfishpg_tsql)     | `5.4.0` | Transact SQL compatibility    |
+| [babelfishpg_tsql](/ext/e/babelfishpg_tsql)     | `6.2.0` | Transact SQL compatibility    |
 {.full-width}

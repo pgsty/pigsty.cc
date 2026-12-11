@@ -64,7 +64,7 @@ bin/pgsql-ext pg-meta pg_duckdb pg_mooncake   # 安装指定扩展
 
 定义在 [**`pg_extensions`**](/docs/pgsql/param#pg_extensions) 里面的扩展会在 PostgreSQL [**集群创建**](/docs/pgsql/admin/cluster#创建集群) 的时候在 `pg_extension` 任务中自动安装。
 
-要在现有的 PostgreSQL 集群上安装扩展，请将扩展添加到 `all.children.<cls>.pg_extensions`，然后执行：
+要在现有的 PostgreSQL 集群上安装扩展，请将扩展添加到 `all.children.<cls>.vars.pg_extensions`，然后执行：
 
 ```bash {tab="脚本" group="tab1-tab2-tab3" value="tab1"}
 bin/pgsql-ext <cls>   # 在 <cls> 集群上安装扩展
@@ -170,7 +170,7 @@ make node-repo    # 快捷方式，刷新节点上的软件源缓存，更新对
 
 ## 配置扩展
 
-部分扩展需要预加载到 [**`shared_preload_libraries`**](https://www.postgresql.org/docs/9.0/runtime-config-resource.html#GUC-SHARED-PRELOAD-LIBRARIES) 才能使用，修改后需要 **重启数据库** 生效。
+部分扩展需要预加载到 [**`shared_preload_libraries`**](https://www.postgresql.org/docs/current/runtime-config-resource.html#GUC-SHARED-PRELOAD-LIBRARIES) 才能使用，修改后需要 **重启数据库** 生效。
 
 您可以用 [**`pg_libs`**](/docs/pgsql/param#pg_libs) 参数作为它的默认值，在配置预加载的扩展，但是这个参数只在集群初始化时生效，后面修改就无效了。
 
@@ -400,11 +400,11 @@ curl -fsSL https://repo.pigsty.cc/yum/repo | sudo tee /etc/yum.repos.d/pigsty.re
 curl -fsSL https://repo.pigsty.io/key | sudo gpg --dearmor -o /etc/apt/keyrings/pigsty.gpg
 sudo tee /etc/apt/sources.list.d/pigsty.list > /dev/null <<EOF
 deb [signed-by=/etc/apt/keyrings/pigsty.gpg] https://repo.pigsty.io/apt/infra generic main
-deb [signed-by=/etc/apt/keyrings/pigsty.gpg] https://repo.pigsty.io/apt/pgsql $(lsb_release -cs) main
+deb [signed-by=/etc/apt/keyrings/pigsty.gpg] https://repo.pigsty.io/apt/pgsql/$(lsb_release -cs) $(lsb_release -cs) main
 EOF
 sudo apt update
 
-# 中国大陆镜像：将 repo.pigsty.io 替换为 repo.pigsty.cc
+# 中国大陆镜像：将 repo.pigsty.io 替换为 repo.pigsty.cc（例如 https://repo.pigsty.cc/apt/pgsql/$(lsb_release -cs) $(lsb_release -cs) main）
 ```
 
 

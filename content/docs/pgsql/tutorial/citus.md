@@ -194,7 +194,7 @@ pgbench --select-only -nv -P1 -c10 -T500 postgres://dbuser_citus:DBUser.Citus@10
 
 要将 Citus 用于生产环境，您通常需要为 Coordinator 和每个 Worker 集群设置流复制物理副本。
 
-当前 [`conf/ha/citus.yml`](https://github.com/pgsty/pigsty/blob/main/conf/ha/citus.yml) 在 13 台主机上定义了 1 个 `pg-meta` 实例，以及 12 个 Citus 实例（6 个双节点物理集群，`pg_group` 为 0–5）。下面的 10 节点片段是另一种独立的生产拓扑示例，并非当前模板内容。
+当前 [`conf/ha/citus.yml`](https://github.com/pgsty/pigsty/blob/main/conf/ha/citus.yml) 在 13 台主机上定义了 1 个 `pg-meta` 实例，以及 12 个 Citus 实例（6 个双节点物理集群 `pg-citus1..6`，`pg_group` 为 0–5）。下面的 10 节点片段是另一种独立的生产拓扑示例，并非当前模板内容。
 
 ```yaml
 pg-citus: # citus group
@@ -218,7 +218,7 @@ pg-citus: # citus group
     pg_vip_interface: auto                    # auto detect vip interface for every member
     pg_dbsu_password: DBUser.Postgres         # enable dbsu password access for citus
     pg_extensions: [ citus, postgis, pgvector, topn, pg_cron, hll ]  # install these extensions
-    pg_libs: 'citus, pg_cron, pg_stat_statements' # citus will be added by patroni automatically
+    pg_libs: 'citus, pg_cron, pg_stat_statements' # 必须显式预加载 citus，且置于首位
     pg_users: [{ name: dbuser_citus ,password: DBUser.Citus ,pgbouncer: true ,roles: [ dbrole_admin ]    }]
     pg_databases: [{ name: citus ,owner: dbuser_citus ,extensions: [ citus, vector, topn, pg_cron, hll ] }]
     pg_parameters:

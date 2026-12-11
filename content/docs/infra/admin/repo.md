@@ -17,11 +17,11 @@ Pigsty 的 REPO 角色会下载所需软件包，并在 `/www/pigsty` 创建可�
 将软件包加入 [`repo_packages`](/docs/infra/param#repo_packages) 或 [`repo_extra_packages`](/docs/infra/param#repo_extra_packages)，然后执行：
 
 ```bash
-./infra.yml -t repo_build   # 仅当仓库不存在时下载并构建
+./infra.yml -t repo         # 检查 /www/pigsty/repo_complete，不存在时下载并构建，已存在时直接复用
 ./node.yml -t node_repo     # 刷新各节点的软件仓库配置与缓存
 ```
 
-如果 `/www/pigsty/repo_complete` 已存在，默认 `repo_build` 会跳过构建。需要强制重建时必须显式覆盖：
+执行完整 `-t repo` 流程时，`repo_check` 会先检查 `/www/pigsty/repo_complete`；若已存在则跳过构建。若直接指定 `-t repo_build`，则会绕过 `repo_check`，只要 `repo_enabled: true` 就会执行构建；附加 `-e repo_build=true` 即使配合 `repo_check` 或在 `repo_enabled: false` 时也会强制执行构建：
 
 ```bash
 ./infra.yml -t repo_build -e repo_build=true
@@ -111,7 +111,7 @@ Pigsty 聚合本地仓库自身会以 `module_hotfixes=1` 配置，避免本地 
  node-package2, node-package3, pgsql-utility, extra-modules]
 ```
 
-其中 `node-bootstrap` 包含 Ansible、Python 依赖、SOW 与 SSH 工具；`infra-package` 包含 Nginx、etcd、HAProxy、Victoria exporters、Redis/Valkey、Silo、`mcli`、SOW、Pig 与 lego。具体包名会随操作系统映射，始终以 `roles/node_id/vars/<os>.<arch>.yml` 为准。
+其中 `node-bootstrap` 包含 Ansible、Python 依赖、SOW 与 SSH 工具；`infra-package` 包含 Nginx、`dnsmasq`、etcd、HAProxy、`vip-manager`、Prometheus Exporters（`node-exporter`、`keepalived-exporter`、`pg-exporter`、`pgbackrest-exporter`、`redis-exporter`）、Redis/Valkey、Silo、`mcli`、SOW、Pig 与 lego；Victoria 套件与 Grafana、Vector、Alertmanager 位于 `infra-addons`。具体包名会随操作系统映射，始终以 `roles/node_id/vars/<os>.<arch>.yml` 为准。
 
 
 ----------------
@@ -127,5 +127,5 @@ Pigsty 聚合本地仓库自身会以 `module_hotfixes=1` 配置，避免本地 
 ./infra.yml -t repo_build -e repo_build=true  # 强制执行完整构建阶段
 ./infra.yml -t repo_nginx                   # 配置/启动仓库 Nginx
 ./node.yml -t node_repo                     # 刷新受管节点仓库缓存
-./cache.yml                                 # 用 SOW 重建元数据后制作离线包
+./cache.yml -l infra                        # 用 SOW 重建元数据后从 infra 节点制作离线包
 ```

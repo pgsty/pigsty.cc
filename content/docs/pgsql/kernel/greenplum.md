@@ -88,7 +88,7 @@ mx-sdw:
     pg_shard: mx                   # pgsql sharding name & gpsql deployment name
     pg_cluster: mx-sdw             # these segment clusters name is mx-sdw
     pg_preflight_skip: true        # skip preflight check (since pg_seq & pg_role & pg_cluster not exists)
-    pg_exporter_config: pg_exporter_basic.yml                             # use basic config to avoid segment server crash
+    pg_exporter_config: pg_exporter.yml                                   # use default pg_exporter config
     pg_exporter_params: 'options=-c%20gp_role%3Dutility&sslmode=disable'  # use gp_role = utility to connect to segments
 
 ```

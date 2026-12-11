@@ -1,14 +1,14 @@
 ---
 title: 参数列表
 weight: 3230
-description: NODE 模块提供了 11 组共 74 个配置参数
+description: NODE 模块提供了 11 组共 73 个 CMDB 参数与 1 个角色默认参数（文档收录 74 项）
 icon: fa-solid fa-sliders
 modules: [NODE]
 categories: [参考]
 ---
 
 
-[NODE](/docs/node) 模块负责将主机节点调整到期待的目标状态，并将其纳入 Pigsty 的监控系统中。
+[NODE](/docs/node) 模块负责将主机节点调整到期待的目标状态，并将其纳入 Pigsty 的监控系统中。本页按 11 个参数组收录 74 项参数，包含 `files/cmdb.sql` 中登记的 **73 个 NODE CMDB 参数** 以及 1 个角色默认参数 [`node_tuned_profile_dir`](#node_tuned_profile_dir)。
 
 
 
@@ -62,8 +62,8 @@ categories: [参考]
 
 | 参数                                                |     类型     | 级别  | 说明                            |
 |:--------------------------------------------------|:----------:|:---:|:------------------------------|
-| [`node_repo_modules`](#node_repo_modules)         |   `enum`   | `C` | 在节点上启用哪些软件源模块？默认为 local       |
-| [`node_repo_remove`](#node_repo_remove)           |   `bool`   | `C` | 配置节点软件仓库时，删除节点上现有的仓库吗？        |
+| [`node_repo_modules`](#node_repo_modules)         |  `string`  | `C/A` | 在节点上启用哪些软件源模块？默认为 local       |
+| [`node_repo_remove`](#node_repo_remove)           |   `bool`   | `C/A` | 配置节点软件仓库时，删除节点上现有的仓库吗？        |
 | [`node_packages`](#node_packages)                 | `string[]` | `C` | 要在当前节点上安装的软件包列表               |
 | [`node_default_packages`](#node_default_packages) | `string[]` | `G` | 默认在所有节点上安装的软件包列表              |
 | [`node_uv_env`](#node_uv_env)                     |   `path`   | `C` | uv venv 路径，默认 /data/venv，空则跳过 |
@@ -109,7 +109,7 @@ categories: [参考]
 | [`node_admin_ssh_exchange`](#node_admin_ssh_exchange) |   `bool`   | `C` | 是否在节点之间交换管理员 ssh 密钥                        |
 | [`node_admin_pk_current`](#node_admin_pk_current)     |   `bool`   | `C` | 将当前用户的 ssh 公钥添加到管理员的 authorized_keys 中吗？ |
 | [`node_admin_pk_list`](#node_admin_pk_list)           | `string[]` | `C` | 要添加到管理员用户的 ssh 公钥                        |
-| [`node_aliases`](#node_aliases)                       |   `dict`   | `C` | 配置主机上的 Shell Alias 命令，KV 字典              |
+| [`node_aliases`](#node_aliases)                       |   `dict`   | `C/I` | 配置主机上的 Shell Alias 命令，KV 字典              |
 {.full-width .wide .expand}
 
 [`NODE_TIME`](#node_time) 参数组用于配置节点的时区、NTP 时间同步与定时任务。
@@ -145,7 +145,7 @@ categories: [参考]
 | [`haproxy_enabled`](#haproxy_enabled)               |   `bool`    |   `C`   | 在此节点上启用 haproxy 吗？            |
 | [`haproxy_clean`](#haproxy_clean)                   |   `bool`    | `G/C/A` | 清除所有现有的 haproxy 配置吗？          |
 | [`haproxy_reload`](#haproxy_reload)                 |   `bool`    |   `A`   | 配置后重新加载 haproxy 吗？            |
-| [`haproxy_auth_enabled`](#haproxy_auth_enabled)     |   `bool`    |   `G`   | 启用 haproxy 管理页面的身份验证？         |
+| [`haproxy_auth_enabled`](#haproxy_auth_enabled)     |   `bool`    |   `G`   | 保留参数（管理页面始终启用 HTTP 基本认证）     |
 | [`haproxy_admin_username`](#haproxy_admin_username) | `username`  |   `G`   | haproxy 管理用户名，默认为 `admin`     |
 | [`haproxy_admin_password`](#haproxy_admin_password) | `password`  |   `G`   | haproxy 管理密码，默认为 `pigsty`     |
 | [`haproxy_exporter_port`](#haproxy_exporter_port)   |   `port`    |   `C`   | haproxy exporter 的端口，默认为 9101 |
@@ -172,7 +172,7 @@ categories: [参考]
 | [`vector_data`](#vector_data)                 |   `path`   |  `C`  | vector 数据目录，默认为 /data/vector |
 | [`vector_port`](#vector_port)                 |   `port`   |  `C`  | vector 指标监听端口，默认为 9598       |
 | [`vector_read_from`](#vector_read_from)       |   `enum`   |  `C`  | vector 从头还是从尾开始读取日志          |
-| [`vector_log_endpoint`](#vector_log_endpoint) | `string[]` |  `C`  | 日志发送目标端点，默认发送至 infra 组       |
+| [`vector_log_endpoint`](#vector_log_endpoint) | `string[]` |  `C`  | 日志接收端点 URL 列表；`['infra']` 自动发现 infra 的 VictoriaLogs，`[]` 禁用转发 |
 {.full-width}
 
 
@@ -206,7 +206,7 @@ node_load1{cls="pg-test", ins="pg-test-2", ip="10.10.10.12", job="node"}
 node_load1{cls="pg-test", ins="pg-test-3", ip="10.10.10.13", job="node"}
 ```
 
-在执行默认的 PostgreSQL 部署时，因为 Pigsty 默认采用节点独占1:1部署，因此可以通过 [`node_id_from_pg`](#node_id_from_pg) 参数，将数据库实例的身份参数（[`pg_cluster`](/docs/pgsql/param#pg_cluster) 借用至节点的 `ins` 与 `cls` 标签上。
+在执行默认的 PostgreSQL 部署时，因为 Pigsty 默认采用节点独占 1:1 部署，因此可以通过 [`node_id_from_pg`](#node_id_from_pg) 参数，将数据库实例的身份参数（[`pg_cluster`](/docs/pgsql/param#pg_cluster) 与 [`pg_seq`](/docs/pgsql/param#pg_seq)）借用至节点的 `ins` 与 `cls` 标签上。
 
 |               名称                |    类型    |  层级   | 必要性    | 说明           |
 |:-------------------------------:|:--------:|:-----:|--------|--------------|
@@ -233,8 +233,7 @@ node_id_from_pg: true             # 如果可行，是否借用 postgres 身份�
 
 主机节点的身份参数，如果没有显式设置，则会使用现有的主机 Hostname 作为节点名。本参数虽然是身份参数，但因为有合理默认值，所以是可选项。
 
-如果启用了 [`node_id_from_pg`](#node_id_from_pg) 选项（默认启用），且 `nodename` 没有被显式指定，
-那么 [`nodename`](#nodename) 会尝试使用 `${pg_cluster}-${pg_seq}` 作为实例身份参数，如果集群没有定义 PGSQL 模块，那么会回归到默认值，也就是主机节点的 HOSTNAME。
+如果启用了 [`node_id_from_pg`](#node_id_from_pg) 选项（默认启用），且当前节点定义了 PGSQL 模块（同时存在非空的 `pg_cluster` 与 `pg_seq`），那么 [`nodename`](#nodename) 会被固定派生为 `${pg_cluster}-${pg_seq}`，**即使已显式设置了 `nodename` 也会被覆盖**。若需要在 PGSQL 节点上保留自定义 `nodename`，请将 `node_id_from_pg` 设置为 `false`。如果节点未定义 PGSQL 模块，且未显式指定 `nodename`，则会回退到主机现有的 HOSTNAME。
 
 
 
@@ -259,8 +258,7 @@ node_id_from_pg: true             # 如果可行，是否借用 postgres 身份�
 
 是否使用 [`nodename`](#nodename) 覆盖主机名？默认值为 `true`，在这种情况下，如果你设置了一个非空的 [`nodename`](#nodename)，那么它会被用作当前主机的 HOSTNAME。
 
-当 `nodename` 配置为空时，如果  [`node_id_from_pg`](#node_id_from_pg) 参数被配置为 `true` （默认为真），那么 Pigsty 会尝试借用1:1定义在节点上的 PostgreSQL 实例的身份参数作为主机的节点名。
-也就是 `{{ pg_cluster }}-{{ pg_seq }}`，如果该节点没有安装 PGSQL 模块，则会回归到默认什么都不做的状态。
+如果 [`node_id_from_pg`](#node_id_from_pg) 参数为 `true`（默认启用），且节点上定义了 PGSQL 实例（`pg_cluster` 与 `pg_seq` 均非空），Pigsty 会直接使用 `{{ pg_cluster }}-{{ pg_seq }}` 作为 [`nodename`](#nodename)（覆盖显式设置的 `nodename`），并在本参数为 `true` 时写入主机名。如果该节点没有定义 PGSQL 模块，且 `nodename` 为空，则会保留现有主机名不做修改。
 
 因此，如果您将 [`nodename`](#nodename) 留空，并且没有启用 [`node_id_from_pg`](#node_id_from_pg) 参数时，Pigsty 不会对现有主机名进行任何修改。
 
@@ -318,7 +316,7 @@ node_dns_options:                 # dns resolv options in `/etc/resolv.conf`
 
 ### `node_write_etc_hosts`
 
-参数名称： `node_write_etc_hosts`， 类型： `bool`， 层次：`G|C|I`
+参数名称： `node_write_etc_hosts`， 类型： `bool`， 层次：`G/C/I`
 
 是否修改目标节点上的 `/etc/hosts`？默认值为 `true`。例如，在容器环境中通常不允许修改此配置文件，此时可设为 `false` 跳过。
 
@@ -362,7 +360,7 @@ node_dns_options:                 # dns resolv options in `/etc/resolv.conf`
 如何配置 DNS 服务器？有三种选项：`add`、`none`、`overwrite`，默认值为 `add`。
 
 * `add`：将 [`node_dns_servers`](#node_dns_servers) 中的记录写入 `/etc/resolv.conf`，置于已有 DNS 服务器 **之前**，再从 `/etc/resolv.conf` 和 systemd-resolved 的上游列表中去重追加最多三个已有地址，排除 `127.0.0.53`、`127.0.0.54`、管理节点 IP 及已配置的服务器。（默认）
-* `overwrite`：使用将 [`node_dns_servers`](#node_dns_servers) 中的记录覆盖 `/etc/resolv.conf`
+* `overwrite`：使用 [`node_dns_servers`](#node_dns_servers) 中的记录覆盖 `/etc/resolv.conf`
 * `none`：跳过 DNS 服务器配置，如果您的环境中已经配置有 DNS 服务器，则可以直接跳过 DNS 配置。
 
 
@@ -638,7 +636,7 @@ node_kernel_modules: [ softdog, ip_vs, ip_vs_rr, ip_vs_wrr, ip_vs_sh ]
 
 参数名称： `node_hugepage_ratio`， 类型： `float`， 层次：`C`
 
-节点内存大页占内存的比例，默认为 `0`，有效范围：`0` ~ `0.40`
+节点内存大页占内存的比例，默认为 `0`（禁用），有效范围为 `(0, 0.90)`（严格大于 `0` 且小于 `0.90`；超过此范围将回退为 `0`）。PostgreSQL 场景通常建议设置在 `0.25` ～ `0.40` 之间。
 
 此内存比例将以大页的形式分配，并为 PostgreSQL 预留。 [`node_hugepage_count`](#node_hugepage_count) 是具有更高优先级和精度的参数版本。
 
@@ -654,7 +652,7 @@ node_kernel_modules: [ softdog, ip_vs, ip_vs_rr, ip_vs_wrr, ip_vs_sh ]
 
 ### `node_overcommit_ratio`
 
-参数名称： `node_overcommit_ratio`， 类型： `int`， 层次：`C`
+参数名称： `node_overcommit_ratio`， 类型： `float`， 层次：`C`
 
 节点内存超额分配比率，默认为：`0`。这是一个从 `0` 到 `100+` 的整数。
 
@@ -670,8 +668,9 @@ node_kernel_modules: [ softdog, ip_vs, ip_vs_rr, ip_vs_wrr, ip_vs_sh ]
 
 参数名称： `node_tune`， 类型： `enum`， 层次：`C`
 
-针对机器进行调优的预制方案，基于 `tuned` 提供服务。有四种预制模式：
+针对机器进行调优的预制方案，基于 `tuned` 提供服务。有五种模式：
 
+* `none`：跳过 `tuned` 调优配置
 * `tiny`：微型虚拟机
 * `oltp`：常规 OLTP 模板，优化延迟（默认值）
 * `olap`：常规 OLAP 模板，优化吞吐量
@@ -877,7 +876,7 @@ node_aliases: {}                  # shell aliases to write into `/etc/profile.d/
 
 是否在本节点上创建一个专用管理员用户？默认值为：`true`。
 
-Pigsty 默认会在每个节点上创建一个管理员用户（拥有免密 sudo 与 ssh 权限），默认的管理员名为 `dba (uid=88)` 的管理用户，可以从元节点上通过 SSH 免密访问环境中的其他节点并执行免密 sudo。
+Pigsty 默认会在每个节点上创建一个管理员用户，默认名为 `dba`（`uid=88`），其 sudo 权限由 [`node_admin_sudo`](#node_admin_sudo) 控制（默认为 `nopass` 免密 sudo）。控制节点上的部署用户通过 [`node_admin_pk_current`](#node_admin_pk_current)（默认 `true`）和 [`node_admin_pk_list`](#node_admin_pk_list) 将公钥单向下发到目标节点以实现 SSH 免密访问；节点间的管理员 SSH 互信由 [`node_admin_ssh_exchange`](#node_admin_ssh_exchange) 单独控制，默认关闭（`false`）。
 
 
 
@@ -917,11 +916,11 @@ Pigsty 默认会在每个节点上创建一个管理员用户（拥有免密 sud
 
 * `nopass`：授予免密 sudo 权限（默认，允许执行所有命令但无需密码）
 * `all`：授予完整 sudo 权限（需要密码）
-* `limit`：授予有限的 sudo 权限（仅允许执行特定命令）
+* `limit`：授予有限的免密 sudo 权限（仅允许执行特定命令：`systemctl`、`journalctl`、`cat`、`less`、`tail`、`head`）
 
 Pigsty 默认使用 `nopass` 模式，管理员用户可以无需密码执行任意 sudo 命令，这对于自动化运维非常方便。
 
-在安全要求较高的生产环境中，您可能需要将此参数调整为 `limit` 或 `all`，以限制管理员的权限范围。
+任何未识别的取值都会回退为 `nopass`（`NOPASSWD: ALL`），因此请仅使用上述三个合法值。
 
 
 
@@ -975,7 +974,7 @@ Pigsty 默认使用 `nopass` 模式，管理员用户可以无需密码执行任
 
 ### `node_aliases`
 
-参数名称： `node_aliases`， 类型： `dict`， 层次：`C`
+参数名称： `node_aliases`， 类型： `dict`， 层次：`C/I`
 
 用于写入主机 `/etc/profile.d/node.alias.sh` 的 shell 别名，默认值为：`{}` 空字典。
 
@@ -1018,7 +1017,7 @@ node_crontab: [ ]                 # `/etc/crontab`中的crontab条目
 
 设置节点时区，空字符串表示跳过。默认值是空字符串，默认不会修改默认的时区（即使用通常的默认值 UTC）
 
-在中国地区使用时，建议设置为 `Asia/Hong_Kong` / `Asia/ShangHai`。
+在中国地区使用时，建议设置为 `Asia/Hong_Kong` / `Asia/Shanghai`。
 
 
 
@@ -1196,7 +1195,7 @@ VRID 是一个范围从 `1` 到 `254` 的正整数，用于标识一个网络中
 
 ### `vip_dns_suffix`
 
-参数名称： `vip_dns_suffix`， 类型： `string`， 层次：`C/I`
+参数名称： `vip_dns_suffix`， 类型： `string`， 层次：`C`
 
 节点集群 L2 VIP 使用的 DNS 名称，默认是空字符串，即直接使用集群名本身作为 DNS 名。
 
@@ -1217,7 +1216,7 @@ VRRP 认证密码，用于 keepalived VRRP 协议认证。默认为空字符串�
 
 ### `vip_exporter_port`
 
-参数名称： `vip_exporter_port`， 类型： `port`， 层次：`C/I`
+参数名称： `vip_exporter_port`， 类型： `port`， 层次：`C`
 
 keepalived exporter 监听端口号，默认为：`9650`。
 
@@ -1239,7 +1238,7 @@ HAProxy 默认在所有节点上安装启用，并以类似于 Kubernetes NodePo
 haproxy_enabled: true             # 在此节点上启用haproxy？
 haproxy_clean: false              # 清理所有现有的haproxy配置？
 haproxy_reload: true              # 配置后重新加载haproxy？
-haproxy_auth_enabled: true        # 为haproxy管理页面启用身份验证
+haproxy_auth_enabled: true        # 保留参数（stats 管理页面始终启用 HTTP 基本认证）
 haproxy_admin_username: admin     # haproxy管理用户名，默认为`admin`
 haproxy_admin_password: pigsty    # haproxy管理密码，默认为`pigsty`
 haproxy_exporter_port: 9101       # haproxy管理/导出端口，默认为9101
@@ -1284,9 +1283,9 @@ haproxy_services: []              # 需要在节点上暴露的haproxy服务列�
 
 参数名称： `haproxy_auth_enabled`， 类型： `bool`， 层次：`G`
 
-为 haproxy 管理页面启用身份验证，默认值为 `true`，它将要求管理页面进行 http 基本身份验证。
+保留参数，默认值为 `true`。在当前实现中，HAProxy stats 管理页面（`/etc/haproxy/haproxy.cfg`）**始终启用** HTTP 基本认证，将其设为 `false` 不会关闭认证。
 
-建议不要禁用认证，因为您的流量控制页面将对外暴露，这是比较危险的。
+如需调整登录凭据，请修改 [`haproxy_admin_username`](#haproxy_admin_username) 与 [`haproxy_admin_password`](#haproxy_admin_password)。
 
 
 
@@ -1446,23 +1445,22 @@ node_exporter_options: '--no-collector.softnet --no-collector.nvme --collector.t
 
 Vector 是 Pigsty 自 v4 起使用的日志收集组件，会收集各个模块产生的日志并发送至基础设施节点上的 VictoriaLogs 服务。
 
-* `INFRA`： 基础设施组件的日志只会在 Infra 节点上收集。
-    * `nginx-access`: `/var/log/nginx/*.log`
-    * `nginx-error`：`/var/log/nginx/error.log`，同时兼容旧路径 `/var/log/nginx-error.log`。访问日志采集会排除 `error.log`。
-    * `grafana`: `/var/log/grafana/*.log`
+* `INFRA`：基础设施组件的日志只会在 Infra 节点上收集。
+    * `nginx-access`：`/var/log/nginx/*.log`（访问日志采集会排除 `error.log`）
+    * `nginx-error`：`/var/log/nginx/error.log`，同时兼容旧路径 `/var/log/nginx-error.log`
 
 * `NODES`：主机相关日志，所有节点上都会启用收集。
     * 通过 `journald` 统一采集系统服务日志（`job=syslog`），不依赖固定的 `/var/log/*` 文件路径。
 
 * `PGSQL`：PostgreSQL 相关的日志，只有节点配置了 [PGSQL](/docs/pgsql) 模块才会启用收集。
-    * `postgres`: `/pg/log/postgres/*`
-    * `patroni`: `/pg/log/patroni/patroni.log`（`job=patroni`）
-    * `pgbackrest`: `/pg/log/pgbackrest/*.log`
+    * `postgres`：`/pg/log/postgres/*.csv`
+    * `patroni`：`/pg/log/patroni/patroni.log`（`job=patroni`）
+    * `pgbackrest`：`/pg/log/pgbackrest/*.log`
 
 * `REDIS`：Redis 相关日志，只有节点配置了 [REDIS](/docs/redis) 模块才会启用收集。
-    * `redis`: `/var/log/redis/*.log`
+    * `redis`：`/var/log/redis/*.log`
 
-> 日志目录会根据这些参数的配置自动调整：[`pg_log_dir`](/docs/pgsql/param#pg_log_dir), [`patroni_log_dir`](/docs/pgsql/param#patroni_log_dir), [`pgbackrest_log_dir`](/docs/pgsql/param#pgbackrest_log_dir)
+> 日志目录会根据这些参数的配置自动调整：[`pg_log_dir`](/docs/pgsql/param#pg_log_dir)、[`patroni_log_dir`](/docs/pgsql/param#patroni_log_dir)、[`pgbackrest_log_dir`](/docs/pgsql/param#pgbackrest_log_dir)。
 
 
 ```yaml
@@ -1536,6 +1534,8 @@ Vector 日志读取起始位置，默认值为：`beginning`。
 
 参数名称： `vector_log_endpoint`， 类型： `string[]`， 层次：`C`
 
-日志发送目标端点列表，默认值为：`[ infra ]`。
+日志接收端点列表，默认值为 `[ 'infra' ]`。支持三种配置形式：
 
-指定将日志发送至哪个节点组的 VictoriaLogs 服务。默认发送至 `infra` 组的节点。
+* **`['infra']`**（默认值，单元素哨兵值）：自动发现 `infra` 清单组中所有启用了 `vlogs_enabled: true` 的节点，并将日志发送至 `http://<host>:<vlogs_port>/insert/jsonline`。
+* **显式 HTTP 接收端 URL 列表**：例如 `['http://10.10.10.10:9428/insert/jsonline']`（支持 `${admin_ip}` 占位符替换）；注意此处填写的是字面 HTTP URL，**不会** 按 Ansible 清单组名解析其他组。
+* **`[]`**（空列表）：禁用日志转发（不生成 HTTP sink，Vector 仍继续暴露本地监控指标）。

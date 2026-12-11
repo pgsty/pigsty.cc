@@ -150,10 +150,11 @@ bin/vault-add 10.10.10.14
 脚本会执行 `./vault.yml -l 10.10.10.14`：新成员签发证书、获取解封密钥，通过 Raft `retry_join` 加入现有集群并自动解封，同时注册到监控系统。
 新成员不是 `vault_seq` 最小的成员，所以绝不会执行初始化。
 
-完成后，刷新现有成员的配置与证书：
+完成后，刷新现有成员的配置与证书（启用了 VIP 时一并刷新 keepalived 对端列表）：
 
 ```bash
 ./vault.yml -l 'vault,!10.10.10.14' -t vault_config,vault_launch
+./node.yml  -l vault -t vip_refresh                # 若已启用 vip_enabled
 ```
 
 配置或证书发生变化时，`vault_launch` 会逐个重启现有成员，使更新立即生效。
@@ -192,15 +193,16 @@ bin/vault-add 10.10.10.14
 bin/vault-rm 10.10.10.13          # 从集群中摘除 10.10.10.13
 ```
 
-脚本会执行 `./vault-rm.yml -l 10.10.10.13 -e vault_safeguard=false`，依次完成：在存活成员上执行 `bao operator raft remove-peer vault-3`，注销监控目标，停止服务，删除本机数据与配置。一次传入多个成员时，剧本会逐个摘除。摘除之前，剧本会核对该成员的实例号与它在 Raft 中登记的地址是否对应：清单中的 `vault_seq` 写错时会中止，不会误摘其他成员。
+脚本会执行 `./vault-rm.yml -l 10.10.10.13 -e vault_safeguard=false -e vault_rm_member_only=true`（若所选 IP 覆盖了整个集群，包括单节点集群的唯一成员，剧本会直接中止，防止误走整集群销毁），依次完成：在一个存活成员上通过 tmpfs `/run/.pigsty-bao-token` 分两阶段执行摘除——先只读预检全部目标的实例号与 Raft 地址是否与 `list-peers` 一致（清单中的 `vault_seq` 写错时直接中止，不改动任何成员），再串行逐个执行 `bao operator raft remove-peer vault-3`（带重试以度过选主）——随后注销监控目标，停止服务，删除本机数据与配置。
 
 **执行期间，被移除的成员必须仍在配置清单的 `vault` 分组中**：剧本需要从清单中找到存活成员来执行摘除操作。如果摘除失败（例如管理员令牌无效），剧本会在重试几次后中止，不会删除任何数据。
 
-成功后，编辑配置清单删除该成员，再刷新其余成员的配置：
+成功后，编辑配置清单删除该成员，再刷新其余成员的配置（启用 VIP 时一并刷新 keepalived 对端列表；详见 [永久退出 VIP 组](#vip-入口)）：
 
 ```bash
 vi pigsty.yml                     # 从 vault 分组中删除 10.10.10.13
 ./vault.yml -l vault -t vault_config,vault_launch
+./node.yml  -l vault -t vip_refresh                # 若已启用 vip_enabled
 ```
 
 > [!WARNING] 注意容错能力
@@ -241,7 +243,7 @@ bin/vault-add 10.10.10.13          # 以同样的 vault_seq 重新加入集群
 
 如果该成员正持有 VIP，请先 [让出 VIP](#vip-入口)，否则重建期间入口不可用。
 
-以上做法只适用于多成员集群：单节点集群的唯一成员一旦执行 `bin/vault-rm`，就等于销毁整个集群，请改用 [恢复快照](#恢复快照) 的流程。
+以上做法只适用于多成员集群：对单节点集群的唯一成员执行 `bin/vault-rm <ip>` 时，脚本附加的 `-e vault_rm_member_only=true` 会直接中止操作以防止误删整套集群；单节点重建请改用 [恢复快照](#恢复快照) 的流程（若确实要销毁整套单节点集群，请使用无参数的 `bin/vault-rm` 或 `./vault-rm.yml -l vault -e vault_safeguard=false`）。
 
 重建出来的成员会从 active 成员同步全部数据。即使重建的是 `vault_seq` 最小的成员，由于其他成员已经初始化，剧本也不会执行初始化。
 
@@ -451,11 +453,11 @@ ansible 10.10.10.12 -b -m systemd -a 'name=openbao state=restarted'
 > 执行前请确认：没有任何消费者仍在使用 VAULT；管理节点上的 `files/pki/vault/` 完好。成员上的本地快照会随数据目录一起删除，剧本会先把一份最终快照回收到管理节点。
 
 ```bash
-bin/vault-rm                                        # 倒计时后销毁整个集群
-./vault-rm.yml -l vault -e vault_safeguard=false    # 与上一条等价
+bin/vault-rm                                        # 交互输入集群名 vault 确认，倒计时后销毁整个集群
+./vault-rm.yml -l vault -e vault_safeguard=false    # 与上一条等价（无集群名交互提示）
 ```
 
-移除整个集群时，剧本会先列出现存的 `tde/*` 与 `kes/*` 消费者，暂停 5 秒，在一个成员上拍摄 **最终快照** 并回收到管理节点的 `files/pki/vault/backup/`，然后才注销监控、停止服务并删除数据。拍摄之前，剧本会核对管理节点上的 `unseal.key` 与成员上的是否一致：没有这把密钥，最终快照无法解开，因此不一致时同样会中止。它不会执行 `raft remove-peer`，也不会删除管理节点上的 `files/pki/vault/` 与成员上的审计日志。
+移除整个集群时，剧本会先列出现存的 `tde/*` 与 `kes/*` 消费者，暂停 5 秒，在一个成员上拍摄 **最终快照** 并回收到管理节点的 `files/pki/vault/backup/`（`0600`），然后才注销监控、停止服务并删除数据。拍摄之前，剧本会在全部成员上核对管理节点 `files/pki/vault/unseal.key` 与成员 `/etc/openbao/unseal.key` 是否均为 32 字节常规文件且 SHA-256 校验和一致（`--check` 模式下也会执行）：没有这把密钥，最终快照无法解开，因此不一致时同样会中止。它不会执行 `raft remove-peer`，也不会删除管理节点上的 `files/pki/vault/` 与成员上的审计日志。
 
 如果最终快照失败，剧本会在删除任何东西之前中止。对于已经损坏、或者从未初始化成功的集群，没有快照可拍，可以显式跳过这一步：
 

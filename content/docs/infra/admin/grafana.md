@@ -32,7 +32,7 @@ vi pigsty.yml # 取消注释DB/User定义：dbuser_grafana  grafana
 bin/pgsql-user  pg-meta  dbuser_grafana
 bin/pgsql-db    pg-meta  grafana
 
-psql postgres://dbuser_grafana:DBUser.Grafana@meta:5436/grafana -c \
+psql postgres://dbuser_grafana:DBUser.Grafana@pg-meta:5436/grafana -c \
   'CREATE TABLE t(); DROP TABLE t;' # 检查连接串可用性
   
 vi /etc/grafana/grafana.ini # 修改 [database] type url
@@ -89,7 +89,7 @@ postgres://dbuser_grafana:DBUser.Grafana@10.10.10.11:5432/grafana # 主库直连
 postgres://dbuser_grafana:DBUser.Grafana@10.10.10.11:5436/grafana # 直连default服务
 postgres://dbuser_grafana:DBUser.Grafana@10.10.10.11:5433/grafana # 连接串读写服务
 
-postgres://dbuser_grafana:DBUser.Grafana@10.10.10.12:5432/grafana # 主库直连
+postgres://dbuser_grafana:DBUser.Grafana@10.10.10.12:5432/grafana # 从库直连
 postgres://dbuser_grafana:DBUser.Grafana@10.10.10.12:5436/grafana # 直连default服务
 postgres://dbuser_grafana:DBUser.Grafana@10.10.10.12:5433/grafana # 连接串读写服务
 ```
@@ -180,9 +180,9 @@ bin/pgsql-db pg-meta grafana # 在`pg-meta`集群上创建`grafana`数据库
 您可以使用不同的 [服务](/docs/concept/ha/svc) 或 [接入](/docs/concept/sec/ac) 方式访问数据库，例如：
 
 ```bash
-postgres://dbuser_grafana:DBUser.Grafana@meta:5432/grafana # 直连
-postgres://dbuser_grafana:DBUser.Grafana@meta:5436/grafana # default服务
-postgres://dbuser_grafana:DBUser.Grafana@meta:5433/grafana # primary服务
+postgres://dbuser_grafana:DBUser.Grafana@pg-meta:5432/grafana # 直连
+postgres://dbuser_grafana:DBUser.Grafana@pg-meta:5436/grafana # default服务
+postgres://dbuser_grafana:DBUser.Grafana@pg-meta:5433/grafana # primary服务
 ```
 
 这里，我们将使用通过负载均衡器直接访问主库的 [Default服务](/docs/pgsql/service#default服务) 访问数据库。
@@ -190,7 +190,7 @@ postgres://dbuser_grafana:DBUser.Grafana@meta:5433/grafana # primary服务
 首先检查连接串是否可达，以及是否有权限执行 DDL 命令。
 
 ```bash
-psql postgres://dbuser_grafana:DBUser.Grafana@meta:5436/grafana -c \
+psql postgres://dbuser_grafana:DBUser.Grafana@pg-meta:5436/grafana -c \
   'CREATE TABLE t(); DROP TABLE t;'
 ```
 
@@ -214,7 +214,7 @@ psql postgres://dbuser_grafana:DBUser.Grafana@meta:5436/grafana -c \
 ```ini
 [database]
 type = postgres
-url =  postgres://dbuser_grafana:DBUser.Grafana@meta/grafana
+url = postgres://dbuser_grafana:DBUser.Grafana@pg-meta:5436/grafana
 ```
 
 随后重启 Grafana 即可：
@@ -245,40 +245,35 @@ cd ~/pigsty/files/grafana
 ```bash
 vagrant@meta:~/pigsty/files/grafana
 $ ./grafana.py init
-Grafana API: admin:pigsty @ http://10.10.10.10:3000
-init dashboard : home.json
-init folder pgcat
-init dashboard: pgcat / pgcat-table.json
-init dashboard: pgcat / pgcat-bloat.json
-init dashboard: pgcat / pgcat-query.json
+Grafana API: admin:****** @ http://10.10.10.10:3000/ui
+init dashboard : pigsty.json
+init folder infra
+init dashboard: infra / infra-overview.json
+init dashboard: infra / nginx-instance.json
+init dashboard: infra / grafana-instance.json
+init dashboard: infra / vmetrics-instance.json
+init dashboard: infra / vlogs-instance.json
+...
+init folder node
+init dashboard: node / node-overview.json
+init dashboard: node / node-cluster.json
+init dashboard: node / node-instance.json
+...
 init folder pgsql
-init dashboard: pgsql / pgsql-replication.json
-init dashboard: pgsql / pgsql-table.json
-init dashboard: pgsql / pgsql-activity.json
-init dashboard: pgsql / pgsql-cluster.json
-init dashboard: pgsql / pgsql-node.json
-init dashboard: pgsql / pgsql-database.json
-init dashboard: pgsql / pgsql-xacts.json
 init dashboard: pgsql / pgsql-overview.json
-init dashboard: pgsql / pgsql-session.json
-init dashboard: pgsql / pgsql-tables.json
+init dashboard: pgsql / pgsql-cluster.json
 init dashboard: pgsql / pgsql-instance.json
-init dashboard: pgsql / pgsql-queries.json
-init dashboard: pgsql / pgsql-alert.json
-init dashboard: pgsql / pgsql-service.json
-init dashboard: pgsql / pgsql-persist.json
-init dashboard: pgsql / pgsql-proxy.json
-init dashboard: pgsql / pgsql-query.json
-init folder pglog
-init dashboard: pglog / pglog-instance.json
-init dashboard: pglog / pglog-analysis.json
-init dashboard: pglog / pglog-session.json
+init dashboard: pgsql / pgsql-database.json
+init dashboard: pgsql / pgcat-instance.json
+init dashboard: pgsql / pgcat-database.json
+init dashboard: pgsql / pgcat-table.json
+...
 ```
 
 该脚本会通过 Grafana API 导入仪表盘。你可以使用环境变量显式指定 Grafana 访问参数，以及可选的文档版本基线 `PIGSTY_VERSION`（infra 节点默认读取 `/infra/dashboards/.pigsty-version`）：
 
 ```bash
-export GRAFANA_ENDPOINT=http://10.10.10.10:3000
+export GRAFANA_ENDPOINT=http://10.10.10.10:3000/ui
 export GRAFANA_USERNAME=admin
 export GRAFANA_PASSWORD=pigsty
 # export PIGSTY_VERSION=v4.7.0
@@ -308,11 +303,12 @@ export GRAFANA_PASSWORD=pigsty
 您可以直接通过修改 Pigsty 配置文件，更改 Grafana 使用的后端数据源，一步到位的完成切换 Grafana 后端数据库的工作。编辑 `pigsty.yml` 中 [`grafana_pgurl`](/docs/infra/param#grafana_pgurl) 参数，将其修改为：
 
 ```yaml
-grafana_pgurl: postgres://dbuser_grafana:DBUser.Grafana@meta:5436/grafana
+grafana_pgurl: postgres://dbuser_grafana:DBUser.Grafana@pg-meta:5436/grafana
 ```
 
-然后重新执行 [`infra.yml`](/docs/infra/playbook#infrayml) 中的 `grafana` 任务，即可完成 Grafana 升级
+然后重新执行 [`infra.yml`](/docs/infra/playbook#infrayml) 中的 `grafana` 与 `add_ds` 任务，并重新注册 PostgreSQL 数据源，即可完成 Grafana 切换：
 
 ```bash
-./infra.yml -t grafana
+./infra.yml -t grafana,add_ds     # 重新配置 Grafana、导入仪表盘并注册 Victoria 数据源
+./pgsql.yml -t add_ds             # 重新注册所有 PostgreSQL 业务数据库数据源
 ```

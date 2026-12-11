@@ -44,6 +44,8 @@ Pigsty 的主目录默认放置于 `~/pigsty`，该目录下的文件结构如�
     - 数据迁移任务定义
   - pki/   {open=false}
     - 自签名 CA 与证书
+- docker/   {open=false}
+  - Docker 容器化测试与镜像构建定义
 - roles/   {open=false}
   - Ansible 角色实现
 - templates/   {open=false}
@@ -52,6 +54,7 @@ Pigsty 的主目录默认放置于 `~/pigsty`，该目录下的文件结构如�
   - Vagrant 沙箱定义
 - terraform/   {open=false}
   - OpenTofu 云资源模板（兼容 Terraform）
+- AGENTS.md · 生产环境与 AI 代理运维护栏指南
 - configure
 - ansible.cfg
 - pigsty.yml
@@ -150,8 +153,6 @@ rsync -avz ./ meta-2:~/pigsty
 - conf · root:infra 0750/
   - patronictl.yml · root:admin 0640
 - tmp · root:infra 0750/   {open=false}
-- hosts · dnsmasq:dnsmasq 0755，DNS 记录/
-  - default · root:root 0644
 - datasources · root:infra 0750/
   - *.json · 0600，由 register 生成
 - dashboards · root:infra 0750/   {open=false}
@@ -193,6 +194,8 @@ rsync -avz ./ meta-2:~/pigsty
 ```
 
 上述结构由以下实现生成：`roles/infra/tasks/dir.yml`、`roles/infra/tasks/victoria.yml`、`roles/infra/tasks/register.yml`、`roles/infra/tasks/dns.yml`、`roles/infra/tasks/env.yml`。
+
+`dnsmasq` 动态记录目录位于 `/etc/dnsmasq.d/pigsty/`（`root:dnsmasq 0755`），默认记录文件为 `/etc/dnsmasq.d/pigsty/default`（`root:root 0644`）；升级旧版本时 `dns_dir` 会自动迁移原 `/infra/hosts` 与 `/etc/hosts.d` 中的记录文件。
 
 当通过 `pgsql-monitor.yml`（`roles/pg_exporters`）在 INFRA 节点部署远程 PostgreSQL / RDS 监控采集器时，还会在 INFRA 节点上创建 `/etc/pg_exporter/`（`prometheus:infra 0755`），按单元存放 `/etc/pg_exporter/<unit>.yml`（`0644`）。该目录仅由远程监控角色使用；PGSQL 数据库节点本地的 `pg_exporter` 直接使用文件 `/etc/pg_exporter.yml`。
 

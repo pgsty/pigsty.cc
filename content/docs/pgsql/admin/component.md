@@ -47,7 +47,7 @@ Pigsty 的 PGSQL 模块由多个组件构成，每个组件都以 systemd 服务
 | 开机启动 | `systemctl enable <service>`  |
 | 禁用启动 | `systemctl disable <service>` |
 
-常用组件服务名：`patroni`、`pgbouncer`、`haproxy`、`pg_exporter`、`pgbouncer_exporter`、`vip-manager`
+常用组件服务名：`patroni`、`pgbouncer`、`haproxy`、`pg_exporter`、`pgbouncer_exporter`、`pgbackrest_exporter`、`vip-manager`
 
 
 ----------------
@@ -152,6 +152,7 @@ journalctl -u pgbouncer -f
 - 主配置：`/etc/pgbouncer/pgbouncer.ini`
 - HBA 规则：`/etc/pgbouncer/pgb_hba.conf`
 - 用户列表：`/etc/pgbouncer/userlist.txt`
+- 用户选项：`/etc/pgbouncer/useropts.txt`
 - 数据库列表：`/etc/pgbouncer/database.txt`
 
 **管理控制台**
@@ -246,7 +247,7 @@ systemctl start pg_exporter
 systemctl stop pg_exporter
 ```
 
-停止后，Prometheus 将无法采集该实例的 PostgreSQL 监控指标。
+停止后，VictoriaMetrics 将无法采集该实例的 PostgreSQL 监控指标。
 
 **重启 pg_exporter**
 
@@ -295,6 +296,36 @@ journalctl -u pgbouncer_exporter -f
 
 ```bash
 curl -s localhost:9631/metrics | head -20
+```
+
+
+----------------
+
+## pgbackrest_exporter
+
+**pgbackrest_exporter** 是 pgBackRest 备份状态的监控指标导出器，默认监听 `9854` 端口。
+
+**启动/停止/重启**
+
+```bash
+systemctl start pgbackrest_exporter
+systemctl stop pgbackrest_exporter
+systemctl restart pgbackrest_exporter
+```
+
+**查看状态与日志**
+
+```bash
+systemctl status pgbackrest_exporter
+journalctl -u pgbackrest_exporter -f
+```
+
+**配置文件位置**：`/etc/default/pgbackrest_exporter`
+
+**验证指标采集**
+
+```bash
+curl -s localhost:9854/metrics | head -20
 ```
 
 
@@ -349,12 +380,13 @@ pg list <cls>          # 确认主库位置
 PGSQL 模块组件的推荐启动顺序：
 
 ```text
-1. patroni          # 首先启动 Patroni（会自动启动 PostgreSQL）
-2. pgbouncer        # 然后启动连接池
-3. haproxy          # 启动负载均衡器
-4. pg_exporter      # 启动监控导出器
+1. patroni              # 首先启动 Patroni（会自动启动 PostgreSQL）
+2. pgbouncer            # 然后启动连接池
+3. haproxy              # 启动负载均衡器
+4. pg_exporter          # 启动监控导出器
 5. pgbouncer_exporter
-6. vip-manager      # 最后启动 VIP 管理器（如果启用）
+6. pgbackrest_exporter
+7. vip-manager          # 最后启动 VIP 管理器（如果启用）
 ```
 
 停止顺序应相反。Pigsty 剧本会自动处理这些依赖关系。
@@ -362,13 +394,13 @@ PGSQL 模块组件的推荐启动顺序：
 **批量启动所有服务**
 
 ```bash
-systemctl start patroni pgbouncer haproxy pg_exporter pgbouncer_exporter
+systemctl start patroni pgbouncer haproxy pg_exporter pgbouncer_exporter pgbackrest_exporter
 ```
 
 **批量停止所有服务**
 
 ```bash
-systemctl stop pgbouncer_exporter pg_exporter haproxy pgbouncer patroni
+systemctl stop pgbackrest_exporter pgbouncer_exporter pg_exporter haproxy pgbouncer patroni
 ```
 
 

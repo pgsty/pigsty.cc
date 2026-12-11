@@ -42,7 +42,7 @@ Code-Server 与 JupyterLab 本身不暴露 Prometheus 指标，可通过 systemd
 Grafana 默认包含 `claude-code` Dashboard：
 
 - Portal 入口：`https://<domain>/ui/d/claude-code`
-- 直接访问：`http://<ip>:3000/d/claude-code`
+- 直接访问：`http://<ip>:3000/ui/d/claude-code`
 
 --------
 

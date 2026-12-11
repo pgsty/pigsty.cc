@@ -18,11 +18,11 @@ JUICE 模块参数共 **2** 项：
 
 | 参数                                    |   类型   | 级别  | 说明                  |
 |:--------------------------------------|:------:|:---:|:--------------------|
-| [`juice_cache`](#juice_cache)         | `path` | `C` | JuiceFS 共享缓存目录      |
-| [`juice_instances`](#juice_instances) | `dict` | `I` | JuiceFS 实例定义字典（可为空） |
+| [`juice_cache`](#juice_cache)         | `path` | `C/I` | JuiceFS 共享缓存目录      |
+| [`juice_instances`](#juice_instances) | `dict` | `C/I` | JuiceFS 实例定义字典（可为空） |
 {.full-width}
 
-> **级别说明**：`C` 为集群级别，`I` 为实例级别。
+> **级别说明**：`C/I` 表示可在集群级或实例级配置。
 
 --------
 
@@ -42,7 +42,7 @@ juice_instances: {}
 
 ## `juice_cache`
 
-参数名称：`juice_cache`，类型：`path`，级别：`C`
+参数名称：`juice_cache`，类型：`path`，级别：`C/I`
 
 所有 JuiceFS 实例共享的本地缓存目录，默认 `/data/juice`。
 JuiceFS 会在此目录下按文件系统 UUID 进行隔离。该路径必须是标准非根绝对路径（仅含 `[A-Za-z0-9._/-]`，不含空格、`.` 或 `..`），且不得与任一活跃实例的挂载路径 `path` 相同或互相包含。
@@ -55,7 +55,7 @@ juice_cache: /data/juice
 
 ## `juice_instances`
 
-参数名称：`juice_instances`，类型：`dict`，级别：`I`
+参数名称：`juice_instances`，类型：`dict`，级别：`C/I`
 
 JuiceFS 实例定义字典，通常在实例级别定义。
 默认值为空字典（表示不部署实例）；Key 为文件系统名称（即 JuiceFS 卷名），Value 为实例配置对象。

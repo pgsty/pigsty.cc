@@ -124,7 +124,7 @@ postgres://test@pg-test-1:6432/test # DNS -> 连接池 -> 数据库
 postgres://test@pg-test-1:5433/test # DNS -> HAProxy -> 连接池 -> 数据库读/写
 postgres://test@pg-test-1:5434/test # DNS -> HAProxy -> 连接池 -> 数据库只读
 postgres://dbuser_dba@pg-test-1:5436/test # DNS -> HAProxy -> 数据库直接连接
-postgres://dbuser_stats@pg-test-1:5438/test # DNS -> HAProxy -> 数据库离线读/写
+postgres://dbuser_stats@pg-test-1:5438/test # DNS -> HAProxy -> 数据库离线只读
 
 # 直接指定任何集群实例 IP 访问
 postgres://test@10.10.10.11:5432/test # 数据库实例直接连接 (直接指定实例, 没有自动流量分配)
@@ -132,7 +132,7 @@ postgres://test@10.10.10.11:6432/test # 连接池 -> 数据库
 postgres://test@10.10.10.11:5433/test # HAProxy -> 连接池 -> 数据库读/写
 postgres://test@10.10.10.11:5434/test # HAProxy -> 连接池 -> 数据库只读
 postgres://dbuser_dba@10.10.10.11:5436/test # HAProxy -> 数据库直接连接
-postgres://dbuser_stats@10.10.10.11:5438/test # HAProxy -> 数据库离线读-写
+postgres://dbuser_stats@10.10.10.11:5438/test # HAProxy -> 数据库离线只读
 
 # 智能客户端：通过URL读写分离
 postgres://test@10.10.10.11:6432,10.10.10.12:6432,10.10.10.13:6432/test?target_session_attrs=primary

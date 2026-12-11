@@ -178,7 +178,7 @@ VAULT 模块在成员节点上创建以下目录和文件：
 | `/etc/logrotate.d/openbao` | 审计日志轮转配置 | `0644`，`root:root` |
 | `/usr/local/bin/vault-backup` | 快照脚本 | `0755`，`root:root` |
 | `/etc/cron.d/vault-backup` | 每日快照定时任务 | `0644`，`root:root` |
-| `/var/lib/node_exporter/textfile/vault.prom` | 最近一次快照的成功时间与大小 | 由 node_exporter 采集 |
+| `/var/lib/node_exporter/textfile/vault.prom` | 最近一次快照的成功时间与大小 | `0644`，`root:root`，由 node_exporter 采集 |
 {.full-width .wide .expand}
 
 此外，INFRA 节点上的 `/infra/targets/vault/<vault_cluster>-<vault_seq>.yml` 是该成员的监控抓取目标。

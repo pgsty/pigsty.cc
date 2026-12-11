@@ -33,6 +33,8 @@ Silo 沿用 `job="minio"`、`cls`、`ins`、`ip`、`instance` 这组稳定身份
 
 Silo 只注册一个 Metrics V3 根端点。该端点同时提供集群、系统、API 与聚合用量指标；Pigsty 会丢弃 `bucket` 标签非空的样本，不再单独注册按桶和复制端点，以控制时序基数。
 
+角色默认在 `/etc/default/silo` 中配置 `MINIO_PROMETHEUS_EXTRA_LABELS='cls="<minio_cluster>"'`，因此 Silo 内置控制台会按 `{job="minio",cls="<minio_cluster>"}` 限定只查询当前集群的指标。若使用外部抓取器，应为每个 Silo 目标附加对应 `minio_cluster` 的 `cls` 标签；若在 [`minio_extra_vars`](/docs/minio/param#minio_extra_vars) 中覆盖 `MINIO_PROMETHEUS_EXTRA_LABELS` 且多个集群共用指标后端，请务必保留 `cls` 匹配器。
+
 
 ---------
 
@@ -40,7 +42,7 @@ Silo 只注册一个 Metrics V3 根端点。该端点同时提供集群、系统
 
 Pigsty 提供 **MinIO Overview / MinIO Instance** 两个兼容命名的面板，用于展示 Silo Metrics V3 指标、系统日志与实例状态。
 
-[![minio-overview.jpg](/img/dashboard/minio-overview.jpg)](https://demo.pigsty.cc/d/minio-overview)
+[![minio-overview.jpg](/img/dashboard/minio-overview.jpg)](https://demo.pigsty.cc/ui/d/minio-overview)
 
 ---------
 

@@ -9,7 +9,7 @@ aliases: [/docs/pilot/kafka/config]
 ---
 
 
-KAFKA 模块使用 16 项持久公开参数表达集群意图，其余拓扑、监听器、存储子目录、复制安全、授权与 Exporter 放置由角色统一推导。首次部署建议先完成 [快速上手](/docs/kafka/start)；完整字段见 [参数参考](/docs/kafka/param)。
+KAFKA 模块共有 19 项公开参数（16 项部署配置参数 + 3 项移除参数），其余拓扑、监听器、存储子目录、复制安全、授权与 Exporter 放置由角色统一推导。首次部署建议先完成 [快速上手](/docs/kafka/start)；完整字段见 [参数参考](/docs/kafka/param)。
 
 > [!WARNING] 先规划，后格式化
 > `kafka_seq` 会写入 KRaft `node.id`；新集群的随机 Cluster ID、初始 Controller Identity、安全模式与初始复制策略会写入 Bootstrap Manifest。存储格式化后，不要随意修改身份、安全模式或 Controller 集合。角色会验证现场与 Manifest 并在冲突时失败关闭，不会自动覆盖或重新格式化数据。
@@ -254,7 +254,7 @@ min_insync_replicas = max(1, replication_factor - 1)
 
 ## `kafka_parameters`
 
-[`kafka_parameters`](/docs/kafka/param#kafka_parameters) 是唯一的 Broker 参数逃生舱，默认 `{}`，只渲染到 Broker-capable 节点。它适合 `num.partitions`、线程数、Buffer、保留与 Segment 等非角色自有键。
+[`kafka_parameters`](/docs/kafka/param#kafka_parameters) 是唯一的自定义服务端参数逃生舱，默认 `{}`，完整渲染到 Broker-capable 节点；其中 `num.partitions` 也会同时渲染到纯 Controller 节点。它适合 `num.partitions`、线程数、Buffer、保留与 Segment 等非角色自有键。
 
 以下模式由角色拥有，禁止覆盖：
 

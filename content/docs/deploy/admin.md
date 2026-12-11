@@ -10,9 +10,7 @@ categories: [教程]
 
 Pigsty 需要一个在所有被管理节点上具有免密 [**SSH**](#ssh) 和 [**Sudo**](#sudo) 权限的操作系统 **管理用户**。
 
-这个用户需要能够通过 ssh 访问到所有被管理节点，并且能够在这些节点上执行 sudo 命令。
-
-要想将节点纳入 Pigsty 中管理，
+这个用户需要能够通过 SSH 访问到所有被管理节点，并且能够在这些节点上执行 `sudo` 命令。
 
 
 --------
@@ -77,7 +75,7 @@ Pigsty 需要一个在所有被管理节点上具有免密 [**SSH**](#ssh) 和 [
 
 所有 [**管理员用户**](#用户) 都应该在所有被管理节点上具有 `sudo` 权限【最好带有免密码执行权限】。
 
-如果您想从头开始配置具有免密 `sudo` 权限的管理员用户，可以编辑/创建 suoder 文件（假设用户名为 `vagrant`）：
+如果您想从头开始配置具有免密 `sudo` 权限的管理员用户，可以编辑/创建 sudoers 文件（假设用户名为 `vagrant`）：
 
 ```bash
 echo '%vagrant ALL=(ALL) NOPASSWD: ALL' | sudo tee /etc/sudoers.d/vagrant

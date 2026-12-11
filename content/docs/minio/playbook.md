@@ -28,18 +28,26 @@ MINIO 模块提供两个内置剧本：
 
 主要任务标签如下：
 
-- `minio-id`：校验身份，并按 `minio_cluster` 从整个清单计算实际成员、节点名与卷参数
+- `minio-id`（`always`）：校验身份，并按 `minio_cluster` 从整个清单计算实际成员、节点名与卷参数
 - `minio_install`：创建 `minio` OS 用户，安装 Silo 与 `mcli`，准备数据目录
-  - `minio_os_user`
-  - `minio_pkg`
-  - `minio_dir`
+  - `minio_os_user`：创建 `minio` 系统用户
+  - `minio_pkg`：安装 `silo` 与 `mcli` 软件包
+  - `minio_dir`：创建数据与配置目录
 - `minio_config`：渲染 `/etc/default/silo`、`/etc/systemd/system/silo.service`、证书和 DNS
-  - `minio_conf`
-  - `minio_cert`
-  - `minio_dns`
+  - `minio_conf`：生成环境变量与 systemd 单元文件
+  - `minio_cert`：签发并分发 TLS 证书
+    - `minio_cert_issue`：在管理节点上使用 Pigsty CA 签发证书
+    - `minio_cert_copy`：将证书与私钥分发到目标节点
+  - `minio_dns`：配置域名解析
+    - `minio_dns_local`：向集群成员写入本地 `/etc/hosts` 记录
+    - `add_dns`（别名 `register`）：向 Infra 节点的 dnsmasq 注册解析记录
 - `minio_launch`：启动或重启 `silo.service`
-- `minio_register`：写入 VictoriaMetrics FileSD 目标
-- `minio_provision`：由集群首个成员执行一次 `mcli` 别名、存储桶与用户置备
+- `minio_register`（别名 `register`、`add_metrics`）：写入 VictoriaMetrics FileSD 目标
+- `minio_provision`：由集群首个成员执行一次资源置备
+  - `minio_check`：等待 `silo healthcheck ... cluster` 就绪
+  - `minio_alias`：配置 `mcli` 客户端别名
+  - `minio_bucket`：创建存储桶
+  - `minio_user`：创建用户与访问策略
 
 `minio_launch` 并行重启集群成员，随后等待服务启动并检查集群就绪，再创建存储桶与用户。若启动超时，应检查服务日志与成员间连通性。
 
@@ -59,11 +67,15 @@ MINIO 模块提供两个内置剧本：
 
 [`minio-rm.yml`](https://github.com/pgsty/pigsty/blob/main/minio-rm.yml) 使用相同的 `minio_cluster` 成员门控和身份校验，并执行：
 
-- `minio_safeguard`：防误删检查，默认 `false`
+- `minio-id`（`always`）：校验身份并计算待清理的数据路径
+- `minio_safeguard`（`always`）：防误删检查，默认 `false`
 - `minio_pause`：暂停 3 秒，允许 Ctrl+C 中止
-- `minio_deregister`：删除 VictoriaMetrics 目标与 DNS 记录
-- `minio_svc`：停止并禁用 Silo 服务
-- `minio_data`：按 [`minio_rm_data`](/docs/minio/param#minio_rm_data) 删除数据与配置，同时清理遗留的 `/etc/default/minio` 与 `minio.service` Unit 文件
+- `minio_deregister`（别名 `deregister`）：删除监控目标与 DNS 记录
+  - `rm_metrics`：移除 VictoriaMetrics 目标文件
+  - `rm_dns`：移除 dnsmasq 与 `/etc/hosts` 解析记录
+- `minio_svc`（别名 `minio_stop`、`minio`）：停止并禁用 Silo 服务（`minio_config` 与 `minio_data` 标签也会先执行停服）
+- `minio_config`：停止服务，并在 [`minio_rm_data`](/docs/minio/param#minio_rm_data) 为 `true` 时移除 `/etc/default/silo`、`silo.service`、`.minio` 目录以及遗留的 `/etc/default/minio` 与 `minio.service`
+- `minio_data`：停止服务，并按 [`minio_rm_data`](/docs/minio/param#minio_rm_data) 删除展开后的所有数据目录
 - `minio_pkg`：按 [`minio_rm_pkg`](/docs/minio/param#minio_rm_pkg) 卸载 Silo 与 `mcli`
 
 > [!CAUTION] 危险操作

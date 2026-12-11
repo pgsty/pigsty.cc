@@ -47,7 +47,7 @@ Pigsty 沉淀了顶尖专家在最复杂，最大规模的甲方 PostgreSQL 场�
 
 ## Pigsty 为何比 RDS 好用？
 
-Pigsty 提供远超 RDS 的特性集与基础设施支持，包括 {{< param pgext_count >}} 扩展插件与 12+ 内核支持。
+Pigsty 提供远超 RDS 的特性集与基础设施支持，包括 {{< param pgext_count >}} 扩展插件与 {{< param pg_kernel_count >}} 种内核与方案。
 Pigsty 提供 PG 生态中独一无二的专业级监控系统，与久经复杂场景打磨考验的架构最佳实践，简单易用。
 
 且用探探，苹果，阿里等顶级甲方场景打磨而成，用激情与热爱持续浇灌，深度与成熟度绝非 RDS 大锅饭可比。

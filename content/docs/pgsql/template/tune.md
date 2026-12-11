@@ -72,7 +72,7 @@ Pigsty 默认会检测系统的内存大小，并以此为依据设定最大连�
 | OLAP                               | 设置逻辑                     | 范围限制                  |
 |------------------------------------|--------------------------|-----------------------|
 | `max_worker_processes`             | `max(CPU + 12, 20) + 8`  | 即 `max(CPU + 20, 28)` |
-| `max_parallel_workers`             | `max(ceil(80% CPU, 2))`  | 4/5 CPU 上取整，最少两个      |
+| `max_parallel_workers`             | `max(ceil(80% CPU), 2)`  | 4/5 CPU 上取整，最少两个      |
 | `max_parallel_maintenance_workers` | `max(ceil(33% CPU), 2)`  | 1/3 CPU 上取整，最少两个      |
 | `max_parallel_workers_per_gather`  | `max(floor(50% CPU), 2)` | 1/2 CPU 下取整，最少两个      |
 {.full-width .wide .expand}
@@ -99,7 +99,7 @@ Pigsty 默认会检测系统的内存大小，并以此为依据设定最大连�
 OLTP 和 CRIT 模板都额外设置了以下参数，将并行查询的 Cost x 2，以降低使用并行查询的倾向。
 
 ```yaml
-parallel_setup_cost: 2000           # double from 100 to increase parallel cost
+parallel_setup_cost: 2000           # double from 1000 to increase parallel cost
 parallel_tuple_cost: 0.2            # double from 0.1 to increase parallel cost
 min_parallel_table_scan_size: 32MB  # 4x default 8MB, prefer non-parallel scan
 min_parallel_index_scan_size: 2MB   # 4x default 512kB, prefer non-parallel scan
