@@ -1,5 +1,6 @@
 ---
-title: Pigsty 中文文档 v4.7.0
+title: Pigsty 中文文档 v4.7
+body_class: pigsty-docs-home
 weight: 10
 module: [PIGSTY]
 categories: [参考]
@@ -33,7 +34,7 @@ cascade:
 
 ## 版本范围
 
-本文档介绍 **Pigsty {{< param version >}}** 的安装、配置与运维。升级现有部署请先阅读 [**发布注记**](/docs/about/release/#v470-upgrade)。
+本文档介绍 **Pigsty {{< param docs_version >}}** 的安装、配置与运维。升级现有部署请先阅读 [**发布注记**](/docs/about/release/#v470-upgrade)。
 
 ## 简介
 
@@ -77,7 +78,7 @@ cd ~/pigsty      # 进入源码目录
 
 接下来，您可以探索 [**图形界面**](/docs/setup/webui)，访问 `5432` 端口上的 [**PostgreSQL 服务**](/docs/pgsql/service/)，以及 `3000` 端口上的 Grafana 监控大盘（用户名 / 密码：`admin` / `pigsty`）。
 
-您还可以将多种风味的 [**PostgreSQL 内核与方案**](/docs/pgsql/kernel/) 封装为 RDS 服务：[**Supabase**](/docs/pgsql/kernel/supabase)、[**Citus**](/docs/pgsql/kernel/citus)、[**Mimus**](/docs/pgsql/kernel/mimus)、[**WiltonDB**](/docs/pgsql/kernel/babelfish)、[**IvorySQL**](/docs/pgsql/kernel/ivorysql)、[**OpenHalo**](/docs/pgsql/kernel/openhalo)、[**DocumentDB**](/docs/pgsql/kernel/documentdb)、[**OrioleDB**](/docs/pgsql/kernel/orioledb)、[**pgEdge**](/docs/pgsql/kernel/pgedge)、[**Percona**](/docs/pgsql/kernel/percona)、[**PolarDB**](/docs/pgsql/kernel/polardb)、[**AgensGraph**](/docs/pgsql/kernel/agensgraph)，以及 [**Cloudberry**](/docs/pgsql/kernel/cloudberry)。
+您还可以将多种风味的 [**PostgreSQL 内核与方案**](/docs/pgsql/kernel/) 封装为 RDS 服务：[**Supabase**](/docs/pgsql/kernel/supabase)、[**Mimus**](/docs/pgsql/kernel/mimus)、[**WiltonDB**](/docs/pgsql/kernel/babelfish)、[**IvorySQL**](/docs/pgsql/kernel/ivorysql)、[**OpenHalo**](/docs/pgsql/kernel/openhalo)、[**DocumentDB**](/docs/pgsql/kernel/documentdb)、[**OrioleDB**](/docs/pgsql/kernel/orioledb)、[**pgEdge**](/docs/pgsql/kernel/pgedge)、[**Percona**](/docs/pgsql/kernel/percona)、[**PolarDB**](/docs/pgsql/kernel/polardb)、[**AgensGraph**](/docs/pgsql/kernel/agensgraph)，以及 [**Cloudberry**](/docs/pgsql/kernel/cloudberry)。
 
 
 ## 模块

@@ -30,6 +30,10 @@ link, search/action manifest, and runtime scripts. Menu links live in `hugo.yaml
 Paper, Slate, GitHub, Ink, News, and Terminal use the theme's palettes and typography; light,
 dark, and system mode share `td-color-theme` across pages.
 
+For a new `vX.Y` manual, update `params.docs_version`, the Docs menu label, and the
+title in `content/docs/_index.md` together. Install commands and release artifacts
+use the full `vX.Y.Z` tag from `params.version`.
+
 | Site customization | Ownership |
 | --- | --- |
 | Docs / Extensions dropdowns | `navbar-group-items.html` preserves the original groups and columns through `params.pigsty_groups`, `pigsty_group`, and `pigsty_column`. `assets/css/project/navbar.css` styles these panels. |

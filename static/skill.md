@@ -11,8 +11,8 @@ description: >-
 
 # Pigsty Skill · v4.7 (EN / 中文)
 
-> **Pigsty** is a free, open-source, local-first PostgreSQL distribution and RDS alternative: Patroni HA, pgBackRest PITR, PgBouncer, HAProxy services, VictoriaMetrics/Logs + Grafana monitoring, 630+ extensions and 13 kernels on plain Linux.
-> **Pigsty** 是开源免费、本地优先的 PostgreSQL 发行版与 RDS 替代：在 Linux 上开箱即用地提供高可用、时间点恢复、连接池、服务路由与监控告警，630+ 扩展与 13 种内核。
+> **Pigsty** is a free, open-source, local-first PostgreSQL distribution and RDS alternative: Patroni HA, pgBackRest PITR, PgBouncer, HAProxy services, VictoriaMetrics/Logs + Grafana monitoring, 630+ extensions and 12 kernels on plain Linux.
+> **Pigsty** 是开源免费、本地优先的 PostgreSQL 发行版与 RDS 替代：在 Linux 上开箱即用地提供高可用、时间点恢复、连接池、服务路由与监控告警，630+ 扩展与 12 种内核。
 
 This skill takes a user from "I have some machines" to a verified cluster: look at the hosts, ask what matters, recommend a template, customize `pigsty.yml`, install, verify, hand over. Details live in the docs; §8 is the index.
 本 Skill 带用户从“手上有几台机器”走到“集群已验收”：摸清现状 → 问清需求 → 推荐模板 → 定制配置 → 安装部署 → 验收交付。细节不在此展开，按 §8 的索引读文档。

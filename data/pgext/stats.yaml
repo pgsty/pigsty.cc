@@ -8,7 +8,7 @@
 - label: 内核与方案
   param: pg_kernel_count
   href: /docs/pgsql/kernel/
-  title: 不含原生 PostgreSQL；包含内核分支、Supabase、Citus 和 DocumentDB
+  title: 统计 PostgreSQL 内核分支，以及 Supabase 和 DocumentDB 两种方案
 - label: 收录在册扩展
   value: 2938
   href: https://pgext.cloud/

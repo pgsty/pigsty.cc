@@ -81,7 +81,7 @@ curl -fsSL https://repo.pigsty.cc/get | bash -s {{< param version >}}
 curl -fsSL https://repo.pigsty.io/get | bash -s {{< param version >}}
 ```
 
-### 手动安装 v4.7.0 {#source-v47}
+### 手动安装 v4.7 {#source-v47}
 
 在管理节点的家目录中下载并解压源码包。以下命令适用于全新安装。
 

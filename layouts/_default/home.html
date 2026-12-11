@@ -1,5 +1,6 @@
 {{- .Page.Store.Set "tdOutputFormat" "html" -}}
-{{- $installCommand := printf "curl -fsSL https://repo.pigsty.cc/get | bash -s %s" .Site.Params.version -}}
+{{- $installCommandBase := "curl -fsSL https://repo.pigsty.cc/get | bash" -}}
+{{- $installCommand := printf "%s -s %s" $installCommandBase .Site.Params.version -}}
 <!DOCTYPE html>
 <html{{ partial "shell/document-attrs.html" (dict "page" . "theme_init" false) }} data-bs-theme="light" data-theme="light" class="no-js">
 <head>
@@ -164,7 +165,7 @@
 
           <div class="command-box anim" style="--d:4">
             <span class="command-prompt">$</span>
-            <code class="command-text">{{ $installCommand }}</code>
+            <code class="command-text">{{ $installCommandBase }}</code>
             <button class="command-copy" data-copy-text="{{ $installCommand }}" title="复制安装命令" aria-label="复制安装命令">
               <i class="fas fa-copy"></i>
             </button>
@@ -330,8 +331,8 @@
           <h3 class="module-title"><a href="/ext/">数据库扩展生态</a></h3>
           <p class="module-motto"><i class="fas fa-cubes"></i> 海纳百川，开箱即用</p>
           <ul class="module-list">
-            <li><strong>{{ .Site.Params.pgext_count }}</strong> 个已打包 PostgreSQL 扩展，覆盖 <strong>16</strong> 个 Linux 平台</li>
-            <li><strong>{{ .Site.Params.pg_kernel_count }} 种内核与方案</strong>：兼容 Oracle、SQL Server、MySQL、MongoDB 等</li>
+            <li><strong>{{ .Site.Params.pgext_count }}</strong> 个已打包 PostgreSQL 扩展，构建矩阵覆盖 <strong>16</strong> 个 Linux 平台</li>
+            <li><strong>{{ .Site.Params.pg_kernel_count }} 种内核</strong>，兼容 Oracle、MsSQL、MySQL、Mongo 线缆协议</li>
             <li>功能模块：MinIO、Redis、Docker、Vault、Kafka、MySQL</li>
           </ul>
           <p class="module-value">灵活组合搭配，自由按需拼接，完全自主可控</p>
@@ -366,10 +367,10 @@
           <span class="kernel-name">Supabase</span>
           <span class="kernel-desc">后端即服务</span>
         </a>
-        <a href="/docs/pgsql/kernel/citus/" class="kernel-card">
-          <span class="kernel-icon"><img src="/img/icon/citus.svg" alt="Citus" loading="lazy"></span>
-          <span class="kernel-name">Citus</span>
-          <span class="kernel-desc">水平分布式</span>
+        <a href="/docs/pgsql/kernel/mimus/" class="kernel-card">
+          <span class="kernel-icon"><img src="/img/icon/mimus.svg" alt="Mimus" loading="lazy"></span>
+          <span class="kernel-name">Mimus</span>
+          <span class="kernel-desc">多协议与透明加密</span>
         </a>
         <a href="/docs/pgsql/kernel/babelfish/" class="kernel-card">
           <span class="kernel-icon"><img src="/img/icon/babelfish.svg" alt="Babelfish" loading="lazy"></span>
@@ -560,7 +561,7 @@
         <div class="fieldreport-stats">
           <div class="fr-stat"><span class="fr-num">100<em>+</em></span><span class="fr-label">PG 集群</span></div>
           <div class="fr-stat"><span class="fr-num">250<em>万</em></span><span class="fr-label">峰值 QPS</span></div>
-          <div class="fr-stat"><span class="fr-num">1.5</span><span class="fr-label">位 DBA</span></div>
+          <div class="fr-stat"><span class="fr-num">2</span><span class="fr-label">位 DBA</span></div>
           <div class="fr-stat"><span class="fr-num">5<em>%</em></span><span class="fr-label">公有云 TCO</span></div>
         </div>
         <blockquote class="fieldreport-quote">
@@ -571,21 +572,20 @@
 
       <div class="stats-grid" data-reveal>
         <a href="https://github.com/pgsty/pigsty/stargazers" target="_blank" rel="noopener" class="stat-item">
-          {{ $pigsty := index (where hugo.Data.star_history.repositories "repo" "pgsty/pigsty") 0 }}
-          <span class="stat-value" data-count="{{ $pigsty.current }}" title="GitHub 快照：{{ hugo.Data.star_history.updated_at }}">{{ $pigsty.current }}</span>
+          <span class="stat-value" title="GitHub 快照：{{ hugo.Data.star_history.updated_at }}">{{ partial "landing/github-stars.html" . }}</span>
           <span class="stat-label">GitHub Stars</span>
         </a>
-        <div class="stat-item">
-          <span class="stat-value" data-count="25000">25000</span>
-          <span class="stat-label">vCPU 规模验证</span>
-        </div>
-        <a href="/docs/about/release/" class="stat-item">
+        <a href="/docs/about/faq/#pigsty-适合什么规模的客户" class="stat-item">
+          <span class="stat-value">25,000</span>
+          <span class="stat-label">最大已知部署的 vCPU 数</span>
+        </a>
+        <a href="/docs/about/history/" class="stat-item">
           <span class="stat-value">7+</span>
           <span class="stat-label">年持续迭代</span>
         </a>
         <a href="/docs/about/compare/impact/" class="stat-item">
           <span class="stat-value">#1</span>
-          <span class="stat-label">中国 PG 生态影响力</span>
+          <span class="stat-label">所列中国 PG 项目的 Star 排名</span>
         </a>
       </div>
     </div>
@@ -1120,7 +1120,7 @@
       </div>
 
       <p class="platforms silkscreen" data-reveal>
-        支持系统：Linux x86_64 / Arm64 · EL 8 / 9 / 10 · Ubuntu 22 / 24 / 26 · Debian 12 / 13
+        支持系统：Linux x86_64 / Arm64 · EL 9 / 10 · Ubuntu 22 / 24 / 26 · Debian 12 / 13
       </p>
 
       <div class="final-cta" data-reveal>

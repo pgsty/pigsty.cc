@@ -68,7 +68,7 @@ def main():
     platforms = sum(row["active"] == "t" for row in tables["os"])
     majors = sum(row["active"] == "t" for row in tables["pg"])
     stats = [
-        dict(label="内核与方案", param="pg_kernel_count", href="/docs/pgsql/kernel/", title="不含原生 PostgreSQL；包含内核分支、Supabase、Citus 和 DocumentDB"),
+        dict(label="内核与方案", param="pg_kernel_count", href="/docs/pgsql/kernel/", title="统计 PostgreSQL 内核分支，以及 Supabase 和 DocumentDB 两种方案"),
         dict(label="收录在册扩展", value=len(rows), href="https://pgext.cloud/"),
         dict(label="已打包扩展", value=len(packaged), href="https://pgext.cloud/?scope=packaged"),
         dict(label="独立扩展包族", value=len(packages), href="https://pgext.cloud/?scope=packaged&entity=pkg", title="不含 contrib 的独立扩展包族，按主扩展去重"),
@@ -85,7 +85,7 @@ def main():
                   "Package Families", "Linux Platforms", "Build Matrix Slots"]
         for row, label in zip(stats, labels):
             row["label"] = label
-        stats[0]["title"] = "Excludes vanilla PostgreSQL; includes kernel forks, Supabase, Citus, and DocumentDB"
+        stats[0]["title"] = "Counts PostgreSQL forks and the Supabase and DocumentDB solutions"
         stats[3]["title"] = "Independent non-contrib package families, counted by lead extension"
         stats[4]["title"] = "Operating system major version and CPU architecture combinations"
         stats[5]["title"] = (

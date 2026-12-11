@@ -60,7 +60,7 @@ menus:
         mono: true
   - identifier: docs-docs
     parent: docs
-    name: Pigsty v4.7.0
+    name: Pigsty v4.7
     url: /docs/
     weight: 10
     params:
@@ -228,7 +228,7 @@ menus:
     params:
       icon: fa-brands fa-docker
       pigsty_group: 模块
-      pigsty_column: 1
+      pigsty_column: 2
   - identifier: docs-docs-juice
     parent: docs
     name: JUICE
@@ -272,15 +272,6 @@ menus:
     weight: 235
     params:
       icon: fas fa-vault
-      pigsty_group: 模块
-      pigsty_column: 2
-  - identifier: docs-docs-pilot
-    parent: docs
-    name: PILOT
-    url: /docs/pilot/
-    weight: 240
-    params:
-      icon: fas fa-flask-vial
       pigsty_group: 模块
       pigsty_column: 2
   - identifier: ext
@@ -679,13 +670,14 @@ cascade:
 params:
   # metadata
   description: 'Pigsty 是开源免费的 PostgreSQL 数据库发行版，提供本地优先的 RDS，以及开箱即用的监控、管控、IaC、高可用，以及 632 个已打包 PG 扩展与 12 种内核及方案'
-  version: v4.7.0           # 本站文档、下载命令及首页使用的 Pigsty 版本
+  version: v4.7.0           # 安装命令、下载文件及软件版本元数据使用完整发布号。
+  docs_version: v4.7        # 文档按 vX.Y 系列编写。
   pg_version: '18.7'        # PostgreSQL 最新小版本，正文用 {{< param pg_version >}}
-  pgext_count: 632          # pgsty/pgext v1.9.2
-  pg_kernel_count: 12      # 首页列出的内核与方案，不含原生 PG，包含 Supabase、Citus、DocumentDB
-  # v4.7.0 统计 files/grafana/ 中的仪表盘和 files/victoria/rules/*.yml 中的规则
+  pgext_count: 632          # pgsty/pgext v1.10.0
+  pg_kernel_count: 12      # 首页展示的 PostgreSQL 内核分支及 Supabase、DocumentDB 方案
+  # 仪表盘与规则统计口径见 /docs/concept/monitor/。
   dashboard_count: 68
-  recording_rule_count: 776
+  recording_rule_count: 791  # 776 条静态规则，加上 agent.yml 生成的 15 条存活检测规则。
   alert_rule_count: 80
   pgext_url: https://pgext.cloud  # PG 扩展目录站点，首页扩展索引格点与指标卡片链接前缀
   copyright:

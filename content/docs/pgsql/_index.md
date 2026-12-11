@@ -1,7 +1,7 @@
 ---
 title: 模块：PGSQL
 weight: 1000
-description: 使用 Pigsty v4.7.0 声明、部署、接入、监控、备份与管理 PostgreSQL 集群。
+description: 使用 Pigsty v4.7 声明、部署、接入、监控、备份与管理 PostgreSQL 集群。
 icon: fab fa-postgresql
 module: [PGSQL]
 categories: [参考]

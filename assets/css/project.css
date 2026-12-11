@@ -313,6 +313,12 @@ div.drawio > .drawiobtn {
   text-decoration-color: RGBA(229, 95, 86, var(--bs-link-underline-opacity, 1)) !important;
 }
 
+@media screen and (min-width: 768px) {
+  .pigsty-docs-home .td-content-cards--auto:has(> .td-content-card:nth-child(4):last-child) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 /* Pigsty-specific extensions layered on top of OINK 1.5.1.
    OINK owns code blocks, semantic table overflow, navigation, and page chrome. */
 /* 窄屏下收紧博客页码间距，兼容 Terminal 等宽字体。 */
