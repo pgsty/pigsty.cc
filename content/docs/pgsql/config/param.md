@@ -193,21 +193,7 @@ SELECT pg_reload_conf();
 
 ### 列表类型参数
 
-PostgreSQL 中有一类特殊的参数接受逗号分隔的列表值。在 YAML 配置文件中配置这类参数时，
-**整个值必须用引号包裹**，否则 YAML 解析器会将其解释为数组而导致错误：
-
-```yaml
-# ✓ 正确：用引号包裹整个值
-pg_parameters:
-  shared_preload_libraries: 'timescaledb, pg_stat_statements'
-  search_path: '"$user", public, app'
-
-# ✗ 错误：不加引号会导致 YAML 解析错误
-pg_parameters:
-  shared_preload_libraries: timescaledb, pg_stat_statements   # YAML 会解析为数组！
-```
-
-Pigsty 会自动识别以下列表类型参数，在渲染到配置文件时 **不添加外层引号**：
+在 `pg_parameters` 中用一个逗号分隔的字符串设置列表，例如 `shared_preload_libraries`。YAML 块映射中的普通字符串可以包含逗号，行内映射中的逗号则是字段分隔符。下面的写法适用于两种映射。Pigsty 写入 `postgresql.auto.conf` 时会为列表值添加 PostgreSQL 所需的单引号，也兼容旧清单中已经包含这对单引号的值。
 
 | 参数                          | 说明               | 示例值                                 |
 |-----------------------------|------------------|-------------------------------------|
@@ -224,7 +210,7 @@ Pigsty 会自动识别以下列表类型参数，在渲染到配置文件时 **�
 **渲染示例**：
 
 ```yaml
-# pigsty.yml 配置（YAML 中需要引号）
+# pigsty.yml
 pg_parameters:
   shared_preload_libraries: 'timescaledb, pg_stat_statements'
   search_path: '"$user", public, app'
@@ -232,9 +218,9 @@ pg_parameters:
 ```
 
 ```ini
-# 渲染后的 postgresql.auto.conf（列表参数无外层引号）
-shared_preload_libraries = timescaledb, pg_stat_statements
-search_path = "$user", public, app
+# postgresql.auto.conf
+shared_preload_libraries = 'timescaledb, pg_stat_statements'
+search_path = '"$user", public, app'
 work_mem = '64MB'
 ```
 
@@ -262,7 +248,7 @@ pg_databases:
       search_path: '"$user", public, mart'         # 列表参数需要引号
 ```
 
-> 与实例级参数相同，列表类型参数值在 YAML 中需要用引号包裹。
+> 与实例级参数一样，如果列表值以双引号开头（如 `"$user", public`），或在行内映射中含有逗号，请用 YAML 单引号包住整个值。
 
 
 ### 参数渲染规则
