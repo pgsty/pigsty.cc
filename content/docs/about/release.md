@@ -99,7 +99,7 @@ Pigsty v4.7.0 的默认 PostgreSQL 基线为 **18.7**，清单选择大版本，
 
 PIG 的扩展目录从 **625 项增至 632 项**。新增的 `pg_plan_advice`、`pg_stash_advice`、`pg_plan_guard` 用于描述、保存或核对查询计划，`pg_promise_guard` 检查约束与索引，`pgq_node` 管理级联 PgQ 节点，`iban`、`postcode` 提供带校验的数据类型。PGEXT 1.9.2 的包矩阵覆盖 **462 个独立的非 contrib 包族**。12 月补齐了 `pg_variables`、`jsquery`、`pg_failover_slots`、`pllua`、`plprofiler` 在 PG19 上缺少的 26 个平台与架构组合。 [**扩展矩阵**](https://pgext.cloud/matrix) · [**PGEXT 1.9.2**](https://github.com/pgsty/pgext/releases/tag/v1.9.2)
 
-Pigsty 容器默认构建参数由 PIG **1.11.0** 升至 **1.12.0**，12 月 9 日的在线仓库已提供 **1.12.2**。以 1.11.0 为基准，1.12.0 更新了 **98 项** 既有扩展的目录版本，1.12.2 更新了 **112 项**。下表列出各标签的 `version` 字段。包版本还要看平台，例如 1.12.2 目录中的 `vector` 为 1.0.0，RPM 为 1.0.0，DEB 为 0.8.7。 [**PIG 1.12.0**](https://pig.pgsty.com/zh/release/pig-1.12.0/) · [**PIG 1.12.2**](https://pig.pgsty.com/zh/release/pig-1.12.2/)
+Pigsty 容器默认构建参数由 PIG **1.11.0** 升至 **1.12.2**。以 1.11.0 为基准，1.12.0 更新了 **98 项** 既有扩展的目录版本，1.12.2 更新了 **112 项**。下表列出各标签的 `version` 字段。包版本还要看平台，例如 1.12.2 目录中的 `vector` 为 1.0.0，RPM 为 1.0.0，DEB 为 0.8.7。 [**PIG 1.12.0**](https://pig.pgsty.com/zh/release/pig-1.12.0/) · [**PIG 1.12.2**](https://pig.pgsty.com/zh/release/pig-1.12.2/)
 
 <details>
 <summary>展开 7 个新增扩展和 112 个既有扩展的版本明细</summary>

@@ -17,11 +17,11 @@ Pigsty 旨在运行于原生 Linux 系统上，但也可以在带有 systemd 的
 
 ## 快速开始
 
-按 [**手动安装**](/docs/deploy/install/#source-v47) 中的 Git 方式克隆 Pigsty，再进入 `docker/` 构建镜像。`make build` 通过 Git 枚举要打包的文件，需要完整的 Git 工作树。Dockerfile 默认指定 PIG 1.12.0，以下命令选择构建用 APT 仓库当前提供的 1.12.2。macOS 构建还需要 GNU tar（`gtar`）。
+按 [**手动安装**](/docs/deploy/install/#source-v47) 中的 Git 方式克隆 Pigsty，再进入 `docker/` 构建镜像。`make build` 通过 Git 枚举要打包的文件，需要完整的 Git 工作树。Dockerfile 默认安装 PIG 1.12.2（由 `PIG_VERSION` 指定）。macOS 构建还需要 GNU tar（`gtar`）。
 
 ```bash
 cd ~/pigsty/docker
-make build PIG_VERSION=1.12.2
+make build
 make launch
 ```
 
@@ -113,7 +113,7 @@ make exec            # 进入容器
 
 ```bash
 cd ~/pigsty/docker
-make build PIG_VERSION=1.12.2  # 本地构建镜像
+make build           # 本地构建镜像
 make launch          # 启动容器 + 生成配置 + 执行部署
 ```
 
@@ -187,9 +187,9 @@ make pass         # 查看配置中的密码
 
 ```bash
 make source       # 将当前 Git 检出源码打包为 pigsty.tgz
-make build PIG_VERSION=1.12.2  # 本地构建镜像（自动依赖 make source）
-make buildnc PIG_VERSION=1.12.2  # 不使用缓存构建镜像（自动依赖 make source）
-make push PIG_VERSION=1.12.2  # 构建并推送多架构镜像（自动依赖 make source）
+make build        # 本地构建镜像（自动依赖 make source）
+make buildnc      # 不使用缓存构建镜像（自动依赖 make source）
+make push         # 构建并推送多架构镜像（自动依赖 make source）
 ```
 
 若不通过 `Makefile` 而直接手动执行 `docker build`，请务必先执行 `make source` 在 `docker/` 目录下生成构建所需的 `pigsty.tgz` 源码归档。
