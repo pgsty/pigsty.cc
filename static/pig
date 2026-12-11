@@ -4,8 +4,9 @@ set -euo pipefail
 # File      :   pig
 # Desc      :   download & install pig cli
 # Mtime     :   2026-12-11
-# Path      :   https://repo.pigsty.cc/pig (china region)
-# Usage     :   curl -fsSL https://repo.pigsty.cc/pig | bash
+# Path      :   https://pigsty.cc/pig (China)
+# Usage     :   curl -fsSL https://pigsty.cc/pig | bash
+# Docs      :   https://pig.pgsty.com/zh/docs/
 # Deps      :   curl
 # License   :   Apache-2.0
 # Copyright :   2018-2026  Ruohang Feng / Vonng (rh@vonng.com)
@@ -14,10 +15,10 @@ readonly DEFAULT_VERSION=1.13.0
 readonly BASEURL="https://repo.pigsty.cc"
 
 # To install the latest version of pig
-# curl -fsSL https://repo.pigsty.cc/pig | bash
+# curl -fsSL https://pigsty.cc/pig | bash
 
 # To install a specific version of pig
-# curl -fsSL https://repo.pigsty.cc/pig | bash -s 1.13.0
+# curl -fsSL https://pigsty.cc/pig | bash -s 1.13.0
 
 #--------------------------------------------------------------#
 # Log Util
@@ -37,10 +38,6 @@ ARCH=$(uname -m)
 DOWNLOAD_URL=""
 DOWNLOAD_TO=""
 FILENAME=""
-SUDO_CMD=""
-
-# Detect if running as root
-[[ $EUID -eq 0 ]] || SUDO_CMD="sudo"
 
 # arg1 > env > default (strip 'v' prefix if present)
 if [[ -n "${1:-}" ]]; then
@@ -57,7 +54,8 @@ fi
 #----------------------------------------------#
 check_system() {
     # Check kernel
-    local kernel_name=$(uname -s)
+    local kernel_name
+    kernel_name=$(uname -s)
     [[ "${kernel_name}" == "Linux" ]] || {
         log_error "kernel = ${kernel_name}, not supported, Linux only"
         exit 1
@@ -106,9 +104,7 @@ build_download_url() {
     esac
 
     DOWNLOAD_URL="${BASEURL}/pkg/pig/v${VERSION}/${FILENAME}"
-    DOWNLOAD_TO="/tmp/${FILENAME}"
     log_info "pkg_url = ${DOWNLOAD_URL}"
-    log_info "download = ${DOWNLOAD_TO}"
 }
 
 #--------------------------------------------------------------#
@@ -128,23 +124,11 @@ package_installed() {
 }
 
 #--------------------------------------------------------------#
-# Download file (skip if exists with same size)
+# Download package
 #--------------------------------------------------------------#
 download_file() {
     local url=$1
     local dest=$2
-
-    # Check if file exists with same size
-    if [[ -f "${dest}" ]]; then
-        local local_size remote_size
-        local_size=$(stat -c %s "${dest}" 2>/dev/null || stat -f %z "${dest}" 2>/dev/null || echo 0)
-        remote_size=$(curl -fsLI "${url}" | grep -i 'Content-Length' | awk '{print $2}' | tr -d '\r\n')
-
-        if [[ -n "${remote_size}" && "${local_size}" -eq "${remote_size}" ]]; then
-            log_warn "file exists with same size (${local_size} bytes), skip download"
-            return 0
-        fi
-    fi
 
     log_hint "curl -fSL ${url} -o ${dest}"
     echo ""
@@ -158,22 +142,24 @@ download_file() {
 # Install package
 #--------------------------------------------------------------#
 install_package() {
-    local install_cmd=""
+    local -a install_cmd
 
     case "${OS_PACKAGE}" in
         rpm)
-            install_cmd="rpm -ivh ${DOWNLOAD_TO}"
+            install_cmd=(rpm -Uvh "${DOWNLOAD_TO}")
             ;;
         deb)
-            install_cmd="dpkg -i ${DOWNLOAD_TO}"
+            install_cmd=(dpkg -i "${DOWNLOAD_TO}")
             ;;
     esac
 
     # Add sudo if not root
-    [[ -n "${SUDO_CMD}" ]] && install_cmd="${SUDO_CMD} ${install_cmd}"
+    if [[ $EUID -ne 0 ]]; then
+        install_cmd=(sudo "${install_cmd[@]}")
+    fi
 
-    log_info "installing: ${install_cmd}"
-    eval "${install_cmd}" || {
+    log_info "installing: ${install_cmd[*]}"
+    "${install_cmd[@]}" || {
         log_error "fail to install ${FILENAME}"
         exit 5
     }
@@ -194,6 +180,9 @@ main() {
 
     # Download package
     log_info "downloading pig v${VERSION}"
+    download_dir=$(mktemp -d)
+    trap 'rm -rf -- "${download_dir}"' EXIT
+    DOWNLOAD_TO="${download_dir}/${FILENAME}"
     download_file "${DOWNLOAD_URL}" "${DOWNLOAD_TO}"
 
     # Verify download
@@ -208,7 +197,7 @@ main() {
     install_package
 
     log_info "pig v${VERSION} installed successfully"
-    log_hint "check https://pgext.cloud for details"
+    log_hint "run 'pig version' to check the installed version. Docs: https://pig.pgsty.com/zh/docs/"
     echo ""
 }
 
