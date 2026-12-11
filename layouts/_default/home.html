@@ -1,4 +1,5 @@
 {{- .Page.Store.Set "tdOutputFormat" "html" -}}
+{{- $installCommand := printf "curl -fsSL https://repo.pigsty.cc/get | bash -s %s" .Site.Params.version -}}
 <!DOCTYPE html>
 <html{{ partial "shell/document-attrs.html" (dict "page" . "theme_init" false) }} data-bs-theme="light" data-theme="light" class="no-js">
 <head>
@@ -38,7 +39,7 @@
     "applicationCategory": "DeveloperApplication",
     "operatingSystem": "Linux",
     "url": "https://pigsty.cc",
-    "softwareVersion": "{{ strings.TrimPrefix "v" .Site.Params.stable_version }}",
+    "softwareVersion": "{{ strings.TrimPrefix "v" .Site.Params.version }}",
     "license": "https://www.apache.org/licenses/LICENSE-2.0",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" },
     "description": "{{ .Site.Params.description }}"
@@ -163,8 +164,8 @@
 
           <div class="command-box anim" style="--d:4">
             <span class="command-prompt">$</span>
-            <code class="command-text">curl -fsSL https://repo.pigsty.cc/get | bash</code>
-            <button class="command-copy" data-copy-text="curl -fsSL https://repo.pigsty.cc/get | bash" title="复制安装命令" aria-label="复制安装命令">
+            <code class="command-text">{{ $installCommand }}</code>
+            <button class="command-copy" data-copy-text="{{ $installCommand }}" title="复制安装命令" aria-label="复制安装命令">
               <i class="fas fa-copy"></i>
             </button>
           </div>
@@ -1073,7 +1074,7 @@
             <a href="/docs/setup/install/" class="step-title">下载安装</a>
           </div>
           <div class="step-cmd">
-            <code class="step-cmd-text" data-copy="curl -fsSL https://repo.pigsty.cc/get | bash">curl https://pigsty.cc/get | bash</code>
+            <code class="step-cmd-text" data-copy="{{ $installCommand }}">{{ $installCommand }}</code>
             <button class="step-cmd-copy" title="复制命令" aria-label="复制命令"><i class="fas fa-copy"></i></button>
           </div>
         </div>

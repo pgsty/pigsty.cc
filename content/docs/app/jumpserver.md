@@ -18,9 +18,7 @@ PostgreSQL、备份、监控、Nginx 入口和数据库生命周期由 Pigsty �
 
 ## 快速开始
 
-在运行 [兼容操作系统](/docs/deploy/prepare/) 的全新 Linux x86_64 服务器上执行。当前镜像组合与实测平台为 `linux/amd64`，未验证 ARM64：
-
-先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
+在使用 [**兼容的 Linux 系统**](/docs/deploy/prepare/) 的全新 x86_64 主机上 [**安装 Pigsty**](/docs/deploy/install/)。以下镜像和步骤使用 `linux/amd64`，ARM64 兼容性尚待验证。
 
 ```bash
 cd ~/pigsty

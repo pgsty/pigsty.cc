@@ -22,7 +22,7 @@ OrioleDB 当前在 Pigsty 中支持 PostgreSQL 16、17、18 三个兼容系，�
 按照 Pigsty [**标准安装**](/docs/setup/install) 流程，使用 [`fork/oriole`](/docs/conf/oriole/) 配置模板（[`conf/fork/oriole.yml`](https://github.com/pgsty/pigsty/blob/main/conf/fork/oriole.yml)，`-c oriole` 与 `-c fork/oriole` 等价）：
 
 ```bash
-curl -fsSL https://repo.pigsty.io/get | bash; cd ~/pigsty;
+curl -fsSL https://repo.pigsty.io/get | bash -s {{< param version >}}; cd ~/pigsty;
 ./configure -c fork/oriole # 使用 OrioleDB 配置模板
 ./deploy.yml               # 使用 OrioleDB 安装 Pigsty
 ```

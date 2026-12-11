@@ -18,7 +18,7 @@ categories: [概念]
 
 ## 快速开始
 
-使用 Pigsty [**v4.7 源码安装**](/docs/deploy/install/#source-v47)，配合 [`fork/pgtde`](/docs/conf/pgtde/) 配置模板（[`conf/fork/pgtde.yml`](https://github.com/pgsty/pigsty/blob/main/conf/fork/pgtde.yml)，`-c pgtde` 与 `-c fork/pgtde` 等价）：
+在管理节点 [**安装 Pigsty**](/docs/deploy/install/)，然后选择 [`fork/pgtde`](/docs/conf/pgtde/) 配置模板（[`conf/fork/pgtde.yml`](https://github.com/pgsty/pigsty/blob/main/conf/fork/pgtde.yml)，`-c pgtde` 与 `-c fork/pgtde` 等价）：
 
 ```bash
 cd ~/pigsty

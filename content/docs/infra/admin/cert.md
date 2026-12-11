@@ -196,7 +196,7 @@ Infra Nginx 默认可在 `http://<infra_ip>/ca.crt` 提供公开 CA 证书。下
 
 ## Nginx 与 Let's Encrypt
 
-从 v4.7 起，Pigsty 使用 **lego 5 或更高版本**，通过 HTTP-01 为 Nginx 门户签发和续期。先将每个域名（含别名）的公网 DNS 指向签发节点，确保外部可以通过 TCP 80 访问 `/.well-known/acme-challenge/`，节点也能访问 ACME 服务。内置模板从 `nginx_home/acme`（默认 `/www/acme`）提供验证文件。自定义门户模板可复用内置的 `http-01.conf.j2` 片段，让验证请求直接读取该目录。即使门户启用了认证或强制跳转 HTTPS，80 端口也要放行这一路径。
+从 v4.7.0 起，Pigsty 使用 **lego 5 或更高版本**，通过 HTTP-01 为 Nginx 门户签发和续期。先将每个域名（含别名）的公网 DNS 指向签发节点，确保外部可以通过 TCP 80 访问 `/.well-known/acme-challenge/`，节点也能访问 ACME 服务。内置模板从 `nginx_home/acme`（默认 `/www/acme`）提供验证文件。自定义门户模板可复用内置的 `http-01.conf.j2` 片段，让验证请求直接读取该目录。即使门户启用了认证或强制跳转 HTTPS，80 端口也要放行这一路径。
 
 未显式指定 `cert` / `key` 的公网 FQDN 门户默认自动登记到以小写主域名命名的证书组（仍兼容显式 `acme: true`）；如需为某个公网门户关闭申请，可设置 `acme: false`（或 `''`）。`*.pigsty` 始终跳过；其他非公网后缀搭配私有 ACME CA 时需显式设置 `acme`。多个门户要共用一张证书，可以像下面这样指定相同的组名，签发脚本会合并各门户的 `domain` 和公网 `domains` 更新 SAN。自备证书的门户请同时指定 `cert` 和 `key`，由运维方负责续期。
 
@@ -213,7 +213,7 @@ infra_portal:
     acme: public-web
 ```
 
-如果同一台机器还有其他 Certbot 站点，请先为它们安排独立的续期任务。`v4.7.0-b1` 在首次签发前就会尝试停用系统的 Certbot 定时器；从 `e4285df7` 起，主线将此操作延至所有已配置组成功签发并部署之后。两个版本都不会检查同机还有哪些站点依赖这些定时器。
+所有配置的证书组都成功签发并部署后，签发脚本会尝试停用主机级 `certbot.timer` 和 `certbot-renew.timer`。同机其他站点如依赖 Certbot，应在首次签发前为它们安排独立的续期任务。
 
 在管理节点的 Pigsty 源码目录触发首次签发：单节点部署可直接执行 `make cert`；若 `infra` 组包含多个节点，多个 INFRA 节点各自在 `/var/lib/lego` 保存证书，请将 IP 替换为承接这些域名 HTTP-01 请求的节点，并为其他 TLS 入口安排证书分发。
 
@@ -234,11 +234,13 @@ sudo openssl x509 -in /etc/nginx/conf.d/cert/example.com.crt -noout -dates -ext 
 openssl s_client -connect example.com:443 -servername example.com -verify_hostname example.com -verify_return_error </dev/null
 ```
 
-### 从 v4.6 迁移
+<a id="从-v46-迁移"></a>
+
+### 从 Certbot 迁移
 
 1. 将门户的 `certbot` 改为 `acme`（公网域名且独立出证时也可直接省略）。有多个域名共用证书时，保留原证书组名。旧清单仍可识别 `certbot` 字段，`acme` 优先级更高，显式 `acme: false` 会关闭该门户的申请。
 2. 将 `certbot_sign` 改为 `acme_sign`（旧名仍兼容）。旧 `certbot_email` 与 `certbot_options` 不会传给 lego；需要账户或 CA 选项时，用 lego 的语法填写 [`acme_options`](/docs/infra/param/#acme_options)。
-3. 确认节点已安装 lego 5+，在原签发节点运行一次上面的签发命令（单节点 `make cert`，多节点加 `-l` 调用 `infra.yml`）。当 lego 尚无该组证书时，部署脚本可从 `/etc/letsencrypt/live/<组名>/` 接用仍有效的证书。迁移涉及 Pigsty 的旧续期钩子和主机级 `certbot.timer`、`certbot-renew.timer`，停用时机见上文。若已有运维脚本按标签调用剧本，v4.7 推荐 `nginx_acme`，并兼容 `nginx_certbot`。
+3. 确认节点已安装 lego 5+，在原签发节点运行一次上面的签发命令（单节点 `make cert`，多节点加 `-l` 调用 `infra.yml`）。当 lego 尚无该组证书时，部署脚本可从 `/etc/letsencrypt/live/<组名>/` 接用仍有效的证书。迁移涉及 Pigsty 的旧续期钩子和主机级 `certbot.timer`、`certbot-renew.timer`，停用时机见上文。若已有运维脚本按标签调用剧本，v4.7.0 推荐 `nginx_acme`，并兼容 `nginx_certbot`。
 
 lego 将原件保存在 `/var/lib/lego/certificates/`。部署脚本校验证书与密钥配对、有效期和门户主域名，再把证书和密钥复制到 `/etc/nginx/conf.d/cert/<域名>.{crt,key}`。无可用新证书时优先保留该门户现有的有效证书，必要时回退到 Pigsty CA 证书。文件发生替换时，脚本先检查 Nginx 配置；服务运行时还会确认新 worker 已启动，失败则还原原文件。签发失败会返回错误，可在修复 DNS 或验证路径后重试。
 

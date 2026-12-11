@@ -9,7 +9,7 @@ categories: [概念]
 
 [PostgreSQL](https://www.postgresql.org/) 是世界上最先进和最受欢迎的开源数据库。
 
-默认安装 PostgreSQL 18，v4.7 的小版本基线为 `18.7`。EL8 提供 PG15–18，其他受支持平台提供 PG15–19。已打包的 {{< param pgext_count >}} 个扩展中，各扩展可用的系统和大版本见 [**扩展矩阵**](https://pgext.cloud/matrix)。
+默认安装 PostgreSQL 18，v4.7.0 的小版本基线为 `18.7`。EL8 提供 PG15–18，其他受支持平台提供 PG15–19。已打包的 {{< param pgext_count >}} 个扩展中，各扩展可用的系统和大版本见 [**扩展矩阵**](https://pgext.cloud/matrix)。
 
 
 ------

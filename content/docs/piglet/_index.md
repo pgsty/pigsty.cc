@@ -37,7 +37,7 @@ PIGLET 是基于 Pigsty 的轻量运行时环境，专为 **AI Web Coding** 打�
 安装有 [**兼容的 Linux 系统**](/docs/ref/linux/)，使用具有免密 [**`ssh`**](/docs/deploy/admin#ssh) 和 [**`sudo`**](/docs/deploy/admin#sudo) 权限的 [**管理用户**](/docs/deploy/admin) 执行：
 
 ```bash
-curl -fsSL https://repo.pigsty.cc/get | bash; cd ~/pigsty
+curl -fsSL https://repo.pigsty.cc/get | bash -s {{< param version >}}; cd ~/pigsty
 ./configure -c vibe -g # 使用 vibe 模式，生成随机密码！
 ./deploy.yml           # 部署基础设施和 PostgreSQL
 ./juice.yml            # 部署 JuiceFS 文件系统

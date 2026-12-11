@@ -16,9 +16,7 @@ Pigsty 的“应用”分为两类：
 
 ## 应用模型
 
-推荐使用以下流程部署应用：
-
-先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
+先在管理节点 [**安装 Pigsty**](/docs/deploy/install/)，然后选择应用模板并运行相应剧本。
 
 ```bash
 cd ~/pigsty

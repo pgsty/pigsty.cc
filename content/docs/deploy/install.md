@@ -18,11 +18,11 @@ categories: [教程]
 安装 [**兼容的 Linux 系统**](/docs/ref/linux/)，使用具有免密 [**`ssh`**](/docs/deploy/admin#ssh) 和 [**`sudo`**](/docs/deploy/admin#sudo) 权限的 [**管理用户**](/docs/deploy/admin) 执行：
 
 ```bash {tab="pigsty.cc（中国）" group="pigstycc-pigstyio" value="pigstycc"}
-curl -fsSL https://repo.pigsty.cc/get | bash;
+curl -fsSL https://repo.pigsty.cc/get | bash -s {{< param version >}}
 ```
 
 ```bash {tab="pigsty.io（全球）" value="pigstyio"}
-curl -fsSL https://repo.pigsty.io/get | bash;
+curl -fsSL https://repo.pigsty.io/get | bash -s {{< param version >}}
 ```
 
 该命令会执行 [**安装**](#安装) 脚本，下载并提取 Pigsty 源码至家目录并安装依赖，接下来依次完成 [**配置**](#配置) 与 [**部署**](#部署) 即可完成交付。
@@ -74,41 +74,32 @@ cd ~/pigsty      # 进入 Pigsty 目录
 您可以使用以下命令自动安装 [**Pigsty 源码包**](/docs/deploy/prepare#pigsty) 至 `~/pigsty` 目录（推荐），部署所需依赖（Ansible）会自动安装。
 
 ```bash {tab="pigsty.cc（中国）" group="pigstycc-pigstyio" value="pigstycc"}
-curl -fsSL https://repo.pigsty.cc/get | bash            # 安装当前默认版本
-curl -fsSL https://repo.pigsty.cc/get | bash -s {{< param stable_version >}}  # 显式安装当前公开稳定版
+curl -fsSL https://repo.pigsty.cc/get | bash -s {{< param version >}}
 ```
 
 ```bash {tab="pigsty.io（全球）" value="pigstyio"}
-curl -fsSL https://repo.pigsty.io/get | bash            # 安装当前默认版本
-curl -fsSL https://repo.pigsty.io/get | bash -s {{< param stable_version >}}  # 显式安装当前公开稳定版
+curl -fsSL https://repo.pigsty.io/get | bash -s {{< param version >}}
 ```
 
-如果您不希望执行远程脚本，可以手动 [**下载**](https://github.com/pgsty/pigsty/releases) 或克隆源码。使用 `git` 克隆安装时，请务必检出特定版本后再使用。
+### 手动安装 v4.7.0 {#source-v47}
+
+在管理节点的家目录中下载并解压源码包。以下命令适用于全新安装。
 
 ```bash
-git clone https://github.com/pgsty/pigsty; cd pigsty;
-git checkout {{< param stable_version >}};  # 使用 git 安装时，请务必检出已发布的 tag
+cd ~
+curl -fSLO https://repo.pigsty.cc/src/pigsty-{{< param version >}}.tgz
+tar -xzf pigsty-{{< param version >}}.tgz
+cd pigsty
 ```
 
-### 从源码安装 v4.7 {#source-v47}
-
-在新的管理节点上，可以用 `beta` 脚本安装 v4.7.0 预览源码包：
+需要 Git 工作树时，先在 [**发布列表**](https://github.com/pgsty/pigsty/releases) 核对版本标签，再按标签克隆。
 
 ```bash
-curl -fsSL https://pigsty.cc/beta | bash -s v4.7.0
-```
-
-预览源码包会更新。12 月 11 日复核时，两个镜像提供相同的源码包，[**b1 的两份校验清单**](/docs/about/release/#v470-preview) 仍记录旧摘要。要复现公开预览标签 `v4.7.0-b1`，请在管理节点的新目录中检出该标签。它包含 PG19 稳定仓库、VAULT、Kafka 和 lego 门户证书。
-
-```bash
-git clone https://github.com/pgsty/pigsty.git ~/pigsty
+git clone --branch {{< param version >}} https://github.com/pgsty/pigsty.git ~/pigsty
 cd ~/pigsty
-git checkout --detach v4.7.0-b1
 ```
 
-要复现本文档中的分阶段 PITR、Certbot 迁移和空 `pg_listen` 行为，请在克隆后改用 `git checkout --detach 3b8a69c73808f0462a4044c3d0dbb789265057b4`。两个版本都显示 `v4.7.0`，可用 `git rev-parse --short HEAD` 区分。
-
-手工下载克隆安装时，请额外执行 [**`bootstrap`**](/docs/setup/offline#bootstrap) 脚本以手动安装 Ansible 等部署依赖，您也可以 [**自行安装**](/docs/setup/playbook#安装-ansible)。
+在源码目录执行 [**`bootstrap`**](/docs/setup/offline#bootstrap) 脚本，安装 Ansible 等部署依赖，您也可以 [**自行安装**](/docs/setup/playbook#安装-ansible)。
 
 ```bash
 ./bootstrap           # 安装 ansible，用于执行后续部署
@@ -141,26 +132,11 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 ```
 
 
-> [!DETAILS]- 配置 / configure 过程的样例输出
-> ```bash
-> vagrant@meta:~/pigsty$ ./configure
-> configure pigsty v4.7.0 begin
-> [ OK ] region = china
-> [ OK ] kernel  = Linux
-> [ OK ] machine = x86_64
-> [ OK ] package = deb,apt
-> [ OK ] vendor  = ubuntu (Ubuntu)
-> [ OK ] version = 22 (22.04)
-> [ OK ] sudo = vagrant ok
-> [ OK ] ssh = vagrant@127.0.0.1 ok
-> [WARN] Multiple IP address candidates found:
->     (1) 192.168.121.38	    inet 192.168.121.38/24 metric 100 brd 192.168.121.255 scope global dynamic eth0
->     (2) 10.10.10.10	    inet 10.10.10.10/24 brd 10.10.10.255 scope global eth1
-> [ OK ] primary_ip = 10.10.10.10 (from demo)
-> [ OK ] admin = vagrant@10.10.10.10 ok
-> [ OK ] mode = meta (ubuntu22.04)
-> [ OK ] locale  = C.UTF-8
-> [ OK ] ansible = ready
+> [!DETAILS]- configure 输出节选
+> ```console
+> $ ./configure
+> configure pigsty {{< param version >}} begin
+> ...
 > [ OK ] pigsty configured
 > [WARN] don't forget to check it and change passwords!
 > proceed with ./deploy.yml
@@ -175,7 +151,7 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 | 参数                      | 说明                                                               |
 |:------------------------|:-----------------------------------------------------------------|
 | `-c\|--conf`            | 用于指定使用的 [**配置模板**](/docs/conf/)，相对于 `conf/` 目录，不带 `.yml` 后缀的配置名称 |
-| `-v\|--version`         | 指定 PostgreSQL 大版本 `14`～`19`，PG19 来自稳定仓库                        |
+| `-v\|--version` | 按模板和平台选择 PostgreSQL 大版本。原生 PostgreSQL 支持 15–19，EL8 最高为 18。 |
 | `-r\|--region`          | 用于指定上游软件源的区域，加速下载： (`default\|china\|europe`)                    |
 | `-n\|--non-interactive` | 直接使用命令行参数提供首要 IP 地址，跳过交互式向导                                      |
 | `-x\|--proxy`           | 使用当前环境变量配置 [`proxy_env`](/docs/infra/param#proxy_env) 变量         |

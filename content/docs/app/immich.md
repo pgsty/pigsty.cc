@@ -22,9 +22,7 @@ Pigsty 的 `app/immich` 模板使用 Docker Compose 拉起 Immich 应用层，�
 
 Immich 建议至少 2C / 6GB 内存，流畅使用建议 4C / 8GB 内存；v3 的 amd64 机器学习镜像需要 x86-64-v2 指令集。生产环境建议使用 Linux 与本地 SSD。
 
-在运行 [兼容操作系统](/docs/deploy/prepare/) 的全新 Linux x86 / ARM 服务器上执行：
-
-先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
+在使用 [**兼容的 Linux 系统**](/docs/deploy/prepare/) 的全新 x86_64 或 ARM64 主机上 [**安装 Pigsty**](/docs/deploy/install/)，然后运行以下命令。
 
 ```bash
 cd ~/pigsty

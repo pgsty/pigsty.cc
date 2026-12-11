@@ -10,7 +10,7 @@ categories: [参考]
 [OpenBao](https://openbao.org/) 是 HashiCorp Vault 改为 BSL 许可证之后，由社区分叉并在 Linux 基金会托管的开源密钥与机密管理系统（MPL-2.0），API 与 Vault 基本兼容。
 Pigsty 的 **VAULT** 模块在固定分组 `vault` 上部署一套 OpenBao 集群，作为整套部署的 KMS（密钥管理服务）与机密存储，由 Pigsty 统一管理 TLS、自动解封、高可用入口、备份、监控与生命周期。
 
-v4.7 的 VAULT 模块已正式可用。OpenBao 直接监听服务端口，三成员示例使用 NODE 管理的 VIP。
+v4.7.0 的 VAULT 模块已正式可用。OpenBao 直接监听服务端口，三成员示例使用 NODE 管理的 VIP。
 > PGSQL `pg_tde` 与 MINIO KES 的 **自动接入尚未实现**，目前需要手工配置。用于严肃生产环境前，请务必在自己的环境中充分演练，特别是快照恢复流程。
 
 VAULT 沿用 MINIO 模块与 Silo 引擎的命名先例：Pigsty 层使用模块名（`vault` 分组、`vault_*` 参数、`vault.yml` 剧本、`files/pki/vault/` 目录），操作系统层使用引擎名（`openbao.service` 服务、`/etc/openbao/` 配置目录、`bao` 命令行）。

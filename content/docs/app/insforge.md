@@ -18,9 +18,7 @@ Pigsty 提供 `app/insforge` 配置模板，将 InsForge OSS 的无状态服务�
 
 ## 快速开始
 
-在运行 [兼容操作系统](/docs/deploy/prepare/) 的全新 Linux x86 / ARM 服务器上执行：
-
-先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
+在使用 [**兼容的 Linux 系统**](/docs/deploy/prepare/) 的全新 x86_64 或 ARM64 主机上 [**安装 Pigsty**](/docs/deploy/install/)，然后运行以下命令。
 
 ```bash
 cd ~/pigsty

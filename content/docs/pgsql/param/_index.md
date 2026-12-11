@@ -910,7 +910,7 @@ postgresql 主目录，默认为 `/var/lib/pgsql`，与官方的 pgdg RPM 保持
 
 是否在同一 PostgreSQL 集群中交换操作系统 dbsu 的 ssh 密钥？
 
-默认值为 `true`，意味着同一集群中的数据库超级用户可以互相 ssh 访问。无论是否启用，Pigsty 都会为数据库超级用户生成 ECDSA P-384 密钥（`~/.ssh/id_ecdsa`），只有启用此参数的主机参与交换。存量节点上原有的 `id_rsa` 保留不动，但不参与交换。v4.7 之前创建的集群，请先执行一次 `./pgsql.yml -l <cls> -t pg_dbsu_create,pg_ssh`，生成 `id_ecdsa` 并完成交换；缺少 `~/.ssh/id_ecdsa.pub` 的主机单独执行 `-t pg_ssh` 时会报错。
+默认值为 `true`，意味着同一集群中的数据库超级用户可以互相 ssh 访问。无论是否启用，Pigsty 都会为数据库超级用户生成 ECDSA P-384 密钥（`~/.ssh/id_ecdsa`），只有启用此参数的主机参与交换。存量节点上原有的 `id_rsa` 保留不动，但不参与交换。v4.7.0 之前创建的集群，请先执行一次 `./pgsql.yml -l <cls> -t pg_dbsu_create,pg_ssh`，生成 `id_ecdsa` 并完成交换；缺少 `~/.ssh/id_ecdsa.pub` 的主机单独执行 `-t pg_ssh` 时会报错。
 
 交换范围由当前清单中实际匹配同一 `pg_cluster` 的 `pg_cluster_members` 决定，不依赖存在一个与集群同名的 Ansible Group，不同集群之间不会交换公钥。交换只在本次剧本的目标主机之间进行，每台主机只写自己的 `authorized_keys`，不会改动 `-l` 范围之外的主机。当 `-l` 只覆盖集群的部分成员时（例如扩容从库），新老成员之间不会自动交换公钥。如有需要，请在扩容完成后对整个集群手工执行一次 `./pgsql.yml -l <cls> -t pg_ssh`；`bin/pgsql-add` 不会自动执行这一步，只在结束时提示该命令。
 
@@ -1157,7 +1157,9 @@ PostgreSQL / Pgbouncer 的监听地址（逗号分隔列表），默认为 `0.0.
 - `${vip}`：如果启用了 [`pg_vip_enabled`](#pg_vip_enabled)，将使用 [`pg_vip_address`](#pg_vip_address) 的主机部分。
 - `${lo}`：将替换为 `127.0.0.1`
 
-v4.7 会剔除空地址和重复地址；若仅指定 `${vip}` 且没有可用 VIP，最终回退监听 `127.0.0.1`。在 `v4.7.0-b1` 标签中，显式设置 `pg_listen: ''` 会使 PostgreSQL 和 PgBouncer 都监听 `0.0.0.0`。若只允许本机 TCP 连接，请显式写 `127.0.0.1`。从主线提交 `daf31708` 起，空字符串才按服务分别处理：PgBouncer 渲染空 `listen_addr`（关闭 TCP 监听、仅保留 `/run/postgresql` Unix 套接字并经该套接字探活），而 Patroni 托管的 PostgreSQL 回退至 `127.0.0.1`。IvorySQL、OpenHalo 和 Babelfish 的兼容协议默认沿用同一组 PostgreSQL 监听地址；如需分别监听，可在 `pg_parameters` 中显式指定对应内核的 `ivorysql.listen_addresses`、`mysql.listen_addresses` 或 `babelfishpg_tds.listen_addresses`。
+`pg_listen` 会剔除空地址和重复地址。若仅指定 `${vip}` 且没有可用 VIP，最终回退至 `127.0.0.1`。
+显式设置 `pg_listen: ''` 时，PostgreSQL 监听 `127.0.0.1`，PgBouncer 关闭 TCP 监听，仅通过 `/run/postgresql` 的 Unix 套接字接受连接。PgBouncer 的启动和重载探测也使用该套接字。
+IvorySQL、OpenHalo 和 Babelfish 的兼容协议默认沿用 PostgreSQL 的监听地址。要单独配置，可在 `pg_parameters` 中设置 `ivorysql.listen_addresses`、`mysql.listen_addresses` 或 `babelfishpg_tds.listen_addresses`。
 
 
 
@@ -2528,7 +2530,7 @@ Pigsty 保留按配置清单推导的 SAN，再与 `pg_sans` 合并去重。
 - 已启用的集群 [`pg_vip_address`](#pg_vip_address) 与本节点 [`vip_address`](/docs/node/param#vip_address)。
 - 专用 [`pg_service_provider`](#pg_service_provider) 组中每个代理节点的 IP，以及这些节点已启用的节点 VIP。
 
-`pg_sans` 在 v4.6.0 发布后加入，已有 v4.6.0 部署需先更新控制端的 `pgsql` 角色。三类输入已在 Ansible 2.9 至 2.22 的代表版本上实签验证。2.10 起的精简安装需配备兼容的 `community.crypto` 集合。
+签发带额外 SAN 的证书时，请在管理节点上使用配套的 `pgsql` 角色。DNS、IPv4 与 IPv6 三类输入已在 Ansible 2.9 至 2.22 的代表版本上实签验证。Ansible 2.10 起的精简安装还需配备兼容的 `community.crypto` 集合。
 
 SAN 集合变化后，使用原有集群私钥和 CA 重签并重载 PostgreSQL。
 

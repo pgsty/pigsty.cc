@@ -24,7 +24,7 @@ Pigsty 可以帮助您在自己的服务器上（物理机/虚拟机/云服务�
 
 ## 简短版本
 
-[准备](/docs/deploy/prepare) [**Linux 系统**](/docs/deploy/prepare)，执行 Pigsty [**v4.7 源码安装**](/docs/deploy/install/#source-v47) 流程，选择 `supabase` 配置模板，依次执行：
+在 [**兼容的 Linux 主机**](/docs/deploy/prepare) 上 [**安装 Pigsty**](/docs/deploy/install/)，然后使用 `supabase` 模板配置并部署：
 
 ```bash
 cd ~/pigsty

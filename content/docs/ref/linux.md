@@ -58,7 +58,7 @@ Pigsty 支持 RHEL / Rocky / Alma / Anolis / CentOS 8、9、10 版本。
 > PGDG 按 EL9、EL10 的小版本构建 RPM 包。离线包或自建仓库应与目标主机的 EL 小版本一致，否则 OpenSSL 等系统库的版本差异可能导致安装失败。 [**PGDG 小版本仓库说明**](https://www.postgresql.org/about/news/postgresql-rpm-repository-now-supports-multiple-rhel-minor-versions-3202/)
 
 > [!NOTE] EL8 的 PostgreSQL 版本范围
-> v4.7 为 EL8 保留两个架构的 PG15–18 软件包。新部署需要原生 PG19 时，请选择 EL9 或 EL10。
+> v4.7.0 为 EL8 保留两个架构的 PG15–18 软件包。新部署需要原生 PG19 时，请选择 EL9 或 EL10。
 
 > [!CAUTION] EL 7 @ 2024-06
 > Red Hat Enterprise Linux 7 已经于 2024年6月停止维护，PGDG 也不再为 PostgreSQL 16/17/18 提供 EL7 二进制包支持。

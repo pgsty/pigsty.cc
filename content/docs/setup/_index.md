@@ -34,7 +34,7 @@ Pigsty 提供了开箱即用的 [**Vagrant**](/docs/deploy/vagrant/) 模板与 [
 安装 [**兼容的 Linux 系统**](/docs/ref/linux/)，使用具有免密 [**`ssh`**](/docs/deploy/admin#ssh) 和 [**`sudo`**](/docs/deploy/admin#sudo) 权限的 [**管理用户**](/docs/deploy/admin) 执行：
 
 ```bash
-curl -fsSL https://repo.pigsty.cc/get | bash  # 安装 Pigsty 与依赖
+curl -fsSL https://repo.pigsty.cc/get | bash -s {{< param version >}}  # 安装 Pigsty 与依赖
 cd ~/pigsty; ./configure -g                   # 生成配置（使用默认单机配置模板，-g 参数会生成随机密码）
 ./deploy.yml                                  # 执行部署剧本，完成部署
 ```

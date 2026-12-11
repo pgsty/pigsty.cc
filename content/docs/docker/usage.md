@@ -17,7 +17,7 @@ Pigsty 内置了 [**Docker**](https://www.docker.com/) 支持，您可以用它�
 
 Docker 是一个 **可选模块**。在 Pigsty 中，Docker 是否安装由节点上的 [`docker_enabled`](/docs/docker/param#docker_enabled) 控制，默认不启用。
 
-`docker-ce` 官方上游仓库自 `v4.6.0` 起归属于独立的 `docker` 模块（从原 `infra` 模块拆分）。默认 `repo_packages` 中的 `extra-modules` 别名已包含 `docker-ce` 与 `docker-compose-plugin`；若你需要在本地软件仓库中下载并缓存 Docker 包，请在 `repo_modules` 中显式加入 `docker`，并通过 `repo_extra_packages` 指定 `docker` 包别名（映射为 `docker-ce` 与 `docker-compose-plugin`）。
+`docker-ce` 官方上游仓库属于独立的 `docker` 模块。默认 `repo_packages` 中的 `extra-modules` 别名已包含 `docker-ce` 与 `docker-compose-plugin`；若你需要在本地软件仓库中下载并缓存 Docker 包，请在 `repo_modules` 中显式加入 `docker`，并通过 `repo_extra_packages` 指定 `docker` 包别名（映射为 `docker-ce` 与 `docker-compose-plugin`）。
 
 ```yaml
 repo_modules: infra,node,pgsql,docker  # <--- 显式加入独立的 docker 仓库模块

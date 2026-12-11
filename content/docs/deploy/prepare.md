@@ -183,48 +183,14 @@ Pigsty 默认会在 Infra 节点上安装 Ansible，所以 Infra 节点是可以
 
 ## Pigsty
 
-您可以使用以下方式 [**安装**](/docs/deploy/install#安装) 最新稳定版本的 Pigsty 源代码：
+在新的管理节点上，从任一镜像安装 Pigsty **{{< param version >}}**。版本号传给 `bash -s`。
 
 ```bash {tab="pigsty.cc（中国）" group="pigstycc-pigstyio" value="pigstycc"}
-curl -fsSL https://repo.pigsty.cc/get | bash;
+curl -fsSL https://repo.pigsty.cc/get | bash -s {{< param version >}}
 ```
 
 ```bash {tab="pigsty.io（全球）" value="pigstyio"}
-curl -fsSL https://repo.pigsty.io/get | bash;
+curl -fsSL https://repo.pigsty.io/get | bash -s {{< param version >}}
 ```
 
-
-要安装指定版本，可以将版本号传给 `bash -s`。以下示例安装当前稳定版：
-
-```bash {tab="pigsty.cc（中国）" group="pigstycc-pigstyio" value="pigstycc"}
-curl -fsSL https://repo.pigsty.cc/get | bash -s {{< param stable_version >}}
-```
-
-```bash {tab="pigsty.io（全球）" value="pigstyio"}
-curl -fsSL https://repo.pigsty.io/get | bash -s {{< param stable_version >}}
-```
-
-
-要试用 [**v4.7 预览版**](/docs/deploy/install/#source-v47)，可以使用 `beta` 脚本并显式指定源码包版本：
-
-```bash {tab="pigsty.cc（中国）" group="pigstycc-pigstyio" value="pigstycc"}
-curl -fsSL https://pigsty.cc/beta | bash -s v4.7.0
-```
-
-```bash {tab="pigsty.io（全球）" value="pigstyio"}
-curl -fsSL https://pigsty.io/beta | bash -s v4.7.0
-```
-
-如果你是开发者，或者想要获取最新的开发版本，可以直接 git 克隆 Pigsty 代码仓库：
-
-```bash
-git clone https://github.com/pgsty/pigsty.git;
-cd pigsty; git checkout <tag>  # 使用已发布版本（当前稳定 tag：{{< param stable_version >}}）
-```
-
-如果您的环境没有互联网访问，也可以直接从 [**GitHub Release**](https://github.com/pgsty/pigsty/releases/) 页面，或者 Pigsty 仓库下载源码包：
-
-```bash
-wget https://repo.pigsty.cc/src/pigsty-v<version>.tgz
-wget https://repo.pigsty.io/src/pigsty-v<version>.tgz
-```
+手工部署请参阅 [**下载和解压源码**](/docs/deploy/install/#source-v47)。在隔离环境中，先在联网节点准备配套的源码包和 [**离线软件包**](/docs/setup/offline/)，再传至管理节点。

@@ -34,43 +34,35 @@ Pigsty 默认从互联网上游 [**安装**](/docs/setup/install/) 所需软件�
 > [!WARNING] 使用离线软件包的缺点
 > - 离线安装包针对 **特定的操作系统小版本制作**，通常不能跨版本使用。
 > - 仅为制作时刻的快照，可能不包含最新的更新和操作系统安全补丁。
-> - `v4.6.0` 公开离线包体积约为 1.6～2.0 GiB（压缩后）；在线安装按需下载，更节省空间。
+> - 归档包含整套软件包及依赖。磁盘空间有限时可选择在线安装，只下载所需软件。
 
 
 ------
 
 ## 离线软件包
 
-当前公开稳定版 [**v4.6.0**](https://github.com/pgsty/pigsty/releases/tag/v4.6.0) 提供 **14 个离线包**，覆盖七个操作系统基线与 `x86_64`、`aarch64` 两种架构。以下为该版本发布时的验证基线；选择时应同时匹配 Pigsty 版本、系统小版本和 CPU 架构。
+v4.7.0 的离线构建清单覆盖七种 Linux 系统，每种系统有两种 CPU 架构。用 `uname -m` 查看架构，用 `/etc/os-release` 确认系统小版本。下表中的平台代码可直接传给 `bin/get-pkg -o`。
 
-| Linux 发行版 | 系统代码 | v4.6.0 离线包小版本 | x86_64 | aarch64 |
-|:------------|:---------|:-----------|:-------|:--------|
-| Rocky Linux 9 | `el9` | `9.8` | [**下载 x86_64**](https://github.com/pgsty/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.el9.x86_64.tgz) | [**下载 aarch64**](https://github.com/pgsty/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.el9.aarch64.tgz) |
-| Rocky Linux 10 | `el10` | `10.2` | [**下载 x86_64**](https://github.com/pgsty/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.el10.x86_64.tgz) | [**下载 aarch64**](https://github.com/pgsty/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.el10.aarch64.tgz) |
-| Debian 12 | `d12` | `12.15` | [**下载 x86_64**](https://github.com/pgsty/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.d12.x86_64.tgz) | [**下载 aarch64**](https://github.com/pgsty/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.d12.aarch64.tgz) |
-| Debian 13 | `d13` | `13.7` | [**下载 x86_64**](https://github.com/pgsty/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.d13.x86_64.tgz) | [**下载 aarch64**](https://github.com/pgsty/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.d13.aarch64.tgz) |
-| Ubuntu 22.04 | `u22` | `22.04.5` | [**下载 x86_64**](https://github.com/pgsty/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.u22.x86_64.tgz) | [**下载 aarch64**](https://github.com/pgsty/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.u22.aarch64.tgz) |
-| Ubuntu 24.04 | `u24` | `24.04.5` | [**下载 x86_64**](https://github.com/pgsty/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.u24.x86_64.tgz) | [**下载 aarch64**](https://github.com/pgsty/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.u24.aarch64.tgz) |
-| Ubuntu 26.04 | `u26` | `26.04.1` | [**下载 x86_64**](https://github.com/pgsty/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.u26.x86_64.tgz) | [**下载 aarch64**](https://github.com/pgsty/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.u26.aarch64.tgz) |
-{.full-width .wide .expand}
+| 目标系统 | x86_64 | aarch64 |
+|:---|:---|:---|
+| Rocky Linux 9 | `el9.x86_64` | `el9.aarch64` |
+| Rocky Linux 10 | `el10.x86_64` | `el10.aarch64` |
+| Debian 12 | `d12.x86_64` | `d12.aarch64` |
+| Debian 13 | `d13.x86_64` | `d13.aarch64` |
+| Ubuntu 22.04 | `u22.x86_64` | `u22.aarch64` |
+| Ubuntu 24.04 | `u24.x86_64` | `u24.aarch64` |
+| Ubuntu 26.04 | `u26.x86_64` | `u26.aarch64` |
 
-如果跳板机能够访问互联网，也可以在解压源码后直接运行内置辅助脚本 [**`bin/get-pkg`**](https://github.com/pgsty/pigsty/blob/main/bin/get-pkg) 自动识别当前系统或按指定平台下载离线包到 `/var/tmp/pkg.tgz`：
+在联网节点上打开 [**GitHub 发布列表**](https://github.com/pgsty/pigsty/releases)，选择 v4.7.0，核对所需平台的附件及制包时的系统小版本。若尚无匹配的发布附件，可在相同系统小版本和架构上 [**制作离线包**](#制作离线软件包)。同一 EL 大版本下，OpenSSL 等系统库的依赖也可能随小版本变化。
+
+发布附件就绪后，可在 Pigsty 源码目录中运行以下示例，下载 Rocky Linux 9 x86_64 的离线包。省略 `-o` 可自动识别当前平台。
 
 ```bash
-bin/get-pkg -v v4.6.0                                   # 自动探测当前系统架构，从 GitHub 下载 v4.6.0 离线包到 /var/tmp/pkg.tgz
-bin/get-pkg -v v4.6.0 -o el9.x86_64 -p /var/tmp/pkg.tgz  # 从 GitHub 下载指定系统与架构的离线包
+bin/get-pkg -v {{< param version >}} -o el9.x86_64 -p /var/tmp/pkg.tgz
+sha256sum /var/tmp/pkg.tgz
 ```
 
-v4.7 源码中的 `bin/get-pkg` 默认版本是 `v4.7.0`。以上命令显式选择已发布的 `v4.6.0` 归档。请配套使用该版本源码、运行系统和 CPU 架构。
-
-在可联网的新管理节点上，运行 `curl -fsSL https://pigsty.cc/pkg | bash -s v4.6.0` 可安装 v4.6.0 源码并尝试下载配套离线包。本仓库的 `pkg` 脚本默认选择 v4.7.0，先从中国镜像下载，失败后尝试 GitHub Releases。旧版脚本可能在下载失败后继续引导。断网前请将 `/var/tmp/pkg.tgz` 的 SHA-256 与发布清单中对应平台的摘要核对。如果文件缺失或摘要不符，可在源码目录用上面的 `bin/get-pkg -v v4.6.0` 重新下载并核验。
-
-发布页面同时提供源码包、`checksums` 校验文件及对应的 `.asc` GPG 签名，每个发布资产也在 [**GitHub 发布页面**](https://github.com/pgsty/pigsty/releases/tag/v4.6.0) 展示 SHA-256 摘要；验证方法详见 [**GPG 签名**](/docs/repo/gpg/#github-发布资产验证)。旧版离线包可从 [**历史发布页面**](https://github.com/pgsty/pigsty/releases) 获取。
-
-> [!WARNING] 离线软件包面向特定的 Linux 操作系统小版本
-> 如果目标主机使用 Rocky Linux 10.3、9.9 或 Debian 13.8，请在相同的系统小版本和架构上 [**制作离线包**](#制作离线软件包)。跨小版本安装可能因 OpenSSL 或其他系统库的依赖差异而失败。更多基线见 [**Linux 兼容性**](/docs/ref/linux/)，定制离线包可联系 [**支持服务**](/docs/about/service/)。
-
-
+将输出与发布清单中 `pigsty-pkg-v4.7.0.el9.x86_64.tgz` 的 SHA-256 核对。另行下载同版源码包 `pigsty-v4.7.0.tgz` 并核对其摘要。两项均匹配后，再将文件传入隔离环境。 [**发布资产验证**](/docs/repo/gpg/#github-发布资产验证)
 
 ----------------
 
@@ -115,7 +107,7 @@ v4.7 源码中的 `bin/get-pkg` 默认版本是 `v4.7.0`。以上命令显式选
 
 ## 制作离线软件包
 
-为 v4.7 自建离线仓库时，请按目标系统、架构和启用的模块核对软件包。需要为 Nginx 门户申请公网证书时，仓库应提供 lego 5 或更高版本。VAULT 需要 OpenBao，`demo/vault` 清单通过 `repo_extra_packages: [openbao]` 将其加入缓存。使用 KES 或 JuiceFS 时，也要显式加入对应的软件包。 [**包别名**](/docs/pgsql/config/alias/) · [**VAULT 清单**](/docs/conf/vault/)
+为 v4.7.0 自建离线仓库时，请按目标系统、架构和启用的模块核对软件包。需要为 Nginx 门户申请公网证书时，仓库应提供 lego 5 或更高版本。VAULT 需要 OpenBao，`demo/vault` 清单通过 `repo_extra_packages: [openbao]` 将其加入缓存。使用 KES 或 JuiceFS 时，也要显式加入对应的软件包。 [**包别名**](/docs/pgsql/config/alias/) · [**VAULT 清单**](/docs/conf/vault/)
 
 如果您选择的操作系统不在默认列表中，您可以使用内置的 [**`cache.yml`**](https://github.com/pgsty/pigsty/blob/main/cache.yml) 剧本制作自己的离线软件包：
 
@@ -144,7 +136,7 @@ v4.7 源码中的 `bin/get-pkg` 默认版本是 `v4.7.0`。以上命令显式选
 
 若管理节点已备好 `dist/<version>/pigsty-<version>.tgz`，且打包范围包含主仓库，`cache_src` 会把这个源码归档一并拷入仓库目录。
 
-**校验自建归档。** v4.7 的 `cache_info` 为管理节点输出目录中的每个 `*.tgz` 计算 SHA-256，写入 `SHA256SUMS` 和内容相同的普通文件 `checksums`。在该目录运行 `sha256sum -c SHA256SUMS`，macOS 可用 `shasum -a 256 -c SHA256SUMS`。如果只传输一个包并改名为 `/var/tmp/pkg.tgz`，在目标节点运行 `sha256sum /var/tmp/pkg.tgz`，与清单中原文件名对应的摘要核对。
+**校验自建归档。** v4.7.0 的 `cache_info` 为管理节点输出目录中的每个 `*.tgz` 计算 SHA-256，写入 `SHA256SUMS` 和内容相同的普通文件 `checksums`。在该目录运行 `sha256sum -c SHA256SUMS`，macOS 可用 `shasum -a 256 -c SHA256SUMS`。如果只传输一个包并改名为 `/var/tmp/pkg.tgz`，在目标节点运行 `sha256sum /var/tmp/pkg.tgz`，与清单中原文件名对应的摘要核对。
 
 `cache_create` 在目标仓库原地清理旧包。打包单个 DEB 主仓库时，它为 `gpg-agent` 保留 `pinentry-curses`，裁掉未被其他包或清单请求使用的备用前端及其独占依赖。多仓库打包保留全部前端。单独运行 `-t cache_tgz` 会按仓库现状打包，通过 `gzip -t` 后替换归档。
 

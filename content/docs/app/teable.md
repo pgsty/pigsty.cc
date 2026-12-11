@@ -12,7 +12,7 @@ Pigsty 提供 `app/teable` 模板（`conf/app/teable.yml`），使用 **PostgreS
 
 ## 快速开始
 
-先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
+先在管理节点 [**安装 Pigsty**](/docs/deploy/install/)。
 
 ```bash
 cd ~/pigsty

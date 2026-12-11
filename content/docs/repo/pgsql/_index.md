@@ -17,7 +17,7 @@ weight: 5460
 
 ## 仓库优先级
 
-EL8/9/10 根据 DNF 的 `priority` 选择仓库，数值越小越优先。`pigsty-local` 为 1，`pigsty-pgsql` 为 10，`pigsty-infra` 为 20，PGDG 的 common 和各稳定大版本仓库为 40，系统仓库与 EPEL 通常为 99。EPEL 排除 `pgbouncer`，使安装与离线缓存都选取 PGDG 的包。v4.7 移除了内置 ClickHouse 服务端仓库模块 `click` 和包别名 `clickhouse`。仍需安装 ClickHouse 服务端的清单应自行配置其软件源；PostgreSQL 扩展 `pg_clickhouse` 仍使用 `pgsql`。
+EL8/9/10 根据 DNF 的 `priority` 选择仓库，数值越小越优先。`pigsty-local` 为 1，`pigsty-pgsql` 为 10，`pigsty-infra` 为 20，PGDG 的 common 和各稳定大版本仓库为 40，系统仓库与 EPEL 通常为 99。EPEL 排除 `pgbouncer`，使安装与离线缓存都选取 PGDG 的包。v4.7.0 移除了内置 ClickHouse 服务端仓库模块 `click` 和包别名 `clickhouse`。仍需安装 ClickHouse 服务端的清单应自行配置其软件源；PostgreSQL 扩展 `pg_clickhouse` 仍使用 `pgsql`。
 
 EL9/10 x86_64 的 `extra` 模块还提供 `pgdg19-nonfree`。它独立于常规的 `pgsql` 模块，需要非自由软件包时再通过 `repo_modules` 或 `node_repo_modules` 选用。
 

@@ -6,11 +6,11 @@ icon: fa-solid fa-clipboard-list
 categories: [参考]
 ---
 
-Pigsty 当前公开稳定版为 [**v4.6.0**](#v460)，发布于北京时间 **2026-11-13**。
+本页记录 [**Pigsty v4.7.0**](#v470) 的功能、升级步骤及验证结果。
 
 |      版本       |  发布日期  | 摘要                                                                     |                                         发布页面                                          |
 |:---------------:|:----------:|--------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------:|
-| [v4.7.0](#v470) | 待发布（b1 预览） | PG19 稳定仓库、632 个扩展、OpenBao 与 Kafka、lego 门户证书、SSH 互信默认值 | [至 b1 的源码差异](https://github.com/pgsty/pigsty/compare/v4.6.0...v4.7.0-b1) |
+| [v4.7.0](#v470) | — | PG19 稳定仓库、632 个扩展、VAULT 正式支持、lego 门户证书、SSH 互信默认关闭 | [发布资产](https://github.com/pgsty/pigsty/releases) |
 | [v4.6.0](#v460) | 2026-11-13 | VAULT 密钥管理、MySQL 8.4 重构、PG 18.7、625 个扩展与基础设施升级        |               [v4.6.0](https://github.com/pgsty/pigsty/releases/tag/v4.6.0)               |
 | [v4.5.0](#v450) | 2026-08-15 | Silo、Kafka、MySQL、Valkey、575 个扩展与安全编排改进                     |               [v4.5.0](https://github.com/pgsty/pigsty/releases/tag/v4.5.0)               |
 | [v4.4.0](#v440) | 2026-07-10 | PG 19 beta 支持，531 个扩展，内核更新与 Pig CLI 改进                     |               [v4.4.0](https://github.com/pgsty/pigsty/releases/tag/v4.4.0)               |
@@ -78,9 +78,9 @@ Pigsty 当前公开稳定版为 [**v4.6.0**](#v460)，发布于北京时间 **20
 
 ## v4.7.0 {#v470}
 
-**待发布。** Pigsty 的默认 PostgreSQL 基线仍为 **18.7**，清单选择大版本，具体小版本由软件仓库提供。需要 PG19 的用户现在可以直接使用稳定仓库，IvorySQL、OpenHalo 和 Percona TDE 的默认清单也已切换到 PG19。此版还将基于 OpenBao 的 VAULT 模块转为正式支持，统一 Kafka 4.4 的扩容与滚动重启流程，用 lego 管理公网门户证书，并默认关闭节点管理员之间的 SSH 互信。
+Pigsty v4.7.0 的默认 PostgreSQL 基线为 **18.7**，清单选择大版本，具体小版本由软件仓库提供。需要 PG19 的用户现在可以直接使用稳定仓库，IvorySQL、OpenHalo 和 Percona TDE 的默认清单也已切换到 PG19。此版还将基于 OpenBao 的 VAULT 模块转为正式支持，统一 Kafka 4.4 的扩容与滚动重启流程，用 lego 管理公网门户证书，并默认关闭节点管理员之间的 SSH 互信。
 
-截至 2026-12-11，本文覆盖 `v4.6.0` 至主线 `daf31708` 的 103 个提交、378 个变更文件。公开预览标签 `v4.7.0-b1` 位于 `65b7d61c`。标签后的 `e4285df7` 调整了 Certbot 的退役时机，`ea5f3e0c` 更新了门户和 Grafana 的版本化文档链接，`c196eaef` 补齐了分阶段 PITR 目标核验与从库并行重入，`7440184c` 简化了 Nginx ACME 任务与证书脚本，`daf31708` 修复了显式空监听地址。 [**至 b1 的源码差异**](https://github.com/pgsty/pigsty/compare/v4.6.0...v4.7.0-b1) · [**English**](https://pigsty.io/docs/about/release/#v470)
+[**安装 v4.7.0**](/docs/deploy/install/) · [**升级注意事项**](#v470-upgrade) · [**English**](https://pigsty.io/docs/about/release/#v470)
 
 ### PostgreSQL 与兼容内核 {#v470-kernels}
 
@@ -235,17 +235,17 @@ Pigsty 容器默认构建参数由 PIG **1.11.0** 升至 **1.12.0**，12 月 9 �
 
 ### PostgreSQL 置备、复制与连接 {#v470-operations}
 
-- **用户与 PgBouncer。** 在可写实例上，角色创建、属性修改和成员授权在一个事务里执行，出错时一起回滚。`bin/validate` 接受 PG16+ 带选项的成员授权。PgBouncer 可用配置的数据库超级用户重试查询，`pgb-user` 加锁后原子替换认证文件，清理未修改的上游示例，修正权限并在更新名单的 Ansible 任务中隐藏口令；b1 之后 PgBouncer 启动与重载统一经 `/run/postgresql` Unix 套接字探活，显式空 `pg_listen` 保持 PgBouncer 仅监听 Unix 套接字（PostgreSQL 回退至 `127.0.0.1`）。移动数据库表空间时先连维护库，再切回目标库。 [**用户管理**](/docs/pgsql/admin/user/) · [**数据库配置**](/docs/pgsql/config/db/)
+- **用户与 PgBouncer。** 在可写实例上，角色创建、属性修改和成员授权在一个事务里执行，出错时一起回滚。`bin/validate` 接受 PG16+ 带选项的成员授权。PgBouncer 可用配置的数据库超级用户重试查询，`pgb-user` 加锁后原子替换认证文件，清理未修改的上游示例，修正权限并在更新名单的 Ansible 任务中隐藏口令。PgBouncer 启动与重载统一经 `/run/postgresql` Unix 套接字探活，显式空 `pg_listen` 保持 PgBouncer 仅监听 Unix 套接字（PostgreSQL 回退至 `127.0.0.1`）。移动数据库表空间时先连维护库，再切回目标库。 [**用户管理**](/docs/pgsql/admin/user/) · [**数据库配置**](/docs/pgsql/config/db/)
 - **Citus 与兼容协议。** 置备用户、数据库时关闭当前会话的 Citus DDL 传播，各组独立应用声明。业务账号的明文口令同步到成员的 `.pgpass`，Patroni 改用 `/pg/conf/pgpass`。修复 `patronictl pause` 对数据库系统用户和 Citus 分组的选择。IvorySQL、OpenHalo 和 Babelfish 的兼容协议监听地址随 `pg_listen` 解析主机地址、回环和 VIP。清单校验覆盖拆分或合并的 Citus 分组、主机级 VIP、数值服务目标端口及整数字段。 [**Citus**](/docs/pgsql/kernel/citus/) · [**监听地址**](/docs/pgsql/param/#pg_listen)
 - **TLS。** 新增 `pg_sans`（默认 `[]`），可向成员证书追加 DNS、IPv4 或 IPv6，证书也覆盖专用 HAProxy 节点及其 VIP。PG18+ 新增 `pg_ssl_groups`，默认值 `default` 沿用 PostgreSQL 的 TLS 组。`ha/safe` 选用 `auto`，在 EL 9.7+/10.1+、Debian 13+、Ubuntu 26+ 上为原生 PostgreSQL/Citus 选择混合 ML-KEM 密钥交换。也可选 `pqtls`、`nist` 或自定义 OpenSSL 组。 [**成员证书**](/docs/pgsql/param/#pg_sans) · [**TLS 密钥交换**](/docs/pgsql/param/#pg_ssl_groups)
 - **逻辑复制与 WAL。** 四套 Patroni 引导模板将 `output_plugin_libraries` 从 3 项扩到 12 项，新增 `wal2mongo`、`decoder_raw`、`decoderbufs`、`pglogical_output`、`pgactive`、`spock_output`、`pgmqtt`、`kafgres` 和 `pg_squeeze`。使用第三方插件需安装相应包。PolarDB 新集群改用 16 MiB WAL 段，并在备份期间启用 WAL 切换。 [**PostgreSQL 参数**](/docs/pgsql/config/param/) · [**PolarDB**](/docs/pgsql/kernel/polardb/)
-- **分阶段 PITR 与从库重入。** b1 之后的 `pgsql-pitr.yml` 将 WAL 回放锁定到所选备份集与目标时间线，通过 `/pg/tmp/recovery.log` 核验恢复目标达成后才交还 Patroni，未到达指定目标时阻断切换。新增 `pg_pitr.replica`（`preserve` / `delta` / `basebackup`）与 `pg_pitr.repo_shared`；目标仓库有兼容备份链时，主库在新时间线上创建一份增量备份，使用该仓库的从库可并行执行 `--delta --type=standby` 重入。无兼容链或选择 `basebackup` 时，可从新主库流式克隆；仓库校验失败会中止恢复。 [**时间点恢复**](/docs/pgsql/backup/restore/)
+- **分阶段 PITR 与从库重入。** `pgsql-pitr.yml` 将 WAL 回放锁定到所选备份集与目标时间线，通过 `/pg/tmp/recovery.log` 核验恢复目标达成后才交还 Patroni，未到达指定目标时阻断切换。新增 `pg_pitr.replica`（`preserve` / `delta` / `basebackup`）与 `pg_pitr.repo_shared`；目标仓库有兼容备份链时，主库在新时间线上创建一份增量备份，使用该仓库的从库可并行执行 `--delta --type=standby` 重入。无兼容链或选择 `basebackup` 时，可从新主库流式克隆；仓库校验失败会中止恢复。 [**时间点恢复**](/docs/pgsql/backup/restore/)
 - **Supabase。** `self-hosted/v0.8.4` 的新装基线预加载 `supabase_vault` 0.3.2+，取代原先预加载的 `pgsodium`。新版 `/pg/bin/pg-getkey` 为两者读取集群根密钥，配置入口为 `pg_secret_key`、`pg_getkey_script`。默认密钥由 `pg_cluster` 的 SHA-256 派生，配置独立密钥时须保留原值供副本与恢复使用。`files/supabase.sql` 用于初始化新库。 [**Supabase 内核配置**](/docs/pgsql/kernel/supabase/)
 
 ### 门户、节点与容器 {#v470-infra}
 
-- **公网证书。** Nginx 使用 lego 5+ 通过 HTTP-01 签发证书。公网门户域名默认加入以小写域名命名的组，共用 `acme` 组名可签多域名证书，`acme: false` 可退出。内部 `*.pigsty` 与自备 `cert` 或 `key` 的门户跳过自动登记。部署时 `acme_sign` 默认关闭；首次签发在单节点运行 `make cert`，多节点通过 `./infra.yml -i pigsty.yml -l <ip> -t nginx_config,nginx_cert_copy,nginx_reload,nginx_acme --skip-tags nginx_clean,nginx_firewall -e acme_sign=true` 指向承接 TCP 80 验证流量的节点。`acme_curve` 默认 `ec384`，`acme_options` 传递 lego 选项，`lego.timer` 每日两次检查本机已签发的证书。`b1` 会在签发前尝试停用主机级 Certbot 定时器。`e4285df7` 将此操作延至所有受管组成功签发并部署之后，`7440184c` 则将证书重载移入 `/etc/nginx/link-cert`。同机另有 Certbot 站点时，应在迁移前为它们安排独立续期。 [**证书配置**](/docs/infra/admin/cert/) · [**INFRA 角色**](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/roles/infra/README.md)
-- **门户与日志。** Nginx 错误日志移至 `/var/log/nginx/error.log`，适配 SELinux 与日志轮转，Vector 从访问日志采集范围中排除该错误日志。重载保留实际 PID 路径，HTTPS 重定向尊重自定义端口。b1 之后，中英文门户加入主题切换，门户和 Grafana 按安装版本打开模块手册与 PITR 章节。 [**管理门户**](/docs/infra/admin/portal/)
+- **公网证书。** Nginx 使用 lego 5+ 通过 HTTP-01 签发证书。公网门户域名默认加入以小写域名命名的组，共用 `acme` 组名可签多域名证书，`acme: false` 可退出。内部 `*.pigsty` 与自备 `cert` 或 `key` 的门户跳过自动登记。部署时 `acme_sign` 默认关闭；首次签发在单节点运行 `make cert`，多节点通过 `./infra.yml -i pigsty.yml -l <ip> -t nginx_config,nginx_cert_copy,nginx_reload,nginx_acme --skip-tags nginx_clean,nginx_firewall -e acme_sign=true` 指向承接 TCP 80 验证流量的节点。`acme_curve` 默认 `ec384`，`acme_options` 传递 lego 选项，`lego.timer` 每日两次检查本机已签发的证书。所有配置的证书组完成首次签发并部署后，Pigsty 会尝试停用主机级 Certbot 定时器。`/etc/nginx/link-cert` 负责加载证书。同机另有 Certbot 站点时，应在迁移前为它们安排独立续期。 [**证书配置**](/docs/infra/admin/cert/) · [**INFRA 角色**](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/roles/infra/README.md)
+- **门户与日志。** Nginx 错误日志移至 `/var/log/nginx/error.log`，适配 SELinux 与日志轮转，Vector 从访问日志采集范围中排除该错误日志。重载保留实际 PID 路径，HTTPS 重定向尊重自定义端口。中英文门户加入主题切换，门户和 Grafana 按安装版本打开模块手册与 PITR 章节。 [**管理门户**](/docs/infra/admin/portal/)
 - **SSH 与 sudo。** `bootstrap` 复用已有的无口令密钥。控制机、节点管理员和 PostgreSQL 系统用户需要新建密钥时使用 ECDSA P-384（`~/.ssh/id_ecdsa`）。`node_admin_ssh_exchange` 默认由 `true` 改为 `false`，控制机仍可单向登录。`pg_dbsu_ssh_exchange` 默认值为 `true`，同一数据库集群中参与交换的成员各自批量更新本机 `authorized_keys`。Redis 系统用户省去未使用的 SSH 密钥，sudo 停用 FQDN 查询以避免 DNS 停顿。 [**节点管理员**](/docs/node/param/#node_admin_ssh_exchange) · [**数据库系统用户**](/docs/pgsql/param/#pg_dbsu_ssh_exchange)
 - **DNS、Docker 与代理。** `dns_upstreams` 可为 dnsmasq 指定上游并在安装前校验。NODE 在 Debian 13 等系统上跳过 resolved 存根，修复 `pg-meta` 等单标签名和解析回环。`docker_firewall_backend: auto` 在 EL10+ 选择 nftables，独立管理 IPv4 转发内核参数，并清除旧 iptables 遗留的 FORWARD DROP 策略。节点包缓存刷新及原生 MySQL 的 RPM/DEB 安装遵从 `proxy_env`。 [**DNS 参数**](/docs/infra/param/#dns_upstreams) · [**Docker 防火墙**](/docs/docker/param/#docker_firewall_backend)
 
@@ -259,7 +259,7 @@ Pigsty 容器默认构建参数由 PIG **1.11.0** 升至 **1.12.0**，12 月 9 �
 
 - **Grafana 与 Victoria。** 68 个仪表盘中有 67 个变更，另有 6 个规则文件更新。原始日志面板保留事件时间，统一使用 VictoriaLogs，修正多选日志筛选。修复多实例表关联、VIP 与多挂载点聚合、PGCAT 下钻、告警链接和单位。PG 面板按实例块大小计算 I/O，修复 PG17+ 缓冲区写入、检查点、锁等待、复制延迟、Patroni 和 PgBouncer 状态。`grafana_anon_enabled` 默认允许匿名 Viewer，`ha/safe` 默认关闭。当前配置有 776 条静态记录规则、15 条存活记录规则、80 条告警。 [**监控体系**](/docs/concept/monitor/)
 - **采集器。** 随节点部署的 PostgreSQL 采集模板面向 PG15–19，含 73 项查询定义。远程 PostgreSQL/RDS 模板保留 PG10+ 分支，共 84 项。PgBouncer 有 13 项，覆盖至 1.26 的统计口径。远程 PG10–13 的订阅采集需要监控账号有 `pg_catalog.pg_subscription.oid` 的列级读取权限。 [**采集器索引**](/docs/pgsql/metric/) · [**远程监控授权**](/docs/pgsql/monitor/)
-- **CMDB。** `pigsty.inventory` 现在也能为空库和无主机的组生成合法的 Ansible 动态清单。已有 CMDB 可先保存回滚 SQL，再执行仅更新视图的迁移，保留清单数据。`files/cmdb.sql` 用于新库初始化。 [**CMDB 迁移说明**](https://github.com/pgsty/pigsty/blob/v4.7.0-b1/files/migration/cmdb-inventory/README.md)
+- **CMDB。** `pigsty.inventory` 现在也能为空库和无主机的组生成合法的 Ansible 动态清单。已有 CMDB 可先保存回滚 SQL，再执行仅更新视图的迁移，保留清单数据。`files/cmdb.sql` 用于新库初始化。 [**CMDB 迁移说明**](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/migration/cmdb-inventory/README.md)
 
 ### 应用、平台与离线交付 {#v470-delivery}
 
@@ -268,7 +268,7 @@ Pigsty 容器默认构建参数由 PIG **1.11.0** 升至 **1.12.0**，12 月 9 �
 - **离线包。** `conf/build/oss.yml` 替代旧的 `build/dev` 构建清单，覆盖 EL9/10、Debian 12/13、Ubuntu 22/24/26 七种目标。单仓库 DEB 缓存保留 `pinentry-curses`，裁剪其他前端及其独占依赖，保留显式请求和共享依赖。多仓库归档保留全部提供者。`cache_info` 为目录内所有 `*.tgz` 生成内容相同的 SHA-256 清单 `SHA256SUMS` 和 `checksums`。 [**离线安装**](/docs/setup/offline/)
 - **源码与运维工具。** 安装、缓存、Docker 与签名流程使用 4.7 版本标识，CI 更新 CodeQL 和 Cosign。源码归档将 `files/AGENTS.md` 安装为 `pigsty/AGENTS.md`。`make release-dba` 可从维护工作区打包五项 Codex/Claude 运维技能和 Claude 命令。PG Exporter 文档迁至独立手册。 [**PG Exporter 手册**](https://exp.pgsty.com/zh/docs/)
 
-### 从 v4.6.0 升级 {#v470-upgrade}
+### 升级到 v4.7.0 {#v470-upgrade}
 
 | 使用场景 | 升级时要做的事 |
 |:---|:---|
@@ -279,13 +279,15 @@ Pigsty 容器默认构建参数由 PIG **1.11.0** 升至 **1.12.0**，12 月 9 �
 | PIG 与离线介质 | 备份改过的本地目录文件，以使用缓存的账号执行 `pig repo reload`、`pig ext reload`。用 `pig repo add pgsql -u` 重写仓库定义，APT 重叠模块在一次调用中添加。在线 PIG 源使用发布方签名密钥，自动化按名运行 `pig repo rm` 需加 `-y`。多 stanza 的恢复、PITR、过期清理或删除脚本显式传入 `-s NAME`。离线安装需匹配源码版本、系统小版本与架构。原先读取 MD5 的脚本改用 `sha256sum -c SHA256SUMS`。 [**PIG 升级说明**](https://pig.pgsty.com/zh/release/pig-1.12.0/#upgrade) |
 {.full-width .wide .expand}
 
-### 预览版已知问题 {#v470-preview}
+<a id="v470-preview"></a>
 
-12 月 8 日的验收覆盖两种架构、七种操作系统。14 台主库各完成 512 笔事务，共 7,168 笔。每台主库的 pgBackRest 增量备份均在独立目录中恢复到指定的具名恢复点。恢复实例只包含该点之前写入的测试行。12 月 10 日的 b1 验收记录了以下限制。
+### 部署验证 {#v470-validation}
 
-- **PITR（已在 b1 之后主线修复）。** v4.6.0 与 `v4.7.0-b1` 的 `pgsql-pitr.yml` 在 PostgreSQL 未到达指定恢复目标时仍可能返回成功，随后由 Patroni 恢复写入；`b1` 之后的主线（`c196eaef`）已在移交 Patroni 前强制核验恢复目标并支持从库增量并行重入。若运行 `v4.7.0-b1` 预览标签，验收恢复时仍须从 PostgreSQL 恢复日志和目标前后的业务数据确认落点，再开放写流量。 [**多成员恢复问题**](https://github.com/pgsty/pigsty/issues/808)
-- **连接与置备。** `v4.7.0-b1` 将显式的空 `pg_listen` 渲染为监听所有 IPv4 接口（`b1` 之后的主线 `daf31708` 已恢复 PgBouncer 仅监听 Unix 套接字并经 `/run/postgresql` 探活，PostgreSQL 回退至 `127.0.0.1`；若运行 `b1` 预览标签且依赖仅 Unix socket，仍应先核对生效的监听地址）。移动表空间时，应排空目标库连接并核对 `pg_database.dattablespace`，有活动连接时剧本可能返回成功而数据仍在原表空间。
-- **b1 离线介质。** 12 月 10 日这批七份 x86_64 系统包内嵌的旧源码仍请求 Certbot，但包仓库提供的是 lego。顶层预览源码配套这些索引可完成依赖求解。12 月 11 日复核时，`SHA256SUMS` 中 14 份系统包的摘要全部匹配，顶层 `pigsty-v4.7.0.tgz` 的摘要与两份清单均不符。旧 `checksums` 还有七份 x86_64 系统包的摘要不匹配。此批 `SHA256SUMS` 只可用于核验这 14 份系统包；需要源码时可检出上面的公开标签。
+12 月 8 日的验收覆盖两种架构、七种操作系统。14 台主库各完成 512 笔事务，共 7,168 笔。每台主库的 pgBackRest 增量备份均在独立目录中恢复到指定的具名恢复点。恢复实例只包含该点之前写入的测试行。
+
+移动数据库表空间前请排空目标库连接，完成后查询 `pg_database.dattablespace`，核对实际表空间。执行时间点恢复后，请用本次恢复日志及目标前后的业务记录核对恢复边界，再开放写流量。 [**时间点恢复**](/docs/pgsql/backup/restore/)
+
+离线安装请选用同一版本的源码包和系统包，分别核对发布清单中的 SHA-256。系统小版本和 CPU 架构也须与制包环境匹配。 [**离线安装与校验**](/docs/setup/offline/)
 
 ------
 

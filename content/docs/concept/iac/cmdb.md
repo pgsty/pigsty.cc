@@ -163,7 +163,7 @@ CREATE TABLE pigsty.host_var (
 
 ### 核心视图
 
-v4.7 中，`pigsty.inventory` 会给每个已声明的空组返回 `"hosts": []`。空库返回空的 `all.children` 数组与 `_meta.hostvars` 对象。新 CMDB 初始化时即有此行为。已有 CMDB 请以视图属主先保存回滚 SQL，再执行仅更新视图的迁移，并用 `pig inv cmdb check` 验证。完整的 `files/cmdb.sql` 会重建 `pigsty` 和 `pglog` 模式，只适用于初始化。操作步骤见 [**CMDB 视图迁移说明**](https://github.com/pgsty/pigsty/tree/7390cc171a758ca751d98617768400e226b31028/files/migration/cmdb-inventory)。
+v4.7.0 中，`pigsty.inventory` 会给每个已声明的空组返回 `"hosts": []`。空库返回空的 `all.children` 数组与 `_meta.hostvars` 对象。新 CMDB 初始化时即有此行为。已有 CMDB 请以视图属主先保存回滚 SQL，再执行仅更新视图的迁移，并用 `pig inv cmdb check` 验证。完整的 `files/cmdb.sql` 会重建 `pigsty` 和 `pglog` 模式，只适用于初始化。操作步骤见 [**CMDB 视图迁移说明**](https://github.com/pgsty/pigsty/tree/7390cc171a758ca751d98617768400e226b31028/files/migration/cmdb-inventory)。
 
 CMDB 提供了一系列视图，用于查询和展示配置数据：
 

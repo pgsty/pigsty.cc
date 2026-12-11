@@ -36,7 +36,7 @@ pig repo add -u                           # all = node + pgsql (pgdg + pigsty) +
 
 2025年5月中旬，PGDG 关闭了 rsync/ftp 同步渠道，导致全球几乎所有 PGDG 镜像站失去同步。根据观察，目前只有 YANDEX，XTOM，PIGSTY 提供定期同步。
 
-Pigsty 镜像同步 PGDG 仓库的子集。v4.7 的 `pgsql` 模块在 EL8 提供 PG15–18，在 EL9/10、Debian 12/13 与 Ubuntu 22.04/24.04/26.04 提供 PG15–19。原生 PG19 使用稳定仓库。
+Pigsty 镜像同步 PGDG 仓库的子集。v4.7.0 的 `pgsql` 模块在 EL8 提供 PG15–18，在 EL9/10、Debian 12/13 与 Ubuntu 22.04/24.04/26.04 提供 PG15–19。原生 PG19 使用稳定仓库。
 
 > [!NOTE] 2025-11 更新通知：阿里云/清华TUNA 恢复更新
 > 目前阿里云/清华 TUNA 镜像站已经恢复 PGDG 仓库的同步。

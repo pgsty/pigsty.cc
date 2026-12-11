@@ -29,7 +29,7 @@ Pigsty 监控覆盖的核心对象包括：
 
 ## 监控规模与统计口径
 
-Pigsty v4.7.0 的 [**仪表盘目录**](https://github.com/pgsty/pigsty/tree/848ab4ac10978f82ac6460312c82ed28d8bb9e4d/files/grafana) 与 [**Victoria 规则目录**](https://github.com/pgsty/pigsty/tree/848ab4ac10978f82ac6460312c82ed28d8bb9e4d/files/victoria/rules) 包含以下配置：
+Pigsty v4.7.0 的 [**仪表盘目录**](https://github.com/pgsty/pigsty/tree/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana) 与 [**Victoria 规则目录**](https://github.com/pgsty/pigsty/tree/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/victoria/rules) 包含以下配置：
 
 | 源码分组 | 仪表盘 | 预计算规则 | 告警规则 |
 |:-----|-------:|-----------:|---------:|
@@ -48,7 +48,7 @@ Pigsty v4.7.0 的 [**仪表盘目录**](https://github.com/pgsty/pigsty/tree/848
 | **合计** | **68** | **791** | **80** |
 {.wide .expand}
 
-仪表盘按 `files/grafana/**/*.json` 文件计数；ETCD 与 VAULT 仪表盘（含 `vault-overview.json`）归入 INFRA 目录。预计算规则与告警规则分别统计 `files/victoria/rules/*.yml` 中的 `record` 与 `alert` 条目，并加上 [**`agent.yml`**](https://github.com/pgsty/pigsty/blob/848ab4ac10978f82ac6460312c82ed28d8bb9e4d/roles/infra/templates/victoria/agent.yml) 模板生成的 15 条存活记录规则（含 `vault_up`），即 776 + 15 = 791。它们是随源码交付的配置数量，实际加载范围取决于部署模块与配置。
+表中统计 `files/grafana/` 下的仪表盘定义。`.doc-modules.json` 单独保存文档导航元数据。ETCD 与 VAULT 仪表盘（含 `vault-overview.json`）归入 INFRA 目录。预计算规则与告警规则分别统计 `files/victoria/rules/*.yml` 中的 `record` 与 `alert` 条目，并加上 [**`agent.yml`**](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/roles/infra/templates/victoria/agent.yml) 模板生成的 15 条存活记录规则（含 `vault_up`），即 776 + 15 = 791。它们是随源码交付的配置数量，实际加载范围取决于部署模块与配置。
 
 Exporter 的原始指标与时间序列数量随组件版本、采集器和监控对象变化，以运行环境的采集端点为准。
 

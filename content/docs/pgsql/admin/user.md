@@ -52,7 +52,7 @@ bin/pgsql-user pg-meta dbuser_app    # 在 pg-meta 集群上创建/修改 dbuser
 
 ## 创建用户
 
-v4.7 置备角色时只连接可写实例。生成的 SQL 根据角色是否存在选择 `CREATE USER` 或 `ALTER USER`，在同一事务中应用声明的属性、授权和成员关系，遇错回滚。`roles` 可使用角色名，也可在 PG16 及以上使用带成员选项的对象。
+v4.7.0 置备角色时只连接可写实例。生成的 SQL 根据角色是否存在选择 `CREATE USER` 或 `ALTER USER`，在同一事务中应用声明的属性、授权和成员关系，遇错回滚。`roles` 可使用角色名，也可在 PG16 及以上使用带成员选项的对象。
 
 定义在 [**`pg_users`**](/docs/pgsql/param#pg_users) 里面的用户会在 PostgreSQL [**集群创建**](/docs/pgsql/admin/cluster#创建集群) 的时候在 `pg_user` 任务中自动创建。
 

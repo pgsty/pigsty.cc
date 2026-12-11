@@ -61,16 +61,28 @@ curl -fsSL https://repo.pigsty.cc/key | sudo gpg --dearmor -o /etc/apt/keyrings/
 
 ## GitHub 发布资产验证
 
-从 `v4.6.0` 的 [**GitHub 发布页面**](https://github.com/pgsty/pigsty/releases/tag/v4.6.0) 下载的源码、离线包和 `checksums` 都有同名 `.asc` 签名。先下载目标文件、对应 `.asc` 与该 tag 的 `KEYS`，再验证：
+从 [**GitHub 发布列表**](https://github.com/pgsty/pigsty/releases) 选择 v4.7.0。下载所需文件，核对发布页列出的 SHA-256。源码包与离线包各有独立摘要。如果附件提供同名的 `.asc` 签名，请下载签名并使用 Pigsty 的 GPG 公钥验证。以下命令以源码包为例。
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/pgsty/pigsty/v4.6.0/KEYS
-gpg --import KEYS
-gpg --fingerprint B9BD8B20
-gpg --verify pigsty-v4.6.0.tgz.asc pigsty-v4.6.0.tgz
+curl -fsSLo pigsty-release-key.asc https://repo.pigsty.cc/key
+gpg --show-keys --with-fingerprint pigsty-release-key.asc
 ```
 
-完整指纹应与上方列出的 `9592A7BC7A682E7333376E09E7935D8DB9BD8B20` 一致。离线包同样使用 `gpg --verify <包名>.asc <包名>`，并可结合发布页提供的资产 SHA-256 摘要或 `checksums` 文件核验，详见 [**离线安装**](/docs/setup/offline/#离线软件包)。
+确认完整指纹为 `9592A7BC7A682E7333376E09E7935D8DB9BD8B20` 后，导入公钥并验证签名。
+
+```bash
+gpg --import pigsty-release-key.asc
+gpg --verify pigsty-{{< param version >}}.tgz.asc pigsty-{{< param version >}}.tgz
+```
+
+若源码包随附 `.sig` 和 `.pem`，可使用 Cosign 核对签发工作流与签发者。
+
+```bash
+asset=pigsty-{{< param version >}}.tgz
+cosign verify-blob --certificate "$asset.pem" --signature "$asset.sig" \
+  --certificate-identity 'https://github.com/pgsty/pigsty/.github/workflows/release-sign.yml@refs/heads/main' \
+  --certificate-oidc-issuer 'https://token.actions.githubusercontent.com' "$asset"
+```
 
 ---------
 

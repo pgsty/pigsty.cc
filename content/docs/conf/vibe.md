@@ -143,7 +143,7 @@ juice_instances:
 
 ## 部署步骤
 
-先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
+先在管理节点 [**安装 Pigsty**](/docs/deploy/install/)。
 
 ```bash
 # 1. 进入源码目录

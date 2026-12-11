@@ -42,7 +42,7 @@ categories: [参考]
 
 ## 配置解读
 
-4.7 模板使用 Dify `1.20.0`、plugin daemon `0.6.15-local` 和 sandbox `0.2.15`。2026-11-30 在 amd64 与 PostgreSQL 18.7 上验证了 API 与 Socket.IO 握手。
+Pigsty v4.7.0 模板使用 Dify `1.20.0`、plugin daemon `0.6.15-local` 和代码执行沙箱 `0.2.15`。2026-11-30 在 amd64 与 PostgreSQL 18.7 上验证了 API 与 Socket.IO 握手。
 
 **Dify 是什么**：
 - 开源的 LLM 应用开发平台

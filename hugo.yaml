@@ -60,7 +60,7 @@ menus:
         mono: true
   - identifier: docs-docs
     parent: docs
-    name: Pigsty v4.7
+    name: Pigsty v4.7.0
     url: /docs/
     weight: 10
     params:
@@ -679,14 +679,11 @@ cascade:
 params:
   # metadata
   description: 'Pigsty 是开源免费的 PostgreSQL 数据库发行版，提供本地优先的 RDS，以及开箱即用的监控、管控、IaC、高可用，以及 632 个已打包 PG 扩展与 12 种内核及方案'
-  version: v4.7.0           # 当前文档版本；发布后的开发源码功能以各页适用范围为准
-  version_short: v4.7       # 当前源码/文档基线的短版本号（major.minor）
-  stable_version: v4.6.0    # 公开稳定版，用于下载制品和 Git 标签示例
-  stable_version_short: v4.6
+  version: v4.7.0           # 本站文档、下载命令及首页使用的 Pigsty 版本
   pg_version: '18.7'        # PostgreSQL 最新小版本，正文用 {{< param pg_version >}}
   pgext_count: 632          # pgsty/pgext v1.9.2
   pg_kernel_count: 12      # 首页列出的内核与方案，不含原生 PG，包含 Supabase、Citus、DocumentDB
-  # pgsty/pigsty v4.7.0-b1: files/grafana/**/*.json, files/victoria/rules/*.yml
+  # v4.7.0 统计 files/grafana/ 中的仪表盘和 files/victoria/rules/*.yml 中的规则
   dashboard_count: 68
   recording_rule_count: 776
   alert_rule_count: 80

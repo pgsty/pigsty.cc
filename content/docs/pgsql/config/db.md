@@ -365,7 +365,7 @@ ICU 规则允许对默认排序行为进行微调，使用 [**ICU 排序规则�
 
 ### `tablespace`
 
-v4.7 在应用数据库的 `tablespace` 声明时，先切到维护库执行 `ALTER DATABASE … SET TABLESPACE`，再连接回目标库。目标为 `postgres` 时，维护连接使用 `template1`。移动前仍需释放目标库上的其他连接。
+v4.7.0 在应用数据库的 `tablespace` 声明时，先切到维护库执行 `ALTER DATABASE … SET TABLESPACE`，再连接回目标库。目标为 `postgres` 时，维护连接使用 `template1`。移动前仍需释放目标库上的其他连接。
 
 字符串，可变参数，用于指定数据库的默认表空间，默认值为 `pg_default`。
 

@@ -38,7 +38,7 @@ Citus 是一个 PostgreSQL [扩展插件](/docs/pgsql/ext/)，可以按照标准
 
 此外，还需要额外的 HBA 规则，允许从本地和其他数据节点进行 SSL 访问。
 
-v4.7 在置备角色和数据库对象的连接上设置 `citus.enable_ddl_propagation=off`，由剧本在各分组应用声明。清单中声明了明文口令的业务用户会同步到所有成员的 `~/.pgpass`，包含副本，便于切换后连接其他分组。Patroni 使用独立的 `/pg/conf/pgpass`。以 `patroni_mode: pause` 初始化时，剧本按 `pg_shard` 和 `pg_group` 暂停指定组。
+v4.7.0 在置备角色和数据库对象的连接上设置 `citus.enable_ddl_propagation=off`，由剧本在各分组应用声明。清单中声明了明文口令的业务用户会同步到所有成员的 `~/.pgpass`，包含副本，便于切换后连接其他分组。Patroni 使用独立的 `/pg/conf/pgpass`。以 `patroni_mode: pause` 初始化时，剧本按 `pg_shard` 和 `pg_group` 暂停指定组。
 
 您可以将每个 Citus 集群分别定义为独立的分组，像标准的 PostgreSQL 集群一样；当前完整模板见 [`conf/ha/citus.yml`](https://github.com/pgsty/pigsty/blob/main/conf/ha/citus.yml)：
 

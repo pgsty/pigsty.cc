@@ -275,7 +275,7 @@ proxy_env:
 
 请注意，如果使用了 Docker 模块，那么这里的代理服务器配置也会写入 Docker Daemon 配置文件中。
 
-v4.7 也会在更新节点软件源缓存、安装 MySQL 的 RPM 或 DEB 包时使用 `proxy_env`。运行 `./configure -x` 可将环境中的代理设置写入生成的 `pigsty.yml`。
+v4.7.0 也会在更新节点软件源缓存、安装 MySQL 的 RPM 或 DEB 包时使用 `proxy_env`。运行 `./configure -x` 可将环境中的代理设置写入生成的 `pigsty.yml`。
 
 
 
@@ -614,7 +614,7 @@ Pigsty 默认会在基础设施节点 80/443 端口启动 Nginx，对外提供�
 - `mysql`：MySQL 相关
 - 等等...
 
-自 `v4.6.0` 起，Docker 仓库与 EL 平台的 Nginx 仓库已从 `infra` 拆分为独立的 `docker`、`nginx` 模块；如需离线缓存或安装它们，请显式将其加入模块列表。
+Docker 仓库与 EL 平台的 Nginx 仓库已从 `infra` 拆分为独立的 `docker`、`nginx` 模块；如需离线缓存或安装它们，请显式将其加入模块列表。
 
 
 
@@ -653,7 +653,7 @@ RPM 上游仓库默认保留系统原生 DNF 模块过滤；只有确实要替�
 
 Pigsty 的 EL10 默认定义为 AlmaLinux 和 Rocky Linux 选择同一组 Rocky 系统仓库。要让 DNF 从 AlmaLinux 安装系统包，同时继续使用 Pigsty 和 PGDG 仓库，可以在清单中覆盖这份列表。
 
-1. 在目标节点查看 `/etc/os-release` 中的 `ID`、`VERSION_ID`，用 `uname -m` 确认架构。在管理节点的 Pigsty 安装目录中打开 `roles/node_id/vars/el10.x86_64.yml` 或 `roles/node_id/vars/el10.aarch64.yml`。请以所安装版本的文件为准。可对照 v4.6.0 的 [**x86_64 默认列表**](https://github.com/pgsty/pigsty/blob/v4.6.0/roles/node_id/vars/el10.x86_64.yml#L41-L78) 和 [**aarch64 默认列表**](https://github.com/pgsty/pigsty/blob/v4.6.0/roles/node_id/vars/el10.aarch64.yml#L41-L78)。
+1. 在目标节点查看 `/etc/os-release` 中的 `ID`、`VERSION_ID`，用 `uname -m` 确认架构。在管理节点的 Pigsty 安装目录中打开 `roles/node_id/vars/el10.x86_64.yml` 或 `roles/node_id/vars/el10.aarch64.yml`。请以所安装版本的文件为准。可对照 [**x86_64 默认列表**](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/roles/node_id/vars/el10.x86_64.yml#L41) 和 [**aarch64 默认列表**](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/roles/node_id/vars/el10.aarch64.yml#L41)。
 2. 将完整的 `repo_upstream_default` 列表复制到 `pigsty.yml` 的 `all.vars` 下，键名改为 `repo_upstream`。如果清单包含多种系统，只在对应的 AlmaLinux 10 主机或组上设置。显式配置会替换整份默认列表，只复制四个系统仓库会丢掉 Pigsty、PGDG 和 EPEL 等条目。
 
    在 `~/pigsty` 下执行以下命令可以提取 x86_64 的完整列表，输出已按 `all.vars` 的层次缩进。
@@ -982,7 +982,7 @@ Nginx SSL 默认监听的端口，默认为 `443`，最好不要修改这个参�
 
 ### `acme_options`
 
-字符串，默认为空。按 lego 命令行语法填写附加选项，带空格的值须用引号包裹。通过 `acme_curve` 设置密钥类型。显式设置 `acme_options: ''` 可清空覆盖项；v4.6 的 `certbot_email` 和 `certbot_options` 不会自动透传，需要按 lego 语法迁移。
+字符串，默认为空。按 lego 命令行语法填写附加选项，带空格的值须用引号包裹。通过 `acme_curve` 设置密钥类型。显式设置 `acme_options: ''` 可清空覆盖项；原有的 `certbot_email` 和 `certbot_options` 不会自动透传，需要按 lego 语法迁移。
 
 ------------------------------
 

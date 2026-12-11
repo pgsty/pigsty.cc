@@ -203,7 +203,7 @@ Pigsty 内置了 dnsmasq 服务，可以通过 [`dns_records`](/docs/infra/param
 
 未指定 `cert` / `key` 的公网 FQDN 门户默认使用 lego 为该域名申请 Let's Encrypt 证书（仍兼容显式 `acme: true`，设为 `acme: false` 可关闭）。使用同一字符串作为多个门户的 `acme` 值时，它们共享一张 SAN 证书。首次签发前，确认所有域名的公网 DNS 和 TCP 80 都能到达签发节点。
 
-单节点部署可直接执行 `make cert`；多节点部署请把下面的地址替换为承接验证请求的节点清单地址。部署期间自动签发可设置 [`acme_sign`](/docs/infra/param/#acme_sign)。首次签发后，`lego.timer` 每日检查两次。详见 [**证书验证与 v4.6 迁移**](/docs/infra/admin/cert/#nginx-与-lets-encrypt)。
+单节点部署可直接执行 `make cert`；多节点部署请把下面的地址替换为承接验证请求的节点清单地址。部署期间自动签发可设置 [`acme_sign`](/docs/infra/param/#acme_sign)。首次签发后，`lego.timer` 每日检查两次。详见 [**证书验证与 Certbot 迁移**](/docs/infra/admin/cert/#nginx-与-lets-encrypt)。
 
 ```bash
 # 单节点可用 make cert；多节点请指定承接 HTTP-01 验证的清单地址。

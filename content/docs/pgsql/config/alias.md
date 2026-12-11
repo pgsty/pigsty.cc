@@ -75,7 +75,7 @@ pg18-main:   "postgresql18 postgresql18-server postgresql18-libs postgresql18-co
 
 ## 别名列表
 
-v4.7 的 PG19 分类包组加入 Citus（`pg19-olap`）、PL/JS（`pg19-lang`）和 tds_fdw（`pg19-fdw`）。Debian 和 Ubuntu 的映射还覆盖 jsquery、PL/Lua、PL/Profiler、pgpool 和 pg_failover_slots。原生 PG19 包组适用于 EL9/10、Debian 12/13 和 Ubuntu 22.04/24.04/26.04。EL8 使用 PG15–18。PG19 的 `pg19-fts` 包组包含 `pg_search`。EL9/10 的 `db2_fdw` 增加了 PG19 包别名，但默认 `pg19-fdw` 组跳过此包；EL9/10 x86_64 需要时可启用 `extra` 仓库并单独指定。
+v4.7.0 的 PG19 分类包组加入 Citus（`pg19-olap`）、PL/JS（`pg19-lang`）和 tds_fdw（`pg19-fdw`）。Debian 和 Ubuntu 的映射还覆盖 jsquery、PL/Lua、PL/Profiler、pgpool 和 pg_failover_slots。原生 PG19 包组适用于 EL9/10、Debian 12/13 和 Ubuntu 22.04/24.04/26.04。EL8 使用 PG15–18。PG19 的 `pg19-fts` 包组包含 `pg_search`。EL9/10 的 `db2_fdw` 增加了 PG19 包别名，但默认 `pg19-fdw` 组跳过此包；EL9/10 x86_64 需要时可启用 `extra` 仓库并单独指定。
 
 通用节点包组 `node-package2` 加入 `wg`。默认缓存组精简了部分重依赖工具；使用 OpenBao、KES、JuiceFS、DuckDB 或 vray 的离线环境，可用 `repo_extra_packages` 指定所需包或整个 `infra-extra` 包组。类别映射行末的注释列出了未纳入默认组的包。
 

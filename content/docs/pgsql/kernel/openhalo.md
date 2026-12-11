@@ -11,7 +11,7 @@ OpenHalo 19 基于 PostgreSQL 19.0，通过与内核配套的 `aux_mysql` 2.0 �
 
 ## 快速开始
 
-在 v4.7 源码目录生成 [**`fork/halo` 清单**](/docs/conf/mysql/)，核对清单后部署：
+在 v4.7.0 源码目录生成 [**`fork/halo` 清单**](/docs/conf/mysql/)，核对清单后部署：
 
 ```bash
 ./configure -g -c fork/halo

@@ -24,8 +24,6 @@ Pigsty 是 FerretDB 社区的合作伙伴，提供 FerretDB 与 DocumentDB 扩�
 
 使用 Pigsty 的 [**标准安装流程**](/docs/setup/install) 和 [`fork/mongo`](/docs/conf/mongo/) 配置模板（[`conf/fork/mongo.yml`](https://github.com/pgsty/pigsty/blob/main/conf/fork/mongo.yml)，`-c mongo` 与 `-c fork/mongo` 等价）：
 
-先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
-
 ```bash
 cd ~/pigsty
 ./configure -c fork/mongo # 使用 Mongo（DocumentDB + FerretDB）配置模板

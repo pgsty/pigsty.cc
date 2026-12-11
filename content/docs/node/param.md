@@ -428,7 +428,7 @@ node_pip_packages: ''             # pip packages to be installed in uv venv
 
 当 Pigsty 纳管节点时，会根据此参数的值来过滤 [`repo_upstream`](/docs/infra/param#repo_upstream) 中的条目，只有 `module` 字段与此参数值匹配的条目才会被添加到节点的软件源中。
 
-自 `v4.6.0` 起，Docker CE 官方仓库与 EL 平台的 Nginx 官方仓库已从 `infra` 模块拆分为独立的 `docker` 与 `nginx` 模块。若某业务节点不通过本地仓库（`local`）而直接挂载上游仓库安装 Docker 或新版 Nginx，请按需将其设为 `node,docker` 或 `node,nginx`。
+Docker CE 官方仓库与 EL 平台的 Nginx 官方仓库已从 `infra` 模块拆分为独立的 `docker` 与 `nginx` 模块。若某业务节点不通过本地仓库（`local`）而直接挂载上游仓库安装 Docker 或新版 Nginx，请按需将其设为 `node,docker` 或 `node,nginx`。
 
 
 

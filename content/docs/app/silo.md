@@ -7,7 +7,7 @@ module: [SOFTWARE]
 categories: [参考]
 ---
 
-`app/silo/` 提供单节点 Silo 的 Docker Compose 文件。v4.7 已移除配套的 `conf/app/silo.yml` 清单。共享备份仓库、存储桶与用户初始化、TLS、监控或多节点部署请使用 [**MINIO 模块**](/docs/minio/)。
+`app/silo/` 提供单节点 Silo 的 Docker Compose 文件。v4.7.0 已移除配套的 `conf/app/silo.yml` 清单。共享备份仓库、存储桶与用户初始化、TLS、监控或多节点部署请使用 [**MINIO 模块**](/docs/minio/)。
 
 ## 直接运行 Compose
 

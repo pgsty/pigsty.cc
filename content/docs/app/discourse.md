@@ -27,9 +27,7 @@ categories: [参考]
 
 ## 快速开始
 
-在运行兼容操作系统的 **全新主机** 上执行：
-
-先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
+在使用 [**兼容的 Linux 系统**](/docs/deploy/prepare/) 的全新主机上 [**安装 Pigsty**](/docs/deploy/install/)，然后运行以下命令。
 
 ```bash
 cd ~/pigsty

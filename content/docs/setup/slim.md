@@ -33,7 +33,8 @@ categories: [教程]
 2. 执行 `slim.yml` 剧本进行部署，而不是默认的 `deploy.yml`
 
 ```bash
-curl https://repo.pigsty.cc/get | bash
+curl -fsSL https://repo.pigsty.cc/get | bash -s {{< param version >}}
+cd ~/pigsty
 ./configure -g -c slim
 ./slim.yml
 ```

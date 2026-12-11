@@ -1,5 +1,5 @@
 ---
-title: Pigsty 中文文档 v4.7
+title: Pigsty 中文文档 v4.7.0
 weight: 10
 module: [PIGSTY]
 categories: [参考]
@@ -33,7 +33,7 @@ cascade:
 
 ## 版本范围
 
-本文档介绍 **Pigsty {{< param version_short >}}** 的功能与配置。下方快速安装命令下载已发布的 **{{< param stable_version >}}**。使用 v4.7 功能时，请按 [**源码安装说明**](/docs/deploy/install/#source-v47) 部署。版本差异见 [**v4.7 发布注记**](/docs/about/release/#v470)。
+本文档介绍 **Pigsty {{< param version >}}** 的安装、配置与运维。升级现有部署请先阅读 [**发布注记**](/docs/about/release/#v470-upgrade)。
 
 ## 简介
 
@@ -67,7 +67,7 @@ cascade:
 [**快速上手**](/docs/setup/install)：[**准备**](/docs/deploy/prepare) 一台全新安装 [**Linux**](/docs/ref/linux) 操作系统的节点，使用具有免密 `ssh` 与 `sudo` 权限的用户运行：
 
 ```bash {title="Terminal" copy="all" label="Pigsty 快速安装"}
-curl -fsSL https://repo.pigsty.cc/get | bash -s {{< param stable_version >}}   # 下载公开稳定版源码包
+curl -fsSL https://repo.pigsty.cc/get | bash -s {{< param version >}}   # 下载 Pigsty 源码包
 cd ~/pigsty      # 进入源码目录
 ./configure      # 生成配置文件
 ./deploy.yml     # 执行安装部署

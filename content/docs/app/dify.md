@@ -20,15 +20,13 @@ Pigsty 提供对自托管 Dify 的支持，允许您使用单个命令部署 Dif
 - [升级](#升级)
 - [文件备份](#文件备份)
 
-> 4.7 模板使用 Dify `1.20.0`、plugin daemon `0.6.15-local` 和 sandbox `0.2.15`。2026-11-30 在 amd64 与 PostgreSQL 18.7 上验证了 API 与 Socket.IO 握手。
+> Pigsty v4.7.0 模板使用 Dify `1.20.0`、plugin daemon `0.6.15-local` 和代码执行沙箱 `0.2.15`。2026-11-30 在 amd64 与 PostgreSQL 18.7 上验证了 API 与 Socket.IO 握手。
 
 ------
 
 ## 快速开始
 
-在运行 [**兼容操作系统**](/docs/deploy/prepare) 的全新 Linux x86 / ARM 服务器上执行：
-
-先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
+在使用 [**兼容的 Linux 系统**](/docs/deploy/prepare/) 的全新 x86_64 或 ARM64 主机上 [**安装 Pigsty**](/docs/deploy/install/)，然后运行以下命令。
 
 ```bash
 cd ~/pigsty

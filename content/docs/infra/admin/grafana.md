@@ -284,7 +284,7 @@ export GRAFANA_PASSWORD=pigsty
 # export PIGSTY_VERSION=v4.7.0
 ```
 
-题外话，使用 `grafana.py clean` 会清空目标监控面板，使用 `grafana.py load` 会加载当前目录下所有监控面板（当 Pigsty 的监控面板发生变更，可以使用这两个命令升级所有的监控面板）；从主线提交 `ea5f3e0c` 起，使用 `./grafana.py render pigsty.json > /tmp/pigsty-home.json` 可离线渲染供 Grafana 界面直接导入的单文件 JSON（同样支持 `pgsql/pgsql-pitr.json`）。
+题外话，使用 `grafana.py clean` 会清空目标监控面板，使用 `grafana.py load` 会加载当前目录下所有监控面板（当 Pigsty 的监控面板发生变更，可以使用这两个命令升级所有的监控面板）。使用 `./grafana.py render pigsty.json > /tmp/pigsty-home.json` 可离线渲染供 Grafana 界面直接导入的单文件 JSON（同样支持 `pgsql/pgsql-pitr.json`）。
 
 ## 管理Postgres数据源
 

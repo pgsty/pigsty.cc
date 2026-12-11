@@ -13,9 +13,7 @@ Odoo 19 要求 PostgreSQL 13 或更高版本、Python 3.10 或更高版本；官
 
 ## 快速开始
 
-在运行兼容操作系统的全新 Linux x86_64 / ARM64 服务器上执行：
-
-先按 [**v4.7 源码安装说明**](/docs/deploy/install/#source-v47) 准备管理节点。
+在使用 [**兼容的 Linux 系统**](/docs/deploy/prepare/) 的全新 x86_64 或 ARM64 主机上 [**安装 Pigsty**](/docs/deploy/install/)，然后运行以下命令。
 
 ```bash
 cd ~/pigsty

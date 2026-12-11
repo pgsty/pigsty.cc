@@ -102,7 +102,7 @@ VAULT 使用 OpenBao 的 static seal：一把 32 字节的解封密钥保存在�
 
 ## 为什么执行 bao status 报 permission denied？
 
-v4.7 的 `/etc/profile.d/bao.sh` 优先选择可读的 `/etc/pki/ca.crt`。如果当前会话仍使用旧设置，或公共 CA 文件不可读，`BAO_CACERT` 可能指向受限目录中的 `/etc/openbao/tls/ca.crt`，普通用户会看到以下错误：
+v4.7.0 的 `/etc/profile.d/bao.sh` 优先选择可读的 `/etc/pki/ca.crt`。如果当前会话仍使用旧设置，或公共 CA 文件不可读，`BAO_CACERT` 可能指向受限目录中的 `/etc/openbao/tls/ca.crt`，普通用户会看到以下错误：
 
 ```text
 failed to read environment: Error loading CA File: open /etc/openbao/tls/ca.crt: permission denied

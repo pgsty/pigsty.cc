@@ -21,7 +21,7 @@ categories: [参考]
 - 适用系统：`el9`, `el10`, `d12`, `d13`, `u22`, `u24`, `u26`
 - 适用架构：`x86_64`、`aarch64`
 
-启用方式：
+Git 工作树包含构建清单。在工作树根目录复制模板，再按下文调整 `pigsty.yml`。使用标准源码包时，可直接将本页的 YAML 保存为 `pigsty.yml`。
 
 ```bash
 cp conf/build/oss.yml pigsty.yml
@@ -34,7 +34,7 @@ cp conf/build/oss.yml pigsty.yml
 
 ## 配置内容
 
-源文件地址：[`pigsty/conf/build/oss.yml`](https://github.com/pgsty/pigsty/blob/main/conf/build/oss.yml)
+源文件地址：[`pigsty/conf/build/oss.yml`](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/conf/build/oss.yml)
 
 {{< include file="yaml/build/oss.yml" code=true lang="yaml" >}}
 
@@ -62,17 +62,11 @@ cp conf/build/oss.yml pigsty.yml
 - Ubuntu 24.04 (Noble)
 - Ubuntu 26.04 (Resolute)
 
-**构建流程**：
+按清单在各构建节点准备本地仓库，然后打包并取回离线包。
 
 ```bash
-# 1. 准备构建环境
-cp conf/build/oss.yml pigsty.yml
-
-# 2. 在各节点上下载软件包
-./infra.yml -t repo_build
-
-# 3. 打包离线安装包
-./cache.yml
+./infra.yml -t repo
+./cache.yml -l infra
 ```
 
 **适用场景**：

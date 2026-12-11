@@ -8,7 +8,7 @@ categories: [参考]
 main_menu: True
 ---
 
-以下模板来自 [**Pigsty v4.7 源码**](/docs/deploy/install/#source-v47)。
+以下模板来自 [**Pigsty v4.7.0 源码**](/docs/deploy/install/#source-v47)。
 
 使用 [**`configure`**](/docs/concept/iac/configure) 的 `-c` 选择模板；默认使用 [**`meta`**](/docs/conf/meta/)。
 `configure` 支持裸名称（例如 `full`），并按 `conf/ → ha/ → fork/ → app/ → demo/ → build/` 的顺序查找，

@@ -9,7 +9,7 @@ categories: [参考]
 
 `halo` 配置模板（`conf/fork/halo.yml`，可通过 `-c halo` 或 `-c fork/halo` 选择）使用 OpenHalo 数据库内核替代原生 PostgreSQL，提供 MySQL 线缆协议与 SQL 语法兼容能力。
 
-注意：自 Pigsty `v4.6.0` 起，`-c mysql`（或 `-c demo/mysql`）选择原生 MySQL 8.4 示例模板 [`conf/demo/mysql.yml`](/docs/conf/mysql84/)；OpenHalo 请使用 `-c halo`。
+`-c mysql`（或 `-c demo/mysql`）选择原生 MySQL 8.4 示例模板 [`conf/demo/mysql.yml`](/docs/conf/mysql84/)；OpenHalo 请使用 `-c halo`。
 
 
 --------

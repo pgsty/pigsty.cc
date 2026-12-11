@@ -17,7 +17,7 @@ Pigsty 旨在运行于原生 Linux 系统上，但也可以在带有 systemd 的
 
 ## 快速开始
 
-从 [**v4.7 源码**](/docs/deploy/install/#source-v47) 检出 Git 工作树，进入 `docker/` 目录构建镜像。Dockerfile 默认指定 PIG 1.12.0，以下命令选择构建用 APT 仓库当前提供的 1.12.2。macOS 构建还需要 GNU tar（`gtar`）。
+按 [**手动安装**](/docs/deploy/install/#source-v47) 中的 Git 方式克隆 Pigsty，再进入 `docker/` 构建镜像。`make build` 通过 Git 枚举要打包的文件，需要完整的 Git 工作树。Dockerfile 默认指定 PIG 1.12.0，以下命令选择构建用 APT 仓库当前提供的 1.12.2。macOS 构建还需要 GNU tar（`gtar`）。
 
 ```bash
 cd ~/pigsty/docker
@@ -80,7 +80,7 @@ Pigsty 提供开箱即用的 Docker 镜像，发布在 [**Docker Hub**](https://
 | `pgsty/pigsty` | ~500MB | 1.3GB | Debian 13.8 + systemd + SSH + pig CLI + Ansible |
 
 - 同时支持 **amd64**（x86_64）和 **arm64**（Apple Silicon、AWS Graviton）架构
-- v4.7 源码的本地构建标签默认为 `v4.7.0`。拉取已发布镜像时请使用 Docker Hub 上已有的标签。
+- v4.7.0 源码的本地构建标签默认为 `v4.7.0`。拉取已发布镜像时请使用 Docker Hub 上已有的标签。
 - 镜像内已预生成 `docker` 配置模板，可直接执行 `./deploy.yml` 部署（默认安装 **PostgreSQL 18.7**）
 
 镜像基于 **Debian 13.8 (Trixie)** 构建，预装了 [**`pig`**](https://pig.pgsty.com/zh/docs/)（由 `PIG_VERSION` 指定版本）和 Ansible，并已初始化好 Pigsty 源码。
