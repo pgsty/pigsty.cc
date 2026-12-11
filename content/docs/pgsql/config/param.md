@@ -193,20 +193,33 @@ SELECT pg_reload_conf();
 
 ### 列表类型参数
 
-YAML 块映射中的逗号可以出现在普通字符串里。行内映射 `{…}` 使用逗号分隔字段，含逗号的字符串需要加引号。`pg_parameters` 渲染到 `postgresql.auto.conf` 时，角色会原样写入 `search_path`、`shared_preload_libraries` 等列表参数。多项值所需的 PostgreSQL 单引号必须保留在 YAML 解析后的字符串中。
+在 `pg_parameters` 中用一个逗号分隔的字符串设置列表，例如 `shared_preload_libraries`。YAML 块映射中的普通字符串可以包含逗号，行内映射中的逗号则是字段分隔符。下面的写法适用于两种映射。Pigsty 写入 `postgresql.auto.conf` 时会为列表值添加 PostgreSQL 所需的单引号，也兼容旧清单中已经包含这对单引号的值。
+
+| 参数                          | 说明               | 示例值                                 |
+|-----------------------------|------------------|-------------------------------------|
+| `shared_preload_libraries`  | 预加载共享库           | `'timescaledb, pg_stat_statements'` |
+| `search_path`               | Schema 搜索路径      | `'"$user", public, app'`            |
+| `local_preload_libraries`   | 本地预加载库           | `'auto_explain'`                    |
+| `session_preload_libraries` | 会话预加载库           | `'pg_hint_plan'`                    |
+| `log_destination`           | 日志输出目标           | `'csvlog, stderr'`                  |
+| `unix_socket_directories`   | Unix Socket 目录   | `'/var/run/postgresql, /tmp'`       |
+| `temp_tablespaces`          | 临时表空间            | `'ssd_space, hdd_space'`            |
+| `debug_io_direct`           | 直接 I/O 模式（PG16+） | `'data, wal'`                       |
+{.full-width}
+
+**渲染示例**：
 
 ```yaml
+# pigsty.yml
 pg_parameters:
-  shared_preload_libraries: "'pg_stat_statements, auto_explain'"
-  search_path: |-
-    '"$user", public, app'
+  shared_preload_libraries: 'timescaledb, pg_stat_statements'
+  search_path: '"$user", public, app'
   work_mem: 64MB
 ```
 
-该示例生成的 `postgresql.auto.conf` 如下。
-
 ```ini
-shared_preload_libraries = 'pg_stat_statements, auto_explain'
+# postgresql.auto.conf
+shared_preload_libraries = 'timescaledb, pg_stat_statements'
 search_path = '"$user", public, app'
 work_mem = '64MB'
 ```
@@ -235,7 +248,7 @@ pg_databases:
       search_path: '"$user", public, mart'         # 列表参数需要引号
 ```
 
-> 此处的 `search_path` 由 `ALTER DATABASE ... SET` 设置。如果列表值以双引号开头（如 `"$user", public`），或在行内映射中含有逗号，请用 YAML 单引号包住整个值。模板会把解析后的值作为 SQL 标识符列表写入语句。
+> 与实例级参数一样，如果列表值以双引号开头（如 `"$user", public`），或在行内映射中含有逗号，请用 YAML 单引号包住整个值。
 
 
 ### 参数渲染规则

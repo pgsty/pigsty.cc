@@ -74,7 +74,7 @@ scope: {{ pg_shard }}   # citus shard cluster: {{ pg_cluster }}
 #--------------------------------------------------------------#
 citus:
   group: {{ pg_group }}
-  database: {{ pg_primary_db }}
+  database: {{ pg_primary_db | string | to_yaml(default_style='"', width=2147483647) | trim }}
 {% else %}
 scope: {{ pg_cluster }}   # common pgsql cluster
 {% endif %}
@@ -505,7 +505,7 @@ bootstrap:
 {% endif %}
 
         # pg_cron
-        cron.database_name: {{ pg_params.get('cron.database_name', pg_primary_db|default('postgres')) | string | to_json }}
+        cron.database_name: {{ pg_params.get('cron.database_name', pg_primary_db|default('postgres')) | string | to_yaml(default_style='"', width=2147483647) | trim }}
 
 
 
