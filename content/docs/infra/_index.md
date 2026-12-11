@@ -366,57 +366,57 @@ INFRA 模块剧本 [`deploy.yml`](https://github.com/pgsty/pigsty/blob/main/depl
 ## 监控
 
 
-[Pigsty Home](https://demo.pigsty.cc/d/pigsty)：Pigsty 监控系统主页
+[Pigsty Home](https://demo.pigsty.cc/ui/d/pigsty)：Pigsty 监控系统主页
 
 > [!DETAILS]- Pigsty Home Dashboard
-> [![pigsty.jpg](/img/dashboard/pigsty.jpg)](https://demo.pigsty.cc/d/pigsty/)
+> [![pigsty.jpg](/img/dashboard/pigsty.jpg)](https://demo.pigsty.cc/ui/d/pigsty/)
 
 
-[INFRA Overview](https://demo.pigsty.cc/d/infra-overview)：Pigsty 基础设施自监控概览
+[INFRA Overview](https://demo.pigsty.cc/ui/d/infra-overview)：Pigsty 基础设施自监控概览
 
 > [!DETAILS]- INFRA Overview Dashboard
-> [![infra-overview.jpg](/img/dashboard/infra-overview.jpg)](https://demo.pigsty.cc/d/infra-overview/)
+> [![infra-overview.jpg](/img/dashboard/infra-overview.jpg)](https://demo.pigsty.cc/ui/d/infra-overview/)
 
 
-[Nginx Instance](https://demo.pigsty.cc/d/nginx-instance)：Nginx 监控指标与日志
+[Nginx Instance](https://demo.pigsty.cc/ui/d/nginx-instance)：Nginx 监控指标与日志
 
 > [!DETAILS]- Nginx Instance Dashboard
-> [![nginx-overview.jpg](/img/dashboard/nginx-overview.jpg)](https://demo.pigsty.cc/d/nginx-instance)
+> [![nginx-overview.jpg](/img/dashboard/nginx-overview.jpg)](https://demo.pigsty.cc/ui/d/nginx-instance)
 
 
-[Grafana Instance](https://demo.pigsty.cc/d/grafana-instance)：Grafana 监控指标与日志
+[Grafana Instance](https://demo.pigsty.cc/ui/d/grafana-instance)：Grafana 监控指标与日志
 
 > [!DETAILS]- Grafana Instance Dashboard
-> [![grafana-overview.jpg](/img/dashboard/grafana-overview.jpg)](https://demo.pigsty.cc/d/grafana-instance)
+> [![grafana-overview.jpg](/img/dashboard/grafana-overview.jpg)](https://demo.pigsty.cc/ui/d/grafana-instance)
 
 
-[VictoriaMetrics Instance](https://demo.pigsty.cc/d/vmetrics-instance)：VictoriaMetrics 抓取、查询与存储指标
+[VictoriaMetrics Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/vmetrics-instance.json)：VictoriaMetrics 抓取、查询与存储指标
 
-[VMAlert Instance](https://demo.pigsty.cc/d/vmalert-instance)：告警规则评估与队列状态
+[VMAlert Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/vmalert-instance.json)：告警规则评估与队列状态
 
-[Alertmanager Instance](https://demo.pigsty.cc/d/alertmanager-instance)：告警聚合、通知管道与 Silences
+[Alertmanager Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/alertmanager-instance.json)：告警聚合、通知管道与 Silences
 
-[VictoriaLogs Instance](https://demo.pigsty.cc/d/vlogs-instance)：日志写入速率、查询负载与索引命中
+[VictoriaLogs Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/vlogs-instance.json)：日志写入速率、查询负载与索引命中
 
-[VictoriaTraces Instance](https://demo.pigsty.cc/d/vtraces-instance)：Trace/KV 存储与 Jaeger 接口
+[VictoriaTraces Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/vtraces-instance.json)：Trace/KV 存储与 Jaeger 接口
 
 
-[Logs Instance](https://demo.pigsty.cc/d/logs-instance)：基于 Vector + VictoriaLogs 的节点日志检索
+[Logs Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/logs-instance.json)：基于 Vector + VictoriaLogs 的节点日志检索
 
 > [!DETAILS]- Logs Instance Dashboard
-> [![logs-instance.jpg](/img/dashboard/logs-instance.jpg)](https://demo.pigsty.cc/d/logs-instance)
+> [![logs-instance.jpg](/img/dashboard/logs-instance.jpg)](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/logs-instance.json)
 
 
-[CMDB Overview](https://demo.pigsty.cc/d/inventory-cmdb)：CMDB 可视化
+[CMDB Overview（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/inventory-cmdb.json)：CMDB 可视化
 
 > [!DETAILS]- CMDB Overview Dashboard
-> [![cmdb-overview.jpg](/img/dashboard/cmdb-overview.jpg)](https://demo.pigsty.cc/d/inventory-cmdb)
+> [![cmdb-overview.jpg](/img/dashboard/cmdb-overview.jpg)](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/inventory-cmdb.json)
 
 
-[ETCD Overview](https://demo.pigsty.cc/d/etcd-overview)：etcd 监控指标与日志
+[ETCD Overview](https://demo.pigsty.cc/ui/d/etcd-overview)：etcd 监控指标与日志
 
 > [!DETAILS]- ETCD Overview Dashboard
-> [![etcd-overview.jpg](/img/dashboard/etcd-overview.jpg)](https://demo.pigsty.cc/d/etcd-overview)
+> [![etcd-overview.jpg](/img/dashboard/etcd-overview.jpg)](https://demo.pigsty.cc/ui/d/etcd-overview)
 
 
 

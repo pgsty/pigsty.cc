@@ -186,7 +186,7 @@ psql -X -h /pg/tmp -p 5432 -d postgres -c \
 ./pgsql-pitr.yml -i pigsty.yml -l pg-meta -e @pitr.yml -t up
 ```
 
-`up` 在验证过的目标处结束恢复，按需提升主库，清理目标集群的旧 etcd 元数据，然后启动 Patroni 并确认主库可写。主库的恢复目录与端口须与 Patroni 配置一致。
+`up` 在验证过的目标处结束恢复，按需提升主库，清理目标集群的旧 etcd 元数据，然后启动 Patroni。剧本先等待 Patroni 的 `/primary` 返回 200，再通过本机 SQL 连接确认 PostgreSQL 已退出恢复且 `transaction_read_only` 为 `off`。主库的恢复目录与端口须与 Patroni 配置一致。
 
 从库策略可按成员配置。
 

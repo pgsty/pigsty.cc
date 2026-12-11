@@ -251,61 +251,20 @@ DROP SUBSCRIPTION upgrade_sub;
 
 ### pg_upgrade 原地升级
 
-`pg_upgrade` 是 PostgreSQL 官方提供的大版本升级工具，适用于测试环境或可接受较长停机时间的场景。
+原地升级需要安排停机。先在可独立恢复的备份上演练，记录旧集群的编码、区域设置及其提供者、数据校验和状态，以及每个扩展使用的共享库。为新旧版本保留独立的可执行文件和数据目录，在新版本中安装兼容的扩展库，再用与旧集群兼容的选项运行新版本的 `initdb`。
 
-> [!WARNING] 重要警告
-> 原地升级会导致较长的停机时间，且回滚困难。生产环境请优先考虑逻辑复制迁移方式。
-
-**步骤一：安装新版本软件包**
+以 EL 上从 PG17 升至 PG18 为例，使用数据库操作系统用户在可写目录中执行以下预检。请将路径替换为实际目录。如果计划使用硬链接，预检也应带 `--link`。
 
 ```bash
-./pgsql.yml -l <cls> -t pg_pkg -e pg_version=18
-```
-
-**步骤二：停止 Patroni**
-
-```bash
-pg pause <cls>                        # 暂停自动故障转移
-systemctl stop patroni                # 停止 Patroni（会停止 PostgreSQL）
-```
-
-**步骤三：运行 pg_upgrade**
-
-```bash
-sudo su - postgres
-mkdir -p /data/postgres/pg-meta-18/data
-
-# 预检（-c 参数只检查不执行）
-/usr/pgsql-18/bin/pg_upgrade \
+/usr/pgsql-18/bin/pg_upgrade --check \
   -b /usr/pgsql-17/bin -B /usr/pgsql-18/bin \
   -d /data/postgres/pg-meta-17/data \
-  -D /data/postgres/pg-meta-18/data \
-  -v -c
-
-# 执行升级
-/usr/pgsql-18/bin/pg_upgrade \
-  -b /usr/pgsql-17/bin -B /usr/pgsql-18/bin \
-  -d /data/postgres/pg-meta-17/data \
-  -D /data/postgres/pg-meta-18/data \
-  --link -j 8 -v
+  -D /data/postgres/pg-meta-18/data
 ```
 
-**步骤四：更新链接并启动**
+使用 `--link` 升级后，一旦启动新集群，旧数据目录中的共享文件也可能变化。回退需要独立备份。实际执行前应确认旧 PostgreSQL 已停止，并保存 Pigsty 配置、证书、脚本与备份路径。
 
-```bash
-rm -rf /usr/pgsql && ln -s /usr/pgsql-18 /usr/pgsql
-rm -rf /pg && ln -s /data/postgres/pg-meta-18 /pg
-# 编辑 /etc/patroni/patroni.yml 更新路径
-systemctl start patroni
-pg resume <cls>
-```
-
-**步骤五：后处理**
-
-```bash
-/usr/pgsql-18/bin/vacuumdb --all --analyze-in-stages
-./delete_old_cluster.sh   # pg_upgrade 生成的清理脚本
-```
+在 Patroni 集群中，还要协调停止各成员的 Patroni。主库升级后，新数据目录有新的系统标识符。按照 Patroni 的升级流程处理该集群的 DCS 初始化键，核对新版本的 `bin_dir` 和 `data_dir`，先启动主库，再从升级后的主库重建从库。开放业务流量前，确认主库可写、从库已连接且开始重放 WAL。 [**PostgreSQL 18 的 pg_upgrade 手册**](https://www.postgresql.org/docs/18/pgupgrade.html) · [**Patroni 大版本升级说明**](https://patroni.readthedocs.io/en/latest/existing_data.html#major-upgrade-of-postgresql-version)
 
 
 ----------------

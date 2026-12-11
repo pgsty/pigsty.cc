@@ -223,7 +223,7 @@ url = postgres://dbuser_grafana:DBUser.Grafana@pg-meta:5436/grafana
 systemctl restart grafana-server
 ```
 
-从监控系统中看到新增的 [`grafana`](http://g.pigsty.cc/d/pgsql-database/pgsql-database?var-cls=pg-meta&var-ins=pg-meta-1&var-datname=grafana&orgId=1) 数据库已经开始有活动，则说明 Grafana 已经开始使用 Postgres 作为首要后端数据库了。
+从监控系统中看到新增的 [`grafana`](http://i.pigsty/ui/d/pgsql-database/pgsql-database?var-cls=pg-meta&var-ins=pg-meta-1&var-datname=grafana&orgId=1) 数据库已经开始有活动，则说明 Grafana 已经开始使用 Postgres 作为首要后端数据库了。
 但一个新的问题是，Grafana 中原有的 Dashboards 与 Datasources 都消失了！这里需要重新导入 [监控面板](#管理grafana监控面板) 与 [Postgres数据源](#管理postgres数据源)
 
 

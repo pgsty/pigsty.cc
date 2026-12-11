@@ -5,7 +5,31 @@ description: Infra 仓库中可用的软件清单
 weight: 5441
 ---
 
-版本栏列出 12 月 9 日公开 APT 和 YUM 索引中的版本，本批 17 项更新已发布。 [**12 月 9 日变更日志**](/docs/repo/infra/log/#2026-12-09)
+版本表以 12 月 11 日晚中国和全球公开 APT、YUM 索引为准。本批 18 个新增包和更新的软件包均覆盖 x86_64 与 ARM64。PIG 的 DEB 和 RPM 版本为 `1.13.0-1PGSTY`。 [**12 月 11 日变更日志**](/docs/repo/infra/log/#2026-12-11)
+
+## 12 月 11 日新增软件包
+
+| 名称                                                                                              | 版本       | 许可证                                                                                                                                         | 备注                                        |
+| :------------------------------------------------------------------------------------------------ | :--------- | :--------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------ |
+| [`bifrost-http`](https://github.com/maximhq/bifrost/releases/tag/transports/v2.9.1)               | `2.9.1`    | [Apache-2.0](https://github.com/maximhq/bifrost/blob/0b3f2a6bef7a6fe52f31fd7a7bde524d96a9492e/LICENSE)                                         | 大模型 API 网关 |
+| [`cli-proxy-api`](https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.20)              | `8.1.20`   | [MIT](https://github.com/router-for-me/CLIProxyAPI/blob/v8.1.20/LICENSE)                                                                       | AI 编码工具 API 代理，静态版不加载动态插件  |
+| [`doggo`](https://github.com/mr-karan/doggo/releases/tag/v1.4.2)                                  | `1.4.2`    | [GPL-3.0-only](https://github.com/mr-karan/doggo/blob/v1.4.2/LICENSE)                                                                          | DNS 查询工具                                |
+| [`gh`](https://github.com/cli/cli/releases/tag/v2.107.0)                                          | `2.107.0`  | [MIT](https://github.com/cli/cli/blob/v2.107.0/LICENSE)                                                                                        | GitHub CLI                                  |
+| [`grafana-gcx`](https://github.com/grafana/gcx/releases/tag/v1.10.0)                              | `1.10.0`   | [Apache-2.0](https://github.com/grafana/gcx/blob/v1.10.0/LICENSE)                                                                              | Grafana CLI，在 Debian 上与 `gcx` 冲突      |
+| [`herdr`](https://github.com/herdrdev/herdr/releases/tag/v0.9.5)                                  | `0.9.5`    | [Apache-2.0](https://github.com/herdrdev/herdr/blob/v0.9.5/LICENSE)                                                                            | 终端复用器                                  |
+| [`magpie-cli`](https://github.com/yetone/magpie-releases/releases/tag/v0.1.5560)                  | `0.1.5560` | [MIT](https://github.com/yetone/magpie/blob/f515e78efb658a4d071c44f4d70742da10283633/LICENSE)                                                  | 模型服务商管理工具，命令为 `magpie`         |
+| [`mcp-grafana`](https://github.com/grafana/mcp-grafana/releases/tag/v2.7.0)                       | `2.7.0`    | [Apache-2.0](https://github.com/grafana/mcp-grafana/blob/v2.7.0/LICENSE)                                                                       | Grafana MCP 服务                            |
+| [`nexttrace`](https://github.com/nxtrace/nexttrace-debs/releases/tag/v1.7.7)                      | `1.7.7`    | [GPL-3.0-only](https://github.com/nxtrace/NTrace-core/blob/c720017216b961111e36c366dde7bfb1a906c939/LICENSE)                                   | 网络路径探测                                |
+| [`obi`](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/releases/tag/v1.0.1) | `1.0.1`    | [Apache-2.0](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/blob/v1.0.1/LICENSE)                                         | OpenTelemetry eBPF 探针，需内核 BTF         |
+| [`packslip`](https://github.com/jdx/packslip/releases/tag/v1.12.0)                                | `1.12.0`   | [MIT](https://github.com/jdx/packslip/blob/v1.12.0/LICENSE)                                                                                    | 签名软件包的安装与验证客户端                |
+| [`pgfathom`](https://github.com/lvcas-dotcom/pgfathom/releases/tag/v0.2.0)                        | `0.2.0`    | [Apache-2.0](https://github.com/lvcas-dotcom/pgfathom/blob/v0.2.0/LICENSE)                                                                     | 检测 PostgreSQL 隐式外键                    |
+| [`pgvector-filterbench`](https://github.com/lame13/pgvector-filterbench/releases/tag/v0.1.2)      | `0.1.2`    | [Apache-2.0](https://github.com/lame13/pgvector-filterbench/blob/v0.1.2/LICENSE)                                                               | 测试带过滤条件的 pgvector HNSW 召回率       |
+| [`sccache`](https://github.com/mozilla/sccache/releases/tag/v0.21.0)                              | `0.21.0`   | [Apache-2.0](https://github.com/mozilla/sccache/blob/v0.21.0/LICENSE)                                                                          | Rust、C 和 C++ 编译缓存                     |
+| [`squawk`](https://github.com/sbdchd/squawk/releases/tag/v2.75.0)                                 | `2.75.0`   | [MIT](https://github.com/sbdchd/squawk/blob/v2.75.0/LICENSE-MIT) OR [Apache-2.0](https://github.com/sbdchd/squawk/blob/v2.75.0/LICENSE-APACHE) | PostgreSQL 迁移 SQL 检查                    |
+| [`sub2api`](https://github.com/Wei-Shaw/sub2api/releases/tag/v0.2.28)                             | `0.2.28`   | [LGPL-3.0-or-later](https://github.com/Wei-Shaw/sub2api/blob/v0.2.28/LICENSE)                                                                  | 多用户模型网关，需 PostgreSQL 15+、Redis 7+ |
+| [`syft`](https://github.com/anchore/syft/releases/tag/v1.57.2)                                    | `1.57.2`   | [Apache-2.0](https://github.com/anchore/syft/blob/v1.57.2/LICENSE)                                                                             | 生成软件物料清单（SBOM）                    |
+| [`waggle`](https://github.com/danielloader/waggle/releases/tag/v0.22.1)                           | `0.22.1`   | [GPL-3.0-only](https://github.com/danielloader/waggle/blob/v0.22.1/LICENSE)                                                                    | 用 SQLite 存储和查看 OTLP 数据              |
+{.wide .expand}
 
 ## Grafana 技术栈
 
@@ -28,13 +52,13 @@ weight: 5441
 | 名称                                                                                                    | 版本      | 许可证                                                                                           | 备注                                               |
 |:--------------------------------------------------------------------------------------------------------|:----------|:-------------------------------------------------------------------------------------------------|:---------------------------------------------------|
 | [`victoria-metrics`](https://github.com/VictoriaMetrics/VictoriaMetrics)                                | `1.158.0` | [Apache-2.0](https://github.com/VictoriaMetrics/VictoriaMetrics/blob/master/LICENSE)             | 高性能时序数据库，替代 Prometheus                  |
-| [`victoria-logs`](https://github.com/VictoriaMetrics/VictoriaLogs)                                      | `1.55.0`  | [Apache-2.0](https://github.com/VictoriaMetrics/VictoriaLogs/blob/v1.55.0/LICENSE)               | 高性能日志存储与查询引擎       |
+| [`victoria-logs`](https://github.com/VictoriaMetrics/VictoriaLogs)                                      | `1.56.0`  | [Apache-2.0](https://github.com/VictoriaMetrics/VictoriaLogs/blob/v1.55.0/LICENSE)               | 高性能日志存储与查询引擎 |
 | [`victoria-traces`](https://github.com/VictoriaMetrics/VictoriaTraces)                                  | `0.13.0`  | [Apache-2.0](https://github.com/VictoriaMetrics/VictoriaTraces/blob/master/LICENSE)              | 分布式链路追踪后端                                 |
 | [`victoria-metrics-cluster`](https://github.com/VictoriaMetrics/VictoriaMetrics)                        | `1.158.0` | [Apache-2.0](https://github.com/VictoriaMetrics/VictoriaMetrics/blob/master/LICENSE)             | VictoriaMetrics 分布式集群版                       |
 | [`vmutils`](https://github.com/VictoriaMetrics/VictoriaMetrics)                                         | `1.158.0` | [Apache-2.0](https://github.com/VictoriaMetrics/VictoriaMetrics/blob/master/LICENSE)             | VictoriaMetrics 配套命令行工具                     |
-| [`vlogscli`](https://github.com/VictoriaMetrics/VictoriaLogs)                                           | `1.55.0`  | [Apache-2.0](https://github.com/VictoriaMetrics/VictoriaLogs/blob/v1.55.0/LICENSE)               | VictoriaLogs 交互式查询客户端  |
-| [`vlagent`](https://github.com/VictoriaMetrics/VictoriaLogs)                                            | `1.55.0`  | [Apache-2.0](https://github.com/VictoriaMetrics/VictoriaLogs/blob/v1.55.0/LICENSE)               | VictoriaLogs 日志采集代理      |
-| [`grafana-victorialogs-ds`](https://github.com/VictoriaMetrics/victorialogs-datasource/releases/)       | `0.35.0`  | [Apache-2.0](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/main/LICENSE)       | VictoriaLogs Grafana 数据源                        |
+| [`vlogscli`](https://github.com/VictoriaMetrics/VictoriaLogs)                                           | `1.56.0`  | [Apache-2.0](https://github.com/VictoriaMetrics/VictoriaLogs/blob/v1.55.0/LICENSE)               | VictoriaLogs 交互式查询客户端 |
+| [`vlagent`](https://github.com/VictoriaMetrics/VictoriaLogs)                                            | `1.56.0`  | [Apache-2.0](https://github.com/VictoriaMetrics/VictoriaLogs/blob/v1.55.0/LICENSE)               | VictoriaLogs 日志采集代理 |
+| [`grafana-victorialogs-ds`](https://github.com/VictoriaMetrics/victorialogs-datasource/releases/)       | `0.36.0`  | [Apache-2.0](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/main/LICENSE)       | VictoriaLogs Grafana 数据源                        |
 | [`grafana-victoriametrics-ds`](https://github.com/VictoriaMetrics/victoriametrics-datasource/releases/) | `1.0.3`   | [AGPL-3.0-only](https://github.com/VictoriaMetrics/victoriametrics-datasource/blob/main/LICENSE) | VictoriaMetrics Grafana 数据源 |
 {.wide .expand}
 
@@ -56,7 +80,7 @@ weight: 5441
 
 | 名称                                                                   | 版本     | 许可证                                                                            | 备注                       |
 | :--------------------------------------------------------------------- | :------- | :-------------------------------------------------------------------------------- | :------------------------- |
-| [`prometheus`](https://github.com/prometheus/prometheus)               | `3.16.0` | [Apache-2.0](https://github.com/prometheus/prometheus/blob/main/LICENSE)          | 云原生监控系统与时序数据库 |
+| [`prometheus`](https://github.com/prometheus/prometheus)               | `3.17.0` | [Apache-2.0](https://github.com/prometheus/prometheus/blob/main/LICENSE)          | 云原生监控系统与时序数据库 |
 | [`pushgateway`](https://github.com/prometheus/pushgateway)             | `1.11.4` | [Apache-2.0](https://github.com/prometheus/pushgateway/blob/master/LICENSE)       | 短生命周期任务指标推送网关 |
 | [`alertmanager`](https://github.com/prometheus/alertmanager)           | `0.35.1` | [Apache-2.0](https://github.com/prometheus/alertmanager/blob/main/LICENSE)        | 告警管理与通知分发 |
 | [`blackbox-exporter`](https://github.com/prometheus/blackbox_exporter) | `0.30.0` | [Apache-2.0](https://github.com/prometheus/blackbox_exporter/blob/master/LICENSE) | 黑盒探测，监控端点可用性 |
@@ -98,7 +122,7 @@ weight: 5441
 | [`rustfs`](https://github.com/rustfs/rustfs)            | `1.0.7`              | [Apache-2.0](https://github.com/rustfs/rustfs/blob/main/LICENSE)                        | 仓库保留软件包；非 MINIO 模块后端 |
 | [`garage`](https://git.deuxfleurs.fr/Deuxfleurs/garage) | `2.6.0`              | [AGPL-3.0](https://git.deuxfleurs.fr/Deuxfleurs/garage/src/branch/main/LICENSE)         | 轻量级 S3                                             |
 | [`seaweedfs`](https://github.com/seaweedfs/seaweedfs)   | `4.57`               | [Apache-2.0](https://github.com/seaweedfs/seaweedfs/blob/master/LICENSE)                | 小文件 S3 |
-| [`rclone`](https://github.com/rclone/rclone/)           | `1.76.0`             | [MIT](https://github.com/rclone/rclone/blob/master/COPYING)                             | S3 命令行工具                                         |
+| [`rclone`](https://github.com/rclone/rclone/)           | `1.76.1`             | [MIT](https://github.com/rclone/rclone/blob/master/COPYING)                             | S3 命令行工具                                         |
 | [`restic`](https://github.com/restic/restic)            | `0.20.0`             | [BSD-2](https://github.com/restic/restic/blob/master/LICENSE)                           | 备份工具                          |
 | [`juicefs`](https://github.com/juicedata/juicefs)       | `1.4.2`              | [Apache-2.0](https://github.com/juicedata/juicefs/blob/main/LICENSE)                    | S3 上的文件系统                                       |
 {.wide .expand}
@@ -132,7 +156,7 @@ PostgreSQL 相关工具、数据库管理系统和其他实用程序
 | [`kafka`](https://github.com/apache/kafka)                  | `4.4.0`  | [Apache-2.0](https://github.com/apache/kafka/blob/trunk/LICENSE)                   | 消息队列              |
 | [`duckdb`](https://github.com/duckdb/duckdb)                | `2.0.1`  | [MIT](https://github.com/duckdb/duckdb/blob/main/LICENSE)                          | 嵌入式 OLAP |
 | [`ferretdb`](https://github.com/FerretDB/FerretDB)          | `2.7.0`  | [Apache-2.0](https://github.com/FerretDB/FerretDB/blob/main/LICENSE)               | 基于 PG 的 MongoDB    |
-| [`tigerbeetle`](https://github.com/tigerbeetle/tigerbeetle) | `0.18.0` | [Apache-2.0](https://github.com/tigerbeetle/tigerbeetle/blob/main/LICENSE)         | 金融 OLTP |
+| [`tigerbeetle`](https://github.com/tigerbeetle/tigerbeetle) | `0.18.1` | [Apache-2.0](https://github.com/tigerbeetle/tigerbeetle/blob/main/LICENSE)         | 金融 OLTP |
 | [`ivorysql`](https://github.com/IvorySQL/IvorySQL)          | `6.0` | [Apache-2.0](https://github.com/IvorySQL/IvorySQL/blob/IvorySQL_6.0/LICENSE) | 基于 PostgreSQL 19.0，兼容 Oracle。DEB 为 `ivorysql-6`，RPM 为 `ivorysql6` |
 {.wide .expand}
 
@@ -145,15 +169,15 @@ Pig 包管理器、PostgreSQL 工具和其他数据库相关实用程序
 
 | 名称                                                                                    | 版本            | 许可证                                                                                  | 备注                                                                                                  |
 |:----------------------------------------------------------------------------------------|:----------------|:----------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------|
-| [`pig`](https://github.com/pgsty/pig)                                                   | `1.12.2`        | [Apache-2.0](https://github.com/pgsty/pig/blob/main/LICENSE)                            | PG 包管理器 |
+| [`pig`](https://github.com/pgsty/pig)                                                   | `1.13.0`        | [Apache-2.0](https://github.com/pgsty/pig/blob/main/LICENSE)                            | PG 包管理器 |
 | [`sow`](https://github.com/pgsty/sow)                                                   | `0.9.1`         | [Apache-2.0](https://github.com/pgsty/sow/blob/main/LICENSE)                            | 软件仓库构建与发布工具                                                                                |
 | [`barn`](https://github.com/pgsty/barn)                                                 | `1.6.0`         | [Apache-2.0](https://github.com/pgsty/barn/blob/v1.6.0/LICENSE)                         | 虚拟机管理工具（稳定版） |
 | [`openbao`](https://github.com/openbao/openbao)                                         | `2.7.3`         | [MPL-2.0](https://github.com/openbao/openbao/blob/main/LICENSE)                         | 开源密钥与机密管理系统                                                            |
 | [`opentofu`](https://github.com/opentofu/opentofu)                                      | `1.13.11`       | [MPL-2.0](https://github.com/opentofu/opentofu/blob/main/LICENSE)                       | 开源基础设施即代码工具 |
-| [`vip-manager`](https://github.com/cybertec-postgresql/vip-manager)                     | `5.0.0`         | [BSD-2](https://github.com/cybertec-postgresql/vip-manager/blob/master/LICENSE)         | 将 L2 VIP 绑定到 PG 主节点                                                                            |
-| [`pg-hardstorage`](https://github.com/cybertec-postgresql/pg_hardstorage)               | `1.7.1`         | [Apache-2.0](https://github.com/cybertec-postgresql/pg_hardstorage/blob/main/LICENSE)   | 基于连续 WAL 流的 PostgreSQL 备份工具                                                                 |
-| [`pgext`](https://github.com/pgsty/pgext)                                               | `1.9.2`         | [Apache-2.0](https://github.com/pgsty/pgext/blob/v1.9.2/LICENSE)                        | PostgreSQL 扩展目录 CLI 与 Web 应用；上游原生包 |
-| [`pgschema`](https://github.com/pgplex/pgschema)                                        | `2.0.0`        | [Apache-2.0](https://github.com/pgplex/pgschema/blob/main/LICENSE)                      | Terraform 风格的声明式 PG 模式迁移 CLI                                                                |
+| [`vip-manager`](https://github.com/cybertec-postgresql/vip-manager)                     | `5.1.0`         | [BSD-2](https://github.com/cybertec-postgresql/vip-manager/blob/master/LICENSE)         | 将 L2 VIP 绑定到 PG 主节点                                                                            |
+| [`pg-hardstorage`](https://github.com/cybertec-postgresql/pg_hardstorage)               | `1.7.2`         | [Apache-2.0](https://github.com/cybertec-postgresql/pg_hardstorage/blob/main/LICENSE)   | 基于连续 WAL 流的 PostgreSQL 备份工具                                                                 |
+| [`pgext`](https://github.com/pgsty/pgext)                                               | `1.10.0`         | [Apache-2.0](https://github.com/pgsty/pgext/blob/v1.9.2/LICENSE)                        | PostgreSQL 扩展目录 CLI 与 Web 应用；上游原生包 |
+| [`pgschema`](https://github.com/pgplex/pgschema)                                        | `2.0.1`        | [Apache-2.0](https://github.com/pgplex/pgschema/blob/main/LICENSE)                      | Terraform 风格的声明式 PG 模式迁移 CLI                                                                |
 | [`pgstream`](https://github.com/xataio/pgstream)                                        | `1.6.0`         | [Apache-2.0](https://github.com/xataio/pgstream/blob/main/LICENSE)                      | PostgreSQL 复制与 DDL 变更；固定提交源码构建                                                          |
 | [`pgbot`](https://github.com/pgrundev/pgbot)                                            | `0.11.1`        | [Apache-2.0](https://github.com/pgrundev/pgbot/blob/v0.11.1/LICENSE)                    | PostgreSQL 诊断与 JSON/MCP（beta）                                                |
 | [`pgterm`](https://github.com/pgrundev/pgterm)                                          | `0.4.0`         | [Apache-2.0](https://github.com/pgrundev/pgterm/blob/v0.4.0/LICENSE)                    | PostgreSQL 终端工作台，配套 pgbot（beta）                                                             |
@@ -174,10 +198,10 @@ Pig 包管理器、PostgreSQL 工具和其他数据库相关实用程序
 | [`xray`](https://github.com/XTLS/Xray-core)                                             | `26.11.9`       | [MPL-2.0](https://github.com/XTLS/Xray-core/blob/main/LICENSE)                          | 新一代代理核心，支持更强路由与传输协议                                                                |
 | [`gost`](https://github.com/ginuerzh/gost)                                              | `2.12.0`        | [MIT](https://github.com/ginuerzh/gost/blob/master/LICENSE)                             | Go 编写的通用隧道与代理工具                                                                           |
 | [`sabiql`](https://github.com/riii111/sabiql)                                           | `3.3.0`         | [MIT](https://github.com/riii111/sabiql/blob/main/LICENSE)                              | 现代化 SQL 客户端（PostgreSQL/MySQL） |
-| [`postgrest`](https://github.com/PostgREST/postgrest)                                   | `16.7`          | [MIT](https://github.com/PostgREST/postgrest/blob/main/LICENSE)                         | PostgreSQL RESTful API 服务器（PG 14+） |
+| [`postgrest`](https://github.com/PostgREST/postgrest)                                   | `16.8.0`          | [MIT](https://github.com/PostgREST/postgrest/blob/main/LICENSE)                         | PostgreSQL RESTful API 服务器（PG 14+） |
 | [`npgsqlrest`](https://github.com/NpgsqlRest/NpgsqlRest)                                | `4.2.0`         | [MIT](https://github.com/NpgsqlRest/NpgsqlRest/blob/v4.2.0/LICENSE)                     | .NET PostgreSQL REST API 生成器 |
 | [`caddy`](https://github.com/caddyserver/caddy)                                         | `2.11.9`        | [Apache-2.0](https://github.com/caddyserver/caddy/blob/master/LICENSE)                  | 自动 HTTPS 的 Web 服务器                                                                              |
-| [`lego`](https://github.com/go-acme/lego/releases/tag/v5.9.0) | `5.9.0-1PGSTY` | [MIT](https://github.com/go-acme/lego/blob/v5.9.0/LICENSE) | 用于申请和续期 TLS 证书的 ACME 客户端。 |
+| [`lego`](https://github.com/go-acme/lego/releases/tag/v5.9.0) | `5.10.0` | [MIT](https://github.com/go-acme/lego/blob/v5.9.0/LICENSE) | 用于申请和续期 TLS 证书的 ACME 客户端。 |
 | [`wg`](https://git.zx2c4.com/wireguard-tools/tag/?h=v1.0.20260223) | `1.0.20260223-1PGSTY` | [GPL-2.0-only](https://git.zx2c4.com/wireguard-tools/tree/COPYING?h=v1.0.20260223) | WireGuard 用户态工具，与 `wireguard-tools` 冲突。两种架构均已入库。 |
 | [`hugo`](https://github.com/gohugoio/hugo)                                              | `0.172.0`       | [Apache-2.0](https://github.com/gohugoio/hugo/blob/master/LICENSE)                      | 快速静态网站生成器 |
 | [`cloudflared`](https://github.com/cloudflare/cloudflared)                              | `2026.12.0`     | [Apache-2.0](https://github.com/cloudflare/cloudflared/blob/master/LICENSE)             | Cloudflare 隧道客户端 |
@@ -196,18 +220,18 @@ AI Agent，MCP 工具箱，编码 IDE，Python/Go/Node 工具……
 
 | 名称                                                       | 版本            | 许可证                                                                     | 备注                                                                                                                |
 |:-----------------------------------------------------------|:----------------|:---------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------|
-| [`claude-code`](https://github.com/anthropics/claude-code) | `2.1.340-1`       | [Proprietary](https://www.anthropic.com/legal/terms)                       | Anthropic 官方原生包；dist 保留上游原包，仓库 RPM 副本已签署 PGSTY 签名；旧 `claude` 需迁移包名 |
+| [`claude-code`](https://github.com/anthropics/claude-code) | `2.1.345`       | [Proprietary](https://www.anthropic.com/legal/terms)                       | Anthropic 官方原生包；dist 保留上游原包，仓库 RPM 副本已签署 PGSTY 签名；旧 `claude` 需迁移包名 |
 | [`opencode`](https://github.com/anomalyco/opencode)        | `1.19.6-1PGSTY` | [MIT](https://github.com/anomalyco/opencode/blob/main/LICENSE)             | 终端 AI 编程助手                                                                                |
-| [`codex`](https://github.com/openai/codex)                 | `0.175.0`       | [Apache-2.0](https://github.com/openai/codex/blob/main/LICENSE)            | OpenAI 代理编程工具 |
-| [`pi-coding-agent`](https://github.com/earendil-works/pi)  | `1.8.0`         | [MIT](https://github.com/earendil-works/pi/blob/v1.8.0/LICENSE)            | 可扩展终端编程助手 |
-| [`crush`](https://github.com/charmbracelet/crush)          | `0.105.0`       | [FSL-1.1-MIT](https://github.com/charmbracelet/crush/blob/main/LICENSE.md) | Charm 出品的终端 AI 代理编程助手 |
-| [`agentsview`](https://github.com/kenn-io/agentsview)      | `0.50.0`        | [MIT](https://github.com/kenn-io/agentsview/blob/main/LICENSE)             | 在终端中浏览与回放 AI 编码代理轨迹 |
+| [`codex`](https://github.com/openai/codex)                 | `0.177.1`       | [Apache-2.0](https://github.com/openai/codex/blob/main/LICENSE)            | OpenAI 代理编程工具 |
+| [`pi-coding-agent`](https://github.com/earendil-works/pi)  | `1.9.1`         | [MIT](https://github.com/earendil-works/pi/blob/v1.8.0/LICENSE)            | 可扩展终端编程助手 |
+| [`crush`](https://github.com/charmbracelet/crush)          | `1.0.0`       | [FSL-1.1-MIT](https://github.com/charmbracelet/crush/blob/main/LICENSE.md) | Charm 出品的终端 AI 代理编程助手 |
+| [`agentsview`](https://github.com/kenn-io/agentsview)      | `0.51.0`        | [MIT](https://github.com/kenn-io/agentsview/blob/main/LICENSE)             | 在终端中浏览与回放 AI 编码代理轨迹 |
 | [`t3code`](https://github.com/pingdotgg/t3code)            | `0.1.15`        | [MIT](https://github.com/pingdotgg/t3code/blob/v0.1.15/LICENSE)            | T3 Code 桌面。双架构 RPM 和官方 amd64 DEB 要求 glibc 2.34+。官方 arm64 DEB、KDE 截图工具及 arm64 Cursor 沙箱要求 2.39+ |
-| [`orca-ide`](https://github.com/stablyai/orca)             | `1.4.301` | [MIT](https://github.com/stablyai/orca/blob/v1.4.301/LICENSE)              | Orca 桌面；双架构官方 DEB/RPM |
+| [`orca-ide`](https://github.com/stablyai/orca)             | `1.4.305` | [MIT](https://github.com/stablyai/orca/blob/v1.4.301/LICENSE)              | Orca 桌面；双架构官方 DEB/RPM |
 | [`code`](https://code.visualstudio.com/)                   | `1.150.0`       | [Microsoft](https://code.visualstudio.com/license)                         | Visual Studio Code 编辑器 |
-| [`code-server`](https://github.com/coder/code-server)      | `4.149.1` | [MIT](https://github.com/coder/code-server/blob/main/LICENSE)              | 浏览器中的 VS Code |
-| [`mcp-toolbox`](https://github.com/googleapis/mcp-toolbox) | `1.19.0`        | [Apache-2.0](https://github.com/googleapis/mcp-toolbox/blob/main/LICENSE)  | Google 数据库 MCP 服务器 |
-| [`uv`](https://github.com/astral-sh/uv)                    | `0.13.13`       | [MIT](https://github.com/astral-sh/uv/blob/main/LICENSE-MIT)               | 新一代 Python 包管理器 |
+| [`code-server`](https://github.com/coder/code-server)      | `4.150.0` | [MIT](https://github.com/coder/code-server/blob/main/LICENSE)              | 浏览器中的 VS Code |
+| [`mcp-toolbox`](https://github.com/googleapis/mcp-toolbox) | `1.20.0`        | [Apache-2.0](https://github.com/googleapis/mcp-toolbox/blob/main/LICENSE)  | Google 数据库 MCP 服务器 |
+| [`uv`](https://github.com/astral-sh/uv)                    | `0.13.14`       | [MIT](https://github.com/astral-sh/uv/blob/main/LICENSE-MIT)               | 新一代 Python 包管理器 |
 | [`golang`](https://golang.org/)                            | `1.27.5`        | [BSD-3](https://github.com/golang/go/blob/master/LICENSE)                  | Go 编译器                                                                                                           |
 | [`nodejs`](https://nodejs.org/)                            | `26.15.0`       | [MIT/Mixed](https://github.com/nodejs/node/blob/main/LICENSE)              | Node.js 26 LTS 服务端 JavaScript 运行时 |
 {.wide .expand}

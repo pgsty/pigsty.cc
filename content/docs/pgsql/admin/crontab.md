@@ -96,7 +96,7 @@ sudo vi /var/spool/cron/postgres           # EL 系列
 sudo vi /var/spool/cron/crontabs/postgres  # Debian/Ubuntu
 ```
 
-当 `pg_crontab` 非空时，每次执行剧本都会 **全量覆盖刷新** 定时任务配置；如果将其设为空列表 `pg_crontab: []`，`pg_crontab` 任务会被跳过而 **不会** 清空主机上已有的 crontab。
+`pg_crontab` 非空时，剧本会覆盖数据库操作系统用户的整个 crontab。设为 `pg_crontab: []` 会跳过这一步，保留已有任务。
 
 
 ----------------
@@ -302,7 +302,7 @@ pg_repack dbname -i schema.index
 **执行条件**
 
 - 脚本必须在 **主库** 上以 **postgres** 用户身份运行
-- 需要安装 `pg_repack` 扩展（Pigsty 默认安装）
+- 此脚本依赖 `pg_repack`。默认初始化会在 `template1` 创建该扩展，唯一例外是 `pg_mode: ivory` 且 `pg_version` 大于等于 19。
 - 需要 `monitor` schema 中的 `pg_table_bloat` 和 `pg_index_bloat` 视图
 - 使用文件锁 `/tmp/pg-repack.lock` 防止并发执行
 - 自动跳过 `template0`、`template1`、`postgres` 系统数据库
@@ -326,11 +326,10 @@ pg_crontab:
 
 ## 移除定时任务
 
-当使用 [**`pgsql-rm.yml`**](/docs/pgsql/playbook#pgsql-rmyml) 剧本移除 PostgreSQL 集群时，会自动删除 postgres 用户的 crontab 文件。
+要清空数据库操作系统用户的全部定时任务，可单独运行 [**`pgsql-rm.yml`**](/docs/pgsql/playbook#pgsql-rmyml) 的 `pg_crontab` 任务。`pg_safeguard` 为 `true` 时剧本会中止。只需删除个别任务时，在 `pg_crontab` 中保留其余条目并重新应用配置。
 
 ```bash
 ./pgsql-rm.yml -l <cls> -t pg_crontab    # 仅移除定时任务
-./pgsql-rm.yml -l <cls>                  # 移除整个集群（包含定时任务）
 ```
 
 

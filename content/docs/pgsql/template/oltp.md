@@ -98,7 +98,7 @@ work_mem = min(max(shared_buffers / max_connections, 64MB), 1GB)
 OLTP 模板对并行查询做了适度限制，以避免并行查询抢占过多资源影响其他事务：
 
 ```yaml
-max_worker_processes: max(cpu + 16, 24)
+max_worker_processes: max(cpu + 8, 16)
 max_parallel_workers: 50% × cpu (最小2)
 max_parallel_workers_per_gather: 20% × cpu (2-8)
 max_parallel_maintenance_workers: 33% × cpu (最小2)

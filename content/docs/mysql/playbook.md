@@ -129,8 +129,8 @@ mysql
 | 标签 | 说明 |
 |:---|:---|
 | `mysql_remove` | 角色根标签，执行完整移除流程 |
-| `mysql_safeguard` | 校验 `-l` 范围、`mysql_safeguard=false`、参数合法性与数据目录属主标记 |
-| `mysql_leave` | 单成员摘除：委派至存活成员执行 `cluster-leave.js`（若目标为 PRIMARY 先自动切主，再以 `force: false` 摘除） |
+| `mysql_safeguard` | 身份、目标范围与移除保护检查带有 `always` 标签。移除数据时，`mysql_data` 与 `mysql_safeguard` 标签下的任务还会检查数据目录和属主标记。 |
+| `mysql_leave` | 单成员摘除：委派至存活成员执行 `cluster-leave.js`（若目标为 PRIMARY 先自动切主，再以 `force: false` 摘除；同时携带 `mysql_data`） |
 | `mysql_deregister` | 从 Infra 节点删除 `/infra/targets/mysql/<ins>.yml`（别名：`deregister`、`rm_metrics`） |
 | `mysql` | 停止并禁用 `mysql-backup.timer/service`、`mysqlrouter`、`mysqld_exporter` 与 `mysqld`（同时携带 `mysql_data`） |
 | `mysql_data` | 当 `mysql_rm_data=true` 时清理 `mysql_data` 与全部受管配置/证书/状态文件（单独指定 `-t mysql_data` 也会先执行属主检查、退群与停服） |

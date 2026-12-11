@@ -31,13 +31,21 @@ DROP EXTENSION vector CASCADE;
 删除前建议先检查依赖关系：
 
 ```sql
--- 查看依赖于某扩展的对象
-SELECT
-    classid::regclass,
-    objid,
-    deptype
-FROM pg_depend
-WHERE refobjid = (SELECT oid FROM pg_extension WHERE extname = 'vector');
+-- 查看对扩展成员有直接普通依赖的外部对象
+WITH members AS (
+    SELECT classid, objid
+    FROM pg_depend
+    WHERE refclassid = 'pg_extension'::regclass
+      AND refobjid = (SELECT oid FROM pg_extension WHERE extname = 'vector')
+      AND deptype = 'e'
+)
+SELECT DISTINCT pg_describe_object(d.classid, d.objid, d.objsubid) AS dependent_object
+FROM members m
+JOIN pg_depend d ON d.refclassid = m.classid AND d.refobjid = m.objid
+WHERE d.deptype = 'n'
+  AND NOT EXISTS (
+    SELECT 1 FROM members own WHERE own.classid = d.classid AND own.objid = d.objid
+  );
 
 -- 查看使用了扩展类型的表
 SELECT
@@ -59,7 +67,8 @@ WHERE t.typname = 'vector';
 
 ```bash
 # 修改 shared_preload_libraries，移除扩展
-pg edit-config pg-meta --force -p shared_preload_libraries='pg_stat_statements, auto_explain'
+# 编辑现有列表，仅移除目标库并保留其余项
+pg edit-config pg-meta
 
 # 重启使配置生效
 pg restart pg-meta
@@ -70,17 +79,17 @@ pg restart pg-meta
 
 ## 卸载软件包
 
-从数据库中删除扩展后，可以选择卸载软件包：
+确认使用该软件安装的所有数据库和实例都已停用此扩展后，才可卸载软件包。
 
 ```bash
 # EL 系统
-sudo yum remove pgvector_18*
+sudo yum remove pgvector_18
 
 # Debian/Ubuntu 系统
 sudo apt remove postgresql-18-pgvector
 
 # 使用 pig 包管理器
-pig ext rm pgvector
+pig ext rm pgvector -v 18
 ```
 
 > 通常保留软件包不会有问题，仅在需要释放磁盘空间或解决冲突时才需要卸载。
@@ -96,7 +105,7 @@ pig ext rm pgvector
 
 3. **预加载顺序**：如果删除的是预加载扩展，务必同时从 `shared_preload_libraries` 中移除，否则数据库可能无法启动。
 
-4. **主从环境**：在主从复制环境中，`DROP EXTENSION` 会自动复制到从库。
+4. **复制环境。** 物理从库会重放主库的扩展 DDL。内置逻辑复制需要在订阅端单独管理扩展。
 
 
 --------
@@ -107,17 +116,18 @@ pig ext rm pgvector
 
 ```bash
 # 1. 检查依赖关系
-psql -d mydb -c "SELECT * FROM pg_depend WHERE refobjid = (SELECT oid FROM pg_extension WHERE extname = 'vector');"
+# 在 mydb 执行上方的依赖查询，再检查其他使用该扩展的数据库。
 
 # 2. 删除数据库中的扩展
 psql -d mydb -c "DROP EXTENSION vector;"
 
 # 3. 如果是预加载扩展，从 shared_preload_libraries 移除
-pg edit-config pg-meta --force -p shared_preload_libraries='pg_stat_statements, auto_explain'
+# 编辑现有列表，仅移除目标库并保留其余项
+pg edit-config pg-meta
 
 # 4. 重启数据库（如果修改了预加载配置）
 pg restart pg-meta
 
 # 5. 可选：卸载软件包
-sudo yum remove pgvector_18*
+sudo yum remove pgvector_18
 ```

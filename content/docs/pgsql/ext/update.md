@@ -18,10 +18,10 @@ categories: [参考]
 
 ```bash
 # EL 系统
-sudo yum update pgvector_18*
+sudo yum update pgvector_18
 
 # Debian/Ubuntu 系统
-sudo apt update && sudo apt upgrade postgresql-18-pgvector
+sudo apt update && sudo apt install --only-upgrade postgresql-18-pgvector
 ```
 
 使用 Pigsty 批量更新：
@@ -31,8 +31,10 @@ sudo apt update && sudo apt upgrade postgresql-18-pgvector
 ./pgsql.yml -l pg-meta -t pg_extension -e '{"pg_extensions":["pgvector"]}'
 
 # 使用 pig 包管理器
-pig ext update pgvector
+pig ext update pgvector -v 18
 ```
+
+[**PIG 扩展更新命令**](https://pig.pgsty.com/zh/ext/#ext-update)
 
 
 --------
@@ -50,10 +52,14 @@ FROM pg_available_extensions
 WHERE installed_version IS NOT NULL;
 
 -- 查看可升级的扩展
-SELECT name, installed_version, default_version
-FROM pg_available_extensions
-WHERE installed_version IS NOT NULL
-  AND installed_version <> default_version;
+SELECT e.name, e.installed_version, e.default_version
+FROM pg_available_extensions e
+WHERE e.installed_version <> e.default_version
+  AND EXISTS (
+    SELECT 1 FROM pg_extension_update_paths(e.name) p
+    WHERE p.source = e.installed_version AND p.target = e.default_version
+      AND p.path IS NOT NULL
+  );
 ```
 
 ### 执行扩展更新
@@ -61,9 +67,6 @@ WHERE installed_version IS NOT NULL
 ```sql
 -- 更新到最新版本
 ALTER EXTENSION vector UPDATE;
-
--- 更新到指定版本
-ALTER EXTENSION vector UPDATE TO '0.8.0';
 ```
 
 ### 查看更新路径
@@ -86,7 +89,7 @@ SELECT * FROM pg_extension_update_paths('vector');
 
 4. **依赖关系**：如果其他扩展依赖于被更新的扩展，需要按依赖顺序更新。
 
-5. **复制环境**：在主从复制环境中，应先在从库测试更新，确认无误后再更新主库。
+5. **物理复制。** 在独立测试集群验证升级，在主库和所有从库安装兼容的扩展包。随后在主库的每个目标数据库中执行扩展 SQL 升级，从库通过 WAL 重放接收变更。
 
 
 --------
@@ -102,13 +105,10 @@ SELECT * FROM pg_extension_update_paths('vector');
 - 权限不足
 
 ```sql
--- 查看扩展依赖
-SELECT * FROM pg_depend WHERE refobjid = (SELECT oid FROM pg_extension WHERE extname = 'vector');
+-- 查看直接引用扩展的依赖记录（含扩展成员）
+SELECT * FROM pg_depend WHERE refclassid = 'pg_extension'::regclass AND refobjid = (SELECT oid FROM pg_extension WHERE extname = 'vector');
 ```
 
 ### 回滚更新
 
-PostgreSQL 扩展通常不支持直接回滚。如需回滚：
-
-1. 从备份恢复
-2. 或者：卸载新版本扩展，安装旧版本软件包，重新创建扩展
+回退前请查阅扩展提供的降级路径。没有受支持的路径时，应使用与备份匹配的扩展二进制文件，将升级前的备份恢复到独立实例验证。

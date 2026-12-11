@@ -17,13 +17,13 @@ ETCD 模块提供了一个监控面板：Etcd Overview。
 
 ### ETCD Overview Dashboard
 
-[ETCD Overview](https://demo.pigsty.cc/d/etcd-overview)：ETCD 集群概览
+[ETCD Overview](https://demo.pigsty.cc/ui/d/etcd-overview)：ETCD 集群概览
 
 这个监控面板提供了 ETCD 状态的关键信息：最值得关注的是 ETCD Aliveness，它显示了 ETCD 集群整体的服务状态。
 
 红色的条带标识着实例不可用的时间段，而底下蓝灰色的条带标识着整个集群处于不可用的时间段。
 
-[![etcd-overview.jpg](/img/dashboard/etcd-overview.jpg)](https://demo.pigsty.cc/d/etcd-overview)
+[![etcd-overview.jpg](/img/dashboard/etcd-overview.jpg)](https://demo.pigsty.cc/ui/d/etcd-overview)
 
 
 

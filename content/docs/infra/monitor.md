@@ -18,19 +18,19 @@ categories: [参考]
 
 | 面板 | 描述 |
 |:-----|:-----|
-| [Pigsty Home](https://demo.pigsty.cc/d/pigsty) | Pigsty 监控系统主页 |
-| [INFRA Overview](https://demo.pigsty.cc/d/infra-overview) | Pigsty 基础设施自监控概览 |
-| [Nginx Instance](https://demo.pigsty.cc/d/nginx-instance) | Nginx 监控指标与日志 |
-| [Grafana Instance](https://demo.pigsty.cc/d/grafana-instance) | Grafana 监控指标与日志 |
-| [VictoriaMetrics Instance](https://demo.pigsty.cc/d/vmetrics-instance) | VictoriaMetrics 抓取/查询状态 |
-| [VMAlert Instance](https://demo.pigsty.cc/d/vmalert-instance) | 告警规则执行情况 |
-| [Alertmanager Instance](https://demo.pigsty.cc/d/alertmanager-instance) | 告警聚合与通知 |
-| [VictoriaLogs Instance](https://demo.pigsty.cc/d/vlogs-instance) | 日志写入、查询与索引 |
-| [Logs Instance](https://demo.pigsty.cc/d/logs-instance) | 查阅单个节点上的日志信息 |
-| [VictoriaTraces Instance](https://demo.pigsty.cc/d/vtraces-instance) | Trace 存储与查询 |
-| [Inventory CMDB](https://demo.pigsty.cc/d/inventory-cmdb) | CMDB 可视化 |
-| [ETCD Overview](https://demo.pigsty.cc/d/etcd-overview) | etcd 集群监控 |
-| [Vault Overview](https://demo.pigsty.cc/d/vault-overview) | Vault（OpenBao）密钥服务集群监控 |
+| [Pigsty Home](https://demo.pigsty.cc/ui/d/pigsty) | Pigsty 监控系统主页 |
+| [INFRA Overview](https://demo.pigsty.cc/ui/d/infra-overview) | Pigsty 基础设施自监控概览 |
+| [Nginx Instance](https://demo.pigsty.cc/ui/d/nginx-instance) | Nginx 监控指标与日志 |
+| [Grafana Instance](https://demo.pigsty.cc/ui/d/grafana-instance) | Grafana 监控指标与日志 |
+| [VictoriaMetrics Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/vmetrics-instance.json) | VictoriaMetrics 抓取/查询状态 |
+| [VMAlert Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/vmalert-instance.json) | 告警规则执行情况 |
+| [Alertmanager Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/alertmanager-instance.json) | 告警聚合与通知 |
+| [VictoriaLogs Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/vlogs-instance.json) | 日志写入、查询与索引 |
+| [Logs Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/logs-instance.json) | 查阅单个节点上的日志信息 |
+| [VictoriaTraces Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/vtraces-instance.json) | Trace 存储与查询 |
+| [Inventory CMDB（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/inventory-cmdb.json) | CMDB 可视化 |
+| [ETCD Overview](https://demo.pigsty.cc/ui/d/etcd-overview) | etcd 集群监控 |
+| [Vault Overview](https://demo.pigsty.cc/ui/d/vault-overview) | Vault（OpenBao）密钥服务集群监控 |
 {.full-width .wide .expand}
 
 

@@ -44,7 +44,7 @@ cd ~/pigsty
 
 
 
-`fat` 的 `-v` 接受 15–18，`fork/mssql` 接受 17/18，`fork/ivory` 与 `fork/pgtde` 接受 18/19，`fork/halo` 只接受 19。显式指定其他大版本会在探测主机之前报错。
+`-v` 的取值由模板决定。`fat`、`rich`、`vibe`、`docker`、`supabase`、`app/supa`、`fork/pgsql`、`fork/pgedge`、`demo/demo` 和 `demo/saas` 接受 PG15–18。`ha/citus` 和 `build/oss` 接受 PG15–19，`fork/mongo` 和 `app/jumpserver` 接受 PG16–19，`fork/oriole` 接受 PG16–18，`fork/mssql` 接受 PG17–18。`fork/polar` 仅接受 PG17，`fork/agens` 仅接受 PG18，`fork/ivory` 和 `fork/pgtde` 接受 PG18–19，`fork/halo` 和 `pg19` 仅接受 PG19。`demo/kernel` 为各集群分别指定版本，因此不接受 `-v`。在 EL8 上，原生 PostgreSQL 支持 PG15–18，`fork/ivory` 也支持 PG19。
 
 -----------------
 
@@ -98,7 +98,7 @@ cd ~/pigsty
 ./configure
     [-c|--conf <template>]      # 配置模板名称（meta|rich|slim|full|ha/full|...）
     [-i|--ip <ipaddr>]          # 指定主 IP 地址
-    [-v|--version <pgver>]      # PostgreSQL 大版本号（14|15|16|17|18|19）
+    [-v|--version <pgver>]      # PostgreSQL 大版本（15–19，取决于模板与系统）
     [-r|--region <region>]      # 上游软件仓库区域（default|china|europe）
     [-o|--output <file>]        # 输出配置文件路径（默认：pigsty.yml）
     [-s|--skip]                 # 跳过 IP 地址探测与替换
@@ -115,7 +115,7 @@ cd ~/pigsty
 |:------------------------|:------------------------------------------------------------------|
 | `-c, --conf`            | 选择模板，裸名称如 `full` 按序查找，显式路径如 `ha/full` 直接定位                   |
 | `-i, --ip`              | 用指定 IP 替换配置模板中的占位符 `10.10.10.10`                                  |
-| `-v, --version`         | 指定 PostgreSQL 大版本号（14-19）；PG19 使用稳定的 `pgsql` 仓库            |
+| `-v, --version` | 指定 PostgreSQL 大版本（15–19）。EL8 的原生 PostgreSQL 最高为 18，`fork/ivory` 可选 19。 |
 | `-r, --region`          | 设置软件仓库镜像区域：`default`（默认）、`china`（中国镜像）、`europe`（欧洲镜像）             |
 | `-o, --output`          | 指定输出文件路径，默认为 `pigsty.yml`；相对路径基于 Pigsty 目录，绝对路径原样使用               |
 | `-s, --skip`            | 跳过 IP 探测、目标节点 SSH/Sudo 检查与实质 IP 替换，保留 `10.10.10.10` 占位符           |
@@ -308,7 +308,7 @@ conf/ → conf/ha/ → conf/fork/ → conf/app/ → conf/demo/ → conf/build/
 
 选择大版本时，`configure` 先按模板检查 `-v`。例如 `fork/mssql` 接受 17/18，`fork/halo` 只接受 19，`demo/kernel` 中各集群分别指定版本，不能统一传 `-v`。正常探测目标平台时，EL8 的原生 PostgreSQL 最高可选 18，IvorySQL 19 是例外。受支持的 RPM 和 DEB 平台会拒绝显式选择 PG14。`-s` 可离线生成清单，仍会检查模板自身的版本范围。
 
-生成后，可运行 `bin/validate pigsty.yml` 检查清单。校验器支持按分片或按独立集群组织的 Citus 清单、实例级 VIP 和 PG16+ 成员授权选项。`pg_services[].dest` 可填 `default`、`postgres`、`pgbouncer` 或 1–65535 的整数端口；端口和序号须使用 YAML 整数。
+生成后可运行 `bin/validate pigsty.yml` 检查清单。每台 PostgreSQL 主机都需显式填写非负整数 `pg_seq`，并将 `pg_role` 设为 `primary`、`replica`、`standby`、`offline` 或 `delayed`。`pg_services[].dest` 接受 `default`、`postgres`、`pgbouncer` 或 1–65535 的整数端口。
 
 ### 核心模板
 

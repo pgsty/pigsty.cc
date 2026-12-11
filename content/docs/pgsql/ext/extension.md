@@ -58,7 +58,7 @@ Pigsty 在初始化 PostgreSQL 集群时，会默认安装和启用一些核心�
 | `pg_repack`          | `repack`  | 在线重组表              |
 {.full-width .wide .expand}
 
-这些扩展提供基础的监控、运维和功能增强能力。
+这些扩展提供监控、运维与数据库功能。`pg_mode: ivory` 且 `pg_version` 大于等于 19 时，默认清单省略 `pg_repack`，可使用内核提供的 `REPACK`。
 
 
 --------
@@ -88,7 +88,6 @@ all:
     # 修改默认安装的扩展包
     pg_packages:
       - pgsql-main pgsql-common
-      - pg_repack_$v* wal2json_$v*
 
     # 修改默认安装的扩展
     pg_extensions: [ postgis, timescaledb, pgvector ]

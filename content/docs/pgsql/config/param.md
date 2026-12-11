@@ -193,48 +193,21 @@ SELECT pg_reload_conf();
 
 ### 列表类型参数
 
-PostgreSQL 中有一类特殊的参数接受逗号分隔的列表值。在 YAML 配置文件中配置这类参数时，
-**整个值必须用引号包裹**，否则 YAML 解析器会将其解释为数组而导致错误：
+YAML 块映射中的逗号可以出现在普通字符串里。行内映射 `{…}` 使用逗号分隔字段，含逗号的字符串需要加引号。`pg_parameters` 渲染到 `postgresql.auto.conf` 时，角色会原样写入 `search_path`、`shared_preload_libraries` 等列表参数。多项值所需的 PostgreSQL 单引号必须保留在 YAML 解析后的字符串中。
 
 ```yaml
-# ✓ 正确：用引号包裹整个值
 pg_parameters:
-  shared_preload_libraries: 'timescaledb, pg_stat_statements'
-  search_path: '"$user", public, app'
-
-# ✗ 错误：不加引号会导致 YAML 解析错误
-pg_parameters:
-  shared_preload_libraries: timescaledb, pg_stat_statements   # YAML 会解析为数组！
-```
-
-Pigsty 会自动识别以下列表类型参数，在渲染到配置文件时 **不添加外层引号**：
-
-| 参数                          | 说明               | 示例值                                 |
-|-----------------------------|------------------|-------------------------------------|
-| `shared_preload_libraries`  | 预加载共享库           | `'timescaledb, pg_stat_statements'` |
-| `search_path`               | Schema 搜索路径      | `'"$user", public, app'`            |
-| `local_preload_libraries`   | 本地预加载库           | `'auto_explain'`                    |
-| `session_preload_libraries` | 会话预加载库           | `'pg_hint_plan'`                    |
-| `log_destination`           | 日志输出目标           | `'csvlog, stderr'`                  |
-| `unix_socket_directories`   | Unix Socket 目录   | `'/var/run/postgresql, /tmp'`       |
-| `temp_tablespaces`          | 临时表空间            | `'ssd_space, hdd_space'`            |
-| `debug_io_direct`           | 直接 I/O 模式（PG16+） | `'data, wal'`                       |
-{.full-width}
-
-**渲染示例**：
-
-```yaml
-# pigsty.yml 配置（YAML 中需要引号）
-pg_parameters:
-  shared_preload_libraries: 'timescaledb, pg_stat_statements'
-  search_path: '"$user", public, app'
+  shared_preload_libraries: "'pg_stat_statements, auto_explain'"
+  search_path: |-
+    '"$user", public, app'
   work_mem: 64MB
 ```
 
+该示例生成的 `postgresql.auto.conf` 如下。
+
 ```ini
-# 渲染后的 postgresql.auto.conf（列表参数无外层引号）
-shared_preload_libraries = timescaledb, pg_stat_statements
-search_path = "$user", public, app
+shared_preload_libraries = 'pg_stat_statements, auto_explain'
+search_path = '"$user", public, app'
 work_mem = '64MB'
 ```
 
@@ -262,7 +235,7 @@ pg_databases:
       search_path: '"$user", public, mart'         # 列表参数需要引号
 ```
 
-> 与实例级参数相同，列表类型参数值在 YAML 中需要用引号包裹。
+> 此处的 `search_path` 由 `ALTER DATABASE ... SET` 设置。如果列表值以双引号开头（如 `"$user", public`），或在行内映射中含有逗号，请用 YAML 单引号包住整个值。模板会把解析后的值作为 SQL 标识符列表写入语句。
 
 
 ### 参数渲染规则

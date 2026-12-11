@@ -151,13 +151,10 @@ claude --version
 ./vibe.yml -l <host> -t claude_config
 ```
 
-重装/升级 Claude CLI：
+安装 Claude CLI 时，角色会先移除旧版 `claude` 包，再确保 `claude-code` 已安装。
 
 ```bash
 ./vibe.yml -l <host> -t claude_install
-# 或通过系统包管理器升级（EL / Debian）
-yum install -y claude-code # EL
-apt install -y claude-code # Debian/Ubuntu
 ```
 
 --------

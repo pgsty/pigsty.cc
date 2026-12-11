@@ -66,7 +66,6 @@ PGSQL 是 Pigsty 的核心模块：通过 Ansible 清单声明 PostgreSQL 集群
 
 当前源码 `files/grafana/pgsql` 包含 29 个 PostgreSQL/PGCAT 仪表盘，覆盖全局、集群、实例、数据库、表、查询、会话、事务、复制、服务、PgBouncer、PITR 与告警。
 
-- [监控入口](/docs/pgsql/monitor/)
 - [监控与仪表盘说明](/docs/pgsql/monitor/)
 - [指标参考](/docs/pgsql/metric/)
 - [故障排查](/docs/pgsql/faq/)

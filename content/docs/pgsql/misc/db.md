@@ -63,7 +63,7 @@ pg-meta:
   revokeconn: false               # 可选，撤销公共连接权限。默认为 false，设置为 true 时，属主和管理员之外用户的 CONNECT 权限会被回收
   register_datasource: true       # 可选，是否将此数据库注册到 grafana 数据源？默认为 true，显式设置为 false 会跳过注册
   connlimit: -1                   # 可选，数据库连接限制，默认为 -1 ，不限制，设置为正整数则会限制连接数。
-  pool_auth_user: dbuser_meta     # 可选，连接到此 pgbouncer 数据库的所有连接都将使用此用户进行验证（启用 pgbouncer_auth_query 才有用）
+  pool_auth_user: dbuser_meta     # 可选，指定 PgBouncer 执行 auth_query 的角色
   pool_mode: transaction          # 可选，数据库级别的 pgbouncer 池化模式，默认为 transaction
   pool_size: 50                   # 可选，数据库级别的 pgbouncer 默认池子大小，默认为 50
   pool_reserve: 30                # 可选，数据库级别的 pgbouncer 池子保留空间，默认为 30，当默认池子不够用时，最多再申请这么多条突发连接。
@@ -89,7 +89,7 @@ pg-meta:
 - `parameters`：KV 对象，每一个 KV 定义了一个需要针对数据库通过 `ALTER DATABASE` 修改的参数。
 - `pgbouncer`：布尔选项，是否将该数据库加入到 Pgbouncer 中。所有数据库都会加入至 Pgbouncer 列表，除非显式指定 `pgbouncer: false`。
 - `comment`：数据库备注信息。
-- `pool_auth_user`：启用 [`pgbouncer_auth_query`](/docs/pgsql/param#pgbouncer_auth_query) 时，连接到此 pgbouncer 数据库的所有连接都将使用这里指定的用户执行认证查询。你需要使用一个具有访问 `pg_shadow` 表权限的用户。
+- `pool_auth_user` 指定 PgBouncer 执行 [`auth_query`](/docs/pgsql/param#pgbouncer_auth_query) 时使用的角色。登录用户不在 `auth_file` 中时，PgBouncer 通过此角色调用 `SECURITY DEFINER` 函数 `monitor.pgbouncer_auth(text)`。该角色需要认证查询所在数据库的 `CONNECT`、`monitor` 模式的 `USAGE`，以及该函数的 `EXECUTE` 权限。
 - `pool_mode`：数据库级别的 pgbouncer 池化模式，默认为 transaction，即事物池化。如果留空，会使用 [`pgbouncer_poolmode`](/docs/pgsql/param#pgbouncer_poolmode) 参数作为默认值。
 - `pool_size`：数据库级别的 pgbouncer 默认池子大小，默认为 50
 - `pool_reserve`：数据库级别的 pgbouncer 池子保留空间，默认为 30，当默认池子不够用时，最多再申请这么多条突发连接。

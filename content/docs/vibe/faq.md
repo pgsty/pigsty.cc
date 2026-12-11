@@ -90,11 +90,10 @@ rpm -q claude-code || dpkg -l claude-code
 ./vibe.yml -l <host> -t claude_install
 ```
 
-如果你禁用了 `claude_enabled`，可通过系统包管理器手工安装：
+如果清单中关闭了 `claude_enabled`，可仅为这次安装启用它。角色会先移除旧包，再安装 `claude-code`。
 
 ```bash
-yum install -y claude-code # EL
-apt install -y claude-code # Debian/Ubuntu
+./vibe.yml -l '<host>' -t claude_install -e claude_enabled=true
 ```
 
 ### Codex CLI 找不到命令
@@ -118,14 +117,15 @@ export ANTHROPIC_API_KEY=sk-ant-xxx
 
 ### 监控数据不显示
 
-检查控制平面（`<admin_ip>`，单机部署即 `127.0.0.1`）上的 VictoriaMetrics / VictoriaLogs 可达性：
+1. **检查 `infra` 分组和 `claude_env`。** `claude_config` 会合并已有的 `env`、角色默认值和 `claude_env` 中的覆盖项。非空的 `infra` 分组会启用默认 OTEL 端点。覆盖项中的 `null` 会移除相应的键。
+2. **检查控制平面地址与连通性**：OTEL 端点默认使用 `admin_ip`（未设置时回退到 `127.0.0.1`），检查该地址上的 VictoriaMetrics 与 VictoriaLogs 是否可达：
 
 ```bash
 curl http://<admin_ip>:8428/api/v1/status/buildinfo
 curl http://<admin_ip>:9428/select/logsql/stats_query
 ```
 
-确保 `~/.claude/settings.json` 中 OTEL 端点（`http://<admin_ip>:8428/opentelemetry/v1/metrics` 与 `http://<admin_ip>:9428/insert/opentelemetry/v1/logs`）可达。
+确保 `~/.claude/settings.json` 中的 OTEL 端点（`http://<admin_ip>:8428/opentelemetry/v1/metrics` 与 `http://<admin_ip>:9428/insert/opentelemetry/v1/logs`）可达且未被 `claude_env` 覆盖或置为 `null`。
 
 --------
 

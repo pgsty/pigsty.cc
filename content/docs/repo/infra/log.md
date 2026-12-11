@@ -6,11 +6,62 @@ icon: fa-solid fa-clipboard-list
 categories: [参考]
 ---
 
+## 2026-12-11 {.update date="2026-12-11"}
+
+12 月 11 日晚核对了中国和全球镜像的 APT 与 YUM 索引。下表 41 个软件包均已在 x86_64 和 ARM64 上公开，其中 18 个为本批新增。版本栏列上游版本，DEB 和 RPM 的发行修订号可能不同。 [中国 APT](https://repo.pigsty.cc/apt/infra/dists/generic/main/binary-amd64/Packages.gz) · [中国 YUM](https://repo.pigsty.cc/yum/infra/x86_64/repodata/repomd.xml) · [全球 APT](https://repo.pigsty.io/apt/infra/dists/generic/main/binary-amd64/Packages.gz) · [全球 YUM](https://repo.pigsty.io/yum/infra/x86_64/repodata/repomd.xml)
+
+PIG 1.13.0 同日提供独立的 DEB 和 RPM 发布包，新增 Mimus 19 包组和实例管理。 [**1.13.0 发行包**](https://github.com/pgsty/pig/releases/tag/v1.13.0)
+
+| 软件包 | 先前版本 | 公开版本 |
+|:---|:---|:---|
+| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.51.0) | 0.50.0 | 0.51.0 |
+| [claude-code](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) | 2.1.340 | 2.1.345 |
+| [code-server](https://github.com/coder/code-server/releases/tag/v4.150.0) | 4.149.1 | 4.150.0 |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.177.1) | 0.175.0 | 0.177.1 |
+| [crush](https://github.com/charmbracelet/crush/releases/tag/v1.0.0) | 0.105.0 | 1.0.0 |
+| [grafana-victorialogs-ds](https://github.com/VictoriaMetrics/victorialogs-datasource/releases/tag/v0.36.0) | 0.35.0 | 0.36.0 |
+| [lego](https://github.com/go-acme/lego/releases/tag/v5.10.0) | 5.9.0 | 5.10.0 |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.305) | 1.4.301 | 1.4.305 |
+| [pg-hardstorage](https://github.com/cybertec-postgresql/pg_hardstorage/releases/tag/v1.7.2) | 1.7.1 | 1.7.2 |
+| [pgschema](https://github.com/pgplex/pgschema/releases/tag/v2.0.1) | 2.0.0 | 2.0.1 |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.9.1) | 1.8.0 | 1.9.1 |
+| [postgrest](https://github.com/PostgREST/postgrest/releases/tag/v16.8) | 16.7 | 16.8.0 |
+| [rclone](https://github.com/rclone/rclone/releases/tag/v1.76.1) | 1.76.0 | 1.76.1 |
+| [tigerbeetle](https://github.com/tigerbeetle/tigerbeetle/releases/tag/0.18.1) | 0.18.0 | 0.18.1 |
+| [uv](https://github.com/astral-sh/uv/releases/tag/0.13.14) | 0.13.13 | 0.13.14 |
+| [vip-manager](https://github.com/cybertec-postgresql/vip-manager/releases/tag/v5.1.0) | 5.0.0 | 5.1.0 |
+| [bifrost-http](https://github.com/maximhq/bifrost/releases/tag/transports/v2.9.1) | — | 2.9.1 |
+| [cli-proxy-api](https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.20) | — | 8.1.20 |
+| [doggo](https://github.com/mr-karan/doggo/releases/tag/v1.4.2) | — | 1.4.2 |
+| [gh](https://github.com/cli/cli/releases/tag/v2.107.0) | — | 2.107.0 |
+| [grafana-gcx](https://github.com/grafana/gcx/releases/tag/v1.10.0) | — | 1.10.0 |
+| [herdr](https://github.com/herdrdev/herdr/releases/tag/v0.9.5) | — | 0.9.5 |
+| [magpie-cli](https://github.com/yetone/magpie-releases/releases/tag/v0.1.5560) | — | 0.1.5560 |
+| [mcp-grafana](https://github.com/grafana/mcp-grafana/releases/tag/v2.7.0) | — | 2.7.0 |
+| [nexttrace](https://github.com/nxtrace/nexttrace-debs/releases/tag/v1.7.7) | — | 1.7.7 |
+| [obi](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/releases/tag/v1.0.1) | — | 1.0.1 |
+| [packslip](https://github.com/jdx/packslip/releases/tag/v1.12.0) | — | 1.12.0 |
+| [pgfathom](https://github.com/lvcas-dotcom/pgfathom/releases/tag/v0.2.0) | — | 0.2.0 |
+| [pgvector-filterbench](https://github.com/lame13/pgvector-filterbench/releases/tag/v0.1.2) | — | 0.1.2 |
+| [sccache](https://github.com/mozilla/sccache/releases/tag/v0.21.0) | — | 0.21.0 |
+| [squawk](https://github.com/sbdchd/squawk/releases/tag/v2.75.0) | — | 2.75.0 |
+| [sub2api](https://github.com/Wei-Shaw/sub2api/releases/tag/v0.2.28) | — | 0.2.28 |
+| [syft](https://github.com/anchore/syft/releases/tag/v1.57.2) | — | 1.57.2 |
+| [waggle](https://github.com/danielloader/waggle/releases/tag/v0.22.1) | — | 0.22.1 |
+| [pig](https://github.com/pgsty/pig/releases/tag/v1.13.0) | 1.12.2 | 1.13.0 |
+| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.10.0) | 1.9.2 | 1.10.0 |
+| [prometheus](https://github.com/prometheus/prometheus/releases/tag/v3.17.0) | 3.16.0 | 3.17.0 |
+| [victoria-logs](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.56.0) | 1.55.0 | 1.56.0 |
+| [vlagent](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.56.0) | 1.55.0 | 1.56.0 |
+| [vlogscli](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.56.0) | 1.55.0 | 1.56.0 |
+| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.20.0) | 1.19.0 | 1.20.0 |
+{.wide .expand}
+
 ## 2026-12-09
 
 12 月 9 日的 17 项更新已发布至两站的 APT 和 YUM 仓库，覆盖 amd64 和 arm64。 [**APT 索引**](https://repo.pigsty.cc/apt/infra/dists/generic/main/binary-amd64/Packages) · [**YUM 索引**](https://repo.pigsty.cc/yum/infra/x86_64/repodata/repomd.xml)
 
-| 名称                                                                                              |       旧版本       |       新版本        | 备注（amd64、arm64 的 DEB 和 RPM）                                                                                                           |
+| 名称                                                                                              |       旧版本       |       新版本        | 备注                                                                                                                                         |
 | :------------------------------------------------------------------------------------------------ | :----------------: | :-----------------: | :------------------------------------------------------------------------------------------------------------------------------------------- |
 | [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.50.0)                          |       0.49.1       |       0.50.0        | 已入库                                                                                                                       |
 | [barn](https://github.com/pgsty/barn/releases/tag/v1.6.0) | 1.4.0 | 1.6.0 | barn ps 可跨工作目录列出虚拟机。barn nuke 默认删除发现的 Linux 虚拟机及其磁盘。已发布 |

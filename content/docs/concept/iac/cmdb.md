@@ -163,7 +163,7 @@ CREATE TABLE pigsty.host_var (
 
 ### 核心视图
 
-v4.7.0 中，`pigsty.inventory` 会给每个已声明的空组返回 `"hosts": []`。空库返回空的 `all.children` 数组与 `_meta.hostvars` 对象。新 CMDB 初始化时即有此行为。已有 CMDB 请以视图属主先保存回滚 SQL，再执行仅更新视图的迁移，并用 `pig inv cmdb check` 验证。完整的 `files/cmdb.sql` 会重建 `pigsty` 和 `pglog` 模式，只适用于初始化。操作步骤见 [**CMDB 视图迁移说明**](https://github.com/pgsty/pigsty/tree/7390cc171a758ca751d98617768400e226b31028/files/migration/cmdb-inventory)。
+`pigsty.inventory` 会为已声明的空组生成 `"hosts": []`。清单为空时，`all.children` 为空数组，`_meta.hostvars` 为空对象。新建 CMDB 由 `files/cmdb.sql` 创建此视图。更新已有 CMDB 时，请以视图属主保存回滚 SQL，再执行视图迁移并用 `pig inv cmdb check` 验证。完整的初始化脚本会重建 `pigsty` 和 `pglog` 模式。 [**CMDB 视图迁移说明**](https://github.com/pgsty/pigsty/tree/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/migration/cmdb-inventory)
 
 CMDB 提供了一系列视图，用于查询和展示配置数据：
 
@@ -175,7 +175,7 @@ CMDB 提供了一系列视图，用于查询和展示配置数据：
 | `pigsty.group_config` | 分组配置视图，包含主机列表和分组变量 |
 | `pigsty.host_config` | 主机配置视图，合并分组和主机级别变量 |
 | `pigsty.pg_cluster` | PostgreSQL 集群视图 |
-| `pigsty.pg_instance` | PostgreSQL 实例视图 |
+| `pigsty.pg_instance` | 按集群名和主机配置中的 `pg_seq` 生成实例名，`seq` 和 `role` 取自主机配置。`instance` 保留该主机的变量。 |
 | `pigsty.pg_database` | PostgreSQL 数据库定义视图 |
 | `pigsty.pg_users` | PostgreSQL 用户定义视图 |
 | `pigsty.pg_service` | PostgreSQL 服务定义视图 |

@@ -75,7 +75,7 @@ pg-meta:
   parameters:                     # 可选，数据库级参数，通过 ALTER DATABASE SET 设置
     work_mem: '64MB'
     statement_timeout: '30s'
-  pool_auth_user: dbuser_meta     # 可选，连接到此 pgbouncer 数据库的所有连接都将使用此用户进行验证（启用 pgbouncer_auth_query 才有用）
+  pool_auth_user: dbuser_meta     # 可选，指定 PgBouncer 执行 auth_query 的角色
   pool_mode: transaction          # 可选，数据库级别的 pgbouncer 池化模式，默认为 transaction
   pool_size: 50                   # 可选，数据库级别的 pgbouncer 默认池子大小，默认为 50
   pool_reserve: 30                # 可选，数据库级别的 pgbouncer 池子保留空间，默认为 30，当默认池子不够用时，最多再申请这么多条突发连接。

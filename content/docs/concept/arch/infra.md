@@ -65,11 +65,11 @@ infra_portal:
 |:-------------|:-------------------------------------------|:---------|:-------------------|----------------------------------------------------------------|
 | `/`          | [**Nginx**](/docs/infra/)                  | `80/443` | 首页、本地仓库、文件服务       | [`demo.pigsty.cc/zh/`](https://demo.pigsty.cc/zh/)             |
 | `/ui/`       | [**Grafana**](#grafana)                    | `3000`   | Grafana 仪表盘入口      | [`demo.pigsty.cc/ui/`](https://demo.pigsty.cc/ui/)             |
-| `/vmetrics/` | [**VictoriaMetrics**](/docs/infra/)        | `8428`   | 时序数据库 Web UI       | [`demo.pigsty.cc/vmetrics/`](https://demo.pigsty.cc/vmetrics/) |
+| `/vmetrics/` | [**VictoriaMetrics**](/docs/infra/)        | `8428`   | 时序数据库 Web UI       | — |
 | `/vlogs/`    | [**VictoriaLogs**](/docs/infra/)           | `9428`   | 日志数据库 Web UI       | [`demo.pigsty.cc/vlogs/`](https://demo.pigsty.cc/vlogs/)       |
 | `/vtraces/`  | [**VictoriaTraces**](/docs/infra/)         | `10428`  | 链路追踪 Web UI        | [`demo.pigsty.cc/vtraces/`](https://demo.pigsty.cc/vtraces/)   |
 | `/vmalert/`  | [**VMAlert**](/docs/infra/)                | `8880`   | 告警规则管理             | [`demo.pigsty.cc/vmalert/`](https://demo.pigsty.cc/vmalert/)   |
-| `/alertmgr/` | [**AlertManager**](/docs/infra/)           | `9059`   | 告警管理 Web UI        | [`demo.pigsty.cc/alertmgr/`](https://demo.pigsty.cc/alertmgr/) |
+| `/alertmgr/` | [**AlertManager**](/docs/infra/)           | `9059`   | 告警管理 Web UI        | — |
 | `/blackbox/` | [**Blackbox**](/docs/infra/)               | `9115`   | 黑盒探测器              |                                                                |
 {.full-width .wide .expand}
 
@@ -134,19 +134,19 @@ Pigsty 预置了基于 **VictoriaMetrics** / **Logs** / **Traces** 的大量监�
 
 ## VictoriaMetrics
 
-**VictoriaMetrics** 是 Pigsty 的时序数据库，负责拉取并存储所有监控指标。[**在线演示**](https://demo.pigsty.cc/vmetrics/)
+**VictoriaMetrics** 是 Pigsty 的时序数据库，负责拉取并存储所有监控指标。
 
 默认监听 `8428` 端口，挂载于 **Nginx** `/vmetrics` 路径上：
 
 |          IP 访问（替换）           |     域名（HTTP）      | 域名（HTTPS）| 公开演示 |
 |:----------------------:|:-----------:|:---------:|:-----------------------:|:----:|
-| [**`http://10.10.10.10/vmetrics`**](http://10.10.10.10/vmetrics) | [**`http://i.pigsty/vmetrics`**](http://i.pigsty/vmetrics) | [**`https://i.pigsty/vmetrics`**](https://i.pigsty/vmetrics) | [**`https://demo.pigsty.cc/vmetrics`**](https://demo.pigsty.cc/vmetrics)  |
+| [**`http://10.10.10.10/vmetrics`**](http://10.10.10.10/vmetrics) | [**`http://i.pigsty/vmetrics`**](http://i.pigsty/vmetrics) | [**`https://i.pigsty/vmetrics`**](https://i.pigsty/vmetrics) | —  |
 {.full-width}
 
 **VictoriaMetrics** 完全兼容 **Prometheus** API，支持 PromQL 查询、远程读写协议以及 Alertmanager API。
 内置的 **VMUI** 提供即席查询界面，可直接探索指标数据，也可作为 **Grafana** 的数据源使用。
 
-[![vmetrics](/img/pigsty/vmetrics.webp)](https://demo.pigsty.cc/vmetrics/vmui)
+![vmetrics](/img/pigsty/vmetrics.webp)
 
 更多信息请参阅：[**配置：INFRA - VMETRICS**](/docs/infra/param/#vmetrics_enabled)
 
@@ -216,19 +216,19 @@ Pigsty 预置了 PGSQL、NODE、REDIS 等模块的告警规则，覆盖常见故
 
 ## AlertManager
 
-**AlertManager** 负责告警事件的聚合、去重、分组与分发。[**在线演示**](https://demo.pigsty.cc/alertmgr/)
+**AlertManager** 负责告警事件的聚合、去重、分组与分发。
 
 默认监听 `9059` 端口，挂载于 **Nginx** `/alertmgr` 路径上：
 
 |          IP 访问（替换）           |     域名（HTTP）      | 域名（HTTPS）| 公开演示 |
 |:----------------------:|:-----------:|:---------:|:-----------------------:|:----:|
-| [**`http://10.10.10.10/alertmgr`**](http://10.10.10.10/alertmgr) | [**`http://i.pigsty/alertmgr`**](http://i.pigsty/alertmgr) | [**`https://i.pigsty/alertmgr`**](https://i.pigsty/alertmgr) | [**`https://demo.pigsty.cc/alertmgr`**](https://demo.pigsty.cc/alertmgr)  |
+| [**`http://10.10.10.10/alertmgr`**](http://10.10.10.10/alertmgr) | [**`http://i.pigsty/alertmgr`**](http://i.pigsty/alertmgr) | [**`https://i.pigsty/alertmgr`**](https://i.pigsty/alertmgr) | —  |
 {.full-width}
 
 **AlertManager** 支持多种通知渠道：邮件、Webhook、Slack、PagerDuty、企业微信等。
 通过配置告警路由规则，可实现按严重程度、模块类型进行差异化分发，支持静默、抑制等高级功能。
 
-[![alertmanager](/img/pigsty/alertmanager.webp)](https://demo.pigsty.cc/alertmgr/)
+![alertmanager](/img/pigsty/alertmanager.webp)
 
 更多信息请参阅：[**配置：INFRA - AlertManager**](/docs/infra/param/#alertmanager_enabled)
 

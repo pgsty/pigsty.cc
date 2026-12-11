@@ -16,9 +16,9 @@ categories: [参考]
 
 项目地址：[https://github.com/Vonng/isd](https://github.com/Vonng/isd)
 
-在线 Demo 地址：[https://demo.pigsty.cc/d/isd-overview](https://demo.pigsty.cc/d/isd-overview)
+[**Grafana 仪表盘定义**](https://github.com/Vonng/isd/blob/main/ui/isd/isd-overview.json)
 
-[![isd-overview.jpg](/img/docs/app/isd-overview.jpg)](https://demo.pigsty.cc/d/isd-overview)
+[![isd-overview.jpg](/img/docs/app/isd-overview.jpg)](https://github.com/Vonng/isd/blob/main/ui/isd/isd-overview.json)
 
 
 ## 快速上手

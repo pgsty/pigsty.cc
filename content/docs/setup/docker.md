@@ -17,11 +17,11 @@ Pigsty 旨在运行于原生 Linux 系统上，但也可以在带有 systemd 的
 
 ## 快速开始
 
-按 [**手动安装**](/docs/deploy/install/#source-v47) 中的 Git 方式克隆 Pigsty，再进入 `docker/` 构建镜像。`make build` 通过 Git 枚举要打包的文件，需要完整的 Git 工作树。Dockerfile 默认安装 PIG 1.12.2（由 `PIG_VERSION` 指定）。macOS 构建还需要 GNU tar（`gtar`）。
+按 [**手动安装**](/docs/deploy/install/#source-v47) 的 Git 方式克隆 Pigsty，再进入 `docker/`。`make source` 从 Git 工作树打包源码，macOS 构建需要 GNU tar（`gtar`）。公开 Dockerfile 和 Makefile 中的 `PIG_VERSION` 默认为 `1.12.0`。Dockerfile 从 APT 安装指定版本，下例选择仓库中已发布的 `1.13.0`。 [**构建参数**](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/docker/Makefile#L47) · [**PIG 安装步骤**](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/docker/Dockerfile#L101-L106)
 
 ```bash
 cd ~/pigsty/docker
-make build
+make build PIG_VERSION=1.13.0
 make launch
 ```
 
@@ -75,9 +75,7 @@ make pass | grep -E 'grafana_admin_password|pg_admin_password'
 
 Pigsty 提供开箱即用的 Docker 镜像，发布在 [**Docker Hub**](https://hub.docker.com/r/pgsty/pigsty)。
 
-| 镜像             | 拉取大小   | 解压大小  | 内容                                               |
-|:---------------|:-------|:------|:-------------------------------------------------|
-| `pgsty/pigsty` | ~500MB | 1.3GB | Debian 13.8 + systemd + SSH + pig CLI + Ansible |
+下载大小随标签和架构而异。要查看本地镜像大小，可运行 `docker image inspect pgsty/pigsty:v4.7.0 --format '{{.Size}}'`，单位为字节。
 
 - 同时支持 **amd64**（x86_64）和 **arm64**（Apple Silicon、AWS Graviton）架构
 - v4.7.0 源码的本地构建标签默认为 `v4.7.0`。拉取已发布镜像时请使用 Docker Hub 上已有的标签。
@@ -113,7 +111,7 @@ make exec            # 进入容器
 
 ```bash
 cd ~/pigsty/docker
-make build           # 本地构建镜像
+make build PIG_VERSION=1.13.0           # 本地构建镜像
 make launch          # 启动容器 + 生成配置 + 执行部署
 ```
 
@@ -187,9 +185,9 @@ make pass         # 查看配置中的密码
 
 ```bash
 make source       # 将当前 Git 检出源码打包为 pigsty.tgz
-make build        # 本地构建镜像（自动依赖 make source）
-make buildnc      # 不使用缓存构建镜像（自动依赖 make source）
-make push         # 构建并推送多架构镜像（自动依赖 make source）
+make build PIG_VERSION=1.13.0        # 本地构建镜像（自动依赖 make source）
+make buildnc PIG_VERSION=1.13.0      # 不使用缓存构建镜像（自动依赖 make source）
+make push PIG_VERSION=1.13.0         # 构建并推送多架构镜像（自动依赖 make source）
 ```
 
 若不通过 `Makefile` 而直接手动执行 `docker build`，请务必先执行 `make source` 在 `docker/` 目录下生成构建所需的 `pigsty.tgz` 源码归档。

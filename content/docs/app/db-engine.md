@@ -12,8 +12,8 @@ categories: [参考]
 
 ## 概览
 
-GitHub 仓库地址：[https://github.com/Vonng/pigsty-app/tree/master/db](https://github.com/Vonng/pigsty-app/tree/master/db)
+GitHub 仓库地址：[https://github.com/Vonng/pigsty-app/tree/master/dbeng](https://github.com/Vonng/pigsty-app/tree/master/dbeng)
 
-在线 Demo 地址：[https://demo.pigsty.cc/d/db-engine](https://demo.pigsty.cc/d/db-engine)
+[**Grafana 仪表盘定义**](https://github.com/Vonng/pigsty-app/blob/master/dbeng/ui/app/dbeng-overview.json)
 
-[![数据库引擎监控仪表盘](/img/docs/app/db-engine.jpg)](https://demo.pigsty.cc/d/db-engine)
+[![数据库引擎监控仪表盘](/img/docs/app/db-engine.jpg)](https://github.com/Vonng/pigsty-app/blob/master/dbeng/ui/app/dbeng-overview.json)

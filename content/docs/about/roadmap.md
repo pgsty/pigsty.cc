@@ -43,7 +43,7 @@ Pigsty 通常每年计划 4 - 6 个小版本，完整发布历史请参考 [**�
 
 ## 扩展插件与软件包
 
-关于扩展支持的路线图，可以在这里找到：https://pgext.cloud/e/roadmap
+已支持的平台与 PostgreSQL 版本列在 [**扩展矩阵**](https://pgext.cloud/matrix) 中。可在 [**PGEXT 议题**](https://github.com/pgsty/pgext/issues) 中提出缺失扩展或软件包的需求。
 
 
 ### 考虑纳入

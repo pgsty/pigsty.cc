@@ -51,12 +51,10 @@ sudo usermod -aG admin <username>
 
 **过了一会儿失败**：这可能是由于源实例数据损坏。查看 PGSQL FAQ：如何在数据损坏时创建副本？
 
-**过了很长时间再超时**：如果 `wait for postgres replica` 任务耗时 30 分钟或更长时间并由于超时而失败，这对于大型集群（例如，1TB+，可能需要几小时创建一个副本）是很常见的。
-
-在这种情况下，底层创建副本的过程仍在进行。你可以使用 `pg list <cls>` 检查集群状态并等待副本赶上主节点。然后使用以下命令继续以下任务，完成完整的从库初始化：
+**等待从库超时。** `wait for patroni replica` 最多等待 30 秒，探测 Patroni 端口。随后的 `wait for postgres replica` 最多等待 86400 秒（24 小时），探测 PostgreSQL 端口。大型集群的基础备份可能需数小时。检查 Patroni 日志和 `pg list <cls>`，确认复制仍在进行。等目标从库可连接并追上主库后，在管理节点执行剩余任务。将下例中的 `10.10.10.12` 换成该从库的清单地址。
 
 ```bash
-./pgsql.yml -t pg_hba,pg_reload,pg_backup,pgbouncer,pg_vip,pg_dns,pg_service,pg_exporter,pg_register -l <problematic_replica>
+./pgsql.yml -t pg_file,pg_hba,pg_param,pg_reload,patroni_reload,pg_patroni,pg_backup,pg_crontab,pg_access,monitor -l 10.10.10.12
 ```
 
 
@@ -102,7 +100,7 @@ sudo usermod -aG admin <username>
 
 如果磁盘写满了，连 Shell 命令都无法执行，`rm -rf /pg/dummy` 可以释放一些救命空间。
 
-默认情况下，[`pg_dummy_filesize`](/docs/pgsql/param#pg_dummy_filesize) 设置为 `64MB`。在生产环境中，建议将其增加到 `8GB` 或更大。
+用于应急释放磁盘空间的 [`pg_dummy_filesize`](/docs/pgsql/param#pg_dummy_filesize) 默认为 `64MiB`。可根据磁盘容量与应急空间需求调整，例如设为 `8GiB`。
 
 它将被放置在 PGSQL 主数据磁盘上的 `/pg/dummy` 路径下。你可以删除该文件以释放一些紧急空间：
 

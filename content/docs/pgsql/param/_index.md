@@ -260,7 +260,7 @@ categories: [参考]
 ```yaml
 # pg_cluster:           #CLUSTER  # pgsql 集群名称，必需的标识参数
 # pg_seq: 0             #INSTANCE # pgsql 实例序列号，必需的标识参数
-# pg_role: replica      #INSTANCE # pgsql 角色，必需的，可以是 primary,replica,offline
+# pg_role: replica      #INSTANCE # 必填，可选 primary、replica、standby、offline、delayed
 # pg_instances: {}      #INSTANCE # 在节点上定义多个 pg 实例，使用 `{port:ins_vars}` 格式
 # pg_upstream:          #INSTANCE # 备用集群或级联副本的 repl 上游 ip 地址
 # pg_shard:             #CLUSTER  # pgsql 分片名称，分片集群的可选标识
@@ -609,7 +609,7 @@ PostgreSQL 业务数据库列表，需要在 PG 集群层面进行定义。默�
   parameters:                     # 可选，数据库级参数，通过 ALTER DATABASE SET 设置
     work_mem: '64MB'
     statement_timeout: '30s'
-  pool_auth_user: dbuser_meta     # 可选，连接到此 pgbouncer 数据库的所有连接都将使用此用户进行验证（启用 pgbouncer_auth_query 才有用）
+  pool_auth_user: dbuser_meta     # 可选，指定 PgBouncer 执行 auth_query 的角色
   pool_mode: transaction          # 可选，数据库级别的 pgbouncer 池化模式，默认为 transaction
   pool_size: 50                   # 可选，数据库级别的 pgbouncer 默认池子大小，默认为 50
   pool_reserve: 30                # 可选，数据库级别的 pgbouncer 池子保留空间，默认为 30，当默认池子不够用时，最多再申请这么多条突发连接
@@ -646,7 +646,7 @@ PostgreSQL 服务列表，需要在 PG 集群层面进行定义。默认值为�
   check: /sync                    # 可选，健康检查 URL 路径，默认为 /，这里使用 Patroni API：/sync ，只有同步备库和主库才会返回 200 健康状态码
   maxconn: 5000                   # 可选，允许的前端连接最大数，默认为5000
   balance: roundrobin             # 可选，haproxy 负载均衡算法（默认为 roundrobin，其他选项：leastconn）
-  #options: 'inter 3s fastinter 1s downinter 5s rise 3 fall 3 on-marked-down shutdown-sessions slowstart 30s maxconn 3000 maxqueue 128 weight 100'
+  #options: 'inter 2s fastinter 1s downinter 2s rise 3 fall 3 on-marked-down shutdown-sessions slowstart 30s maxconn 3000 maxqueue 128 weight 100'
   # 注意：健康检查相关参数（inter, fastinter, downinter, rise, fall）现在由 pg_rto_plan 统一控制
   # 默认 norm 模式参数：inter 2s fastinter 1s downinter 2s rise 3 fall 3
 ```
@@ -1317,11 +1317,9 @@ Patroni REST API 密码，默认为 `Patroni.API`。
 
 ### `pg_parameters`
 
-参数名称： `pg_parameters`， 类型： `dict`， 层次：`G/C/I`
+参数名称： `pg_parameters`， 类型： `dict`， 层次：`C`
 
-可用于指定并管理 `postgresql.auto.conf` 中的配置参数。
-
-当集群所有实例完成初始化后，`pg_param` 任务将会把本字典中的 key / value 键值对依次覆盖写入 `/pg/data/postgresql.auto.conf` 中。
+`pg_param` 用清单中的键值重写 `/pg/data/postgresql.auto.conf`。监听地址由 [`pg_listen`](#pg_listen) 管理。列表值按原样写入文件，逗号和引号的写法见 [**实例级参数示例**](/docs/pgsql/config/param/)。
 
 > 注意：请不要手工修改该配置文件，或通过 `ALTER SYSTEM` 修改集群配置参数，修改会在下一次配置同步时被覆盖。
 
@@ -1932,7 +1930,7 @@ pg_default_extensions: # default extensions to be created
   - { name: pg_repack }
 ```
 
-列表中的 `pg_repack` 是第三方扩展，其余均由 PostgreSQL Contrib 提供。IvorySQL 6.0（PG19）的默认列表省略 `pg_repack`，可以使用 PG19 的原生 `REPACK` 命令。
+`pg_repack` 是第三方扩展。`pg_mode: ivory` 且 `pg_version` 大于等于 19 时，默认清单省略该扩展，使用内核自带的 `REPACK`。
 
 监控相关的扩展默认安装在 `monitor` 模式中，该模式由 [`pg_default_schemas`](#pg_default_schemas) 创建。
 
@@ -2286,7 +2284,7 @@ Pgbouncer 连接池池化模式：`transaction`,`session`,`statement`，默认�
 
 - `session`：会话级池化，具有最佳的功能兼容性。
 - `transaction`：事务级池化，具有更好的性能（许多小连接），可能会破坏某些会话级特性，如 `NOTIFY/LISTEN` 等...
-- `statements`：语句级池化，用于简单的只读查询。
+- `statement`：每条语句完成后归还服务端连接。此模式禁止跨多条语句的事务。
 
 如果您的应用出现功能兼容性问题，可以考虑修改此参数为 `session`。
 
