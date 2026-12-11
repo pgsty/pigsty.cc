@@ -12,6 +12,8 @@ categories: [参考]
 
 ## 最近新闻
 
+v4.7.0 的开发进展见 [发布注记](/docs/about/release/#v470)。公开预发布标签为 [`v4.7.0-b1`](https://github.com/pgsty/pigsty/tree/v4.7.0-b1)。
+
 - **2026-11-13**：**Pigsty v4.6.0 正式发布！625 个扩展，VAULT 密钥管理模块，MySQL 8.4 原生高可用重构**
   - 发布博客：[**Pigsty v4.6 发布文章**](/blog/pigsty/v4.6)
   - 发布说明：[**v4.6.0**](/docs/about/release#v460)

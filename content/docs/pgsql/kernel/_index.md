@@ -120,7 +120,7 @@ Citus 按分布键把表拆到多个 PostgreSQL 工作节点。以租户 ID 作�
 
 ### Mimus {#about-mimus}
 
-Mimus 把多个协议入口接到同一个 PG19 实例。 [**Mimus 中文手册**](https://mimus.pgsty.com/zh/docs/)
+Mimus 把多个协议入口接到同一个 PG19 实例。Pigsty 的示例组合使用 `pg_mysql` 和 `pg_tde`，让 MySQL 客户端建一张加密表，再用 PostgreSQL 客户端读取同一份数据。模板所需的扩展包和启用方式见配置指南。 [**Mimus 部署指南**](/docs/pgsql/kernel/mimus/) · [**配置示例**](/docs/conf/mimus/) · [**Mimus 中文手册**](https://mimus.pgsty.com/zh/docs/)
 
 ### Babelfish {#about-babelfish}
 

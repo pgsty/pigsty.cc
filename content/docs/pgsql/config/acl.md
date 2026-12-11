@@ -111,7 +111,7 @@ pg_default_privileges:
 
 额外提示：
 
-- 初始化模板与建库模板会固定撤销 `PUBLIC` 在数据库和 `public` schema 上的 `CREATE` 权限，并将其授予 `dbrole_admin`；该行为不由参数控制。
+- 初始化模板撤销 `PUBLIC` 在 `public` schema 上的 `CREATE` 权限。对清单中创建的数据库，`pg-db.sql` 还会撤销 `PUBLIC` 在数据库和 `public` schema 上的 `CREATE`，并将两项权限授予 `dbrole_admin`。
 - `pg_default_schemas` 和 `pg_default_extensions` 控制在 `template1/postgres` 中预创建的 schema/扩展，通常用于监控对象（`monitor` schema、`pg_stat_statements` 等）。
 
 

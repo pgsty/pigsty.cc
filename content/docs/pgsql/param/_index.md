@@ -47,7 +47,7 @@ categories: [参考]
 
 | 参数                                      |    类型    | 级别  | 说明                                                          |
 |:----------------------------------------|:--------:|:---:|:------------------------------------------------------------|
-| [`pg_mode`](#pg_mode)                   |  `enum`  | `C` | pgsql 集群模式：pgsql,citus,mssql,mysql,ivory,pgtde,polar,gpsql,agens,oriole,pgedge |
+| [`pg_mode`](#pg_mode)                   |  `enum`  | `C` | pgsql 集群模式：pgsql,citus,mssql,mysql,ivory,pgtde,polar,gpsql,agens,oriole,pgedge,mimus |
 | [`pg_cluster`](#pg_cluster)             | `string` | `C` | pgsql 集群名称，必选身份参数                                           |
 | [`pg_seq`](#pg_seq)                     |  `int`   | `I` | pgsql 实例号，必选身份参数                                            |
 | [`pg_role`](#pg_role)                   |  `enum`  | `I` | pgsql 实例角色，必选身份参数，可为 primary、replica、standby、offline、delayed |
@@ -123,7 +123,7 @@ categories: [参考]
 | [`patroni_username`](#patroni_username)             | `username` |  `C`  | patroni restapi 用户名，默认为 `postgres`                    |
 | [`patroni_password`](#patroni_password)             | `password` |  `C`  | patroni restapi 密码，默认为 `Patroni.API`                  |
 | [`pg_primary_db`](#pg_primary_db)                   |  `string`  |  `C`  | 指定集群中首要使用的数据库名，Citus 等模式会用到，默认为 `postgres`            |
-| [`pg_parameters`](#pg_parameters)                   |   `dict`   |  `C`  | 覆盖 postgresql.auto.conf 中的 PostgreSQL 参数              |
+| [`pg_parameters`](#pg_parameters)                   |   `dict`   |  `G/C/I`  | 覆盖 postgresql.auto.conf 中的 PostgreSQL 参数              |
 | [`pg_files`](#pg_files)                             |  `path[]`  |  `C`  | 拷贝至 PGDATA 目录中的额外文件列表 (例如许可证文件)                       |
 | [`pg_conf`](#pg_conf)                               |   `enum`   |  `C`  | 配置模板：oltp,olap,crit,tiny，默认为 `oltp.yml`               |
 | [`pg_max_conn`](#pg_max_conn)                       | `int\|string` |  `C`  | postgres 最大连接数，`auto` 将使用推荐值                          |
@@ -322,6 +322,7 @@ PostgreSQL 集群模式，默认值为 `pgsql`，即标准的 PostgreSQL 集群�
 - `agens`：AgensGraph 图数据库内核
 - `oriole`：OrioleDB 存储引擎内核
 - `pgedge`：pgEdge 分布式复制内核
+- `mimus`：Mimus 19 内核，需要 `pg_version: 19`
 
 `pg_shard` 与 `pg_group` 分别有 `pg_cluster` 和 `0` 作为默认值；当 `pg_mode` 设置为 `citus` 或 `gpsql` 并包含多个物理集群时，应显式设置这两个参数来定义水平分片集群的身份。
 
@@ -888,7 +889,7 @@ PostgreSQL 使用的操作系统 dbsu 用户名， 默认为 `postgres`，改这
 - `all`：完全的 `sudo` 权限，需要密码。
 - `nopass`：不需要密码的完全 `sudo` 权限（不推荐）。
 
-- 默认值为 `limit`，只允许执行 `sudo systemctl <start|stop|status|reload|restart> <postgres|patroni|pgbouncer|...>`。
+- 默认的 `limit` 允许 `postgres` 组对指定服务执行 `systemctl start|stop|status|reload|restart` 和 `journalctl -u`，另允许重载 HAProxy、加载 `softdog` 和设置 `/dev/watchdog` 的属主。
 
 
 
@@ -1268,7 +1269,7 @@ patroni 看门狗模式：`automatic`，`required`，`off`，默认值为 `off`�
 
 默认值为 `off`，您不应该在 Infra 节点 启用看门狗，数据一致性优先于可用性的关键系统，特别是与钱有关的业务集群可以考虑打开此选项。
 
-> **注意**：当使用 [`pg_conf`](#pg_conf) = `crit` 配置模板时，`off` 会被自动提升为 `automatic`，以确保关键业务系统的数据一致性。
+`crit.yml` 会将 `off` 渲染为 `automatic`。此模式仅在 Patroni 能打开看门狗设备时启用保护。
 
 请注意，如果您的所有访问流量都使用 HAproxy 健康检查 [**服务接入**](/docs/pgsql/service/#接入服务)，正常是不存在脑裂风险的。
 
@@ -1317,9 +1318,9 @@ Patroni REST API 密码，默认为 `Patroni.API`。
 
 ### `pg_parameters`
 
-参数名称： `pg_parameters`， 类型： `dict`， 层次：`C`
+参数名称： `pg_parameters`， 类型： `dict`， 层次：`G/C/I`
 
-`pg_param` 用清单中的键值重写 `/pg/data/postgresql.auto.conf`。监听地址由 [`pg_listen`](#pg_listen) 管理。列表值按原样写入文件，逗号和引号的写法见 [**实例级参数示例**](/docs/pgsql/config/param/)。
+`pg_param` 将实例的有效参数写入 `/pg/data/postgresql.auto.conf`。`pg_parameters` 可在全局、组或主机层定义，值为键值映射，各项使用标量，`null` 项跳过。监听地址由 [`pg_listen`](#pg_listen) 管理。列表参数的引号取决于源码中使用的模板。 [**实例级参数示例**](/docs/pgsql/config/param/)
 
 > 注意：请不要手工修改该配置文件，或通过 `ALTER SYSTEM` 修改集群配置参数，修改会在下一次配置同步时被覆盖。
 
@@ -1930,7 +1931,7 @@ pg_default_extensions: # default extensions to be created
   - { name: pg_repack }
 ```
 
-`pg_repack` 是第三方扩展。`pg_mode: ivory` 且 `pg_version` 大于等于 19 时，默认清单省略该扩展，使用内核自带的 `REPACK`。
+`pg_repack` 是第三方扩展。`pg_mode` 为 `ivory` 或 `mimus` 且 `pg_version` 大于等于 19 时，默认清单省略该扩展，使用内核自带的 `REPACK`。
 
 监控相关的扩展默认安装在 `monitor` 模式中，该模式由 [`pg_default_schemas`](#pg_default_schemas) 创建。
 

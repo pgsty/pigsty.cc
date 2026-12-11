@@ -30,7 +30,7 @@ all:
 
 > 效果：Ansible 在安装阶段会拉取与 `pg_version=18` 对应的包，将扩展预装到系统中，随后数据库初始化脚本即可直接 `CREATE EXTENSION`。
 
-扩展的可用性取决于大版本、发行版与架构。EL8 的原生包覆盖 PG15–18，其余支持平台覆盖 PG15–19。旧清单仍可向 `configure` 传入 `-v 14`，但 v4.7.0 不再维护 PG14 包组。请按 [**扩展矩阵**](https://pgext.cloud/matrix) 选择包。
+扩展的可用性取决于大版本、发行版与架构。EL8 的原生包覆盖 PG15–18，其余支持平台覆盖 PG15–19。在这些平台上，`configure` 正常探测到操作系统时会拒绝原生 PG14。请按 [**扩展矩阵**](https://pgext.cloud/matrix) 选择包。
 
 
 ----------------
@@ -52,6 +52,7 @@ all:
 | `oriole` | OrioleDB 存储引擎                           |
 | `agens`  | AgensGraph 图数据库内核                       |
 | `pgedge` | pgEdge 分布式复制内核                          |
+| `mimus`  | Mimus 19 内核，使用 `/usr/mimus-19`            |
 {.full-width .wide .expand}
 
 `pg_mode` 决定二进制路径、Patroni 集成方式及部分内核特定逻辑；它本身不会自动替你补齐所有软件包、扩展与业务数据库。实际部署时应使用匹配的 `conf/*.yml` 配置模板，或显式配置 `pg_packages`、`pg_extensions`、`pg_libs` 与 `pg_databases`。以下是一个精简的 Citus 示例：

@@ -34,7 +34,7 @@ cp conf/build/oss.yml pigsty.yml
 
 ## 配置内容
 
-源文件地址：[`pigsty/conf/build/oss.yml`](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/conf/build/oss.yml)
+源文件地址：[`pigsty/conf/build/oss.yml`](https://github.com/pgsty/pigsty/blob/main/conf/build/oss.yml)
 
 {{< include file="yaml/build/oss.yml" code=true lang="yaml" >}}
 

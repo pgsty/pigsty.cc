@@ -359,6 +359,7 @@ conf/ → conf/ha/ → conf/fork/ → conf/app/ → conf/demo/ → conf/build/
 
 |     模板     | 说明                                 |
 |:----------:|:-----------------------------------|
+|  `mimus`   | Mimus：PG 19 + MySQL 协议 + `pg_tde` 透明加密 |
 |  `ivory`   | IvorySQL：Oracle 兼容 PostgreSQL      |
 |  `mssql`   | Babelfish：SQL Server 兼容 PostgreSQL |
 |  `polar`   | PolarDB：阿里云开源分布式 PostgreSQL        |

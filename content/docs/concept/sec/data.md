@@ -76,7 +76,7 @@ pgbackrest_repo:
 **传输加密**。备份上传 Silo 或外部 S3 服务时走 HTTPS，PostgreSQL 客户端与流复制可以通过 HBA 强制 SSL。客户端还应验证服务端证书，详见 [**加密通信**](/docs/concept/sec/ca#客户端验证服务端)。
 
 **静态加密**。PostgreSQL 上游内核目前没有通用的内置透明数据加密（TDE），Pigsty 提供两条现实路径：
-使用 Percona PostgreSQL 内核的 `pg_tde` 扩展实现表级透明加密（参见 [**pgtde 配置模板**](/docs/conf/pgtde)）；
+使用 Percona PostgreSQL（[**`pgtde`**](/docs/conf/pgtde)）或 Mimus 19（[**`mimus`**](/docs/conf/mimus)）内核的 `pg_tde` 扩展实现表级透明加密；
 或使用 `pgsodium`、`pgcrypto`、`anonymizer` 等 [**安全扩展**](/ext/cate/sec/) 在列级实现加密与脱敏 —— safe 模板已预装这一类扩展。
 此外，全盘加密（LUKS、dm-crypt）在操作系统层解决介质被盗问题，与数据库层方案互补。
 

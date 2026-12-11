@@ -68,7 +68,7 @@ Pigsty 提供了八个 <span class="text-secondary"><b>扩展</b></span> 功能�
 以下模块与 PostgreSQL 生态紧密相关，属于可选内核兼容层或实验性能力，不计入上述 12 个核心与扩展模块：
 
 - [**`SUPABASE`**](/docs/pgsql/kernel/supabase)、[**`DUCKDB`**](/docs/pilot/duckdb)：外围生态整合能力。
-- [**`MSSQL`**](/docs/pgsql/kernel/babelfish)、[**`IVORY`**](/docs/pgsql/kernel/ivorysql)、[**`POLAR`**](/docs/pgsql/kernel/polardb)、[**`CITUS`**](/docs/pgsql/kernel/citus)、[**`CLOUDBERRY`**](/docs/pgsql/kernel/cloudberry)、[**`PGEDGE`**](/docs/pgsql/kernel/pgedge)：内核替代、分布式与 MPP 形态。
-- [**`MYSQL` 兼容内核（OpenHalo）**](/docs/pgsql/kernel/openhalo)、[**`ORIOLE`**](/docs/pgsql/kernel/orioledb)、[**`PGTDE`**](/docs/pgsql/kernel/percona)、[**`AGENS`**](/docs/pgsql/kernel/agensgraph)：协议兼容、存储引擎、透明加密与图数据库内核。这里的 `pg_mode: mysql` 是基于 PostgreSQL 的 OpenHalo 兼容内核，不同于独立的 [**`MYSQL`**](/docs/mysql/) 原生 MySQL 8.4 模块。
+- [**`MIMUS`**](/docs/pgsql/kernel/mimus)、[**`MSSQL`**](/docs/pgsql/kernel/babelfish)、[**`IVORY`**](/docs/pgsql/kernel/ivorysql)、[**`POLAR`**](/docs/pgsql/kernel/polardb)、[**`CITUS`**](/docs/pgsql/kernel/citus)、[**`CLOUDBERRY`**](/docs/pgsql/kernel/cloudberry)、[**`PGEDGE`**](/docs/pgsql/kernel/pgedge)：内核替代、分布式与 MPP 形态。
+- [**`MYSQL` 兼容内核（OpenHalo）**](/docs/pgsql/kernel/openhalo)、[**`DOCUMENTDB`**](/docs/pgsql/kernel/documentdb)、[**`ORIOLE`**](/docs/pgsql/kernel/orioledb)、[**`PGTDE`**](/docs/pgsql/kernel/percona)、[**`AGENS`**](/docs/pgsql/kernel/agensgraph)：协议兼容、文档数据库、存储引擎、透明加密与图数据库内核。这里的 `pg_mode: mysql` 是基于 PostgreSQL 的 OpenHalo 兼容内核，不同于独立的 [**`MYSQL`**](/docs/mysql/) 原生 MySQL 8.4 模块。
 - [**`GREENPLUM`**](/docs/pgsql/kernel/greenplum)、[**`NEON`**](/docs/pgsql/kernel/neon)：保留历史文档，不再作为默认开放能力。
 - [**`KUBE`**](/docs/pilot/kube/)、[**`VICTORIA`**](/blog/db/victoria-stack/)、[**`JUPYTER`**](/docs/app/jupyter/)：其他试点模块，当前不对外开放使用。

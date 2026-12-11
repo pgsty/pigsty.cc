@@ -65,6 +65,9 @@ Pigsty 默认启用 `expire-auto`，每次备份完成后自动执行过期清�
 PostgreSQL 的 `archive_command` 在每个 WAL 段写满（或 `archive_timeout` 超时）后触发，
 Pigsty 将其配置为 [**`archive-push`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/archive-push/)，把 WAL 推入仓库；
 恢复时则由 `restore_command` 调用 [**`archive-get`**](https://doc.pg.center/pgbackrest/zh/v2.60/command/archive-get/) 按需拉取。
+
+新建普通主从集群时，若启用 pgBackRest、`pgbackrest_method` 非 `local`，且清单主库未定义 `pg_upstream`，四套内置 Patroni 模板会在 `bootstrap.dcs.postgresql.recovery_conf` 中写入 `restore_command`。从库可用 `archive-get` 从同一 stanza 补取缺失的 WAL，各成员须能访问同一仓库。已有集群要启用此行为，需在 Patroni DCS 中更新 `postgresql.recovery_conf.restore_command`。
+
 Pigsty 启用了异步归档（`archive-async=y`），经由 `/pg/spool` 假脱机目录批量推送，避免归档拖慢主库。
 
 ### 时间线：分叉的历史

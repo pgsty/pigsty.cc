@@ -876,7 +876,7 @@ categories: [参考]
 
 v4.7.0 在数据库节点使用 `pg_monitor` 角色，PostgreSQL 模板包含 **73 项**，PgBouncer 模板包含 **13 项**。监控远程 PostgreSQL 或 RDS 时，INFRA 节点使用 `pg_exporters` 角色的独立模板，共 **84 项**，保留旧版 PostgreSQL 的查询分支。同名指标可有多种查询，各实例根据版本、主备角色、扩展、权限和 `skip` 设置选择执行。
 
-表中链接定位到对应模板的 SQL 定义。值字段数只计输出数值的列，排除 `LABEL` 和 `DISCARD`。
+表中的行号固定到已核对的源码提交，以便直接定位每个采集器的 SQL 定义。值字段数只计输出数值的列，排除 `LABEL` 和 `DISCARD`。
 
 ### 本机 PostgreSQL
 
@@ -959,7 +959,7 @@ v4.7.0 在数据库节点使用 `pg_monitor` 角色，PostgreSQL 模板包含 **
 
 ### 远程 PostgreSQL
 
-下表列出远程模板独有的配置项。远程模板的版本下界和探测查询也可能与本机不同，接入已有数据库前请核对 [**远程采集模板**](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/roles/pg_exporters/templates/pg_exporter.yml) 与 [**监控用户权限**](/docs/pgsql/monitor/#监控用户)。
+下表列出远程模板独有的配置项。远程模板的版本下界和探测查询也可能与本机不同，接入已有数据库前请核对 [**远程采集模板**](https://github.com/pgsty/pigsty/blob/main/roles/pg_exporters/templates/pg_exporter.yml) 与 [**监控用户权限**](/docs/pgsql/monitor/#监控用户)。
 
 | 采集器配置 | 指标空间 | 最低版本（含） | 版本上界（不含） | `tags` | 值字段数 |
 |:---|:---|:---|:---|:---|---:|

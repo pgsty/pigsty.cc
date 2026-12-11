@@ -13,7 +13,7 @@ categories: [任务, 概念]
 
 首先判断另外两台服务器的情况，如果短时间内可以拉起，优先选择拉起另外两台服务。否则进入 **紧急止血流程**
 
-**紧急止血流程假设您的管理节点故障**，只有单台普通数据库节点存活，在这种情况下，最快的恢复操作流程为：
+本例假设管理节点 `10.10.10.10` 和另一成员 `10.10.10.11` 故障，只有从库 `10.10.10.12` 存活。手工提升前，先隔离另外两台主机，确认旧主库无法接受写入，并保持隔离直到逐台重入。检查幸存从库已重放的位置，确认可以接受尚未复制过来的事务丢失后，再执行以下步骤。
 
 - 调整 HAProxy 配置，将流量指向主库。
 - 关闭 Patroni，手动提升 PostgreSQL 从库为主库。
@@ -44,11 +44,11 @@ listen pg-meta-primary
     #http-check expect status 200                 # <---- remove this
 
     default-server inter 2s fastinter 1s downinter 2s rise 3 fall 3 on-marked-down shutdown-sessions slowstart 30s maxconn 3000 maxqueue 128 weight 100
-    server pg-meta-1 10.10.10.10:6432 weight 100 # <---- 移除 check port 8008，避免停掉 Patroni 后健康检查立刻失败
+    server pg-meta-3 10.10.10.12:6432 weight 100 # <---- 移除 check port 8008，避免停掉 Patroni 后健康检查立刻失败
 
     # 注释掉其他两台故障的机器
     #server pg-meta-2 10.10.10.11:6432 check port 8008 weight 100 <---- comment this
-    #server pg-meta-3 10.10.10.12:6432 check port 8008 weight 100 <---- comment this
+    #server pg-meta-1 10.10.10.10:6432 check port 8008 weight 100 <---- comment this
 ```
 
 配置调整完成后，先不着急执行 `systemctl reload haproxy` 重载生效，等待后续主库提升后一起执行。
@@ -59,35 +59,40 @@ listen pg-meta-primary
 
 ## 手工提升备库
 
-登陆目标服务器，切换至 dbsu 用户，执行 `CHECKPOINT` 刷盘后，关闭 Patroni，重启 PostgreSQL 并执行 Promote。
+以下命令在幸存的从库上执行，使用默认数据目录 `/pg/data`。停止 Patroni 后检查 PostgreSQL 状态。如果实例已停止，先确认原数据目录中有 `standby.signal`，再执行启动命令。
 
 ```bash
-sudo su - postgres                     # 切换到数据库 dbsu 用户
-psql -c 'checkpoint; checkpoint;'      # 两次 Checkpoint 刷脏页，避免PG后重启耗时过久
-sudo systemctl stop patroni            # 关闭 Patroni
-pg-restart                             # 重新拉起 PostgreSQL
-pg-promote                             # 将 PostgreSQL 从库提升为主库
-psql -c 'SELECT pg_is_in_recovery();'  # 如果结果为 f，表示已经提升为主库
+sudo systemctl stop patroni
+sudo -iu postgres pg_ctl -D /pg/data status
 ```
-
-如果你上面调整了 HAProxy 配置，那么现在可以执行 `systemctl reload haproxy` 重载 HAProxy 配置，将流量指向新的主库。
 
 ```bash
-systemctl reload haproxy                # 重载 HAProxy 配置，将写入流量指向当前实例
+# 仅在 PostgreSQL 已停止时执行
+sudo -iu postgres test -f /pg/data/standby.signal && sudo -iu postgres pg_ctl -D /pg/data -w start
 ```
 
+```bash
+sudo -iu postgres psql -X -c 'SELECT pg_is_in_recovery();'
+```
 
+确认 `pg_is_in_recovery()` 返回 `t`，再手工提升。提升后的检查应返回 `f`。
+
+```bash
+sudo -iu postgres pg_ctl -D /pg/data -w promote
+sudo -iu postgres psql -X -c 'SELECT pg_is_in_recovery();'
+```
+
+通过直连确认业务账户可以提交写事务，再在 HAProxy 节点校验并重载已修改的配置。严格同步复制模式下，如果没有可用的同步从库，提交可能继续等待。
+
+```bash
+sudo haproxy -c -f /etc/haproxy/haproxy.cfg -f /etc/haproxy/conf.d && sudo systemctl reload haproxy
+```
 
 --------
 
 ## 避免脑裂
 
-紧急止血后，第二优先级问题为：**避免脑裂**。用户应当防止另外两台服务器重新上线后，与当前主库形成脑裂，导致数据不一致。
-
-简单的做法是：
-
-- 将另外两台服务器直接 **断电/断网**，确保它们不会在不受控的情况下再次上线。
-- 调整应用使用的数据库连接串，将其 HOST 直接指向唯一幸存服务器上的主库。
+在旧节点重入前，保持其数据库服务与客户端隔离，并让应用只连接 `10.10.10.12` 上已经确认可写的主库。
 
 然后应当根据具体情况，决定下一步的操作：
 
@@ -100,33 +105,9 @@ systemctl reload haproxy                # 重载 HAProxy 配置，将写入流�
 
 ## 临时故障后的复原
 
-如果另外两台服务器是临时故障，可以修复后继续服务，那么可以按照以下步骤进行修复与重建：
+逐台恢复故障节点，优先恢复管理节点上的 etcd。启动机器前先阻止 Patroni 和 PostgreSQL 自动启动。恢复 etcd 成员间的通信，让原集群重新取得法定人数，同时继续隔离旧数据库实例。
 
-- 每次处理一台故障服务器，优先处理 管理节点 / INFRA 管理节点
-- 启动故障服务器，并在启动后关停 Patroni
-
-ETCD 集群在法定人数恢复后，将恢复工作，此时可以启动幸存服务器（当前主库）上的 Patroni，接管现有 PostgreSQL，并重新获取集群领导者身份。
-Patroni 启动后进入维护模式。
-
-```bash
-sudo systemctl restart patroni
-pg pause <pg_cluster>
-```
-
-在另外两台实例上以 `postgres` 用户身份创建 `touch /pg/data/standby.signal` 标记文件将其标记为从库，然后拉起 Patroni：
-
-```bash
-sudo -iu postgres touch /pg/data/standby.signal
-sudo systemctl restart patroni
-```
-
-确认 Patroni 集群身份/角色正常后，退出维护模式：
-
-```bash
-pg resume <pg_cluster>
-```
-
-
+在幸存的新主库上启动 Patroni。用 `pg list` 确认它持有主锁且可写后，再逐台安排其他成员跟随它。先保留旧数据目录的副本。时间线已分叉的节点须满足 `pg_rewind` 的条件才能倒回，否则从新主库 [重建从库](/docs/pgsql/admin/patroni/#重做从库)。确认各从库已连接并重放新主库的 WAL 后，恢复 HAProxy 的 Patroni 健康检查。
 
 --------
 
@@ -136,7 +117,7 @@ pg resume <pg_cluster>
 
 > 如果您无法取回或没有备份这两个文件，您可以选择部署一套新的 Pigsty，并通过 [备份集群](/docs/pgsql/config/cluster#备份集群) 的方式将现有集群迁移至新部署中。
 >
-> 请定期备份 `pigsty` 目录（例如使用 Git 进行版本管理）。建议吸取教训，下次不要犯这样的错误。
+> 定期加密备份清单 `pigsty.yml` 和 CA 目录 `files/pki/ca/`，限制备份访问权限，并验证可恢复原 CA 证书和私钥。
 
 
 
@@ -180,11 +161,12 @@ all:
 
 ### ETCD修复
 
-然后执行以下命令，将 ETCD 重置为单节点集群：
+本演练假设另两个成员已永久下线并隔离，旧 DCS 数据已另行保存，且决定新建单节点 etcd。先用 `--list-hosts` 核对修改后的清单，`etcd` 组应只列出幸存节点 `10.10.10.12`。删除剧本会清除该机原有的 etcd 数据。
 
 ```bash
-./etcd-rm.yml -l etcd -e etcd_safeguard=false   # 清除幸存节点上残留的旧 etcd 成员数据
-./etcd.yml -l etcd                              # 将 etcd 重新初始化为单节点集群
+./etcd.yml -l etcd --list-hosts
+./etcd-rm.yml -l 10.10.10.12 -e etcd_safeguard=false
+./etcd.yml -l 10.10.10.12
 ```
 
 根据 [ETCD重载配置](/docs/etcd/admin#重载配置) 的说明，调整对 ETCD Endpoint 的引用。
@@ -201,15 +183,15 @@ all:
 修复当前节点的监控
 
 ```bash
-./node.yml -t monitor
+./node.yml -l 10.10.10.12 -t monitor
 ```
 
 
 ### PGSQL修复
 
 ```bash
-./pgsql.yml -t pg_conf                            # 重新生成 PG 配置文件
-systemctl reload patroni                          # 在幸存节点上重载 Patroni 配置
+./pgsql.yml -l 10.10.10.12 -t pg_conf                            # 重新生成 PG 配置文件
+sudo systemctl start patroni                       # 在幸存主库启动 Patroni
 ```
 
-各模块修复后，您可以参考标准扩容流程，将新的节点加入集群，恢复集群的高可用性。
+核对 `pg list`、可写状态和应用连接。恢复 HAProxy 的 Patroni 健康检查，然后按标准扩容流程加入新节点。

@@ -33,6 +33,7 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 # 使用不同的数据库内核与兼容栈
 ./configure -c pgsql            # 原生 PostgreSQL 内核，基础功能（15–18）
 ./configure -c pg19             # PostgreSQL 19 单节点模板，含 PostGIS 与 pgvector
+./configure -c mimus            # 开发版中含 conf/fork/mimus.yml 时可用
 ./configure -c mssql            # Babelfish 内核，兼容 SQL Server 协议 (17/18)
 ./configure -c polar            # PolarDB PG 内核，Aurora/RAC 风格 (17)
 ./configure -c ivory            # IvorySQL 6.0，兼容 Oracle 语法（PG19）
@@ -86,6 +87,7 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 | [**`fork/oriole.yml`**](/docs/conf/oriole/)  | OrioleDB 内核，OLTP 增强 (16~18)           |
 | [**`fork/agens.yml`**](/docs/conf/agens/)    | AgensGraph 图数据库内核 (18)                |
 | [**`fork/pgedge.yml`**](/docs/conf/pgedge/)  | pgEdge 分布式数据库内核 (15~18，默认 18)         |
+| [**`fork/mimus.yml`**](/docs/conf/mimus/)    | Mimus 19 与全部 17 个扩展包，演示库启用 pg_tde 和 pg_mysql |
 | [**`fork/mongo.yml`**](/docs/conf/mongo/)    | FerretDB / MongoDB 协议兼容示例             |
 | [**`supabase.yml`**](/docs/conf/supabase/)   | Supabase 自托管配置 (15~18)                |
 {.full-width .wide .expand}
