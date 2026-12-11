@@ -3,7 +3,7 @@ set -euo pipefail
 #==============================================================#
 # File      :   pig
 # Desc      :   download & install pig cli
-# Mtime     :   2026-12-10
+# Mtime     :   2026-12-11
 # Path      :   https://pigsty.cc/pig (China)
 # Usage     :   curl -fsSL https://pigsty.cc/pig | bash
 # Docs      :   https://pig.pgsty.com/zh/docs/
@@ -11,14 +11,14 @@ set -euo pipefail
 # License   :   Apache-2.0
 # Copyright :   2018-2026  Ruohang Feng / Vonng (rh@vonng.com)
 #==============================================================#
-readonly DEFAULT_VERSION=1.12.2
+readonly DEFAULT_VERSION=1.13.0
 readonly BASEURL="https://repo.pigsty.cc"
 
 # To install the latest version of pig
 # curl -fsSL https://pigsty.cc/pig | bash
 
 # To install a specific version of pig
-# curl -fsSL https://pigsty.cc/pig | bash -s 1.12.2
+# curl -fsSL https://pigsty.cc/pig | bash -s 1.13.0
 
 #--------------------------------------------------------------#
 # Log Util
