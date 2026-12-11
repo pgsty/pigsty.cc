@@ -1101,3 +1101,125 @@ div.drawio > .drawiobtn {
     overflow-wrap: anywhere;
   }
 }
+
+/* 内核矩阵与 SELECT version() 平台对照表。 */
+.td-content .td-table-scroll > .kernel-matrix {
+  width: 100%;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+.td-content .td-table-scroll > .kernel-matrix :is(th, td) {
+  padding: 0.35rem 0.6rem;
+}
+
+.kernel-matrix a {
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.td-content .td-table-scroll > .kernel-versions {
+  width: 100%;
+  table-layout: fixed;
+}
+
+.td-table-scroll:has(> .kernel-versions) {
+  scroll-padding-block-start: 3rem;
+}
+
+.kernel-versions thead th:first-child {
+  width: 8rem;
+}
+
+.td-content .td-table-scroll > .kernel-versions tbody :is(th, td) {
+  padding: 0.55rem 0.6rem;
+  text-align: start;
+  vertical-align: top;
+}
+
+.kernel-versions small {
+  color: var(--bs-secondary-color);
+  font-size: 0.8125rem;
+  font-weight: normal;
+}
+
+.kernel-versions th small {
+  display: block;
+}
+
+.td-content .kernel-versions small code {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.td-content .kernel-versions pre {
+  margin: 0.25rem 0 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.td-content .kernel-versions pre,
+.td-content .kernel-versions pre > code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.kernel-versions th:has(> a:target) {
+  box-shadow: inset 3px 0 var(--bs-link-color);
+}
+
+@media screen and (max-width: 600px) {
+  .td-content .td-table-scroll > .kernel-matrix {
+    table-layout: fixed;
+    font-size: 0.875rem;
+  }
+  .td-content .td-table-scroll > .kernel-matrix :is(th, td) {
+    padding: 0.4rem;
+  }
+  .kernel-matrix thead th:first-child { width: 6.25rem; }
+  .kernel-matrix thead th:nth-child(2) { width: 25%; }
+
+  /* 在窄屏上让每个系统的返回值占一整行，并在包版本旁标明系统。 */
+  .td-content .td-table-scroll > .kernel-versions,
+  .kernel-versions :is(tbody, tbody tr, tbody th, tbody td) {
+    display: block;
+  }
+  .kernel-versions thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .td-content .kernel-versions tbody th[scope='row'] {
+    position: static;
+    background: var(--bs-tertiary-bg);
+  }
+  .kernel-versions th small {
+    display: inline;
+    margin-inline-start: 0.6rem;
+  }
+  .kernel-versions td small::before {
+    margin-inline-end: 0.6rem;
+    color: var(--bs-body-color);
+    font-weight: 600;
+  }
+  .kernel-versions td:nth-child(2) small::before { content: 'EL10'; }
+  .kernel-versions td:nth-child(3) small::before { content: 'Debian 13'; }
+  .td-table-scroll:has(> .kernel-versions) {
+    scroll-padding-block-start: 0;
+  }
+}
+
+@media print {
+  .td-content .td-table-scroll:has(> .kernel-versions) {
+    max-block-size: none;
+  }
+}

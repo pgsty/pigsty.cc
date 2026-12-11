@@ -656,6 +656,11 @@ outputs:
 
 # Keep ext HTML-only; large catalog outputs can exceed hosting limits.
 cascade:
+  # The catalog generator rewrites its section index. Set its sidebar root here.
+  - target:
+      path: /ext
+    params:
+      sidebar_root_for: self
   - target:
       path: '{/ext,/ext/**}'
     # Catalog content is generated; keep its footer policy outside the pages.

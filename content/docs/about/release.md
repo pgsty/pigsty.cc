@@ -326,7 +326,7 @@ PIG 1.13.0 提供 Mimus 19 包组和实例工具选择。下表比较 PIG 各版
 
 ### 部署验证 {#v470-validation}
 
-12 月 8 日的验收覆盖两种架构、七种操作系统（EL9/10、Debian 12/13、Ubuntu 22/24/26）。14 台主库各完成 512 笔事务，共 7,168 笔；每台主库的 pgBackRest 增量备份均在独立目录中恢复到指定的具名恢复点，恢复实例只包含该点之前写入的测试行。12 月 11 日在 Rocky Linux 10.3 与 Debian 13.8 的 x86_64/ARM64 上通过 `SELECT version();` 核验了 10 个分支共 25 个内核包以及原生 PostgreSQL 15–19。 [**内核版本核验记录**](/docs/pgsql/kernel/#versions)
+12 月 8 日的验收覆盖两种架构、七种操作系统（EL9/10、Debian 12/13、Ubuntu 22/24/26）。14 台主库各完成 512 笔事务，共 7,168 笔；每台主库的 pgBackRest 增量备份均在独立目录中恢复到指定的具名恢复点，恢复实例只包含该点之前写入的测试行。12 月 11 日在 Rocky Linux 10.3 与 Debian 13.8 的 x86_64/ARM64 上通过 `SELECT version();` 核验了 10 个分支共 25 个内核包以及原生 PostgreSQL 15–19。 [**内核版本核验记录**](/docs/pgsql/kernel/#版本)
 
 移动数据库表空间前请排空目标库连接，完成后查询 `pg_database.dattablespace`，核对实际表空间。执行时间点恢复后，请用本次恢复日志及目标前后的业务记录核对恢复边界，再开放写流量。 [**时间点恢复**](/docs/pgsql/backup/restore/)
 
