@@ -23,7 +23,7 @@ Pigsty 提供两个与 NODE 模块相关的剧本：
 
 ```text
 node-id       ：生成节点身份标识
-node_name     ：设置主机名
+node_name     ：设置主机名，写入 /etc/sudoers.d/no-fqdn 停用 sudo 的 FQDN 查询
 node_hosts    ：配置 /etc/hosts 记录
 node_resolv   ：配置 DNS 解析器 /etc/resolv.conf
 node_firewall ：设置防火墙 & selinux
@@ -114,7 +114,7 @@ bin/node-rm 10.10.10.10                # 移除节点 '10.10.10.10'
 
 # 具体任务
 ./node.yml -t node-id                  # 生成节点身份标识
-./node.yml -t node_name                # 设置主机名
+./node.yml -t node_name                # 设置主机名，停用 sudo 的 FQDN 查询
 ./node.yml -t node_hosts               # 配置节点 /etc/hosts 记录
 ./node.yml -t node_resolv              # 配置节点 DNS 解析器 /etc/resolv.conf
 ./node.yml -t node_firewall            # 配置防火墙 & selinux

@@ -221,8 +221,7 @@ infra_portal:
 # 单节点可用 make cert；多节点请指定承接 HTTP-01 验证的清单地址。
 ./infra.yml -i pigsty.yml -l 10.10.10.10 --list-hosts                                      # 多节点先核对目标
 ./infra.yml -i pigsty.yml -l 10.10.10.10 \
-  -t nginx_config,nginx_cert_copy,nginx_reload,nginx_acme \
-  --skip-tags nginx_clean,nginx_firewall -e acme_sign=true
+  -t nginx_config,nginx_reload,nginx_acme -e acme_sign=true
 ```
 
 部署时自动申请可设置 [`acme_sign`](/docs/infra/param/#acme_sign)，默认关闭。首次签发后，`lego.timer` 每天在本机时间 0 点和 12 点触发检查，随机延迟最多一小时。它只续期本机已经签发的证书组，新组仍需首次签发。在签发节点检查定时器、日志和客户端实际收到的证书：

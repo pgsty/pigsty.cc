@@ -158,8 +158,7 @@ all:
 ```bash
 # 单节点可用 make cert；多节点请指定承接 HTTP-01 验证的清单地址。
 ./infra.yml -i pigsty.yml -l 10.10.10.10 \
-  -t nginx_config,nginx_cert_copy,nginx_reload,nginx_acme \
-  --skip-tags nginx_clean,nginx_firewall -e acme_sign=true
+  -t nginx_config,nginx_reload,nginx_acme -e acme_sign=true
 ```
 
 执行 `app.yml` 剧本重新部署 Dify 服务以使 `NGINX_SERVER_NAME` 配置生效。

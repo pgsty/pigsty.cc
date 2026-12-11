@@ -94,7 +94,7 @@ all:
       home : { domain: demo.pigsty.cc }
 ```
 
-公网 DNS 指向签发节点且 TCP 80 可达后，单节点部署可执行 `make cert` 申请 Let's Encrypt 证书；多节点部署应指定承接验证请求的节点，例如 `./infra.yml -i pigsty.yml -l 10.10.10.10 -t nginx_config,nginx_cert_copy,nginx_reload,nginx_acme --skip-tags nginx_clean,nginx_firewall -e acme_sign=true`。
+公网 DNS 指向签发节点且 TCP 80 可达后，单节点部署可执行 `make cert` 申请 Let's Encrypt 证书；多节点部署应指定承接验证请求的节点，例如 `./infra.yml -i pigsty.yml -l 10.10.10.10 -t nginx_config,nginx_reload,nginx_acme -e acme_sign=true`。
 在尚未签发公网证书、使用内网域名（如 `i.pigsty`）或显式设置 `acme: false` 时，Pigsty 会使用本地 CA 签发的 HTTPS 证书；
 在这种情况下，您必须首先信任 Pigsty 的自签名 CA 才可以在浏览器中正常访问。
 

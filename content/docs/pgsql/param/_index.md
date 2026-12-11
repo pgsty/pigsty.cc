@@ -978,7 +978,7 @@ pg_packages:
 - `pgsql-main`：映射到当前平台上的 PostgreSQL 内核、客户端、PL 语言以及 `pg_repack`、`wal2json`、`pgvector` 等核心扩展。
 - `pgsql-common`：映射到运行数据库必需的配套组件，例如 Patroni、Pgbouncer、pgBackRest、pg_exporter、vip-manager 等守护进程。
 
-别名的具体定义可以在 [`roles/node_id/vars/`](https://github.com/pgsty/pigsty/tree/main/roles/node_id/vars) 中的 `pg_package_map` 查到，Pigsty 会先根据操作系统和架构解析别名，再将 `$v`/`${pg_version}` 替换为实际主版本 [`pg_version`](#pg_version)，最后安装真实的软件包。这样可以屏蔽不同发行版之间的包名差异。
+别名的具体定义可以在 [`roles/node_id/vars/`](https://github.com/pgsty/pigsty/tree/main/roles/node_id/vars) 中的 `package_map` 查到，Pigsty 会先根据操作系统和架构解析别名，再将 `$v`/`${pg_version}` 替换为实际主版本 [`pg_version`](#pg_version)，最后安装真实的软件包。这样可以屏蔽不同发行版之间的包名差异。
 
 如果需要额外的软件包（例如特定 FDW 或扩展），可以直接在 `pg_packages` 中追加别名或真实包名。但请记得保留 `pgsql-main pgsql-common`，否则会缺失核心组件。
 
@@ -1003,7 +1003,7 @@ pg_extensions:
   - pgsql-fdw     # 使用别名一次性安装常用 FDW
 ```
 
-`pg_package_map` 中提供了大量别名，方便在不同发行版之间屏蔽包名差异。下面给出当前 EL9 映射中的单扩展别名与分类包组示例；其他平台及 PostgreSQL 大版本的实际可用范围可能不同：
+`package_map` 中提供了大量别名，方便在不同发行版之间屏蔽包名差异。下面给出当前 EL9 映射中的单扩展别名与分类包组示例；其他平台及 PostgreSQL 大版本的实际可用范围可能不同：
 
 ```bash
 pg_extensions: # extensions to be installed on this cluster

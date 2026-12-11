@@ -971,7 +971,7 @@ Nginx SSL 默认监听的端口，默认为 `443`，最好不要修改这个参�
 
 ### `acme_sign`
 
-布尔值，默认 `false`。设为 `true` 时，INFRA 角色会在部署期间为 [`infra_portal`](#infra_portal) 中纳入 ACME 的门户签发证书（由 `infra_pkg` 安装的 lego 5+ 执行）。也可在部署后单节点执行 `make cert`，或多节点通过 `./infra.yml -i pigsty.yml -l <ip> -t nginx_config,nginx_cert_copy,nginx_reload,nginx_acme --skip-tags nginx_clean,nginx_firewall -e acme_sign=true` 指定签发节点。兼容旧名 `certbot_sign`。参见 [**签发、续期与迁移**](/docs/infra/admin/cert/#nginx-与-lets-encrypt)。
+布尔值，默认 `false`。设为 `true` 时，INFRA 角色会在部署期间为 [`infra_portal`](#infra_portal) 中纳入 ACME 的门户签发证书（由 `infra_pkg` 安装的 lego 5+ 执行）。也可在部署后单节点执行 `make cert`，或多节点通过 `./infra.yml -i pigsty.yml -l <ip> -t nginx_config,nginx_reload,nginx_acme -e acme_sign=true` 指定签发节点。兼容旧名 `certbot_sign`。参见 [**签发、续期与迁移**](/docs/infra/admin/cert/#nginx-与-lets-encrypt)。
 
 ### `acme_curve`
 

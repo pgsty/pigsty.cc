@@ -152,8 +152,7 @@ web.cc:
 ./infra.yml -t nginx_cert      # 重新生成 SSL 证书
 # 单节点可用 make cert；多节点请指定承接 HTTP-01 验证的清单地址。
 ./infra.yml -i pigsty.yml -l 10.10.10.10 \
-  -t nginx_config,nginx_cert_copy,nginx_reload,nginx_acme \
-  --skip-tags nginx_clean,nginx_firewall -e acme_sign=true
+  -t nginx_config,nginx_reload,nginx_acme -e acme_sign=true
 ./infra.yml -t nginx_reload    # 重新加载 Nginx 配置
 ```
 
@@ -208,8 +207,7 @@ Pigsty 内置了 dnsmasq 服务，可以通过 [`dns_records`](/docs/infra/param
 ```bash
 # 单节点可用 make cert；多节点请指定承接 HTTP-01 验证的清单地址。
 ./infra.yml -i pigsty.yml -l 10.10.10.10 \
-  -t nginx_config,nginx_cert_copy,nginx_reload,nginx_acme \
-  --skip-tags nginx_clean,nginx_firewall -e acme_sign=true
+  -t nginx_config,nginx_reload,nginx_acme -e acme_sign=true
 ```
 
 ----------------
