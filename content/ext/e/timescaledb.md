@@ -25,7 +25,7 @@ weight: 1000
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`timescaledb`**](/ext/e/timescaledb) | `2.32.2` | <a class="ext-badge ext-badge--cate time" href="/ext/cate/time">TIME</a> | <a class="ext-badge ext-badge--license timescale" href="/ext/license#timescale">Timescale</a> | <a class="ext-badge ext-badge--lang c" href="/ext/language#c">C</a> |
+| [**`timescaledb`**](/ext/e/timescaledb) | `2.32.3` | <a class="ext-badge ext-badge--cate time" href="/ext/cate/time">TIME</a> | <a class="ext-badge ext-badge--license timescale" href="/ext/license#timescale">Timescale</a> | <a class="ext-badge ext-badge--lang c" href="/ext/language#c">C</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -45,7 +45,7 @@ weight: 1000
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#time) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.32.2` | {{< pgvers "18,17,16" >}} | `timescaledb` | - |
+| [**EXT**](/ext/list#time) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.32.3` | {{< pgvers "18,17,16" >}} | `timescaledb` | - |
 | [**RPM**](/ext/rpm#time) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.32.2` | {{< pgvers "18,17,16,15" >}} | `timescaledb-tsl_$v` | - |
 | [**DEB**](/ext/deb#time) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `2.32.2` | {{< pgvers "18,17,16,15" >}} | `postgresql-$v-timescaledb-tsl` | - |
 {.ext-table .wide .expand}
@@ -381,6 +381,8 @@ CREATE EXTENSION "timescaledb";
 
 来源：
 
+- [Official release source](https://github.com/timescale/timescaledb/releases/tag/2.32.3)
+
 - [2.32.1 historical release](https://github.com/timescale/timescaledb/releases/tag/2.32.1)
 
 
@@ -542,3 +544,7 @@ SELECT extversion FROM pg_extension WHERE extname = 'timescaledb';
 2.32.2 修复快照竞态、调度器状态记录、触发器相关的 chunk 创建错误及向量化聚合崩溃。`create_hypertable` 现在要求表所有权；当数据库所有者不是超级用户时，会阻止由超级用户拥有的后台作业，升级后应检查作业与数据库所有权。chunk 约束操作符也不再依赖调用者的搜索路径。
 
 安装匹配二进制，按已有预加载及重启流程操作，在新的 psql 会话执行 `ALTER EXTENSION timescaledb UPDATE TO '2.32.2'`。PostgreSQL 16–18 支持范围及上文关于旧次版本迁移的限制仍然适用。
+
+### 2.32.3 维护事项
+
+此版本在删除、截断、数据块及连续聚合操作锁定对象前增加所有权检查，并修正查询与列存储问题。升级后应核对维护角色权限并测试相关操作。直方图聚合会拒绝无效桶数。

@@ -23,7 +23,7 @@ icon: fa-brands fa-redhat fa-flip-vertical
 | [`pg_dispatch`](/ext/e/pg_dispatch) | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 | AVAIL PIGSTY 0.1.5 1 |
 | [`pg_background`](/ext/e/pg_background) | AVAIL PGDG 2.0.5 3 | AVAIL PGDG 2.0.5 28 | AVAIL PGDG 2.0.5 29 | AVAIL PGDG 2.0.5 29 | AVAIL PGDG 2.0.5 30 |
 | [`pg_when`](/ext/e/pg_when) | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 | AVAIL PIGSTY 0.1.11 1 |
-| [`edtf_postgres`](/ext/e/edtf_postgres) | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 | AVAIL PIGSTY 2.0.1 1 |
+| [`edtf_postgres`](/ext/e/edtf_postgres) | AVAIL PIGSTY 2.0.4 1 | AVAIL PIGSTY 2.0.4 1 | AVAIL PIGSTY 2.0.4 1 | AVAIL PIGSTY 2.0.4 1 | AVAIL PIGSTY 2.0.4 1 |
 | [`pg_stl`](/ext/e/pg_stl) | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | AVAIL PIGSTY 1.0.0 1 | N/A PIGSTY - 0 |
 | [`cron_utils`](/ext/e/cron_utils) | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
 | [`postgis`](/ext/e/postgis) | AVAIL PGDG 3.7.0 3 | AVAIL PGDG 3.7.0 11 | AVAIL PGDG 3.7.0 11 | AVAIL PGDG 3.7.0 11 | AVAIL PGDG 3.7.0 11 |
@@ -61,7 +61,7 @@ icon: fa-brands fa-redhat fa-flip-vertical
 | [`pg_turbovec`](/ext/e/pg_turbovec) | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 | AVAIL PIGSTY 2.17.1 1 |
 | [`pg_vectorsearch`](/ext/e/pg_vectorsearch) | AVAIL PIGSTY 0.2.0 1 | AVAIL PIGSTY 0.2.0 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | [`pg_search`](/ext/e/pg_search) | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 | AVAIL PIGSTY 0.28.0 1 |
-| [`pgroonga`](/ext/e/pgroonga) | AVAIL PIGSTY 4.1.0 1 | AVAIL PIGSTY 4.1.0 1 | AVAIL PIGSTY 4.1.0 1 | AVAIL PIGSTY 4.1.0 1 | AVAIL PIGSTY 4.1.0 1 |
+| [`pgroonga`](/ext/e/pgroonga) | AVAIL PIGSTY 4.1.1 1 | AVAIL PIGSTY 4.1.1 1 | AVAIL PIGSTY 4.1.1 1 | AVAIL PIGSTY 4.1.1 1 | AVAIL PIGSTY 4.1.1 1 |
 | [`pg_bigm`](/ext/e/pg_bigm) | AVAIL PGDG 1.2 3 | AVAIL PGDG 1.2 9 | AVAIL PGDG 1.2 10 | AVAIL PGDG 1.2 11 | AVAIL PGDG 1.2 11 |
 | [`vgram`](/ext/e/vgram) | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
 | [`zhparser`](/ext/e/zhparser) | AVAIL PIGSTY 2.3 1 | AVAIL PIGSTY 2.3 1 | AVAIL PIGSTY 2.3 1 | AVAIL PIGSTY 2.3 1 | AVAIL PIGSTY 2.3 1 |
@@ -140,7 +140,7 @@ icon: fa-brands fa-redhat fa-flip-vertical
 | [`pg_kv`](/ext/e/pg_kv) | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
 | [`provsql`](/ext/e/provsql) | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 | AVAIL PIGSTY 1.14.1 1 |
 | [`orioledb`](/ext/e/orioledb) | N/A PIGSTY - 0 | AVAIL PIGSTY 1.10.3 1 | AVAIL PIGSTY 1.10.3 1 | AVAIL PIGSTY 1.10.3 1 | N/A PIGSTY - 0 |
-| [`pg_cardano`](/ext/e/pg_cardano) | AVAIL PIGSTY 1.2.3 1 | AVAIL PIGSTY 1.2.3 1 | AVAIL PIGSTY 1.2.3 1 | AVAIL PIGSTY 1.2.3 1 | AVAIL PIGSTY 1.2.3 1 |
+| [`pg_cardano`](/ext/e/pg_cardano) | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 |
 | [`rdkit`](/ext/e/rdkit) | N/A PIGSTY - 0 | AVAIL PIGSTY 202609.3 1 | AVAIL PIGSTY 202609.3 1 | AVAIL PIGSTY 202609.3 1 | AVAIL PIGSTY 202609.3 1 |
 | [`omnigres`](/ext/e/omni) | N/A PIGSTY - 0 | AVAIL PIGSTY 20260212 1 | AVAIL PIGSTY 20260212 1 | AVAIL PIGSTY 20260212 1 | AVAIL PIGSTY 20260212 1 |
 | [`pg_mentat`](/ext/e/pg_mentat) | AVAIL PIGSTY 1.22.0 1 | AVAIL PIGSTY 1.22.0 1 | AVAIL PIGSTY 1.22.0 1 | AVAIL PIGSTY 1.22.0 1 | AVAIL PIGSTY 1.22.0 1 |
@@ -410,7 +410,7 @@ icon: fa-brands fa-redhat fa-flip-vertical
 | [`pg_tde`](/ext/e/pg_tde) | AVAIL PIGSTY 19.0 1 | AVAIL PIGSTY 18.7 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | [`pg_vault_tde`](/ext/e/pg_vault_tde) | N/A PIGSTY - 0 | AVAIL PIGSTY 1.7.2 1 | AVAIL PIGSTY 1.7.2 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | [`wrappers`](/ext/e/wrappers) | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 | AVAIL PIGSTY 0.6.4 1 |
-| [`multicorn`](/ext/e/multicorn) | AVAIL PIGSTY 3.2 1 | AVAIL PIGSTY 3.2 6 | AVAIL PIGSTY 3.2 7 | AVAIL PIGSTY 3.2 7 | AVAIL PGDG 3.2 9 |
+| [`multicorn`](/ext/e/multicorn) | AVAIL PIGSTY 3.2 1 | AVAIL PGDG 3.2 6 | AVAIL PGDG 3.2 7 | AVAIL PGDG 3.2 7 | AVAIL PGDG 3.2 9 |
 | [`odbc_fdw`](/ext/e/odbc_fdw) | AVAIL PGDG 0.6.1 3 | AVAIL PGDG 0.6.1 5 | AVAIL PGDG 0.6.1 7 | AVAIL PGDG 0.6.1 7 | AVAIL PGDG 0.6.1 7 |
 | [`jdbc_fdw`](/ext/e/jdbc_fdw) | N/A PGDG - 0 | AVAIL PGDG 0.5.0 6 | AVAIL PGDG 0.5.0 6 | AVAIL PGDG 0.5.0 6 | AVAIL PGDG 0.5.0 6 |
 | [`pgspider_ext`](/ext/e/pgspider_ext) | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PGDG 1.3.0 5 | AVAIL PGDG 1.3.0 5 | AVAIL PGDG 1.3.0 5 |

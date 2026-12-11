@@ -20,7 +20,7 @@ weight: 5920
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`pgpool`**](/ext/e/pgpool_adm) | `4.7.3` | <a class="ext-badge ext-badge--cate admin" href="/ext/cate/admin">ADMIN</a> | <a class="ext-badge ext-badge--license postgresql" href="/ext/license#postgresql">PostgreSQL</a> | <a class="ext-badge ext-badge--lang c" href="/ext/language#c">C</a> |
+| [**`pgpool`**](/ext/e/pgpool_adm) | `4.7.4` | <a class="ext-badge ext-badge--cate admin" href="/ext/cate/admin">ADMIN</a> | <a class="ext-badge ext-badge--license hpnd" href="/ext/license#hpnd">HPND</a> | <a class="ext-badge ext-badge--lang c" href="/ext/language#c">C</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -35,14 +35,14 @@ weight: 5920
 {.ext-table .ext-table--rel}
 
 
-> Pgpool-II/PGDG package 4.7.3; pgpool_regclass SQL/control version 1.0. Verified RPM/DEB payload includes pgpool-regclass.so; standard native extension, no preload required.
+> SQL/control version 1.0.
 
 
 ## 版本
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#admin) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `4.7.3` | {{< pgvers "19,18,17,16,15" >}} | `pgpool` | - |
+| [**EXT**](/ext/list#admin) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `4.7.4` | {{< pgvers "19,18,17,16,15" >}} | `pgpool` | - |
 | [**RPM**](/ext/rpm#admin) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `4.7.3` | {{< pgvers "19,18,17,16,15" >}} | `pgpool-II-pg$v-extensions` | - |
 | [**DEB**](/ext/deb#admin) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `4.7.3` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pgpool2` | - |
 {.ext-table .wide .expand}
@@ -793,35 +793,33 @@ apt install -y postgresql-15-pgpool2   # PG 15
 CREATE EXTENSION "pgpool_regclass";
 ```
 
-
-
-
 ## 用法
 
-> [pgpool_regclass: regclass 的替代实现](https://pgpool.net/)
+来源：
 
-`pgpool_regclass` 扩展提供一个替代的 `regclass` 函数，由 Pgpool-II 内部使用，用于处理跨多个后端的关系名称解析。
+- [安装与适用范围](https://github.com/pgpool/pgpool2/blob/V4_7_4/doc/src/sgml/installation.sgml)
+- [SQL 控制文件](https://github.com/pgpool/pgpool2/blob/V4_7_4/src/sql/pgpool-regclass/pgpool_regclass.control)
+- [1.0 版 SQL 函数](https://github.com/pgpool/pgpool2/blob/V4_7_4/src/sql/pgpool-regclass/pgpool_regclass--1.0.sql)
+- [名称解析实现](https://github.com/pgpool/pgpool2/blob/V4_7_4/src/sql/pgpool-regclass/pgpool-regclass.c)
+- [Pgpool-II 4.7.4 发布说明](https://github.com/pgpool/pgpool2/blob/V4_7_4/doc/src/sgml/release-4.7.sgml)
 
-### 函数
+`pgpool_regclass` 为旧版 Pgpool-II 后端解析关系名。对于 PostgreSQL 8.0–9.3，如果不同模式中可能有同名关系，Pgpool-II 建议安装此函数。PostgreSQL 从 9.4 起内置 `to_regclass`。
+
+### 当前 PostgreSQL 版本
 
 ```sql
--- 将关系名称解析为其 OID，类似于 PostgreSQL 的 regclass 强制转换
-SELECT pgpool_regclass('my_table');
-SELECT pgpool_regclass('my_schema.my_table');
+SELECT pg_catalog.to_regclass('pg_catalog.pg_class');
 ```
 
-### 用途
+内置函数查不到关系时返回 SQL NULL。Pgpool-II 4.7.4 修复了可选辅助模块在 PostgreSQL 19 上的编译问题，SQL 扩展版本仍为 1.0。
 
-在标准 PostgreSQL 中，将字符串转换为 `regclass`（例如 `'my_table'::regclass`）会将关系名称解析为 OID。然而，Pgpool-II 需要判断 SQL 语句引用的是临时表还是普通表，以正确路由查询。
+### 旧版辅助函数
 
-`pgpool_regclass` 函数以普通函数调用（而非类型转换）的形式提供此解析能力，使 Pgpool-II 能够：
+在支持 `CREATE EXTENSION` 且需要此函数的后端上，由超级用户在经 Pgpool-II 访问的每个数据库中安装。在 `template1` 中安装后，以该模板新建的数据库也会包含此函数。
 
-- 判断引用的表是否存在于后端
-- 区分临时表和永久表以实现正确的查询路由
-- 在连接池中正确处理带模式限定的表名
+```sql
+CREATE EXTENSION pgpool_regclass;
+SELECT pg_catalog.pgpool_regclass('pg_catalog.pg_class');
+```
 
-### 注意事项
-
-- 此扩展主要由 Pgpool-II 内部使用，通常不由应用程序直接调用
-- 应安装在 Pgpool-II 管理的所有 PostgreSQL 后端节点上
-- 对于 Pgpool-II 3.0+，此函数有助于 `check_temp_table` 功能
+函数接受 `cstring` 类型的关系名，返回 `oid`。关系或模式不存在时返回无效 OID（零）。使用带模式名的关系名可以避免搜索路径影响解析结果。
