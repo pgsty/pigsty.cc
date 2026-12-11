@@ -234,6 +234,12 @@ INFRA 仓库同期记录了 Grafana **13.3.2**、VictoriaMetrics **1.157.0**、V
 - VIBE 默认安装 `claude-code`，先移除旧 `claude` 包。默认关闭厂商遥测与错误报告，仅在清单含 `infra` 主机时配置发往 Victoria 的 OTLP。修正 Ansible 原生列表的设置合并、code-server 和 JupyterLab 的检查模式、`uv` 检查与口令输出。[**VIBE 配置**](/docs/vibe/config/)
 - 更新 Linux 主机推荐版本与八个云供应商的镜像选择说明，包括 Rocky 9.9/10.3 和 Debian 13.8。离线包仍需匹配各归档标注的系统小版本。Docker 构建基于 Debian 13.7 并固定 PIG **1.12.0**。安装、缓存、容器和签名流程采用 4.7 的版本标识。源码包将 `files/AGENTS.md` 放入归档根目录，`make release-dba` 为 Codex 与 Claude 打包五项运维技能。PG Exporter 文档迁至独立手册。[**Linux 支持**](/docs/ref/linux/) · [**Docker**](/docs/setup/docker/) · [**PG Exporter**](https://exp.pgsty.com/zh/docs/)
 
+### 升级到 v4.7.0 {#v470-upgrade}
+
+| 使用场景 | 升级时要做的事 |
+|:---|:---|
+| 实例参数 `pg_parameters` | 普通标量现在会自动转义。升级时将手工预转义的值还原，例如将 `O''Brien` 改为 `O'Brien`，手工加倍的反斜杠也改回原值。旧式列表值可保留原有的 PostgreSQL 单引号。运行 `bin/validate <inventory>` 检查各层组变量与主机变量中的参数映射、键名、非标量值和 NUL 字节。 [实例参数](/docs/pgsql/config/param/) |
+
 ------
 
 ## v4.6.0
