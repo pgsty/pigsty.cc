@@ -8,7 +8,7 @@ This is the website repo for http://pigsty.cc
 - https://github.com/pgsty/pigsty.cc (Chinese)
 - https://github.com/pgsty/pigsty.io (English)
 
-Powered by [**Hugo**](https://gohugo.io/) and [**OINK 1.9.0**](https://github.com/pgsty/oink/releases/tag/v1.9.0)
+Powered by [**Hugo**](https://gohugo.io/) and [**OINK 1.9.1**](https://github.com/pgsty/oink/releases/tag/v1.9.1)
 
 ---------------
 
@@ -47,7 +47,7 @@ homepage theme controller. When upgrading OINK, review the small menu-body
 override and check both grouped menus, each offered style, language/search controls,
 and mobile drawers on the homepage and documentation.
 
-OINK 1.9.0's Mermaid viewer and `.wide .expand` table reader are inherited by
+OINK 1.9.1's Mermaid viewer and `.wide .expand` table reader are inherited by
 existing content. Keep summary search for this large site; enable local PlantUML
 or blog galleries only when the content needs them. Legacy static vendor files
 require a separate reference audit before removal.
