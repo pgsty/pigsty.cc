@@ -416,7 +416,7 @@ Pigsty 会根据实际启用的组件自动配置相应的反向代理，用户�
 - `endpoint`：通常作为 path 的替代，指定上游服务器地址。设置 endpoint 表示这是一个反向代理服务器
   - 配置中可以使用 `${admin_ip}` 作为占位符，在部署时会被动态替换为 [`admin_ip`](#admin_ip)
   - 默认反向代理服务器使用 [endpoint.conf](https://github.com/pgsty/pigsty/blob/main/roles/infra/templates/nginx/endpoint.conf) 作为配置模板
-  - 反向代理服务器还可以配置 websocket 和 scheme 参数
+  - 下列代理选项适用于默认的 `endpoint.conf` 模板。
 - `path`：通常作为 endpoint 的替代，指定本地文件服务器路径。设置 path 表示这是一个本地 Web 服务器
   - 本地 Web 服务器使用 [path.conf](https://github.com/pgsty/pigsty/blob/main/roles/infra/templates/nginx/path.conf) 作为配置模板
   - 本地 Web 服务器还可以配置 index 参数，是否启用文件索引页
@@ -424,6 +424,8 @@ Pigsty 会根据实际启用的组件自动配置相应的反向代理，用户�
 - `cert`：证书文件路径，如果配置，将覆盖默认证书路径
 - `key`：证书密钥文件路径，如果配置，将覆盖默认证书密钥路径
 - `websocket`：是否启用 WebSocket 支持
+- `overwrite_forwarded_headers`：默认 `false`。当本机 Nginx 直接终止客户端 TLS 时，可设为 `true`，用本次请求重写转发头并清除 `X-Forwarded-Prefix`。详见 [**门户配置**](/docs/infra/admin/portal/)。
+- `proxy_read_timeout`：连续两次读取上游响应之间允许的最长间隔，单位为秒，默认 `120`。
   - 只有反向代理服务器可以配置此参数，如果启用将允许上游使用 WebSocket 连接
 - `scheme`：上游服务器使用的协议，如果配置，将覆盖默认协议
   - 默认为 http，如果配置为 https 将强制使用 HTTPS 连接到上游服务器

@@ -9,10 +9,10 @@ categories: [参考]
 [**JumpServer**](https://www.jumpserver.com/) 是开源 PAM / 堡垒机系统，用于集中管理 SSH、RDP、数据库与 Web 资产访问。
 Pigsty 的 `app/jumpserver` 模板使用 Docker Compose 运行 JumpServer 社区版应用层，并使用 Pigsty 托管的 PostgreSQL 作为持久后端数据库。
 
-当前模板基于 JumpServer `v5.1.1-ce`，保留社区版 `core`、`celery`、`koko`、`kael`、`chen`、`web` 与本地 Redis，移除上游安装器中的内置 PostgreSQL 服务。
+当前模板基于 JumpServer `v5.2.1-ce`，保留社区版 `core`、`celery`、`koko`、`kael`、`chen`、`web` 与本地 Redis，移除上游安装器中的内置 PostgreSQL 服务。
 PostgreSQL、备份、监控、Nginx 入口和数据库生命周期由 Pigsty 管理。
 
-镜像组合按 [官方 v5.1.1 安装器](https://github.com/jumpserver/installer/tree/83facb768be7b60e7d38d498ed24214538899c67) 校准，核验日期为 2026-11-06。当天官方阿里云命名空间与 Docker Hub 均提供全部五个 `v5.1.1-ce` 应用镜像（`linux/amd64`），但两处是分别构建的镜像，摘要不同。模板默认仍使用阿里云命名空间作为 `IMAGE_PULL_PREFIX`；如需从 Docker Hub 拉取，可改为 `docker.io/jumpserver`。不要混搭组件版本或仅替换 Core 标签。
+镜像组合与 [**官方 v5.2.1 安装器**](https://github.com/jumpserver/installer/tree/9bb59562f3b7e7476781d7a980c7ba1790f162a6) 对齐。默认使用阿里云镜像源。若使用 Docker Hub，请将 `IMAGE_PULL_PREFIX` 设为 `docker.io/jumpserver`。一次升级中，五个应用镜像应使用同一来源和版本。
 
 ------
 
@@ -99,7 +99,7 @@ admin / ChangeMe
 | 参数 | 默认值 | 说明 |
 |------|--------|------|
 | `IMAGE_PULL_PREFIX` | `registry.cn-beijing.aliyuncs.com/jumpservice` | 完整官方镜像命名空间 |
-| `JUMPSERVER_VERSION` | `v5.1.1-ce` | 所有 JumpServer 组件使用同一社区版版本 |
+| `JUMPSERVER_VERSION`、`CURRENT_VERSION` | `v5.2.1-ce` | 应用镜像与运行时版本，升级时一起修改 |
 | `REDIS_VERSION` | `7.4.12-bookworm` | 本地 Redis 镜像版本 |
 | `JUMPSERVER_DATA` | `/data/jumpserver` | 应用持久化目录 |
 | `DOMAINS` | `10.10.10.10:8080,10.10.10.10,jump.pigsty` | 允许登录的可信访问域名 / IP |
@@ -117,7 +117,7 @@ admin / ChangeMe
 | `KOKO_WEB_PROXY_PORT` | `5001` | KoKo 网站代理端口 |
 | `KOKO_PRIVILEGED` | `true` | 保留上游 KoKo 权限默认值；SSH 路径也验证了关闭此选项 |
 | `WEB_PROXY_ALLOWED_HOSTS` | `localhost,127.0.0.1` | 网站资产目标主机的允许列表；保留回环地址供 KoKo 控制 API 使用 |
-| `ANSIBLE_DOCKER_ENABLED` | `false` | 在 Celery 容器内执行 Ansible，使用当前数据目录布局 |
+| `ANSIBLE_DOCKER_ENABLED` | `false` | 未部署独立的 SSH 作业执行器 |
 | `CORE_WORKER` | `2` | Core Gunicorn worker 数 |
 | `CELERY_WORKER_COUNT` | `2` | 每个 Celery 队列 worker 并发数 |
 {.wide .expand}
@@ -234,7 +234,7 @@ pgb_hba_rules:
 
 ## PostgreSQL
 
-上游默认关闭作业中心。如需使用，在“系统设置 → 功能设置”启用作业中心，并保持“Ansible Docker 隔离”关闭。本模板使用 `ANSIBLE_DOCKER_ENABLED=false` 和现有数据目录；若数据库中已有该设置，其值优先于 `.env`，升级后应检查。启用 Docker 隔离需要额外的执行器镜像、宿主机 Docker 控制权和对应路径，不能仅切换一个变量。
+**保持作业中心关闭。** 5.2 将隔离的 Ansible 作业移到了独立的 SSH 执行器，需要单独配置网络和信任关系。本模板不部署该服务，也不向 Celery 挂载 Docker 套接字或授予特权。
 
 JumpServer 5.x 使用 PostgreSQL，并要求 PostgreSQL 16 或更新版本。模板使用 Pigsty 创建数据库、用户、HBA、备份计划和可选 PgBouncer 入口。
 
@@ -378,6 +378,14 @@ make migrate   # 与 restart 相同，维护窗口内重跑 init 并重新启动
 make exec      # 进入 core 容器
 ```
 
+### 从 5.1.1 升级到 5.2.1
+
+使用隔离作业的环境要先完成独立执行器的迁移。升级前核对 [**5.2.0**](https://github.com/jumpserver/jumpserver/releases/tag/v5.2.0) 和 [**5.2.1**](https://github.com/jumpserver/jumpserver/releases/tag/v5.2.1) 的变更。
+
+1. 在维护窗口内备份 PostgreSQL、`/opt/jumpserver`、`/data/jumpserver` 和清单，保留原密钥及密码。停止旧服务。
+2. 同步更新 Compose 文件和环境配置，将 `JUMPSERVER_VERSION` 和 `CURRENT_VERSION` 一起设为 `v5.2.1-ce`。新版本 Chen 使用 `chen-go healthcheck`，停止宽限期为 55 秒。
+3. 在 `/opt/jumpserver` 执行 `make up`，检查 `make status` 和 `make health`。恢复流量前验证登录、数据库会话与终端访问。回退时须恢复配套的数据库和应用文件。
+
 ### 从 5.0.0 升级到 5.1.1
 
 v5.0.0 与 v5.1.1 官方安装器之间没有修改 PostgreSQL 相关配置。影响本模板的变化是统一的 `v5.1.1-ce` 镜像、Redis `7.4.12-bookworm`、移除 Kael 委托密钥，以及 Core 的 WebSocket 来源检查。该路径尚未在 Pigsty 验收中端到端实测。
@@ -448,13 +456,15 @@ make health
 
 ## 社区版边界
 
-本模板使用 JumpServer 5.1.1 社区版的 Core、Celery、KoKo、Chen、Kael 和 Web，另有一次性 init 与本地 Redis。5.x 不再部署独立 Lion 容器，其远程桌面实现已整合到 KoKo。JumpServer 项目采用 GPLv3，Pigsty 模板采用 Apache-2.0。
+本模板使用 JumpServer 5.2.1 社区版的 Core、Celery、KoKo、Chen、Kael 和 Web，另有一次性 init 与本地 Redis。5.x 不再部署独立 Lion 容器，其远程桌面实现已整合到 KoKo。JumpServer 项目采用 GPLv3，Pigsty 模板采用 Apache-2.0。
+
+2026-12-12 的全新安装检查在 ARM64 上模拟运行 amd64 镜像，使用 PostgreSQL 18.7。`v5.2.1-ce` 完成了迁移，七个常驻服务均健康。此次检查未覆盖原生 ARM64 镜像、SSH 或 RDP 会话及原地升级。
 
 2026-11-30 在 amd64、PG18.7 的全新部署上验证了 `v5.1.1-ce`。数据库迁移完成，七个常驻服务均健康，Nginx 转发的 API 可用。 下表的完整功能验收和跨版本升级记录来自 `v5.0.0-ce`。
 
 外部 PostgreSQL 18 后端与 PostgreSQL 数据库资产是两条独立连接路径。实测范围见下表；RDP/VNC、原生客户端、ARM64、企业版组件和外部模型推理不在本次验收范围内。Kael 的登录鉴权、会话存储与权限隔离可以在未配置模型提供商时验证，模型推理仍需另行配置和验证。上游仅持久保存含消息的普通会话，空白会话草稿在重启后不保留。5.0.0 上的 Core / Kael 委托认证已验证，成功加载 952 项操作定义；5.1 改为转发用户的 Core 会话，不再使用委托认证。
 
-| 验证路径 | 5.x 新装 | 4.10.19 → 5.0.0 |
+| 验证路径 | 5.0.0 新装 | 4.10.19 → 5.0.0 |
 |----------|----------|-------------------|
 | 外部 PostgreSQL 18.6、普通应用角色 | 通过 | 通过 |
 | API 与网页登录、越权拒绝 | 通过 | 通过，保留原始用户与权限 |

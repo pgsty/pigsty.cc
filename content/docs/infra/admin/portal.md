@@ -72,11 +72,19 @@ infra_portal:
 | `index`     | 启用目录列表（用于静态服务）   |
 | `log`       | 自定义日志文件名称        |
 | `websocket` | 启用 WebSocket 支持  |
+| `overwrite_forwarded_headers` | 用本机请求信息重写转发头，默认 `false` |
+| `proxy_read_timeout` | 上游响应两次读取之间的超时秒数，默认 `120` |
 | `auth`      | 启用 Basic Auth 认证 |
 | `realm`     | Basic Auth 认证提示语 |
 {.full-width}
 
 指定 `conf` 时优先使用该模板；未指定时，角色才根据 `home`、`path`、`endpoint` 自动选择通用模板。
+
+`endpoint.conf` 默认保留 `$http_host`，并将客户端地址追加到 `X-Forwarded-For`。
+当 Pigsty Nginx 直接终止客户端 TLS 时，[**Keycloak**](/docs/app/keycloak/) 和 [**Supabase**](/docs/app/supabase/) 模板启用 `overwrite_forwarded_headers`。此时 `X-Forwarded-Host`、`X-Forwarded-Proto`、`X-Forwarded-Port`、`X-Forwarded-For` 分别取 `$host`、`$scheme`、`$server_port`、`$remote_addr`，并清除 `X-Forwarded-Prefix`。
+如果 TLS 在前置负载均衡器上终止，先核对代理链，否则应用可能收到错误的协议、端口或客户端地址。
+
+`proxy_read_timeout` 限制的是读取间隔。Supabase 门户设置为 `300` 秒，以匹配 Envoy 的空闲超时。
 
 ----------------
 
@@ -253,7 +261,7 @@ Pigsty 的默认首页 `home` 服务器提供以下内置路由：
 
 ## 完整示例
 
-以下是 Pigsty 公开演示站点 [demo.pigsty.cc](https://demo.pigsty.cc) 使用的 Nginx 配置：
+下例假设 Nginx 与 Supabase、Keycloak 位于同一台主机，并由 Nginx 直接终止 TLS。请按实际部署替换域名和证书。
 
 ```yaml
 infra_portal:
@@ -268,7 +276,8 @@ infra_portal:
   gitea        : { domain: git.pigsty.cc  ,endpoint: "127.0.0.1:8889" }
   wiki         : { domain: wiki.pigsty.cc ,endpoint: "127.0.0.1:9002" }
   noco         : { domain: noco.pigsty.cc ,endpoint: "127.0.0.1:9003" }
-  supa         : { domain: supa.pigsty.cc ,endpoint: "10.10.10.10:8000" ,websocket: true }
+  supa         : { domain: supa.pigsty.cc ,endpoint: "127.0.0.1:8000" ,websocket: true ,enforce_https: true ,overwrite_forwarded_headers: true ,proxy_read_timeout: 300 }
+  keycloak     : { domain: sso.pigsty.cc  ,endpoint: "127.0.0.1:8891" ,enforce_https: true ,overwrite_forwarded_headers: true }
   dify         : { domain: dify.pigsty.cc ,endpoint: "10.10.10.10:8001" ,websocket: true }
   odoo         : { domain: odoo.pigsty.cc ,endpoint: "127.0.0.1:8069"   ,websocket: true }
   mm           : { domain: mm.pigsty.cc   ,endpoint: "10.10.10.10:8065" ,websocket: true }

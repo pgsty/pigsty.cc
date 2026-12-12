@@ -227,7 +227,11 @@ pg_pitr:
   port: 5432                       # 恢复端口，默认取 pg_port
 ```
 
-`backup: true` 要求 `<data>-backup` 尚不存在。外置 WAL、表空间和挂载点需另行备份。节点本地 POSIX 仓库默认由从库通过 pgBackRest SSH 访问主库，对象仓库由各节点直接访问。
+设置 `backup: true` 后，剧本在 **暂停 Patroni 或停止服务前** 检查清单主库上的 `<data>-backup`。路径已存在时，`down` 会直接退出。单独执行 `-t pitr` 或 `-t backup` 时也会检查。实际改名发生在恢复阶段，只能保留主库自包含的数据目录。外置 WAL、表空间和挂载点需另行备份。
+
+如果上次恢复已留下副本，需要同时保留当前目录时，先检查磁盘空间并将旧副本改名。确认可以覆盖当前目录后，也可改用 `backup: false` 原地重试。pgBackRest 会使用 `--delta` 恢复，保留已有的 `<data>-backup`。
+
+节点本地 POSIX 仓库默认由从库通过 pgBackRest SSH 访问主库，对象仓库由各节点直接访问。
 
 [参数映射](/docs/pgsql/backup/mechanism/#参数如何映射)
 

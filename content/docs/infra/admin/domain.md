@@ -233,6 +233,7 @@ Pigsty 扩展预留了以下域名用于各种应用服务：
 | `git.pigsty`  | Gitea Git 服务     |
 | `wiki.pigsty` | Wiki.js 文档       |
 | `noco.pigsty` | NocoDB           |
+| `sso.pigsty`  | [Keycloak](/docs/app/keycloak/) |
 | `supa.pigsty` | Supabase         |
 | `dify.pigsty` | Dify AI          |
 | `odoo.pigsty` | Odoo ERP         |

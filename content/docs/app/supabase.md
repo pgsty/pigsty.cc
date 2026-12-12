@@ -16,7 +16,7 @@ Pigsty 可以帮助您在自己的服务器上（物理机/虚拟机/云服务�
 
 下面的安装命令使用配套的 [**应用文件**](https://github.com/pgsty/pigsty/tree/main/app/supabase) 与 [**配置模板**](https://github.com/pgsty/pigsty/blob/main/conf/supabase.yml)，默认使用 Envoy（`api-gw`）网关和外置 PG18。
 
-模板基于 Supabase `self-hosted/v0.8.4`，包含 Envoy 适配与迁移脚本。部署或升级时请使用同一 Pigsty 版本中的配置模板、应用目录和 SQL 文件，不能仅复制新 YAML 或 SQL 完成跨版本升级。
+模板基于 Supabase [**`self-hosted/v0.8.6`**](https://github.com/supabase/supabase/tree/d65dacdb74d173f73839c98c09d74ddcc88a6502/docker)。以下命令仅用于全新安装。已有部署请先阅读 [**升级说明**](#升级现有部署)，保留原有凭据和加密密钥。
 
 
 
@@ -28,14 +28,14 @@ Pigsty 可以帮助您在自己的服务器上（物理机/虚拟机/云服务�
 
 ```bash
 cd ~/pigsty
-./configure -c supabase    # 使用 supabase 配置（请在 pigsty.yml 中更改凭据）
-vi pigsty.yml              # 编辑域名、密码、密钥...
+./configure -c supabase -g # 为全新安装生成凭据
+vi pigsty.yml              # 设置域名、外部 URL 和证书
 ./deploy.yml               # 标准单机部署 pigsty
 ./docker.yml -l supabase   # 在 supabase 组安装 docker 模块
 ./app.yml -l supabase      # 在 supabase 组启动无状态容器（可能较慢）
 ```
 
-安装完毕后，使用浏览器访问 `8000` 端口造访 Supa Studio，用户名 `supabase`，密码 `pigsty`。
+通过配置的 HTTPS 门户（默认 `https://supa.pigsty`）访问 Studio。使用 `supabase` 和清单中的 `DASHBOARD_PASSWORD` 登录。网关默认只监听 `127.0.0.1:8000`，公开注册默认关闭。
 
 ![Supabase](/img/pigsty/supabase.webp)
 
@@ -51,7 +51,7 @@ vi pigsty.yml              # 编辑域名、密码、密钥...
 - [ ] 带有静态内网 IPv4 地址
 - [ ] 安装支持的 [**Linux 发行版**](/docs/ref/linux)
 - [ ] [**标准安装**](/docs/setup/install) Pigsty
-- [ ] 修改配置文件，域名，密码，IP 地址
+- [ ] 配置 DNS、受信任的证书和外部 URL，将生成的清单安全地备份到其他主机
 - [ ] [**安装 Docker 模块**](/docs/docker)，确保代理/镜像站可用
 - [ ] 使用 Pigsty 提供的 [`app.yml`](/docs/docker/playbook) 拉起 Supabase
 
@@ -134,22 +134,20 @@ Supabase 内置了一系列由他们自己开发维护的 PG 扩展。Supabase �
 让我们先从单节点 Supabase 部署开始，我们会在后面进一步介绍多节点高可用部署的方法。
 
 [准备](/docs/deploy/prepare) 一台全新 [Linux 服务器](/docs/deploy/prepare)，使用 Pigsty 提供的 [`supabase`](/docs/conf/supabase/) 配置模板执行 [标准安装](/docs/setup/install)，
-然后额外运行 [`docker.yml`](/docs/docker/playbook#dockeryml) 与 `app.yml` 拉起无状态部分的 Supabase 容器即可（默认 `api-gw` HTTP 端口为 `8000`，可通过 Nginx 门户接入 HTTPS）。
+然后运行 [`docker.yml`](/docs/docker/playbook#dockeryml) 和 `app.yml` 拉起 Supabase 容器。Nginx 在同一主机上终止 TLS，将 HTTP 请求重定向到 HTTPS。
 
 ```bash
 cd ~/pigsty
-./configure -c supabase    # 使用 supabase 配置（请在 pigsty.yml 中更改凭据）
-vi pigsty.yml              # 编辑域名、密码、密钥...
+./configure -c supabase -g # 为全新安装生成凭据
+vi pigsty.yml              # 设置域名、外部 URL 和证书
 ./deploy.yml               # 安装 pigsty
 ./docker.yml -l supabase   # 在 supabase 组安装 docker compose 组件
 ./app.yml -l supabase      # 在 supabase 组启动无状态容器
 ```
 
-在部署 Supabase 前请根据实际情况修改自动生成的 `pigsty.yml` 配置文件中的参数（域名与密码）
-如果只是本地开发测试，可以先跳过，我们将在后面介绍如何通过修改配置文件来进一步定制。
+执行 `./deploy.yml` 前，请先检查 `pigsty.yml` 中的 [**域名与证书**](#进阶主题域名接入)。`SUPABASE_PUBLIC_URL` 应与网关的 HTTPS 地址一致，`SITE_URL` 指向前端，`API_EXTERNAL_URL` 是带 `/auth/v1` 后缀的 Auth 地址。Silo 端点也需要正确的域名解析和匹配的证书。
 
-如果配置无误，大约十分钟后，就可以在本地网络通过 `http://<your_ip_address>:8000` 访问到 Supabase Studio 图形管理界面了。
-默认的用户名与密码分别是： `supabase` 与 `pigsty`。
+`-g` 会生成应用凭据和加密密钥，省略它会保留公开的演示凭据。部署完成后，通过 `SUPABASE_PUBLIC_URL` 登录 Studio。请限制 Studio 和管理接口的访问范围。
 
 ![Supabase](/img/pigsty/supabase.webp)
 
@@ -157,8 +155,8 @@ vi pigsty.yml              # 编辑域名、密码、密钥...
 
 - 在中国大陆地区，Pigsty 默认使用 1Panel 与 1ms 提供的 DockerHub 镜像站点下载 Supabase 相关镜像，可能会较慢。
 - 你也可以自行配置 [代理](/docs/docker/usage#代理) 与 [镜像站](/docs/docker/usage#镜像站)，`cd /opt/supabase; make pull` 手动拉取镜像。离线导出前先执行 `make pull`，再执行 `make save`，镜像集合以所用版本的 Compose 为准。我们亦提供包含完整离线安装方案的 Supabase 自建专家咨询服务。
-- 如果你需要使用的对象存储功能，那么需要通过域名与 HTTPS 访问 Supabase，否则会出现报错。
-- 对于严肃的生产部署，请 **务必** 修改所有默认密码！
+- 离线包同时包含 Envoy 与 Kong。即使只启用一个网关，也请先拉取两套镜像。
+- 清单默认设置 `DISABLE_SIGNUP: true`，并关闭邮件自动确认、手机注册和手机自动确认。单独使用应用目录中的 `.env` 时，演示默认值仍会自动确认邮箱和手机号。
 
 
 
@@ -181,18 +179,18 @@ Pigsty 的 Supabase 模板不启动上游 Compose 中的 `db` 与 `supavisor` �
 Supabase Studio 的 Query Performance 页面会在 `public, extensions` 搜索路径下访问 `pg_stat_statements`。
 Pigsty 仍然将 `pg_stat_statements` 扩展对象保留在 `monitor` 模式中，以兼容 `pg_exporter` 与现有监控面板；模板会在 `extensions` 模式中创建兼容视图与函数，供 Studio 使用。
 
-当前网关服务名为 `api-gw`。适配 [**`self-hosted/v0.8.4`**](https://github.com/supabase/supabase/tree/189adda99d1b56da55fc5a6ee3f849354aaea92a/docker) 后，默认网关改为 Envoy `1.39.6`，服务名为 `api-gw`，并保留 Kong `3.9.3` 作为可选方案。
+网关服务名为 `api-gw`，默认使用 Envoy `1.39.6`。Kong `3.9.5` 作为过渡选项保留。Studio 镜像版本为 `2026.11.30-sha-2135b29`。
 
 <details>
 <summary>网关切换方式</summary>
 
-使用同版本的配套应用文件，可通过以下组合启用可选的 Kong 网关：
+在已部署的 `/opt/supabase` 目录中执行以下命令可切换到 Kong。后续启动和升级请沿用相同的覆盖文件组合。
 
 ```bash
-docker compose -f docker-compose.yml -f docker-compose.kong.yml up -d
+docker compose -f docker-compose.yml -f docker-compose.kong.yml up -d --wait
 ```
 
-两个网关的 HTTP 端口均由 `API_GW_HTTP_PORT` 控制，默认 `8000`；只有 Kong 配置额外暴露 `KONG_HTTPS_PORT`（默认 `8443`）。
+两个网关都通过 `API_GW_HTTP_PORT` 发布 HTTP 端口，清单默认值为 `127.0.0.1:8000`。只有 Kong 额外发布 `KONG_HTTPS_PORT`，默认值为 `127.0.0.1:8443`。
 
 </details>
 
@@ -213,7 +211,18 @@ Supabase 的部分功能需要发送邮件，所以要用到 SMTP 服务。除�
 
 ## 升级现有部署
 
-同版本维护时保留配套的应用配置。升级现有部署前，请准备完整且同版本的 `app/supabase/`、`conf/supabase.yml` 与相关 SQL，再安排停机与迁移：
+部署时使用同一版本的 `app.yml`、`app/supabase/`、`conf/supabase.yml` 和相关 SQL。较早版本请先逐节检查下方迁移要求。
+
+### 从 0.8.4 升级到 0.8.6
+
+**Realtime 和 Logflare 启动时会执行单向迁移。** 安排维护窗口，停止写入，确认 `postgres`、`_supabase`、Silo 或 S3 对象、函数、代码片段、清单、`.env`、证书与本地覆盖文件均可恢复。先在副本上演练。回退时须同时恢复旧镜像、对应的数据和配置。
+
+1. 把新选项合并到原清单，保留所有凭据和加密密钥。升级时不要重跑 `configure -g`、`deploy.yml` 或新库基线 `files/supabase.sql`。
+2. 若 Nginx 与网关同机，将 `API_GW_HTTP_PORT` 设为 `"127.0.0.1:8000"`，`KONG_HTTPS_PORT` 设为 `"127.0.0.1:8443"`。旧的纯数字端口会发布到所有网卡。单独更新 [**Nginx 门户**](#进阶主题域名接入)，核对上游地址、HTTPS 跳转和注册策略。
+3. 备份自定义函数及本地改动，一起更新 Compose 文件、Realtime 启动脚本、网关模板、完整的 Edge Functions worker 和 Vector 配置。默认 Envoy 与 HS256 组合使用 `./app.yml -l supabase`。使用覆盖文件时，先执行 `./app.yml -l supabase -t app_install,app_config`，再进入 `/opt/supabase`，按原来的 `-f` 组合启动并等待服务就绪。
+4. 验证登录、PostgREST、Realtime 订阅、文件上传下载、Edge Functions 和 Studio 日志。门户与 Envoy 的空闲超时为 300 秒。检查网关为 Storage、REST 和函数响应添加的内容安全策略（CSP）。签名上传 URL 默认有效期改为 7200 秒，若要保留旧值，请设 `UPLOAD_SIGNED_URL_EXPIRATION_TIME: 60`。
+
+[**模板升级记录**](https://github.com/pgsty/pigsty/tree/main/app/supabase#existing-deployments) 覆盖了 PostgreSQL 18.7 上 Realtime `v2.148.3 → v2.177.1` 和 Logflare `1.50.15 → 1.56.0` 的独立迁移与还原。完整业务栈仍需单独演练。
 
 <details>
 <summary>0.8.4 升级说明：安全更新、单向 Storage 迁移与 Edge Functions</summary>
@@ -227,10 +236,10 @@ Supabase 的部分功能需要发送邮件，所以要用到 SMTP 服务。除�
 请检查以下行为变化：
 
 - 网关不再为 `/functions/v1/` 应答预检请求或添加 CORS 响应头。从浏览器调用的 Edge Functions 需要自行 [处理 CORS](https://supabase.com/docs/guides/functions/cors)。两个网关都会在该路由上转换 `sb_` publishable/secret key。
-- Functions 容器的内存上限由 `FUNCTIONS_MEMORY_LIMIT` 控制（默认 `2g`），由所有 worker 共享，单个 worker 最多 256 MiB。如需更多内存，请在重建容器前于 `apps.supabase.conf` 中调大。请求空闲超时为 150 秒；Pigsty Nginx 门户仍有自己的 120 秒读超时。
+- Functions 容器的内存上限由 `FUNCTIONS_MEMORY_LIMIT` 控制（默认 `2g`），由所有 worker 共享，单个 worker 最多 256 MiB。0.8.4 的请求空闲超时为 150 秒，当时 Pigsty 门户的读超时为 120 秒。
 - 移除了裸路径 `/.well-known/oauth-authorization-server`。请改用 `/.well-known/oauth-authorization-server/auth/v1`，或不再需要 API Key 的 `/auth/v1/.well-known/oauth-authorization-server` 与 `/auth/v1/.well-known/openid-configuration`。
-- Realtime 以 UID 65534 运行，挂载进容器的自定义文件需对该用户可读；模板本身没有挂载文件。Postgres Changes 订阅现在按模式名与表名精确匹配。
-- Logflare 保持 `1.50.15`：`1.52` 及以后版本会导致 Studio 在 Postgres 后端上的日志查询失败。
+- Realtime 以 UID 65534 运行，挂载的文件需对该用户可读。Postgres Changes 订阅按模式名与表名精确匹配。
+- 0.8.4 使用 Logflare `1.50.15`。升级到 0.8.6 时请按上方步骤处理日志库迁移。
 
 服务名称没有变化。更新文件后，使用原有的 Compose 覆盖文件组合重建即可。完整清单见 [模板升级说明](https://github.com/pgsty/pigsty/tree/main/app/supabase#existing-deployments)。
 
@@ -280,24 +289,13 @@ SELECT has_schema_privilege('supabase_functions_admin', 'extensions', 'USAGE')
 
 **Pigsty 基础组件**
 
-对于严肃的生产部署，我们强烈建议您修改 Pigsty 基础组件的密码。因为这些默认值是公开且众所周知的，不改密码上生产无异于裸奔：
+全新安装请使用 `./configure -c supabase -g`。生成的 `pigsty.yml` 权限为 `0600`，包含数据库角色密码、Silo 和 S3 凭据、[`pg_secret_key`](/docs/pgsql/param/#pg_secret_key) 及 pgBackRest 仓库加密密码。请保留异机备份，已有加密数据仍需使用原来的 Vault 根密钥和备份密码。
 
-- [`grafana_admin_password`](/docs/infra/param/#grafana_admin_password): `pigsty`，Grafana 管理员密码
-- [`pg_admin_password`](/docs/pgsql/param/#pg_admin_password): `DBUser.DBA`，PG 超级用户密码
-- [`pg_monitor_password`](/docs/pgsql/param/#pg_monitor_password): `DBUser.Monitor`，PG 监控用户密码
-- [`pg_replication_password`](/docs/pgsql/param/#pg_replication_password): `DBUser.Replicator`，PG 复制用户密码
-- [`patroni_password`](/docs/pgsql/param/#patroni_password): `Patroni.API`，Patroni 高可用组件密码
-- [`haproxy_admin_password`](/docs/node/param/#haproxy_admin_password): `pigsty`，负载均衡器管控密码
-- [`minio_secret_key`](/docs/minio/param/#minio_secret_key): `S3User.MinIO`，Silo 根用户密钥
-- [`etcd_root_password`](/docs/etcd/param/#etcd_root_password): `Etcd.Root`，Etcd 根用户密码
-- 此外，强烈建议您修改 Supabase 使用的 [PostgreSQL 业务用户](/docs/conf/supabase/) 密码，默认为 `DBUser.Supa`
-- 若使用 Supabase Vault 存储凭据，建议在 `pg-meta` 集群参数中设置随机 64 位十六进制 [`pg_secret_key`](/docs/pgsql/param/#pg_secret_key)（`openssl rand -hex 32`），替代默认的 `sha256(pg_cluster)`
-
-以上密码为 Pigsty 组件模块的密码，强烈建议在安装部署前就设置完毕。
+多个数据库角色共用 `POSTGRES_PASSWORD`，其中包括超级用户 `supabase_admin`。建议使用独立集群，按实际容器网段收紧 HBA。Vector 需要访问 Docker 套接字，即使只读挂载也具备控制宿主机的能力。仅部署可信的函数代码。
 
 **Supabase 密钥**
 
-除了 Pigsty 组件的密码，你还需要 [修改 Supabase 的密钥](https://supabase.com/docs/guides/self-hosting/docker#securing-your-services)，包括
+`-g` 会生成默认 HS256 模式所需的签名密钥和两枚有效期为五年的 JWT，以及 Studio、Realtime 和 Logflare 凭据。请在到期前安排轮换，切勿将 `SERVICE_ROLE_KEY` 发给浏览器客户端。
 
 - [`JWT_SECRET`](/docs/conf/supabase/)：JWT 签名密钥，长度至少 32 个字符
 - [`ANON_KEY`](/docs/conf/supabase/)：匿名用户的 JWT 凭据
@@ -309,24 +307,22 @@ SELECT has_schema_privilege('supabase_functions_admin', 'extensions', 'USAGE')
 - [`SECRET_KEY_BASE`](/docs/conf/supabase/)：Realtime 使用的随机密钥
 - [`REALTIME_DB_ENC_KEY`](/docs/conf/supabase/)：Realtime 数据库加密密钥
 - [`DASHBOARD_USERNAME`](/docs/conf/supabase/)：Supabase Studio Web 界面的默认用户名，默认为 `supabase`
-- [`DASHBOARD_PASSWORD`](/docs/conf/supabase/)：Supabase Studio Web 界面的默认密码，默认为 `pigsty`
+- [`DASHBOARD_PASSWORD`](/docs/conf/supabase/)：`-g` 为 Studio 生成的登录密码
 - [`LOGFLARE_PUBLIC_ACCESS_TOKEN`](/docs/conf/supabase/)：Logflare 公开访问令牌，至少 32 个随机字符
 - [`LOGFLARE_PRIVATE_ACCESS_TOKEN`](/docs/conf/supabase/)：Logflare 私有访问令牌，至少 32 个随机字符
 - [`LOGFLARE_DB`](/docs/conf/supabase/) / [`LOGFLARE_SCHEMA`](/docs/conf/supabase/)：Logflare / Analytics 使用的内部数据库与模式，默认是 `_supabase` / `_analytics`
 
-这里请您务必参照 [Supabase教程：保护你的服务](https://supabase.com/docs/guides/self-hosting/docker#generate-api-keys) 里的说明：
+若自行配置密钥，请参照 [**Supabase 配置指南**](https://supabase.com/docs/guides/self-hosting/docker#generate-api-keys) 检查各项依赖。
 
-- 生成一个长度超过 40 个字符的 `JWT_SECRET`，并使用教程中的工具签发 `ANON_KEY` 与 `SERVICE_ROLE_KEY` 两个 JWT。
-- 使用教程中提供的工具，根据 `JWT_SECRET` 以及过期时间等属性，生成一个 `ANON_KEY` JWT，这是匿名用户的身份凭据。
-- 使用教程中提供的工具，根据 `JWT_SECRET` 以及过期时间等属性，生成一个 `SERVICE_ROLE_KEY`，这是权限更高服务角色的身份凭据。
+- 使用同一个随机 `JWT_SECRET` 签发 `ANON_KEY` 与 `SERVICE_ROLE_KEY`，三者需配套更新。
 - 如果您使用新版不透明 API Key 或非对称 JWT，请同步生成并填写 `SUPABASE_PUBLISHABLE_KEY`、`SUPABASE_SECRET_KEY`、`JWT_KEYS`、`JWT_JWKS` 与对应的非对称 `ANON_KEY` / `SERVICE_ROLE_KEY`。
 - 指定一个32个字符以上的随机字符串密钥 `PG_META_CRYPTO_KEY`，用于加密 Studio UI 与 meta 服务的交互
 - `SECRET_KEY_BASE` 至少 64 个字符；`REALTIME_DB_ENC_KEY` 必须恰好 16 个字符。
 - 为 `S3_PROTOCOL_ACCESS_KEY_ID` 与 `S3_PROTOCOL_ACCESS_KEY_SECRET` 生成独立随机凭据，不要复用对象存储管理员密码。
 - 如果您使用的 PostgreSQL 业务用户使用了不同于默认值的密码，请相应修改 [`POSTGRES_PASSWORD`](/docs/conf/supabase/) 的值
 - 如果您的对象存储使用了不同于默认值的密码，请相应修改 [`S3_ACCESS_KEY`](/docs/conf/supabase/) 与 [`S3_SECRET_KEY`](/docs/conf/supabase/) 的值
-- 如果您将 Edge Functions 暴露给不可信客户端，请按需将 [`FUNCTIONS_VERIFY_JWT`](/docs/conf/supabase/) 改为 `true`。
-- [`API_EXTERNAL_URL`](/docs/conf/supabase/) 现在应填写 Auth 服务的外部 URL，保留 `/auth/v1` 后缀，例如 `https://supa.pigsty.cc/auth/v1`；`SITE_URL` 与 `SUPABASE_PUBLIC_URL` 保持站点根 URL。
+- `FUNCTIONS_VERIFY_JWT` 默认为 `false`。对外开放 Edge Functions 前启用验证，或在每个函数中实施授权，并测试浏览器预检请求和 Webhook。
+- `API_EXTERNAL_URL` 需保留 `/auth/v1` 后缀，例如 `https://supa.pigsty.cc/auth/v1`。`SITE_URL` 指向前端，`SUPABASE_PUBLIC_URL` 指向网关根地址。
 - 当前模板的 [`PGRST_DB_SCHEMAS`](/docs/conf/supabase/) 默认为 `public,graphql_public`；`storage` 模式由 Storage API 使用，不再通过 PostgREST 默认暴露。
 
 启用非对称认证时，需同时配置 `JWT_KEYS`、`JWT_JWKS` 和上述四个不透明/非对称 API Key 变量，并启用对应的 Compose 覆盖文件；默认不启用时保留 HS256 模式：
@@ -335,7 +331,7 @@ SELECT has_schema_privilege('supabase_functions_admin', 'extensions', 'USAGE')
 docker compose -f docker-compose.yml -f docker-compose.asymmetric.yml up -d
 ```
 
-若同时选择 Kong，在 `-f docker-compose.asymmetric.yml` 前加入 `-f docker-compose.kong.yml`，后续启动与更新也使用同一组覆盖文件。Edge Functions 通过 `SUPABASE_JWKS` 接收 `JWT_JWKS`，为空时回退到 HS256。升级时将 worker 与共享导入映射 `volumes/functions/deno.jsonc` 一起更新，以支持 `@supabase/functions-js`、`@supabase/server` 与按请求设置的 `SUPABASE_FUNCTION_SLUG`。上游文件来源为 [Supabase 固定提交 `189adda` 的 Functions 目录](https://github.com/supabase/supabase/tree/189adda99d1b56da55fc5a6ee3f849354aaea92a/docker/volumes/functions)，包括新增的 `main/memory-pressure.ts`。
+若同时选择 Kong，在 `-f docker-compose.asymmetric.yml` 前加入 `-f docker-compose.kong.yml`。Edge Functions 通过 `SUPABASE_JWKS` 接收 `JWT_JWKS`，为空时回退到 HS256。请同步更新 [**完整的 Functions 目录**](https://github.com/supabase/supabase/tree/d65dacdb74d173f73839c98c09d74ddcc88a6502/docker/volumes/functions) 中的 worker、日志与事件模块和共享导入映射 `deno.jsonc`，保留本地业务函数。
 
 修改 Supabase 凭据后，需要更新配置并重建容器。以下命令及后文未指定 Compose 覆盖文件的启动示例仅适用于默认 **Envoy + HS256**：
 
@@ -351,18 +347,11 @@ cd /opt/supabase; make up            # 手工执行
 
 ## 进阶主题：域名接入
 
-如果你在本机或局域网内使用 Supabase，那么可以选择 IP:Port 直连 API 网关对外暴露的 HTTP 8000 端口访问 Supabase。
+默认网关仅绑定回环地址。请将域名解析到 Nginx 所在节点，在 `infra_portal`、`node_etc_hosts` 和应用 URL 中同步替换 `supa.pigsty`，并为客户端配置受信任的证书。
 
-你可以使用一个内网静态解析的域名，但对于严肃的生产部署，我们建议您使用真域名 + HTTPS 来访问 Supabase。
-在这种情况下，您的服务器应当有一个公网 IP 地址，你应当拥有一个域名，使用云/DNS/CDN 供应商提供的 DNS 解析服务，将其指向安装节点的公网 IP（可选默认下位替代：本地 `/etc/hosts` 静态解析）。
+下例假设 Nginx 与网关同机，且由 Nginx 直接终止 TLS。如果前面还有其他代理终止 TLS，请先核对 [**转发头设置**](/docs/infra/admin/portal/)。
 
-比较简单的做法是，直接批量替换占位域名（`supa.pigsty`）为你的实际域名，假设为 `supa.pigsty.cc`：
-
-```bash
-sed -ie 's/supa.pigsty/supa.pigsty.cc/g' ~/pigsty/pigsty.yml
-```
-
-如果你没有事先配置好，那么重载 Nginx 和 Supabase 的配置生效即可：
+单节点使用公网证书时，修改清单后执行以下命令。
 
 ```bash
 make cert       # 通过 lego 申请免费 HTTPS 证书
@@ -379,7 +368,10 @@ all:
       home: { domain: i.pigsty.cc }   # 替换为你的域名！
       supa:
         domain: supa.pigsty.cc        # 替换为你的公网域名（默认自动启用 ACME）！
-        endpoint: "10.10.10.10:8000"
+        endpoint: "127.0.0.1:8000"
+        enforce_https: true
+        overwrite_forwarded_headers: true
+        proxy_read_timeout: 300
         websocket: true
 
   children:
@@ -388,6 +380,8 @@ all:
         apps:
           supabase:                                         # supabase 应用定义
             conf:                                           # 覆盖 /opt/supabase/.env
+              API_GW_HTTP_PORT: "127.0.0.1:8000"
+              KONG_HTTPS_PORT: "127.0.0.1:8443"
               SITE_URL: https://supa.pigsty.cc              # <------- 修改为您的外部域名
               API_EXTERNAL_URL: https://supa.pigsty.cc/auth/v1 # <--- Auth 服务外部 URL，保留 /auth/v1
               SUPABASE_PUBLIC_URL: https://supa.pigsty.cc   # <------- 别忘了在 infra_portal 中配置！
@@ -412,14 +406,11 @@ all:
 
 ```yaml
 # if using s3/minio as file storage
-S3_BUCKET: pigsty-supa                     # 兼容旧模板，与 GLOBAL_S3_BUCKET 保持一致
 GLOBAL_S3_BUCKET: pigsty-supa              # Supabase Storage 实际使用的 bucket
 S3_ENDPOINT: https://oss-cn-beijing.aliyuncs.com
 S3_ACCESS_KEY: <your_access_key>
 S3_SECRET_KEY: <your_secret_key>
 S3_FORCE_PATH_STYLE: false                 # 阿里云 OSS 使用 host-style URI
-S3_PROTOCOL: https
-S3_REGION: oss-cn-beijing                  # 兼容旧模板，与 REGION 保持一致
 REGION: oss-cn-beijing                     # Supabase Storage 实际使用的 region
 STORAGE_TENANT_ID: pigsty                  # Supabase Storage tenant id
 S3_PROTOCOL_ACCESS_KEY_ID: <independent_access_key>
@@ -473,7 +464,7 @@ pg-backup full
 
 ## 进阶主题：使用SMTP
 
-你可以使用 SMTP 来发送邮件，修改 supabase 应用配置，添加 SMTP 信息：
+公开注册默认关闭。要允许邮箱注册，先配置 SMTP 和允许的回调地址，再将 `DISABLE_SIGNUP` 设为 `false`。保持 `ENABLE_EMAIL_AUTOCONFIRM: false` 并验证确认邮件能正常投递。手机注册需另行配置短信服务。
 
 ```yaml
 all:
@@ -510,7 +501,7 @@ all:
 - [ETCD](/docs/etcd/)： DCS 需要使用三个节点或以上，才能容忍一个节点的故障。
 - [PGSQL](/docs/pgsql/)： PGSQL 同步提交不丢数据模式，建议使用至少三个节点。
 - [INFRA](/docs/infra/)：监控基础设施故障影响稍小，建议生产环境使用双副本
-- Supabase 无状态容器本身也可以是多节点的副本，可以实现高可用。
+- Supabase 容器需单独部署多副本并验证可用性。Realtime 默认每次启动生成独立的 Erlang cookie，多实例组网时需设置共享的 `RELEASE_COOKIE`，并配置节点发现与网络。
 
 在这种情况下，您还需要修改 PostgreSQL 与 Silo 的接入点，使用 DNS / L2 VIP / HAProxy 等 [高可用接入点](/docs/pgsql/service#接入服务)
 关于这些部分，您只需参考 Pigsty 中各个模块的文档进行配置部署即可。

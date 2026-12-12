@@ -183,7 +183,7 @@ bin/pgsql-hba pg-test             # 重载 pg-test 的 pg/pgb HBA 规则
 #     - pg_service_config : 为 pg 服务生成本地 haproxy 配置
 #     - pg_service_reload : 使用 haproxy 暴露 postgres 服务
 #
-# pg_done                 : 打印部署摘要
+# pg_done                 : 打印连接信息，创建 stanza 或初始备份失败时提示重试
 #
 # monitor                 : 设置 pgsql 监控并注册到基础设施
 #   - pg_exporter         : 配置并启动 pg_exporter
@@ -488,15 +488,20 @@ pg_monitor_password: DBUser.Monitor    # 监控密码
 
 **远程数据库配置**
 
-远程 PostgreSQL 实例需要创建监控用户：
+在采集器的主连接数据库（通常是 `postgres`）创建监控用户，将示例密码替换为清单中的实际密码。以下示例假设已预加载 `pg_stat_statements`。如果扩展已安装在其他模式，请在 `GRANT USAGE` 和 `search_path` 中使用实际的模式名。
 
 ```sql
 CREATE USER dbuser_monitor;
 COMMENT ON ROLE dbuser_monitor IS 'system monitor user';
 ALTER USER dbuser_monitor PASSWORD 'DBUser.Monitor';
 GRANT pg_monitor TO dbuser_monitor;
+CREATE SCHEMA IF NOT EXISTS monitor;
 CREATE EXTENSION IF NOT EXISTS "pg_stat_statements" WITH SCHEMA "monitor";
+GRANT USAGE ON SCHEMA monitor TO dbuser_monitor;
+ALTER ROLE dbuser_monitor SET search_path = monitor, public;
 ```
+
+如果使用专用监控账号且服务商允许，可按 [**监控用户配置**](/docs/pgsql/monitor/#监控用户) 将该账号的 `pg_stat_statements.track` 设为 `none`。
 
 **限制**
 

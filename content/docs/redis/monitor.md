@@ -18,6 +18,8 @@ REDIS 模块提供了 3 个监控面板
 - Redis Cluster：redis 集群详情
 - Redis Instance：redis 实例详情
 
+Redis Overview 和 Redis Cluster 的告警计数取所选时间范围结束时的 `Firing` 和 `Pending` 数量。按名称和级别分组的列表只显示当时仍在触发的告警，已恢复的告警可在历史图中查看。
+
 
 ----------------
 

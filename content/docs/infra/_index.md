@@ -407,10 +407,10 @@ INFRA 模块剧本 [`deploy.yml`](https://github.com/pgsty/pigsty/blob/main/depl
 > [![logs-instance.jpg](/img/dashboard/logs-instance.jpg)](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/logs-instance.json)
 
 
-[CMDB Overview（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/inventory-cmdb.json)：CMDB 可视化
+[Inventory CMDB（定义）](https://github.com/pgsty/pigsty/blob/main/files/grafana/infra/inventory-cmdb.json)：CMDB 可视化
 
-> [!DETAILS]- CMDB Overview Dashboard
-> [![cmdb-overview.jpg](/img/dashboard/cmdb-overview.jpg)](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/inventory-cmdb.json)
+> [!DETAILS]- Inventory CMDB Dashboard
+> [![cmdb-overview.jpg](/img/dashboard/cmdb-overview.jpg)](https://github.com/pgsty/pigsty/blob/main/files/grafana/infra/inventory-cmdb.json)
 
 
 [ETCD Overview](https://demo.pigsty.cc/ui/d/etcd-overview)：etcd 监控指标与日志

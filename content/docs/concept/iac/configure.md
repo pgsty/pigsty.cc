@@ -46,6 +46,8 @@ cd ~/pigsty
 
 `-v` 的取值由模板决定。`fat`、`rich`、`vibe`、`docker`、`supabase`、`app/supa`、`fork/pgsql`、`fork/pgedge`、`demo/demo` 和 `demo/saas` 接受 PG15–18。`ha/citus` 和 `build/oss` 接受 PG15–19，`fork/mongo` 和 `app/jumpserver` 接受 PG16–19，`fork/oriole` 接受 PG16–18，`fork/mssql` 接受 PG17–18。`fork/polar` 仅接受 PG17，`fork/agens` 仅接受 PG18，`fork/ivory` 和 `fork/pgtde` 接受 PG18–19，`fork/halo` 和 `pg19` 仅接受 PG19。`demo/kernel` 为各集群分别指定版本，因此不接受 `-v`。在 EL8 上，原生 PostgreSQL 支持 PG15–18，`fork/ivory` 也支持 PG19。
 
+[`app/keycloak`](/docs/conf/keycloak/) 默认使用 PG18。模板检查接受 PG14–18，但常规 Linux 探测会拒绝已退役的 PG14，实际部署请选择 PG15–18。
+
 -----------------
 
 ## 使用示例
@@ -61,7 +63,8 @@ cd ~/pigsty
 ./configure -c slim               # 使用精简模板（仅 PGSQL + ETCD）
 ./configure -c full               # 使用 4 节点高可用沙箱模板，等价于 ha/full
 ./configure -c ha/trio            # 使用 3 节点高可用模板
-./configure -c supabase           # 使用 Supabase 自托管模板
+./configure -c supabase -g        # 全新安装 Supabase
+./configure -c app/keycloak -g    # 全新安装 Keycloak
 ./configure -c app/immich         # 使用 Immich 相册模板
 
 # 指定 PostgreSQL 版本
@@ -282,6 +285,11 @@ $ ./configure -g
 [INFO] random passwords generated, check and save them
 ```
 
+以下模板在全新安装时会额外生成应用凭据。密码不会显示在终端，请妥善备份权限为 `0600` 的输出清单。升级时沿用原清单和密钥，不要重新执行 `configure -g`。
+
+- [**Supabase**](/docs/conf/supabase/)（`supabase`、`app/supa`）生成配套的 HS256 签名密钥和两枚有效期为五年的 API 令牌，以及 Studio、Realtime、日志、S3、Vault 和 pgBackRest 所需的凭据和密钥。
+- [**Keycloak**](/docs/conf/keycloak/)（`app/keycloak`）分别生成 `keycloak_db_password` 和临时管理员密码 `KC_BOOTSTRAP_ADMIN_PASSWORD`。
+
 
 -----------------
 
@@ -352,6 +360,7 @@ conf/ → conf/ha/ → conf/fork/ → conf/app/ → conf/demo/ → conf/build/
 |  `app/registry`  | Docker Registry 配置 |
 |   `app/immich`   | Immich 相册与视频管理配置   |
 | `app/jumpserver` | JumpServer 堡垒机配置   |
+| `app/keycloak` | Keycloak 身份与访问管理 |
 | `app/discourse`  | Discourse 社区论坛配置   |
 {.full-width .wide .expand}
 

@@ -25,13 +25,21 @@ categories: [参考]
 | [VictoriaMetrics Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/vmetrics-instance.json) | VictoriaMetrics 抓取/查询状态 |
 | [VMAlert Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/vmalert-instance.json) | 告警规则执行情况 |
 | [Alertmanager Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/alertmanager-instance.json) | 告警聚合与通知 |
-| [VictoriaLogs Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/vlogs-instance.json) | 日志写入、查询与索引 |
+| [VictoriaLogs Instance（定义）](https://github.com/pgsty/pigsty/blob/main/files/grafana/infra/vlogs-instance.json) | 日志写入、查询与索引 |
 | [Logs Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/logs-instance.json) | 查阅单个节点上的日志信息 |
-| [VictoriaTraces Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/vtraces-instance.json) | Trace 存储与查询 |
-| [Inventory CMDB（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/inventory-cmdb.json) | CMDB 可视化 |
+| [VictoriaTraces Instance（定义）](https://github.com/pgsty/pigsty/blob/main/files/grafana/infra/vtraces-instance.json) | Trace 存储与查询 |
+| [Inventory CMDB（定义）](https://github.com/pgsty/pigsty/blob/main/files/grafana/infra/inventory-cmdb.json) | 从 CMDB 视图查看 PostgreSQL 集群、实例、服务、数据库和 Redis 集群、实例、节点 |
 | [ETCD Overview](https://demo.pigsty.cc/ui/d/etcd-overview) | etcd 集群监控 |
 | [Vault Overview](https://demo.pigsty.cc/ui/d/vault-overview) | Vault（OpenBao）密钥服务集群监控 |
 {.full-width .wide .expand}
+
+Pigsty Home 的 `Instances` 区域用深红色标出检查失败的实例。同一主机上的 PostgreSQL 和 Node 分别检查，点击对应色块可进入实例面板。
+
+Pigsty Home 和 INFRA Overview 的告警计数取所选时间范围结束时的 `Firing` 和 `Pending` 数量。按名称和级别分组的列表只显示当时仍在触发的告警，已恢复的告警可在历史图中查看。
+
+- **Nginx Instance** 的运行时长从 Nginx Exporter 启动时算起。`stub_status` 不提供 Nginx 进程的启动时间。
+- **Grafana Instance** 按数据源插件统计 `queryData` 请求速率、平均耗时和平均请求大小。一次请求可包含多条查询。
+- **VictoriaLogs 和 VictoriaTraces** 的查询请求速率包含 `/select/` 下的元数据请求。并发查询数只统计正在执行的查询。一次 Trace 写入请求可携带多个 Span，请分别查看每秒请求数和每秒写入的 Span 数。
 
 
 ----------------

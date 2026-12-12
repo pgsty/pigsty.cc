@@ -46,7 +46,14 @@ categories: [任务]
 ./pgsql.yml -t pg_backup -l pg-meta   # 配置 pgbackrest，创建 stanza
 ```
 
-集群初始化后 Pigsty 会自动尝试执行一次初始全量备份；只有备份命令成功后才写入 `/etc/pgbackrest/initial.done`，失败会被剧本忽略且不会留下标记。该文件只防止初始化任务重复执行，最终仍应使用 `pig pb info`（或 `pgbackrest info`）核对仓库中的实际备份状态。
+集群初始化后，Pigsty 默认在主库尝试一次全量备份。若创建 stanza 失败，该节点会跳过初始备份。两类错误都不会中断部署，但正常运行到 `pg_done` 时，受影响的节点会显示 `[WARN]`，指出失败的步骤。修复上方报错后，只重试相关任务。
+
+```bash
+./pgsql.yml -i pigsty.yml -l pg-meta -t pgbackrest_init,pgbackrest_backup,pg_done
+```
+
+只有初始备份命令成功后才会写入 `/etc/pgbackrest/initial.done`，防止重复备份。`[DONE]` 只反映本次运行，单跑 `pg_done` 或使用 `--check` 都无法核验备份。请在主库执行 `pig pb info` 确认仓库中有可用的备份。
+
 定时备份计划通过 [**`pg_crontab`**](/docs/pgsql/param#pg_crontab) 声明，详见 [**备份策略**](/docs/pgsql/backup/policy/)。
 
 

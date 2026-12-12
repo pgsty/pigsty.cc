@@ -44,6 +44,8 @@ categories: [参考]
 
 Pigsty v4.7.0 模板使用 Dify `1.20.0`、plugin daemon `0.6.15-local` 和代码执行沙箱 `0.2.15`。2026-11-30 在 amd64 与 PostgreSQL 18.7 上验证了 API 与 Socket.IO 握手。
 
+插件调试端口默认绑定 `127.0.0.1:5003`。如需远程调试或升级到 `1.21.0`，请先阅读 [**Dify 配置与升级说明**](/docs/app/dify/)。
+
 **Dify 是什么**：
 - 开源的 LLM 应用开发平台
 - 支持 RAG、Agent、Workflow 等 AI 应用模式

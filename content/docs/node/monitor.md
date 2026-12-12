@@ -20,6 +20,8 @@ NODE 仪表盘目录当前包含 10 个监控仪表板；其中 JuiceFS 与 Clau
 
 展示当前环境所有主机节点的总体情况概览。
 
+`Normalized Load (1m)` 用节点最近一分钟的平均负载除以 CPU 核数，方便比较不同规格的主机。HAProxy 按服务汇总所有代理上的会话数和 `UP` 路由数。
+
 [![node-overview.jpg](/img/dashboard/node-overview.jpg)](https://demo.pigsty.cc/ui/d/node-overview)
 
 
@@ -41,6 +43,8 @@ NODE 仪表盘目录当前包含 10 个监控仪表板；其中 JuiceFS 与 Clau
 
 集中展示环境中所有主机的告警信息。
 
+告警计数取所选时间范围结束时的 `Firing` 和 `Pending` 数量。按名称和级别分组的列表只显示当时仍在触发的告警，已恢复的告警可在历史图中查看。
+
 [![node-alert.jpg](/img/dashboard/node-alert.jpg)](https://demo.pigsty.cc/ui/d/node-alert)
 
 
@@ -53,7 +57,9 @@ NODE 仪表盘目录当前包含 10 个监控仪表板；其中 JuiceFS 与 Clau
 
 ### Node Haproxy
 
-追踪 HAProxy 负载均衡器的运行情况。
+`Service Status` 统计处于 `UP` 状态的前端和后端数量，后端画在零轴下方。`Server Status by Service` 按服务区分同一后端的状态，`1` 表示可用，`0` 表示不可用。
+
+`Route Matrix` 汇总集群内各代理上报的路由。绿色表示至少一个代理报告该路由为 `UP`，灰色表示有上报但没有代理报告 `UP`，空白表示没有该路由的样本。判断路由是否可用时，即使当前会话数为零，也要查看健康状态。
 
 [![node-haproxy.jpg](/img/dashboard/node-haproxy.jpg)](https://demo.pigsty.cc/ui/d/node-haproxy)
 
@@ -68,6 +74,8 @@ NODE 仪表盘目录当前包含 10 个监控仪表板；其中 JuiceFS 与 Clau
 ### Node Vector
 
 查看 Vector 采集与转发状态，以及日志管道健康度。
+
+输入速率只统计 `source` 接收的事件和字节，输出速率只统计 `sink` 发送的事件和字节，均取最近一分钟的每秒速率。中间转换组件的流量不会重复计入。
 
 [![node-vector.webp](/img/dashboard/node-vector.webp)](https://demo.pigsty.cc/ui/d/node-vector)
 

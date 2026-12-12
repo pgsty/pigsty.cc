@@ -129,7 +129,7 @@ dns_upstreams: [ 10.0.0.53 ]
 这样有利于统一收口访问，减少暴露的端口，便于进行访问控制与审计。
 
 如果你希望通过 Nginx 门户公开新的 WebUI 服务，你可以将服务定义添加到 [`infra_portal`](/docs/infra/param#infra_portal) 参数中。
-例如，下面是 Pigsty 官方 Demo 使用的 Infra 门户配置，对外暴露了几种额外的服务：
+下例假设 Nginx 与 Supabase、Keycloak 位于同一台主机，并由 Nginx 直接终止 TLS。请按实际部署替换域名和证书。
 
 ```yaml
 infra_portal:
@@ -148,7 +148,8 @@ infra_portal:
   gitea        : { domain: git.pigsty.cc  ,endpoint: "127.0.0.1:8889"   }
   wiki         : { domain: wiki.pigsty.cc ,endpoint: "127.0.0.1:9002"   }
   noco         : { domain: noco.pigsty.cc ,endpoint: "127.0.0.1:9003"   }
-  supa         : { domain: supa.pigsty.cc ,endpoint: "127.0.0.1:8000", websocket: true }
+  supa         : { domain: supa.pigsty.cc ,endpoint: "127.0.0.1:8000" ,websocket: true ,enforce_https: true ,overwrite_forwarded_headers: true ,proxy_read_timeout: 300 }
+  keycloak     : { domain: sso.pigsty.cc  ,endpoint: "127.0.0.1:8891" ,enforce_https: true ,overwrite_forwarded_headers: true }
 ```
 
 完成 Nginx 上游服务定义后，使用以下命令重新渲染配置并重载 Nginx：

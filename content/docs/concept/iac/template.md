@@ -45,7 +45,8 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 ./configure -c mongo            # FerretDB / MongoDB 协议兼容栈，等价于 fork/mongo
 ./configure -c mysql            # 原生 MySQL 8.4 部署模板，等价于 demo/mysql
 ./configure -c ha/citus         # Citus 分布式高可用集群（默认 PG18）
-./configure -c supabase         # Supabase 自托管配置 (15~18)
+./configure -c supabase -g      # 全新安装 Supabase（PG15–18）
+./configure -c app/keycloak -g  # 全新安装 Keycloak（默认 PG18）
 
 # 使用多节点高可用模板
 ./configure -c ha/dual          # 使用 2 节点高可用模板
@@ -134,6 +135,7 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 | [**`app/registry.yml`**](/docs/conf/registry/)     | 启动 Docker Registry  |
 | [**`app/immich.yml`**](/docs/conf/immich/)         | 启动 Immich 相册管理应用    |
 | [**`app/jumpserver.yml`**](/docs/conf/jumpserver/) | 启动 JumpServer 堡垒机   |
+| [**`app/keycloak.yml`**](/docs/conf/keycloak/) | 启动 Keycloak 身份服务 |
 | [**`app/discourse.yml`**](/docs/conf/discourse/)   | 启动 Discourse 社区论坛   |
 {.full-width .wide .expand}
 

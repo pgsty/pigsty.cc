@@ -84,7 +84,7 @@ Pigsty 提供四个互补 Dashboard：
 - 集群、Broker、Topic、Partition 与 Consumer Group 清单
 - Broker 可用性、Exporter 健康与集群工作负载
 - Leaderless、Under Replicated、ISR Deficit、Non-Preferred Replica
-- Topic Offset 进展、Consumer Commit 进展与总 Lag
+- 日志末端和已提交 Offset 的增长速率（`Append / Commit Rate`）与总 Lag
 - Consumer Group 成员、Lag 排名和 Topic/Group 下钻
 - Kafka/Exporter 日志量、Firing Alerts 与日志明细
 
@@ -113,7 +113,7 @@ Pigsty 提供四个互补 Dashboard：
 主要内容：
 
 - Topic 与 Partition 清单、Leader、副本、ISR 和 Preferred Leader
-- Current Offset、保留跨度与消息追加速率
+- Current Offset、保留跨度与按分区估算的日志末端 Offset 增长速率（`Partition Append Rate`）
 - Leaderless、ISR Deficit 和 Non-Preferred Replica
 - 关联 Consumer Group、提交进度与 Lag
 
@@ -130,6 +130,8 @@ Pigsty 提供四个互补 Dashboard：
 - Group/Topic/Partition 的已提交 Offset
 - Commit Rate、总 Lag、最大 Partition Lag 与积压趋势
 - Group 到 Topic/Partition 的下钻
+
+Kafka Overview 和 Kafka Consumer 的 `Append / Commit Rate` 用最近五分钟的 Offset 变化估算每秒进度。日志截断或消费回退产生的负斜率按零处理。`Consumer Partition Offsets` 按消费组、主题和分区分别列出已提交的 Offset 与 Lag，不同主题的同号分区各占一行。
 
 常用变量：`cls`、`group`、`topic`、`topk`。
 

@@ -22,15 +22,17 @@ categories: [参考]
 - 适用系统：`el8`, `el9`, `el10`, `d12`, `d13`, `u22`, `u24`, `u26`
 - 适用架构：`x86_64`, `aarch64`
 - PostgreSQL：`15`, `16`, `17`, `18`（模板默认 `18`）
-- Supabase：`self-hosted/v0.8.4` 配套应用镜像集合
+- Supabase：`self-hosted/v0.8.6` 配套应用镜像集合
 - API 网关：默认使用 Envoy（`api-gw`），可选 Kong 覆盖配置
 - 相关配置：[`meta`](/docs/conf/meta/)，[`rich`](/docs/conf/rich/)
 
 启用方式：
 
 ```bash
-./configure -c supabase [-i <primary_ip>]
+./configure -c supabase -g [-i <primary_ip>]
 ```
+
+`-g` 仅用于全新安装。下方是生成凭据前的公开示例，不能直接用于生产。请将生成的 `pigsty.yml` 安全地备份到其他主机，升级时沿用原有清单与密钥。
 
 
 --------
@@ -57,7 +59,7 @@ categories: [参考]
 **架构组成**：
 - **PostgreSQL**：Pigsty 托管的生产级 PostgreSQL（支持高可用）
 - **Docker 容器**：Supabase 无状态服务（Auth、Storage、Realtime、Edge Functions 等）
-- **API 网关**：`api-gw` 服务默认运行 Envoy，提供 HTTP `8000` 入口；Kong 作为可选兼容覆盖配置保留
+- **API 网关**：`api-gw` 默认运行 Envoy，绑定 `127.0.0.1:8000`，由本机 Nginx 提供 HTTPS 入口。可选的 Kong 覆盖配置还绑定 `127.0.0.1:8443`。
 - **Silo**：由 MINIO 模块部署的 S3 兼容对象存储，用于文件存储和 PostgreSQL 备份
 - **Nginx**：反向代理和 HTTPS 终止
 
@@ -65,7 +67,7 @@ categories: [参考]
 - 使用 Pigsty 管理的 PostgreSQL 替代 Supabase 自带的数据库容器
 - 默认使用外置 PG18
 - 支持 PostgreSQL 高可用（可扩展为三节点集群）
-- 安装全部 Supabase 所需扩展（pg_net、pgjwt、pg_graphql、vector 等）
+- 安装 pg_net、pgjwt、pg_graphql、vector 等扩展包，按需启用 `pg_graphql`
 - 使用独立的 `_supabase` 数据库存储内部日志分析数据，并由 `supa-kick` 定时推进处理
 - 集成 Silo 对象存储用于文件上传和备份
 - 支持 HTTPS 和 Let's Encrypt 自动证书
@@ -76,23 +78,18 @@ categories: [参考]
 
 ```bash
 cd ~/pigsty
-./configure -c supabase                   # 使用 supabase 配置模板
-vi pigsty.yml                            # 修改域名、密码与密钥
+./configure -c supabase -g                # 全新安装时生成凭据
+vi pigsty.yml                             # 核对域名、外部 URL 和证书
 ./deploy.yml                              # 安装 Pigsty、PostgreSQL、Silo
 ./docker.yml -l supabase                  # 在 supabase 组安装 Docker
 ./app.yml -l supabase                     # 在 supabase 组启动容器
 ```
 
-**访问方式**：
+**访问方式**
 
-```bash
-# Supabase Studio
-http://<IP>:8000
-https://supa.pigsty  (用户名: supabase, 密码: pigsty)
+通过配置的 HTTPS 域名（默认 `https://supa.pigsty`）登录 Studio，用户名为 `supabase`，密码取自清单中的 `DASHBOARD_PASSWORD`。网关只监听宿主机回环地址。
+需要直连数据库时，可使用 `psql -h 10.10.10.10 -U supabase_admin -d postgres -W`，按提示输入密码。
 
-# 直接连接 PostgreSQL
-psql postgres://supabase_admin:DBUser.Supa@10.10.10.10:5432/postgres
-```
 
 **适用场景**：
 - 需要自建 BaaS (Backend as a Service) 平台
@@ -101,9 +98,9 @@ psql postgres://supabase_admin:DBUser.Supa@10.10.10.10:5432/postgres
 - 对 Supabase 云服务有合规或成本考虑
 
 **注意事项**：
-- **必须修改 JWT_SECRET**：使用至少 32 字符的随机字符串，并重新生成 ANON_KEY 和 SERVICE_ROLE_KEY。内置样例令牌于 2031-11-07 UTC 过期，仅用于演示
-- 若使用 Supabase Vault（模板默认预加载 `supabase_vault` 并通过 `/pg/bin/pg-getkey` 加载密钥），生产环境请显式设置随机 [`pg_secret_key`](/docs/pgsql/param/#pg_secret_key)（`openssl rand -hex 32`）
-- 需要配置正确的域名（`SITE_URL`、`API_EXTERNAL_URL`）
-- 生产环境建议启用 HTTPS（可使用 lego 自动签发证书）
+- `-g` 生成 `JWT_SECRET` 及配套的 `ANON_KEY`、`SERVICE_ROLE_KEY`，两枚 HS256 令牌有效期为五年。服务角色密钥仅供服务器端使用。
+- 生成的 [`pg_secret_key`](/docs/pgsql/param/#pg_secret_key) 与 pgBackRest 仓库加密密码需与加密数据一起长期保管。
+- `SUPABASE_PUBLIC_URL` 填写网关的 HTTPS 根地址，`SITE_URL` 填写前端地址，`API_EXTERNAL_URL` 保留 `/auth/v1` 后缀。
+- 清单默认关闭公开注册、邮件自动确认、手机注册和手机自动确认。开放注册前请配置 SMTP 和允许的回调地址。
 - Docker 网络需要能访问 PostgreSQL；模板中的 Docker HBA 范围为 `172.16.0.0/12`，应根据实际容器网络调整
 - 升级前核对目标版本的迁移步骤，不要在既有数据库上重放新库基线 `files/supabase.sql`

@@ -1749,7 +1749,7 @@ pg_default_roles:                 # postgres集群中的默认角色和用户
   - { name: postgres     ,superuser: true  ,comment: system superuser }
   - { name: replicator ,replication: true  ,roles: [pg_monitor, dbrole_readonly] ,comment: system replicator }
   - { name: dbuser_dba   ,superuser: true  ,roles: [dbrole_admin]  ,pgbouncer: true ,pool_mode: session, pool_connlimit: 16 ,comment: pgsql admin user }
-  - { name: dbuser_monitor ,roles: [pg_monitor, dbrole_readonly] ,pgbouncer: true ,parameters: {log_min_duration_statement: 1000 } ,pool_mode: session ,pool_connlimit: 8 ,comment: pgsql monitor user }
+  - { name: dbuser_monitor ,roles: [pg_monitor, dbrole_readonly] ,pgbouncer: true ,parameters: {log_min_duration_statement: 1000, pg_stat_statements.track: 'none' } ,pool_mode: session ,pool_connlimit: 8 ,comment: pgsql monitor user }
 pg_default_privileges:            # 管理员用户创建时的默认权限
   - GRANT USAGE      ON SCHEMAS   TO dbrole_readonly
   - GRANT SELECT     ON TABLES    TO dbrole_readonly
@@ -1855,10 +1855,10 @@ pg_default_roles:                 # postgres集群中的默认角色和用户
   - { name: postgres     ,superuser: true                                          ,comment: system superuser }
   - { name: replicator ,replication: true  ,roles: [pg_monitor, dbrole_readonly]   ,comment: system replicator }
   - { name: dbuser_dba   ,superuser: true  ,roles: [dbrole_admin]  ,pgbouncer: true ,pool_mode: session, pool_connlimit: 16 , comment: pgsql admin user }
-  - { name: dbuser_monitor   ,roles: [pg_monitor, dbrole_readonly] ,pgbouncer: true ,parameters: {log_min_duration_statement: 1000 } ,pool_mode: session ,pool_connlimit: 8 ,comment: pgsql monitor user }
+  - { name: dbuser_monitor   ,roles: [pg_monitor, dbrole_readonly] ,pgbouncer: true ,parameters: {log_min_duration_statement: 1000, pg_stat_statements.track: 'none' } ,pool_mode: session ,pool_connlimit: 8 ,comment: pgsql monitor user }
 ```
 
-
+新集群默认对专用监控用户 `dbuser_monitor` 设置 `pg_stat_statements.track: 'none'`，避免采集 SQL 占用高频查询的名额。覆盖 `pg_default_roles` 时，请在监控用户的 `parameters` 中保留此项。已有集群可参考 [**监控用户配置**](/docs/pgsql/monitor/#监控用户)。
 
 
 ### `pg_default_privileges`
@@ -2101,9 +2101,8 @@ Pigsty 默认使用 `local` 备份仓库，这将在主实例的 `/pg/backup` �
 
 在 pgBackRest 初始化完成后是否立即执行一次全量备份？默认为 `true`。
 
-此任务仅在集群主库（primary）且未定义 [`pg_upstream`](#pg_upstream) 时尝试执行。任务对备份错误使用 `ignore_errors`，
-因此启用此参数不等于保证已经存在基础备份；只有命令成功后才会写入 `/etc/pgbackrest/initial.done`。
-部署后必须用 `pig pb info`（或 `pb info`）核验实际备份。
+此任务仅在未定义 [`pg_upstream`](#pg_upstream) 的主库上执行。当次创建 stanza 失败时跳过初始备份。只有备份成功后才写入 `/etc/pgbackrest/initial.done`。
+任一步出错，部署仍会继续，`pg_done` 会在非检查模式下显示 `[WARN]` 和 [**重试命令**](/docs/pgsql/backup/admin/#启用备份)。请用 `pig pb info` 核验实际备份。
 
 
 
@@ -2176,7 +2175,7 @@ pg_pitr:
   replica: preserve                # preserve、delta 或 basebackup
   repo_shared: false               # 所有成员在同一路径挂载同一 POSIX 仓库时设为 true
   archive: true                    # 保留归档配置，探索性恢复可设为 false
-  backup: false                    # 将主库自包含的数据目录改名为 <data>-backup，要求该路径空缺
+  backup: false                    # 设为 true 时，暂停 Patroni 前检查 <data>-backup，恢复前将主库数据目录移到该路径
   db_include: []                   # 选择性恢复的数据库
   db_exclude: []                   # 排除的数据库
   link_map: {}                     # PGDATA 软链接映射，如 pg_wal

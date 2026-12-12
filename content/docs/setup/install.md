@@ -125,7 +125,7 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 ./configure -v 17            # 使用 PG 17 的版本，而非默认的 PG18
 ./configure -c rich          # 创建本地软件仓库，下载所有扩展，安装主要扩展
 ./configure -c slim          # 最小安装模板，与 ./slim.yml 剧本一起使用
-./configure -c app/supa      # 使用 app/supa 自托管 supabase 配置模板
+./configure -c app/supa -g   # 使用 app/supa 自托管 supabase 配置模板
 ./configure -c ivory         # 使用 IvorySQL 内核
 ./configure -i 10.11.12.13   # 显式指定主 IP 地址
 ./configure -r china         # 使用中国镜像而非默认仓库

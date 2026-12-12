@@ -95,6 +95,8 @@ vi pigsty.yml             # 编辑配置文件，修改域名和密码
 
 {{< include file="/docs/conf/yaml/app/dify.yml" code=true lang="yaml" >}}
 
+插件调试端口默认只发布到 `127.0.0.1:5003`。需要远程调试时，在 `apps.dify.conf` 中将 `PLUGIN_DEBUGGING_BIND_IP` 设为可信接口的地址。`EXPOSE_PLUGIN_DEBUGGING_PORT` 只填端口号，客户端使用的主机名由 `EXPOSE_PLUGIN_DEBUGGING_HOST` 指定。
+
 ------
 
 ## 检查清单
@@ -170,6 +172,8 @@ all:
 ------
 
 ## 升级
+
+当前保留 `1.20.0`。在 PostgreSQL 18.7 上测试 `1.21.0` 时，数据库迁移和 API 启动均成功，但人工输入超时任务每分钟都会因 `form_id`（`varchar`）与 `id`（`uuid`）类型不匹配而失败。升级前请在测试环境验证该定时任务。已完成迁移的实例回退时需恢复匹配的备份。
 
 升级前确认 PostgreSQL 备份有效，并备份下文列出的文件与命名卷。`MIGRATION_ENABLED=true` 时，API 容器启动会自动执行数据库迁移。更新配置、拉取新镜像并重建 API 容器，确认其运行新版本后，也可显式运行：
 

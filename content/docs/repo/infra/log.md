@@ -6,6 +6,26 @@ icon: fa-solid fa-clipboard-list
 categories: [参考]
 ---
 
+## 2026-12-12 {.update date="2026-12-12"}
+
+本地 APT 和 YUM 仓库已更新 12 个软件包，覆盖 amd64 和 arm64，共 24 个 DEB 和 24 个 RPM，待 CDN 发布。
+
+| 名称 | 旧版本 | 新版本 | 备注 |
+| :--- | :---: | :---: | :--- |
+| [claude-code](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) | 2.1.345 | 2.1.346 |  |
+| [cli-proxy-api](https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.23) | 8.1.20 | 8.1.23 |  |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.177.3) | 0.177.1 | 0.177.3 |  |
+| [grafana-victorialogs-ds](https://github.com/VictoriaMetrics/victorialogs-datasource/releases/tag/v0.36.1) | 0.36.0 | 0.36.1 | 修复连接测试和查询编辑器的错误提示泄露 VictoriaLogs 地址的问题 |
+| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.172.1) | 0.172.0 | 0.172.1 |  |
+| [lego](https://github.com/go-acme/lego/releases/tag/v5.10.2) | 5.10.0 | 5.10.2 |  |
+| [opencode](https://github.com/anomalyco/opencode/releases/tag/v2.5.1) | 1.19.6 | 2.5.1 | `opencode serve` 改用 v2 API。健康检查请将 `/global/health` 改为带认证的 `GET /api/info`，并检查 `version` 字段 |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.307) | 1.4.305 | 1.4.307 |  |
+| [pg-exporter](https://github.com/pgsty/pg_exporter/releases/tag/v1.8.0) | 1.7.2 | 1.8.0 | 升级时请合并新版采集器 YAML。备库无法确认流复制时 `pg_lag` 返回 `NaN`，`pg_seq_last_value` 改为 Gauge |
+| [pgstream](https://github.com/xataio/pgstream/releases/tag/v1.7.0) | 1.6.0 | 1.7.0 |  |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.10.0) | 1.9.1 | 1.10.0 | `codemode.reachesTools` 现在返回空列表。扩展延迟注册工具时请使用 `pi.registerPendingNamespace()` |
+| [sow](https://github.com/pgsty/sow/releases/tag/v0.10.0) | 0.9.1 | 0.10.0 | 工作区沿用 v13。`sow create --pigsty --trim` 会原地删除可选包 |
+{.wide .expand}
+
 ## 2026-12-11 {.update date="2026-12-11"}
 
 12 月 11 日晚核对了中国和全球镜像的 APT 与 YUM 索引。下表 41 个软件包均已在 x86_64 和 ARM64 上公开，其中 18 个为本批新增。版本栏列上游版本，DEB 和 RPM 的发行修订号可能不同。 [中国 APT](https://repo.pigsty.cc/apt/infra/dists/generic/main/binary-amd64/Packages.gz) · [中国 YUM](https://repo.pigsty.cc/yum/infra/x86_64/repodata/repomd.xml) · [全球 APT](https://repo.pigsty.io/apt/infra/dists/generic/main/binary-amd64/Packages.gz) · [全球 YUM](https://repo.pigsty.io/yum/infra/x86_64/repodata/repomd.xml)

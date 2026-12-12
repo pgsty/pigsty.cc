@@ -6,7 +6,7 @@ icon: fa-solid fa-shield-halved
 categories: [参考]
 ---
 
-`app/jumpserver` 配置模板部署 JumpServer Community Edition，并使用 Pigsty 托管的 PostgreSQL 18 作为外部数据库。2026-11-30 在 amd64、PG18.7 的全新部署上验证了 `v5.1.1-ce`。数据库迁移完成，七个常驻服务均健康，Nginx 转发的 API 可用。
+`app/jumpserver` 配置模板部署 JumpServer `v5.2.1-ce`，使用 Pigsty 托管的 PostgreSQL 18 作为外部数据库。请将 `JUMPSERVER_VERSION` 与 `CURRENT_VERSION` 保持一致。
 
 
 --------
@@ -19,7 +19,7 @@ categories: [参考]
 - SSH 端口：`2222`
 - KoKo 网站代理端口：`5001`
 - 镜像命名空间：`registry.cn-beijing.aliyuncs.com/jumpservice`
-- 实测平台：Linux amd64；外部 PostgreSQL 18.7 启动检查（`v5.1.1-ce`），外部 PostgreSQL 18.6 完整 M3 实测（`v5.0.0-ce`）
+- 启动检查：在 ARM64 上模拟运行 amd64 镜像，`v5.2.1-ce` 在 PostgreSQL 18.7 上完成迁移，七个常驻服务均健康。原生 ARM64 镜像和原地升级未验证。
 - 相关配置：[`meta`](/docs/conf/meta/)
 
 启用方式：
@@ -50,4 +50,4 @@ categories: [参考]
 
 部署前必须替换 `SECRET_KEY`、`BOOTSTRAP_TOKEN`、Redis/数据库密码、`DOMAINS` 中的域名，以及 `WS_ALLOWED_ORIGINS` 中对应的浏览器来源。`SECRET_KEY` 在产生生产数据后必须保持不变。
 
-一次性 init 完成迁移与主机密钥验证后启动 Core；Celery 与连接组件等待 Core 健康。`jms_init` 正常状态为 `Exited (0)`。完整安装、5.0.0 与 4.10.19 升级、备份恢复与验收说明见 [JumpServer 应用文档](/docs/app/jumpserver/)。
+一次性 init 完成迁移与主机密钥验证后启动 Core。Celery 与连接组件等待 Core 健康。`jms_init` 正常状态为 `Exited (0)`。本模板未安装独立的 SSH 执行器，保持作业中心关闭。安装、升级和验收步骤见 [**JumpServer 应用文档**](/docs/app/jumpserver/)。

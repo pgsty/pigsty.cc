@@ -29,21 +29,15 @@ Pigsty 为您提供完整的 Supabase 一键自建方案。自建的 Supabase �
 ## 快速上手
 
 Pigsty 默认提供的 [`supabase.yml`](https://github.com/pgsty/pigsty/blob/main/conf/supabase.yml) 配置模板定义了一套单节点 Supabase。
-当前应用组合跟随 `self-hosted/v0.8.4`（提交 `189adda`），默认使用 Envoy 网关和 Pigsty 管理的外置 PostgreSQL 18；模板仍支持 PostgreSQL 15–18。完整版本与既有部署升级步骤见 [自建手册](/docs/app/supabase)。
+当前应用组合跟随 `self-hosted/v0.8.6`（提交 `d65dacd`），默认使用 Envoy 网关和 Pigsty 管理的外置 PostgreSQL 18；模板仍支持 PostgreSQL 15–18。完整版本与既有部署升级步骤见 [自建手册](/docs/app/supabase)。
 
-首先，使用 Pigsty [标准安装流程](/docs/setup/install) 安装 Supabase 所需的 Silo 与 PostgreSQL 实例：
+在全新主机上，按 [**标准安装流程**](/docs/setup/install/) 准备 Pigsty，生成清单并检查 [**应用参数**](#配置细节)。
 
 ```bash
 cd ~/pigsty
-./configure -c supabase  # 重要：请在配置文件中修改密码等关键信息！
-./deploy.yml         # 安装 Pigsty，拉起 PostgreSQL 与 Silo
-```
-
-请在部署 Supabase 前，根据您的实际情况，修改 `pigsty.yml` 配置文件中 [关于 Supabase 的参数](#配置细节)（主要是密码！）
-
-然后使用当前仓库根目录的 `docker.yml` 与 `app.yml` 完成剩余工作，安装容器运行时并拉起 `conf/supabase.yml` 中定义的 Supabase 应用：
-
-```bash
+./configure -c supabase -g  # 仅用于全新安装
+vi pigsty.yml               # 配置域名、外部 URL 和证书
+./deploy.yml                # 安装 Pigsty、PostgreSQL 和 Silo
 ./docker.yml -l supabase  # 在 supabase 组安装 Docker 模块
 ./app.yml -l supabase     # 在 supabase 组拉起无状态容器
 ```
@@ -51,10 +45,7 @@ cd ~/pigsty
 中国区域用户注意，请您配置合适的 Docker 镜像站点或代理服务器绕过 GFW 以拉取 DockerHub 镜像。
 对于 [专业订阅](/docs/about/service)，我们提供在没有互联网访问的情况下，[离线安装](/docs/setup/offline) Pigsty 与 Supabase 的能力。
 
-Pigsty 默认通过管理节点/INFRA 节点上的 Nginx 对外暴露 Web 服务，您可以在本地添加 `supa.pigsty` 的 DNS 解析指向该节点，
-然后通过浏览器访问 `https://supa.pigsty` 即可进入 Supabase Studio 管理界面。
-
-> 默认用户名与密码：supabase / pigsty
+Nginx 将 HTTPS 请求转发到同机的 `127.0.0.1:8000`。通过配置的域名（默认 `https://supa.pigsty`）访问 Studio，用户名为 `supabase`，密码取自清单中的 `DASHBOARD_PASSWORD`。
 
 {{< asciinema file="demo/supabase.cast" markers="0:检查环境,11:安装,43:配置,307:Docker,321:域名,340:App,350:检查" speed="1.3" autoplay="true" loop="true" >}}
 
@@ -63,6 +54,6 @@ Pigsty 默认通过管理节点/INFRA 节点上的 Nginx 对外暴露 Web 服务
 
 ## 配置细节
 
-`./configure -c supabase` 会生成 `~/pigsty/pigsty.yml`。在执行 `./deploy.yml` 之前，请至少检查并修改其中的密码、密钥、域名等敏感配置。
+`./configure -c supabase -g` 将应用凭据、Vault 根密钥和备份加密密码写入 `~/pigsty/pigsty.yml`。请将清单安全地备份到其他主机。升级时沿用原密钥，不要重新生成。模板默认关闭公开注册。
 
 更完整的配置说明请参阅：《[Supabase自建手册](/docs/app/supabase)》。

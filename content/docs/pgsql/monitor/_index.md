@@ -300,6 +300,19 @@ ALTER USER dbuser_monitor SET search_path = monitor,public;       -- 建议设�
 GRANT SELECT (oid) ON pg_catalog.pg_subscription TO dbuser_monitor;
 ```
 
+**排除监控查询**
+
+`pg_query` 按数据库和查询 ID 汇总调用次数，每个实例最多采集调用次数最高的 128 项。启用数据库自动发现后，同一条采集 SQL 可能在多个数据库中占用名额。
+新集群的 [`pg_default_roles`](/docs/pgsql/param/#pg_default_roles) 默认关闭 `dbuser_monitor` 自身的语句跟踪。该用户仍可读取业务查询的统计信息。使用同一账号的 Grafana 查询也会被排除。
+
+已有集群可由超级用户在主库执行一次以下命令，将 `dbuser_monitor` 换成实际的专用监控账号。若监控与业务共用账号，或云数据库不允许修改此参数，请跳过这一步。
+
+```sql
+ALTER ROLE dbuser_monitor SET pg_stat_statements.track = 'none';
+```
+
+让各实例上的采集器和使用该账号的其他客户端重新连接。在新的监控连接中执行 `SHOW pg_stat_statements.track`，应返回 `none`。已有统计仍可能暂时出现在前 128 项中，无需重置全局统计。
+
 ### 监控认证
 
 配置数据库 `pg_hba.conf` 文件，添加以下规则以允许监控用户从本地，以及管理机使用密码访问所有数据库。
@@ -328,7 +341,7 @@ GRANT USAGE ON SCHEMA monitor TO dbuser_monitor;   -- 允许监控用户使用
 
 ### 监控扩展
 
-监控扩展是可选项，但我们强烈建议启用 `pg_stat_statements` 扩展该扩展提供了关于查询性能的重要数据。
+要采集查询性能统计，请在采集器的主连接数据库（通常是 `postgres`）中启用 `pg_stat_statements`。
 
 注意：该扩展必须列入数据库参数 `shared_preload_libraries` 中方可生效，而修改该参数需要重启数据库。
 
@@ -336,12 +349,12 @@ GRANT USAGE ON SCHEMA monitor TO dbuser_monitor;   -- 允许监控用户使用
 CREATE EXTENSION IF NOT EXISTS "pg_stat_statements" WITH SCHEMA "monitor";
 ```
 
-请注意，您应当在默认的管理数据库 `postgres` 中安装此扩展。有些时候，RDS 不允许您在 `postgres` 数据库中创建监控模式，
-在这种情况下，您可以将 `pg_stat_statements` 插件安装到默认的 `public` 下，只要确保监控用户的 search_path 按照上面的配置，能够找到 `pg_stat_statements` 视图即可。
+如果扩展已安装在其他模式中，请将该模式的 `USAGE` 权限授予监控用户，并将其加入该用户的 `search_path`，以便采集器调用 `pg_stat_statements(false)`。如果 RDS 不允许创建 `monitor` 模式，可使用 `public`。
 
 ```sql
-CREATE EXTENSION IF NOT EXISTS "pg_stat_statements";
-ALTER USER dbuser_monitor SET search_path = monitor,public; -- 建议设置此参数，避免 pg_stat_statements 扩展无法生效
+CREATE EXTENSION IF NOT EXISTS "pg_stat_statements" WITH SCHEMA public;
+GRANT USAGE ON SCHEMA public TO dbuser_monitor;
+ALTER ROLE dbuser_monitor SET search_path = monitor, public;
 ```
 
 

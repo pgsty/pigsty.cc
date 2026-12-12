@@ -12,7 +12,7 @@ no_list: true
 | 内核 | 核心特性 | 版本导航 · [SQL 原文](#版本) |
 | :--- | :--- | :--- |
 | [**PostgreSQL**](#about-postgres) | 原生内核与扩展 | [19.0](#postgres-19)、[18.7](#postgres-18)、[17.12](#postgres-17)、[16.16](#postgres-16)、[15.20](#postgres-15) |
-| [**Supabase**](#about-supabase) | 后端即服务 | 自建版 v0.8.4 · [默认宿主 PG18](#postgres-18) |
+| [**Supabase**](#about-supabase) | 后端即服务 | 自建版 v0.8.6 · [默认宿主 PG18](#postgres-18) |
 | [**Citus**](#about-citus) | 水平分片与多租户 | 扩展 15.0.0、14.4.1、13.6.0 · [宿主 PG](#postgres-19) |
 | [**Mimus**](#about-mimus) | 多协议与透明加密 | [19.0.1](#mimus) |
 | [**Babelfish**](#about-babelfish) | SQL Server 兼容 | [7.0.0-alpha1](#babelfish-19)、[6.2.0](#babelfish)、[5.7.0](#babelfish-17) |
@@ -112,7 +112,7 @@ no_list: true
 
 ### Supabase {#about-supabase}
 
-Supabase 在 PostgreSQL 之上提供认证、数据 API、实时订阅和对象存储。Pigsty 的自建模板使用 `self-hosted/v0.8.4` 服务栈，默认连接 PG18，也支持 PG15–17。数据库可以独立备份和切换主库，SQL 的 `version()` 返回宿主 PostgreSQL 的版本。 [**Pigsty 配置**](/docs/pgsql/kernel/supabase/) · [**Supabase 自建手册**](/docs/app/supabase/)
+Supabase 在 PostgreSQL 之上提供认证、数据 API、实时订阅和对象存储。Pigsty 的自建模板使用 `self-hosted/v0.8.6` 服务栈，默认连接 PG18，也支持 PG15–17。数据库可以独立备份和切换主库，SQL 的 `version()` 返回宿主 PostgreSQL 的版本。 [**Pigsty 配置**](/docs/pgsql/kernel/supabase/) · [**Supabase 自建手册**](/docs/app/supabase/)
 
 ### Citus {#about-citus}
 
