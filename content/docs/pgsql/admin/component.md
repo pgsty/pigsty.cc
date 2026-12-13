@@ -270,6 +270,33 @@ journalctl -u pg_exporter -f
 curl -s localhost:9630/metrics | head -20
 ```
 
+### 升级 PG Exporter {#upgrade-pg-exporter}
+
+如果目标集群收紧过系统函数权限，升级前请用监控账号连接采集器的主连接数据库（默认为 `postgres`），执行以下检查。
+
+```sql
+SELECT has_function_privilege('pg_catalog.pg_stat_get_wal_receiver()', 'EXECUTE');
+```
+
+返回 `false` 时，新模板的备库基础查询会失败，导致 `pg_up=0`。请在自定义模板的 `pg_replica_only` 中，将整个 `CASE … END AS lag` 替换为 `NULL::float AS lag`。此时 `pg_lag` 为 `NaN`，其余基础指标仍可采集。详见 [**备库延迟与权限**](https://exp.pgsty.com/zh/collectors/#replica-lag)。
+
+1. 在目标节点升级 `pg-exporter` 软件包。使用离线仓库时，先确认仓库包含目标版本。保留 Pigsty 管理的配置，检查软件包留下的 `.rpmnew` 或 `.dpkg-dist`。使用自定义 `pg_exporter_config` 时，先合并新版采集 SQL。
+2. 在管理节点使用更新后的 Pigsty 剧本下发配置并重启服务。`pg_exporter` 和 `pgbouncer_exporter` 共用同一个可执行文件。以下示例使用 `pg-test` 集群，远程监控命令仅适用于已配置 `pg_exporters` 的环境。
+
+   ```bash
+   ./pgsql.yml -i pigsty.yml -l pg-test -t pg_exporter,pgbouncer_exporter
+   ./pgsql-monitor.yml -i pigsty.yml -l infra -t pg_exporters
+   ```
+
+3. 在目标节点核对运行版本和采集状态。启用连接池监控时，还要检查 9631 端口的 `/version` 和 `pgbouncer_up`。远程实例使用清单中指定的端口。
+
+   ```bash
+   curl -fsS localhost:9630/version
+   curl -fsS localhost:9630/metrics | grep -E '^(pg_up |pg_lag |# TYPE pg_seq_last_value )'
+   ```
+
+4. 在 Infra 节点同步 Grafana 仪表盘和 VMAlert 规则。检查 [**备库延迟与断流告警**](/docs/pgsql/monitor/#streaming)，确认 **PGSQL Table** 使用 `delta()` 展示序列净变化。
+
 
 ----------------
 

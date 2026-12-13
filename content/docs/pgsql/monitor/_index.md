@@ -75,6 +75,26 @@ bin/pgmon-rm <cls|ins>    # 从所有 infra 节点中移除监控目标
 
 ----------------
 
+## 判断备库是否断流 {#streaming}
+
+**PGSQL Instance** 的延迟卡片按实例角色显示读数。主库显示已连接下游中最大的回放延迟，没有下游时显示 `0`。备库只显示本地估算的回放延迟，即使它还向其他备库转发 WAL。
+
+使用 PG Exporter v1.8.0 对应的 Pigsty 模板时，备库报告 `0` 表示正在流复制，且已回放完本地收到的 WAL。无法确认流复制时，`pg_lag` 返回 `NaN`，卡片在接收器状态更新后显示灰色的 `∅`。此时数据库仍可能接受查询，`pg_up` 也可能为 `1`。
+
+在 **PGSQL Replication** 页面结合发送端和接收端判断故障。三条告警分别回答不同的问题。
+
+| 告警 | 触发条件 |
+|:---|:---|
+| `PostgresReplicationBreak` | 最近五分钟内，发送端处于流复制状态的下游数量有变化。断开和重连都可能触发。 |
+| `PostgresReceiverDown` | 自管备库在线且配置了上游，连续一分钟没有处于 `streaming` 状态的 WAL 接收器。即使接收器记录消失，告警仍会持续。 |
+| `PostgresReplicationLag` | 发送端观测到的回放延迟超过 1 MiB 或 1 秒，持续一分钟。 |
+
+Pigsty 的 Patroni 模板通过 `/pg/conf/pgpass` 提供复制密码，因此保留 `pg_meta_info` 的 `primary_conninfo` 标签。备库提升后仍可能保留原来的连接设置，判断主备角色请看 `pg_in_recovery`。接收器告警只检查 `job="pgsql"` 且上游配置非空、非 `N/A` 的备库。仅从归档恢复且未配置上游的实例和远程 `pgrds` 目标不在检查范围内。
+
+详见 [**指标说明**](/docs/pgsql/metric/#exporter-collectors) 和 [**升级步骤**](/docs/pgsql/admin/component/#upgrade-pg-exporter)。
+
+----------------
+
 ## 监控模式
 
 Pigsty 提供三种监控模式，以适应不同的监控需求。
@@ -128,6 +148,8 @@ Pigsty 提供三种监控模式，以适应不同的监控需求。
 ----------------
 
 ## 监控RDS
+
+远程模板在 PostgreSQL 13 及以上版本也会采集 `primary_conninfo`。接入前请确认目标使用独立的密码文件，避免将复制密码写入指标标签。若监控用户看不到 WAL 接收器状态，备库的 `pg_lag` 也会返回 `NaN`。
 
 如果您 **只能通过 PGURL**（数据库连接串）的方式访问目标数据库，那么可以参照这里的说明进行配置。在这种模式下，Pigsty 在 [**INFRA节点**](/docs/concept/arch/node#infra节点) 上部署对应的 PG Exporter，抓取远端数据库指标信息。如下图所示：
 

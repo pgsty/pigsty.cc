@@ -15,6 +15,18 @@ categories: [参考]
 
 原始 PostgreSQL 与 PgBouncer 指标分别由 [`pg_exporter.yml`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pg_exporter.yml) 和 [`pgbouncer_exporter.yml`](https://github.com/pgsty/pigsty/blob/main/roles/pg_monitor/templates/pgbouncer_exporter.yml) 定义；Patroni、pgBackRest Exporter 与 Exporter 自身的运行时指标由各自实现提供。SQL 采集器按 `min_version` / `max_version`、角色标签及探测查询选择，不会在同一实例上全部同时生效。
 
+## 采集器指标 {#exporter-collectors}
+
+以下说明适用于 Pigsty 随 [**PG Exporter v1.8.0**](https://exp.pgsty.com/zh/release/v1.8.0/) 更新的模板。升级软件包后还需要 [**重新下发配置**](/docs/pgsql/admin/component/#upgrade-pg-exporter)。
+
+| 指标 | 读数含义 |
+|:---|:---|
+| `pg_lag` | 备库本地估算的回放延迟，单位为秒。无法确认流复制时为 `NaN`。主库始终返回 0。 |
+| `pg_recv_state` | `0` 表示正在流复制。接收器退出后，这条时序可能消失。参见 [**断流告警**](/docs/pgsql/monitor/#streaming)。 |
+| `pg_seq_last_value` | Gauge，表示本实例写入磁盘的序列值。即使备库已追平，主备读数也可能不同。`delta(pg_seq_last_value[1m])` 估算一分钟内的净变化，受缓存、步长、重置和循环影响，不能用于统计 `nextval()` 调用次数。 |
+| `pg_wait_count` | 按数据库和等待事件类型统计后端，排除当前采集连接。没有其他后端的分组不输出样本。 |
+| `pg_xact_xnum` | 当前快照中列出的进行中事务 ID 数量。尚未分配事务 ID 的事务不计入。 |
+
 ## 当前记录规则
 
 `ins`、`cls`、`env` 分别用于实例、集群与环境层级，实际聚合标签以表达式为准。记录指标与原始指标的类型、计数区别见 [**指标口径**](/docs/infra/metric/#指标口径)。
