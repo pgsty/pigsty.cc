@@ -52,6 +52,8 @@ categories: [任务]
 ./pgsql.yml -i pigsty.yml -l pg-meta -t pgbackrest_init,pgbackrest_backup,pg_done
 ```
 
+重试时沿用原清单。`pg_done` 的告警命令用 `-l` 选中失败的主机。Citus 的逻辑集群名未必是 Ansible 组名，请使用清单中的主机名。
+
 只有初始备份命令成功后才会写入 `/etc/pgbackrest/initial.done`，防止重复备份。`[DONE]` 只反映本次运行，单跑 `pg_done` 或使用 `--check` 都无法核验备份。请在主库执行 `pig pb info` 确认仓库中有可用的备份。
 
 定时备份计划通过 [**`pg_crontab`**](/docs/pgsql/param#pg_crontab) 声明，详见 [**备份策略**](/docs/pgsql/backup/policy/)。

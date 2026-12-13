@@ -16,7 +16,7 @@ categories: [概念]
 
 Pigsty 通过 `pg_mode: pgedge` 接入 pgEdge，并用标准 PG 集群编排流程交付其核心组件：
 
-- `fork/pgedge` 模板支持 PG15–18，默认使用 PG18。
+- `fork/pgedge` 模板支持 PG15–19，默认使用 PG18，EL8 最高支持 PG18。pgEdge 19 使用原生 `REPACK`，默认扩展列表省略 `pg_repack`。
 - [`spock`](/ext/e/spock/)：多主（active-active）逻辑复制
 - [`snowflake`](/ext/e/snowflake/)：分布式唯一序列
 - [`lolor`](/ext/e/lolor/)：大对象逻辑复制兼容层

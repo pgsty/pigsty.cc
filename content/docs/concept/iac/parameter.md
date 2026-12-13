@@ -14,11 +14,11 @@ categories: [概念]
 
 ## 参数列表
 
-按照 `files/cmdb.sql` 默认参数基线统计，Pigsty 的 12 个模块共有 **405** 个公开配置参数，用于精细控制系统的各个方面；完整列表见 [**参考 - 参数列表**](/docs/ref/param)。
+按照 `files/cmdb.sql` 默认参数基线统计，Pigsty 的 12 个模块共有 **406** 个公开配置参数，用于精细控制系统的各个方面；完整列表见 [**参考 - 参数列表**](/docs/ref/param)。
 
 | 模块                               | 参数组 | 参数数 | 说明                                   |
 |:---------------------------------|:---:|:---:|:-------------------------------------|
-| [**PGSQL**](/docs/pgsql/param)   | 10  | 127 | PostgreSQL 高可用集群、备份与 PITR 配置         |
+| [**PGSQL**](/docs/pgsql/param)   | 10  | 128 | PostgreSQL 高可用集群、备份与 PITR 配置         |
 | [**INFRA**](/docs/infra/param)   | 10  | 75  | 软件仓库与 Victoria 可观测基础设施               |
 | [**NODE**](/docs/node/param)     | 11  | 73  | 节点初始化、系统调优与运维基线                      |
 | [**ETCD**](/docs/etcd/param)     |  2  | 13  | ETCD 集群与移除保护参数                       |
@@ -30,7 +30,7 @@ categories: [概念]
 | [**VIBE**](/docs/vibe/param)     |  6  | 18  | Code/Jupyter/Node.js/Claude/Codex 配置 |
 | [**KAFKA**](/docs/kafka/param)   |  2  | 19  | Kafka 部署参数与移除保护参数                    |
 | [**MYSQL**](/docs/mysql/param)   |  6  | 16  | 原生 MySQL 8.4 部署、备份、监控与移除参数           |
-| **合计**                           | **55** | **405** | `files/cmdb.sql` 默认参数记录总数        |
+| **合计**                           | **55** | **406** | `files/cmdb.sql` 默认参数记录总数        |
 {.wide .expand}
 
 > CMDB 登记了 54 个参数组。文档将 INFRA 中合并登记的 `INFRA_ID` 和 `INFRA_PACKAGE` 分开列出，因此导航表共有 55 组。`NODE` 角色在 `defaults/main.yml` 中还包含平台派生参数 `node_tuned_profile_dir`（[**NODE 参数列表**](/docs/node/param) 共列 74 项）。

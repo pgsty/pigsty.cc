@@ -29,14 +29,14 @@ vi pigsty.yml                 # 修改域名、数据库密码与 LLM 设置
 默认访问地址：
 
 - UI：`http://hs.pigsty` 或 `http://<IP>:9999`
-- API：`http://hs-api.pigsty` 或 `http://<IP>:8888`
+- API：`http://hs-api.pigsty` 或 `http://<IP>:8892`
 
 ## 关键配置
 
 `conf/app/hindsight.yml` 会在 `apps.hindsight.conf` 中覆盖 `/opt/hindsight/.env`。重点参数：
 
 - `HINDSIGHT_API_PORT`：容器内 API 监听端口，默认 `8888`（控制面连接地址 `HINDSIGHT_CP_DATAPLANE_API_URL` 默认自动联动此端口）
-- `HINDSIGHT_API_PUBLISH_PORT`：API 宿主机发布端口，默认 `8888`
+- `HINDSIGHT_API_PUBLISH_PORT`：API 宿主机发布端口，默认 `8892`
 - `HINDSIGHT_UI_PUBLISH_PORT`：UI 宿主机发布端口，默认 `9999`
 - `HINDSIGHT_DB_HOST` / `HINDSIGHT_DB_PORT` / `HINDSIGHT_DB_NAME` / `HINDSIGHT_DB_USER` / `HINDSIGHT_DB_PASSWORD`
 - `HINDSIGHT_API_VECTOR_EXTENSION`：默认 `pgvector`

@@ -17,7 +17,7 @@ categories: [参考]
 - 节点数量：单节点
 - Web 端口：`8080`
 - SSH 端口：`2222`
-- KoKo 网站代理端口：`5001`
+- KoKo 网站代理端口：`5005`
 - 镜像命名空间：`registry.cn-beijing.aliyuncs.com/jumpservice`
 - 启动检查：在 ARM64 上模拟运行 amd64 镜像，`v5.2.1-ce` 在 PostgreSQL 18.7 上完成迁移，七个常驻服务均健康。原生 ARM64 镜像和原地升级未验证。
 - 相关配置：[`meta`](/docs/conf/meta/)

@@ -190,7 +190,7 @@ Pigsty 仍然将 `pg_stat_statements` 扩展对象保留在 `monitor` 模式中�
 docker compose -f docker-compose.yml -f docker-compose.kong.yml up -d --wait
 ```
 
-两个网关都通过 `API_GW_HTTP_PORT` 发布 HTTP 端口，清单默认值为 `127.0.0.1:8000`。只有 Kong 额外发布 `KONG_HTTPS_PORT`，默认值为 `127.0.0.1:8443`。
+两个网关都通过 `API_GW_HTTP_PORT` 发布 HTTP 端口，清单默认值为 `127.0.0.1:8000`。只有 Kong 额外发布 `KONG_HTTPS_PORT`，默认值为 `127.0.0.1:8844`。
 
 </details>
 
@@ -218,7 +218,7 @@ Supabase 的部分功能需要发送邮件，所以要用到 SMTP 服务。除�
 **Realtime 和 Logflare 启动时会执行单向迁移。** 安排维护窗口，停止写入，确认 `postgres`、`_supabase`、Silo 或 S3 对象、函数、代码片段、清单、`.env`、证书与本地覆盖文件均可恢复。先在副本上演练。回退时须同时恢复旧镜像、对应的数据和配置。
 
 1. 把新选项合并到原清单，保留所有凭据和加密密钥。升级时不要重跑 `configure -g`、`deploy.yml` 或新库基线 `files/supabase.sql`。
-2. 若 Nginx 与网关同机，将 `API_GW_HTTP_PORT` 设为 `"127.0.0.1:8000"`，`KONG_HTTPS_PORT` 设为 `"127.0.0.1:8443"`。旧的纯数字端口会发布到所有网卡。单独更新 [**Nginx 门户**](#进阶主题域名接入)，核对上游地址、HTTPS 跳转和注册策略。
+2. 若 Nginx 与网关同机，将 `API_GW_HTTP_PORT` 设为 `"127.0.0.1:8000"`，`KONG_HTTPS_PORT` 设为 `"127.0.0.1:8844"`。旧的纯数字端口会发布到所有网卡。单独更新 [**Nginx 门户**](#进阶主题域名接入)，核对上游地址、HTTPS 跳转和注册策略。
 3. 备份自定义函数及本地改动，一起更新 Compose 文件、Realtime 启动脚本、网关模板、完整的 Edge Functions worker 和 Vector 配置。默认 Envoy 与 HS256 组合使用 `./app.yml -l supabase`。使用覆盖文件时，先执行 `./app.yml -l supabase -t app_install,app_config`，再进入 `/opt/supabase`，按原来的 `-f` 组合启动并等待服务就绪。
 4. 验证登录、PostgREST、Realtime 订阅、文件上传下载、Edge Functions 和 Studio 日志。门户与 Envoy 的空闲超时为 300 秒。检查网关为 Storage、REST 和函数响应添加的内容安全策略（CSP）。签名上传 URL 默认有效期改为 7200 秒，若要保留旧值，请设 `UPLOAD_SIGNED_URL_EXPIRATION_TIME: 60`。
 
@@ -381,7 +381,7 @@ all:
           supabase:                                         # supabase 应用定义
             conf:                                           # 覆盖 /opt/supabase/.env
               API_GW_HTTP_PORT: "127.0.0.1:8000"
-              KONG_HTTPS_PORT: "127.0.0.1:8443"
+              KONG_HTTPS_PORT: "127.0.0.1:8844"
               SITE_URL: https://supa.pigsty.cc              # <------- 修改为您的外部域名
               API_EXTERNAL_URL: https://supa.pigsty.cc/auth/v1 # <--- Auth 服务外部 URL，保留 /auth/v1
               SUPABASE_PUBLIC_URL: https://supa.pigsty.cc   # <------- 别忘了在 infra_portal 中配置！

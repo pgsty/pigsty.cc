@@ -69,6 +69,6 @@ psql postgres://dbuser_meta:DBUser.Meta@10.10.10.10:5432/meta
 - 希望利用 PostgreSQL 生态同时保持 MySQL 兼容性
 
 **注意事项**：
-- OpenHalo 19 基于 PostgreSQL 19，模板安装 `openhalo-19` 并预加载 `aux_mysql`。
+- OpenHalo 19 基于 PostgreSQL 19，模板通过 `openhalo` 别名安装 `openhalodb-19` 并预加载 `aux_mysql`。
 - 部分 MySQL 语法可能存在兼容性差异
 - EL8 缺少 OpenHalo 19 的软件包和安装路径映射。

@@ -63,7 +63,7 @@ pg-meta:
 `pgtde` 软件包由 Pigsty 的 `pgsql` 仓库模块提供，此模板不再依赖旧的
 `percona` 仓库模块。
 
-备份使用 `pg_tde` 加密的数据时，须保留备份时使用的主密钥。若还启用了 WAL 加密，Percona 要求为归档与恢复配置 `pg_tde_archive_decrypt` 和 `pg_tde_restore_encrypt`，并在 pgBackRest 中关闭 `archive-async`、`archive-header-check` 与 `checksum-page`。Pigsty 的 `pgtde` 模板没有自动配置这些选项。 [**Percona WAL 加密指南**](https://docs.percona.com/pg-tde/wal-encryption.html) · [**恢复加密备份**](https://docs.percona.com/pg-tde/how-to/restore-backups.html)
+保留备份时使用的主密钥。Patroni 通过 `/pg/bin/pg-tde-basebackup` 检查 `pg_tde.wal_requires_tde`，据此选择 `fetch` 或 `stream`。`pgtde` 模式已设置 `checksum-page=n`。 启用 WAL 加密时，请先保护备份仓库并配置 [**`pgbackrest_tde_wal`**](/docs/pgsql/param/#pgbackrest_tde_wal)。 [**Percona WAL 加密指南**](https://docs.percona.com/pg-tde/wal-encryption.html) · [**恢复加密备份**](https://docs.percona.com/pg-tde/how-to/restore-backups.html)
 
 
 ------

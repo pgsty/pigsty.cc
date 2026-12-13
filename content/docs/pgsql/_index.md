@@ -75,7 +75,7 @@ PGSQL 是 Pigsty 的核心模块：通过 Ansible 清单声明 PostgreSQL 集群
 
 ## 参数组
 
-[PGSQL 参数参考](/docs/pgsql/param/) 按 10 个参数组列出 127 项配置的默认值与用法。
+[PGSQL 参数参考](/docs/pgsql/param/) 按 10 个参数组列出 128 项配置的默认值与用法。
 
 - `PG_ID`：集群/实例身份。
 - `PG_BUSINESS`：用户、数据库、服务等业务对象。

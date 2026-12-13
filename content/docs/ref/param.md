@@ -9,9 +9,9 @@ categories: [参考]
 本文是 Pigsty v4.x 的参数导航页，不重复展开每个参数的详细解释。
 参数细节请进入各模块的 `param` 页面查看。
 
-下表按 `files/cmdb.sql` 默认参数基线统计，12 个模块合计收录 **405** 个公开配置参数（包含各模块的部署与受保护移除参数）。各模块成熟度详见 [**模块列表**](/docs/ref/module/)。
+下表按 `files/cmdb.sql` 默认参数基线统计，12 个模块合计收录 **406** 个公开配置参数（包含各模块的部署与受保护移除参数）。各模块成熟度详见 [**模块列表**](/docs/ref/module/)。
 
-v4.7.0 新增的模块开关与配置项包括 [**PG 服务端证书的附加 SAN**](/docs/pgsql/param/#pg_sans)、[**dnsmasq 的上游 DNS**](/docs/infra/param/#dns_upstreams)、[**Grafana 的匿名访问开关**](/docs/infra/param/#grafana_anon_enabled)、[**PostgreSQL TLS 密钥交换组**](/docs/pgsql/param/#pg_ssl_groups)、[**Docker 防火墙后端**](/docs/docker/param/#docker_firewall_backend) 和 [**OpenBao 审计日志的轮转保留份数**](/docs/vault/param/#vault_audit_retention)。Nginx 的三项 Certbot 配置由 [`acme_sign`](/docs/infra/param/#acme_sign)、[`acme_curve`](/docs/infra/param/#acme_curve) 和 [`acme_options`](/docs/infra/param/#acme_options) 替换。Supabase Vault 与 pgsodium 共用 [`pg_secret_key`](/docs/pgsql/param/#pg_secret_key) 和 [`pg_getkey_script`](/docs/pgsql/param/#pg_getkey_script)。
+v4.7.0 新增的模块开关与配置项包括 [**PG 服务端证书的附加 SAN**](/docs/pgsql/param/#pg_sans)、[**dnsmasq 的上游 DNS**](/docs/infra/param/#dns_upstreams)、[**Grafana 的匿名访问开关**](/docs/infra/param/#grafana_anon_enabled)、[**PostgreSQL TLS 密钥交换组**](/docs/pgsql/param/#pg_ssl_groups)、[**Docker 防火墙后端**](/docs/docker/param/#docker_firewall_backend) 和 [**OpenBao 审计日志的轮转保留份数**](/docs/vault/param/#vault_audit_retention)。Nginx 的三项 Certbot 配置由 [`acme_sign`](/docs/infra/param/#acme_sign)、[`acme_curve`](/docs/infra/param/#acme_curve) 和 [`acme_options`](/docs/infra/param/#acme_options) 替换。Supabase Vault 与 pgsodium 共用 [`pg_secret_key`](/docs/pgsql/param/#pg_secret_key) 和 [`pg_getkey_script`](/docs/pgsql/param/#pg_getkey_script)。 新增 [**`pgbackrest_tde_wal`**](/docs/pgsql/param/#pgbackrest_tde_wal)，供 Percona TDE 和 Mimus 处理 WAL 归档与恢复。
 
 --------
 
@@ -19,7 +19,7 @@ v4.7.0 新增的模块开关与配置项包括 [**PG 服务端证书的附加 SA
 
 |                 模块                 |  参数组   |   参数量   | 说明                                   |
 |:----------------------------------:|:------:|:-------:|:-------------------------------------|
-|  [**`PGSQL`**](/docs/pgsql/param)  |   10   |   127   | PostgreSQL 高可用集群、备份与 PITR 配置         |
+|  [**`PGSQL`**](/docs/pgsql/param)  |   10   |   128   | PostgreSQL 高可用集群、备份与 PITR 配置         |
 |  [**`INFRA`**](/docs/infra/param)  |   10   |   75    | 软件仓库与 Victoria 可观测基础设施               |
 |   [**`NODE`**](/docs/node/param)   |   11   |   73    | 节点初始化、系统调优与运维基线                      |
 |   [**`ETCD`**](/docs/etcd/param)   |   2    |   13    | ETCD 集群与移除保护参数                       |
@@ -31,7 +31,7 @@ v4.7.0 新增的模块开关与配置项包括 [**PG 服务端证书的附加 SA
 |   [**`VIBE`**](/docs/vibe/param)   |   6    |   18    | Code/Jupyter/Node.js/Claude/Codex 配置 |
 |  [**`KAFKA`**](/docs/kafka/param)  |   2    |   19    | Kafka 部署参数（含 `kafka_jmx_exporter_enabled`）与移除保护参数 |
 |  [**`MYSQL`**](/docs/mysql/param)  |   6    |   16    | 原生 MySQL 8.4 部署、备份、监控与移除参数           |
-|              **合计**                | **55** | **405** | `files/cmdb.sql` 默认参数记录总数            |
+|              **合计**                | **55** | **406** | `files/cmdb.sql` 默认参数记录总数            |
 {.wide .expand}
 
 > CMDB 登记了 54 个参数组。文档将 INFRA 中合并登记的 `INFRA_ID` 和 `INFRA_PACKAGE` 分开列出，因此导航表共有 55 组。`NODE` 角色在 `defaults/main.yml` 中还包含平台派生参数 `node_tuned_profile_dir`（[**NODE 参数列表**](/docs/node/param) 共列 74 项）。原生 [**`MYSQL` 8.4**](/docs/mysql/param/#参数概览) 当前公开 16 个参数（含 `mysql_data`、`mysql_backup_dir`、`mysql_backup_retention` 与 3 个移除保护参数），固定的端口、软件版本和定时器不属于公开参数。

@@ -50,7 +50,7 @@ categories: [参考]
 
 **版本支持**：
 - PostgreSQL 18（默认）
-- PostgreSQL 17、16、15（因模板启用了 `timescaledb`，不直接支持 PG 19；PostgreSQL 19 请使用 [`pg19`](/docs/conf/pg19/) 模板 `./configure -c pg19`）
+- PostgreSQL 15、16、17、19，EL8 最高支持 18。
 
 **适用场景**：
 - 需要使用原生 PostgreSQL 内核与常用扩展（`postgis`、`timescaledb`、`pgvector`、`pg_wait_sampling`）
@@ -59,5 +59,5 @@ categories: [参考]
 
 **与 `meta` 的区别**：
 - `fork/pgsql` 安装并预加载 `timescaledb` 与 `pg_wait_sampling`（`pg_libs` 包含 `timescaledb, pg_stat_statements, auto_explain, pg_wait_sampling`），并在 `meta` 数据库中创建 `timescaledb`；`meta` 仅默认安装 `postgis` 与 `pgvector`
-- 受 `timescaledb` 兼容性限制，`fork/pgsql` 支持 PostgreSQL 15–18，不支持 PG 19（PG 19 请使用 [`pg19`](/docs/conf/pg19/) 模板）
+- 要用 PG19 和 TimescaleDB，执行 `./configure -c fork/pgsql -v 19`。只需 PostGIS 和 pgvector 时也可选 [**`pg19`**](/docs/conf/pg19/)。
 - `fork/pgsql` 省略了 `meta` 中的 `app`（Docker / pgAdmin）分组与额外演示默认项，聚焦原生内核基础配置

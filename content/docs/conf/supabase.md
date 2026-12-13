@@ -59,7 +59,7 @@ categories: [参考]
 **架构组成**：
 - **PostgreSQL**：Pigsty 托管的生产级 PostgreSQL（支持高可用）
 - **Docker 容器**：Supabase 无状态服务（Auth、Storage、Realtime、Edge Functions 等）
-- **API 网关**：`api-gw` 默认运行 Envoy，绑定 `127.0.0.1:8000`，由本机 Nginx 提供 HTTPS 入口。可选的 Kong 覆盖配置还绑定 `127.0.0.1:8443`。
+- **API 网关**：`api-gw` 默认运行 Envoy，绑定 `127.0.0.1:8000`，由本机 Nginx 提供 HTTPS 入口。可选的 Kong 覆盖配置还绑定 `127.0.0.1:8844`。
 - **Silo**：由 MINIO 模块部署的 S3 兼容对象存储，用于文件存储和 PostgreSQL 备份
 - **Nginx**：反向代理和 HTTPS 终止
 

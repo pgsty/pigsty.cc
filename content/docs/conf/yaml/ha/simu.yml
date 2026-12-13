@@ -127,7 +127,7 @@ all:
           - { name: gitea    ,owner: dbuser_gitea    ,revokeconn: true ,comment: gitea meta database }
           - { name: wiki     ,owner: dbuser_wiki     ,revokeconn: true ,comment: wiki meta database }
           - { name: noco     ,owner: dbuser_noco     ,revokeconn: true ,comment: nocodb database }
-        pg_libs: 'pg_stat_statements, auto_explain' # add timescaledb to shared_preload_libraries
+        pg_libs: 'pg_stat_statements, auto_explain'
 
     #==========================================================#
     # pg-src: dedicate 3 node source cluster
@@ -297,6 +297,7 @@ all:
     #==========================================================#
     # PGSQL
     #==========================================================#
+    pg_version: 18
     pg_conf: tiny.yml
     pgbackrest_method: minio          # USE THE HA MINIO THROUGH A LOAD BALANCER
     pg_dbsu_ssh_exchange: false       # do not exchange dbsu ssh key among pgsql cluster

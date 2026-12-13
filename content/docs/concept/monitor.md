@@ -33,7 +33,7 @@ Pigsty v4.7.0 开发版的 [**仪表盘目录**](https://github.com/pgsty/pigsty
 
 | 源码分组 | 仪表盘 | 预计算规则 | 告警规则 |
 |:-----|-------:|-----------:|---------:|
-| PGSQL | 29 | 403 | 16 |
+| PGSQL | 29 | 403 | 17 |
 | NODE | 10 | 163 | 16 |
 | INFRA | 12 | 2 | 2 |
 | ETCD | 0 | 9 | 5 |
@@ -45,7 +45,7 @@ Pigsty v4.7.0 开发版的 [**仪表盘目录**](https://github.com/pgsty/pigsty
 | APP | 2 | 0 | 0 |
 | Pigsty 总览 | 1 | 0 | 0 |
 | Agent 存活检测 | 0 | 15 | 0 |
-| **合计** | **68** | **791** | **80** |
+| **合计** | **68** | **791** | **81** |
 {.wide .expand}
 
 表中统计 `files/grafana/` 下的仪表盘定义。`.doc-modules.json` 单独保存文档导航元数据。ETCD 与 VAULT 仪表盘（含 `vault-overview.json`）归入 INFRA 目录。预计算规则与告警规则分别统计 `files/victoria/rules/*.yml` 中的 `record` 与 `alert` 条目，并加上 [**`agent.yml`**](https://github.com/pgsty/pigsty/blob/main/roles/infra/templates/victoria/agent.yml) 模板生成的 15 条存活记录规则（含 `vault_up`），即 776 + 15 = 791。它们是随源码交付的配置数量，实际加载范围取决于部署模块与配置。

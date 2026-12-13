@@ -50,7 +50,8 @@ Mimus 只有 PostgreSQL 19 一个大版本，`-v` 只接受 `19`。正常探测�
 
 - Mimus 19 提供原生 `REPACK`，默认扩展列表不包含 `pg_repack`。
 - 实例预加载 `pg_tde`、`pg_mysql`、`pg_stat_statements` 和 `auto_explain`。其余专用包可按需使用，例如在目标库执行 `CREATE EXTENSION vector`。
-- 模板预加载 `pg_tde` 时，Patroni 使用 `pg_tde_rewind` 重新同步旧主库。pgBackRest 在 `mimus` 模式下设置 `checksum-page=n`。修改此项后执行 `pg-backup full`。 [备份机制](/docs/pgsql/backup/mechanism/)
+- Patroni 通过 `/pg/bin/pg-tde-basebackup` 建立副本。源库的 `mimus_wal_requires_tde` 为 `on` 时使用 `fetch`，为 `off` 时使用 `stream`。 启用 WAL 加密时，请先保护备份仓库并配置 [**`pgbackrest_tde_wal`**](/docs/pgsql/param/#pgbackrest_tde_wal)。
+- pgBackRest 在 `mimus` 模式下设置 `checksum-page=n`。修改此项后执行 `pg-backup full`。 [备份机制](/docs/pgsql/backup/mechanism/)
 - 构建本地仓库时，模板通过 `repo_extra_packages` 下载 `mimus` 和 `mimus-extra` 两个包组。[参数说明](/docs/infra/param/#repo_extra_packages)
 
 ## 从 MySQL 写入加密表

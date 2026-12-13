@@ -114,7 +114,7 @@ admin / ChangeMe
 | `CORE_HOST` | `http://192.168.250.4:8080` | JumpServer core 内部入口 |
 | `HTTP_PORT` | `8080` | Web 入口端口 |
 | `SSH_PORT` | `2222` | KoKo 宿主机 SSH/SFTP 端口；容器内固定 `2222` |
-| `KOKO_WEB_PROXY_PORT` | `5001` | KoKo 网站代理端口 |
+| `KOKO_WEB_PROXY_PORT` | `5005` | KoKo 网站代理端口 |
 | `KOKO_PRIVILEGED` | `true` | 保留上游 KoKo 权限默认值；SSH 路径也验证了关闭此选项 |
 | `WEB_PROXY_ALLOWED_HOSTS` | `localhost,127.0.0.1` | 网站资产目标主机的允许列表；保留回环地址供 KoKo 控制 API 使用 |
 | `ANSIBLE_DOCKER_ENABLED` | `false` | 未部署独立的 SSH 作业执行器 |

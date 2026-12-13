@@ -26,7 +26,7 @@ Mimus 19 软件包覆盖 EL 9/10、Debian 12/13 和 Ubuntu 22.04/24.04/26.04 的
 开发版模板针对 `pg_mode: mimus` 做了以下配置。
 
 - **备份校验（`checksum-page=n`）**：由于 `pg_tde` 会对 8 KiB 表数据页执行存储层加密，pgBackRest 配置会自动设置 `checksum-page=n`。差异与增量备份会继承前一次备份的该设置，对已有备份链切换此参数后，请先在主库执行一次全量备份（`/pg/bin/pg-backup full`）。
-- **加密倒回**：当 `pg_libs` 包含 `pg_tde` 时，Patroni 模板会将 `postgresql.bin_name.pg_rewind` 设为 `pg_tde_rewind`。
+- Patroni 通过 `/pg/bin/pg-tde-basebackup` 建立副本。源库的 `mimus_wal_requires_tde` 为 `on` 时使用 `fetch`，为 `off` 时使用 `stream`。使用 `fetch` 时，副本需要能够读取密钥，源库的 `wal_keep_size` 要足以保留整个基础备份期间的 WAL。 启用 WAL 加密时，请先保护备份仓库并配置 [**`pgbackrest_tde_wal`**](/docs/pgsql/param/#pgbackrest_tde_wal)。
 - **原生 `REPACK`**：Mimus 19 提供 PostgreSQL 19 原生 `REPACK` 命令，Pigsty 默认初始化清单（`pg_default_extensions`）会自动跳过外部扩展 `pg_repack`。
 
 协议兼容范围、扩展用法和内核配置见 [**Mimus 中文手册**](https://mimus.pgsty.com/zh/docs/)。

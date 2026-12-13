@@ -1,7 +1,7 @@
 ---
 title: 参数列表
 weight: 2000
-description: PGSQL 模块的 127 个配置参数，按 10 个参数组列出默认值、作用范围和示例。
+description: PGSQL 模块的 128 个配置参数，按 10 个参数组列出默认值、作用范围和示例。
 icon: fa-solid fa-sliders
 categories: [参考]
 ---
@@ -20,7 +20,7 @@ categories: [参考]
 ------------------------------
 
 
-按 CMDB 登记，PGSQL 的 127 个参数分属 10 组。
+按 CMDB 登记，PGSQL 的 128 个参数分属 10 组。
 
 | 参数组 | 参数数 | 功能 |
 |:---|---:|:---|
@@ -29,7 +29,7 @@ categories: [参考]
 | [`PG_INSTALL`](#pg_install) | 10 | PostgreSQL 安装相关：版本、路径、软件包 |
 | [`PG_BOOTSTRAP`](#pg_bootstrap) | 39 | PostgreSQL 集群初始化引导：Patroni 高可用 |
 | [`PG_PROVISION`](#pg_provision) | 9 | PostgreSQL 集群模板置备：角色、权限、扩展 |
-| [`PG_BACKUP`](#pg_backup) | 5 | pgBackRest 备份与恢复配置 |
+| [`PG_BACKUP`](#pg_backup) | 6 | pgBackRest 备份与恢复配置 |
 | [`PG_PITR`](#pg_pitr-group) | 1 | 时间点恢复目标与选项 |
 | [`PG_ACCESS`](#pg_access) | 17 | 连接池、服务、VIP、DNS 与 PostgreSQL 证书 SAN |
 | [`PG_MONITOR`](#pg_monitor) | 18 | PostgreSQL 监控 Exporter 配置 |
@@ -141,7 +141,7 @@ categories: [参考]
 | [`pg_lc_ctype`](#pg_lc_ctype)                       |   `enum`   |  `C`  | 数据库字符类型，默认为 `C`                                       |
 | [`pg_io_method`](#pg_io_method)                     |   `enum`   |  `C`  | PostgreSQL IO 方法：`auto`, `sync`, `worker`, `io_uring` |
 | [`pg_etcd_password`](#pg_etcd_password)             | `password` |  `C`  | 此 PostgreSQL 集群在 etcd 中使用的密码，默认使用集群名                  |
-| [`pg_ssl_groups`](#pg_ssl_groups) | `string` | `G/C` | PostgreSQL 18+ 的 TLS 密钥交换组，默认 `default` |
+| [`pg_ssl_groups`](#pg_ssl_groups) | `string` | `G/C` | PostgreSQL 18+ 的 TLS 密钥交换组，默认 `auto` |
 | [`pg_secret_key`](#pg_secret_key)                   |  `string`  |  `C`  | 服务端加密根密钥（vault/pgsodium），64 位十六进制，默认 sha256(pg_cluster) |
 | [`pg_getkey_script`](#pg_getkey_script)             |   `path`   |  `C`  | 获取服务端根密钥脚本模板路径，默认使用模板中的 `pg-getkey`                 |
 {.full-width .wide .expand}
@@ -173,6 +173,7 @@ categories: [参考]
 | [`pgbackrest_log_dir`](#pgbackrest_log_dir)         | `path` |  `C`  | pgbackrest 日志目录，默认为 `/pg/log/pgbackrest` |
 | [`pgbackrest_method`](#pgbackrest_method)           | `enum` |  `C`  | pgbackrest 使用的仓库：local,minio,等...        |
 | [`pgbackrest_init_backup`](#pgbackrest_init_backup) | `bool` |  `C`  | pgbackrest 初始化完成后是否立即执行全量备份？默认为 `true`   |
+| [`pgbackrest_tde_wal`](#pgbackrest_tde_wal) | `bool` | `C` | 使用 TDE 工具归档和恢复 WAL，默认 `false` |
 | [`pgbackrest_repo`](#pgbackrest_repo)               | `dict` | `G/C` | pgbackrest 仓库定义                          |
 {.full-width .wide .expand}
 
@@ -1072,7 +1073,7 @@ pg_encoding: UTF8                 # database cluster encoding, `UTF8` by default
 pg_locale: C                      # database cluster local, `C` by default
 pg_lc_collate: C                  # database cluster collate, `C` by default
 pg_lc_ctype: C                    # database character type, `C` by default
-pg_ssl_groups: default            # TLS key exchange groups (PG18+)
+pg_ssl_groups: auto               # TLS key exchange groups (PG18+)
 #pg_secret_key: ""                # server secret key (64 hex digits) for vault/pgsodium, default to sha256(pg_cluster)
 #pg_getkey_script: ""             # getkey script template path, `pg-getkey` by default (-> /pg/bin/pg-getkey)
 ```
@@ -1686,7 +1687,7 @@ PostgreSQL 的 IO 方法，默认为 `worker`。可选值包括：
 
 ### `pg_ssl_groups`
 
-类型为 `string`，可在全局或集群层设置。新建 PostgreSQL 18 及以上集群时，Patroni 将所选配置写入 DCS。同一集群的所有成员共享该值。PostgreSQL 17 及以下和 `gpsql` 跳过此设置。
+类型为 `string`，可在全局或集群层设置，默认为 `auto`。新建 PostgreSQL 18 及以上集群时，Patroni 将所选配置写入 DCS。同一集群的所有成员共享该值。PostgreSQL 17 及以下和 `gpsql` 跳过此设置。
 
 - `default`、空字符串或 `null`：沿用 PostgreSQL 内置的 `X25519:prime256v1`。
 - `auto`：在 EL 9.7+、EL 10.1+、Debian 13+ 或 Ubuntu 26.04+ 的 `pgsql`、`citus` 集群启用混合后量子密钥交换，并允许传统客户端连接。若 `pg_parameters` 已设置 `ssl_groups` 或 `ssl_ecdh_curve`，则保留现有设置。
@@ -1931,7 +1932,7 @@ pg_default_extensions: # default extensions to be created
   - { name: pg_repack }
 ```
 
-`pg_repack` 是第三方扩展。`pg_mode` 为 `ivory` 或 `mimus` 且 `pg_version` 大于等于 19 时，默认清单省略该扩展，使用内核自带的 `REPACK`。
+`pg_repack` 是第三方扩展。`pg_mode` 为 `ivory`、`mimus` 或 `pgedge` 且 `pg_version` 大于等于 19 时，默认清单省略该扩展，使用内核自带的 `REPACK`。
 
 监控相关的扩展默认安装在 `monitor` 模式中，该模式由 [`pg_default_schemas`](#pg_default_schemas) 创建。
 
@@ -2029,6 +2030,7 @@ pgbackrest_enabled: true          # 在 pgsql 主机上启用 pgBackRest 吗？
 pgbackrest_log_dir: /pg/log/pgbackrest # pgbackrest 日志目录，默认为 `/pg/log/pgbackrest`
 pgbackrest_method: local          # pgbackrest 仓库方法：local, minio, [用户定义...]
 pgbackrest_init_backup: true      # pgbackrest 初始化完成后是否立即执行全量备份？
+pgbackrest_tde_wal: false         # 在 pgtde 或 mimus 集群中处理加密 WAL
 pgbackrest_repo:                  # pgbackrest 仓库：https://pgbackrest.org/configuration.html#section-repository
   local:                          # 默认使用本地 posix 文件系统的 pgbackrest 仓库
     path: /pg/backup              # 本地备份目录，默认为 `/pg/backup`
@@ -2105,6 +2107,15 @@ Pigsty 默认使用 `local` 备份仓库，这将在主实例的 `/pg/backup` �
 任一步出错，部署仍会继续，`pg_done` 会在非检查模式下显示 `[WARN]` 和 [**重试命令**](/docs/pgsql/backup/admin/#启用备份)。请用 `pig pb info` 核验实际备份。
 
 
+
+
+### `pgbackrest_tde_wal`
+
+集群级布尔参数，默认 `false`。适用于启用 pgBackRest 的 [**Percona TDE**](/docs/pgsql/kernel/percona/) 和 [**Mimus**](/docs/pgsql/kernel/mimus/) 集群。
+
+设置为 `true` 后，归档前由 `pg_tde_archive_decrypt` 解密 WAL，恢复时由 `pg_tde_restore_encrypt` 重新加密，包括 PITR。pgBackRest 会关闭异步归档和 WAL 头校验。若已在 `pg_parameters` 中显式指定 `archive_command` 或 `restore_command`，对应的自定义命令优先。
+
+请先单独保护备份仓库，并保留恢复所需的密钥。此开关不会启用 `pg_tde.wal_encrypt`。
 
 
 ### `pgbackrest_repo`

@@ -80,6 +80,7 @@ ALTER TABLE existing_table SET ACCESS METHOD tde_heap;
 
 **注意事项**：
 - `fork/pgtde` 默认安装 Percona Server for PostgreSQL 19.0.1（PG19，`pg_tde` 2.3）。需要 PG18 时使用 `./configure -c fork/pgtde -v 18`；在 EL8 上请选择 PG18。内核与 contrib 安装在 `/usr/pgtde-$v`，模板通过 `pgsql` 仓库获取配套包。
+- 启用 WAL 加密时，请先保护备份仓库并配置 [**`pgbackrest_tde_wal`**](/docs/pgsql/param/#pgbackrest_tde_wal)。
 - 加密会带来一定性能开销（通常 5-15%）
 - 需要妥善管理加密密钥
 - 上述发行版均提供 `x86_64` 与 `aarch64` 软件包

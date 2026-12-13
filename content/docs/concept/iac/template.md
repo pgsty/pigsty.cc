@@ -27,13 +27,13 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 ```bash
 ./configure                     # 默认使用 meta.yml 配置模板
 ./configure -c meta             # 显式指定使用 meta.yml 单节点模板
-./configure -c rich             # 使用包含全部扩展与 Silo 的富功能模板
+./configure -c rich             # 使用带本地扩展缓存和 Silo 的模板
 ./configure -c slim             # 使用最小化的单节点模板
 
 # 使用不同的数据库内核与兼容栈
-./configure -c pgsql            # 原生 PostgreSQL 内核，基础功能（15–18）
-./configure -c pg19             # PostgreSQL 19 单节点模板，含 PostGIS 与 pgvector
-./configure -c mimus            # 开发版中含 conf/fork/mimus.yml 时可用
+./configure -c pgsql            # 原生 PostgreSQL 内核，基础功能（15–19，EL8 最高 18）
+./configure -c pg19             # PostgreSQL 19 单节点模板，含 PostGIS、pgvector 和 pg_repack
+./configure -c mimus            # v4.7.0 新增 Mimus 19，不支持 EL8
 ./configure -c mssql            # Babelfish 内核，兼容 SQL Server 协议 (17/18)
 ./configure -c polar            # PolarDB PG 内核，Aurora/RAC 风格 (17)
 ./configure -c ivory            # IvorySQL 6.0，兼容 Oracle 语法（PG19）
@@ -41,7 +41,7 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 ./configure -c pgtde            # Percona PostgreSQL Server 透明加密（默认 PG19，EL8 选 PG18）
 ./configure -c oriole           # OrioleDB 内核，OLTP 增强 (16~18)
 ./configure -c agens            # AgensGraph 图数据库内核 (18)，等价于 fork/agens
-./configure -c pgedge           # pgEdge 分布式数据库内核 (15~18，默认 18)
+./configure -c pgedge           # pgEdge 分布式数据库内核 (15–19，EL8 最高 18，默认 18)
 ./configure -c mongo            # FerretDB / MongoDB 协议兼容栈，等价于 fork/mongo
 ./configure -c mysql            # 原生 MySQL 8.4 部署模板，等价于 demo/mysql
 ./configure -c ha/citus         # Citus 分布式高可用集群（默认 PG18）
@@ -61,6 +61,8 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 
 ## 模板列表
 
+v4.7.0 源码含 54 份独立模板，另有兼容入口 `app/supa` 指向 `supabase`。发布包省略构建专用的 `build/oss`，可使用 53 份独立模板、54 个入口。
+
 ### 主要模板
 
 以下是单节点配置模板，可用于在单台服务器上安装 Pigsty：
@@ -78,8 +80,8 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 
 | 模板                                           | 说明                                    |
 |----------------------------------------------|---------------------------------------|
-| [**`fork/pgsql.yml`**](/docs/conf/pgsql/)    | 原生 PostgreSQL 内核，基础功能（15–18） |
-| [**`pg19.yml`**](/docs/conf/pg19/)           | PostgreSQL 19 单节点模板，含 PostGIS 与 pgvector             |
+| [**`fork/pgsql.yml`**](/docs/conf/pgsql/)    | 原生 PostgreSQL 内核，基础功能（15–19，EL8 最高 18） |
+| [**`pg19.yml`**](/docs/conf/pg19/)           | PostgreSQL 19 单节点模板，含 PostGIS、pgvector 和 pg_repack             |
 | [**`fork/mssql.yml`**](/docs/conf/mssql/)    | Babelfish 内核，兼容 SQL Server 协议 (17/18) |
 | [**`fork/polar.yml`**](/docs/conf/polar/)    | PolarDB PG 内核，Aurora/RAC 风格 (17)      |
 | [**`fork/ivory.yml`**](/docs/conf/ivory/)    | IvorySQL 6.0，兼容 Oracle 语法（PG19）         |
@@ -87,7 +89,7 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 | [**`fork/pgtde.yml`**](/docs/conf/pgtde/)    | Percona PostgreSQL Server 透明加密（默认 PG19，EL8 选 PG18）   |
 | [**`fork/oriole.yml`**](/docs/conf/oriole/)  | OrioleDB 内核，OLTP 增强 (16~18)           |
 | [**`fork/agens.yml`**](/docs/conf/agens/)    | AgensGraph 图数据库内核 (18)                |
-| [**`fork/pgedge.yml`**](/docs/conf/pgedge/)  | pgEdge 分布式数据库内核 (15~18，默认 18)         |
+| [**`fork/pgedge.yml`**](/docs/conf/pgedge/)  | pgEdge 分布式数据库内核 (15–19，EL8 最高 18，默认 18)         |
 | [**`fork/mimus.yml`**](/docs/conf/mimus/)    | Mimus 19 与全部 17 个扩展包，演示库启用 pg_tde 和 pg_mysql |
 | [**`fork/mongo.yml`**](/docs/conf/mongo/)    | FerretDB / MongoDB 协议兼容示例             |
 | [**`supabase.yml`**](/docs/conf/supabase/)   | Supabase 自托管配置 (15~18)                |

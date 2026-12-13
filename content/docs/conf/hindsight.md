@@ -48,11 +48,11 @@ categories: [参考]
 
 - Hindsight 容器：`ghcr.io/vectorize-io/hindsight:latest`
 - UI 端口：`9999`
-- API 端口：`8888`
+- API 端口：`8892`
 - PostgreSQL 数据库：`hindsight`
 - 默认向量扩展：`vector`，并在 `public` 创建 `pg_trgm`
 - 模型使用 `hindsight-cache` 命名卷持久化，默认 `HF_HUB_OFFLINE=1`
-- Nginx 入口：`hs.pigsty` -> `9999`，`hs-api.pigsty` -> `8888`
+- Nginx 入口：`hs.pigsty` -> `9999`，`hs-api.pigsty` -> `8892`
 
 **访问方式**：
 
@@ -60,7 +60,7 @@ categories: [参考]
 http://hs.pigsty
 http://hs-api.pigsty
 http://<IP>:9999
-http://<IP>:8888
+http://<IP>:8892
 ```
 
 模板默认 `HINDSIGHT_API_LLM_PROVIDER=none`，可以保留文本并用本地模型召回；事实抽取、反思等功能需要真实 LLM 后端。切换为未缓存的 Hugging Face 模型时，设置 `HF_HUB_OFFLINE=0` 并提供出站网络。

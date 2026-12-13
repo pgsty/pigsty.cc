@@ -33,18 +33,19 @@ cd ~/pigsty
 **`configure`** 脚本会根据环境与输入执行以下调整，并默认在 Pigsty 目录下生成 `pigsty.yml` 配置文件。
 
 - 检测当前节点 IP 地址，如果有多个 IP，则要求用户输入一个 **首要的 IP 地址** 作为当前节点的身份标识
-- 使用 IP 地址替换配置模板中的占位符 **`10.10.10.10`**，并将其配置为 [**`admin_ip`**](/docs/infra/param#admin_ip) 参数的值。
+- 使用 IP 地址替换配置模板中的占位符 **`10.10.10.10`**，并将其配置为 [**`admin_ip`**](/docs/infra/param#admin_ip) 参数的值。 若目标地址已用于模板中的另一台主机，脚本会退出。固定拓扑可用 `-s` 保留原地址。
 - 检测当前区域，将 [**`region`**](/docs/infra/param#region) 设置为 **`default`** （全球默认仓库）或 **`china`** （使用中国镜像仓库）
 - 针对小微实例（vCPU < 4），为 [**`node_tune`**](/docs/node/param#node_tune) 和 [**`pg_conf`**](/docs/pgsql/param#pg_conf) 参数使用 **`tiny`** 参数模板，优化资源使用。
 - 如果指定了 **`-v`** PG 大版本，将 [**`pg_version`**](/docs/pgsql/param#pg_version) 与模板中的 `pg18-*` 包组别名切换到对应大版本；`polar`、`pg19` 是固定内核模板，不执行该替换。
 - 如果指定了 **`-g`** 参数，将配置向导识别的默认密码替换为随机生成的强密码；仍需按 [**默认凭证清单**](/docs/concept/sec/compliance#默认凭证清单) 检查未覆盖的凭据。（**强烈推荐**）
 - 当 PG 大版本 ≥ 17 时优先使用内置的 **`C.UTF-8`** Locale，次选由操作系统支持的 **`C.UTF-8`**。
+- 先在目标目录内生成临时清单。已安装 PyYAML 时，`bin/validate` 会检查重复键和每个托管 PG 集群是否恰有一个主库。写入或校验失败时保留原清单。成功后以 `0600` 权限原子替换目标文件。
 - 检测当前环境中，用于执行部署的核心依赖 **`ansible`** 是否可用
 - 同时检测部署目标节点是否 ssh 可达，并可以使用 sudo 执行命令。（**`-s`** 跳过）
 
 
 
-`-v` 的取值由模板决定。`fat`、`rich`、`vibe`、`docker`、`supabase`、`app/supa`、`fork/pgsql`、`fork/pgedge`、`demo/demo` 和 `demo/saas` 接受 PG15–18。`ha/citus` 和 `build/oss` 接受 PG15–19，`fork/mongo` 和 `app/jumpserver` 接受 PG16–19，`fork/oriole` 接受 PG16–18，`fork/mssql` 接受 PG17–18。`fork/polar` 仅接受 PG17，`fork/agens` 仅接受 PG18，`fork/ivory` 和 `fork/pgtde` 接受 PG18–19，`fork/halo` 和 `pg19` 仅接受 PG19。`demo/kernel` 为各集群分别指定版本，因此不接受 `-v`。在 EL8 上，原生 PostgreSQL 支持 PG15–18，`fork/ivory` 也支持 PG19。
+`-v` 的取值由模板决定。`fat`、`rich`、`vibe`、`docker`、`supabase`、`app/supa`、`demo/demo` 和 `demo/saas` 接受 PG15–18。`fork/pgsql`、`fork/pgedge`、`ha/citus` 和 `build/oss` 接受 PG15–19，`fork/mongo` 和 `app/jumpserver` 接受 PG16–19，`fork/oriole` 接受 PG16–18，`fork/mssql` 接受 PG17–18。`fork/polar` 仅接受 PG17，`fork/agens` 仅接受 PG18，`fork/ivory` 和 `fork/pgtde` 接受 PG18–19，`fork/halo`、`fork/mimus` 和 `pg19` 仅接受 PG19。`demo/kernel` 为各集群分别指定版本，因此不接受 `-v`。在 EL8 上，原生 PostgreSQL 支持 PG15–18，`fork/ivory` 也支持 PG19。
 
 [`app/keycloak`](/docs/conf/keycloak/) 默认使用 PG18。模板检查接受 PG14–18，但常规 Linux 探测会拒绝已退役的 PG14，实际部署请选择 PG15–18。
 
@@ -323,11 +324,11 @@ conf/ → conf/ha/ → conf/fork/ → conf/app/ → conf/demo/ → conf/build/
 |    模板    | 说明                                            |
 |:--------:|:----------------------------------------------|
 |  `meta`  | **默认模板**：单节点安装，包含 INFRA + NODE + ETCD + PGSQL |
-|  `rich`  | 功能丰富版：包含几乎所有扩展、Silo、本地仓库                      |
+| `rich` | Silo、本地软件仓库和扩展缓存 |
 |  `slim`  | 精简版：仅 PostgreSQL + ETCD，无监控基础设施               |
 |  `fat`   | 完整版：rich 基础上安装更多扩展                            |
 | `pgsql`  | 纯 PostgreSQL 模板                               |
-|  `pg19`  | PostgreSQL 19 单节点模板，含 PostGIS 与 pgvector                    |
+| `pg19` | PostgreSQL 19 单节点模板，含 PostGIS、pgvector 和 pg_repack |
 | `infra`  | 纯基础设施模板                                       |
 {.full-width}
 
