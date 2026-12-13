@@ -81,9 +81,9 @@ job:syslog unit:openbao                  # OpenBao 服务日志
 job:syslog app:="vault-backup"           # 快照备份日志
 ```
 
-审计日志写入成员本地的 `/var/log/openbao/audit.log`，每天轮转、默认保留 7 天（[`vault_audit_retention`](/docs/vault/param#vault_audit_retention)），**不会** 被采集到 VictoriaLogs。审计日志中包含请求路径与客户端信息，如需集中保存，请按照合规要求自行接入。
+审计日志写入成员本地的 `/var/log/openbao/audit.log`，每天轮转、默认保留 7 份轮转文件（[`vault_audit_retention`](/docs/vault/param#vault_audit_retention)），**不会** 被采集到 VictoriaLogs。审计日志中包含请求路径与客户端信息，如需集中保存，请按照合规要求自行接入。
 
-如果审计设备无法写入（例如磁盘写满），OpenBao 会拒绝所有请求。这种情况由 `VaultAuditFailure` 告警覆盖。
+`VaultAuditFailure` 同时统计请求和响应的审计失败。OpenBao 2.7.3 在审计盘写满时有两种结果。记录请求失败会阻止写入，记录响应失败时写入可能已经提交。**两者都可能返回 HTTP 500。** 先恢复磁盘空间，确认 `openbao` 对目录有写权限，再核实业务数据。对 [**KV v2**](/docs/vault/usage#kv-机密存储) 可使用预期版本做 CAS，避免重复写入。
 
 
 --------
@@ -94,13 +94,13 @@ Pigsty 针对 VAULT 提供了以下七条预置告警规则，定义于 [`files/
 
 | 告警 | 级别 | 触发条件 | 说明 |
 |:---|:---:|:---|:---|
-| `VaultDown` | CRIT | `vault_up < 1` 持续 1 分钟 | 成员指标无法抓取：进程退出或网络不可达；如果它持有 VIP，入口也会中断，请 [让出 VIP](/docs/vault/admin#vip-入口) |
+| `VaultDown` | CRIT | `vault_up < 1` 持续 1 分钟 | 无法抓取成员指标，检查进程、网络和 TLS |
 | `VaultSealed` | WARN | `vault_core_unsealed < 1` 持续 1 分钟 | 成员处于封印状态，无法提供密钥；单节点集群被封印时由 `VaultNoLeader` 报 CRIT |
-| `VaultVipDown` | CRIT | 持有 VIP 的成员无法抓取或被封印，持续 1 分钟 | 经 VIP 访问的客户端已经中断：VIP 不跟随 OpenBao 的健康状态，请 [让出 VIP](/docs/vault/admin#vip-入口) |
+| `VaultVipDown` | CRIT | keepalived 指标显示持有 VIP 的成员无法抓取或已封印，持续 1 分钟 | 验证入口和其余成员，必要时 [**手工让出 VIP**](/docs/vault/admin#vip-入口) |
 | `VaultNoLeader` | CRIT | `vault:cls:active != 1` 持续 30 秒 | 集群没有、或者不止一个 active 成员 |
-| `VaultAuditFailure` | CRIT | 5 分钟内审计写入失败次数大于 0，持续 1 分钟 | 审计设备无法写入时 OpenBao 拒绝请求，请检查磁盘 |
+| `VaultAuditFailure` | CRIT | 5 分钟内审计写入失败次数大于 0，持续 1 分钟 | 检查审计盘，重试前核实写入结果 |
 | `VaultNoFailureTolerance` | WARN | 三成员及以上的集群容错数小于 1，持续 2 分钟 | 再失去一个成员就会失去仲裁 |
-| `VaultBackupStale` | WARN | 成员超过 26 小时没有成功的快照（或从未成功），持续 5 分钟 | 检查 `journalctl -t vault-backup` 与 node_exporter |
+| `VaultBackupStale` | WARN | 最近成功快照已超过 26 小时或时间指标缺失，持续 5 分钟 | 检查 [**调度、令牌与指标采集**](/docs/vault/faq#为什么会出现-vaultbackupstale-告警) |
 {.full-width .wide .expand}
 
 此外，INFRA 模块的通用告警 `AgentDown` 已排除 `vault` 任务，避免与 `VaultDown` 重复告警。
@@ -157,7 +157,7 @@ Pigsty 针对 VAULT 提供了以下七条预置告警规则，定义于 [`files/
       vault:cls:active[cls={{ $labels.cls }}] = {{ $value }} != 1
       /ui/d/vault-overview?from=now-5m&to=now&var-cls={{ $labels.cls }}
 
-# audit device rejects writes: openbao rejects requests, check disk
+# request or response audit failed
 - alert: VaultAuditFailure
   expr: vault:ins:audit_failure_5m > 0
   for: 1m
@@ -166,7 +166,7 @@ Pigsty 针对 VAULT 提供了以下七条预置告警规则，定义于 [`files/
     summary: "CRIT VaultAuditFailure: {{ $labels.cls }} {{ $labels.ins }}"
     description: |
       vault:ins:audit_failure_5m[ins={{ $labels.ins }}] = {{ $value | printf "%.0f" }} > 0
-      requests are rejected while the audit log can not be written, check disk on {{ $labels.ip }}
+      Check audit log storage on {{ $labels.ip }}. A write may have committed despite an error. Verify its result before retrying.
       /ui/d/vault-overview?var-cls={{ $labels.cls }}
 
 # production cluster (3+ members) can not survive another member failure

@@ -145,13 +145,13 @@ VAULT 的全部信任根都保存在管理节点的 `files/pki/vault/` 目录中
 | `unseal.key` | 32 字节 static seal 解封密钥 | 首次部署时生成，此后绝不覆盖；各成员凭它自动解封 |
 | `init.json` | root token 与 5 份恢复密钥（阈值 3） | `bao operator init` 的输出，是全部管理权限的根 |
 | `backup.token` | 只能读取快照的备份令牌 | `vault-backup` 脚本使用，有效期 10 年 |
-| `backup/*.snap` | 集群首次初始化后的初始快照，以及整集群移除前的最终快照 | 文件权限 `0600` |
+| `backup/vault-*.snap` | 初始快照和整组删除数据前的最终快照，日常快照保存在各成员本地 | 权限 `0600` |
 | `vault-<seq>.crt` / `.key` | 各成员的服务端证书与私钥 | 由 Pigsty CA 签发，有效期由 [`cert_validity`](/docs/infra/param#cert_validity) 决定 |
 {.full-width}
 
 > [!WARNING] 请务必备份 files/pki
 > 一份 Raft 快照加上对应的 `unseal.key`，就能恢复出全部加密存储；`init.json` 中的 root token 与恢复密钥则是恢复后取得管理权限所必需的。
-> 丢失 `unseal.key` 意味着所有快照都无法解开。请把 `files/pki/` 目录与快照一起，妥善保存到异地。
+> 在异地分开保管快照和匹配的解封密钥。管理节点的 `init.json`、`backup.token` 或 `backup/vault-*.snap` 都会阻止重新引导空集群。请先检查挂载，确认数据全部丢失后按 [**恢复快照**](/docs/vault/admin#恢复快照) 操作。
 
 由于每个成员上都有一份 `unseal.key` 的副本，Pigsty 在分发前会比对校验和：如果某个成员上已有的密钥与管理节点上的不一致，剧本会立即中止，避免用错误的密钥封装数据。因此也不能通过替换 `unseal.key` 来轮换解封密钥：当前模块不支持轮换。
 
@@ -172,7 +172,7 @@ VAULT 模块在成员节点上创建以下目录和文件：
 | `/etc/openbao/backup.token` | 备份令牌的节点副本 | `0600`，`root:root` |
 | `/data/vault/raft/` | Raft 数据目录（可配置） | `0700`，`openbao:openbao` |
 | `/data/vault/backup/` | 本地快照目录，保留 7 份（含并发互斥锁 `.backup.lock`） | `0700`，`root:root` |
-| `/var/log/openbao/` | 审计日志 `audit.log`，每天轮转，保留天数由 [`vault_audit_retention`](/docs/vault/param#vault_audit_retention) 决定（默认 7 天） | `0750`，`openbao:openbao` |
+| `/var/log/openbao/` | 审计日志 `audit.log`，按日轮转，[`vault_audit_retention`](/docs/vault/param#vault_audit_retention) 默认保留 7 份 | `0750`，`openbao:openbao` |
 | `/etc/systemd/system/openbao.service` | systemd 服务定义 | `0644`，`root:root` |
 | `/etc/profile.d/bao.sh` | `bao` 客户端环境变量 | `0644`，`root:root` |
 | `/etc/logrotate.d/openbao` | 审计日志轮转配置 | `0644`，`root:root` |

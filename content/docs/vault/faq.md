@@ -93,7 +93,7 @@ VAULT 使用 OpenBao 的 static seal：一把 32 字节的解封密钥保存在�
 - `files/pki/ca/`：Pigsty CA，VAULT 的服务端证书由它签发；
 - 任意一份较新的 Raft 快照：各成员的 `/data/vault/backup/`，或管理节点的 `files/pki/vault/backup/`。
 
-快照本身已经加密，可以放心复制到其他存储，但请把它与 `unseal.key` 分开保存。详见 [备份](/docs/vault/admin#备份) 与 [恢复快照](/docs/vault/admin#恢复快照)。
+定时快照留在各成员本地，管理节点只自动取回初始和最终快照。请把近期快照与匹配的 `unseal.key` 分开保管。详见 [**备份**](/docs/vault/admin#备份) 和 [**恢复快照**](/docs/vault/admin#恢复快照)。
 
 
 
@@ -117,10 +117,11 @@ failed to read environment: Error loading CA File: open /etc/openbao/tls/ca.crt:
 
 ## 为什么 vault.yml 拒绝初始化集群？
 
-`vault.yml` 只在全部条件满足时才会初始化集群，常见的拒绝原因有两种：
+先检查网络、Raft 数据目录和挂载。若没有成员报告已初始化，且还有成员不可达，剧本无法安全判断集群状态，会停止初始化。
 
-- **有成员不可达**：剧本无法确认集群是否已经初始化，为避免分裂出两套集群而中止。请先恢复所有成员的网络与服务，再重新执行；
-- **所有成员都未初始化，但管理节点上存在 `files/pki/vault/init.json`**：这说明集群曾经初始化过，而数据已经丢失。如果需要找回数据，请参考 [从快照重建集群](/docs/vault/admin#从快照重建集群数据全部丢失)；如果确实要创建一套全新的空集群，请先归档 `init.json`，参见 [销毁集群](/docs/vault/admin#销毁集群)。
+即使所有成员都报告未初始化，管理节点 `files/pki/vault/` 中只要有 `init.json`、`backup.token` 或 `backup/vault-*.snap`，也会阻止重新引导。只移走 `init.json` 不够。引导成员的 `/root/vault-init.json` 或同名 `.tmp` 也可能来自一次中断的初始化，请先 [**核对副本**](/docs/vault/playbook#vaultyml)。
+
+已确认全损时，请按 [**从快照重建集群**](/docs/vault/admin#从快照重建集群数据全部丢失) 操作。若确实要创建 [**全新空集群**](/docs/vault/admin#销毁集群)，请先归档三项旧材料，保留原 `unseal.key`。
 
 
 
@@ -152,13 +153,11 @@ OpenBao 的监听器只提供 TLS，指标与业务 API 共用 `8200` 端口。�
 
 ## 为什么会出现 VaultBackupStale 告警？
 
-每个成员每天会执行一次 `vault-backup`。当某个成员超过 26 小时没有成功的快照（或者从未成功）时，就会触发该告警。常见原因：
+某成员上次成功快照距今超过 26 小时，或没有成功时间指标，持续 5 分钟就会触发告警。
 
-- 定时任务执行失败：查看 `journalctl -t vault-backup`，例如备份令牌无效、找不到 active 成员、磁盘写满；
-- node_exporter 没有启用 textfile 采集器：该采集器目录由较新版本的 NODE 模块配置，旧节点可以重跑 `./node.yml -l vault -t node_exporter` 刷新；
-- 备份令牌已经失效（例如刚从快照恢复了集群）：执行 `./vault.yml -l vault -t vault_provision,vault_backup`，剧本会检测令牌是否有效，必要时重新签发并分发到各成员。
-
-修复后，可以在成员上手工执行一次 `vault-backup`，告警会在下一次评估时恢复。
+1. 检查 `systemctl is-active cron`（EL 上为 `crond`）与 `sudo journalctl -t vault-backup`。最小化镜像可能只有任务文件，没有运行中的调度服务。
+2. 在该成员运行 `sudo /usr/local/bin/vault-backup`，检查能否找到 active、磁盘空间是否充足。令牌失效时先放回原 `init.json`，再按 [**修复备份**](/docs/vault/admin#修复备份) 操作。
+3. 若快照已生成，检查 `/var/lib/node_exporter/textfile/vault.prom` 的成功时间和 node_exporter 的 textfile 采集器。必要时运行 `./node.yml -l vault -t node_exporter`。等下一轮采集与规则计算后再检查告警。
 
 
 
@@ -179,11 +178,11 @@ Raft 的 leader 依靠心跳维持任期，心跳超时就会触发重新选举�
 
 ## 审计日志在哪里？
 
-每个成员都启用了文件审计设备，审计日志写入本地的 `/var/log/openbao/audit.log`，由 logrotate 每天轮转，默认保留 7 天，可以通过 [`vault_audit_retention`](/docs/vault/param#vault_audit_retention) 调整。审计日志中的敏感字段会由 OpenBao 进行 HMAC 处理。
+每个成员都启用了文件审计设备，审计日志写入本地的 `/var/log/openbao/audit.log`，由 logrotate 每天轮转，默认保留 7 份轮转文件，可以通过 [`vault_audit_retention`](/docs/vault/param#vault_audit_retention) 调整。审计日志中的敏感字段会由 OpenBao 进行 HMAC 处理。
 
 standby 将业务请求转发给 active，由 active 记录审计；尚未担任过 active 的成员可能还没有 `audit.log`，这不表示审计配置失效。
 
-审计日志不会被采集到 VictoriaLogs，删除 VAULT 时也不会被删除。如果审计设备无法写入，OpenBao 会拒绝所有请求，此时会触发 `VaultAuditFailure` 告警，请优先检查磁盘空间。
+审计日志不会被采集到 VictoriaLogs，移除 VAULT 时仍会保留。收到 `VaultAuditFailure` 时先检查空间和权限。**响应审计失败时，HTTP 500 也可能对应一次成功写入**。恢复审计后先核对实际结果，再决定是否重试。参见 [**审计故障处理**](/docs/vault/monitor#日志)。
 
 
 

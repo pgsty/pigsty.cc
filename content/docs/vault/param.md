@@ -28,7 +28,7 @@ VAULT 刻意只开放很少的参数：集群模式由成员数推导，高可�
 | [`vault_data`](#vault_data) | `path` | `C` | VAULT 数据目录，默认为 `/data/vault` |
 | [`vault_port`](#vault_port) | `port` | `G` | VAULT API 端口，默认为 `8200` |
 | [`vault_domain`](#vault_domain) | `string` | `G` | VAULT 服务域名，默认为 `vault.pigsty` |
-| [`vault_audit_retention`](#vault_audit_retention) | `int` | `C` | 审计日志保留天数，默认为 `7` |
+| [`vault_audit_retention`](#vault_audit_retention) | `int` | `C` | 审计日志轮转保留份数，默认为 `7` |
 {.full-width .wide .expand}
 
 [`VAULT_REMOVE`](#vault_remove) 参数组控制 VAULT 集群的移除行为，包括防误删保险、数据清理以及软件包卸载。
@@ -57,7 +57,7 @@ vault_cluster: vault              # vault 集群名，默认为 vault
 vault_data: /data/vault           # vault 数据目录：raft 存储与本地快照
 vault_port: 8200                  # vault api 端口，raft 集群端口为端口号 +1
 vault_domain: vault.pigsty        # vault 服务域名，用于证书 SAN 与所有客户端
-vault_audit_retention: 7          # 审计日志保留天数，默认为 7 天
+vault_audit_retention: 7          # 审计日志轮转保留份数，默认为 7 份
 ```
 
 
@@ -89,7 +89,7 @@ vault:
 
 参数名称： `vault_cluster`， 类型： `string`， 层次：`C`
 
-VAULT 集群名称，默认值为 `vault`。
+VAULT 集群名默认为 `vault`。以英文字母或数字开头，其余字符可使用英文字母、数字、下划线、点或连字符。所有成员的集群名和端口必须一致，执行 `bin/validate pigsty.yml` 可预先检查。
 
 它用作实例名前缀、OpenBao 的 `cluster_name` 与监控标签 `cls`，也参与解封密钥 ID 的生成。
 
@@ -106,7 +106,7 @@ VAULT 数据目录，默认为 `/data/vault`。
 
 该目录下包含两个子目录：`raft/` 存放 Raft 存储，`backup/` 存放本地快照。
 
-它必须是一个 **专用** 的绝对路径，且至少有两级（例如 `/data/vault`），不能包含 `..`。移除剧本会删除整个目录，因此请不要把它指向 `/var/lib` 这类共享的父目录。
+使用至少两级的专用绝对路径，不能含 `.` 或 `..` 路径段，也不能与 `node_data`、`pg_fs_main` 或 `pg_data` 共用。部署和删数据前会拒绝目录本身及 `raft/`、`backup/` 上的符号链接。已有非空目录必须包含属主为 `openbao` 的 `raft/` 目录。
 
 
 
@@ -115,7 +115,7 @@ VAULT 数据目录，默认为 `/data/vault`。
 
 参数名称： `vault_port`， 类型： `port`， 层次：`G`
 
-VAULT API 端口，默认为 `8200`。
+VAULT API 端口默认为 `8200`，取值范围为 `1` 到 `65534`。
 
 Raft 集群端口固定为 `vault_port + 1`，即默认的 `8201`，这是 OpenBao 自身的约定，因此没有单独的参数。
 
@@ -141,7 +141,7 @@ Pigsty 不会自动解析这个域名，您需要通过 [`node_etc_hosts`](/docs
 
 参数名称： `vault_audit_retention`， 类型： `int`， 层次：`C`
 
-审计日志的保留天数，默认为 `7`，必须是正整数。
+保留的审计日志轮转文件数，默认为 `7`，必须是正整数。
 
 审计日志 `/var/log/openbao/audit.log` 由 logrotate 每天轮转并压缩，此参数决定保留多少份历史文件。合规要求更长的留存期时可以调大，例如 `90` 或 `180`：
 
@@ -152,7 +152,7 @@ vault:
 
 修改后执行 `./vault.yml -l vault -t vault_conf` 刷新轮转配置，不需要重启服务。
 
-请注意磁盘空间：审计设备无法写入时，OpenBao 会 **拒绝所有请求**。请求量较大时，请先评估 `/var/log` 所在磁盘的容量，再调大此参数。
+调整前请评估 `/var/log` 所在磁盘的容量。审计盘写满时，写入请求可能已提交却返回 HTTP 500。详见 [**审计故障处理**](/docs/vault/monitor#日志)。
 
 
 
@@ -197,14 +197,14 @@ VAULT 防误删保险参数，**默认为 `true`**。为 `true` 时，`vault-rm.
 
 移除时是否删除 VAULT 数据与配置？默认为 `true`。
 
-启用时会删除成员上的 `/etc/openbao`（包括 TLS 证书、解封密钥与备份令牌的节点副本）、[`vault_data`](#vault_data) 目录（**包括其中的本地快照**）、systemd 单元、客户端环境文件、日志轮转配置与 `vault-backup` 脚本。
+启用时会删除成员上的 `/etc/openbao`、systemd 单元、客户端环境文件、日志轮转配置和备份脚本。在 [`vault_data`](#vault_data) 下仅删除 `raft/` 和 `backup/`（包括本地快照），保留父目录及其他文件。
 
 移除整个集群且此参数启用时，剧本会先拍摄一份最终快照并回收到管理节点的 `files/pki/vault/backup/`，失败则中止。
 
-无论此参数取值如何，管理节点上的 `files/pki/vault/` 与成员上的审计日志 `/var/log/openbao/` 都不会被删除。
+设为 `false` 时保留数据与配置，不拍最终快照。仍会停服、移除备份定时任务和指标、注销监控，部分移除仍会摘除 Raft 成员。管理节点的 `files/pki/vault/` 和成员审计日志 `/var/log/openbao/` 始终保留。
 
 ```bash
-./vault-rm.yml -l 10.10.10.13 -e vault_safeguard=false -e vault_rm_data=false  # 仅停止服务，保留数据
+./vault-rm.yml -l 10.10.10.13 -e vault_safeguard=false -e vault_rm_data=false    # 摘除并停服，保留数据
 ```
 
 
@@ -259,7 +259,7 @@ VAULT 的高可用入口与域名解析直接复用其他模块的已有参数�
 | 初始化参数 | 5 份恢复密钥，阈值为 3 |
 | 默认引擎 | `secret/`（KV v2）、`transit/`、`auth/approle` |
 | 令牌 | `token/` 认证方式的最长租期为 10 年（87600h），备份令牌有效期 10 年 |
-| 审计 | 文件审计设备，写入 `/var/log/openbao/audit.log`，每天轮转，保留天数见 [`vault_audit_retention`](#vault_audit_retention) |
+| 审计 | 文件审计设备，写入 `/var/log/openbao/audit.log`，每天轮转，保留份数见 [`vault_audit_retention`](#vault_audit_retention) |
 | 备份 | 每个成员每天 3 点拍摄快照，分钟数为 `(vault_seq × 10) % 60` 以错开执行，本地保留 7 份 |
 | TLS | Pigsty CA 签发证书，最低 TLS 1.3 |
 | 遥测 | 允许免认证读取 `/v1/sys/metrics` |
