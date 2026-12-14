@@ -55,7 +55,7 @@ Pigsty 是我们做给自己使用的软件，“Eat dog food”最大的好处�
 
 在 2022 年，Pigsty 项目获得了由陆奇博士发起的奇绩创坛的种子轮投资，我得以全职出来做这件事情。
 
-作为一个开源项目，Pigsty 的发展相当不赖，在全职创业这几年里，截至 2026-11-10，Pigsty 在 GitHub 上的 Star 数从几百增长到了 5925；上了 HN 头条推荐，增长开始滚起雪球。
+全职创业这几年，Pigsty 登上了 Hacker News 首页。到 2026 年 12 月 14 日，项目在 GitHub 上的 Star 数已从几百增长到 [**6,000**](/docs/about/compare/impact/)。
 2025 年 11 月，Pigsty 荣获 PostgreSQL 生态大会颁发的 **Magneto Award**。2026 年，Pigsty 子项目 PGEXT.CLOUD 投中 PGCon.Dev 2026 演讲。
 Pigsty 成为第一个站上这个 PostgreSQL 核心生态大会舞台上的中国开源项目。
 
