@@ -74,10 +74,11 @@ etcd 故障期间，PostgreSQL 高可用将无法实现自动故障转移，您�
 
 Pigsty 默认只把 etcd 用作 Patroni DCS。服务重启与整簇重建是两种风险完全不同的操作：前者保留 DCS 数据，后者会清除协调状态，并在恢复前使 PostgreSQL 高可用失去 DCS 仲裁。因此应优先诊断并恢复现有成员；只有在确认拓扑、备份和恢复路径后，才考虑整簇重建。
 
-要 **重启** etcd 集群，您可以使用以下 Ansible 命令：
+有仲裁的多成员集群需要重启服务时，先确认剩余投票成员足以维持仲裁。每次只选一个成员，待所有端点恢复健康再继续。单成员集群重启期间 DCS 会短暂不可用。将示例 IP 替换为清单中的成员地址。
 
 ```bash
-./etcd.yml -t etcd_launch
+./etcd.yml -i pigsty.yml -l 10.10.10.11 -t etcd_launch
+etcdctl endpoint health --cluster
 ```
 
 确需 **重置/重建** etcd 集群时，应在维护窗口内先清理再重建，并在完成后核对 `etcdctl endpoint health`、`etcdctl member list` 与 `patronictl list`：
@@ -96,8 +97,6 @@ Pigsty 默认只把 etcd 用作 Patroni DCS。服务重启与整簇重建是两�
 
 ## 维护etcd有什么注意事项？
 
-简单的版本是：**不要写爆 etcd 就好**。
-
 Pigsty 默认启用了 etcd 自动压实（Auto Compact），当前后端存储配额为 8 GiB。通常无需担心写满 etcd，但仍应监控实际用量。
 
 etcd 的 [数据模型](https://etcd.io/docs/v3.5/learning/data_model/) 使得每一次写入都会产生一个新的版本。
@@ -107,7 +106,7 @@ etcd 的 [数据模型](https://etcd.io/docs/v3.5/learning/data_model/) 使得�
 Pigsty 默认的 etcd 配置已包含以下优化：
 
 ```yaml
-auto-compaction-mode: periodic      # 周期性自动压缩
+auto-compaction-mode: periodic      # 周期性自动压实
 auto-compaction-retention: "24h"    # 保留 24 小时历史
 quota-backend-bytes: 8589934592     # 8 GiB 配额
 ```
@@ -124,22 +123,13 @@ quota-backend-bytes: 8589934592     # 8 GiB 配额
 
 ## 如何启动etcd自动垃圾回收？
 
-如果您使用的早先版本的 Pigsty （v2.0 - v2.5），我们强烈建议您通过以下步骤，在生产环境中启用 etcd 的自动压实功能，从而避免 etcd 容量配额写满导致的 etcd 不可用故障。
+当前 [配置模板](https://github.com/pgsty/pigsty/blob/main/roles/etcd/templates/etcd.conf#L29) 默认开启周期压实，保留 24 小时历史，后端配额为 8 GiB。可以在每个成员上只读取这三个配置项。
 
-在 Pigsty 源码目录中，编辑 etcd 配置文件模板：[`roles/etcd/templates/etcd.conf`](https://github.com/pgsty/pigsty/blob/main/roles/etcd/templates/etcd.conf#L29)，添加以下三条配置项：
-
-```yaml
-auto-compaction-mode: periodic
-auto-compaction-retention: "24h"
-quota-backend-bytes: 17179869184
+```bash
+sudo grep -E '^(auto-compaction-mode|auto-compaction-retention|quota-backend-bytes):' /etc/etcd/etcd.conf
 ```
 
-然后将所有相关 PostgreSQL 集群设置为 [**维护模式**](/docs/pgsql/admin/patroni#暂停自动切换) 后，重新使用 `./etcd.yml` 覆盖部署 etcd 集群即可。
-
-该配置会将 etcd 默认的容量配额从 2 GiB 提高到 16 GiB，并确保只保留最近一天的写入历史版本，从而避免了 etcd 数据库大小的无限增长。
-
-
-
+旧部署缺少相关设置时，对照模板和上节配置，保留已核准的本地配额，再按 [重载配置](/docs/etcd/admin/#重载配置) 逐台应用。压实会淘汰旧修订，仍要监控后端空间使用量。
 
 
 --------
@@ -194,26 +184,13 @@ pg-meta-1
 
 ## 如何向现有etcd集群添加新的成员？
 
-> 详细过程，请参考 [向 etcd 集群添加成员](/docs/etcd/admin#添加成员)
-
-**推荐方式：使用便捷脚本**
+在清单的 `etcd` 组中添加一个新成员，分配唯一的 `etcd_seq`。`bin/etcd-add 10.10.10.11` 默认直接添加投票成员。如果要先以学习者身份同步数据，改用下面的命令。两种方法都由剧本执行 `member add`。
 
 ```bash
-# 首先在配置清单中添加新成员定义，然后执行：
-bin/etcd-add <ip>      # 添加单个新成员
-bin/etcd-add <ip1> <ip2> ...  # 添加多个新成员
+./etcd.yml -i pigsty.yml -l 10.10.10.11 -e etcd_init=existing -e etcd_learner=true
 ```
 
-**手动方式：**
-
-```bash
-etcdctl member add <etcd-?> --learner=true --peer-urls=https://<new_ins_ip>:2380 # 宣告新成员加入
-./etcd.yml -l <new_ins_ip> -e etcd_init=existing                                 # 初始化新成员
-etcdctl member promote <new_ins_server_id>                                       # 提升为正式成员
-```
-
-请注意，我们建议一次只添加一个新成员。
-
+确认学习者追平后，在现有投票成员上核对 ID 并手动提升，再检查端点健康和客户端配置。参阅 [添加成员](/docs/etcd/admin/#添加成员)。
 
 
 --------

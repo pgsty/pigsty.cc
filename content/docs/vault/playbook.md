@@ -130,6 +130,8 @@ bin/vault-rm 10.10.10.13       # 仅摘除指定成员（可指定多个 IP，�
 ```
 
 两个脚本都逐个核对 `vault` 清单成员的完整 IPv4 地址。多个地址以空格分隔，任一参数无效就中止。无参数的 `bin/vault-rm` 要求输入固定字符串 `vault`。带 IP 的调用只允许摘除部分成员，选中整组或单节点集群的唯一成员时会中止。
+使用 [`demo/vault`](/docs/conf/vault/) 时，成员变更后还要手动更新 `haproxy_services` 的后端列表，按 [**本地代理**](/docs/vault/admin/#本地代理) 刷新所有代理节点。
+
 添加或摘除成员后，脚本会提示刷新其余成员的 OpenBao 配置；若启用了 VIP，还会提示刷新 keepalived 对端列表：
 
 ```bash

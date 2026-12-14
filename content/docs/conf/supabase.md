@@ -21,7 +21,7 @@ categories: [参考]
 - 配置说明：使用 Pigsty 托管的 PostgreSQL 自建 Supabase
 - 适用系统：`el8`, `el9`, `el10`, `d12`, `d13`, `u22`, `u24`, `u26`
 - 适用架构：`x86_64`, `aarch64`
-- PostgreSQL：`15`, `16`, `17`, `18`（模板默认 `18`）
+- PostgreSQL：默认 PG18，可选 PG15–19（EL8 最高 PG18）
 - Supabase：`self-hosted/v0.8.6` 配套应用镜像集合
 - API 网关：默认使用 Envoy（`api-gw`），可选 Kong 覆盖配置
 - 相关配置：[`meta`](/docs/conf/meta/)，[`rich`](/docs/conf/rich/)
@@ -29,7 +29,8 @@ categories: [参考]
 启用方式：
 
 ```bash
-./configure -c supabase -g [-i <primary_ip>]
+./configure -c supabase -g         # 默认 PG18
+# ./configure -c supabase -g -v 19  # 新装选用 PG19 时改用此命令
 ```
 
 `-g` 仅用于全新安装。下方是生成凭据前的公开示例，不能直接用于生产。请将生成的 `pigsty.yml` 安全地备份到其他主机，升级时沿用原有清单与密钥。

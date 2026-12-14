@@ -106,27 +106,9 @@ etcd 集群 & 分组名称，默认值为硬编码值 `etcd`。
 
 参数名称： `etcd_learner`， 类型： `bool`， 层次：`I/A`
 
-是否以 learner 模式初始化 etcd 实例？默认值为 `false`。
+仅在向现有集群添加成员（`etcd_init=existing`）时使用。默认值为 `false`，直接添加投票成员。设置为 `true` 时，`etcd_member` 任务会给 `etcdctl member add` 加上 `--learner=true`。它不会改变已有成员的身份，也不参与新集群的首次引导。
 
-当设置为 `true` 时，etcd 实例将以 learner（学习者）模式初始化，这意味着该实例不能在 etcd 集群中参与投票选举。
-
-**使用场景**：
-
-- **集群扩容**：向现有集群添加新成员时，使用 learner 模式可以避免在数据同步完成前影响集群的仲裁
-- **安全迁移**：在滚动升级或迁移场景中，先以 learner 模式加入，确认数据同步完成后再提升
-
-**操作流程**：
-
-1. 设置 `etcd_learner: true`，以 learner 模式初始化新成员
-2. 等待数据同步完成（通过 `etcdctl endpoint status` 检查）
-3. 使用 `etcdctl member promote <member_id>` 将其提升为正式成员
-
-> [!NOTE] 注意
-> Learner 实例不计入集群仲裁成员数。例如，3 节点集群中有 1 个 learner，实际投票成员数为 2，不能容忍任何节点故障。
-
-
-
-
+学习者同步数据但不投票。两名投票成员和一名学习者组成的集群仍需要两票才能维持仲裁。按 [添加成员](/docs/etcd/admin/#添加成员) 核对进度，确认追平后执行 `etcdctl member promote`，再验证成员身份和端点健康。
 
 
 ### `etcd_data`

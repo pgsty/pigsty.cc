@@ -10,6 +10,8 @@ main_menu: True
 
 以下模板来自 [**Pigsty v4.7.0 源码**](/docs/deploy/install/#source-v47)。
 
+`conf/` 下有 55 个 YAML 路径，其中 `app/supa` 是 [`supabase`](/docs/conf/supabase/) 的软链接，合计 54 份独立模板。`bin/release` 生成的标准源码包省略 [`build/oss`](/docs/conf/oss/)，包含 54 个路径、53 份独立模板。
+
 使用 [**`configure`**](/docs/concept/iac/configure) 的 `-c` 选择模板；默认使用 [**`meta`**](/docs/conf/meta/)。
 `configure` 支持裸名称（例如 `full`），并按 `conf/ → ha/ → fork/ → app/ → demo/ → build/` 的顺序查找，
 其中所有子目录均位于 `conf/` 下，首个匹配文件生效。显式路径 `ha/full` 只定位该模板。

@@ -83,6 +83,8 @@ cd ~/pigsty
 
 ## 部署
 
+`conf/slim.yml` 为 `meta` 设置了 `baseline: cmdb.sql`。首次初始化后，重新置备会删除并重建 `pigsty` 和 `pglog` 两个模式。保留已有数据时，先从该库配置中移除 [`baseline`](/docs/pgsql/config/db/#baseline)。
+
 精简安装需要使用 [`slim.yml`](https://github.com/pgsty/pigsty/blob/main/slim.yml) 剧本而不是 [`deploy.yml`](https://github.com/pgsty/pigsty/blob/main/deploy.yml) 剧本进行部署：
 
 ```bash

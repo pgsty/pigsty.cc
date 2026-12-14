@@ -162,52 +162,41 @@ mysh 'dba.getCluster().setPrimaryInstance("10.10.10.12:3306")'
 
 ## 替换故障成员
 
-替换契约：**新机器复用故障机的服务地址**（清单不变）。假设 `my-test-3`（`10.10.10.13`）需要更换：
+**机器永久损坏。** 先隔离旧机，确认其他两个成员仍在同一组内且健康。准备同 IP 的新机，保留原来的 `mysql_seq`，使用空数据目录和干净的 Router 状态。失联的旧成员无需运行 `mysql-rm.yml`。在管理节点上执行以下命令。
 
 ```bash
-# 场景 A：旧机器已彻底损坏失联，直接用同一 IP 准备全新机器
-./node.yml  -l 10.10.10.13          # 1. 完成新机器节点纳管（仓库、共享 CA、监控代理）
-./mysql.yml -l my-test --check      # 2. 预检整套集群
-./mysql.yml -l my-test              # 3. 自动 rescan 摘除旧注册，并通过 Clone 重建新成员入组
-
-# 场景 B：旧机器仍在线可达，计划内腾退重做（目标即使当前是 PRIMARY 也会自动先切主）
-./mysql-rm.yml -l 10.10.10.13 -e mysql_safeguard=false   # 1. 优雅退群并清空本机数据与配置
-./mysql.yml    -l my-test                                # 2. 重新初始化并通过 Clone 重建入组
+./node.yml -l 10.10.10.13
+./mysql.yml -l my-test --check
+./mysql.yml -l my-test
 ```
 
-要点：
+协调脚本通过 AdminAPI 识别新实例，清理旧注册并 Clone 数据。检查三个成员均为 `ONLINE`、只有一个 PRIMARY，验证 Router 读写与只读端口、监控和备份。Clone 耗时取决于数据量与可用带宽。
 
-- **死机替换无需手工 `removeInstance`**：只要新机器复用同一 IP 且数据目录为空，整簇运行 `mysql.yml` 时协调脚本会自动识别全新实例，调用 `cluster.rescan({removeInstances})` 清理旧 UUID 注册并通过 MySQL Clone 全量重建入组；
-- 若旧机已永久损毁但暂时不补新机、仅希望先从集群元数据中清除死节点，可在任一存活成员执行 `mysh 'dba.getCluster().removeInstance("10.10.10.13:3306", {force: true})'`；
-- 新机器必须是 **全新状态**（空 `mysql_data`、无残留 Router 状态），Clone 耗时与数据量成正比，期间集群保持可用（1 主 1 从在线）；
-- 不支持在替换时直接更换成员 IP，也不支持长期两节点运行。
+**计划内重建在线成员。** 确认目标 `ONLINE`，其余成员健康且有可恢复备份。只对要重建的一台执行以下流程。若目标是主库，先自动切主，再正常退组。第二条命令会清除该成员的数据和受管配置，第三条命令从完整集群重新克隆。
+
+```bash
+./mysql-rm.yml -l 10.10.10.13 --check -e mysql_safeguard=false
+./mysql-rm.yml -l 10.10.10.13 -e mysql_safeguard=false
+./mysql.yml -l my-test
+```
+
+清单保留三名成员。当前模块支持单机与三成员集群，不能通过删除清单条目改成两节点集群。
 
 
 --------
 
 ## 停服保数据与销毁集群
 
-`mysql-rm.yml` 默认销毁数据与受管配置（`mysql_rm_data: true`），同时也支持整集群停服保数据模式（`-e mysql_rm_data=false`）：
+同一集群只能选择下表中的一种操作。默认的 `mysql_safeguard=true` 阻止移除。先核对清单、备份及维护范围，在选定命令末尾加 `--check` 预检。
 
-```bash
-# 1. 整集群停服保数据（仅停止服务并注销监控，完整保留 /data/mysql 与受管配置）
-./mysql-rm.yml -l my-test -e mysql_safeguard=false -e mysql_rm_data=false
+| 目的 | 命令 | 本地影响 |
+|:---|:---|:---|
+| 整组停服 | `./mysql-rm.yml -l my-test -e mysql_safeguard=false -e mysql_rm_data=false` | 注销监控并停服，保留数据与配置 |
+| 整组销毁 | `./mysql-rm.yml -l my-test -e mysql_safeguard=false` | 停服、清除数据、受管配置和运行状态 |
+| 整组销毁并卸包 | 上一行追加 `-e mysql_rm_pkg=true` | 同时卸载 MySQL 栈软件包 |
+{.full-width .wide .expand}
 
-# 重新拉起并自动恢复三节点集群（无需手工删锁文件或手工 rebootCluster）
-./mysql.yml -l my-test
-
-# 2. 彻底销毁整个集群（删除 /data/mysql 与受管配置，但始终保留 /data/backups/mysql 备份）
-./mysql-rm.yml -l my-test -e mysql_safeguard=false
-
-# 如需连同软件包一并卸载：
-./mysql-rm.yml -l my-test -e mysql_safeguard=false -e mysql_rm_pkg=true
-```
-
-注意：
-
-- 当前版本不再写入 `.pigsty-mysql-retired` 退役锁文件，也不再要求 `mysql_rm_confirm`；
-- `-e mysql_rm_data=false` 仅适用于整集群（或单机集群）停服，单成员摘除强制要求 `mysql_rm_data=true`；
-- 无论何种模式，`mysql-rm.yml` **绝不会删除 `mysql_backup_dir`（`/data/backups/mysql`）**，历史物理备份需由管理员在确认无用后手工清理。
+停服保数据后，用 `./mysql.yml -l my-test` 恢复整个集群。单成员摘除要求 `mysql_rm_data=true`。移除剧本始终保留 `mysql_backup_dir`，不再使用 `mysql_rm_confirm` 或退役锁文件。
 
 
 --------
@@ -238,51 +227,65 @@ journalctl -u mysql-backup --since today          # 查看备份日志
 ansible my-test -b -a 'ls -l /data/backups/mysql/my-test/latest'
 ```
 
-备份监控与排障：
+HA 成员从未当过主库时，本地可能没有 `latest`。核对 `backup.ok` 中的备份编号、`source_uuid` 和 `xtrabackup_checkpoints` 中的 `full-prepared`。单机的来源为 `@@server_uuid`，HA 的来源为 `@@global.group_replication_group_name`。保留份数按主机、按来源独立计算，其他来源与缺少标记的旧备份需单独管理。
 
-- 每次成功备份后，脚本会原子更新 `/var/lib/node_exporter/textfile/mysql.prom`（导出 `mysql_backup_last_success_timestamp_seconds` 与 `mysql_backup_size_bytes`），由 VictoriaMetrics 聚合为 `mysql:ins:backup_time` 与 `mysql:cls:backup_time`；若全集群超过 30 小时无成功备份，会自动触发 `MySQLBackupStale`（WARN）告警；
-- 若备份中途失败，旧的已提交备份与 `latest` 软链保持原样不受污染，失败当次的 XtraBackup 详细日志保存在 `/var/lib/pigsty/mysql-backup/<UTC 时间戳>.log`。
+成功后更新 `/var/lib/node_exporter/textfile/mysql.prom`。首次失败会记录零时间戳，之后的失败保留最近的成功值。备份或准备阶段的失败日志在 `/var/lib/pigsty/mysql-backup/<UTC 时间戳>.log`。`mysql:cls:backup_time` 取全组最新成功时间，落后 30 小时以上且持续 5 分钟时触发 [`MySQLBackupStale`](/docs/mysql/monitor)。同时核对采集目标和定时器，完全缺失的指标无法触发该表达式。
 
 
 --------
 
 ## 恢复物理备份
 
-以下手册将单机实例恢复到最近一次备份（**破坏性操作**：备份之后的写入将丢失。恢复前确认 `latest` 时间戳可接受；若自定义了 `mysql_data`，请将下文的 `/data/mysql` 替换为实际路径）。HA 集群的整簇重建同理：先在一台恢复出数据，其余空节点走 Clone 重建。
+> [!WARNING] 回拷会让单机实例回到选定全备的时间点
+> 以下示例只适用于同机恢复 `my-meta-1`，实例仍能查询来源，受管配置、凭据和原始身份标记完好。先停止应用写入，确认备份恢复点、凭据、磁盘余量与回退窗口。保留原数据目录和备份副本。HA 故障先按 [替换成员](#替换故障成员) 或 [完全停机恢复](#完全停机恢复) 判断，不能将同一份单机目录覆盖到三名成员。
+
+在 **数据库节点** 上运行下面的 Bash 脚本。按实际情况调整 `svc`（Debian / Ubuntu 为 `mysql`）、数据目录与备份目录。示例要求数据目录是普通目录，挂载点、软链接或缺少身份标记时应先另行制定恢复方案。
 
 ```bash
-# 0. 确认备份可用：必须存在 backup.ok
-BK=/data/backups/mysql/my-meta/latest
-sudo test -f "$BK/backup.ok" && sudo cat "$BK/backup.ok"
+(
+  set -euo pipefail
+  svc=mysqld
+  data=/data/mysql
+  base=/data/backups/mysql/my-meta
+  old="$data.pre-restore-$(date -u +%Y%m%dT%H%M%SZ)"
+  client=(sudo mysql --defaults-extra-file=/etc/mysql/pigsty/root.cnf
+          --protocol=socket --socket=/var/run/mysqld/mysqld.sock)
+  test "$(sudo realpath -e "$data")" = "$data"
+  if mountpoint -q "$data"; then exit 1; fi
+  sudo test ! -e "$old"
+  sudo test ! -L "$old"
+  sudo test -s "$data/.pigsty-mysql-initialized"
+  bk=$(sudo realpath -e "$base/latest")
+  test "$(dirname "$bk")" = "$base"
+  uuid=$("${client[@]}" -NBe 'SELECT @@server_uuid')
+  sudo grep -Fxq "source_uuid $uuid" "$bk/backup.ok"
+  sudo grep -Fxq "committed full backup $(basename "$bk")" "$bk/backup.ok"
+  sudo grep -Eq '^backup_type[[:space:]]*=[[:space:]]*full-prepared$' "$bk/xtrabackup_checkpoints"
 
-# 1. 停止备份定时器、正在运行的备份任务与数据库（Debian/Ubuntu 将 mysqld 换为 mysql），保留现场残骸
-sudo systemctl stop mysql-backup.timer mysql-backup.service mysqld
-sudo mv /data/mysql /data/mysql.destroyed
-
-# 2. 回拷备份（备份已 prepare，无需再执行 --prepare；务必加 --no-defaults 与 --datadir）
-sudo install -d -m 0750 -o mysql -g mysql /data/mysql
-sudo xtrabackup --no-defaults --copy-back --target-dir="$BK" --datadir=/data/mysql
-sudo rm -f /data/mysql/backup.ok /data/mysql/backup.log   # 清除随备份带入的记录文件
-
-# 3. 重建备份不包含的运行子目录
-sudo install -d -m 0750 -o mysql -g mysql /data/mysql/binlog /data/mysql/tmp
-
-# 4. 重建 Pigsty 数据目录属主标记（cluster/instance/topology 按实际实例填写）
-echo '{"version": 1, "cluster": "my-meta", "instance": "my-meta-1", "topology": "standalone"}' | \
-  sudo tee /data/mysql/.pigsty-mysql-initialized > /dev/null
-sudo chmod 0600 /data/mysql/.pigsty-mysql-initialized
-sudo chown -R mysql:mysql /data/mysql
-
-# 5. EL 系统恢复 SELinux 上下文，然后重新启动数据库与备份定时器
-sudo restorecon -RF /data/mysql 2>/dev/null || true
-sudo systemctl start mysqld mysql-backup.timer
-
-# 6. 验证数据与 GTID 位点，并确认剧本可正常收敛
-my -e 'SELECT @@gtid_executed; SHOW DATABASES;'
-./mysql.yml -l my-meta        # 应全绿收敛（changed=0 或仅例行项）
+  sudo systemctl stop mysql-backup.timer
+  test "$(systemctl is-active mysql-backup.service || true)" = inactive
+  sudo systemctl stop "$svc"
+  test "$(systemctl is-active "$svc" || true)" = inactive
+  sudo mv -T "$data" "$old"
+  sudo install -d -m 0750 -o mysql -g mysql "$data"
+  sudo xtrabackup --no-defaults --copy-back --target-dir="$bk" --datadir="$data"
+  sudo rm -f "$data/backup.ok" "$data/backup.log"
+  sudo install -d -m 0750 -o mysql -g mysql "$data/binlog" "$data/tmp"
+  sudo install -m 0600 -o mysql -g mysql "$old/.pigsty-mysql-initialized" "$data/.pigsty-mysql-initialized"
+  sudo chown -R mysql:mysql "$data"
+  if command -v restorecon >/dev/null; then sudo restorecon -RF "$data"; fi
+  sudo systemctl start "$svc"
+  "${client[@]}" -e 'SELECT @@server_uuid, @@gtid_executed; SHOW DATABASES;'
+)
 ```
 
-第 4 步的标记文件是 Pigsty 的数据目录属主凭证：缺失或内容不匹配时，`mysql.yml` 会拒绝接管恢复出的数据目录。HA 场景的 `topology` 值为 `innodb_cluster`，实例名按成员各自填写。
+若检查或启动失败，停止后续操作，保留原目录和恢复现场。不要伪造 `.pigsty-mysql-initialized` 接管未知数据。核对业务表、关键记录和 GTID，确认成功后在 **管理节点** 重新执行完整剧本，恢复定时器并核验备份。
+
+```bash
+./mysql.yml -l my-meta
+```
+
+回拷后单机可能生成新的 `server_uuid`。若 UUID 改变且备份已启用，`--initial` 会创建一份新基线。核对 `latest/backup.ok` 的来源、备份时间和 `mysql-backup.timer` 状态，确认后再恢复业务写入。
 
 
 --------

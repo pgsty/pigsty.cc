@@ -15,6 +15,8 @@ categories: [参考]
 
 ## 配置概览
 
+默认缓存 PG15–18。选择 `./configure -c fat -v 19` 时，会额外缓存 PG19 及其扩展包。
+
 - 配置名称： `fat`
 - 节点数量： 单节点
 - 配置说明：单节点安装扩展，构建覆盖 PG15–18 的本地软件源
@@ -28,7 +30,7 @@ categories: [参考]
 ./configure -c fat [-i <primary_ip>]
 ```
 
-`-v` 选择本机实例的大版本，可选 15、16、17 或 18，默认为 18。本地软件源始终缓存这四个大版本。
+`-v` 选择本机实例的大版本，默认 PG18，可选 PG15–19（EL8 最高 PG18）。`repo_packages` 保留 PG15–18 的缓存清单。选 PG19 时，`repo_extra_packages` 会追加所需的内核与扩展包。
 
 ```bash
 ./configure -c fat -v 16   # 使用 PostgreSQL 16
@@ -66,7 +68,7 @@ categories: [参考]
 | 数据库内核 | PolarDB 17、IvorySQL 6.0（PG19）以及 IvorySQL 5.6（PG18，含 contrib） |
 
 **与 rich 的区别**：
-- `fat` 缓存 PostgreSQL 15–18 四个版本，`rich` 只缓存当前默认版本
+- `fat` 默认缓存 PG15–18，选用 PG19 时再加入 PG19。`rich` 只缓存所选大版本的包
 - `fat` 包含额外的企业组件（Kafka、PolarDB、IvorySQL 等）
 - `fat` 需要更大的磁盘空间和更长的构建时间
 

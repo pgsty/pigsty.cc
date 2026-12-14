@@ -15,9 +15,22 @@ MYSQL 模块通过清单（Inventory）声明集群，`mysql.yml` 将现场收�
 ## 部署前检查
 
 - 目标节点已完成 [`NODE`](/docs/node) 纳管，共享 CA 已安装到 `/etc/pki/ca.crt`（由 `node_ca` 负责，MySQL 角色只签发叶证书）；
-- 软件仓库包含 `mysql` 模块：`node_repo_modules: node,infra,mysql`，或本地仓库已缓存 `repo_extra_packages: [mysql]`；
+- 使用 [演示模板](/docs/conf/mysql84/) 的在线仓库，或先在管理节点准备包含 MySQL 的本地仓库。
 - 平台在支持矩阵内：`x86_64` 的 EL 8/9/10、Debian 12/13、Ubuntu 22/24，或 `aarch64` 的 EL 9/10；
 - 三个平台密码（`mysql_root_password`、`mysql_monitor_password`、`mysql_cluster_password`）已改为生产值——预检会拒绝 `CHANGE_ME` 开头的占位密码，且 `mysql_monitor_password` 禁止包含 `%(...)s` 形式的 INI 插值表达式。
+
+### 选择软件源
+
+在线安装时，演示模板设置 `repo_enabled: false` 和 `node_repo_modules: node,infra,pgsql,mysql`。切换到本地仓库时，在 `all.vars` 中用以下四项替换这两项。
+
+```yaml
+repo_enabled: true
+repo_modules: node,infra,pgsql,mysql
+repo_extra_packages: [mysql]
+node_repo_modules: local
+```
+
+`repo_modules` 指定管理节点构建仓库时使用的上游源。默认包清单依赖 `pgsql` 源中的工具和依赖包，启用此源不会创建 PostgreSQL 实例。`repo_extra_packages` 中的 `mysql` 是一组软件包的别名。先按目标系统和架构 [构建本地仓库](/docs/infra/admin/repo/)，再让节点使用 `local`。
 
 
 --------
@@ -79,7 +92,7 @@ my-test:
 部署后形成单主 MGR：一个 PRIMARY 可写，两个 SECONDARY 只读，容忍一台故障。每个成员运行 Router，从任一成员的 `6446` 都能到达当前主库。若同组启用了 [`NODE`](/docs/node) 模块的二层 VIP（`vip_enabled: true`、`vip_address`、`vip_vrid`），VIP 会自动加入各成员 TLS 叶证书 SAN，客户端可直接通过统一入口 `<vip>:6446`（读写）与 `<vip>:6447`（只读）接入。
 
 > [!WARNING] 集群收敛与单成员限域规则
-> 涉及引导、配置或拓扑协调的完整 `mysql.yml` 操作必须用 `-l` 选中该集群的 **全部成员**（或不加 `-l` 收敛所有 MySQL 集群），部分成员限域会在预检阶段被拒绝。仅单成员独立阶段 `-t mysql_provision`（含 `mysql_db`、`mysql_user`，要求当前 PRIMARY 在 `-l` 范围内）、`-t mysql_backup` 与 `-t mysql_monitor` 允许对降级集群的存活子集执行局部收敛。
+> 完整部署、引导和配置变更要选中集群的全部成员。`mysql_provision`（含 `mysql_db`、`mysql_user`、`mysql_platform_user`）允许限制到部分成员，实际执行时必须包含当前 PRIMARY。`mysql_backup`、`mysql_monitor`（别名 `monitor`）、`mysql_exporter` 也可单独选择成员。仅使用 `mysql_register`、`register` 或 `add_metrics` 时，剧本按清单校验身份并在 INFRA 更新监控目标，不登录 MySQL 节点。
 
 
 --------
@@ -184,14 +197,14 @@ mysql_backup_retention: 3             # 保留最近 3 份已提交全量备份
 
 备份契约（详见 [日常管理](/docs/mysql/admin#管理备份)）：
 
-- 每日一次 XtraBackup **全量物理备份**，备份后立即执行 `--prepare`，产出可直接回拷恢复的目录；首次执行 `mysql_backup` 阶段时若尚无备份，会自动触发一次初始全量基线备份；
+- 每日一次 XtraBackup **全量物理备份**，备份后立即执行 `--prepare`。第一次运行或本机找不到可复用的同源备份时，`mysql_backup` 还会尝试建立基线。
 - 单机在本机备份；HA 由每个成员的定时器各自触发，但 **只有当前可写 PRIMARY 真正执行**，其余成员自动跳过；
-- 目录布局 `<mysql_backup_dir>/<mysql_cluster>/<UTC 时间戳>/`，`latest` 符号链接原子指向最新一份含 `backup.ok` 的备份，按 `mysql_backup_retention`（默认 `3`）剪枝；
+- 目录为 `<mysql_backup_dir>/<mysql_cluster>/<UTC 时间戳>/`，`latest` 原子切换。`mysql_backup_retention` 默认在每台机器上按来源 UUID 保留最近 3 份已提交的全备。
 - 每次成功备份后向 `/var/lib/node_exporter/textfile/mysql.prom` 写入最新成功时间戳与体积指标，供 `MySQLBackupStale` 告警巡检；
 - 没有增量链、Binlog 归档与 PITR；单机场景的恢复点就是最近一次备份。
 
 > [!WARNING] 备份位置跟随主库
-> HA 集群发生主从切换后，新备份会落在新主库的本地磁盘上。恢复前请在 **所有成员** 上检查 `latest` 指向的时间戳，取最新的一份。异地容灾请自行同步备份目录（如 rclone/rsync 定时任务）。
+> 主从切换后，备份写到新主库的本地磁盘。恢复前核对所有成员上的 `latest`、`source_uuid` 和准备状态，选择来自目标复制组且符合恢复时间要求的备份。异地副本需另行安排，例如定时用 rclone 或 rsync 同步。
 
 
 --------
@@ -260,7 +273,8 @@ all:
     version: v4.7.0
     admin_ip: 10.10.10.10
     region: china                        # 中国大陆使用 USTC/腾讯镜像
-    node_repo_modules: node,infra,mysql
+    repo_enabled: false
+    node_repo_modules: node,infra,pgsql,mysql
     node_tune: oltp
 
     mysql_root_password: MySQL.Root

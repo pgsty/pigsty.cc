@@ -12,7 +12,7 @@ VAULT 模块的参数列表，共有 **9** 个参数，分为两个部分：
 - [**`VAULT`**](#vault)：6 个参数，用于 VAULT 集群的部署与配置
 - [**`VAULT_REMOVE`**](#vault_remove)：3 个参数，控制 VAULT 集群的移除
 
-VAULT 刻意只开放很少的参数：集群模式由成员数推导，高可用入口复用 NODE 模块的 [VIP 参数](#相关参数)，其余端口、目录、引擎与备份策略都是 [固定约定](#固定约定)。
+VAULT 刻意只开放很少的参数：集群模式由成员数推导，高可用入口复用 NODE 模块的 [HAProxy 或 VIP 参数](#相关参数)，其余端口、目录、引擎与备份策略都是 [固定约定](#固定约定)。
 
 
 ----------------
@@ -56,7 +56,7 @@ VAULT 刻意只开放很少的参数：集群模式由成员数推导，高可�
 vault_cluster: vault              # vault 集群名，默认为 vault
 vault_data: /data/vault           # vault 数据目录：raft 存储与本地快照
 vault_port: 8200                  # vault api 端口，raft 集群端口为端口号 +1
-vault_domain: vault.pigsty        # vault 服务域名，用于证书 SAN 与所有客户端
+vault_domain: vault.pigsty        # vault 服务域名，用于证书 SAN 与代理健康检查
 vault_audit_retention: 7          # 审计日志轮转保留份数，默认为 7 份
 ```
 
@@ -130,9 +130,9 @@ Raft 集群端口固定为 `vault_port + 1`，即默认的 `8201`，这是 OpenB
 
 VAULT 服务域名，默认为 `vault.pigsty`。
 
-该域名会写入每个成员服务端证书的 SAN，所有客户端都应通过 `https://<vault_domain>:<vault_port>` 访问 VAULT。
+该域名会写入每个成员服务端证书的 SAN。[`demo/vault`](/docs/conf/vault/) 使用该名称校验后端证书。更换域名时，请同步修改 `haproxy_services` 内的 Host、`check-sni` 和 `verifyhost`。
 
-Pigsty 不会自动解析这个域名，您需要通过 [`node_etc_hosts`](/docs/node/param#node_etc_hosts) 将它指向单节点集群的成员，或者三节点集群的 VIP，参见 [服务域名](/docs/vault/config#服务域名)。
+客户端通过本地代理连接 `https://127.0.0.1:18200` 时无需解析此域名。通过 `https://<vault_domain>:<vault_port>` 访问时，可通过 [`node_etc_hosts`](/docs/node/param#node_etc_hosts) 将它指向单节点集群的成员，或者三节点集群的 VIP，参见 [服务域名](/docs/vault/config#服务域名)。
 
 
 
@@ -231,6 +231,7 @@ VAULT 的高可用入口与域名解析直接复用其他模块的已有参数�
 
 | 参数 | 模块 | 在 VAULT 中的作用 |
 |:---|:---|:---|
+| [`haproxy_services`](/docs/node/param/#haproxy_services) | NODE | `demo/vault` 在各节点用 `127.0.0.1:18200` 转发到 active 成员 |
 | [`vip_enabled`](/docs/node/param#vip_enabled) | NODE | 在 `vault` 节点集群上启用 L2 VIP，VIP 地址会写入成员证书的 SAN |
 | [`vip_address`](/docs/node/param#vip_address) | NODE | VIP 地址，`vault.pigsty` 应当解析到这里 |
 | [`vip_vrid`](/docs/node/param#vip_vrid) | NODE | VRRP 路由器 ID，在同一 L2 网络内必须唯一 |

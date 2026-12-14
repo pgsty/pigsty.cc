@@ -17,11 +17,13 @@ Pigsty 旨在运行于原生 Linux 系统上，但也可以在带有 systemd 的
 
 ## 快速开始
 
-按 [**手动安装**](/docs/deploy/install/#source-v47) 的 Git 方式克隆 Pigsty，再进入 `docker/`。`make source` 从 Git 工作树打包源码，macOS 构建需要 GNU tar（`gtar`）。公开 Dockerfile 和 Makefile 中的 `PIG_VERSION` 默认为 `1.12.0`。Dockerfile 从 APT 安装指定版本，下例选择仓库中已发布的 `1.13.0`。 [**构建参数**](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/docker/Makefile#L47) · [**PIG 安装步骤**](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/docker/Dockerfile#L101-L106)
+按 [**手动安装**](/docs/deploy/install/#source-v47) 的 Git 方式获取 v4.7 源码，再进入 `docker/`。`make source` 调用 `bin/release`，从当前工作树的已跟踪文件打包源码。macOS 构建需要 GNU tar（`gtar`）。
+
+[**Makefile**](https://github.com/pgsty/pigsty/blob/main/docker/Makefile) 和 [**Dockerfile**](https://github.com/pgsty/pigsty/blob/main/docker/Dockerfile) 的 `PIG_VERSION` 均默认为 `1.13.0`。构建时按目标架构下载 PIG 的 DEB 发行包与 `checksums.txt`，通过 SHA-256 校验后再从本地文件安装。
 
 ```bash
 cd ~/pigsty/docker
-make build PIG_VERSION=1.13.0
+make build
 make launch
 ```
 
@@ -90,7 +92,7 @@ Pigsty 提供开箱即用的 Docker 镜像，发布在 [**Docker Hub**](https://
 
 Pigsty 提供了开箱即用的 Docker 支持，位于源码的 [**`docker/`**](https://github.com/pgsty/pigsty/tree/main/docker) 目录中。
 
-本地镜像构建完成后，使用 `make launch` 启动，它会自动完成启动容器、生成配置、执行部署三个步骤：
+首次部署可用 `make launch` 启动容器、生成随机密码并执行部署。已有数据的容器需要沿用原清单，重启可用 `make start`，不要重复生成凭据。
 
 ```bash
 cd ~/pigsty/docker
@@ -111,7 +113,7 @@ make exec            # 进入容器
 
 ```bash
 cd ~/pigsty/docker
-make build PIG_VERSION=1.13.0           # 本地构建镜像
+make build           # 本地构建镜像
 make launch          # 启动容器 + 生成配置 + 执行部署
 ```
 
@@ -163,8 +165,8 @@ make down         # 停止并删除容器
 make start        # 启动已停止的容器
 make stop         # 停止容器
 make restart      # 重启容器
-PIGSTY_VERSION=v4.5.0 make pull  # 示例：拉取已发布的 v4.5.0 镜像
-make config       # 在容器内执行 ./configure
+make pull         # 拉取 .env 指定的镜像，先确认该标签已经发布
+make config       # 在容器内执行 ./configure -c docker -g --ip 127.0.0.1
 make deploy       # 在容器内执行 ./deploy.yml
 make launch       # 一键启动：up + config + deploy
 ```
@@ -185,9 +187,9 @@ make pass         # 查看配置中的密码
 
 ```bash
 make source       # 将当前 Git 检出源码打包为 pigsty.tgz
-make build PIG_VERSION=1.13.0        # 本地构建镜像（自动依赖 make source）
-make buildnc PIG_VERSION=1.13.0      # 不使用缓存构建镜像（自动依赖 make source）
-make push PIG_VERSION=1.13.0         # 构建并推送多架构镜像（自动依赖 make source）
+make build        # 本地构建镜像（自动依赖 make source）
+make buildnc      # 不使用缓存构建镜像（自动依赖 make source）
+make push         # 构建并推送多架构镜像（自动依赖 make source）
 ```
 
 若不通过 `Makefile` 而直接手动执行 `docker build`，请务必先执行 `make source` 在 `docker/` 目录下生成构建所需的 `pigsty.tgz` 源码归档。
@@ -256,11 +258,17 @@ Pigsty Docker 镜像基于 **Debian 13.8 (Trixie)**，启用了 **systemd** 作�
 镜像构建时会执行以下初始化步骤：
 
 ```dockerfile
-# 安装固定版本的 pig CLI
+# 按架构下载 PIG 发行包，验证 SHA-256 后安装
 RUN echo "deb [trusted=yes] https://repo.pigsty.cc/apt/infra/ generic main" \
     > /etc/apt/sources.list.d/pigsty.list \
+    && cd /tmp \
+    && pkg="pig_${PIG_VERSION}-1_$(dpkg --print-architecture).deb" \
+    && url="https://repo.pigsty.cc/pkg/pig/v${PIG_VERSION}" \
+    && curl -fsSLO --retry 3 "$url/$pkg" \
+    && curl -fsSLO --retry 3 "$url/checksums.txt" \
+    && awk -v pkg="$pkg" '$2 == pkg' checksums.txt | sha256sum -c - \
     && apt-get update \
-    && apt-get install -y --no-install-recommends "pig=${PIG_VERSION}-*" \
+    && apt-get install -y --no-install-recommends "./$pkg" \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
 

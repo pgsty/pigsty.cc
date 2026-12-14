@@ -27,7 +27,7 @@ KAFKA 模块把 Kafka 安装在 `/opt/kafka`，使用 Systemd 管理服务，并
 | [**扩容集群**](#扩容集群)                     | `./kafka.yml -l <cls>`            | 声明新成员后收敛：Broker 准入，Controller 加入 |
 | [**缩容集群**](#缩容集群)                     | `./kafka-rm.yml -l <ip>`          | 退役成员：摘除 Voter 条目与 Broker 注册      |
 | [**销毁集群**](/docs/kafka/playbook#集群下线) | `./kafka-rm.yml -l <cls>`         | 下线整个集群，默认删除数据                    |
-| [**替换故障节点**](#替换故障节点)                 | 退役 → 纳管 → 重入                      | 三条命令补换死节点，自动继承副本分配               |
+| [**替换故障节点**](#替换故障节点) | `./kafka-rm.yml -l <ip> -e kafka_replace=true` | 先隔离旧机，保留分配，再用新机重入 |
 | [**配置集群**](#配置集群)                     | `./kafka.yml -l <cls>`            | 修改清单后在门禁保护下滚动生效                  |
 | [**滚动重启**](#配置集群)                     | `./kafka.yml -l <cls> -e kafka_restart=true` | 经门禁逐节点滚动重启全集群（如升级包后）     |
 | [**管理 Topic**](#管理-topic)             | `./kafka.yml -l <cls>`            | 声明式创建 Topic、扩分区、改配置              |
@@ -183,7 +183,9 @@ kafka_users:
       consumer_byte_rate: 20971520
 ```
 
-完整剧本会幂等收敛密码、该用户的 ACL 集合与显式给出的 Quota 字段。密码不要以明文提交到仓库或输出到日志。移除用户条目不会自动删除 Principal/凭据。
+角色收敛声明用户的 SCRAM 密码，以及受支持资源上主机为 `*` 的 `ALLOW` 授权。先添加缺少的授权，再撤销多余的授权。**保留用户却省略 `acls` 等同于 `acls: []`，会撤销这些受管授权**。省略的 Quota 字段保持原值。从 `kafka_users` 中移除用户条目会停止管理该用户，已有凭据和授权仍在。
+
+请通过受保护的变量提供密码，避免把明文写入仓库或日志。
 
 > [!WARNING] Kafka <= 4.4 切勿手工删除 SCRAM 凭据（KAFKA-20774）
 > 在 Kafka 4.4 及以前版本中（上游已在 4.5 作为 [KAFKA-20774](https://issues.apache.org/jira/browse/KAFKA-20774) 修复），执行 `--delete-config SCRAM-SHA-512` 删除 SCRAM 凭据后，任何从空基线重建元数据镜像的 Broker（在下一次元数据快照前重启，或空盘新加入）都可能丢失 **全部** SCRAM 凭据并拒绝所有客户端与节点间认证。废止用户应清空其 ACL 并将密码重设为不落盘的随机串，而非删除凭据。详见 [常见问题：KAFKA-20774](/docs/kafka/faq#为什么-scram-凭据只重设密码而不删除kafka-20774)。
@@ -247,7 +249,7 @@ Lag 要结合消费速率与业务 SLO 判断：短暂积压可能是批处理�
 ./kafka.yml --check -l kf-main
 ./kafka.yml -l kf-main
 ./kafka.yml -l kf-main -e kafka_restart=true      # 经门禁逐节点滚动重启全集群（如升级包后）
-./kafka.yml -l kf-main --skip-tags kafka_launch   # 节点可达的降级集群下跳过 Kafka 启动/滚动，仅收敛用户/ACL/Topic/监控
+./kafka.yml -l kf-main -t kafka_provision        # 仅收敛动态资源
 ```
 
 角色根据现场健康和 systemd 进程启动时间与静态配置文件修改时间的比对自动选择路径：
@@ -258,7 +260,7 @@ Lag 要结合消费速率与业务 SLO 判断：短暂积压可能是批处理�
 - 健康集群存在静态变化（或指定 `kafka_restart=true`）：严格逐节点滚动，每节点重启前后执行 Controller 多数派与最近追平（`<= 5000ms`）、Offline Partition、Under Replicated Partition、逐分区生效 `min.insync.replicas`（`min(min.insync.replicas, RF)`）与 ISR 追平门禁；`min.insync.replicas >= RF`（`RF > 1`）的 Topic 会立即快速失败并阻断滚动，单副本 Topic 打印告警后放行；单 Controller、单 Broker 与双 Controller（两个声明 Controller 均已是活跃正式 Voter）分别独立豁免对应预检并给出告警提示；
 - 没有静态变化：不重启 Kafka。
 
-不要用 `-t kafka_config` 绕过完整状态机。动态 Topic/User/ACL/Quota 收敛位于 `kafka_provision` 资源收敛阶段，静态变化是否重启由角色决定。
+`./kafka.yml -l kf-main -t kafka_provision` 适合单独应用资源变更，例如在滚动重启前修正 Topic 的 `min.insync.replicas`。须选中完整、已投用的集群，成员状态可读且有可用的管理 Broker。不要同时指定重启或轮换。这个入口会按需更新管理 Broker 上的辅助脚本、应用已冻结的集群 minISR、收敛用户（`scram` 模式含监控用户）和 Topic。它不会渲染静态配置、重启服务或刷新监控目标。
 
 
 --------
@@ -296,32 +298,37 @@ Reassignment，再规划 Controller 高可用或维护窗口，最后让新的�
 
 ## 缩容集群
 
-用 `kafka-rm.yml` 选择集群的 **真子集** 即为成员退役（选择整个集群则是 [**集群下线**](/docs/kafka/playbook#集群下线)）。退役会通过一台幸存成员，自动从现场元数据中摘除该节点：
+先把待退役的主机留在清单中。用 `kafka-topics.sh --describe` 检查所有 Topic 的 `Replicas` 列，按迁移计划把该 Broker 上的副本全部迁走，包括内部 Topic。等到迁移完成、ISR 追平后再次检查。只迁走 Leader 仍会留下副本，预检会拒绝退役。
 
 ```bash
-./kafka-rm.yml -l 10.10.10.13     # 退役单个成员：摘除 Voter 条目、注销 Broker、清理本机
+./kafka-rm.yml -l 10.10.10.13 --check
+./kafka-rm.yml -l 10.10.10.13
 ```
 
-执行内容依次为：先在停服前通过幸存成员执行 `remove-controller` 摘除 KRaft Voter 条目（若该成员是 Voter；多成员退役时严格串行，若 Quorum 不可读或摘除失败会立即终止剧本而不停服删盘）→ 注销监控 Target → 停止服务 → 通过幸存成员执行 `kafka-cluster.sh unregister` 注销 Broker（仅对已未注册的幂等状态放行，其余错误失败中止）→ 清理本机配置与数据（受 `kafka_rm_data` 控制）。如果集群中同时存在已死节点与存活待缩容节点，必须先退役已死节点；只有在核对现场 Quorum、Broker 注册、副本健康以及目标本机状态后，才从 `pigsty.yml` 删除该成员条目。
-
-退役前请自行确认：剩余 Controller 仍构成多数派、保持奇数个 Controller、剩余 Broker 数不低于现有 Topic 的最大 RF。如果被退役 Broker 上仍有 Partition 副本，角色会在停服注销后打印警告：这些 Partition 将保持副本不足，直到同 `kafka_seq` 的替换节点重新加入（继承 **副本分配** 并仅从 **幸存副本** 补齐数据；若该盘保存了某分区的唯一副本，删盘后需依赖备份恢复），或你显式执行 Reassignment 将副本迁走。**计划内缩容应当先 Reassignment 排空、再退役**。
+每次只退役一个成员。剩余 Broker、Controller 和 Quorum 必须满足 [成员退役条件](/docs/kafka/playbook#成员退役)。默认保留数据、`/etc/kafka` 和软件包。核实退役成功后才从清单删除该成员，再对剩余完整集群运行 `./kafka.yml -l kf-main`，复核 Voter、Broker、ISR 与监控目标。若要下线最后一个成员，按 [集群下线](/docs/kafka/playbook#集群下线) 操作。
 
 
 --------
 
 ## 替换故障节点
 
-节点永久损坏（磁盘丢失、机器报废）时，保持其 IP 与 `kafka_seq` 不变，三步完成补换：
+如果只是进程停止且磁盘完好，先对完整集群运行 `kafka.yml` 尝试恢复。确认旧机无法恢复时，**先隔离旧主机**，保留清单中的 IP、`kafka_seq` 和角色。确认每个受影响分区至少还有一个在线的同步副本。
 
 ```bash
-./kafka-rm.yml -l 10.10.10.13     # ① 退役死者：摘除 Voter 条目与 Broker 注册（节点不可达也能执行）
-./node.yml     -l 10.10.10.13     # ② 纳管替换机器（修复或换新，保持 IP）
-./kafka.yml    -l kf-main         # ③ 重新加入：格式化、追平、准入/提升，继承原副本分配并从幸存副本补数据
+./kafka-rm.yml -l 10.10.10.13 -e kafka_replace=true --check
+./kafka-rm.yml -l 10.10.10.13 -e kafka_replace=true
 ```
 
-第 ① 步的所有元数据操作都委派给幸存成员执行，因此对已经无法连接的死节点同样有效；它还会一并清理监控 Target，避免死节点持续触发 `KafkaDown` 告警。第 ③ 步中，同 `kafka_seq` 的 Broker 会自动继承原 Partition 分配并从幸存副本重新同步数据，无需手工 Reassignment（仅存唯一副本且已损毁的分区需依赖备份恢复）。
+替换模式保留副本分配，拒绝清盘或卸包。旧主机不可达时，剧本通过幸存节点退役旧身份，不会清理旧机。如果仍能检测到不可达节点上的活跃 Kafka 进程，预检会拒绝继续。确保旧主机不能再次入网。
 
-如果跳过第 ① 步直接重装节点并重跑 `kafka.yml`，角色会在配置阶段快速失败，并在报错中给出残留 Voter 条目的 Directory ID 与确切的 `kafka-rm.yml` 命令——按提示执行后重跑即可。加入流程可安全重入：任一步骤被中断后，重跑 `kafka.yml` 会从现场状态继续。
+确认退役成功后，在同一 IP 上准备一台空盘新机。先纳管新机，再让整个集群收敛。
+
+```bash
+./node.yml -l 10.10.10.13
+./kafka.yml -l kf-main
+```
+
+核对新节点的注册和已有副本分配，待 ISR 与 Quorum 恢复后再处理下一个成员。
 
 
 --------
@@ -351,7 +358,7 @@ Kafka 的数据保护依赖跨故障域副本、正确的 minISR、生产者 ACK
 1. 先查看 Kafka Overview/Instance、Quorum、ISR、Offline Partition 与 Under Min ISR；
 2. 保存 `journalctl -u kafka`、节点指标、Manifest、`server.properties` 与 `meta.properties` 证据；
 3. 确认节点角色、`node.id`、Cluster ID、Directory ID 与剩余副本可用性；
-4. 节点确认无法恢复时，按 [**替换故障节点**](#替换故障节点) 三步走：`kafka-rm.yml` 退役 → `node.yml` 纳管 → `kafka.yml` 重入；磁盘尚存、仅服务异常时 **不要** 急于退役或删除 `meta.properties`，先尝试普通收敛拉起；
+4. 节点确认无法恢复时，先隔离旧机，再按 [替换故障节点](#替换故障节点) 流程使用 `kafka_replace=true`。磁盘尚存时先尝试恢复服务，保留 `meta.properties`。
 5. 对 Reassignment、RF 变更等数据搬迁操作仍使用独立评审的运行手册。
 
 

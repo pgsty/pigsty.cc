@@ -147,7 +147,8 @@ all:
         mysql_users: [ { name: app, password: DBUser.App, priv: { 'app.*': 'ALL PRIVILEGES' } } ]
 
   vars:
-    node_repo_modules: node,infra,mysql   # 软件仓库需包含 mysql 模块
+    repo_enabled: false
+    node_repo_modules: node,infra,pgsql,mysql   # 软件仓库需包含 mysql 模块
     mysql_root_password: MySQL.Root       # 生产环境必须修改示例密码
     mysql_monitor_password: MySQL.Monitor
     mysql_cluster_password: MySQL.Cluster
@@ -157,7 +158,7 @@ all:
 
 ```bash
 ./node.yml  -l my-test             # 节点纳管：仓库、共享 CA、监控代理
-./mysql.yml -l my-test --check     # 预检完整三节点集群
+./mysql.yml -l my-test --check     # 新节点预检到软件包安装阶段
 ./mysql.yml -l my-test             # 真实部署，三节点约 2 分钟
 
 mysql -h 10.10.10.11 -P 6446 -u app -pDBUser.App \

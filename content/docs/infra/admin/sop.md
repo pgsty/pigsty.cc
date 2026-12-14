@@ -143,6 +143,8 @@ Nginx 相关的管理任务：
 ./infra.yml -t grafana_provision                  # 同步并重新加载 Grafana 仪表盘（数据源请用 grafana_config,grafana_launch 与 add_ds）
 ```
 
+只修改记录或告警规则时，请参阅 [更新并重载规则](/docs/infra/monitor/#更新并重载规则)。
+
 
 ----------------
 

@@ -23,7 +23,10 @@ categories: [参考]
 启用方式：
 
 ```bash
-./configure -c pgtde [-i <primary_ip>]
+./bootstrap
+./configure -c fork/pgtde -g
+bin/validate pigsty.yml
+./deploy.yml -i pigsty.yml -l 'localhost,pg-meta'
 ```
 
 
@@ -44,22 +47,18 @@ categories: [参考]
 FHS 前缀 `/usr/pgtde-$v`（按大版本取 `/usr/pgtde-19` 或 `/usr/pgtde-18`）链接到稳定
 入口 `/usr/pgsql`。
 
-**关键特性**：
-- **透明数据加密**：数据在磁盘上自动加密，对应用透明
-- **密钥管理**：支持本地密钥和外部密钥管理系统 (KMS)
-- **表级加密**：可选择性加密敏感表
-- **完整兼容**：与原生 PostgreSQL 完全兼容
+## 使用 OpenBao 托管密钥
 
-**适用场景**：
-- 需要满足数据安全合规要求（如 PCI-DSS、HIPAA）
-- 存储敏感数据（如个人信息、金融数据）
-- 需要静态数据加密的场景
-- 对数据安全有严格要求的企业环境
+模板为 `meta` 库安装并预加载 `pg_tde`，为本地 pgBackRest 仓库生成独立口令。普通表和 WAL 的加密仍需单独启用。
+请按 [单节点透明加密指南](/docs/pgsql/admin/tde/) 部署 OpenBao、配置密钥并使用 `dbuser_meta` 重新连接 `meta`。确认默认表访问方法为 `tde_heap` 后，再启用 WAL 加密并做新全备。
 
-**使用方法**（pg_tde 2.x，参见 [**密钥管理函数**](https://docs.percona.com/pg-tde/functions.html)）：
+## 在独立环境试用本地文件密钥
+
+以下示例仅用于另一套全新实例。在 `meta` 库中以数据库管理员身份执行。请先准备由 `postgres` 独占的密钥目录，将示例路径换成数据目录以外的真实文件路径，并单独备份密钥文件。不要在运行过 `pgsql-tde.yml` 的实例上执行此示例。
+参见 [密钥管理函数](https://docs.percona.com/pg-tde/functions.html)。
 
 ```sql
-CREATE EXTENSION pg_tde;
+CREATE EXTENSION IF NOT EXISTS pg_tde;
 
 SELECT pg_tde_add_database_key_provider_file(
     'local-file',
@@ -75,12 +74,12 @@ CREATE TABLE sensitive_data (
 ) USING tde_heap;
 
 -- 或对现有表启用加密
-ALTER TABLE existing_table SET ACCESS METHOD tde_heap;
+-- ALTER TABLE existing_table SET ACCESS METHOD tde_heap;
 ```
 
 **注意事项**：
 - `fork/pgtde` 默认安装 Percona Server for PostgreSQL 19.0.1（PG19，`pg_tde` 2.3）。需要 PG18 时使用 `./configure -c fork/pgtde -v 18`；在 EL8 上请选择 PG18。内核与 contrib 安装在 `/usr/pgtde-$v`，模板通过 `pgsql` 仓库获取配套包。
 - 启用 WAL 加密时，请先保护备份仓库并配置 [**`pgbackrest_tde_wal`**](/docs/pgsql/param/#pgbackrest_tde_wal)。
-- 加密会带来一定性能开销（通常 5-15%）
+- 对已有表执行 `ALTER TABLE ... SET ACCESS METHOD tde_heap` 会重写表，需评估锁、空间和 WAL 量。
 - 需要妥善管理加密密钥
 - 上述发行版均提供 `x86_64` 与 `aarch64` 软件包

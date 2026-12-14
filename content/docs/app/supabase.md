@@ -1,7 +1,7 @@
 ---
 title: Supabase 企业级自建
 weight: 555
-description: 使用 Pigsty 自托管企业级 supabase，带有监控、高可用、PITR、IaC 以及 632 个已打包 PG 扩展。
+description: 使用 Pigsty 自托管企业级 supabase，带有监控、高可用、PITR、IaC 以及 636 个已打包 PG 扩展。
 module: [SOFTWARE]
 categories: [参考]
 ---
@@ -123,7 +123,7 @@ Supabase 内置了一系列由他们自己开发维护的 PG 扩展。Supabase �
 同时，Pigsty 还会负责好底层 [高可用](/docs/concept/ha/) [PostgreSQL](/docs/pgsql/) 数据库集群，高可用 [Silo](/docs/minio/) 对象存储集群的自动搭建，甚至是 [Docker](/docs/docker/) 容器底座的部署与 [Nginx](/docs/infra/admin/portal) 反向代
 理，[域名配置](/docs/infra/admin/domain) 与 [HTTPS证书签发](/docs/infra/admin/cert)。 您可以使用 Docker Compose 拉起任意数量的无状态 Supabase 容器集群，并将状态存储在外部 Pigsty 自托管数据库服务中。
 
-在这一自建部署架构中，您获得了使用不同内核的自由（当前模板支持 PostgreSQL 15-18，默认 18），加装 [**{{< param pgext_count >}}**](/ext/list/) 个扩展的自由，扩容与伸缩 Supabase / Postgres / Silo 的自由，
+在这一自建部署架构中，您获得了使用不同内核的自由（当前模板支持 PG15–19，默认 PG18，EL8 最高 PG18），加装 [**{{< param pgext_count >}}**](/ext/list/) 个扩展的自由，扩容与伸缩 Supabase / Postgres / Silo 的自由，
 免于数据库运维杂务的自由，以及免于供应商锁定，本地运行到地老天荒的自由。 而相比于使用云服务需要付出的代价，不过是准备服务器和多敲几行命令而已。
 
 

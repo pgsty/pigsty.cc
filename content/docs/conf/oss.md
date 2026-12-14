@@ -21,10 +21,10 @@ categories: [参考]
 - 适用系统：`el9`, `el10`, `d12`, `d13`, `u22`, `u24`, `u26`
 - 适用架构：`x86_64`、`aarch64`
 
-Git 工作树包含构建清单。在工作树根目录复制模板，再按下文调整 `pigsty.yml`。使用标准源码包时，可直接将本页的 YAML 保存为 `pigsty.yml`。
+`bin/release` 打包时排除了 `conf/build/`。在 Git 工作树根目录将构建模板复制到独立文件，按下文调整机器和镜像地址，再通过 `-i build-oss.yml` 指定清单。若使用标准源码包，请直接将本页 YAML 另存为 `build-oss.yml`，跳过复制命令。
 
 ```bash
-cp conf/build/oss.yml pigsty.yml
+cp -i conf/build/oss.yml build-oss.yml
 ```
 
 > 模板中的 IP、`ansible_host` 和 `m0.vonng.com` 软件镜像属于维护者的构建环境。移植时请调整清单地址和 SSH 主机名，并将 `repo_upstream` 中的镜像替换为本地可达的软件源，或移除整个 `repo_upstream` 配置以使用各平台的默认源。
@@ -65,9 +65,13 @@ cp conf/build/oss.yml pigsty.yml
 按清单在各构建节点准备本地仓库，然后打包并取回离线包。
 
 ```bash
-./infra.yml -t repo
-./cache.yml -l infra
+bin/validate build-oss.yml
+./infra.yml -i build-oss.yml -l infra -t repo --list-hosts
+./infra.yml -i build-oss.yml -l infra -t repo
+./cache.yml -i build-oss.yml -l infra
 ```
+
+已有 `repo_complete` 的节点会复用现有仓库。调整包清单后，请先按 [本地仓库管理](/docs/infra/admin/repo/) 说明重新构建。`cache_src` 只在管理节点找到匹配的源码归档时才会复制它。若需要随包分发源码，打包前准备该归档并检查仓库内有无遗留副本，打包后核对实际内容。
 
 **适用场景**：
 - Pigsty 开发者构建新版本

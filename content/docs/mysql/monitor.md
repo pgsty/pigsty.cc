@@ -79,6 +79,8 @@ MySQL Group Replication Dashboard 仅对 `innodb_cluster` 拓扑有意义；选�
 | `MySQLBackupStale` | `WARN` | `5m` | `time() - mysql:cls:backup_time > 30 * 3600`：全集群过去 30 小时内无成功本地全量备份（或首次备份失败） |
 {.full-width .wide .expand}
 
+备份脚本首次执行失败时，若指标目录存在且尚无指标文件，会写入时间戳 0。后续失败会保留上次成功时间。`MySQLBackupStale` 使用集群内最近的成功时间。若整条时间序列缺失，表达式没有结果，请另查定时器、`mysql.prom` 和抓取目标。
+
 实测行为参考：主库崩溃自动切换（约 20 秒）只会短暂进入 pending，不会触发误报；真正的完全停机或单成员掉线会按持续时间窗口准确触发 `MySQLClusterDown` 或 `MySQLClusterDegraded`。
 
 

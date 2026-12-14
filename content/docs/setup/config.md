@@ -11,12 +11,14 @@ categories: [教程]
 除了使用 [**配置向导**](/docs/concept/iac/configure) 自动生成配置，您也可以从零开始手工编写 Pigsty 配置文件。
 本教程将指导您从头开始，逐步构建一个复杂的 [**配置清单**](/docs/concept/iac/inventory)。
 
-如果您事先在 [**配置清单**](/docs/concept/iac/inventory) 中定义好 NODE、INFRA、ETCD、VAULT、MINIO 与 PGSQL，那么 `deploy.yml` 可以一次性完成这条核心链路的部署，但它隐藏了所有细节。Docker、Redis、Kafka、原生 MySQL、JUICE 与 VIBE 等可选模块需要另行执行各自的剧本。
+如果您事先在 [**配置清单**](/docs/concept/iac/inventory) 中定义好 NODE、INFRA、ETCD、MINIO 与 PGSQL，那么 `deploy.yml` 可以一次性完成这条核心链路的部署，但它隐藏了所有细节。VAULT、Docker、Redis、Kafka、原生 MySQL、JUICE 与 VIBE 等可选模块需要另行执行各自的剧本。
 
 所以本文档会把所有模块与剧本拆解开来，介绍如何从一个简单的配置，通过增量添加的方式，形成一套复杂完备的部署。
 
 
 --------
+
+在管理节点的 `~/pigsty` 目录操作。示例按阶段展示清单结构，使用时请合并到现有 `pigsty.yml`，保留已生成的口令和其他全局参数。每次变更后先运行 `bin/validate pigsty.yml`，确认地址、分组和 SSH 访问权限。
 
 ## 最小配置
 
@@ -45,16 +47,16 @@ Pigsty 的 [**`NODE`**](/docs/node/) 模块负责管理集群中的节点。配�
 
 ```yaml {tab="最简配置" group="tab1-tab2" value="tab1"}
 all:  # 不要忘了将 10.10.10.10 替换为您的实际 IP 地址
-  children: { nodes: { hosts: { 10.10.10.10: {} } } } 
-  vars: 
+  children: { nodes: { hosts: { 10.10.10.10: {} } } }
+  vars:
     admin_ip: 10.10.10.10                   # 当前节点 IP 地址
     region: default                         # 全球默认软件仓库
     node_repo_modules: node,pgsql,infra     # 添加 node, pgsql, infra 软件仓库
 ```
 
 ```yaml {tab="中国特色" value="tab2"}
-all:  # 不要忘了将 10.10.10.10 替换为您的实际 IP 地址                        
-  children: { nodes: { hosts: { 10.10.10.10: {} } } } 
+all:  # 不要忘了将 10.10.10.10 替换为您的实际 IP 地址
+  children: { nodes: { hosts: { 10.10.10.10: {} } } }
   vars:
     admin_ip: 10.10.10.10                 # 当前节点 IP 地址
     region: china                         # 使用中国镜像
@@ -69,7 +71,14 @@ all:  # 不要忘了将 10.10.10.10 替换为您的实际 IP 地址
 在 NODE 模块中有许多可用的 [**定制项**](/docs/node/param)：您可以定制节点的名称、DNS、软件仓库、要安装的软件包、NTP、内核参数、调优模板、监控、日志采集等各种细节。
 但即使您什么都不改，默认配置也足够了。
 
-接下来，执行 `deploy.yml` 剧本，或者更精确地执行 `node.yml` 剧本，将会把这里定义节点 “纳入 Pigsty 管理”，调整至默认配置描述的状态。
+首次在空白环境中单独纳管节点时，先初始化本地 CA。`node.yml` 会把 `files/pki/ca/ca.crt` 分发到目标节点。以下命令对应上面定义的 `nodes` 组。
+
+```bash
+./deploy.yml -i pigsty.yml -l localhost,nodes -t ca
+./node.yml -i pigsty.yml -l nodes
+```
+
+如果已有 CA，请沿用原管理节点的 PKI。若准备直接部署下一节的 INFRA，可以跳过这两条命令，`infra.yml` 自带 CA 和节点初始化步骤。
 
 | ID | [NODE](/docs/node/) | [INFRA](/docs/infra/) | [**ETCD**](/docs/etcd/) | [PGSQL](/docs/pgsql/) | 说明   |
 |:--:|:-------------------:|:---------------------:|:-----------------------:|:---------------------:|:-----|
@@ -87,8 +96,8 @@ all:  # 不要忘了将 10.10.10.10 替换为您的实际 IP 地址
 
 ```yaml {tab="最简配置" group="tab1-tab2" value="tab1"}
 all:  # 只是简单的改了个分组名 nodes -> infra，并添加新的实例变量 infra_seq
-  children: { infra: { hosts: { 10.10.10.10: { infra_seq: 1 } } } } 
-  vars: 
+  children: { infra: { hosts: { 10.10.10.10: { infra_seq: 1 } } } }
+  vars:
     admin_ip: 10.10.10.10
     region: default
     node_repo_modules: node,pgsql,infra
@@ -96,7 +105,7 @@ all:  # 只是简单的改了个分组名 nodes -> infra，并添加新的实例
 
 ```yaml {tab="中国特色" value="tab2"}
 all:  # 只是简单的改了个分组名 nodes -> infra，并添加新的实例变量 infra_seq
-  children: { infra: { hosts: { 10.10.10.10: { infra_seq: 1 } } } } 
+  children: { infra: { hosts: { 10.10.10.10: { infra_seq: 1 } } } }
   vars:
     admin_ip: 10.10.10.10
     region: china
@@ -109,13 +118,13 @@ all:  # 只是简单的改了个分组名 nodes -> infra，并添加新的实例
 执行 `infra.yml` 剧本，将在 `10.10.10.10` 上安装 [**INFRA**](/docs/infra/) 和 [**NODE**](/docs/node/) 模块。
 
 ```bash title="~/pigsty"
-./infra.yml   # 在 infra 分组上安装 INFRA 模块（连带安装 NODE 模块）
+./infra.yml -i pigsty.yml -l localhost,infra   # 在管理节点准备 CA，初始化 infra 组
 ```
 
 {{< asciinema file="demo/infra.cast" markers="4:执行" speed="1.3" autoplay="true" loop="true" >}}
 
 
-> 只要 IP 地址存在，NODE 模块会隐含定义。NODE 模块也是幂等的，即使重复执行一次，也没有什么副作用。
+> `infra.yml` 会再次应用 NODE 配置。若该节点已有自定义软件源、网络或系统调优设置，请先核对清单。限定主机时保留 `localhost`，以便执行 CA 任务。
 
 安装完成后，您将拥有一套完整的可观测性基础设施，以及节点监控功能，但 PostgreSQL 数据库服务尚未部署。
 
@@ -140,7 +149,7 @@ all:
     infra:   { hosts: { 10.10.10.10: { infra_seq: 1 } } }
     etcd:    { hosts: { 10.10.10.10: { etcd_seq:  1 } } } # 新增 etcd 集群
     pg-meta: { hosts: { 10.10.10.10: { pg_seq: 1, pg_role: primary } }, vars: { pg_cluster: pg-meta } } # 新增 pg 集群
-  vars: { admin_ip: 10.10.10.10, region: default, node_repo_modules: node,pgsql,infra }
+  vars: { admin_ip: 10.10.10.10, region: default, node_repo_modules: 'node,pgsql,infra' }
 ```
 
 ```yaml {tab="中国特色" value="tab2"}
@@ -149,17 +158,17 @@ all:
     infra:   { hosts: { 10.10.10.10: { infra_seq: 1 } } }
     etcd:    { hosts: { 10.10.10.10: { etcd_seq:  1 } } } # 新增 etcd 集群
     pg-meta: { hosts: { 10.10.10.10: { pg_seq: 1, pg_role: primary } }, vars: { pg_cluster: pg-meta } } # 新增 pg 集群
-  vars: { admin_ip: 10.10.10.10, region: china, node_repo_modules: node,pgsql,infra }
+  vars: { admin_ip: 10.10.10.10, region: china, node_repo_modules: 'node,pgsql,infra' }
 ```
 
 
 我们在这里添加了两个新的分组：`etcd` 与 `pg-meta`，分别定义了一个单节点的 etcd 集群和一个单节点的 PostgreSQL 集群。
 
-您可以使用 `./deploy.yml` 重新收敛核心链路中已定义的模块，也可以使用以下命令进行增量部署：
+在已运行的环境中，请只对新增分组执行相应的模块剧本。先用 `--list-hosts` 核对目标，再按依赖顺序部署，避免重跑整个 `deploy.yml` 影响已有服务。
 
 ```bash title="~/pigsty"
-./etcd.yml  -l etcd      # 在 etcd 组上安装 ETCD 模块
-./pgsql.yml -l pg-meta   # 在 pg-meta 组上安装 PGSQL 模块
+./etcd.yml  -i pigsty.yml -l etcd      # 在 etcd 组上安装 ETCD 模块
+./pgsql.yml -i pigsty.yml -l pg-meta   # 在 pg-meta 组上安装 PGSQL 模块
 ```
 
 [**PGSQL**](/docs/pgsql/) 模块依赖 [**ETCD**](/docs/etcd/) 进行高可用共识，因此请确保先安装 ETCD 模块。
@@ -178,6 +187,8 @@ all:
 
 ## 定义数据库与用户
 
+本节只展示 `pg-meta` 的变更。保留上一节的 `infra`、`etcd` 和 `all.vars`，先定义用户和数据库，再按依赖顺序创建。
+
 您不仅可以定制在哪些节点上安装哪些模块，还可以定制 PostgreSQL 集群的内部细节，例如 [**数据库**](/docs/pgsql/config/db) 与 [**用户**](/docs/pgsql/config/user)。
 
 ```yaml title="~/pigsty/pigsty.yml"
@@ -191,16 +202,18 @@ all:
         pg_users:       # 定义数据库用户
           - { name: dbuser_meta ,password: DBUser.Meta ,pgbouncer: true ,roles: [dbrole_admin] ,comment: admin user  }
         pg_databases:   # 定义业务数据库
-          - { name: meta ,baseline: cmdb.sql ,comment: pigsty meta database }
+          - { name: meta ,comment: pigsty meta database }
 ```
 
 - [**`pg_users`**](/docs/pgsql/param/#pg_users)：这里定义一个名为 `dbuser_meta` 的新用户，密码为 `DBUser.Meta`
-- [**`pg_databases`**](/docs/pgsql/param/#pg_databases)：定义一个名为 `meta` 的新数据库，包含 Pigsty [**CMDB**](/docs/concept/iac/cmdb) 模式（完全可选）。
+- [**`pg_databases`**](/docs/pgsql/param/#pg_databases)：定义名为 `meta` 的数据库。
 
 Pigsty 提供了非常丰富的定制参数，覆盖了数据库与用户的方方面面。
 如果您事先定义好了上面两个参数描述所需的数据库与用户，那么它们会在 [**`./pgsql.yml`**](/docs/pgsql/playbook#pgsqlyml) 剧本执行时被自动创建。
 如果集群已经创建，您也可以进行增量变更，在现有集群上创建或修改 [**用户**](/docs/pgsql/admin/user) 与 [**数据库**](/docs/pgsql/admin/db)。
 
+> [!WARNING] 已有 `meta` 库先检查基线
+> 本例没有指定 `baseline`。如果沿用 `conf/meta.yml`，请检查 `pg_databases` 中的 `meta` 条目。再次置备时，`baseline: cmdb.sql` 会删除并重建 `pigsty` 和 `pglog` 两个模式。要保留已有数据，先移除该字段，或按 [基线说明](/docs/pgsql/config/db/#baseline) 跳过本次加载。需要新建 [CMDB](/docs/concept/iac/cmdb/) 时再单独初始化。
 
 ```bash title="~/pigsty"
 bin/pgsql-user pg-meta dbuser_meta      # 确保 pg-meta 集群中有用户 dbuser_meta
@@ -208,15 +221,20 @@ bin/pgsql-db   pg-meta meta             # 确保 pg-meta 集群中有数据库 m
 ```
 
 
-
 --------
 
 ## 配置 PG 版本与扩展
 
-您可以安装 [**不同大版本**](/docs/pgsql/config/kernel) 的 PostgreSQL，以及多达 [**{{< param pgext_count >}}**](/ext/list/) 种 [**扩展插件**](/docs/pgsql/ext)。让我们卸载当前默认的 PG 18，并安装 PG 16：
+您可以安装 [**不同大版本**](/docs/pgsql/config/kernel) 的 PostgreSQL，以及多达 [**{{< param pgext_count >}}**](/ext/list/) 种 [**扩展插件**](/docs/pgsql/ext)。
+
+以下示例在可重建的实验环境中将 PG 18 换成 PG 16，需要先移除旧集群再创建新集群。已有业务数据的集群请先制定迁移方案。
+
+> [!WARNING] 先核对目标和独立备份
+> `pgsql-rm.yml` 默认删除数据，并会尝试删除 pgBackRest 备份。下面的示例只列出目标并预览任务。请确认旧集群可以丢弃、备份可以独立恢复，再按 [移除剧本](/docs/pgsql/playbook#pgsql-rmyml) 完成移除。
 
 ```bash
-./pgsql-rm.yml -l pg-meta   # 移除旧的 pg-meta 集群（因为它是 PG 18）
+./pgsql-rm.yml -l pg-meta --list-hosts
+./pgsql-rm.yml -l pg-meta --check
 ```
 
 我们可以通过定制参数，让集群默认安装并启用一些常用的扩展：`timescaledb`、`postgis` 和 `pgvector`：
@@ -238,10 +256,10 @@ all:
         pg_extensions: [ timescaledb, postgis, pgvector ]      # 安装这些扩展
         pg_libs: 'timescaledb, pg_stat_statements, auto_explain'  # 预加载这些扩展动态库
         pg_databases:
-          - { name: meta ,baseline: cmdb.sql ,comment: pigsty meta database ,schemas: [pigsty] ,extensions: [vector, postgis, timescaledb ] }
+          - { name: meta ,comment: pigsty meta database ,extensions: [vector, postgis, timescaledb ] }
         pg_users:
           - { name: dbuser_meta ,password: DBUser.Meta ,pgbouncer: true ,roles: [dbrole_admin] ,comment: admin user }
-        
+
   vars:
     admin_ip: 10.10.10.10
     region: default
@@ -251,36 +269,15 @@ all:
 
 
 ```bash
-./pgsql.yml -l pg-meta   # 安装 PG16 和扩展重新创建 pg-meta 集群
+./pgsql.yml -i pigsty.yml -l pg-meta   # 安装 PG16 和扩展重新创建 pg-meta 集群
 ```
-
 
 
 --------
 
 ## 添加更多节点
 
-我们可以向部署中添加更多节点，将其纳入 Pigsty 的管理之中，部署监控，配置仓库，安装软件 ……
-
-```bash
-# 一次添加整个集群，或者逐个添加节点
-bin/node-add pg-test
-
-bin/node-add 10.10.10.11
-bin/node-add 10.10.10.12
-bin/node-add 10.10.10.13
-```
-
-{{< asciinema file="demo/node.cast" markers="4:执行" speed="1.3" autoplay="true" loop="true" >}}
-
-
-
-
---------
-
-## 部署高可用PG集群
-
-现在假设我们要在刚添加的三个新节点上，部署一套新的数据库集群 `pg-test`，采用三节点高可用架构，只需要：
+先把 `pg-test` 组加入现有清单。下例展示各组的相对位置，请保留原有的用户、数据库和全局配置。三台新机器都需要能从管理节点通过 SSH 访问。
 
 ```yaml
 all:
@@ -296,16 +293,37 @@ all:
       vars: { pg_cluster: pg-test }
 ```
 
+核对 `pg-test` 只包含这三台新机器，再初始化节点。也可以按 IP 逐台执行 `bin/node-add 10.10.10.11`。
+
+```bash
+bin/validate pigsty.yml
+./node.yml -i pigsty.yml -l pg-test --list-hosts
+bin/node-add pg-test
+```
+
+{{< asciinema file="demo/node.cast" markers="4:执行" speed="1.3" autoplay="true" loop="true" >}}
+
+
+--------
+
+## 部署高可用PG集群
+
+节点初始化完成后，使用 PGSQL 剧本部署 `pg-test`，也可使用封装脚本 `bin/pgsql-add pg-test`。两种方式选一种。
+
+```bash
+./pgsql.yml -i pigsty.yml -l pg-test
+```
+
+此时 PostgreSQL 有一主两从，示例中的 etcd 仍为单节点。生产环境请按 [高可用要求](/docs/concept/ha/) 规划 etcd 多数派与故障域，或参考 [四节点模板](/docs/conf/full/)。
+
 {{< asciinema file="demo/pgsql.cast" markers="4:执行" speed="1.3" autoplay="true" loop="true" >}}
-
-
 
 
 --------
 
 ## 部署 Redis 集群
 
-Pigsty 提供了可选的 Redis 支持，可作为 PostgreSQL 前端的缓存服务。
+以下命令使用 [Redis 演示模板](/docs/conf/redis/) 中的三个分组。请先合并需要的组、配置访问凭据并纳管对应节点。按需部署主从、哨兵或分片集群。
 
 ```bash
 bin/redis-add redis-ms
@@ -322,6 +340,8 @@ Redis 高可用设置需要使用集群模式或哨兵模式，详情请参阅 [
 
 Pigsty 的 [**MINIO 模块**](/docs/minio) 当前部署 Silo S3 兼容对象存储，可作为 PostgreSQL 的 [**备份存储仓库**](/docs/pgsql/backup/repository)。模块、清单分组与剧本继续沿用 `minio` 兼容名称。
 
+先参考 [对象存储演示模板](/docs/conf/minio/) 定义 `minio` 组、数据盘挂载点和服务入口，核对目录归属与可用空间。
+
 ```bash
 ./minio.yml -l minio
 ```
@@ -333,16 +353,16 @@ Silo 可按容量与容错需求选择拓扑：`ha/trio` 提供三节点、每�
 
 ## 部署 Docker 模块
 
-如果您想要使用容器运行一些 [**管理 PG 的工具**](/docs/app) 或者 [**使用 PostgreSQL 的软件**](/docs/app)，可以安装 [**`DOCKER`**](/docs/docker/) 模块。
+要在 `infra` 组运行容器应用，先在该组的 `vars` 下显式设置 [`docker_enabled: true`](/docs/docker/param/#docker_enabled)。默认值为 `false`，直接运行剧本会跳过 Docker 安装。
 
 ```bash
 ./docker.yml -l infra
 ```
 
-你可以使用预制的应用配置模板，一键拉起一些常见的软件工具，例如用于 PG 管理的 GUI 工具：  [**Pgadmin**](/docs/app/pgadmin/)：
+先按 [pgAdmin 部署说明](/docs/app/pgadmin/) 配置 `apps.pgadmin` 的登录信息，核对挂载文件和端口，再在相同的节点组部署应用。
 
 ```bash
-./app.yml    -l infra -e app=pgadmin
+./app.yml -l infra -e app=pgadmin
 ```
 
-甚至，您还可以用 Pigsty 自建 **企业级质量的** [**Supabase**](/docs/app/supabase/)，使用外面的高可用 PostgreSQL 集群作为底座，将无状态的部分运行在容器之中。
+也可以参考 [Supabase 部署说明](/docs/app/supabase/)，将应用容器连接到独立的 PostgreSQL 高可用集群。

@@ -23,6 +23,8 @@ categories: [任务]
 
 ## 添加节点
 
+`node_ca` 从管理节点分发 `files/pki/ca/ca.crt`。向现有部署添加节点时，请使用原有 PKI。新环境首次单独执行 `node.yml` 前，按 [分步配置](/docs/setup/config/#加入节点) 准备 CA。
+
 要将节点添加到 Pigsty，您需要对该节点具有无密码的 ssh/sudo 访问权限。
 
 您也可以选择一次性添加一个集群，或使用通配符匹配配置清单中要加入 Pigsty 的节点。
@@ -73,7 +75,7 @@ bin/node-rm 10.10.10.10              # 移除节点 '10.10.10.10'
 如果当前用户没有对节点的无密码 ssh/sudo 访问权限，您可以使用另一个管理员用户来初始化该节点：
 
 ```bash
-node.yml -t node_admin -k -K -e ansible_user=<另一个管理员>   # 为另一个管理员输入 ssh/sudo 密码以完成此任务
+./node.yml -l node-test -t node_admin -k -K -e ansible_user=existing_admin   # 替换为已有管理员的登录名
 ```
 
 

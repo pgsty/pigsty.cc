@@ -68,12 +68,12 @@ Router 是每节点本地部署。若希望使用单一浮动接入地址，可�
 
 ## 备份在哪里？能恢复到任意时间点吗？
 
-备份是 **每日一次的全量物理备份**，落在 **当前主库** 的 `mysql_backup_dir/<集群>/`（默认 `/data/backups/mysql/<集群>/`，默认保留最近 `mysql_backup_retention: 3` 份；主从切换后新备份跟随新主库，检查时要看所有成员）。没有增量与 Binlog 归档，因此 **不支持 PITR**：单机的恢复点就是最近一次备份（最坏损失一天写入）；HA 集群的数据安全主要靠三副本同步复制，备份用于兜底与整簇重建。恢复步骤见 [恢复物理备份手册](/docs/mysql/admin#恢复物理备份)。异地容灾请自行同步备份目录。
+全量物理备份每天运行一次，写到当前可写主库的 `mysql_backup_dir/<集群>/`。默认每台机器按来源 UUID 各保留 3 份。切主后在所有成员上查找同一复制组的备份。恢复点限于可用全备，内置流程没有增量备份、Binlog 归档或 PITR。详见 [恢复物理备份](/docs/mysql/admin#恢复物理备份)。
 
 
 ## 备份失败会有告警吗？
 
-会。`mysql-backup` 脚本会将最近一次成功备份的时间戳与体积写入 `/var/lib/node_exporter/textfile/mysql.prom`（若首次备份即失败则写入 `0`），由 VictoriaMetrics 聚合为 `mysql:cls:backup_time`；当整个集群超过 30 小时未产出成功备份时，会自动触发 `MySQLBackupStale`（WARN）告警。失败当次的详细 XtraBackup 日志位于 `/var/lib/pigsty/mysql-backup/`，服务日志也已接入 VictoriaLogs（`unit:mysql-backup`）。
+`mysql-backup` 通过 node_exporter 的 textfile 目录上报最近成功时间与大小。首次失败会写入零时间戳，后续失败保留最近的成功值。`mysql:cls:backup_time` 取集群各成员中的最大值。时间戳落后 30 小时以上、持续 5 分钟触发 `MySQLBackupStale`。完全缺失的时间序列不会满足这个表达式，排障时也要检查采集器、监控目标和备份定时器。
 
 
 ## 为什么 `mysql_parameters` 里有些参数被拒绝？

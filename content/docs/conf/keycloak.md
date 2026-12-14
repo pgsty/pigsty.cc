@@ -6,7 +6,7 @@ icon: fa-solid fa-key
 categories: [参考]
 ---
 
-使用 [**`app/keycloak`**](/docs/app/keycloak/) 在全新主机上部署单节点身份服务。模板默认使用 PostgreSQL 18。
+使用 [**`app/keycloak`**](/docs/app/keycloak/) 在全新主机上部署单节点身份服务。模板默认使用 PostgreSQL 18，常规 Linux 部署可选 PG15–18。
 
 ```bash
 ./configure -c app/keycloak -g

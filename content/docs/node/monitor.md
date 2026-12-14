@@ -91,75 +91,78 @@ NODE 仪表盘目录当前包含 10 个监控仪表板；其中 JuiceFS 与 Clau
 
 查看 Claude Code 通过 OpenTelemetry 上报的会话、Token、成本与日志数据。
 
-[**Claude Code 仪表盘定义**](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/node/claude-code.json)
+[**Claude Code 仪表盘定义**](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/grafana/node/claude-code.json)
 
 
 ----------------
 
 ## 告警规则
 
-Pigsty 针对 NODE 实现了以下告警规则：
+以下为 [NODE 规则文件](https://github.com/pgsty/pigsty/blob/main/files/victoria/rules/node.yml) 中的 16 条告警。持续时间是条件保持为真的时间，与指标本身的计算窗口分开计算。
 
 ### 可用性告警
 
-| 规则               |  级别  | 说明                |
-|------------------|:----:|-------------------|
-| `NodeDown`       | CRIT | 节点离线              |
-| `HaproxyDown`    | CRIT | HAProxy 服务离线      |
-| `VectorDown`     | WARN | 日志收集代理离线（Vector）  |
-| `DockerDown`     | WARN | 容器引擎离线            |
-| `KeepalivedDown` | WARN | Keepalived 守护进程离线 |
+| 告警 | 级别 | 持续时间 | 触发条件 | 说明 |
+|---|:---:|:---:|---|---|
+| `NodeDown` | CRIT | 1m | `node_up < 1` | 节点离线 |
+| `HaproxyDown` | CRIT | 1m | `haproxy_up < 1` | HAProxy 服务离线 |
+| `VectorDown` | WARN | 1m | `vector_up < 1` | 日志收集代理离线（Vector） |
+| `DockerDown` | WARN | 1m | `docker_up < 1` | 容器引擎离线 |
+| `KeepalivedDown` | WARN | 1m | `keepalived_up < 1` | Keepalived 守护进程离线 |
 {.full-width}
 
 ### CPU 告警
 
-| 规则 | 级别 | 说明 |
-|---|:---:|---|
-| `NodeCpuHigh` | WARN | CPU 使用率超过 70% |
+| 告警 | 级别 | 持续时间 | 触发条件 | 说明 |
+|---|:---:|:---:|---|---|
+| `NodeCpuHigh` | WARN | 1m | `node:ins:cpu_usage_1m > 0.70` | CPU 使用率超过 70% |
 {.full-width}
 
 ### 调度告警
 
-| 规则 | 级别 | 说明 |
-|---|:---:|---|
-| `NodeLoadHigh` | WARN | 标准化负载超过 100% |
+| 告警 | 级别 | 持续时间 | 触发条件 | 说明 |
+|---|:---:|:---:|---|---|
+| `NodeLoadHigh` | WARN | 1m | `node:ins:stdload1 > 1` | 标准化负载超过 100% |
 {.full-width}
 
 ### 内存告警
 
-| 规则 | 级别 | 说明 |
-|---|:---:|---|
-| `NodeOutOfMem` | WARN | 可用内存少于 10% |
-| `NodeMemSwapped` | WARN | Swap 使用率超过 1% |
+| 告警 | 级别 | 持续时间 | 触发条件 | 说明 |
+|---|:---:|:---:|---|---|
+| `NodeOutOfMem` | WARN | 1m | `node:ins:mem_avail < 0.10` | 可用内存少于 10% |
+| `NodeMemSwapped` | WARN | 5m | `node:ins:swap_usage > 0.01` | Swap 使用率超过 1% |
 {.full-width}
 
 ### 文件系统告警
 
-| 规则 | 级别 | 说明 |
-|---|:---:|---|
-| `NodeFsSpaceFull` | WARN | 磁盘使用率超过 90% |
-| `NodeFsFilesFull` | WARN | Inode 使用率超过 90% |
-| `NodeFdFull` | WARN | 文件描述符使用率超过 90% |
+| 告警 | 级别 | 持续时间 | 触发条件 | 说明 |
+|---|:---:|:---:|---|---|
+| `NodeFsSpaceFull` | WARN | 1m | `node:fs:space_usage > 0.90` | 磁盘使用率超过 90% |
+| `NodeFsFilesFull` | WARN | 1m | `node:fs:inode_usage > 0.90` | Inode 使用率超过 90% |
+| `NodeFdFull` | WARN | 1m | `node:ins:fd_usage > 0.90` | 文件描述符使用率超过 90% |
 {.full-width}
 
 ### 磁盘告警
 
-| 规则 | 级别 | 说明 |
-|---|:---:|---|
-| `NodeDiskSlow` | INFO | 读写延迟超过 32ms |
+| 告警 | 级别 | 持续时间 | 触发条件 | 说明 |
+|---|:---:|:---:|---|---|
+| `NodeDiskSlow` | INFO | 1m | `device="dfa"` 的 1 分钟平均读或写延迟 > 32 ms | 核对设备名与读写负载 |
 {.full-width}
+
+> [!NOTE] 确认磁盘告警覆盖的设备
+> `NodeDiskSlow` 只匹配 `device="dfa"`。在 VictoriaMetrics 中查询 `count by (device) (node:dev:disk_read_rt_1m)`，核对实际设备名。只有 `vda`、`vdb` 或 `nvme0n1` 等其他设备时，这条规则不会触发。按实际数据盘调整读、写两个选择器，并评估告警量。
 
 ### 网络协议告警
 
-| 规则 | 级别 | 说明 |
-|---|:---:|---|
-| `NodeTcpErrHigh` | WARN | TCP 错误率超过 1/秒 |
-| `NodeTcpRetransHigh` | INFO | TCP 重传率超过 1% |
+| 告警 | 级别 | 持续时间 | 触发条件 | 说明 |
+|---|:---:|:---:|---|---|
+| `NodeTcpErrHigh` | WARN | 1m | `rate(node:ins:tcp_error[1m]) > 1` | TCP 错误率超过 1/秒 |
+| `NodeTcpRetransHigh` | INFO | 1m | `node:ins:tcp_retrans_ratio1m > 1e-2` | TCP 重传率超过 1% |
 {.full-width}
 
 ### 时间同步告警
 
-| 规则 | 级别 | 说明 |
-|---|:---:|---|
-| `NodeTimeDrift` | WARN | 系统时间未同步 |
+| 告警 | 级别 | 持续时间 | 触发条件 | 说明 |
+|---|:---:|:---:|---|---|
+| `NodeTimeDrift` | WARN | 1m | `node_timex_sync_status != 1` | 系统时间未同步 |
 {.full-width}

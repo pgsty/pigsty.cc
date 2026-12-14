@@ -191,7 +191,9 @@ Pigsty 的元数据库（CMDB）通常使用 PostgreSQL，默认监听 `5432` �
 ```yaml
 # 配置单个 INFRA 节点
 infra: { hosts: { 10.10.10.10: { infra_seq: 1 } }}
+```
 
+```yaml
 # 配置两个 INFRA 节点
 infra:
   hosts:
@@ -298,7 +300,7 @@ Pigsty 提供了三个与 INFRA 模块相关的剧本：
 
 - [`infra.yml`](#infrayml)：在 infra 节点上初始化 pigsty 基础设施
 - [`infra-rm.yml`](#infra-rmyml)：从 infra 节点移除基础设施组件
-- [`deploy.yml`](#deployyml)：一次性部署 NODE、INFRA、ETCD、VAULT、MINIO 与 PGSQL 核心链路
+- [`deploy.yml`](#deployyml)：一次性部署 NODE、INFRA、ETCD、MINIO 与 PGSQL 核心链路
 
 ----------------
 
@@ -354,7 +356,7 @@ INFRA 模块剧本 [`infra-rm.yml`](https://github.com/pgsty/pigsty/blob/main/in
 
 ### `deploy.yml`
 
-INFRA 模块剧本 [`deploy.yml`](https://github.com/pgsty/pigsty/blob/main/deploy.yml) 用于在 **所有节点** 上一次性部署 NODE、INFRA、ETCD、VAULT、MINIO 与 PGSQL 核心链路。Docker、Redis、Kafka、原生 MySQL、JUICE 与 VIBE 等可选模块需要另行执行各自的剧本。
+INFRA 模块剧本 [`deploy.yml`](https://github.com/pgsty/pigsty/blob/main/deploy.yml) 根据清单部署 NODE、INFRA、ETCD、MINIO 与 PGSQL，各模块只作用于相应的节点。VAULT、Docker、Redis、Kafka、原生 MySQL、JUICE 与 VIBE 等可选模块需要另行执行各自的剧本。
 
 该剧本在 [剧本：一次性安装](/docs/setup/playbook#部署剧本) 中有更详细的介绍。
 
@@ -390,21 +392,21 @@ INFRA 模块剧本 [`deploy.yml`](https://github.com/pgsty/pigsty/blob/main/depl
 > [![grafana-overview.jpg](/img/dashboard/grafana-overview.jpg)](https://demo.pigsty.cc/ui/d/grafana-instance)
 
 
-[VictoriaMetrics Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/vmetrics-instance.json)：VictoriaMetrics 抓取、查询与存储指标
+[VictoriaMetrics Instance（定义）](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/grafana/infra/vmetrics-instance.json)：VictoriaMetrics 抓取、查询与存储指标
 
-[VMAlert Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/vmalert-instance.json)：告警规则评估与队列状态
+[VMAlert Instance（定义）](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/grafana/infra/vmalert-instance.json)：告警规则评估与队列状态
 
-[Alertmanager Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/alertmanager-instance.json)：告警聚合、通知管道与 Silences
+[Alertmanager Instance（定义）](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/grafana/infra/alertmanager-instance.json)：告警聚合、通知管道与 Silences
 
-[VictoriaLogs Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/vlogs-instance.json)：日志写入速率、查询负载与索引命中
+[VictoriaLogs Instance（定义）](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/grafana/infra/vlogs-instance.json)：日志写入速率、查询负载与索引命中
 
-[VictoriaTraces Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/vtraces-instance.json)：Trace/KV 存储与 Jaeger 接口
+[VictoriaTraces Instance（定义）](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/grafana/infra/vtraces-instance.json)：Trace/KV 存储与 Jaeger 接口
 
 
-[Logs Instance（定义）](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/logs-instance.json)：基于 Vector + VictoriaLogs 的节点日志检索
+[Logs Instance（定义）](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/grafana/infra/logs-instance.json)：基于 Vector + VictoriaLogs 的节点日志检索
 
 > [!DETAILS]- Logs Instance Dashboard
-> [![logs-instance.jpg](/img/dashboard/logs-instance.jpg)](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/grafana/infra/logs-instance.json)
+> [![logs-instance.jpg](/img/dashboard/logs-instance.jpg)](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/grafana/infra/logs-instance.json)
 
 
 [Inventory CMDB（定义）](https://github.com/pgsty/pigsty/blob/main/files/grafana/infra/inventory-cmdb.json)：CMDB 可视化

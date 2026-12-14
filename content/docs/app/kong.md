@@ -24,9 +24,11 @@ make up
 
 默认端口：
 
-- Proxy HTTP：`8000`
-- Proxy HTTPS：`8443`
+- Proxy HTTP：`8800`（`KONG_PORT`）
+- Proxy HTTPS：`8843`（`KONG_PORT_SSL`）
 - Admin API：`127.0.0.1:8001`，仅宿主机回环地址，远程管理使用 SSH 隧道
+
+以上是独立 Kong 模板的端口。两个代理端口同时用于容器内监听与宿主机发布，请用纯数字。修改时请同步调整客户端、防火墙与反向代理。Supabase 内置网关使用 [单独的端口设置](/docs/app/supabase/)。
 
 `make bootstrap` 对应 `kong migrations bootstrap`，不能用作已有数据库的升级命令。模板默认使用 `kong:latest`；升级前记录镜像版本、备份数据库，并按对应版本的 Kong 迁移流程处理。
 
@@ -46,10 +48,11 @@ postgres://dbuser_kong:DBUser.Kong@10.10.10.10:5432/kong
 ## 常用命令
 
 ```bash
+make health
 make log
-make stop
-make clean
-make pull
+make stop   # 保留容器
+make start  # 启动并等待就绪
+make down   # 移除容器和 Compose 网络
 ```
 
 ## 参考

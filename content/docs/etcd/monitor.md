@@ -34,11 +34,14 @@ ETCD 模块提供了一个监控面板：Etcd Overview。
 
 Pigsty 针对 Etcd 提供了以下五条预置告警规则，定义于 [`files/victoria/rules/etcd.yml`](https://github.com/pgsty/pigsty/blob/main/files/victoria/rules/etcd.yml)
 
-- `EtcdServerDown`：Etcd 节点宕机，严重警报
-- `EtcdNoLeader`：Etcd 集群没有领导者，严重警报
-- `EtcdQuotaFull`：Etcd 配额使用超过 90%，警告
-- `EtcdNetworkPeerRTSlow`：Etcd 网络时延缓慢，提醒
-- `EtcdWalFsyncSlow`：Etcd 磁盘刷盘缓慢，提醒
+| 告警 | 级别 | 持续时间 | 触发条件 | 说明 |
+|---|:---:|:---:|---|---|
+| `EtcdServerDown` | CRIT | 1m | `etcd_up < 1` | 成员不可用 |
+| `EtcdNoLeader` | CRIT | 15s | `min(etcd_server_has_leader) by (cls) < 1` | 至少一个上报的成员看不到 Leader |
+| `EtcdQuotaFull` | WARN | 1m | `etcd:cls:quota_usage > 0.90` | 集群配额使用率超过 90% |
+| `EtcdNetworkPeerRTSlow` | INFO | 1m | `etcd:ins:network_peer_rt_p95_5m > 0.200` | 近 5 分钟成员间 RTT 的 P95 超过 200 ms |
+| `EtcdWalFsyncSlow` | INFO | 1m | `etcd:ins:wal_fsync_rt_p95_5m > 0.050` | 近 5 分钟 WAL 刷盘耗时的 P95 超过 50 ms |
+{.full-width}
 
 ```yaml
 #==============================================================#

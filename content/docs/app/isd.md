@@ -248,7 +248,7 @@ NOAA ISD 提供的原始数据是高度压缩的专有格式，需要通过解�
 
 ```bash
 NAME
-        isd -- Intergrated Surface Dataset Parser
+        isd -- Integrated Surface Dataset Parser
 
 SYNOPSIS
         isd daily   [-i <input|stdin>] [-o <output|stout>] [-v]

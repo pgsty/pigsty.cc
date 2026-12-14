@@ -17,6 +17,7 @@ categories: [参考]
 ## 配置概览
 
 - 配置名称： `rich`
+- PostgreSQL：默认 PG18，可选 PG15–19（EL8 最高 PG18）。使用 `./configure -c rich -v 19` 可选择带 TimescaleDB 的 PG19。
 - 节点数量： 单节点
 - 配置说明：功能丰富的单节点配置，在 `meta` 基础上增加本地软件源、Silo 备份、主流 PG 扩展包组、Docker 应用示例
 - 适用系统：`el8`, `el9`, `el10`, `d12`, `d13`, `u22`, `u24`, `u26`

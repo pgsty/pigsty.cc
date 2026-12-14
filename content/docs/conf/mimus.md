@@ -25,7 +25,7 @@ Pigsty 的 `pgsql` 仓库在上述 14 个系统与架构组合上提供 `mimus-1
 ```bash
 ./bootstrap
 ./configure -c fork/mimus -g
-./deploy.yml
+./deploy.yml -i pigsty.yml -l 'localhost,pg-meta'
 ```
 
 Mimus 只有 PostgreSQL 19 一个大版本，`-v` 只接受 `19`。正常探测到 EL8 时，`configure` 会拒绝此模板。
@@ -55,6 +55,8 @@ Mimus 只有 PostgreSQL 19 一个大版本，`-v` 只接受 `19`。正常探测�
 - 构建本地仓库时，模板通过 `repo_extra_packages` 下载 `mimus` 和 `mimus-extra` 两个包组。[参数说明](/docs/infra/param/#repo_extra_packages)
 
 ## 从 MySQL 写入加密表
+
+> 如果使用 OpenBao，请先按 [单节点透明加密指南](/docs/pgsql/admin/tde/) 为 `mimus` 库的 `dbuser_mimus` 配置密钥。跳过下方的本地文件密钥步骤，从 MariaDB 客户端连接开始验证。两种密钥方案请使用各自独立的实例。
 
 在新部署的数据库节点上检查三个值，预期依次为 `tde,mysql`、`heap` 和 `off`。模板通过 `mimus_required_features` 声明启动所需的特性。普通表默认使用 `heap`，WAL 加密默认关闭。
 

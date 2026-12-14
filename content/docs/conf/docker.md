@@ -46,7 +46,7 @@ categories: [参考]
 
 - 关闭本地仓库构建（`repo_enabled: false`），避免容器内额外仓库构建成本。
 - 精简节点行为：关闭 NTP、内核模块加载与 hosts 覆写（`node_ntp_enabled: false`、`node_kernel_modules: []`、`node_write_etc_hosts: false`）。
-- 默认 PostgreSQL 18，预置较完整扩展集合（`pg18-*` 扩展包组）。
+- 默认 PostgreSQL 18，可选 PG15–19（EL8 最高 PG18）。`-v` 会将 `pg18-*` 扩展包组切换到所选大版本。
 - 允许内网与公网密码访问（`pg_hba_rules` 包含 `intra` 与 `world`），便于演示与测试。
 - 预留可选能力（注释项）：Code-Server、Jupyter、JuiceFS、Claude CLI 相关参数可按需启用。
 

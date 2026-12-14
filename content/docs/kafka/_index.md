@@ -25,9 +25,9 @@ KAFKA 模块当前提供：
 - 新集群随机生成 Cluster ID 与 Controller Directory ID，由最小 Bootstrap Manifest 冻结身份，冲突时失败关闭
 - 按实时健康状态自动选路：冷启动/修复、Broker 串行准入、Controller 动态加入或严格单节点滚动
 - 滚动前后检查 Controller 多数派与 Voter 追平、Offline Partition、Under Min ISR 与 ISR 追平
-- 成员退役与故障节点替换由剧本编排：`kafka-rm.yml` 真子集退役（含死节点），三条命令完成补换
+- 逐个退役已迁空的成员，或使用 `kafka_replace=true` 保留分配并替换故障节点
 - 两种安全档位：`plaintext` 与生产 `scram`（TLS、SCRAM-SHA-512、Controller mTLS、ACL 与默认拒绝授权）
-- 声明式收敛 Topic、用户凭据、ACL 与 Quota，不隐式删除业务 Topic；内部凭据与证书支持保护性轮换
+- 声明式创建 Topic、配置用户凭据、ACL 与配额，支持内部凭据与证书轮换
 - 完整可观测性：JMX 与协议双 Exporter、19 条 Recording Rule、15 条告警规则、4 个 Grafana Dashboard、日志入 VictoriaLogs
 
 

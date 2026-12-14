@@ -107,22 +107,30 @@ sha256sum /var/tmp/pkg.tgz
 
 ## 制作离线软件包
 
-为 v4.7.0 自建离线仓库时，请按目标系统、架构和启用的模块核对软件包。需要为 Nginx 门户申请公网证书时，仓库应提供 lego 5 或更高版本。VAULT 需要 OpenBao，`demo/vault` 清单通过 `repo_extra_packages: [openbao]` 将其加入缓存。使用 KES 或 JuiceFS 时，也要显式加入对应的软件包。 [**包别名**](/docs/pgsql/config/alias/) · [**VAULT 清单**](/docs/conf/vault/)
+为 v4.7.0 自建离线仓库时，请按目标系统、架构和启用的模块核对软件包。需要为 Nginx 门户申请公网证书时，仓库应提供 lego 5 或更高版本。`demo/vault`、`demo/minio` 与 `demo/mysql` 默认直接使用上游源（`repo_enabled: false`）。改用离线仓库时，先将所需软件包加入缓存，例如为 VAULT 设置 `repo_extra_packages: [openbao]`。MySQL 还需要 [**启用对应的上游仓库与包组**](/docs/mysql/config/#选择软件源)。使用 KES 或 JuiceFS 时，也要显式加入对应的软件包。 [**包别名**](/docs/pgsql/config/alias/) · [**VAULT 清单**](/docs/conf/vault/)
 
 如果您选择的操作系统不在默认列表中，您可以使用内置的 [**`cache.yml`**](https://github.com/pgsty/pigsty/blob/main/cache.yml) 剧本制作自己的离线软件包：
 
 1. 找到一台运行完全相同操作系统版本，且可以访问互联网的节点。
-2. 使用 [**`rich`**](/docs/conf/rich/) 配置模板执行 [**在线安装**](/docs/setup/install/)（`./configure -c rich`），并确认目标 Infra 节点的 `/www/pigsty` 本地仓库已经生成；若尚未生成，可先对该节点执行 `./infra.yml -t repo`。
+2. 使用 [**`rich`**](/docs/conf/rich/) 配置模板执行 [**在线安装**](/docs/setup/install/)（`./configure -c rich`），并确认目标 Infra 节点的 `/www/pigsty` 本地仓库已经生成；若尚未生成，可先对该节点执行 `./infra.yml -i pigsty.yml -l <infra-host> -t repo`。
 3. 选择一个已有本地仓库的 Infra 节点，制作并取回离线包。以下示例输出到 `/var/tmp/pigsty-dist/`：
 
    ```bash
    cd ~/pigsty
-   ./cache.yml -l <infra-host> -e 'cache_pkg_dir=/var/tmp/pigsty-dist/${version}'
+   ./cache.yml -i pigsty.yml -l <infra-host> -e 'cache_pkg_dir=/var/tmp/pigsty-dist/${version}'
    ```
 
 4. 从管理节点的 `/var/tmp/pigsty-dist/<version>/` 取出 `pigsty-pkg-<version>.<os>.<arch>.tgz`，传到离线环境的 `/var/tmp/pkg.tgz`，再运行 `./bootstrap -p /var/tmp/pkg.tgz`。
 
-将 `<infra-host>` 替换为清单中的一个 Infra 主机。`cache.yml` 会通过 `sow create --pigsty` 清理 32 位多架构包与冲突旧包（保留被其他包依赖的 `*-docs` 文档包）并重建仓库索引，在目标节点 `cache_tmp_dir` 下压缩归档并执行 `gzip -t` 完整性校验，随后通过 `delegate_to: localhost` 拉回管理节点并生成校验值。管理节点与目标节点都需要安装 `rsync`；同平台节点生成相同文件名，每次只选择一个构建节点。针对多发行版批量构建环境，仓库还提供了 `bin/boot-pkg` 辅助脚本用于并发分发与引导。
+将 `<infra-host>` 替换为清单中的一台构建机。管理节点和构建机都要安装 `rsync`。同一平台的默认输出文件名相同，每个平台一次只选择一台构建机。
+
+**打包会就地修改构建机上的主仓库。** 先用 `sow help create` 确认支持 `--trim` 和 `--protect`，并使用与下载软件包时相同的清单。
+
+- 仅打包主仓库时，`cache_create` 执行 `sow create --pigsty --trim`。它将展开后的 `repo_packages`、`repo_extra_packages` 和 `repo_url_packages` 文件名交给 `--protect`，保护显式请求的包。无法确定下载文件名时会关闭可选裁剪。
+- EL9 及以上系统可裁剪可选的 `proj-data` 包。Debian 和 Ubuntu 会保留 PROJ 依赖的数据包以及 `gpg-agent` 需要的 `pinentry-curses`，裁剪未被请求的备用前端及其独占依赖。
+- 多仓库打包不启用 `--trim`，以保留跨仓库依赖。只执行 `-t cache_tgz` 会按目录现状在构建机上归档，不会取回文件或重算摘要。已裁掉的包需要重新下载。
+
+完整剧本在构建机的 `cache_tmp_dir` 下生成临时归档，通过 `gzip -t` 后替换 `pkg.tgz`。`cache_fetch` 将文件拉回管理节点，再由 `cache_info` 生成校验清单。
 
 `cache.yml` 的主要参数如下，可使用额外变量覆盖：
 
@@ -134,13 +142,11 @@ sha256sum /var/tmp/pkg.tgz
 | `cache_repo`     | `pigsty`                                  | 从目标节点打包的本地仓库；多个仓库用逗号分隔 |
 {.wide .expand}
 
-若管理节点已备好 `dist/<version>/pigsty-<version>.tgz`，且打包范围包含主仓库，`cache_src` 会把这个源码归档一并拷入仓库目录。
+`cache_src` 只从管理节点的 `dist/<version>/pigsty-<version>.tgz` 查找预先构建的源码包。仅当文件存在且打包范围包含主仓库时，才会将它复制进去。修改 `cache_pkg_dir` 只会更改输出目录。
 
 **校验自建归档。** v4.7.0 的 `cache_info` 为管理节点输出目录中的每个 `*.tgz` 计算 SHA-256，写入 `SHA256SUMS` 和内容相同的普通文件 `checksums`。在该目录运行 `sha256sum -c SHA256SUMS`，macOS 可用 `shasum -a 256 -c SHA256SUMS`。如果只传输一个包并改名为 `/var/tmp/pkg.tgz`，在目标节点运行 `sha256sum /var/tmp/pkg.tgz`，与清单中原文件名对应的摘要核对。
 
-若重新生成了源码包或替换了任何平台包，先把整套归档放入同一输出目录，再用原构建清单运行 `./cache.yml -i <inventory> -t cache_info --skip-tags always`。该命令跳过构建节点的信息采集，在管理节点重算摘要。最后执行 `sha256sum -c SHA256SUMS`。
-
-`cache_create` 在目标仓库原地清理旧包。打包单个 DEB 主仓库时，它为 `gpg-agent` 保留 `pinentry-curses`，裁掉未被其他包或清单请求使用的备用前端及其独占依赖。多仓库打包保留全部前端。单独运行 `-t cache_tgz` 会按仓库现状打包，通过 `gzip -t` 后替换归档。
+若重新生成了源码包或替换了任何平台包，先把整套归档放入同一输出目录，再用原构建清单运行 `./cache.yml -i pigsty.yml -l <infra-host> -t cache_info --skip-tags always -e 'cache_pkg_dir=/var/tmp/pigsty-dist/${version}'`。该命令跳过构建节点的信息采集，在管理节点重算摘要。最后执行 `sha256sum -c SHA256SUMS`。
 
 我们也提供 [**付费服务**](/docs/about/service/)，按指定 Linux 基线制作并验证离线软件包，参考价格为 **¥300**，具体范围与报价请联系确认。
 

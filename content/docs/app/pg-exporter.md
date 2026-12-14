@@ -1,7 +1,7 @@
 ---
 title: PG Exporter：容器化指标采集
 aliases: [/docs/app/pg_exporter/]
-weight: 655
+weight: 652
 description: 使用独立 Docker Compose 模板运行 PG Exporter，配置数据库连接、监听端口与指标路径。
 module: [SOFTWARE]
 categories: [参考]

@@ -11,7 +11,7 @@ aliases: [/docs/pilot/kafka/faq]
 
 ## 当前 KAFKA 模块是什么成熟度？
 
-当前角色已实现生产级 v1 基线：动态 KRaft、完整集群护栏、冷启动/修复、Broker 串行准入与 Controller 动态加入、成员退役（含死节点）、故障节点三步替换、严格滚动、TLS/SCRAM/ACL、Topic/User 声明式收敛、内部凭据/证书轮换以及完整监控链路。
+KAFKA 支持动态 KRaft、冷启动与修复、逐个加入和退役成员、故障替换、滚动重启、TLS/SCRAM/ACL、声明式 Topic 和用户管理、内部凭据与证书轮换及监控。
 
 它不是托管 Kafka 产品。生产仍需使用 `kafka_security: scram`、奇数 Controller、足够 Broker/RF/minISR，并补充容量规划、Reassignment/数据均衡、升级、备份、恢复与故障演练。默认 `plaintext` 只适合开发或可信隔离网络。
 
@@ -22,7 +22,7 @@ aliases: [/docs/pilot/kafka/faq]
 
 本模块面向 Kafka 4.1+，使用原生动态 KRaft，不安装 ZooKeeper，也不创建静态 Quorum。所有成员渲染 `controller.quorum.bootstrap.servers`；新集群显式使用 `--initial-controllers`/`--no-initial-controllers` 格式化，启动后角色会校验初始 Controller 的 Directory ID 已进入现场 Quorum。
 
-初始 Controller Identity 写入 Bootstrap Manifest，但它只是"出生证明"：集群首次 Commission 之后，现场 Quorum 的成员关系以 Raft 自身为准。后续 Controller 的增删由剧本编排完成——新增走 `kafka.yml` 的 Observer 追平 + `add-controller` 加入流程，删除走 `kafka-rm.yml` 真子集退役（自动 `remove-controller`）——你只需要编辑 inventory 并运行对应剧本。
+Manifest 记录初始 Controller 身份。集群投用后，成员关系以现场 Raft Quorum 为准。`kafka.yml` 让新增 Controller 以 Observer 追平后通过 `add-controller` 加入。退役时保留原清单，`kafka-rm.yml` 在幸存节点上执行 `remove-controller`。
 
 
 --------
@@ -114,7 +114,9 @@ kafka_security: scram
 
 不会因为从清单移除条目而隐式删除 Topic 或用户。
 
-Topic 会幂等创建、Partition 只增加、只更新声明的配置；RF 变化要求显式 Reassignment。声明用户会收敛密码、完整 ACL 集合与给出的 Quota 字段。Topic 删除、用户删除或彻底撤权都是独立受审操作。
+Topic 的分区只能增加，RF 变化需要显式迁移副本。
+
+角色收敛声明用户的 SCRAM 密码，以及受支持资源上主机为 `*` 的 `ALLOW` 授权。先添加缺少的授权，再撤销多余的授权。**保留用户却省略 `acls` 等同于 `acls: []`，会撤销这些受管授权**。省略的 Quota 字段保持原值。从 `kafka_users` 中移除用户条目会停止管理该用户，已有凭据和授权仍在。
 
 
 --------
@@ -205,10 +207,11 @@ curl -fsS http://<kafka-ip>:9404/metrics | head -n 40
 
 ## 可以直接增删 Broker 或 Controller 吗？
 
-可以。编辑 inventory 后由剧本编排完成 [KRaft 成员变更](https://kafka.apache.org/43/operations/kraft/#controller-membership-changes) 的全部步骤：
+先确定变更类型，新增和移除时编辑清单的顺序不同。
 
 - **增加**：在 inventory 中声明新成员（`broker`、`combined`、`controller` 均可），以 **完整集群** 为目标运行 `./kafka.yml -l <cls>`（不能只 `-l` 新节点）。纯 Broker 逐个格式化、启动并验证注册；Combined/Controller 以 `--no-initial-controllers` 格式化，Observer 追平后 `add-controller` 提升为 Voter。全程逐节点、全程健康门禁。
-- **移除**：`./kafka-rm.yml -l <ip>`（集群真子集）经幸存成员执行 `remove-controller` 与 Broker 注销，节点不可达也能完成，随后从 inventory 删除该成员。
+- **缩容** 先迁空所有分区副本，再用 `./kafka-rm.yml -l <ip>` 退役一台，成功后才从清单删除。
+- **替换** 先隔离故障节点，保留清单和副本分配，按 [替换故障节点](/docs/kafka/admin#替换故障节点) 加上 `-e kafka_replace=true`。
 
 仍需自行保证：变更后 Controller 保持奇数且多数派存活；一次只做一个方向的成员变更；被移除 Broker 上的 Partition 副本先行排空（或由同 `kafka_seq` 的替换节点接管）。加入后既有 Partition 不会自动迁移，需独立执行并监控 Reassignment——“Broker 已注册”不等于“容量已均衡”。
 
@@ -235,6 +238,6 @@ curl -fsS http://<kafka-ip>:9404/metrics | head -n 40
 
 ## 如何安全清空 Kafka 数据？
 
-`kafka.yml` 永远不执行清理，删除动作只在独立的 `kafka-rm.yml` 中：剧本强制要求显式非空 `-l/--limit`，裸跑会失败；`-l` 选中整个集群即为集群下线，选中真子集则是成员退役。默认 `kafka_rm_data=true` 会永久删除数据/KRaft 元数据、节点上的 `/etc/kafka` 恢复状态与监控 Target；`kafka_rm_data=false` 保留数据与恢复状态，`kafka_safeguard=true` 中止一切删除。
+只有 `kafka-rm.yml` 会执行清理。`kafka_rm_data` 默认是 `null`，按操作决定是否删除。**整组下线默认清盘**，必须使用与 `kafka_cluster` 完全相同的组名。要保留存储和 `/etc/kafka`，显式指定 `-e kafka_rm_data=false`。
 
-该剧本没有确认字符串等额外闸门。命令会直接执行删除；运行前必须人工确认精确 `-l` 目标、可恢复备份或明确重建意图与业务停用状态。成员退役会先在停服前摘除 KRaft Voter（失败立即中止），停服后注销 Broker 也仅容忍已未注册的幂等场景；真实运行后仍必须核对 Quorum、Broker 注册与副本健康。完整语义见 [预置剧本：`kafka-rm.yml`](/docs/kafka/playbook#kafka-rmyml)。
+永久缩容一次只选一个已迁空副本的成员，默认留盘。要在退役时清理该成员的数据，显式指定 `-e kafka_rm_data=true`。故障替换必须保留数据和软件包。`kafka_safeguard=true` 会阻止移除。先核实备份、路径、清单和业务状态，再按 [移除剧本](/docs/kafka/playbook#kafka-rmyml) 预检。

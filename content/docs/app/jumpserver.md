@@ -369,7 +369,8 @@ docker stats --no-stream
 cd /opt/jumpserver
 
 make up        # 启动 JumpServer
-make down      # 停止 JumpServer
+make stop      # 停止服务，保留容器
+make down      # 停止服务并移除容器和网络
 make restart   # 停止后通过 init 依赖顺序重新启动（有短暂中断）
 make status    # 查看容器状态
 make log       # 跟随日志

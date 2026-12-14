@@ -19,6 +19,8 @@ Pigsty 提供两个与 NODE 模块相关的剧本：
 
 ## `node.yml`
 
+`node_ca` 从管理节点分发 `files/pki/ca/ca.crt`。向现有部署添加节点时，请使用原有 PKI。新环境首次单独执行 `node.yml` 前，按 [分步配置](/docs/setup/config/#加入节点) 准备 CA。
+
 向 Pigsty 添加节点的 [`node.yml`](https://github.com/pgsty/pigsty/blob/main/node.yml) 包含以下子任务：
 
 ```text
@@ -47,6 +49,11 @@ node_timezone ：配置时区
 node_ntp      ：配置 NTP 服务器/客户端
 node_crontab  ：添加/覆盖 crontab 定时任务
 node_vip      ：为节点集群设置可选的 L2 VIP
+  - vip_check   ：校验 VIP 地址、VRID 和角色，按需探测网卡
+  - vip_config  ：按需探测网卡并生成 Keepalived 配置
+  - vip_launch  ：启用并重启 Keepalived
+  - vip_reload  ：重载 Keepalived
+  - vip_refresh ：执行 vip_config 与 vip_reload，适合刷新已有 VIP 的成员列表
 haproxy       ：在节点上设置 haproxy 以暴露服务
 monitor       ：配置节点监控：node_exporter & vector
 ```
@@ -106,7 +113,7 @@ bin/node-rm 10.10.10.10                # 移除节点 '10.10.10.10'
 
 # VIP 管理
 ./node.yml -t node_vip                 # 为节点集群设置可选的 L2 VIP
-./node.yml -t vip_config,vip_reload    # 刷新节点 L2 VIP 配置
+./node.yml -l proxy -t vip_refresh     # 刷新已启用 L2 VIP 的 proxy 组，等效于 vip_config,vip_reload
 
 # HAProxy 管理
 ./node.yml -t haproxy_config,haproxy_reload   # 刷新节点上的服务定义

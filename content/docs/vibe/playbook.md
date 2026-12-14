@@ -111,7 +111,7 @@ vibe                  # 部署 VIBE 开发工具（Play 级角色标签）
 ## 部署顺序
 
 ```bash
-./deploy.yml      # 清单中已定义的 NODE、INFRA、ETCD、VAULT、MINIO 与 PGSQL
+./deploy.yml      # 清单中已定义的 NODE、INFRA、ETCD、MINIO 与 PGSQL
 ./juice.yml       # 可选共享存储
 ./vibe.yml        # VIBE
 ```

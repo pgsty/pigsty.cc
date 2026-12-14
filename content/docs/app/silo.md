@@ -1,7 +1,7 @@
 ---
 title: Silo：S3 对象存储
 aliases: [/docs/app/minio/]
-weight: 615
+weight: 616
 description: 使用 Docker Compose 部署独立 Silo 对象存储，提供 S3 API 与 Web 控制台。
 module: [SOFTWARE]
 categories: [参考]

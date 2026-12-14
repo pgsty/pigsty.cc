@@ -189,7 +189,7 @@ mysql_data: /data/mysql
 mysql_backup_enabled: true
 ```
 
-启用时，若 `<mysql_backup_dir>/<mysql_cluster>/latest/backup.ok` 尚不存在，`mysql_backup` 阶段会自动在当前可写主库上执行一次初始基线备份。设为 `false` 时停用定时器并移除 `/var/lib/node_exporter/textfile/mysql.prom` 备份指标文件，但保留已有备份与脚本。
+`mysql_backup` 阶段在可写单机或在线可写 PRIMARY 上执行 `mysql-backup --initial`。复用本地 `latest` 需要 `backup.ok` 的备份编号与目录名相符、`source_uuid` 匹配当前实例或复制组，且 `xtrabackup_checkpoints` 标记为 `full-prepared`。若节点启用了 textfile 采集但缺少有效的成功时间戳，也会重新备份。关闭备份会停用定时器并移除 `/var/lib/node_exporter/textfile/mysql.prom`，已提交的备份仍保留。
 
 ### `mysql_backup_dir`
 
@@ -209,7 +209,7 @@ mysql_backup_dir: /data/backups/mysql
 mysql_backup_retention: 3
 ```
 
-每次新备份完成 `--prepare` 并原子更新 `latest` 软链后，脚本会自动清理超出保留份数的旧备份目录。目录布局与恢复流程见 [日常管理](/docs/mysql/admin#管理备份)。
+保留份数按 **每台主机、每个来源 UUID** 计算。单机使用 `server_uuid`，HA 使用 `group_replication_group_name`。新备份完成 `--prepare` 并更新 `latest` 后，脚本只清理同一来源的已提交备份。其他来源和缺少标记的旧备份须另行核对与清理。重建同名集群前先预留一份新全备所需的空间。 参见 [备份管理](/docs/mysql/admin#管理备份)。
 
 
 --------

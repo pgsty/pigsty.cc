@@ -12,8 +12,8 @@ aliases: [/docs/pilot/kafka/playbook]
 KAFKA 模块提供两个剧本：[`kafka.yml`](https://github.com/pgsty/pigsty/blob/main/kafka.yml) 用于部署 Apache Kafka 4.1+ 动态 KRaft 集群并收敛其安全、
 资源与监控状态；[`kafka-rm.yml`](https://github.com/pgsty/pigsty/blob/main/kafka-rm.yml) 用于下线集群或移除成员。
 
-> [!WARNING] 集群完整性约束
-> 每个被选中的 `kafka_cluster` 必须包含其全部成员：部分选择会在写入前失败；选择一个集群、多个完整集群或不加 `-l` 裸跑全部集群都是允许的。先对完全相同的目标执行 `--check`；真实运行前仍需人工核验备份/重建意图、容量、业务窗口、回退方案与变更批准。
+> [!WARNING] 两个剧本的目标规则不同
+> `kafka.yml` 要求选中每个目标集群的全部成员，省略 `-l` 时处理所有集群。`kafka-rm.yml` 必须指定单个集群的精确组名，或多节点集群中的一个成员。
 
 
 --------
@@ -25,7 +25,7 @@ KAFKA 模块提供两个剧本：[`kafka.yml`](https://github.com/pgsty/pigsty/b
 ./kafka.yml -l kf-main                          # 创建或收敛单个集群
 ./kafka.yml                                     # 裸跑：一次创建/收敛清单中的所有 Kafka 集群
 ./kafka.yml -l kf-main -e kafka_restart=true    # 经门禁逐节点滚动重启全集群（如升级软件包后）
-./kafka.yml -l kf-main --skip-tags kafka_launch # 节点可达的降级集群下跳过 Kafka 启动/滚动，仅收敛资源与监控
+./kafka.yml -l kf-main -t kafka_provision      # 仅应用在线资源变更，不触发滚动
 ```
 
 Limit 规则是：**每个被选中的集群必须完整**。可以选择一个集群、多个集群，或不加 `-l` 对全部集群裸跑（集群内严格串行、集群间并发推进）；但部分选择某个集群的成员会被直接拒绝。
@@ -119,15 +119,17 @@ JMX 不参与生命周期门禁：启动、准入与滚动的判定完全基于�
 |:------------------------------------------------|:-----------------------------------------|
 | `kafka-id`                                      | 始终执行的身份与路径安全断言（`always`）                 |
 | `kafka_safeguard`                               | 始终执行的防误删保险检查（`always`）                   |
-| `kafka_retire`                                  | 真子集退役时经幸存成员摘除 KRaft Voter（停服前）与注销 Broker（停服后） |
+| `kafka_retire` | 通过幸存节点核对副本，移除 Voter，停服并注销 Broker |
 | `kafka_deregister` / `deregister` / `rm_metrics` | 移除 VictoriaMetrics 文件发现 Target           |
 | `kafka`                                         | 停止并禁用 `kafka_exporter` 与 `kafka` 服务      |
 | `kafka_config`                                  | 停止并禁用服务，并删除 Exporter 配置、Systemd 单元/环境文件与健康脚本 |
-| `kafka_data`                                    | 真子集时先执行 `kafka_retire`（Voter 与 Broker）并停服，再按 `kafka_rm_data` 删除数据根目录与 `/etc/kafka`（跳过 `kafka_retire` 时拒绝真子集删盘） |
+| `kafka_data` | 成员退役时包含退群与停服。按移除策略处理数据与恢复文件 |
 | `kafka_pkg`                                     | 按 `kafka_rm_pkg` 卸载 `kafka-stack` 软件包    |
 {.full-width}
 
-正常配置变更应运行完整 `kafka.yml`，让角色自行选择生命周期路径。仅 `kafka_install` 与 `register` 支持作为独立入口；若集群处于降级态（所有选中机器可被 Ansible 访问且至少一台 Broker 可响应管理请求，如进程停止或副本未追平），可通过 `--skip-tags kafka_launch` 跳过 Kafka 启动与滚动重启，继续收敛用户、ACL、Quota、Topic 与监控（监控阶段仍可能更新 `kafka_exporter`），期间渲染的配置会在下一次完整运行时滚动生效。不要用 `-t kafka_config` 或只限制单节点来绕过完整状态机。
+静态配置变更运行完整的 `kafka.yml`。单独安装和监控注册可分别用 `kafka_install` 与 `register`。不要单跑 `kafka_config` 绕过生命周期检查。
+
+`./kafka.yml -l kf-main -t kafka_provision` 适合单独应用资源变更，例如在滚动重启前修正 Topic 的 `min.insync.replicas`。须选中完整、已投用的集群，成员状态可读且有可用的管理 Broker。不要同时指定重启或轮换。这个入口会按需更新管理 Broker 上的辅助脚本、应用已冻结的集群 minISR、收敛用户（`scram` 模式含监控用户）和 Topic。它不会渲染静态配置、重启服务或刷新监控目标。
 
 
 --------
@@ -174,7 +176,7 @@ Kafka 仅在进程启动时读取静态配置。对每个处于 `active` 状态�
 
 ## 资源收敛与监控注册
 
-完整健康后，资源收敛与监控阶段依次：
+`--check` 会读取成员状态并在控制机上校验资源声明，跳过在线资源收敛。实际执行时，资源脚本先逐个检查所有声明的 Topic，遇到分区缩减或 RF 不符会在写入资源前失败。后续变更逐项生效，失败不会自动回滚。完整剧本在集群恢复健康后依次执行以下操作。
 
 1. 收敛角色拥有的动态 cluster minISR；
 2. 幂等处理 `kafka_users` 的凭据、ACL 与声明 Quota；
@@ -232,46 +234,38 @@ Target 文件每次完整运行按当前 Exporter 放置与 JMX 开关刷新；T
 
 ## `kafka-rm.yml`
 
-移除动作不在 `kafka.yml` 中，而是使用独立的 [`kafka-rm.yml`](https://github.com/pgsty/pigsty/blob/main/kafka-rm.yml) 剧本。
-该剧本 **强制要求非空 `-l/--limit`**，裸跑会在进入角色前失败；`-l` 选中一个集群的 **全部成员** 即为集群下线，选中 **真子集** 即为成员退役，执行顺序如下：
+[移除剧本](https://github.com/pgsty/pigsty/blob/main/kafka-rm.yml) 要求显式指定非空 `-l`。先保留原始清单，核对目标、备份和维护窗口，再对相同的参数执行 `--check`。设置 `kafka_safeguard: true` 会阻止移除。通过 `kafka_rm_data` 和 `kafka_rm_pkg` 控制清理范围，跳过关键移除阶段会被拒绝。
 
-1. 经幸存成员摘除 KRaft Voter 条目（`kafka_retire`，仅真子集退役时执行，且 **在停服与删盘之前运行**；要求 Quorum 可读，若 Quorum 不可读或 `remove-controller` 失败立即终止整个 Play，不继续停服或删除数据）；
-2. 注销 VictoriaMetrics Target（`kafka_deregister`）；
-3. 停止并禁用 `kafka_exporter` 与 `kafka` 服务（`kafka`）。全集群下线且 `kafka_rm_data=true` 时，会先对 Kafka 发送 `SIGKILL` 立即结束，避免全员同退无 Quorum 响应而触发 180 秒受控停机超时；成员退役与 `kafka_rm_data=false` 仍走优雅停服；
-4. 经幸存成员注销 Broker 注册（`kafka_retire`，仅真子集退役时在停服后执行 `kafka-cluster.sh unregister`，仅容忍已未注册的幂等返回，其余错误失败中止）；
-5. 删除 Exporter 配置、Systemd 环境/Unit 与辅助脚本（`kafka_config`）；
-6. 删除数据目录与节点上的 `/etc/kafka` 恢复状态（`kafka_data`，受 `kafka_rm_data` 控制）；
-7. 可选卸载软件包（`kafka_pkg`，受 `kafka_rm_pkg` 控制）。
-
-在任何退群、注销或停服前，角色还会验证 `kafka_data` 是专用的安全绝对路径：不含 `.`/`..` 路径段，且不能是 `/`、`/data`、`/var`、`/etc`、`/opt`、`/usr`、`/home`、`/root` 或 `/pg`。
-防误删开关是 `kafka_safeguard`：设置为 `true`（命令行或清单中）时剧本直接中止，不删除任何东西。身份冲突、Exporter 异常或一般启动失败都不是删除数据的理由——先用 [`kafka.yml`](#kafkayml) 收敛并读取失败原因。
-
+| 目的 | 选择目标 | 数据与 `/etc/kafka` 恢复文件 |
+|:---|:---|:---|
+| 集群下线 | 精确的同名清单组 `-l kf-main` | 默认删除，`-e kafka_rm_data=false` 可保留 |
+| 永久缩容 | 只选一个已迁空副本的成员 | 默认保留，可显式指定 `-e kafka_rm_data=true` |
+| 故障替换 | 只选一个成员并加 `-e kafka_replace=true` | 必须保留，软件包也必须保留 |
+{.full-width .wide .expand}
 
 ### 集群下线
 
+`-l` 必须与 `kafka_cluster` 字面相同，组内主机和选中主机必须恰好是全部成员。单机集群也使用组名。列出所有 IP、用通配符或组合多个组都不能代替组名。
+
 ```bash
-./kafka-rm.yml -l kf-main                          # 移除集群：注销监控、停服务，默认删除数据与 /etc/kafka 恢复状态
-./kafka-rm.yml -l kf-main -e kafka_rm_data=false   # 保留磁盘数据与 /etc/kafka 恢复状态，只移除服务集成
-./kafka-rm.yml -l kf-main -e kafka_rm_pkg=true     # 同时卸载 kafka-stack 软件包（共享的 Java 运行时不会卸载）
+./kafka-rm.yml -l kf-main --check
 ```
 
-> [!CAUTION] 永久删除
-> `kafka_rm_data` 默认为 `true`：一次默认参数的 `kafka-rm.yml` 就会删除所选节点的数据/KRaft 元数据与 `/etc/kafka` 恢复状态。剧本没有确认字符串等额外闸门，执行前必须人工核对 `-l` 目标、备份或明确重建意图，并评估生产者/消费者影响。
+> [!DANGER] 整组下线默认删除数据
+> 真正执行 `./kafka-rm.yml -l kf-main` 前先停止业务并确认可恢复。没有第二次交互确认。整组清盘时会强制结束 Kafka 主进程。需要保留数据时，把 `-e kafka_rm_data=false` 同时加到预检和执行命令中。
 
+剧本检查成员身份、专用路径以及数据和元数据目录，停用 Kafka 与 Exporter，注销监控并清理运行文件。清盘时删除经核验的数据目录与 `/etc/kafka`。若数据根目录本身是挂载点，只删 `data` 和 `metadata`，保留挂载点与 `lost+found`。无关文件会阻止清盘。默认保留软件包，`kafka_rm_pkg=true` 可卸载 Kafka 栈，保留共享 Java 运行时。
+
+整组清盘强制停止主进程后，systemd 可能保留 `ActiveState=failed` 和 `Result=signal`。用 `systemctl show kafka -p MainPID -p ActiveState -p Result` 确认 `MainPID=0`，再按所选策略核对数据、恢复文件和软件包。若进程仍在运行，请先排查停服失败的原因。
 
 ### 成员退役
 
-```bash
-./kafka-rm.yml -l 10.10.10.13                      # 退役单个成员：先摘除 Voter 条目，再停服、注销 Broker 并清理本机
-```
+每次只选一个成员。剩余清单中至少有一个 Broker 和一个 Controller，同一台 Combined 可以兼任。角色委托剩余 Broker 核对集群身份、Voter 集合、追平的多数派和副本分配。`--check` 也会做在线预检。变更期间暂停其他成员变更和分区迁移。
 
-部分退役要求 `-l` 之外至少保留一个 Broker-capable（`combined`/`broker`）成员和一个 Controller-capable（`combined`/`controller`）成员；
-两者可以是同一台 Combined 节点。缺少任一幸存锚点时，剧本会在退群、注销或停服前失败。
-剧本先在目标服务尚未被停服前通过幸存成员执行 `remove-controller` 摘除目标的 KRaft Voter 条目（多成员时严格串行，支持将双 Voter 缩容为单 Voter；若集群中同时存在已死节点与存活待缩容节点，必须先退役已死节点以恢复 Quorum 可写），成功后再注销监控、停止本机服务，最后通过幸存成员执行 `unregister` 注销 Broker 注册并清理本机数据。
-元数据操作委派给幸存成员，因此对已经死亡、无法连接的目标节点同样适用——这也是 [替换故障节点](/docs/kafka/admin#替换故障节点) 的第一步。
-Voter 摘除与 Broker 注销均采用失败关闭（fail-closed）策略，仅容忍目标已不在 Voter 列表或已未注册（`no longer registered` / `IdNotRegisteredException`）的幂等重入场景；真实运行后仍应检查现场 Quorum、Broker 注册和副本健康。
+- **缩容** 前迁走全部副本，包括内部 Topic。任何残留分配都会阻止退役。
+- **替换** 前隔离旧主机，保留副本分配。每个受影响的分区都必须另有一个在线的同步副本。无法访问的旧机不会被清理，不能让它重新上线。
 
-退役自动化不等于免除规划：缩容后剩余 Controller 应保持奇数并构成多数派，剩余 Broker 数不能低于现有 Topic 的最大 RF；若被退役 Broker 仍持有 Partition 副本，剧本会打印警告——计划内缩容应当先完成 Reassignment 排空。
+若目标是 Voter，先在幸存成员上执行 `remove-controller`。随后停止目标服务，注销 Broker，再清理监控和运行文件，最后按策略处理数据与软件包。执行后核对 Quorum、Broker 注册和 ISR。参见 [缩容集群](/docs/kafka/admin#缩容集群) 与 [替换故障节点](/docs/kafka/admin#替换故障节点)。
 
 
 --------

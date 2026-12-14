@@ -1,7 +1,7 @@
 ---
 title: 集群配置
 weight: 4981
-description: 根据场景选择单节点或三节点 VAULT 集群，配置 VIP 高可用入口与服务域名解析。
+description: 根据场景选择单节点或三节点 VAULT 集群，选择本地 HAProxy 或 L2 VIP 作为访问入口。
 icon: fa-solid fa-code
 module: [VAULT]
 categories: [参考]
@@ -10,14 +10,14 @@ categories: [参考]
 在部署 VAULT 之前，你需要在 [配置清单](/docs/setup/config) 中定义固定名称的 `vault` 分组。VAULT 没有 profile 一类的模式参数，**集群模式完全由 `vault` 分组的成员数推导**：
 
 - [单节点](#单节点)：没有高可用，适用于开发、测试、演示与沙箱
-- [三节点](#三节点)：可以容忍一个成员故障，配合 L2 VIP 提供高可用入口，适用于生产环境
+- [三节点](#三节点)：可以容忍一个成员故障，可使用本地代理或 L2 VIP，适用于生产环境
 - [两节点](#两节点)：可以运行，但没有容错能力，按单节点对待
 
 | 成员数 | 仲裁数 | 容忍故障数 | 模式 | 服务入口 |
 |:----|:----|:------|:-----|:-----|
 | 1 | 1 | 0 | 实验 | `vault.pigsty` 指向该成员 |
 | 2 | 2 | 0 | 警告 | 任意一个成员故障都会失去仲裁 |
-| 3 | 2 | 1 | 生产 | `vault.pigsty` 指向 VIP，由持有 VIP 的成员应答 |
+| 3 | 2 | 1 | 生产 | 本机代理选择 active 成员，或通过 VIP 访问 |
 {.full-width .wide}
 
 VAULT 使用 OpenBao 内置的 Raft 存储，同一时刻只有一个 **active** 成员处理写请求，其余成员为 **standby**，会把收到的请求转发给 active 成员。
@@ -43,7 +43,17 @@ vault: { hosts: { 10.10.10.10: { vault_seq: 1 } }, vars: { vault_cluster: vault 
 
 ## 三节点
 
-三节点 VAULT 可以容忍一个成员故障。生产环境建议在 `vault` 分组上启用 NODE 模块的 L2 VIP，这样服务入口本身也具备高可用：
+三节点 VAULT 可以容忍一个成员故障。选择入口时，要考虑应用运行在哪些主机上。
+
+### 本地 HAProxy
+
+[**四节点示例**](/docs/conf/vault/) 在一个 INFRA 节点和三个 VAULT 成员上配置了 [`haproxy_services`](/docs/node/param/#haproxy_services)。每台主机都可通过 `https://127.0.0.1:18200` 访问当前的 active 成员，默认无需 VIP 或域名解析。`vault.yml` 负责部署 OpenBao，代理来自 NODE 配置，单独运行 `vault.yml` 不会创建这个入口。
+
+HAProxy 向各后端的 `8200` 端口发送 HTTPS 请求，校验 CA 和 `vault.pigsty`，只选择 `/v1/sys/health` 返回 `200` 的后端。代理透传客户端的 TLS 连接。每个成员的证书都包含 `127.0.0.1`。修改 `vault_domain`、`vault_port` 或成员地址后，请同步更新代理中的健康检查与后端列表，并 [**刷新本地代理**](/docs/vault/admin/#本地代理)。
+
+### L2 VIP
+
+没有本地代理的客户端可以通过服务域名访问 VIP。以下配置在 `vault` 分组上启用 NODE 模块的 L2 VIP。
 
 ```yaml
 vault:
@@ -83,8 +93,8 @@ OpenBao 监听所有地址（`0.0.0.0:8200`），因此启用 VIP 后不需要�
 
 启用 VIP 后，成员的服务端证书 SAN 中也会包含 VIP 地址。成员的 [`node_cluster`](/docs/node/param#node_cluster) 应当保持一致，否则 NODE 会为它们推导出不同的 VRRP 认证信息，导致 VIP 无法正常漂移。
 
-> [!TIP] 不启用 VIP 的三节点集群
-> 三节点集群也可以不启用 VIP：把 `vault.pigsty` 解析到其中一个成员，standby 收到的请求会被转发给 active 成员。
+> [!TIP] 直接连接一个成员
+> 如果既不使用本地代理，也不配置 VIP，可以把 `vault.pigsty` 解析到其中一个成员，standby 收到的请求会被转发给 active 成员。
 > 这样集群本身仍然可以容忍一个成员故障，但被域名指向的那个成员成为入口单点。
 
 
@@ -105,7 +115,7 @@ Raft 支持更多成员，但 VAULT 的设计目标与验收范围是 1 个或 3
 
 ## 服务域名
 
-所有客户端都应通过 [`vault_domain`](/docs/vault/param#vault_domain)（默认为 `vault.pigsty`）访问 VAULT，完整地址为：
+直连单个成员或通过 VIP 接入时，可以使用 [`vault_domain`](/docs/vault/param#vault_domain) 指定的域名。默认的服务地址为
 
 ```bash
 https://vault.pigsty:8200

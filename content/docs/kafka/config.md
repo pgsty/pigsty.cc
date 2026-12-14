@@ -145,7 +145,7 @@ Bootstrap-only 事实保存在每个集群成员节点上：
 - 所有成员都找不到 Manifest 副本而存储已格式化时，失败关闭并提示先在任一成员上恢复该文件；
 - 已格式化的 `scram` 集群在所有成员都没有 Secret 副本时同样失败关闭。
 
-Manifest 是集群的"出生证明"：首次 Commission 之后，成员关系以 Raft 现场状态为权威。此后在清单中新增的 Combined/Controller 节点会由剧本编排加入动态 Quorum（全新格式化 → Observer 追平 → `add-controller` 提升），退役则由 `kafka-rm.yml` 真子集选择完成（自动 `remove-controller` 与 Broker 注销），详见 [扩容集群](/docs/kafka/admin#扩容集群) 与 [缩容集群](/docs/kafka/admin#缩容集群)。
+首次投用后，成员关系以现场 Raft 状态为准。新增 Combined 或 Controller 时，新成员先以 Observer 追平，再提升为 Voter。移除成员时保留原清单，每次只退役一台。缩容先迁空副本，替换则先隔离旧机并指定 `kafka_replace=true`。详见 [缩容集群](/docs/kafka/admin#缩容集群)。
 
 
 --------
@@ -328,7 +328,9 @@ kafka_topics:
       cleanup.policy: delete
 ```
 
-资源收敛语义：Topic 创建幂等、Partition 只增加、只更新显式声明的配置；RF 变化会拒绝并提示 Reassignment。声明用户的密码、ACL 与给出的 Quota 字段会幂等收敛。移除 Topic/User 条目不会作为隐式删除流程。
+Topic 按需创建，分区只能增加，配置仅更新声明的键。RF 变化需显式迁移副本。从清单移除 Topic 条目不会删除 Topic。
+
+角色收敛声明用户的 SCRAM 密码，以及受支持资源上主机为 `*` 的 `ALLOW` 授权。先添加缺少的授权，再撤销多余的授权。**保留用户却省略 `acls` 等同于 `acls: []`，会撤销这些受管授权**。省略的 Quota 字段保持原值。从 `kafka_users` 中移除用户条目会停止管理该用户，已有凭据和授权仍在。
 
 安全模式在 Bootstrap 后不能通过普通剧本切换。内部凭据与证书可以使用 [受保护轮换](/docs/kafka/playbook#受保护轮换)，但 `plaintext` 到 `scram` 的在线迁移仍需未来的显式状态机。
 

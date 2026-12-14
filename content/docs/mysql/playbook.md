@@ -14,7 +14,7 @@ MYSQL 模块提供两个剧本：[`mysql.yml`](https://github.com/pgsty/pigsty/b
 
 ## `mysql.yml`
 
-对选中集群执行「检查 → 安装 → 引导 → 接入 → 业务对象 → 备份 → 监控」的完整收敛：
+完整执行顺序为检查 → 安装 → 引导 → 接入 → 业务对象 → 监控 → 备份 → 汇总。
 
 ```bash
 ./mysql.yml -l my-test --check     # 预检：校验声明与现场，不做变更
@@ -24,11 +24,12 @@ MYSQL 模块提供两个剧本：[`mysql.yml`](https://github.com/pgsty/pigsty/b
 
 使用约定：
 
-- **默认要求整簇选择，局部阶段支持单节点 `-l`**：完整运行或涉及引导、配置、集群拓扑协调时，`-l` 必须选中该集群的全部成员（防止拓扑分歧）；但单成员独立阶段 `-t mysql_provision`（含 `mysql_db`、`mysql_user`，要求当前运行时 PRIMARY 在 `-l` 范围内）、`-t mysql_backup` 与 `-t mysql_monitor` 允许仅针对部分存活成员执行；
+- 完整部署、引导和配置变更要选中集群的全部成员。`mysql_provision`（含 `mysql_db`、`mysql_user`、`mysql_platform_user`）允许限制到部分成员，实际执行时必须包含当前 PRIMARY。`mysql_backup`、`mysql_monitor`（别名 `monitor`）、`mysql_exporter` 也可单独选择成员。仅使用 `mysql_register`、`register` 或 `add_metrics` 时，剧本按清单校验身份并在 INFRA 更新监控目标，不登录 MySQL 节点。
+- 只在部分成员上刷新备份时，请使用 `-t mysql_backup`。若直接指定 `mysql_backup_install`、`mysql_backup_config`、`mysql_backup_timer` 或 `mysql_backup_init` 等子标签，范围检查仍要求选中整个集群。
 - **内置故障自愈**：对完整三节点执行 `mysql.yml` 时，若三台均可达且全部处于 `OFFLINE`（如机房断电恢复或停服保数据后重启），剧本会自动在最高 GTID 成员上以 `force: false` 执行 `rebootClusterFromCompleteOutage` 重建仲裁；若某台死机节点已用同 IP 新机重装替换，剧本会自动执行 `rescan` 清理陈旧成员注册并通过 Clone 重建入组；
-- **幂等**：现场已符合声明时重跑为 `changed=0`，秒级完成；AdminAPI 成员操作（rejoin/Clone）之后的下一次运行可能出现一次收敛性 `changed`（复制种子钉回声明值），属预期行为；
-- **check 模式**：对全新节点只能预演到软件包安装（后续步骤依赖已安装的现场），对已部署集群可完整预演；
-- 首次三节点部署约 2 分钟：证书签发 → 配置初始化 → AdminAPI 建群 → 两个从库 Clone → 每成员 Router 引导 → 业务对象 → 初始基线备份与监控注册。
+- 集群已经收敛时，重跑通常为 `changed=0`。AdminAPI 执行 rejoin 或 Clone 后，下一次运行可能需要将复制种子地址恢复为清单值。
+- 新节点的 `--check` 到软件包预览为止。已部署节点会读取现场状态，HA 还会查询在线成员角色。建群、重入、Clone、实际的对象置备与初始备份只在正式执行时进行。
+- 初次部署三节点集群时，先签发证书并初始化，再由 AdminAPI 建群、Clone 两个从库并在各成员引导 Router。随后置备业务对象、注册监控并创建初始全备。
 
 
 --------
@@ -48,8 +49,8 @@ mysql
 ├── mysql_access
 │   └── mysql_router  # 在 HA 成员上引导并校验 Router（mysql_router_bootstrap / mysql_router_launch / mysql_router_verify）
 ├── mysql_provision   # 完整收敛平台身份、业务库与用户（mysql_db / mysql_user / mysql_platform_user 为整个阶段的别名）
-├── mysql_backup      # 安装脚本、渲染单元、启用定时器并完成首次基线备份（mysql_backup_install/config/timer/init）
 ├── mysql_monitor     # 配置 Exporter（mysql_exporter）并注册监控 Target（mysql_register / register / add_metrics；别名 monitor）
+├── mysql_backup      # 安装脚本、渲染单元、启用定时器并完成首次基线备份（mysql_backup_install/config/timer/init）
 └── mysql_done        # 输出实例与接入地址摘要
 ```
 
@@ -61,6 +62,7 @@ mysql
 ./mysql.yml -l my-test -t mysql_user         # 与 -t mysql_provision 等价（别名，不是仅收敛用户的独立子集）
 ./mysql.yml -l my-test -t mysql_backup       # 只收敛备份脚本、定时器与初始备份
 ./mysql.yml -l my-test -t mysql_monitor      # 只收敛 Exporter 与监控注册
+./mysql.yml -l 10.10.10.12 -t register      # 仅从清单刷新该成员在 INFRA 上的监控目标
 ```
 
 参数与配置变更建议执行完整剧本（涉及滚动重启编排，见下节）。
@@ -87,7 +89,7 @@ mysql
 
 | 拒绝场景 | 说明 |
 |:---|:---|
-| 部分成员选择 | 引导、配置与集群阶段必须选中全部成员（仅 `mysql_provision`、`mysql_db`、`mysql_user`、`mysql_backup`、`mysql_monitor` 例外） |
+| 部分成员选择 | 涉及引导、配置和集群协调时要求全体成员。仅本页列出的对象置备、备份、监控与注册标签允许局部执行 |
 | 非法拓扑 | 成员数只能是 1 或 3，`mysql_seq` 必须连续 |
 | 平台不支持 | 架构/系统不在支持矩阵（如 Ubuntu ARM64） |
 | 占位或非法密码 | `CHANGE_ME` 前缀未替换，或 `mysql_monitor_password` 含 `%(...)s` INI 插值 |
@@ -143,7 +145,7 @@ mysql
 - **单成员优雅摘除（自动切主）**：通过存活成员远程执行 AdminAPI，要求目标成员当前 `ONLINE` 且 `mysql_rm_data=true`；若目标恰好是当前 `PRIMARY`，脚本会先自动调用 `setPrimaryInstance()` 将主库移交给存活成员，再执行 `removeInstance(..., {force: false, timeout: 60})` 并清理目标机本地数据与服务；
 - **整集群停服保数据**：仅在选中完整集群时支持 `-e mysql_rm_data=false`（停服并摘除监控，不写任何退役锁文件）；此后随时执行 `./mysql.yml -l <cluster>` 即可重新拉起服务并自动完成仲裁恢复。
 
-预览模式（`--check`）会完整校验护栏并展示将要发生的动作而不触碰现场。
+`--check` 可检查目标、移除开关和适用的存储归属条件。它不执行 AdminAPI 摘除、切主或实际停服。正式移除单个 HA 成员前仍需确认目标 `ONLINE`，并核对剩余成员、备份与切换影响。
 
 
 --------

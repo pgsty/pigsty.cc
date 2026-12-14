@@ -45,6 +45,8 @@ ansible-playbook -i conf/demo/mysql.yml mysql.yml -l my-test --check
 
 ## 配置解读
 
+模板设置 `repo_enabled: false` 和 `node_repo_modules: node,infra,pgsql,mysql`，所有节点直接从上游仓库安装。切换到本地仓库时，保留 `pgsql` 以满足默认包清单的依赖，并用 `mysql` 源缓存 MySQL 软件包。详见 [选择软件源](/docs/mysql/config/#选择软件源)。
+
 - MySQL 服务端、客户端、Shell、Router 与 XtraBackup 固定为 8.4 平台；默认数据目录为 `mysql_data: /data/mysql`（同时承载 binlog 与临时目录）。
 - 单节点使用 `3306`；三节点还使用 Group Replication `33061`，并在每个成员提供 Router RW `6446` 与 RO `6447`。可在 `my-test` 节点集群启用二层 VIP（`vip_enabled`、`vip_address`、`vip_vrid`），对外提供统一的 `<vip>:6446`（读写）与 `<vip>:6447`（只读）路由入口，VIP 会自动写入节点 TLS 证书 SAN。
 - 当三节点声明成员全部可达时，常规 `mysql.yml` 收敛支持两类确定性自动恢复：同地址替换的新节点自动清理残留注册并 Clone 回集群，以及全集群掉线重启后通过 AdminAPI（`rebootClusterFromCompleteOutage`）从位点最新的成员安全重引导。若有成员不可达则停止自动恢复，交由人工裁决。

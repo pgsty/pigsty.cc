@@ -202,7 +202,8 @@ cd /opt/maybe
 make up        # 启动 Maybe
 make run       # 前台启动并查看日志
 make restart   # 重启容器
-make down      # 停止容器
+make stop      # 停止服务，保留容器
+make down      # 停止服务并移除容器和网络
 make status    # 查看容器状态
 make log       # 跟随日志
 make health    # 检查 Rails /up 健康端点

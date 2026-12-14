@@ -13,7 +13,7 @@ KAFKA 模块共有 **19** 项 CMDB 公开参数，分为两组：
 - [**`KAFKA`**](#参数概览)：16 项集群部署与配置参数，拓扑、Listener、安全实现、存储子目录、复制安全与 Exporter 放置等细节由角色统一推导，不能作为额外持久变量覆盖
 - [**`KAFKA_REMOVE`**](#移除参数)：3 项集群与成员下线参数（`kafka_safeguard`、`kafka_rm_data`、`kafka_rm_pkg`），可在 `pigsty.yml` 中配置，也可在执行 `kafka-rm.yml` 时通过 `-e` 覆盖
 
-此外还有若干一次性 [临时受保护运维变量](#临时受保护运维变量)（滚动重启、凭据/证书轮换），仅通过命令行 `-e` 传入。
+滚动重启、凭据与证书轮换、故障替换使用 [临时受保护运维变量](#临时受保护运维变量)，通过命令行 `-e` 传入。
 
 
 --------
@@ -47,7 +47,7 @@ KAFKA 模块共有 **19** 项 CMDB 公开参数，分为两组：
 | 参数                                      | 类型     | 层级      | 默认值     | 说明                          |
 |:----------------------------------------|:-------|:-------:|:--------|:----------------------------|
 | [`kafka_safeguard`](#kafka_safeguard)   | `bool` | `G/C/A` | `false` | 防止误删运行中的 Kafka 集群           |
-| [`kafka_rm_data`](#kafka_rm_data)       | `bool` | `G/C/A` | `true`  | 移除时是否删除数据目录与 `/etc/kafka` 状态 |
+| [`kafka_rm_data`](#kafka_rm_data) | `bool` | `G/C/A` | `null` | 整组默认删除，单成员默认保留 |
 | [`kafka_rm_pkg`](#kafka_rm_pkg)         | `bool` | `G/C/A` | `false` | 移除时是否卸载 `kafka-stack` 软件包    |
 {.full-width .wide .expand}
 
@@ -128,7 +128,7 @@ kafka_cluster_id: MkU3OEVBNTcwNTJENDM2Qk
 kafka_data: /data/kafka
 ```
 
-角色固定派生 `${kafka_data}/data` 与 `${kafka_data}/metadata`。该路径必须是专用绝对路径，不能是 `/`、`/data`、`/var`、`/etc`、`/opt`、`/usr`、`/home`、`/root` 或 `/pg`。[`kafka-rm.yml`](/docs/kafka/playbook#集群下线) 默认会删除整个根目录，因此不要混放其他服务或业务文件。
+角色固定派生 `${kafka_data}/data` 与 `${kafka_data}/metadata`。该路径必须是专用绝对路径，不能是 `/`、`/data`、`/var`、`/etc`、`/opt`、`/usr`、`/home`、`/root` 或 `/pg`。 不要在此混放其他文件。清理规则见 [`kafka_rm_data`](#kafka_rm_data)。
 
 
 ### `kafka_heap_opts`
@@ -280,7 +280,7 @@ kafka_users:
 - 操作为 `Read`、`Write`、`Create`、`Delete`、`Alter`、`Describe`、`ClusterAction`、`DescribeConfigs`、`AlterConfigs`、`IdempotentWrite`；
 - Quota 键为 `producer_byte_rate`、`consumer_byte_rate`、`request_percentage`、`controller_mutation_rate`。
 
-角色为声明用户收敛 SCRAM 密码、完整 ACL 集合与显式给出的 Quota 字段。移除用户条目不会隐式删除 Principal 或凭据；删除/撤权需要独立受审操作。
+角色收敛声明用户的 SCRAM 密码，以及受支持资源上主机为 `*` 的 `ALLOW` 授权。先添加缺少的授权，再撤销多余的授权。**保留用户却省略 `acls` 等同于 `acls: []`，会撤销这些受管授权**。省略的 Quota 字段保持原值。从 `kafka_users` 中移除用户条目会停止管理该用户，已有凭据和授权仍在。
 
 
 ### `kafka_topics`
@@ -298,7 +298,7 @@ kafka_topics:
       retention.ms: 604800000
 ```
 
-资源声明校验会检查 `name` 唯一，且要求 `replication_factor` 不低于其有效 `min.insync.replicas`（Topic `config` 中的声明，否则为集群冻结默认值）；Partition 数与 RF 上下界（至少为 1、RF 不超过当前 Broker 数）由 Kafka 在创建时判定，这类错误会在资源收敛阶段暴露，而不是在 `--check` 阶段。收敛语义是：
+预检（包括 `--check`）检查名称唯一性，要求分区数、RF 与 minISR 都是正整数，且 `minISR ≤ RF ≤ Broker 数`。minISR 优先读取 Topic 的 `config`，省略时沿用集群冻结值。多副本 Topic 若 `minISR = RF`，声明可以通过，但滚动重启会被阻止。实际执行时还会检查现有 Topic。
 
 - Topic 不存在时幂等创建；
 - Partition 只允许增加，减少会失败；
@@ -321,7 +321,7 @@ kafka_topics:
 
 ### `kafka_rm_data`
 
-仅供 `kafka-rm.yml` 使用，层级 `G/C/A`，默认 `true`。启用时删除整个 `kafka_data` 和 `/etc/kafka`；后者包含 Manifest、凭据副本及重新接管保留存储所需的恢复状态。设为 `false` 会同时保留这两处，但仍会注销监控目标、停止服务并删除运行时集成配置。
+仅供 `kafka-rm.yml` 使用，层级 `G/C/A`，默认 `null`。整组下线默认删除，单成员缩容默认保留。`false` 同时保留数据和 `/etc/kafka` 恢复文件（包括 Manifest 和凭据副本）。`true` 允许清理经核验的存储和恢复文件，挂载点仅清理其下的 `data`、`metadata`。故障替换禁止清盘。详见 [集群下线](/docs/kafka/playbook#集群下线)。
 
 
 ### `kafka_rm_pkg`
@@ -340,6 +340,7 @@ kafka_topics:
 | 门控滚动重启 | `kafka.yml` | `kafka_restart=true`（集群级 extra-var 或单主机变量）                        | 完整集群；经 Quorum 与 minISR 前后置门禁逐节点滚动（如升级包后） |
 | 轮换内部凭据 | `kafka.yml` | `kafka_rotate_credentials=true`、`kafka_rotate_confirm=<cluster>`  | 健康、全员已格式化且无未完成旧轮换的 `scram` 集群          |
 | 轮换证书   | `kafka.yml` | `kafka_rotate_certificates=true`、`kafka_rotate_confirm=<cluster>` | 健康、全员已格式化的 `scram` 集群                   |
+| 故障替换 | `kafka-rm.yml` | `kafka_replace=true` | 仅一个成员，保留数据和软件包，每个受影响分区都有其他在线 ISR |
 {.full-width .wide .expand}
 
 两种轮换动作互斥，且必须以精确完整集群为目标。命令与完整语义见 [预置剧本](/docs/kafka/playbook)。

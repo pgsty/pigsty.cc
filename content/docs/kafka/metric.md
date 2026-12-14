@@ -235,35 +235,37 @@ JMX 配置采用白名单，只导出 JVM 基线和有界的 Broker、复制、�
 
 ## Recording Rule 指标
 
+下表的 19 个指标名链接到相应的规则表达式。Offset 速率先对每个分区的样本求 `deriv`，将负值截为 0，再取多个 Exporter 报告的最大值，最后按 Topic 或 Consumer Group 汇总。Lag 也先将负值截为 0，再去重求和。
+
 ### Offset 进展
 
 | 指标                              |      聚合层级      | 窗口  | 含义                                   |
 |:--------------------------------|:--------------:|:---:|:-------------------------------------|
-| `kafka:topic:msg_rate1m`        |     Topic      | 1m  | Exporter 间去重后的 Current Offset 正向增长速率 |
-| `kafka:topic:msg_rate5m`        |     Topic      | 5m  | Exporter 间去重后的 Current Offset 正向增长速率 |
-| `kafka:cls:msg_rate1m`          |      逻辑集群      | 1m  | Exporter 间去重后的消息追加速率                 |
-| `kafka:cls:msg_rate5m`          |      逻辑集群      | 5m  | Exporter 间去重后的消息追加速率                 |
-| `kafka:csg_topic:commit_rate5m` |  Group/Topic   | 5m  | Commit Offset 正向增长速率                 |
-| `kafka:csg_topic:lag`           |  Group/Topic   | 当前值 | Partition Lag 去重后汇总                  |
-| `kafka:csg:lag`                 | Consumer Group | 当前值 | Group 跨 Topic 总 Lag                  |
-| `kafka:cls:lag`                 |      逻辑集群      | 当前值 | 集群跨 Consumer Group 总 Lag             |
+| [`kafka:topic:msg_rate1m`](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/victoria/rules/kafka.yml#L18)        |     Topic      | 1m  | Exporter 间去重后的 Current Offset 正向增长速率 |
+| [`kafka:topic:msg_rate5m`](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/victoria/rules/kafka.yml#L23)        |     Topic      | 5m  | Exporter 间去重后的 Current Offset 正向增长速率 |
+| [`kafka:cls:msg_rate1m`](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/victoria/rules/kafka.yml#L28)          |      逻辑集群      | 1m  | Exporter 间去重后的消息追加速率                 |
+| [`kafka:cls:msg_rate5m`](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/victoria/rules/kafka.yml#L30)          |      逻辑集群      | 5m  | Exporter 间去重后的消息追加速率                 |
+| [`kafka:csg_topic:commit_rate5m`](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/victoria/rules/kafka.yml#L35) |  Group/Topic   | 5m  | Commit Offset 正向增长速率                 |
+| [`kafka:csg_topic:lag`](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/victoria/rules/kafka.yml#L40)           |  Group/Topic   | 当前值 | Partition Lag 去重后汇总                  |
+| [`kafka:csg:lag`](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/victoria/rules/kafka.yml#L45)                 | Consumer Group | 当前值 | Group 跨 Topic 总 Lag                  |
+| [`kafka:cls:lag`](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/victoria/rules/kafka.yml#L47)                 |      逻辑集群      | 当前值 | 集群跨 Consumer Group 总 Lag             |
 {.full-width .wide .expand}
 
 ### JVM 与 Broker
 
 | 指标                                      | 含义                               |
 |:----------------------------------------|:---------------------------------|
-| `kafka:ins:jvm_heap_used_ratio`         | Heap Used / Heap Max             |
-| `kafka:ins:jvm_cpu_cores`               | 5 分钟 JVM CPU Core 消耗             |
-| `kafka:ins:load`                        | 实例最忙请求线程池的饱和度                    |
-| `kafka:cls:load`                        | 集群实例平均负载                         |
-| `kafka:ins:jvm_gc_time_rate5m`          | 5 分钟 GC 时间速率                     |
-| `kafka:ins:messages_in_rate5m`          | 5 分钟 Broker 消息接收速率               |
-| `kafka:ins:bytes_in_rate5m`             | 5 分钟 Broker 客户端入站字节速率            |
-| `kafka:ins:bytes_out_rate5m`            | 5 分钟 Broker 客户端出站字节速率            |
-| `kafka:ins:request_error_rate5m`        | 5 分钟非 `NONE` 请求错误速率              |
-| `kafka:cls:under_replicated_partitions` | 集群 Under Replicated Partition 总数 |
-| `kafka:cls:offline_partitions`          | 集群 Offline Partition 数           |
+| [`kafka:ins:jvm_heap_used_ratio`](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/victoria/rules/kafka.yml#L56)         | Heap Used / Heap Max             |
+| [`kafka:ins:jvm_cpu_cores`](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/victoria/rules/kafka.yml#L64)               | 5 分钟 JVM CPU Core 消耗             |
+| [`kafka:ins:load`](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/victoria/rules/kafka.yml#L70) | 1 减去请求处理线程和网络处理线程的最小空闲比，结果限制在 0 到 1。 |
+| [`kafka:cls:load`](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/victoria/rules/kafka.yml#L77)                        | 集群实例平均负载                         |
+| [`kafka:ins:jvm_gc_time_rate5m`](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/victoria/rules/kafka.yml#L80)          | 5 分钟 GC 时间速率                     |
+| [`kafka:ins:messages_in_rate5m`](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/victoria/rules/kafka.yml#L83)          | 5 分钟 Broker 消息接收速率               |
+| [`kafka:ins:bytes_in_rate5m`](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/victoria/rules/kafka.yml#L86)             | 5 分钟 Broker 客户端入站字节速率            |
+| [`kafka:ins:bytes_out_rate5m`](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/victoria/rules/kafka.yml#L89)            | 5 分钟 Broker 客户端出站字节速率            |
+| [`kafka:ins:request_error_rate5m`](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/victoria/rules/kafka.yml#L92)        | 5 分钟非 `NONE` 请求错误速率              |
+| [`kafka:cls:under_replicated_partitions`](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/victoria/rules/kafka.yml#L97) | 集群 Under Replicated Partition 总数 |
+| [`kafka:cls:offline_partitions`](https://github.com/pgsty/pigsty/blob/c55b8c41feb6428d8d37573f8b9a07a60fc1725e/files/victoria/rules/kafka.yml#L102) | 控制器报告的离线分区数取集群最大值。 |
 {.full-width .wide .expand}
 
 

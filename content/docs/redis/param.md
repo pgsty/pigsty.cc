@@ -181,7 +181,7 @@ Redis 使用的主数据目录，默认为 `/data/redis`。
 
 是否启用 Redis 监控组件 Redis Exporter？
 
-默认启用，在每个 Redis 节点上部署一个，默认监听 [`redis_exporter_port`](#redis_exporter_port) `9121` 端口。所有本节点上 Redis 实例的监控指标都由它负责抓取。
+默认值为 `true`，在每个 Redis 节点上部署一个，默认监听 [`redis_exporter_port`](#redis_exporter_port) `9121` 端口。所有本节点上 Redis 实例的监控指标都由它负责抓取。
 
 将此参数设为 `false` 时，`roles/redis/tasks/exporter.yml` 仍会渲染配置文件，但会跳过 `redis_exporter` systemd 服务的启动步骤（`redis_exporter_launch` 任务带有 `when: redis_exporter_enabled|bool` 判断），可用于在节点上保留手工配置的 exporter。
 `redis_register` 仍会写入该节点的 VictoriaMetrics 文件发现目标；如果没有自行提供同端口的 Exporter，应同时处理该监控目标，避免持续抓取失败。

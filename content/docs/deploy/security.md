@@ -23,7 +23,7 @@ Pigsty 默认配置面向受信内网中的开发、测试和演示。生产部�
 - `pigsty.yml` 与其他 inventory：通常包含系统和业务凭据；
 - `files/pki/ca/ca.key`：可以签发受部署信任的证书；
 - `files/pki/vault/`（启用 VAULT 模块时，目录权限 `0700`）：包含 `unseal.key`、`init.json`、`backup.token`、快照与服务器私钥；
-- 管理用户 SSH 私钥：默认可以在纳管节点上执行 `sudo`（自 v4.7.0 起 `node_admin_ssh_exchange` 默认为 `false`，不再自动在普通节点间分发管理员私钥互信）；
+- 管理员 SSH 私钥。管理员默认可在纳管节点上执行 `sudo`。自 v4.7.0 起，[`node_admin_ssh_exchange`](/docs/node/param/#node_admin_ssh_exchange) 默认为 `false`。启用后，参与节点只交换管理员的 **公钥**，私钥留在各自节点上。
 - 客户端证书私钥与备份加密密钥；
 - 自动化过程中生成的 `/pg/tmp/pg-user-*.sql`。
 

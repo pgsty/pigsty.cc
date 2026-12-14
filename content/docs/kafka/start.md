@@ -456,14 +456,21 @@ Partition 不能减少。`replication_factor` 与现场不一致时，角色会�
 
 ### 应用变更
 
-无论修改静态参数还是动态资源，都运行完整状态机：
+修改静态参数或同时调整静态配置与动态资源时，对完整集群运行剧本。
 
 ```bash
 ./kafka.yml --check -l kf-main
 ./kafka.yml -l kf-main
 ```
 
-不要只运行 `-t kafka_config`。角色会自动判断：静态变化执行严格逐节点滚动；只修改 Topic/User 等动态资源时不重启 Kafka。
+角色会为静态变化安排逐节点滚动，不要单独运行 `-t kafka_config`。如果只调整已投用集群上的 Topic、用户、ACL 或配额，可用下面的命令。先检查 `kafka_users`，保留用户却省略 `acls` 会撤销该用户受管的授权。
+
+```bash
+./kafka.yml -l kf-main -t kafka_provision --check
+./kafka.yml -l kf-main -t kafka_provision
+```
+
+此入口不重启 Kafka。预检校验声明，实际执行还会比对在线 Topic 的分区数与 RF。详见 [资源收敛与监控注册](/docs/kafka/playbook)。
 
 以下键属于角色自身，不能放入 `kafka_parameters`：
 

@@ -174,6 +174,8 @@ Patroni 使用 [`pg_etcd_password`](/docs/pgsql/param#pg_etcd_password) 作为�
 ./etcd.yml -t etcd_conf                                      # 仅刷新 /etc/etcd/etcd.conf、etcd.pass、etcd.service 与 /etc/profile.d/etcdctl.sh
 ```
 
+`env_etcd` 在独立的 INFRA 节点上更新 `/etc/profile.d/etcdctl.sh`，在同时属于 `etcd` 组的节点上保留已有文件。同机部署时用 `etcd_conf` 刷新成员端点、证书路径和认证环境。若新登录后出现 `etcdserver: user name is empty`，先核对成员身份与文件读取权限，在该成员上重跑 `etcd_conf` 并重新登录。`env_patroni` 负责更新 `/infra/conf/patronictl.yml`。
+
 **刷新 INFRA 节点客户端配置**：
 
 ```bash
@@ -201,109 +203,42 @@ Patroni 使用 [`pg_etcd_password`](/docs/pgsql/param#pg_etcd_password) 作为�
 
 ## 添加成员
 
-ETCD 参考: [添加成员](https://etcd.io/docs/v3.6/op-guide/runtime-configuration/#add-a-new-member)
+每次只扩一个节点。先确认现有投票成员健康，新节点已完成 [NODE 初始化](/docs/node/) 且目标数据目录为空。在 `etcd` 组中加入本次扩容的 IP，分配唯一的 `etcd_seq`。不要提前把尚未加入的其他新节点列入本次清单。剧本根据组内成员生成 `initial-cluster`。
 
 ### 推荐方式：使用便捷脚本
 
-使用 `bin/etcd-add` 脚本是向现有 etcd 集群添加新成员的 **推荐方式**：
+`bin/etcd-add` 校验目标并使用 `etcd_init=existing` 调用剧本。默认的 `etcd_learner: false` 会直接添加投票成员。若要先同步数据、再改变仲裁成员数，使用下面的分步流程。两种方式任选其一。
 
 ```bash
-# 首先在配置清单中添加新成员定义，然后执行：
-bin/etcd-add <ip>              # 添加单个新成员
-bin/etcd-add <ip1> <ip2> ...   # 添加多个新成员
+bin/etcd-add 10.10.10.11
 ```
-
-脚本会自动完成以下操作：
-- 验证 IP 地址有效性
-- 执行 `etcd.yml` 剧本（自动设置 `etcd_init=existing`）
-- 提供安全警告和倒计时
-- 操作完成后提示配置刷新命令
 
 ### 手动方式：分步操作
 
-向现有的 etcd 集群添加新成员需要以下步骤：
-
-1. **更新配置清单**：将新实例添加到 `etcd` 组
-2. **通知集群**：执行 `etcdctl member add` 命令（可选，剧本会自动执行）
-3. **初始化新成员**：使用 `etcd_init=existing` 参数运行剧本
-4. **提升成员**：将学习者提升为正式成员（可选，使用 `etcd_learner=true` 时需要）
-5. **重载配置**：更新所有客户端的 etcd 端点引用
+以下示例在管理节点将 `10.10.10.11` 作为学习者加入。`etcd_member` 任务会执行 `etcdctl member add --learner=true`，不用另行添加。先确认只有新节点被选中。
 
 ```bash
-# 配置清单更新后，初始化新成员
-./etcd.yml -l <new_ins_ip> -e etcd_init=existing
-
-# 如果使用 learner 模式，需要手动提升
-etcdctl member promote <new_ins_server_id>
+./etcd.yml -i pigsty.yml -l 10.10.10.11 -e etcd_init=existing -e etcd_learner=true --list-hosts --list-tasks
+./etcd.yml -i pigsty.yml -l 10.10.10.11 -e etcd_init=existing -e etcd_learner=true
 ```
 
-> [!WARNING] 重要
-> 添加新成员时必须使用 `etcd_init=existing` 参数，否则新实例会尝试创建新集群而非加入现有集群。
+在已配置 [客户端环境](#环境变量) 的现有投票成员上执行 `etcdctl member list -w table`。按名称和 Peer URL 核对新成员，记录它的十六进制 ID。确认它已启动、`IS LEARNER` 为 `true`，并在监控中检查该成员的 `etcd_server_has_leader` 为 1、`etcd_server_proposals_applied_total` 正在追平 Leader。新目标的首条采样可能稍有延迟。
 
-> [!DETAILS]- 详细步骤：向 etcd 集群添加成员
-> 下面是具体操作的详细细节，让我们从一个单实例 etcd 集群开始：
->
-> ```yaml
-> etcd:
->   hosts:
->     10.10.10.10: { etcd_seq: 1 } # <--- 集群中原本存在的唯一实例
->     10.10.10.11: { etcd_seq: 2 } # <--- 将此新成员定义添加到清单中
->   vars: { etcd_cluster: etcd }
-> ```
->
-> 使用便捷脚本添加新成员（推荐）：
->
-> ```bash
-> $ bin/etcd-add 10.10.10.11
-> ```
->
-> 或者手动操作。首先使用 `etcdctl member add` 向现有 etcd 集群宣告新的学习者实例 `etcd-2` 即将到来：
->
-> ```bash
-> $ etcdctl member add etcd-2 --learner=true --peer-urls=https://10.10.10.11:2380
-> Member 33631ba6ced84cf8 added to cluster 6646fbcf5debc68f
->
-> ETCD_NAME="etcd-2"
-> ETCD_INITIAL_CLUSTER="etcd-2=https://10.10.10.11:2380,etcd-1=https://10.10.10.10:2380"
-> ETCD_INITIAL_ADVERTISE_PEER_URLS="https://10.10.10.11:2380"
-> ETCD_INITIAL_CLUSTER_STATE="existing"
-> ```
->
-> 使用 `etcdctl member list`（或 `em list`）检查成员列表，我们可以看到一个 `unstarted` 新成员：
->
-> ```bash
-> 33631ba6ced84cf8, unstarted, , https://10.10.10.11:2380, , true       # 这里有一个未启动的新成员
-> 429ee12c7fbab5c1, started, etcd-1, https://10.10.10.10:2380, https://10.10.10.10:2379, false
-> ```
->
-> 接下来使用 `etcd.yml` 剧本初始化新的 etcd 实例 `etcd-2`，完成后，我们可以看到新成员已经启动：
->
-> ```bash
-> $ ./etcd.yml -l 10.10.10.11 -e etcd_init=existing    # 一定要添加 existing 参数
-> ...
-> 33631ba6ced84cf8, started, etcd-2, https://10.10.10.11:2380, https://10.10.10.11:2379, true
-> 429ee12c7fbab5c1, started, etcd-1, https://10.10.10.10:2380, https://10.10.10.10:2379, false
-> ```
->
-> 新成员初始化完成并稳定运行后，可以将新成员从学习者提升为追随者：
->
-> ```bash
-> $ etcdctl member promote 33631ba6ced84cf8   # 将学习者提升为追随者
-> Member 33631ba6ced84cf8 promoted in cluster 6646fbcf5debc68f
->
-> $ em list                # 再次检查，新成员已提升为正式成员
-> 33631ba6ced84cf8, started, etcd-2, https://10.10.10.11:2380, https://10.10.10.11:2379, false
-> 429ee12c7fbab5c1, started, etcd-1, https://10.10.10.10:2380, https://10.10.10.10:2379, false
-> ```
->
-> 新成员添加完成，请不要忘记 [重载配置](#重载配置)，让所有客户端也知道新成员的存在。
->
-> 重复以上步骤，可以添加更多成员。记住，生产环境中至少要使用 3 个成员。
+启用认证时，尚未提升的学习者可能拒绝部分请求，导致 `endpoint status --cluster` 失败。使用现有投票成员的端点执行提升。将 `<member-id>` 替换成已核对的十六进制 ID。若 etcd 报告学习者尚未同步，等待追平后再试。
+
+```bash
+etcdctl member promote '<member-id>'
+etcdctl member list -w table
+etcdctl endpoint health --cluster
+etcdctl endpoint status --cluster -w table
+```
+
+确认新成员的 `IS LEARNER` 已变为 `false`，所有端点健康且选出了同一位 Leader。直接添加投票成员时跳过 `member promote`，仍需完成这三项检查。随后按 [重载配置](#重载配置) 更新端点列表。
+
+从一个投票成员扩到三个时，经过两票阶段需要两票全部在线。先完成第三个成员的添加和提升，再安排滚动重启。另见 [etcd 运行时成员管理](https://etcd.io/docs/v3.6/op-guide/runtime-configuration/#add-a-new-member)。
 
 
-
-
-----------------
+--------
 
 ## 移除成员
 

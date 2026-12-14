@@ -105,6 +105,8 @@ etcd:
 ./infra.yml -t env_etcd,env_patroni                          # 刷新 INFRA 节点的 etcdctl 与 patronictl 配置
 ```
 
+INFRA 和 etcd 同机时，`env_etcd` 会保留现有的 `etcdctl.sh`。用 `etcd_conf` 更新成员的客户端环境，重新登录后验证。
+
 **更新 Patroni 的 etcd 端点引用**：
 
 ```bash

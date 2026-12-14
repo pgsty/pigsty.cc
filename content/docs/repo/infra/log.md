@@ -6,24 +6,32 @@ icon: fa-solid fa-clipboard-list
 categories: [参考]
 ---
 
-## 2026-12-12 {.update date="2026-12-12"}
-
-本地 APT 和 YUM 仓库已更新 12 个软件包，覆盖 amd64 和 arm64，共 24 个 DEB 和 24 个 RPM，待 CDN 发布。
+## 2026-12-14 {.update date="2026-12-14"}
 
 | 名称 | 旧版本 | 新版本 | 备注 |
 | :--- | :---: | :---: | :--- |
+| [barn](https://github.com/pgsty/barn/releases/tag/v1.7.0) | 1.6.0 | 1.7.0 | 恢复快照会覆盖虚拟机磁盘 |
 | [claude-code](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) | 2.1.345 | 2.1.346 |  |
-| [cli-proxy-api](https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.23) | 8.1.20 | 8.1.23 |  |
-| [codex](https://github.com/openai/codex/releases/tag/rust-v0.177.3) | 0.177.1 | 0.177.3 |  |
-| [grafana-victorialogs-ds](https://github.com/VictoriaMetrics/victorialogs-datasource/releases/tag/v0.36.1) | 0.36.0 | 0.36.1 | 修复连接测试和查询编辑器的错误提示泄露 VictoriaLogs 地址的问题 |
-| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.172.1) | 0.172.0 | 0.172.1 |  |
+| [cli-proxy-api](https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.25) | 8.1.20 | 8.1.25 | 请在 2027-01-01 前迁至 `/v8/management` |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.177.4) | 0.177.1 | 0.177.4 |  |
+| [grafana-victorialogs-ds](https://github.com/VictoriaMetrics/victorialogs-datasource/releases/tag/v0.36.1) | 0.36.0 | 0.36.1 | 报错不再泄露服务地址 |
+| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.172.2) | 0.172.0 | 0.172.2 |  |
 | [lego](https://github.com/go-acme/lego/releases/tag/v5.10.2) | 5.10.0 | 5.10.2 |  |
-| [opencode](https://github.com/anomalyco/opencode/releases/tag/v2.5.1) | 1.19.6 | 2.5.1 | `opencode serve` 改用 v2 API。健康检查请将 `/global/health` 改为带认证的 `GET /api/info`，并检查 `version` 字段 |
-| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.307) | 1.4.305 | 1.4.307 |  |
-| [pg-exporter](https://github.com/pgsty/pg_exporter/releases/tag/v1.8.0) | 1.7.2 | 1.8.0 | 升级时请合并新版采集器 YAML。备库无法确认流复制时 `pg_lag` 返回 `NaN`，`pg_seq_last_value` 改为 Gauge |
+| [magpie-cli](https://github.com/yetone/magpie-releases/releases/tag/v0.1.6157) | 0.1.5560 | 0.1.6157 |  |
+| [mtail](https://github.com/jaqx0r/mtail/releases/tag/v3.5.1) | 3.5.0 | 3.5.1 |  |
+| [opencode](https://github.com/anomalyco/opencode/releases/tag/v2.5.1) | 1.19.6 | 2.5.1 | 健康检查改用带认证的 `GET /api/info` |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.309) | 1.4.305 | 1.4.309 |  |
+| [pg-exporter](https://github.com/pgsty/pg_exporter/releases/tag/v1.8.0) | 1.7.2 | 1.8.0 | 合并新版采集器 YAML |
+| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.11.0) | 1.10.0 | 1.11.0 | 运行 `pgext schema` 并重建 [矩阵](https://github.com/pgsty/pgext/releases/tag/v1.11.0#upgrade-the-standalone-catalog) |
 | [pgstream](https://github.com/xataio/pgstream/releases/tag/v1.7.0) | 1.6.0 | 1.7.0 |  |
-| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.10.0) | 1.9.1 | 1.10.0 | `codemode.reachesTools` 现在返回空列表。扩展延迟注册工具时请使用 `pi.registerPendingNamespace()` |
-| [sow](https://github.com/pgsty/sow/releases/tag/v0.10.0) | 0.9.1 | 0.10.0 | 工作区沿用 v13。`sow create --pigsty --trim` 会原地删除可选包 |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.10.0) | 1.9.1 | 1.10.0 | 延迟注册工具改用 `pi.registerPendingNamespace()` |
+| [pig](https://github.com/pgsty/pig/releases/tag/v1.14.0) | 1.13.0 | 1.14.0 | `pig do` 的四个移除命令需 [确认](https://github.com/pgsty/pig/releases/tag/v1.14.0#upgrade-notes) |
+| [redis-exporter](https://github.com/oliver006/redis_exporter/releases/tag/v1.100.0) | 1.99.0 | 1.100.0 | 修复集群发现遇到无效 URL 时的崩溃 |
+| [sabiql](https://github.com/riii111/sabiql/releases/tag/v3.4.0) | 3.3.0 | 3.4.0 |  |
+| [sow](https://github.com/pgsty/sow/releases/tag/v0.10.0) | 0.9.1 | 0.10.0 | `--trim` 会原地删除可选包 |
+| [sub2api](https://github.com/Wei-Shaw/sub2api/releases/tag/v0.2.29) | 0.2.28 | 0.2.29 | 复核中转计费设置 |
+| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16) | 0.1.15 | 0.1.16 |  |
+| [uv](https://github.com/astral-sh/uv/releases/tag/0.13.15) | 0.13.14 | 0.13.15 |  |
 {.wide .expand}
 
 ## 2026-12-11 {.update date="2026-12-11"}

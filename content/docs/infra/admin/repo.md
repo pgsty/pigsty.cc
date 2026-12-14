@@ -83,6 +83,22 @@ sow create --pigsty --timeout 10m -- /www/pigsty
 
 不要把 `repo_complete` 当作空哨兵文件；它包含 SHA-256 校验内容。该文件存在表示 SOW 已完整发布本地仓库元数据，但不证明远端镜像、签名仓库或离线包已经同步完成。
 
+### 从目标节点验证仓库
+
+本地有软件包、仓库索引已生成、目标节点能下载，三项都需要验证。在使用本地源的节点上，按发行版检查一个索引。示例使用默认仓库名和管理地址，请替换为实际值。
+
+```bash
+repo=http://10.10.10.10/pigsty
+# RPM
+curl -fsS -o /dev/null -w '%{http_code}\n' "$repo/repodata/repomd.xml"
+# APT
+curl -fsS -o /dev/null -w '%{http_code}\n' "$repo/Packages.gz"
+```
+
+- **403**。在仓库节点用 `namei -l /www/pigsty/repodata/repomd.xml` 或 `namei -l /www/pigsty/Packages.gz` 逐级检查路径，尤其是 `/www` 指向的真实目录。Nginx 工作进程需要对每级目录有搜索权限、对文件有读取权限。检查 Nginx 错误日志和 SELinux 上下文。`bootstrap` 为新建的 `/data/nginx` 明确设置 `0755`，已存在的目录沿用原权限。
+- **404**。核对 `repo_home`、`repo_name` 与节点实际使用的地址，并确认对应的索引已生成。
+- **200 但仍报缺包**。在目标节点刷新缓存，核对系统、架构和实际启用的软件源。若仓库没有目标包，检查 `repo_modules`、`repo_packages` 和 `repo_extra_packages`。默认包清单需要 `pgsql` 源，即使部署目标只有 [VAULT](/docs/conf/vault/)、[对象存储](/docs/conf/minio/) 或 [MySQL](/docs/conf/mysql84/)。已有 `repo_complete` 时，按上文强制重建才能下载新增包。
+
 
 ----------------
 

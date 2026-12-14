@@ -82,7 +82,7 @@ categories: [参考]
 | [`node_hugepage_count`](#node_hugepage_count)     |   `int`    | `C` | 主机节点分配的 2MB 大页数量，优先级比比例更高               |
 | [`node_hugepage_ratio`](#node_hugepage_ratio)     |  `float`   | `C` | 主机节点分配的内存大页占总内存比例，0 默认禁用                |
 | [`node_overcommit_ratio`](#node_overcommit_ratio) |  `float`   | `C` | 节点内存允许的 OverCommit 超额比率 (50-100)，0 默认禁用 |
-| [`node_tune`](#node_tune)                         |   `enum`   | `C` | 节点调优配置文件：无，oltp,olap,crit,tiny          |
+| [`node_tune`](#node_tune-1)                         |   `enum`   | `C` | 节点调优配置文件：无，oltp,olap,crit,tiny          |
 | [`node_tuned_profile_dir`](#node_tuned_profile_dir) |  `path`  | `C` | tuned 配置文件目录，由发行版映射确定                 |
 | [`node_sysctl_params`](#node_sysctl_params)       |   `dict`   | `C` | 额外的 sysctl 配置参数，k:v 格式                  |
 {.full-width .wide .expand}
@@ -106,7 +106,7 @@ categories: [参考]
 | [`node_admin_uid`](#node_admin_uid)                   |   `int`    | `C` | 节点管理员用户的 uid 和 gid                       |
 | [`node_admin_username`](#node_admin_username)         | `username` | `C` | 节点管理员用户的名称，默认为 `dba`                     |
 | [`node_admin_sudo`](#node_admin_sudo)                 |   `enum`   | `C` | 管理员用户的 sudo 权限：nopass, all, limit        |
-| [`node_admin_ssh_exchange`](#node_admin_ssh_exchange) |   `bool`   | `C` | 是否在节点之间交换管理员 ssh 密钥                        |
+| [`node_admin_ssh_exchange`](#node_admin_ssh_exchange) |   `bool`   | `C` | 是否在节点之间交换管理员 SSH 公钥                        |
 | [`node_admin_pk_current`](#node_admin_pk_current)     |   `bool`   | `C` | 将当前用户的 ssh 公钥添加到管理员的 authorized_keys 中吗？ |
 | [`node_admin_pk_list`](#node_admin_pk_list)           | `string[]` | `C` | 要添加到管理员用户的 ssh 公钥                        |
 | [`node_aliases`](#node_aliases)                       |   `dict`   | `C/I` | 配置主机上的 Shell Alias 命令，KV 字典              |
@@ -244,7 +244,7 @@ node_id_from_pg: true             # 如果可行，是否借用 postgres 身份�
 
 该选项可为节点显式指定一个集群名称，通常在节点集群层次定义才有意义。使用默认空值将直接使用固定值 `nodes` 作为节点集群标识。
 
-如果启用了 [`node_id_from_pg`](#node_id_from_pg) 选项（默认启用），且 `node_cluster` 没有被显式指定，那么 [`node_cluster`](#node_cluster) 会尝试使用 `${pg_cluster}` 作为集群身份参数，如果集群没有定义 PGSQL 模块，那么会回归到默认值 `nodes`。
+默认启用 [`node_id_from_pg`](#node_id_from_pg)。当 `pg_cluster` 非空，且 `node_cluster` 未设置、为空字符串或为默认值 `nodes` 时，节点使用 `pg_cluster` 作为集群标识。其他自定义的 `node_cluster` 值会保留。
 
 
 
@@ -1489,11 +1489,12 @@ Vector 是 Pigsty 自 v4 起使用的日志收集代理，替代了之前版本�
 
 参数名称： `vector_clean`， 类型： `bool`， 层次：`G/A`
 
-是否在安装 Vector 时清除已有数据目录？默认值为： `false`。
+安装时是否先清理 Vector。默认 `false`，保留现有数据和配置。
 
-默认不会清理，当您选择清理时，Pigsty 会在部署 Vector 时移除现有数据目录 [`vector_data`](#vector_data)，这意味着 Vector 会重新收集当前节点上的所有日志并发送至 VictoriaLogs。
+设为 `true` 后，`node_monitor` 先停止 Vector，再删除 [`vector_data`](#vector_data) 和 **整个 `/etc/vector` 目录**。这会丢失本地缓冲区和读取位置，部分日志可能被重复采集。节点任务只恢复基础配置和节点日志。若还采集 PostgreSQL、Redis 或 INFRA 日志，需重新注册相应的日志源。
 
-
+> [!CAUTION] 节点移除
+> [`node-rm.yml`](/docs/node/playbook/#node-rmyml) 的 `vector` 任务会停止服务并直接删除 `vector_data`，不检查 `vector_clean`。移除节点前请确认缓冲区已发送完毕，或已保存需要保留的数据。
 
 
 ### `vector_data`

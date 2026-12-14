@@ -18,6 +18,9 @@ Pigsty 单机安装分为三步走：[**安装**](#安装)，[**配置**](#配�
 
 ## 摘要
 
+> [!NOTE] v4.7 版本选择
+> 下文的安装脚本和归档命令指定 `{{< param version >}}`。请先核对 [**发布列表**](https://github.com/pgsty/pigsty/releases)。发布包就绪前，可按 [**源码安装步骤**](/docs/deploy/install/#source-v47) 在测试环境体验 v4.7。
+
 [**准备**](/docs/deploy/prepare) 一台具有 [**SSH 权限**](/docs/deploy/admin#ssh) 的 [**节点**](/docs/deploy/prepare#节点)，
 安装 [**兼容的 Linux 系统**](/docs/ref/linux/)，使用具有免密 [**`ssh`**](/docs/deploy/admin#ssh) 和 [**`sudo`**](/docs/deploy/admin#sudo) 权限的 [**管理用户**](/docs/deploy/admin) 执行：
 
@@ -137,6 +140,8 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 裸名称按 `conf/ → ha/ → fork/ → app/ → demo/ → build/` 顺序查找（所有子目录均位于 `conf/` 下），
 首个匹配生效，显式目录路径不回退。详见 [**模板查找规则**](/docs/concept/iac/configure#配置模板)。
 
+标准源码包包含 [54 个模板路径](/docs/conf/)，其中一个是别名。维护者构建离线包使用的 [`build/oss`](/docs/conf/oss/) 仅在 Git 工作树中提供。
+
 `configure` 会在首行打印版本号，在生成 `pigsty.yml` 后提示下一步。以下为输出节选。
 
 {{< eg num="1" id="configure-output" caption="configure 样例输出" >}}
@@ -199,6 +204,9 @@ Pigsty 的 [**`deploy.yml`**](/docs/setup/playbook/) [**剧本**](/docs/setup/pl
 ./deploy.yml     # 一次性部署核心链路中已定义的模块
 ```
 
+首次部署前，用 `bin/validate pigsty.yml` 校验清单，再用 `./deploy.yml -i pigsty.yml -l 'localhost,all' --list-hosts --list-tasks` 核对目标和任务。
+`--check` 不会真正写入新文件。空环境首次签发 CA 时，后续任务可能因缺少模拟生成的证书请求而失败。已有环境可对要变更的模块和目标组单独执行 `--check`。
+
 > [!DETAILS]- 部署过程的样例输出
 > ```console {title="deploy output" copy=false collapse=10 label="Pigsty 部署输出"}
 > ......
@@ -224,7 +232,7 @@ Pigsty 的 [**`deploy.yml`**](/docs/setup/playbook/) [**剧本**](/docs/setup/pl
 > 您可以选择等待上游仓库修复后安装，或者使用预制的 [**离线软件包**](/docs/setup/offline#离线软件包) 解决这个问题。
 
 > [!WARNING] 避免重复执行部署剧本！
-> 警告： 在已经完成部署的环境中再次完整运行 [**`deploy.yml`**](https://github.com/pgsty/pigsty/blob/main/deploy.yml) 可能会重启相关服务并覆盖配置，请务必注意！
+> 再次完整运行 [`deploy.yml`](https://github.com/pgsty/pigsty/blob/main/deploy.yml) 可能会重启服务、覆盖配置。若 `meta` 库仍保留 `baseline: cmdb.sql`，重新置备还会删除并重建 `pigsty` 和 `pglog` 两个模式。更新前先核对 [基线 SQL](/docs/pgsql/config/db/#baseline)。
 
 
 --------

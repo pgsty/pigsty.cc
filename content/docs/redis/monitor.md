@@ -62,20 +62,19 @@ Pigsty 提供了三个与 [`REDIS`](/docs/redis) 模块有关的监控仪表盘�
 
 Pigsty 针对 redis 提供了以下六条预置告警规则，定义于 [`files/victoria/rules/redis.yml`](https://github.com/pgsty/pigsty/blob/main/files/victoria/rules/redis.yml)
 
-- `RedisDown`：redis 实例不可用
-- `RedisRejectConn`：redis 实例拒绝连接
-- `RedisRTHigh`：redis 实例响应时间过高
-- `RedisCPUHigh`：redis 实例 CPU 使用率过高
-- `RedisMemHigh`：redis 实例内存使用率过高
-- `RedisQPSHigh`：redis 实例 QPS 过高
+| 告警 | 级别 | 持续时间 | 触发条件 | 说明 |
+|---|:---:|:---:|---|---|
+| `RedisDown` | CRIT | 1m | `redis_up < 1` | Redis 实例不可用 |
+| `RedisRejectConn` | CRIT | 即时 | `redis:ins:conn_reject > 0` | 最近一分钟的拒绝连接速率大于零 |
+| `RedisRTHigh` | WARN | 1m | `redis:ins:rt > 0.00016` | 平均命令耗时超过 160 µs |
+| `RedisCPUHigh` | WARN | 1m | `redis:ins:cpu_usage > 0.70` | Redis 进程 CPU 用量超过 0.7 核 |
+| `RedisMemHigh` | WARN | 1m | `redis:ins:mem_usage > 0.70` | 已用内存超过 `maxmemory` 的 70% |
+| `RedisQPSHigh` | INFO | 5m | `redis:ins:qps > 32000` | 每秒处理的命令数超过 32000 |
+{.full-width}
 
-实际触发条件以规则的 `expr` 为准：响应时间 `>160µs` 持续 1 分钟，CPU 与内存使用率均为 `>70%` 持续 1 分钟，QPS 为 `>32000` 持续 5 分钟。以下片段原样反映当前规则源码；其中 CPU、内存和 QPS 的 `description` 仍残留 `60%`、`80%` 与 `16000` 等旧阈值，`RedisRTHigh` 注释中的指标名也误写为 `pg:ins:query_rt`，这些注释不会改变实际表达式。
+`RedisRejectConn` 没有 `for`，命中时在本次评估就能触发。`RedisMemHigh` 的分母是 `redis_memory_max_bytes`。排查此告警时，先确认实例设置了非零的 `maxmemory`。
 
 ```yaml
-#==============================================================#
-#                         Error                                #
-#==============================================================#
-# redis down triggers a P0 alert
 - alert: RedisDown
   expr: redis_up < 1
   for: 1m
@@ -83,18 +82,18 @@ Pigsty 针对 redis 提供了以下六条预置告警规则，定义于 [`files/
   annotations:
     summary: "CRIT RedisDown: {{ $labels.ins }} {{ $labels.instance }} {{ $value }}"
     description: |
-      redis_up[ins={{ $labels.ins }}, instance={{ $labels.instance }}] = {{ $value }} == 0
-      /ui/d/redis-instance?from=now-5m&to=now&var-ins={{$labels.ins}}
+      redis_up[ins={{ $labels.ins }}, instance={{ $labels.instance }}] = {{ $value }} < 1
+      /ui/d/redis-instance?from=now-5m&to=now&var-id={{ $labels.ins }}
 
-# redis reject connection in last 5m
+# rejected connections per second over the last minute
 - alert: RedisRejectConn
   expr: redis:ins:conn_reject > 0
   labels: { level: 0, severity: CRIT, category: redis }
   annotations:
     summary: "CRIT RedisRejectConn: {{ $labels.ins }} {{ $labels.instance }} {{ $value }}"
     description: |
-      redis:ins:conn_reject[cls={{ $labels.cls }}, ins={{ $labels.ins }}][5m] = {{ $value }} > 0
-      /ui/d/redis-instance?from=now-10m&to=now&viewPanel=88&fullscreen&var-ins={{ $labels.ins }}
+      redis:ins:conn_reject[cls={{ $labels.cls }}, ins={{ $labels.ins }}] = {{ $value }} > 0
+      /ui/d/redis-instance?from=now-10m&to=now&viewPanel=88&fullscreen&var-id={{ $labels.ins }}
 
 
 
@@ -109,8 +108,8 @@ Pigsty 针对 redis 提供了以下六条预置告警规则，定义于 [`files/
   annotations:
     summary: "WARN RedisRTHigh: {{ $labels.cls }} {{ $labels.ins }}"
     description: |
-      pg:ins:query_rt[cls={{ $labels.cls }}, ins={{ $labels.ins }}] = {{ $value }} > 160µs
-      /ui/d/redis-instance?from=now-10m&to=now&viewPanel=97&fullscreen&var-ins={{ $labels.ins }}
+      redis:ins:rt[cls={{ $labels.cls }}, ins={{ $labels.ins }}] = {{ $value }}s > 0.00016s (160µs)
+      /ui/d/redis-instance?from=now-10m&to=now&viewPanel=97&fullscreen&var-id={{ $labels.ins }}
 
 
 
@@ -125,8 +124,8 @@ Pigsty 针对 redis 提供了以下六条预置告警规则，定义于 [`files/
   annotations:
     summary: "WARN RedisCPUHigh: {{ $labels.cls }} {{ $labels.ins }}"
     description: |
-      redis:ins:cpu_all[cls={{ $labels.cls }}, ins={{ $labels.ins }}] = {{ $value }} > 60%
-      /ui/d/redis-instance?from=now-10m&to=now&viewPanel=43&fullscreen&var-ins={{ $labels.ins }}
+      redis:ins:cpu_usage[cls={{ $labels.cls }}, ins={{ $labels.ins }}] = {{ $value }} > 0.70 (70%)
+      /ui/d/redis-instance?from=now-10m&to=now&viewPanel=43&fullscreen&var-id={{ $labels.ins }}
 
 # redis mem usage more than 70% for 1m
 - alert: RedisMemHigh
@@ -136,8 +135,8 @@ Pigsty 针对 redis 提供了以下六条预置告警规则，定义于 [`files/
   annotations:
     summary: "WARN RedisMemHigh: {{ $labels.cls }} {{ $labels.ins }}"
     description: |
-      redis:ins:mem_usage[cls={{ $labels.cls }}, ins={{ $labels.ins }}] = {{ $value }} > 80%
-      /ui/d/redis-instance?from=now-10m&to=now&viewPanel=7&fullscreen&var-ins={{ $labels.ins }}
+      redis:ins:mem_usage[cls={{ $labels.cls }}, ins={{ $labels.ins }}] = {{ $value }} > 0.70 (70%)
+      /ui/d/redis-instance?from=now-10m&to=now&viewPanel=7&fullscreen&var-id={{ $labels.ins }}
 
 #==============================================================#
 #                         Traffic                              #
@@ -150,7 +149,6 @@ Pigsty 针对 redis 提供了以下六条预置告警规则，定义于 [`files/
   annotations:
     summary: "INFO RedisQPSHigh: {{ $labels.cls }} {{ $labels.ins }}"
     description: |
-      redis:ins:qps[cls={{ $labels.cls }}, ins={{ $labels.ins }}] = {{ $value }} > 16000
-      /ui/d/redis-instance?from=now-10m&to=now&viewPanel=96&fullscreen&var-ins={{ $labels.ins }}
-
+      redis:ins:qps[cls={{ $labels.cls }}, ins={{ $labels.ins }}] = {{ $value }} > 32000
+      /ui/d/redis-instance?from=now-10m&to=now&viewPanel=96&fullscreen&var-id={{ $labels.ins }}
 ```

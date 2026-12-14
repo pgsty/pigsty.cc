@@ -83,7 +83,7 @@ Etcd 模块提供了两个核心剧本：[`etcd.yml`](#etcdyml) 用于安装与�
 
 ```bash
 ./etcd.yml                                      # 初始化 etcd 集群
-./etcd.yml -t etcd_launch                       # 重启整个 etcd 集群
+./etcd.yml -l 10.10.10.11 -t etcd_launch         # 逐台重启，每次确认其余成员可维持仲裁
 ./etcd.yml -t etcd_conf                         # 使用最新状态刷新 /etc/etcd/etcd.conf
 ./etcd.yml -t etcd_cert                         # 重新生成 etcd TLS 证书
 ./etcd.yml -l 10.10.10.12 -e etcd_init=existing # 扩容节点：添加新成员到现有集群

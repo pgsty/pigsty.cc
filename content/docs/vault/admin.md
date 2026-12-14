@@ -16,6 +16,7 @@ categories: [任务]
 - [移除成员](#移除成员)：如何从集群中摘除老成员？
 - [重建成员](#重建成员)：成员数据损坏或更换硬件时如何处理？
 - [更新配置](#更新配置)：如何刷新配置与证书？
+- [本地代理](#本地代理)：如何更新四节点示例的 HAProxy 后端？
 - [VIP 入口](#vip-入口)：持有 VIP 的成员故障、或者要摘除它时如何处理？
 - [备份](#备份)：快照如何生成，如何手工备份与异地保存？
 - [恢复快照](#恢复快照)：如何回滚数据，或在数据全部丢失后重建集群？
@@ -29,7 +30,7 @@ categories: [任务]
 
 ## 创建集群
 
-要创建一个集群，首先需要在 [配置清单](/docs/setup/config) 中定义 `vault` 分组，并通过 `node_etc_hosts` 解析服务域名（完整说明见 [集群配置](/docs/vault/config)）：
+使用 [`demo/vault`](/docs/conf/vault/) 时，按模板页部署和验证 [**本地代理**](#本地代理)。下面演示另一种接入方式，在 [**配置清单**](/docs/setup/config) 中为 `vault` 分组启用 L2 VIP，并通过 `node_etc_hosts` 解析 [**服务域名**](/docs/vault/config/#服务域名)。
 
 ```yaml
 vault:
@@ -95,7 +96,7 @@ bao operator raft list-peers                 # Raft 成员列表：node_id、地
 bao operator raft autopilot state            # Autopilot 视角：集群健康、容错数、各成员健康状态
 ```
 
-健康检查接口无需令牌，任何纳管节点都可以通过服务域名访问：
+健康检查接口无需令牌。已经配置域名解析的节点可以通过 VIP 检查，使用本地代理的节点请按 [**本地代理**](#本地代理) 一节检查。
 
 ```bash
 curl -s --cacert /etc/pki/ca.crt 'https://vault.pigsty:8200/v1/sys/health?standbyok=true'   # 应答的成员已解封即返回 200
@@ -156,7 +157,7 @@ bin/vault-add 10.10.10.14
 
 ### 从单节点扩容到三节点
 
-从单节点扩容到生产三节点时，服务入口也会从“域名指向成员”变成“域名指向 VIP”，现有成员的证书需要加入 VIP 地址：
+若扩容时决定改用 VIP，服务入口将从“域名指向成员”变成“域名指向 VIP”，现有成员的证书需要加入 VIP 地址：
 
 1. 在配置清单中添加两个新成员，并在 `vault` 分组上配置 `node_cluster`、`vip_enabled`、`vip_vrid` 与 `vip_address`；
 2. 纳管新节点并配置 VIP：`./node.yml -l vault`（已纳管的节点只需执行 `./node.yml -l vault -t node_vip`）；
@@ -276,6 +277,24 @@ rm -f files/pki/vault/vault-*.crt                   # 删除旧证书（私钥�
 
 ------
 
+## 本地代理
+
+[`demo/vault`](/docs/conf/vault/) 在每台节点的 `127.0.0.1:18200` 提供服务。成员机上的 `bao status` 默认连接本机 OpenBao 的 `8200` 端口，不能据此判断代理是否可用。
+
+新增、摘除成员或更换 IP 后，先确认 Raft 成员列表，再更新清单中 `haproxy_services` 下 `openbao` 服务的 `servers`。在管理节点上对所有使用此代理的主机刷新配置。以下命令的范围对应四节点模板。
+
+```bash
+./node.yml -i pigsty.yml -l all -t haproxy_config
+```
+
+在每台代理主机上检查入口，正常时返回 `200` 且 `standby` 为 `false`。如连接失败，请分别检查本机 HAProxy、后端地址和端口、证书校验及 Raft 选主状态。
+
+```bash
+curl -fsS --cacert /etc/pki/ca.crt https://127.0.0.1:18200/v1/sys/health
+```
+
+------
+
 ## VIP 入口
 
 启用 VIP 时，`vault.pigsty` 指向 VIP，由持有 VIP 的成员直接应答。VIP 由 NODE 模块的 keepalived 管理，VAULT 不参与：它在节点宕机或 keepalived 故障时自动漂移，但 **不跟随 OpenBao 进程的健康状态**。
@@ -320,7 +339,9 @@ sudo journalctl -t vault-backup
 
 NODE 默认安装 cron（EL 上为 cronie）和 logrotate。单独部署到最小化系统时，请确认已安装两者，并检查 `systemctl is-active cron`（EL 上为 `crond`）。即使没有调度服务，剧本也能写入定时任务文件并完成首次备份。
 
-**管理节点只自动取回初始快照和整集群删数据前的最终快照**，保存在 `files/pki/vault/backup/`。首次取回中断后，在管理节点有 `init.json` 且该目录没有 `vault-*.snap` 时，重新运行 `./vault.yml -l vault` 会在最小序号成员上补拍并取回。定时快照留在各成员本地，请另行复制到异地。备份集要包含近期快照、对应的 `unseal.key`、原 `init.json`、配置清单与 CA 材料。请分开保管快照和解封密钥，定期演练恢复。
+**VAULT 剧本会自动取回初始快照和整集群删数据前的最终快照**，保存在 `files/pki/vault/backup/`。首次取回中断后，在管理节点有 `init.json` 且该目录没有 `vault-*.snap` 时，重新运行 `./vault.yml -l vault` 会在最小序号成员上补拍并取回。定时快照留在各成员本地，请另行复制到异地。备份集要包含近期快照、对应的 `unseal.key`、原 `init.json`、配置清单与 CA 材料。请分开保管快照和解封密钥，定期演练恢复。
+
+使用 [单节点 TDE](/docs/pgsql/admin/tde/) 时，初始快照早于密钥生成。`pgsql-tde.yml` 会另外取回 `files/pki/vault/backup/vault-tde-<pg_cluster>.snap`。请在密钥变更后重新备份，并保留可读的异地副本。
 
 > [!CAUTION] 避免循环依赖
 > 如果对象存储依赖 VAULT 中的 KES 密钥，请在能独立访问的位置另存一份快照和恢复材料。

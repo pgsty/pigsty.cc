@@ -25,19 +25,21 @@ OpenBao 的 API 与 HashiCorp Vault 基本兼容，常见的 Vault 客户端库�
 
 ## 接入地址
 
-所有客户端都应通过服务域名与 HTTPS 访问 VAULT，并使用 Pigsty CA 校验服务端证书：
+客户端通过 HTTPS 访问 VAULT，并使用 Pigsty CA 校验服务端证书。请根据部署方式选择地址。
 
 | 项目 | 取值 |
 |:---|:---|
-| 地址 | `https://vault.pigsty:8200` |
+| [`demo/vault`](/docs/conf/vault/) 的本地代理 | `https://127.0.0.1:18200`，仅限配置该代理的主机 |
+| 单成员或启用 VIP 并配置域名解析的集群 | `https://vault.pigsty:8200` |
 | CA 证书 | Pigsty CA，在纳管节点上位于 `/etc/pki/ca.crt`，在管理节点上位于 `files/pki/ca/ca.crt` |
 | TLS 版本 | 最低 TLS 1.3 |
 {.full-width}
 
-三节点集群中，`vault.pigsty` 指向 VIP。持有者若为 standby，会把请求转发给 active。选主期间可能出现 `307` 重定向或 `5xx` 错误。读取可稍后重试，写入需先确认是否已经生效。
+本地代理只转发到 active。启用 VIP 并配置域名解析时，`vault.pigsty` 指向 VIP。持有者若为 standby，会把请求转发给 active。选主期间可能出现 `307` 重定向或 `5xx` 错误。读取可稍后重试，写入需先确认是否已经生效。
 
 ```bash
-export BAO_ADDR=https://vault.pigsty:8200
+export BAO_ADDR=https://127.0.0.1:18200     # demo/vault 的本机入口
+# export BAO_ADDR=https://vault.pigsty:8200  # 已配置服务域名时改用这一行
 export BAO_CACERT=/etc/pki/ca.crt
 ```
 
@@ -130,7 +132,7 @@ bao write auth/approle/login role_id="${ROLE_ID:?}" secret_id="${SECRET_ID:?}"
 
 请通过安全的渠道把 `secret_id` 交给应用，并根据需要设置 `secret_id_ttl`、`secret_id_num_uses`、`token_bound_cidrs` 等参数进一步收紧凭据的使用范围。
 
-客户端直接连接 OpenBao，经 standby 转发的请求也会保留原始客户端地址。因此无论请求落在哪个成员上，审计日志与 `token_bound_cidrs` 看到的都是真实来源。
+通过本机 HAProxy 访问时，OpenBao 看到的是代理建立后端连接时使用的源地址。配置 `token_bound_cidrs` 前请从实际接入路径验证审计日志中的地址。
 
 
 --------
@@ -140,8 +142,8 @@ bao write auth/approle/login role_id="${ROLE_ID:?}" secret_id="${SECRET_ID:?}"
 不安装 `bao` 命令的客户端，可以直接调用 HTTP API。以 AppRole 登录并读取机密为例：
 
 ```bash
-CA=/etc/pki/ca.crt
-URL=https://vault.pigsty:8200
+CA="${BAO_CACERT:-/etc/pki/ca.crt}"
+URL="${BAO_ADDR:?请先按接入方式设置 BAO_ADDR}"
 
 # 使用 AppRole 登录，取得客户端令牌
 TOKEN=$(jq -n '{role_id: env.ROLE_ID, secret_id: env.SECRET_ID}' | \
@@ -154,8 +156,8 @@ curl -s --cacert $CA -H "X-Vault-Token: $TOKEN" $URL/v1/secret/data/app/db | jq 
 无需认证的接口可以用于健康检查与监控：
 
 ```bash
-curl -s --cacert /etc/pki/ca.crt 'https://vault.pigsty:8200/v1/sys/health?standbyok=true'   # 健康状态：应答的成员已解封即返回 200
-curl -s --cacert /etc/pki/ca.crt https://vault.pigsty:8200/v1/sys/leader                    # active 成员
+curl -s --cacert /etc/pki/ca.crt "$BAO_ADDR/v1/sys/health?standbyok=true"   # 健康状态：应答的成员已解封即返回 200
+curl -s --cacert /etc/pki/ca.crt "$BAO_ADDR/v1/sys/leader"                    # active 成员
 ```
 
 
@@ -167,9 +169,10 @@ curl -s --cacert /etc/pki/ca.crt https://vault.pigsty:8200/v1/sys/leader        
 
 | 路径 / 名称 | 用途 |
 |:---|:---|
-| `tde/<pg_cluster>` | 预留给 PGSQL `pg_tde` 透明加密的密钥（KV v2，每个 PG 集群一个） |
+| `tde/<pg_cluster>` | [`pgsql-tde.yml`](/docs/pgsql/admin/tde/) 为单节点集群创建的 KV v2 挂载，分别保存数据库和 WAL 密钥 |
 | `kes/<minio_cluster>` | 预留给 MINIO KES 服务端加密的密钥（KV v2，每个对象存储集群一个） |
-| `tde-*`、`kes-*` policy | 预留给上述消费者 |
+| `tde-<pg_cluster>` | `pgsql-tde.yml` 为数据库读取密钥创建的只读策略 |
+| `kes-*` | 预留给 KES 的策略名 |
 | `vault-backup` policy | 快照备份令牌使用，只能读取 `sys/storage/raft/snapshot` |
 {.full-width}
 

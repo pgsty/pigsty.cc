@@ -18,7 +18,7 @@ VAULT 是整套 Pigsty 部署的 KMS（密钥管理服务）与机密存储。�
 - **对象存储加密**：为 MINIO（Silo）的 KES 服务端加密保存密钥；
 - **业务机密管理**：业务应用通过 KV、Transit 与 AppRole 保存与使用密码、API 密钥，或者调用加密服务。
 
-前两种接入目前还需要手工配置，自动接入尚在开发中；第三种在部署完成后即可直接使用，参见 [使用方法](/docs/vault/usage)。
+单节点 `fork/mimus` 与 `fork/pgtde` 可在部署同机 OpenBao 后运行 [`pgsql-tde.yml`](/docs/pgsql/admin/tde/)。三成员 VAULT 和 KES 需要自行配置接入。业务应用可在部署后按 [使用方法](/docs/vault/usage) 分配权限。
 
 
 
@@ -39,9 +39,9 @@ OpenBao 是在许可证变更之前分叉出来的社区版本，由 Linux 基�
 
 ## VAULT 集群使用多大规模合适？
 
-开发、测试与演示使用 1 个成员即可；生产环境使用 3 个成员，并启用 L2 VIP 作为高可用入口，参见 [集群配置](/docs/vault/config)。
+开发、测试与演示使用 1 个成员即可；生产环境使用 3 个成员，按需配置本地 HAProxy 或 L2 VIP 作为高可用入口，参见 [集群配置](/docs/vault/config)。
 
-VAULT 使用 Raft 共识，超过半数（包括正好一半）的成员不可用时，集群将无法提供服务。3 个成员可以容忍 1 个成员故障。
+VAULT 使用 Raft 共识，可用成员未超过半数时，集群将无法提供服务。3 个成员可以容忍 1 个成员故障。
 2 个成员的集群不能容忍任何故障，可用性比单节点更低，剧本会打印警告，请把它当作扩缩容过程中的临时状态。
 
 
@@ -193,4 +193,4 @@ standby 将业务请求转发给 active，由 active 记录审计；尚未担任
 
 目前不可以。VAULT 模块只管理由 Pigsty 部署的 OpenBao 集群，不支持接入外部或托管的 HashiCorp Vault、OpenBao 以及云厂商 KMS。
 
-当然，业务应用可以继续直接访问您已有的 Vault 服务；只是 Pigsty 的部署、监控与后续的消费者自动接入不会覆盖它。
+业务应用可以直接访问已有的 Vault 服务。外部服务不在 Pigsty 的部署、监控和 `pgsql-tde.yml` 管理范围内。

@@ -22,19 +22,25 @@ Ansible 可以使用 **声明式** 的方式对服务器进行配置管理，所
 
 ## 部署剧本
 
-Pigsty 提供了一个 “一条龙” 部署剧本 **`deploy.yml`**，用于一次性部署核心链路共 6 个模块：CA/软件仓库与 INFRA、NODE、ETCD，以及配置中启用的 VAULT、MINIO 与 PGSQL。Redis、Docker、Kafka、原生 MySQL 等可选模块即使已在清单中定义，也需要分别执行其模块剧本。
+在新环境中，**`deploy.yml`** 负责 CA、软件仓库以及 INFRA、NODE、ETCD、MINIO、PGSQL 五个模块的初始化。VAULT、Redis、Docker、Kafka 和原生 MySQL 等可选模块各有独立剧本。部署 OpenBao 时，请在节点初始化后单独执行 `./vault.yml -i pigsty.yml -l vault`。
 
-| Playbook    | 命令            | 分组         | `infra` | `[nodes]` | `etcd` | `vault` | `minio` | `[pgsql]` |
-|-------------|---------------|------------|:-------:|:---------:|:------:|:-------:|:-------:|:---------:|
-| `infra.yml` | `./infra.yml` | `-l infra` |    ✓    |     ✓     |        |         |         |           |
-| `node.yml`  | `./node.yml`  |            |         |     ✓     |        |         |         |           |
-| `etcd.yml`  | `./etcd.yml`  | `-l etcd`  |         |           |   ✓    |         |         |           |
-| `vault.yml` | `./vault.yml` | `-l vault` |         |           |        |    ✓    |         |           |
-| `minio.yml` | `./minio.yml` | `-l minio` |         |           |        |         |    ✓    |           |
-| `pgsql.yml` | `./pgsql.yml` |            |         |           |        |         |         |     ✓     |
+以下命令以新建清单 `pigsty.yml` 为例，执行前请先加上 `--list-hosts --list-tasks` 核对范围。`-l` 只能缩小剧本已经选中的主机范围。
+
+| 用途 | 命令 | 目标与前提 |
+|:---|:---|:---|
+| 首次部署 | `./deploy.yml -i pigsty.yml -l 'localhost,all'` | 本地 CA、基础设施和受管节点，按清单初始化 ETCD、MINIO 和 PGSQL |
+| 单独初始化基础设施 | `./infra.yml -i pigsty.yml -l 'localhost,infra'` | `localhost` 生成 CA，`infra` 节点安装仓库、NODE 和 INFRA |
+| 纳管新节点 | `./node.yml -i pigsty.yml -l <ip>` | 将 `<ip>` 换成已加入清单的新节点 |
+| 安装 ETCD | `./etcd.yml -i pigsty.yml -l etcd` | `etcd` 分组 |
+| 安装 OpenBao | `./vault.yml -i pigsty.yml -l vault` | 已纳管的 `vault` 分组 |
+| 安装 Silo | `./minio.yml -i pigsty.yml -l minio` | 示例组 `minio`，成员须定义 `minio_cluster` |
+| 新建 PostgreSQL 集群 | `./pgsql.yml -i pigsty.yml -l pg-meta` | 示例组 `pg-meta`，成员须定义 `pg_cluster` |
 {.full-width .wide .expand}
 
-这是最简单的部署方式，您也可以参考 [**定制指南**](/docs/setup/config/) 里的说明，一步来增量式地完成所有模块与节点的部署。
+**按需选择命令。** 首次执行 `deploy.yml` 后，跳过已完成的模块。维护现有集群时，请使用相应的 [任务标签](#限制任务) 限定操作，完整重跑可能重启 PostgreSQL 或 Silo。
+重新置备已有库前，检查 `pg_databases` 中的 [`baseline`](/docs/pgsql/config/db/#baseline)。例如，`conf/meta.yml` 的 `cmdb.sql` 会删除并重建 `pigsty` 和 `pglog` 两个模式。
+
+增量部署见 [定制指南](/docs/setup/config/)，单节点部署 OpenBao 后启用表加密见 [透明数据加密](/docs/pgsql/admin/tde/)。
 
 
 ------
@@ -92,7 +98,7 @@ Ansible 剧本（Playbook）是包含要执行的一系列任务定义的可执�
 ./node.yml                         # 在所有主机上运行 node 剧本
 ./pgsql.yml -l pg-test             # 在 pg-test 集群上运行 pgsql 剧本
 ./infra.yml -t repo_build          # 运行 infra.yml 的子任务 repo_build
-./pgsql-rm.yml -e pg_rm_pkg=false  # 删除 pgsql，但保留软件包（不卸载软件）
+./pgsql-rm.yml -l pg-test -e pg_rm_pkg=false --check  # 预览保留软件包的移除流程
 ./infra.yml -i conf/mynginx.yml    # 使用另外一个位置的配置文件
 ```
 
@@ -111,7 +117,7 @@ Ansible 剧本（Playbook）是包含要执行的一系列任务定义的可执�
 ./pgsql.yml -l 10.10.10.10               # 在单个主机 10.10.10.10 上运行
 ./pgsql.yml -l pg-*                      # 在匹配 glob 模式 `pg-*` 的主机/组上运行
 ./pgsql.yml -l '10.10.10.11,&pg-test'    # 在 pg-test 组的 10.10.10.11 上运行
-./pgsql-rm.yml -l 'pg-test,!10.10.10.11' # 在 pg-test 上运行，除了 10.10.10.11
+./pgsql-rm.yml -l 'pg-test,!10.10.10.11' --list-hosts # 仅列出排除该节点后的主机范围
 ```
 
 查看 Ansible 文档中的所有详细信息：[Patterns: targeting hosts and groups](https://docs.ansible.com/ansible/latest/inventory_guide/intro_patterns.html)
@@ -140,7 +146,7 @@ Ansible 剧本（Playbook）是包含要执行的一系列任务定义的可执�
 
 ```bash
 ./node.yml  -t node_repo,node_pkg   # 添加仓库，然后安装包
-./pgsql.yml -t pg_hba,pg_reload     # 配置，然后重新加载 pg hba 规则
+./pgsql.yml -l pg-test -t pg_hba,pg_reload     # 配置，然后重新加载 pg hba 规则
 ```
 
 
@@ -160,8 +166,8 @@ Ansible 剧本（Playbook）是包含要执行的一系列任务定义的可执�
 # 初始化一个特定的 Redis 实例：10.10.10.11:6379
 ./redis.yml -l 10.10.10.11 -e redis_port=6379 -t redis
 
-# 删除 PostgreSQL，但保留软件包和数据
-./pgsql-rm.yml -e pg_rm_pkg=false -e pg_rm_data=false
+# 预览移除流程，同时保留 PostgreSQL 数据、pgBackRest 备份和软件包
+./pgsql-rm.yml -l pg-test -e pg_rm_data=false -e pg_rm_backup=false -e pg_rm_pkg=false --check
 ```
 
 对于复杂参数，可以使用 JSON 字符串，一次传递多个复杂参数。
@@ -220,7 +226,7 @@ bin/redis-rm   <cls>            # 移除 Redis 集群：./redis-rm.yml -l <cls>
 
 |                  模块                  | Playbook                                                                                   | 功能                           |
 |:------------------------------------:|--------------------------------------------------------------------------------------------|------------------------------|
-|  [**INFRA**](/docs/infra/playbook/)  | [**`deploy.yml`**](https://github.com/pgsty/pigsty/blob/main/deploy.yml)                   | 在当前节点上一键部署 Pigsty            |
+|  [**INFRA**](/docs/infra/playbook/)  | [**`deploy.yml`**](https://github.com/pgsty/pigsty/blob/main/deploy.yml)                   | 按清单在目标节点上首次安装核心模块            |
 |  [**INFRA**](/docs/infra/playbook/)  | [**`infra.yml`**](https://github.com/pgsty/pigsty/blob/main/infra.yml)                     | 在基础设施节点上初始化 Pigsty 基础设施      |
 |  [**INFRA**](/docs/infra/playbook/)  | [**`infra-rm.yml`**](https://github.com/pgsty/pigsty/blob/main/infra-rm.yml)               | 从基础设施节点移除基础设施组件              |
 |  [**INFRA**](/docs/infra/playbook/)  | [**`cache.yml`**](https://github.com/pgsty/pigsty/blob/main/cache.yml)                     | 从目标节点制作离线安装包                 |
@@ -232,6 +238,7 @@ bin/redis-rm   <cls>            # 移除 Redis 集群：./redis-rm.yml -l <cls>
 |  [**PGSQL**](/docs/pgsql/playbook/)  | [**`pgsql-db.yml`**](https://github.com/pgsty/pigsty/blob/main/pgsql-db.yml)               | 向现有 PostgreSQL 集群添加新业务数据库    |
 |  [**PGSQL**](/docs/pgsql/playbook/)  | [**`pgsql-user.yml`**](https://github.com/pgsty/pigsty/blob/main/pgsql-user.yml)           | 向现有 PostgreSQL 集群添加新业务用户     |
 |  [**PGSQL**](/docs/pgsql/playbook/)  | [**`pgsql-pitr.yml`**](https://github.com/pgsty/pigsty/blob/main/pgsql-pitr.yml)           | 在现有 PostgreSQL 集群上执行时间点恢复    |
+| [**PGSQL**](/docs/pgsql/playbook/#pgsql-tdeyml) | [**`pgsql-tde.yml`**](https://github.com/pgsty/pigsty/blob/main/pgsql-tde.yml) | 为单节点 Mimus 或 Percona 配置 OpenBao 与表加密 |
 |  [**PGSQL**](/docs/pgsql/playbook/)  | [**`pgsql-monitor.yml`**](https://github.com/pgsty/pigsty/blob/main/pgsql-monitor.yml)     | 使用本地导出器监控远程 PostgreSQL 实例    |
 |  [**PGSQL**](/docs/pgsql/playbook/)  | [**`pgsql-migration.yml`**](https://github.com/pgsty/pigsty/blob/main/pgsql-migration.yml) | 为现有 PostgreSQL 生成迁移手册和脚本     |
 |  [**PGSQL**](/docs/pgsql/playbook/)  | [**`slim.yml`**](https://github.com/pgsty/pigsty/blob/main/slim.yml)                       | 安装最小组件的 Pigsty               |

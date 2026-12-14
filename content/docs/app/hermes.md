@@ -1,6 +1,6 @@
 ---
 title: Hermes：AI Agent
-weight: 568
+weight: 569
 description: 在 Pigsty 主机上用 Python 虚拟环境安装固定版本的 Hermes Agent，并连接外部模型服务。
 module: [SOFTWARE]
 categories: [参考]

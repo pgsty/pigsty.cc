@@ -75,7 +75,7 @@ INFRA 模块负责配置 Pigsty 的基础设施组件：本地软件源、Nginx�
 | [`repo_upstream`](#repo_upstream)             | `upstream[]` |   `G`   | 上游仓库源定义：从哪里下载上游包？       |
 | [`repo_packages`](#repo_packages)             |  `string[]`  |   `G`   | 从上游仓库下载哪些软件包？           |
 | [`repo_extra_packages`](#repo_extra_packages) |  `string[]`  | `G/C/I` | 从上游仓库下载哪些额外的软件包？        |
-| [`repo_url_packages`](#repo_url_packages)     | `(string|dict)[]` |   `G`   | 使用 URL 下载的额外软件包列表       |
+| [`repo_url_packages`](#repo_url_packages)     | `(string\|dict)[]` |   `G`   | 使用 URL 下载的额外软件包列表       |
 {.full-width .wide .expand}
 
 [`INFRA_PACKAGE`](#infra_package) 参数组用于定义在基础设施节点上安装的软件包（RPM/DEB）。

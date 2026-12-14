@@ -314,7 +314,8 @@ make view     # 打印访问地址
 make info     # 查看容器状态
 make log      # 跟随日志
 make restart  # 重启容器
-make down     # 停止容器
+make stop      # 停止服务，保留容器
+make down      # 停止服务并移除容器和网络
 make clean    # 删除已停止容器
 make edit     # 编辑 .env
 ```

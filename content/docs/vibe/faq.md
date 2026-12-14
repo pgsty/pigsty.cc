@@ -69,7 +69,7 @@ nginx -t
 
 ### 修改 JupyterLab Token
 
-请先在配置清单中设置高熵随机 Token（当前模板允许任意 Origin 并禁用 XSRF 校验，切勿使用示例 Token、通过命令行 `-e` 传入密码或直接暴露 TCP/8888）。`jupyter_launch` 在检测到配置文件变更时会自动重启 `jupyter` 服务（若清单中未开启 `jupyter_enabled: true`，附带 `-e jupyter_enabled=true`）：
+请先在配置清单中为 [`jupyter_password`](/docs/vibe/param#jupyter_password) 设置高熵随机 Token（当前模板允许任意 Origin 并禁用 XSRF 校验，切勿使用示例 Token、通过命令行 `-e` 传入密码或直接暴露 TCP/8888）。`jupyter_launch` 在检测到配置文件变更时会自动重启 `jupyter` 服务（若清单中未开启 `jupyter_enabled: true`，附带 `-e jupyter_enabled=true`）：
 
 ```bash
 ./vibe.yml -l <host> -e jupyter_enabled=true -t jupyter_config,jupyter_launch --check
