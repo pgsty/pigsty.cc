@@ -5,14 +5,14 @@ weight: 130
 icon: fa-brands fa-redhat
 ---
 
-在 **632** 个已打包扩展总目录中，EL 系统当前覆盖 **631** 个 PostgreSQL 扩展，独立扩展包族共 **461** 个（不含 contrib）。
+在 **636** 个已打包扩展总目录中，EL 系统当前覆盖 **635** 个 PostgreSQL 扩展，独立扩展包族共 **464** 个（不含 contrib）。
 
 其中 **7** 个扩展包是 EL 独有，**1** 个 DEB 扩展包缺少对应的 RPM 包。
 
 | **分类** | **All** | **PGDG** | **PIGSTY** | **CONTRIB** | | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--------:|:------:|:--------:|:----------:|:-----------:|:---:|:--------:|:--------:|:--------:|:--------:|:--------:|
-| [**EXT**](/ext/rpm) | 631 | 144 | 414 | 73 | | 556 | 623 | 612 | 595 | 563 |
-| [**PKG**](/ext/repo) | 461 | 135 | 326 | 0 | | 430 | 457 | 449 | 434 | 414 |
+| [**EXT**](/ext/rpm) | 635 | 145 | 417 | 73 | | 560 | 627 | 616 | 598 | 565 |
+| [**PKG**](/ext/repo) | 464 | 136 | 328 | 0 | | 433 | 460 | 452 | 436 | 416 |
 {.ext-table .wide .expand}
 
 
@@ -22,7 +22,7 @@ icon: fa-brands fa-redhat
 
 | **扩展包** | **版本** | **仓库** | **包名** | **PG大版本** | **依赖** |
 |:----------|:--------:|:--------:|:---------|:-----------:|:---------|
-| [`timescaledb`](/ext/e/timescaledb) | `2.32.2` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `timescaledb-tsl_$v` | {{< pgvers "18,17,16,15" >}} | - |
+| [`timescaledb`](/ext/e/timescaledb) | `2.32.3` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `timescaledb-tsl_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`timescaledb_toolkit`](/ext/e/timescaledb_toolkit) | `1.30.0` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `timescaledb-toolkit_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`pg_timeseries`](/ext/e/timeseries) | `0.2.1` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `pg_timeseries_$v` | {{< pgvers "19,18,17,16,15" >}} | `pg_cron_$v`, `pg_partman_$v` |
 | [`periods`](/ext/e/periods) | `1.2.3` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `periods_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
@@ -109,6 +109,7 @@ icon: fa-brands fa-redhat
 | [`pg_tokenizer`](/ext/e/pg_tokenizer) | `1.3.0` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `pg_tokenizer_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`pg_biscuit`](/ext/e/biscuit) | `3.1.1` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `biscuit_$v` | {{< pgvers "19,18,17,16" >}} | - |
 | [`pg_textsearch`](/ext/e/pg_textsearch) | `1.6.1` | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `pg_textsearch_$v` | {{< pgvers "19,18,17" >}} | - |
+| [`pgx-bm25`](/ext/e/bm25_native) | `1.0.1` | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `pgx-bm25_$v` | {{< pgvers "19,18,17" >}} | - |
 | [`pg_pinyin`](/ext/e/pg_pinyin) | `0.0.10` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `pg_pinyin_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`pg_kazsearch`](/ext/e/pg_kazsearch) | `2.3.0` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `pg_kazsearch_$v` | {{< pgvers "19,18,17,16" >}} | - |
 | [`psql_bm25s`](/ext/e/psql_bm25s) | `0.4.14` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `psql_bm25s_$v` | {{< pgvers "19,18,17" >}} | - |
@@ -170,7 +171,7 @@ icon: fa-brands fa-redhat
 | [`pgmq`](/ext/e/pgmq) | `1.13.2` | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `pgmq_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`pgmb`](/ext/e/pgmb) | `1.0.0` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `pgmb_$v` | {{< pgvers "19,18,17,16,15" >}} | `pg_cron_$v`, `pgsql_http_$v` |
 | [`ulak`](/ext/e/ulak) | `0.3.0` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `ulak_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
-| [`fsm_core`](/ext/e/fsm_core) | `1.4.0` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `fsm_core_$v` | {{< pgvers "19,18,17,16,15" >}} | `pgmq_$v` |
+| [`fsm_core`](/ext/e/fsm_core) | `1.4.1` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `fsm_core_$v` | {{< pgvers "19,18,17,16,15" >}} | `postgresql$v-contrib`, `pgmq_$v`, `pg_cron_$v` |
 | [`pg_statecharts`](/ext/e/pg_statecharts) | `0.2.0` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `pg_statecharts_$v` | {{< pgvers "19,18,17,16" >}} | `postgresql$v-contrib` |
 | [`hll`](/ext/e/hll) | `2.21` | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `hll_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`rum`](/ext/e/rum) | `1.3.15` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `rum_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
@@ -427,6 +428,7 @@ icon: fa-brands fa-redhat
 | [`cat_tools`](/ext/e/cat_tools) | `0.4.0` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `cat_tools_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`pg_living_assertions`](/ext/e/pg_living_assertions) | `0.5.12` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `pg_living_assertions_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`pg_promise_guard`](/ext/e/pg_promise_guard) | `0.2.12` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `pg_promise_guard_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
+| [`pg_lock_tree`](/ext/e/pg_lock_tree) | `1.5.2` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `pg_lock_tree_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`pg_savior`](/ext/e/pg_savior) | `0.1.0` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `pg_savior_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`pg_circuit`](/ext/e/pg_circuit) | `0.1.0` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `pg_circuit_$v` | {{< pgvers "18,17,16" >}} | - |
 | [`safeupdate`](/ext/e/safeupdate) | `1.7` | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `safeupdate_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
@@ -492,6 +494,7 @@ icon: fa-brands fa-redhat
 |:----------|:--------:|:--------:|:---------|:-----------:|:---------|
 | [`passwordcheck_cracklib`](/ext/e/passwordcheck_cracklib) | `3.2.1` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `passwordcheck_cracklib_$v` | {{< pgvers "19,18,17,16,15" >}} | `cracklib-dicts` |
 | [`supautils`](/ext/e/supautils) | `4.0.1` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `supautils_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
+| [`aiven_extras`](/ext/e/aiven_extras) | `1.1.22` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `aiven_extras_$v` | {{< pgvers "18,17,16,15" >}} | `postgresql$v-contrib` |
 | [`pgsodium`](/ext/e/pgsodium) | `3.1.11` | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `pgsodium_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`column_encrypt`](/ext/e/column_encrypt) | `4.0` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `column_encrypt_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`encsearch`](/ext/e/encsearch) | `0.1.1` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `encsearch_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
@@ -587,7 +590,7 @@ icon: fa-brands fa-redhat
 | [`pg_utl_smtp`](/ext/e/pg_utl_smtp) | `2.0` | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `pg_utl_smtp_$v` | {{< pgvers "19,18,17,16,15" >}} | `postgresql$v-plperl`, `perl(IO::Socket::SSL)` |
 | [`babelfish`](/ext/e/babelfishpg_common) | `7.0.0` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `babelfish-$v` | {{< pgvers "19,18,17" >}} | `antlr4-runtime413` |
 | [`pgmemcache`](/ext/e/pgmemcache) | `2.3.0` | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `pgmemcache_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
-| [`openhalo`](/ext/e/aux_mysql) | `19.0.0` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `openhalodb-19` | {{< pgvers "19" >}} | - |
+| [`openhalo`](/ext/e/aux_mysql) | `19.0.0` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `openhalodb-$v` | {{< pgvers "19" >}} | - |
 | [`pgs3`](/ext/e/pgs3) | `0.1.2` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `pgs3_$v` | {{< pgvers "19,18,17" >}} | - |
 | [`kafgres`](/ext/e/kafgres) | `0.3.3` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `kafgres_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
 {.ext-table .wide .expand}

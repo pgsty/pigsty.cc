@@ -5,7 +5,7 @@ weight: 720
 icon: fa-brands fa-redhat
 ---
 
-当前系统共有 **544** 个非 contrib 扩展可用，分布于 **454** 个扩展包中。完整可用的 [**包别名**](/docs/pgsql/config/alias/) 请参考 [**`el8.x86_64.yml`**](https://github.com/pgsty/pigsty/blob/main/roles/node_id/vars/el8.x86_64.yml)。
+当前系统共有 **545** 个非 contrib 扩展可用，分布于 **455** 个扩展包中。完整可用的 [**包别名**](/docs/pgsql/config/alias/) 请参考 [**`el8.x86_64.yml`**](https://github.com/pgsty/pigsty/blob/main/roles/node_id/vars/el8.x86_64.yml)。
 
 {{< pgext_os_matrix >}}
 | **PKG / PG** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
@@ -70,6 +70,7 @@ icon: fa-brands fa-redhat
 | [`pg_tokenizer`](/ext/e/pg_tokenizer) | N/A PIGSTY - 0 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 | AVAIL PIGSTY 1.3.0 1 |
 | [`pg_biscuit`](/ext/e/biscuit) | N/A PIGSTY - 0 | AVAIL PIGSTY 3.1.1 5 | AVAIL PIGSTY 3.1.1 5 | AVAIL PIGSTY 3.1.1 5 | N/A PIGSTY - 0 |
 | [`pg_textsearch`](/ext/e/pg_textsearch) | N/A PGDG - 0 | AVAIL PGDG 1.6.1 5 | AVAIL PGDG 1.6.1 5 | N/A PGDG - 0 | N/A PGDG - 0 |
+| [`pgx-bm25`](/ext/e/bm25_native) | N/A PGDG - 0 | AVAIL PGDG 1.0.1 3 | AVAIL PGDG 1.0.1 3 | N/A PGDG - 0 | N/A PGDG - 0 |
 | [`pg_pinyin`](/ext/e/pg_pinyin) | N/A PIGSTY - 0 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 | AVAIL PIGSTY 0.0.10 1 |
 | [`pg_kazsearch`](/ext/e/pg_kazsearch) | N/A PIGSTY - 0 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | AVAIL PIGSTY 2.3.0 1 | N/A PIGSTY - 0 |
 | [`psql_bm25s`](/ext/e/psql_bm25s) | N/A PIGSTY - 0 | AVAIL PIGSTY 0.4.14 1 | AVAIL PIGSTY 0.4.14 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
@@ -326,6 +327,7 @@ icon: fa-brands fa-redhat
 | [`cat_tools`](/ext/e/cat_tools) | N/A PIGSTY - 0 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 | AVAIL PIGSTY 0.4.0 1 |
 | [`pg_living_assertions`](/ext/e/pg_living_assertions) | N/A PIGSTY - 0 | AVAIL PIGSTY 0.5.12 1 | AVAIL PIGSTY 0.5.12 1 | AVAIL PIGSTY 0.5.12 1 | AVAIL PIGSTY 0.5.12 1 |
 | [`pg_promise_guard`](/ext/e/pg_promise_guard) | N/A PIGSTY - 0 | AVAIL PIGSTY 0.2.12 1 | AVAIL PIGSTY 0.2.12 1 | AVAIL PIGSTY 0.2.12 1 | AVAIL PIGSTY 0.2.12 1 |
+| [`pg_lock_tree`](/ext/e/pg_lock_tree) | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | [`pg_savior`](/ext/e/pg_savior) | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 |
 | [`pg_circuit`](/ext/e/pg_circuit) | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | AVAIL PIGSTY 0.1.0 1 | N/A PIGSTY - 0 |
 | [`safeupdate`](/ext/e/safeupdate) | N/A PGDG - 0 | AVAIL PGDG 1.7 2 | AVAIL PGDG 1.7 2 | AVAIL PGDG 1.7 3 | AVAIL PGDG 1.7 3 |
@@ -373,6 +375,7 @@ icon: fa-brands fa-redhat
 | [`powa`](/ext/e/powa) | N/A PGDG - 0 | AVAIL PGDG 5.1.0 3 | AVAIL PGDG 5.1.0 3 | AVAIL PGDG 5.1.0 6 | AVAIL PGDG 5.1.0 7 |
 | [`passwordcheck_cracklib`](/ext/e/passwordcheck_cracklib) | N/A PIGSTY - 0 | AVAIL PGDG 3.2.1 3 | AVAIL PGDG 3.2.1 3 | AVAIL PGDG 3.2.1 3 | AVAIL PGDG 3.2.1 3 |
 | [`supautils`](/ext/e/supautils) | N/A PIGSTY - 0 | AVAIL PIGSTY 4.0.1 1 | AVAIL PIGSTY 4.0.1 1 | AVAIL PIGSTY 4.0.1 1 | AVAIL PIGSTY 4.0.1 1 |
+| [`aiven_extras`](/ext/e/aiven_extras) | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | [`pgsodium`](/ext/e/pgsodium) | N/A PGDG - 0 | AVAIL PGDG 3.1.11 5 | AVAIL PGDG 3.1.11 5 | AVAIL PGDG 3.1.11 6 | AVAIL PGDG 3.1.11 15 |
 | [`column_encrypt`](/ext/e/column_encrypt) | N/A PIGSTY - 0 | AVAIL PIGSTY 4.0 1 | AVAIL PIGSTY 4.0 1 | AVAIL PIGSTY 4.0 1 | AVAIL PIGSTY 4.0 1 |
 | [`encsearch`](/ext/e/encsearch) | N/A PIGSTY - 0 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 | AVAIL PIGSTY 0.1.1 1 |
@@ -466,7 +469,7 @@ icon: fa-brands fa-redhat
 | [`pgmqtt`](/ext/e/pgmqtt) | N/A PIGSTY - 0 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 | AVAIL PIGSTY 0.5.1 1 |
 | [`wal2json`](/ext/e/wal2json) | N/A PGDG - 0 | AVAIL PGDG 2.7 3 | AVAIL PGDG 2.7 3 | AVAIL PGDG 2.7 4 | AVAIL PGDG 2.7 4 |
 | [`wal2mongo`](/ext/e/wal2mongo) | N/A PGDG - 0 | AVAIL PIGSTY 1.0.7 1 | AVAIL PIGSTY 1.0.7 1 | AVAIL PGDG 1.0.7 2 | AVAIL PGDG 1.0.7 2 |
-| [`decoderbufs`](/ext/e/decoderbufs) | N/A PGDG - 0 | AVAIL PGDG 3.6.1 5 | AVAIL PGDG 3.6.1 7 | AVAIL PGDG 3.6.1 11 | AVAIL PGDG 3.6.1 11 |
+| [`decoderbufs`](/ext/e/decoderbufs) | N/A PGDG - 0 | AVAIL PGDG 3.8.0 6 | AVAIL PGDG 3.8.0 8 | AVAIL PGDG 3.8.0 12 | AVAIL PGDG 3.8.0 12 |
 | [`decoder_raw`](/ext/e/decoder_raw) | N/A PIGSTY - 0 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
 | [`mimeo`](/ext/e/mimeo) | N/A PIGSTY - 0 | AVAIL PIGSTY 1.5.1 1 | AVAIL PIGSTY 1.5.1 1 | AVAIL PIGSTY 1.5.1 1 | AVAIL PIGSTY 1.5.1 1 |
 | [`repmgr`](/ext/e/repmgr) | N/A PGDG - 0 | AVAIL PGDG 5.5.2 4 | AVAIL PGDG 5.5.2 4 | AVAIL PGDG 5.5.2 5 | AVAIL PGDG 5.5.2 7 |

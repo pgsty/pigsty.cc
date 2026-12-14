@@ -568,8 +568,8 @@ icon: fas fa-user-ninja
 |:---:|:---|:---:|:---:|:---:|
 | **扩展名** | [`aux_mysql`](/ext/e/aux_mysql) | **el8** | - | - |
 | **扩展包** | [`openhalo`](https://github.com/pgsty/openhalo) | **el9** | {{< pgvers "19" >}} | {{< pgvers "19" >}} |
-| **RPM** | `openhalodb-19` | **el10** | {{< pgvers "19" >}} | {{< pgvers "19" >}} |
-| **DEB** | `openhalodb-19` | **d12** | {{< pgvers "19" >}} | {{< pgvers "19" >}} |
+| **RPM** | `openhalodb-$v` | **el10** | {{< pgvers "19" >}} | {{< pgvers "19" >}} |
+| **DEB** | `openhalodb-$v` | **d12** | {{< pgvers "19" >}} | {{< pgvers "19" >}} |
 | **语言** | <a class="ext-badge ext-badge--lang c" href="/ext/language#c">C</a> | **d13** | {{< pgvers "19" >}} | {{< pgvers "19" >}} |
 | **仓库** | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | **u22** | {{< pgvers "19" >}} | {{< pgvers "19" >}} |
 | **协议** | <a class="ext-badge ext-badge--license gpl30orlater" href="/ext/license#gpl30orlater">GPL-3.0-or-later</a> | **u24** | {{< pgvers "19" >}} | {{< pgvers "19" >}} |

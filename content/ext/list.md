@@ -5,12 +5,12 @@ weight: 120
 icon: fas fa-puzzle-piece
 ---
 
-在 Pigsty 扩展目录中共有 **632** 个 PostgreSQL 扩展可用，独立扩展包族共 **462** 个（不含 contrib）。
+在 Pigsty 扩展目录中共有 **636** 个 PostgreSQL 扩展可用，独立扩展包族共 **465** 个（不含 contrib）。
 
 | **分类** | **All** | **PGDG** | **PIGSTY** | **CONTRIB** | | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--------:|:------:|:--------:|:----------:|:-----------:|:---:|:--------:|:--------:|:--------:|:--------:|:--------:|
-| [**EXT**](/ext/list) | 632 | 170 | 467 | 73 | | 557 | 624 | 613 | 593 | 559 |
-| [**PKG**](/ext/repo) | 462 | 157 | 378 | 0 | | 431 | 458 | 450 | 433 | 411 |
+| [**EXT**](/ext/list) | 636 | 171 | 471 | 73 | | 561 | 628 | 617 | 596 | 561 |
+| [**PKG**](/ext/repo) | 465 | 158 | 381 | 0 | | 434 | 461 | 453 | 435 | 413 |
 {.ext-table .wide .expand}
 
 
@@ -20,7 +20,7 @@ icon: fas fa-puzzle-piece
 
 | **扩展** | **包名** | **版本** | **属性** | **仓库** | **PG大版本** | **依赖** |
 |:---------|:---------|:--------:|:--------:|:--------:|:-----------:|:---------|
-| [`timescaledb`](/ext/e/timescaledb) | [`timescaledb`](https://github.com/timescale/timescaledb) | `2.32.3` | <span style="white-space:nowrap"><code>--sLdt-</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "18,17,16" >}} | - |
+| [`timescaledb`](/ext/e/timescaledb) | [`timescaledb`](https://github.com/timescale/timescaledb) | `2.32.3` | <span style="white-space:nowrap"><code>--sLdt-</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16" >}} | - |
 | [`timescaledb_toolkit`](/ext/e/timescaledb_toolkit) | [`timescaledb_toolkit`](https://github.com/timescale/timescaledb-toolkit) | `1.30.0` | <span style="white-space:nowrap"><code>--s-dt-</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16" >}} | - |
 | [`timeseries`](/ext/e/timeseries) | [`pg_timeseries`](https://github.com/ChuckHend/pg_timeseries) | `0.2.1` | <span style="white-space:nowrap"><code>----d--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16,15" >}} | [`pg_cron`](/ext/e/pg_cron), [`pg_partman`](/ext/e/pg_partman) |
 | [`periods`](/ext/e/periods) | [`periods`](https://github.com/xocolatl/periods) | `1.2.3` | <span style="white-space:nowrap"><code>--s-d--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16,15" >}} | [`btree_gist`](/ext/e/btree_gist) |
@@ -75,6 +75,7 @@ icon: fas fa-puzzle-piece
 | [`tzf`](/ext/e/tzf) | [`pg_tzf`](https://github.com/ringsaturn/pg-tzf) | `0.4.0` | <span style="white-space:nowrap"><code>--s-d--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`qdgc`](/ext/e/qdgc) | [`qdgc`](https://pgxn.org/dist/qdgc/0.1.0/) | `0.1.0` | <span style="white-space:nowrap"><code>----dtr</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`qdgc_postgis`](/ext/e/qdgc_postgis) | [`qdgc`](https://pgxn.org/dist/qdgc/0.1.0/) | `0.1.0` | <span style="white-space:nowrap"><code>----d-r</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16,15" >}} | [`qdgc`](/ext/e/qdgc), [`postgis`](/ext/e/postgis) |
+| [`pg_lake_spatial`](/ext/e/pg_lake_spatial) | [`pg_lake`](https://github.com/Snowflake-Labs/pg_lake/tree/main/pg_lake_spatial) | `3.7` | <span style="white-space:nowrap"><code>--sLd--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16" >}} | [`pg_lake`](/ext/e/pg_lake), [`postgis`](/ext/e/postgis) |
 {.ext-table .wide .expand}
 
 
@@ -122,6 +123,7 @@ icon: fas fa-puzzle-piece
 | [`pg_tokenizer`](/ext/e/pg_tokenizer) | [`pg_tokenizer`](https://vchord.pgsty.com/docs/tokenizer) | `1.3.0` | <span style="white-space:nowrap"><code>--sLd--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`biscuit`](/ext/e/biscuit) | [`pg_biscuit`](https://github.com/CrystallineCore/Biscuit) | `3.1.1` | <span style="white-space:nowrap"><code>--s-d--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16" >}} | [`plpgsql`](/ext/e/plpgsql) |
 | [`pg_textsearch`](/ext/e/pg_textsearch) | [`pg_textsearch`](https://github.com/timescale/pg_textsearch) | `1.6.1` | <span style="white-space:nowrap"><code>--sLd--</code></span> | <a class="ext-badge ext-badge--repo mixed" href="/ext/repo#mixed">MIXED</a> | {{< pgvers "19,18,17" >}} | - |
+| [`bm25_native`](/ext/e/bm25_native) | [`pgx-bm25`](https://github.com/pgexperts/pgx-bm25) | `1.0` | <span style="white-space:nowrap"><code>--s-d--</code></span> | <a class="ext-badge ext-badge--repo mixed" href="/ext/repo#mixed">MIXED</a> | {{< pgvers "19,18,17" >}} | - |
 | [`pg_pinyin`](/ext/e/pg_pinyin) | [`pg_pinyin`](https://github.com/aiyou178/pg_pinyin) | `0.0.10` | <span style="white-space:nowrap"><code>--s-d-r</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`pg_kazsearch`](/ext/e/pg_kazsearch) | [`pg_kazsearch`](https://github.com/darkhanakh/pg-kazsearch) | `2.3.0` | <span style="white-space:nowrap"><code>--s-d--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16" >}} | - |
 | [`psql_bm25s`](/ext/e/psql_bm25s) | [`psql_bm25s`](https://github.com/Intelligent-Internet/Evoke) | `0.4.14` | <span style="white-space:nowrap"><code>--s-d--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17" >}} | - |
@@ -200,7 +202,7 @@ icon: fas fa-puzzle-piece
 | [`pgmq`](/ext/e/pgmq) | [`pgmq`](https://github.com/pgmq/pgmq) | `1.13.2` | <span style="white-space:nowrap"><code>----d--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`pgmb`](/ext/e/pgmb) | [`pgmb`](https://github.com/fraruiz/pgmb) | `1.0.0` | <span style="white-space:nowrap"><code>----d--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16,15" >}} | [`pg_cron`](/ext/e/pg_cron), [`http`](/ext/e/http) |
 | [`ulak`](/ext/e/ulak) | [`ulak`](https://github.com/zeybek/ulak) | `0.3.0` | <span style="white-space:nowrap"><code>--sLd--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16,15" >}} | - |
-| [`fsm_core`](/ext/e/fsm_core) | [`fsm_core`](https://github.com/pgfsm/fsm/tree/fsm_core-v1.4.0/packages/database-src) | `1.4.1` | <span style="white-space:nowrap"><code>----d--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16,15" >}} | [`ltree`](/ext/e/ltree), [`pgmq`](/ext/e/pgmq), [`pg_cron`](/ext/e/pg_cron) |
+| [`fsm_core`](/ext/e/fsm_core) | [`fsm_core`](https://github.com/pgfsm/fsm/tree/fsm_core-v1.4.1/packages/database-src) | `1.4.1` | <span style="white-space:nowrap"><code>----d--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16,15" >}} | [`ltree`](/ext/e/ltree), [`pgmq`](/ext/e/pgmq), [`pg_cron`](/ext/e/pg_cron) |
 | [`pg_statecharts`](/ext/e/pg_statecharts) | [`pg_statecharts`](https://github.com/kronor-io/statecharts) | `0.2.0` | <span style="white-space:nowrap"><code>----d--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16" >}} | [`ltree`](/ext/e/ltree) |
 | [`pg_statecharts_dev`](/ext/e/pg_statecharts_dev) | [`pg_statecharts`](https://github.com/kronor-io/statecharts) | `0.2.0` | <span style="white-space:nowrap"><code>----d--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16" >}} | [`pg_statecharts`](/ext/e/pg_statecharts) |
 | [`hll`](/ext/e/hll) | [`hll`](https://github.com/citusdata/postgresql-hll) | `2.21` | <span style="white-space:nowrap"><code>--s-d--</code></span> | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | {{< pgvers "19,18,17,16,15" >}} | - |
@@ -508,6 +510,7 @@ icon: fas fa-puzzle-piece
 | [`cat_tools`](/ext/e/cat_tools) | [`cat_tools`](https://github.com/Postgres-Extensions/cat_tools) | `0.4.0` | <span style="white-space:nowrap"><code>----d--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16,15" >}} | [`plpgsql`](/ext/e/plpgsql) |
 | [`pg_living_assertions`](/ext/e/pg_living_assertions) | [`pg_living_assertions`](https://github.com/Manuelreyesbravo/pg_living_assertions) | `0.5.12` | <span style="white-space:nowrap"><code>----d--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`pg_promise_guard`](/ext/e/pg_promise_guard) | [`pg_promise_guard`](https://github.com/Manuelreyesbravo/pg_promise_guard) | `0.2.12` | <span style="white-space:nowrap"><code>----d--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16,15" >}} | - |
+| [`pg_lock_tree`](/ext/e/pg_lock_tree) | [`pg_lock_tree`](https://github.com/apjapj/pg_lock_tree) | `1.5.2` | <span style="white-space:nowrap"><code>----d--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`pg_savior`](/ext/e/pg_savior) | [`pg_savior`](https://github.com/viggy28/pg_savior) | `0.1.0` | <span style="white-space:nowrap"><code>--sL--r</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`pg_circuit`](/ext/e/pg_circuit) | [`pg_circuit`](https://github.com/PG-Circuit/pg-circuit) | `0.1.0` | <span style="white-space:nowrap"><code>--sLd--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "18,17,16" >}} | - |
 | [`safeupdate`](/ext/e/safeupdate) | [`safeupdate`](https://github.com/eradman/pg-safeupdate) | `1.7` | <span style="white-space:nowrap"><code>--sL---</code></span> | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | {{< pgvers "19,18,17,16,15" >}} | - |
@@ -577,6 +580,7 @@ icon: fas fa-puzzle-piece
 |:---------|:---------|:--------:|:--------:|:--------:|:-----------:|:---------|
 | [`passwordcheck_cracklib`](/ext/e/passwordcheck_cracklib) | [`passwordcheck_cracklib`](https://github.com/devrimgunduz/passwordcheck_cracklib) | `3.2.1` | <span style="white-space:nowrap"><code>--sL---</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`supautils`](/ext/e/supautils) | [`supautils`](https://github.com/supabase/supautils) | `4.0.1` | <span style="white-space:nowrap"><code>--sL---</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16,15" >}} | - |
+| [`aiven_extras`](/ext/e/aiven_extras) | [`aiven_extras`](https://github.com/aiven/aiven-extras) | `1.1.22` | <span style="white-space:nowrap"><code>--s-d--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "18,17,16,15" >}} | - |
 | [`pgsodium`](/ext/e/pgsodium) | [`pgsodium`](https://github.com/michelp/pgsodium) | `3.1.11` | <span style="white-space:nowrap"><code>--sLd--</code></span> | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`column_encrypt`](/ext/e/column_encrypt) | [`column_encrypt`](https://github.com/vibhorkum/column_encrypt) | `4.0` | <span style="white-space:nowrap"><code>--sLd--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16,15" >}} | [`pgcrypto`](/ext/e/pgcrypto) |
 | [`encsearch`](/ext/e/encsearch) | [`encsearch`](https://github.com/lokeshmulpuru/encsearch) | `0.1.1` | <span style="white-space:nowrap"><code>--sLd--</code></span> | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | {{< pgvers "19,18,17,16,15" >}} | - |

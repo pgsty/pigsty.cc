@@ -51,7 +51,7 @@ weight: 5910
 | **OS / PG** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PGDG - 0 | AVAIL PGDG 4.7.3 9 | AVAIL PGDG 4.7.3 14 | AVAIL PGDG 4.7.3 17 | AVAIL PGDG 4.7.3 20 |
-| el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 4.7.3 9 | AVAIL PGDG 4.7.3 14 | AVAIL PGDG 4.7.3 17 | AVAIL PGDG 4.7.3 19 |
+| el8.aarch64 | N/A PGDG - 0 | AVAIL PGDG 4.7.4 10 | AVAIL PGDG 4.7.4 15 | AVAIL PGDG 4.7.4 18 | AVAIL PGDG 4.7.4 20 |
 | el9.x86_64 | AVAIL PGDG 4.7.3 3 | AVAIL PGDG 4.7.3 21 | AVAIL PGDG 4.7.3 26 | AVAIL PGDG 4.7.3 29 | AVAIL PGDG 4.7.3 32 |
 | el9.aarch64 | AVAIL PGDG 4.7.3 3 | AVAIL PGDG 4.7.3 21 | AVAIL PGDG 4.7.3 26 | AVAIL PGDG 4.7.3 29 | AVAIL PGDG 4.7.3 32 |
 | el10.x86_64 | AVAIL PGDG 4.7.3 3 | AVAIL PGDG 4.7.3 23 | AVAIL PGDG 4.7.3 26 | AVAIL PGDG 4.7.3 26 | AVAIL PGDG 4.7.3 26 |
@@ -97,6 +97,7 @@ weight: 5910
 @ el8.x86_64 18 pgpool-II-pg18-extensions pgpool-II-pg18-extensions-4.6.5-1PGDG.rhel8.10.x86_64.rpm pgdg 4.6.5 32.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pgpool-II-pg18-extensions-4.6.5-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 pgpool-II-pg18-extensions pgpool-II-pg18-extensions-4.6.4-1PGDG.rhel8.10.x86_64.rpm pgdg 4.6.4 31.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pgpool-II-pg18-extensions-4.6.4-1PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 pgpool-II-pg18-extensions pgpool-II-pg18-extensions-4.6.3-2PGDG.rhel8.x86_64.rpm pgdg 4.6.3 31.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pgpool-II-pg18-extensions-4.6.3-2PGDG.rhel8.x86_64.rpm
+@ el8.aarch64 18 pgpool-II-pg18-extensions pgpool-II-pg18-extensions-4.7.4-1PGDG.rhel8.10.aarch64.rpm pgdg 4.7.4 34.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgpool-II-pg18-extensions-4.7.4-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pgpool-II-pg18-extensions pgpool-II-pg18-extensions-4.7.3-4PGDG.rhel8.10.aarch64.rpm pgdg 4.7.3 34.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgpool-II-pg18-extensions-4.7.3-4PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pgpool-II-pg18-extensions pgpool-II-pg18-extensions-4.7.3-3PGDG.rhel8.10.aarch64.rpm pgdg 4.7.3 34.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgpool-II-pg18-extensions-4.7.3-3PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 pgpool-II-pg18-extensions pgpool-II-pg18-extensions-4.7.3-1PGDG.rhel8.10.aarch64.rpm pgdg 4.7.3 33.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgpool-II-pg18-extensions-4.7.3-1PGDG.rhel8.10.aarch64.rpm
@@ -238,6 +239,7 @@ weight: 5910
 @ el8.x86_64 17 pgpool-II-pg17-extensions pgpool-II-pg17-extensions-4.6.0-1PGDG.rhel8.x86_64.rpm pgdg 4.6.0 30.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pgpool-II-pg17-extensions-4.6.0-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 17 pgpool-II-pg17-extensions pgpool-II-pg17-extensions-4.5.5-1PGDG.rhel8.x86_64.rpm pgdg 4.5.5 30.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pgpool-II-pg17-extensions-4.5.5-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 17 pgpool-II-pg17-extensions pgpool-II-pg17-extensions-4.5.4-1PGDG.rhel8.x86_64.rpm pgdg 4.5.4 30.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pgpool-II-pg17-extensions-4.5.4-1PGDG.rhel8.x86_64.rpm
+@ el8.aarch64 17 pgpool-II-pg17-extensions pgpool-II-pg17-extensions-4.7.4-1PGDG.rhel8.10.aarch64.rpm pgdg 4.7.4 34.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgpool-II-pg17-extensions-4.7.4-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 pgpool-II-pg17-extensions pgpool-II-pg17-extensions-4.7.3-4PGDG.rhel8.10.aarch64.rpm pgdg 4.7.3 34.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgpool-II-pg17-extensions-4.7.3-4PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 pgpool-II-pg17-extensions pgpool-II-pg17-extensions-4.7.3-3PGDG.rhel8.10.aarch64.rpm pgdg 4.7.3 34.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgpool-II-pg17-extensions-4.7.3-3PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 17 pgpool-II-pg17-extensions pgpool-II-pg17-extensions-4.7.3-1PGDG.rhel8.10.aarch64.rpm pgdg 4.7.3 33.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgpool-II-pg17-extensions-4.7.3-1PGDG.rhel8.10.aarch64.rpm
@@ -403,6 +405,7 @@ weight: 5910
 @ el8.x86_64 16 pgpool-II-pg16-extensions pgpool-II-pg16-extensions-4.5.3-1PGDG.rhel8.x86_64.rpm pgdg 4.5.3 30.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/pgpool-II-pg16-extensions-4.5.3-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 16 pgpool-II-pg16-extensions pgpool-II-pg16-extensions-4.5.2-1PGDG.rhel8.x86_64.rpm pgdg 4.5.2 30.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/pgpool-II-pg16-extensions-4.5.2-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 16 pgpool-II-pg16-extensions pgpool-II-pg16-extensions-4.5.1-1PGDG.rhel8.x86_64.rpm pgdg 4.5.1 29.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/pgpool-II-pg16-extensions-4.5.1-1PGDG.rhel8.x86_64.rpm
+@ el8.aarch64 16 pgpool-II-pg16-extensions pgpool-II-pg16-extensions-4.7.4-1PGDG.rhel8.10.aarch64.rpm pgdg 4.7.4 34.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgpool-II-pg16-extensions-4.7.4-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 pgpool-II-pg16-extensions pgpool-II-pg16-extensions-4.7.3-4PGDG.rhel8.10.aarch64.rpm pgdg 4.7.3 34.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgpool-II-pg16-extensions-4.7.3-4PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 pgpool-II-pg16-extensions pgpool-II-pg16-extensions-4.7.3-3PGDG.rhel8.10.aarch64.rpm pgdg 4.7.3 34.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgpool-II-pg16-extensions-4.7.3-3PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 16 pgpool-II-pg16-extensions pgpool-II-pg16-extensions-4.7.3-1PGDG.rhel8.10.aarch64.rpm pgdg 4.7.3 33.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgpool-II-pg16-extensions-4.7.3-1PGDG.rhel8.10.aarch64.rpm
@@ -580,6 +583,7 @@ weight: 5910
 @ el8.x86_64 15 pgpool-II-pg15-extensions pgpool-II-pg15-extensions-4.4.2-1.rhel8.x86_64.rpm pgdg 4.4.2 29.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/pgpool-II-pg15-extensions-4.4.2-1.rhel8.x86_64.rpm
 @ el8.x86_64 15 pgpool-II-pg15-extensions pgpool-II-pg15-extensions-4.4.1-1.rhel8.x86_64.rpm pgdg 4.4.1 28.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/pgpool-II-pg15-extensions-4.4.1-1.rhel8.x86_64.rpm
 @ el8.x86_64 15 pgpool-II-pg15-extensions pgpool-II-pg15-extensions-4.3.3-1.rhel8.x86_64.rpm pgdg 4.3.3 28.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/pgpool-II-pg15-extensions-4.3.3-1.rhel8.x86_64.rpm
+@ el8.aarch64 15 pgpool-II-pg15-extensions pgpool-II-pg15-extensions-4.7.4-1PGDG.rhel8.10.aarch64.rpm pgdg 4.7.4 34.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgpool-II-pg15-extensions-4.7.4-1PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 pgpool-II-pg15-extensions pgpool-II-pg15-extensions-4.7.3-4PGDG.rhel8.10.aarch64.rpm pgdg 4.7.3 34.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgpool-II-pg15-extensions-4.7.3-4PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 pgpool-II-pg15-extensions pgpool-II-pg15-extensions-4.7.3-3PGDG.rhel8.10.aarch64.rpm pgdg 4.7.3 34.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgpool-II-pg15-extensions-4.7.3-3PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 15 pgpool-II-pg15-extensions pgpool-II-pg15-extensions-4.7.3-1PGDG.rhel8.10.aarch64.rpm pgdg 4.7.3 33.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgpool-II-pg15-extensions-4.7.3-1PGDG.rhel8.10.aarch64.rpm

@@ -5,7 +5,7 @@ description: "需要动态加载的 PostgreSQL 扩展"
 weight: 10
 ---
 
-以下 **137** 个扩展需要在 [`shared_preload_libraries`](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES) 中动态加载，才能正常使用。
+以下 **138** 个扩展需要在 [`shared_preload_libraries`](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES) 中动态加载，才能正常使用。
 
 也就是说，您需要修改 PostgreSQL 配置文件 `postgresql.conf` 中的 [`shared_preload_libraries`](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES) 参数，将扩展的库名添加进去，然后重启数据库才能生效。
 
@@ -40,6 +40,7 @@ weight: 10
 | [`pg_lake_engine`](/ext/e/pg_lake_engine) | `pg_extension_base` | 用于数据湖查询的查询引擎 |
 | [`pg_lake_table`](/ext/e/pg_lake_table) | `pg_extension_base` | 数据湖表和 Iceberg 表 |
 | [`pg_lake_copy`](/ext/e/pg_lake_copy) | `pg_extension_base` | 在 PostgreSQL 与对象存储数据湖文件之间执行 COPY 的扩展 |
+| [`pg_lake_spatial`](/ext/e/pg_lake_spatial) | `pg_extension_base` | 通过 PostGIS 与基于 GDAL 的流程为 pg_lake 增加地理空间文件格式和空间函数支持。 |
 | [`age`](/ext/e/age) | `age` | Apache AGE，图数据库扩展 （Deb可用） |
 | [`onesparse`](/ext/e/onesparse) | `onesparse` | PostgreSQL 18 的稀疏线性代数与图算法扩展 |
 | [`pgrdf`](/ext/e/pgrdf) | `pgrdf` | PostgreSQL 内 RDF、SPARQL、SHACL 与 OWL 推理扩展 |

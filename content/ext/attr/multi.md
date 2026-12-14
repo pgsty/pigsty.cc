@@ -5,7 +5,7 @@ description: "包含多个扩展的 PostgreSQL 扩展包"
 weight: 40
 ---
 
-以下 **29** 个扩展包中包含多个扩展，共计 **136** 个扩展。
+以下 **29** 个扩展包中包含多个扩展，共计 **137** 个扩展。
 
 在安装这些包时，您将同时获得包中的所有扩展。主扩展用粗体标出。
 
@@ -126,7 +126,7 @@ weight: 40
 
 ## pg_lake
 
-[`pg_lake`](/ext/e/pg_lake) 扩展包共有 **8** 个扩展：
+[`pg_lake`](/ext/e/pg_lake) 扩展包共有 **9** 个扩展：
 
 | **ID** | **扩展名** | **版本** | **属性** | **模式** | **描述** |
 |:------:|:-----------|:--------:|:--------:|:---------|:---------|
@@ -138,6 +138,7 @@ weight: 40
 | 2565 | [`pg_lake_iceberg`](/ext/e/pg_lake_iceberg) | `3.7` | `--s-d--` | `lake_iceberg` | PostgreSQL 中的 Iceberg 实现 |
 | 2566 | [`pg_lake_table`](/ext/e/pg_lake_table) | `3.7` | `--sLd--` | `__pg_lake_table_writes` | 数据湖表和 Iceberg 表 |
 | 2567 | [`pg_lake_copy`](/ext/e/pg_lake_copy) | `3.7` | `--sLd--` | `pg_catalog` | 在 PostgreSQL 与对象存储数据湖文件之间执行 COPY 的扩展 |
+| 2569 | [`pg_lake_spatial`](/ext/e/pg_lake_spatial) | `3.7` | `--sLd--` | `pg_catalog` | 通过 PostGIS 与基于 GDAL 的流程为 pg_lake 增加地理空间文件格式和空间函数支持。 |
 {.ext-table .wide .expand}
 
 ## pg_statecharts

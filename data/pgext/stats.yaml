@@ -1,22 +1,22 @@
-# bin/gen-pgext.py 生成，日期 2026-12-11；来源 pgsty/pgext 的 db/*.csv。
+# bin/gen-pgext.py 生成，日期 2026-12-13；来源 pgsty/pgext 的 db/*.csv。
 # 扩展软件包：lead 且非 contrib 的独立包族；Linux 平台：OS 大版本 × 架构。
-# 矩阵槽位：462 包族 × 16 平台 × 5 PG 大版本；包含不适用与缺失组合，不代表已交付二进制包数。
-# universe.csv SHA-256: bedbf88787fa0411d413a1b482418754f3215fc35cac4ad2e629feceff21c9cf
-# extension.csv SHA-256: c418674731bb9358c0146a6fb7458bbae3bacf67beab2673cb285f9e595ef952
+# 矩阵槽位：465 包族 × 16 平台 × 5 PG 大版本；包含不适用与缺失组合，不代表已交付二进制包数。
+# universe.csv SHA-256: e681b58407da12903ce864c255e7ffcea22801a8f0a0e006efb12342e9ec79cf
+# extension.csv SHA-256: 023c780b86549b636740661a91bdf1b2ad794c260c32f5c0f6b0b6f41fa93b51
 # os.csv SHA-256: ef4bbf3914e9de6cdbc3c66e42ef95b885eeb9c6e31965a85ab47458a3ef8e36
 # pg.csv SHA-256: b3204cc7545a3a67ebee43f248dc865c90f9ee38350778bc2ecfc3ff5f75da26
 - label: 内核与方案
   param: pg_kernel_count
   href: /docs/pgsql/kernel/
-  title: 统计 PostgreSQL 内核分支，以及 Supabase 和 DocumentDB 两种方案
+  title: 10 个 PostgreSQL 内核分支和 Supabase、Citus、DocumentDB 三种方案
 - label: 收录在册扩展
-  value: 2938
+  value: 2954
   href: https://pgext.cloud/
 - label: 已打包扩展
-  value: 632
+  value: 636
   href: https://pgext.cloud/?scope=packaged
 - label: 独立扩展包族
-  value: 462
+  value: 465
   href: https://pgext.cloud/?scope=packaged&entity=pkg
   title: 不含 contrib 的独立扩展包族，按主扩展去重
 - label: Linux 平台
@@ -24,6 +24,6 @@
   href: https://pgext.cloud/list/os
   title: 操作系统大版本与 CPU 架构的组合
 - label: 构建矩阵槽位
-  value: 36960
+  value: 37200
   href: https://pgext.cloud/matrix
-  title: 462 包族 × 16 平台 × 5 PG 大版本，包含不适用及缺失组合
+  title: 465 包族 × 16 平台 × 5 PG 大版本，包含不适用及缺失组合
