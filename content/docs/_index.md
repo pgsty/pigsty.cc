@@ -34,7 +34,13 @@ cascade:
 
 ## 版本范围
 
-本文档介绍 **Pigsty {{< param docs_version >}}** 的安装、配置与运维。升级现有部署请先阅读 [**发布注记**](/docs/about/release/#v470-upgrade)。
+本文档按 **Pigsty {{< param docs_version >}}** 开发版编写。默认大版本为 PostgreSQL 18，{{< param pg_version >}} 是当前基线，小版本随所选仓库更新。原生 PostgreSQL 支持 PG15–19，EL8 最高支持 PG18。
+
+下文的下载命令适用于 {{< param version >}} 发布包。发布前请参考 [**从源码安装**](/docs/deploy/install/#source-v47)。升级现有部署请先阅读 [**发布注记**](/docs/about/release/#v470-upgrade)。
+
+- [**{{< param module_count >}} 个模块**](/docs/ref/module/) 共提供 [**{{< param parameter_count >}} 个公开参数**](/docs/ref/param/)。[**{{< param playbook_count >}} 个顶层剧本**](/docs/ref/playbook/) 包含部署、运维与辅助任务。
+- Git 工作树有 [**{{< param template_count >}} 份独立配置模板**](/docs/conf/)。标准源码包不含 `build/oss`，有 53 份。`app/supa` 是 `supabase` 的别名。
+- [**监控系统**](/docs/concept/monitor/) 提供 {{< param dashboard_count >}} 个仪表盘、{{< param recording_rule_count >}} 条预计算规则和 {{< param alert_rule_count >}} 条告警规则。
 
 ## 简介
 
@@ -70,15 +76,15 @@ cascade:
 ```bash {title="Terminal" copy="all" label="Pigsty 快速安装"}
 curl -fsSL https://repo.pigsty.cc/get | bash -s {{< param version >}}   # 下载 Pigsty 源码包
 cd ~/pigsty      # 进入源码目录
-./configure      # 生成配置文件
+./configure -g   # 全新安装时生成清单和随机密码
 ./deploy.yml     # 执行安装部署
 ```
 
 [**下载**](/docs/setup/install#安装)、[**配置**](/docs/setup/install#配置) 与 [**部署**](/docs/setup/install#部署)，Pigsty 会在几分钟内完成安装！您可以稍后 [**添加更多节点**](/docs/deploy/install) 与数据库集群。
 
-接下来，您可以探索 [**图形界面**](/docs/setup/webui)，访问 `5432` 端口上的 [**PostgreSQL 服务**](/docs/pgsql/service/)，以及 `3000` 端口上的 Grafana 监控大盘（用户名 / 密码：`admin` / `pigsty`）。
+安装后，您可通过 `5432` 端口访问 [**PostgreSQL 服务**](/docs/pgsql/service/)，也可通过 [**门户**](/docs/setup/webui/) 的 `/ui/` 路径访问 Grafana。默认用户名为 `admin`，密码请查看清单中的 `grafana_admin_password`。
 
-您还可以将多种风味的 [**PostgreSQL 内核与方案**](/docs/pgsql/kernel/) 封装为 RDS 服务：[**Supabase**](/docs/pgsql/kernel/supabase)、[**Mimus**](/docs/pgsql/kernel/mimus)、[**WiltonDB**](/docs/pgsql/kernel/babelfish)、[**IvorySQL**](/docs/pgsql/kernel/ivorysql)、[**OpenHalo**](/docs/pgsql/kernel/openhalo)、[**DocumentDB**](/docs/pgsql/kernel/documentdb)、[**OrioleDB**](/docs/pgsql/kernel/orioledb)、[**pgEdge**](/docs/pgsql/kernel/pgedge)、[**Percona**](/docs/pgsql/kernel/percona)、[**PolarDB**](/docs/pgsql/kernel/polardb)、[**AgensGraph**](/docs/pgsql/kernel/agensgraph)，以及 [**Cloudberry**](/docs/pgsql/kernel/cloudberry)。
+除原生 PostgreSQL 外，您还可以使用 [**{{< param pg_kernel_count >}} 种内核与方案**](/docs/pgsql/kernel/)，包括 [**Citus**](/docs/pgsql/kernel/citus/)、[**Supabase**](/docs/pgsql/kernel/supabase)、[**Mimus**](/docs/pgsql/kernel/mimus)、[**Babelfish**](/docs/pgsql/kernel/babelfish)、[**IvorySQL**](/docs/pgsql/kernel/ivorysql)、[**OpenHalo**](/docs/pgsql/kernel/openhalo)、[**DocumentDB**](/docs/pgsql/kernel/documentdb)、[**OrioleDB**](/docs/pgsql/kernel/orioledb)、[**pgEdge**](/docs/pgsql/kernel/pgedge)、[**Percona**](/docs/pgsql/kernel/percona)、[**PolarDB**](/docs/pgsql/kernel/polardb)、[**AgensGraph**](/docs/pgsql/kernel/agensgraph)，以及 [**Cloudberry**](/docs/pgsql/kernel/cloudberry)。
 
 
 ## 模块

@@ -159,17 +159,18 @@
           </p>
 
           <div class="hero-ctas anim" style="--d:3">
-            <a href="/docs/setup/install/" class="btn btn-primary"><i class="fas fa-rocket"></i> 立即安装</a>
+            <a href="/docs/setup/install/" class="btn btn-primary"><i class="fas fa-rocket"></i> 安装指南</a>
             <a href="https://demo.pigsty.cc" class="btn btn-ghost" target="_blank" rel="noopener"><i class="fas fa-gauge-high"></i> 在线演示</a>
           </div>
 
           <div class="command-box anim" style="--d:4">
             <span class="command-prompt">$</span>
-            <code class="command-text">{{ $installCommandBase }}</code>
+            <code class="command-text">{{ $installCommand }}</code>
             <button class="command-copy" data-copy-text="{{ $installCommand }}" title="复制安装命令" aria-label="复制安装命令">
               <i class="fas fa-copy"></i>
             </button>
           </div>
+          <p class="anim" style="--d:4"><small>此命令适用于 {{ .Site.Params.version }} 发布包。发布前请<a class="hero-sub-link" href="/docs/deploy/install/#source-v47">从源码安装开发版</a>。</small></p>
         </div>
 
         <div class="hero-board anim" style="--d:2">
@@ -279,7 +280,7 @@
           <p class="module-motto"><i class="fas fa-code-branch"></i> 言出法随，一键部署</p>
           <ul class="module-list">
             <li>声明式配置，幂等性执行，Pigsty 式 IaC，无需操心细节</li>
-            <li>海量可定制项，生产开发测试共享一套架构，仅配置不同</li>
+            <li>{{ .Site.Params.module_count }} 个模块、{{ .Site.Params.parameter_count }} 个公开参数，生产与测试共用一套配置结构</li>
             <li>Ansible 幂等剧本，无需 K8s & Docker，<strong>裸机</strong>玩转云原生</li>
           </ul>
           <p class="module-value">一键复刻完整生产环境，单枪匹马管理海量集群</p>
@@ -290,12 +291,13 @@
             <pre class="code-body" tabindex="0" role="region" aria-label="配置示例"><span class="c"># 定义一个 3 节点高可用集群</span>
 <span class="k">pg-test</span>:
   <span class="k">hosts</span>:
-    <span class="v">10.10.10.11</span>: { <span class="k">pg_role</span>: <span class="s">primary</span> }
-    <span class="v">10.10.10.12</span>: { <span class="k">pg_role</span>: <span class="s">replica</span> }
-    <span class="v">10.10.10.13</span>: { <span class="k">pg_role</span>: <span class="s">replica</span> }
+    <span class="v">10.10.10.11</span>: { <span class="k">pg_seq</span>: <span class="v">1</span>, <span class="k">pg_role</span>: <span class="s">primary</span> }
+    <span class="v">10.10.10.12</span>: { <span class="k">pg_seq</span>: <span class="v">2</span>, <span class="k">pg_role</span>: <span class="s">replica</span> }
+    <span class="v">10.10.10.13</span>: { <span class="k">pg_seq</span>: <span class="v">3</span>, <span class="k">pg_role</span>: <span class="s">replica</span> }
   <span class="k">vars</span>:
     <span class="k">pg_cluster</span>: <span class="s">pg-test</span>
     <span class="k">pg_version</span>: <span class="v">18</span>
+    <span class="k">pg_extensions</span>: [ <span class="s">pgvector</span> ]
     <span class="k">pg_users</span>:
       - { <span class="k">name</span>: <span class="s">dbuser_app</span>, <span class="k">password</span>: <span class="s">DBUser.App</span> }
     <span class="k">pg_databases</span>:
@@ -331,8 +333,8 @@
           <h3 class="module-title"><a href="/ext/">数据库扩展生态</a></h3>
           <p class="module-motto"><i class="fas fa-cubes"></i> 海纳百川，开箱即用</p>
           <ul class="module-list">
-            <li><strong>{{ .Site.Params.pgext_count }}</strong> 个可用 PostgreSQL 扩展，覆盖 <strong>16</strong> 个 Linux 发行版大版本</li>
-            <li><strong>{{ .Site.Params.pg_kernel_count }} 种内核</strong>，兼容 Oracle、MsSQL、MySQL、Mongo 线缆协议</li>
+            <li><strong>{{ .Site.Params.pgext_count }}</strong> 个已打包扩展，覆盖 <strong>16</strong> 种 Linux 系统与架构组合</li>
+            <li><strong>{{ .Site.Params.pg_kernel_count }} 种内核与方案</strong>，涵盖 Oracle、SQL Server、MySQL 和 MongoDB 兼容方案</li>
             <li>功能模块：MinIO、Redis、Docker、Vault、Kafka、MySQL</li>
           </ul>
           <p class="module-value">灵活组合搭配，自由按需拼接，完全自主可控</p>
@@ -356,7 +358,7 @@
       <div class="section-head" data-reveal>
         <p class="section-eyebrow"><span class="silkscreen">SOCKETS · 内核与扩展</span><span class="eyebrow-trace" aria-hidden="true"></span></p>
         <h2 class="section-title">{{ .Site.Params.pg_kernel_count }} 种内核与方案，{{ .Site.Params.pgext_count }} 扩展插件</h2>
-        <p class="section-subtitle">pgext.cloud 共收录 {{ lang.FormatNumberCustom 0 (len hugo.Data.pgext.extension) }} 个扩展，其中 {{ .Site.Params.pgext_count }} 个已打包</p>
+        <p class="section-subtitle">PGEXT 1.11.0 共收录 {{ lang.FormatNumberCustom 0 (len hugo.Data.pgext.extension) }} 个扩展，其中 {{ .Site.Params.pgext_count }} 个已打包。除下列分支和方案外，还可用 <a href="/docs/pgsql/kernel/citus/">Citus</a> 水平分片。</p>
       </div>
 
       {{ partial "landing/pgext-stats.html" . }}
@@ -1064,7 +1066,7 @@
       <div class="section-head" data-reveal>
         <p class="section-eyebrow"><span class="silkscreen">GET STARTED · 快速开始</span><span class="eyebrow-trace" aria-hidden="true"></span></p>
         <h2 class="section-title">轻松交付，立等可取</h2>
-        <p class="section-subtitle">三条命令，十分钟交付一套企业级 PostgreSQL</p>
+        <p class="section-subtitle">下列命令适用于 {{ .Site.Params.version }} 发布包。发布前请按<a href="/docs/deploy/install/#source-v47">源码安装步骤</a>体验开发版。</p>
       </div>
 
       <div class="steps-rail" data-reveal>
@@ -1084,7 +1086,7 @@
             <a href="/docs/setup/install/#配置" class="step-title">编辑配置</a>
           </div>
           <div class="step-cmd">
-            <code class="step-cmd-text" data-copy="cd ~/pigsty; ./configure -g">./configure</code>
+            <code class="step-cmd-text" data-copy="cd ~/pigsty &amp;&amp; ./configure -g">cd ~/pigsty &amp;&amp; ./configure -g</code>
             <button class="step-cmd-copy" title="复制命令" aria-label="复制命令"><i class="fas fa-copy"></i></button>
           </div>
         </div>

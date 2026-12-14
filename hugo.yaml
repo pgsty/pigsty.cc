@@ -674,16 +674,20 @@ cascade:
 #=======================================#
 params:
   # metadata
-  description: 'Pigsty 是开源免费的 PostgreSQL 数据库发行版，提供本地优先的 RDS，以及开箱即用的监控、管控、IaC、高可用，以及 632 个已打包 PG 扩展与 12 种内核及方案'
+  description: 'Pigsty 是开源免费的 PostgreSQL 数据库发行版，提供本地优先的 RDS，集成监控、管控、IaC 和高可用，支持 636 个已打包扩展、13 种内核与方案。'
   version: v4.7.0           # 安装命令、下载文件及软件版本元数据使用完整发布号。
   docs_version: v4.7        # 文档按 vX.Y 系列编写。
-  pg_version: '18.7'        # PostgreSQL 最新小版本，正文用 {{< param pg_version >}}
-  pgext_count: 632          # pgsty/pgext v1.10.0
-  pg_kernel_count: 12      # 首页展示的 PostgreSQL 内核分支及 Supabase、DocumentDB 方案
+  pg_version: '18.7'        # 默认 PostgreSQL 18 的小版本基线，正文用 {{< param pg_version >}}
+  pgext_count: 636          # pgsty/pgext v1.11.0
+  pg_kernel_count: 13       # 原生 PostgreSQL 之外的 10 个内核分支和 Supabase、Citus、DocumentDB
+  module_count: 12          # files/cmdb.sql 中登记公开参数的模块
+  parameter_count: 406
+  playbook_count: 32        # 28 个模块剧本，4 个辅助剧本
+  template_count: 54        # Git 工作树中独立模板数，包含 build/oss，app/supa 为软链接
   # 仪表盘与规则统计口径见 /docs/concept/monitor/。
   dashboard_count: 68
   recording_rule_count: 791  # 776 条静态规则，加上 agent.yml 生成的 15 条存活检测规则。
-  alert_rule_count: 80
+  alert_rule_count: 81
   pgext_url: https://pgext.cloud  # PG 扩展目录站点，首页扩展索引格点与指标卡片链接前缀
   copyright:
     authors: Ruohang Feng
