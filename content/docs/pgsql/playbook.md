@@ -19,6 +19,7 @@ categories: [任务]
 | [`pgsql-monitor.yml`](#pgsql-monitoryml)     | 将远程 PostgreSQL 实例纳入监控中       |
 | [`pgsql-migration.yml`](#pgsql-migrationyml) | 为现有的 PostgreSQL 集群生成迁移手册和脚本  |
 | [`pgsql-pitr.yml`](#pgsql-pitryml)           | 执行 PostgreSQL 时间点恢复 (PITR)   |
+| [`pgsql-tde.yml`](#pgsql-tdeyml) | 为单节点 Mimus 或 Percona 配置 OpenBao 与表加密 |
 
 
 ----------------
@@ -34,13 +35,8 @@ categories: [任务]
 出于防止误删的目的，Pigsty 的 PGSQL 模块提供了防误删保险，由 [`pg_safeguard`](/docs/pgsql/param#pg_safeguard) 参数控制。
 当 `pg_safeguard` 设置为 `true` 时，[`pgsql-rm.yml`](#pgsql-rmyml) 剧本会立即中止执行，防止误删数据库集群。
 
-```bash
-# 将会中止执行，保护数据安全
-./pgsql-rm.yml -l pg-test -e pg_safeguard=true
-
-# 通过命令行参数强制覆盖保护开关
-./pgsql-rm.yml -l pg-test -e pg_safeguard=false
-```
+> [!WARNING] 移除剧本不会交互确认
+> `pgsql-rm.yml` 面向清单中声明了 `pg_cluster` 的主机，省略 `-l` 会扩大到清单中的所有此类主机。默认 `pg_safeguard=false`，数据、备份与软件包的移除开关均开启。先核对清单、实例角色和独立可恢复备份。
 
 除了 `pg_safeguard` 外，[`pgsql-rm.yml`](#pgsql-rmyml) 还提供了更细粒度的控制参数：
 
@@ -48,21 +44,10 @@ categories: [任务]
 |--------------------------------------------------|---------|--------------------------------|
 | [`pg_safeguard`](/docs/pgsql/param#pg_safeguard) | `false` | 防误删保险，设为 `true` 时剧本会中止执行       |
 | `pg_rm_data`                                     | `true`  | 是否移除 PostgreSQL 数据目录           |
-| `pg_rm_backup`                                   | `true`  | 是否移除 pgBackRest 备份（主库删除 stanza；所有被移除实例均会清理本地备份目录与 `/etc/pgbackrest/{pgbackrest.conf,initial.done}`） |
+| [`pg_rm_backup`](/docs/pgsql/param#pg_rm_backup) | `true` | 清单中的主库尝试停止 pgBackRest 并删除 stanza。各目标清理备份配置，使用 `local` 时还会清理本地备份目录 |
 | `pg_rm_pkg`                                      | `true`  | 是否卸载 PostgreSQL 软件包            |
 
-这些参数允许你根据实际需求精确控制移除行为：
-
-```bash
-# 移除实例的服务、监控、DCS 注册等组件，但保留数据目录
-./pgsql-rm.yml -l pg-test -e pg_rm_data=false
-
-# 移除集群但保留备份数据
-./pgsql-rm.yml -l pg-test -e pg_rm_backup=false
-
-# 移除集群并卸载软件包
-./pgsql-rm.yml -l pg-test -e pg_rm_pkg=true
-```
+这三个移除开关互相独立。只设置 `pg_rm_data=false` 仍会执行备份和卸包阶段。只设置 `pg_rm_backup=false` 仍会清理数据库目录。需要保留备份时，还应确认备份目录位于待删除的数据目录之外。
 
 
 ----------------
@@ -107,7 +92,7 @@ bin/pgsql-hba pg-test             # 重载 pg-test 的 pg/pgb HBA 规则
 #   - pg_dbsu             : 设置 postgres 超级用户
 #     - pg_dbsu_create    : 创建 dbsu 用户
 #     - pg_dbsu_sudo      : 配置 dbsu sudo 权限
-#     - pg_ssh            : 交换 dbsu SSH 密钥
+#     - pg_ssh            : 交换 dbsu SSH 公钥
 #   - pg_pkg              : 安装 postgres 软件包
 #     - pg_pre            : 安装前置任务
 #     - pg_ext            : 安装 postgres 扩展包
@@ -224,24 +209,25 @@ bin/pgsql-hba pg-test             # 重载 pg-test 的 pg/pgb HBA 规则
 [![asciicast](https://asciinema.org/a/566418.svg)](https://asciinema.org/a/566418)
 
 
-**基本用法**
+**预览移除范围**
+
+下面以 `pg-test` 为例。若只移除一台实例，将两条命令中的组名替换为经核对的实例 IP。
 
 ```bash
-./pgsql-rm.yml -l pg-test          # 移除集群 pg-test
-./pgsql-rm.yml -l 10.10.10.13      # 移除实例 10.10.10.13
+./pgsql-rm.yml -l pg-test --list-hosts
+./pgsql-rm.yml -l pg-test --check
 ```
 
-**命令行参数**
+**选择保留项**
 
-本剧本可以使用以下命令行参数控制其行为：
+若要保留数据库目录、pgBackRest 备份和软件包，使用下面的参数预检。`--check` 会跳过部分外部命令，无法验证实际停服、DCS 清理或仓库删除是否成功。
 
 ```bash
-./pgsql-rm.yml -l pg-test          # 移除集群 pg-test
-    -e pg_safeguard=false          # 防误删保险，默认关闭，开启时需强制覆盖
-    -e pg_rm_data=true             # 是否一并移除 PostgreSQL 数据目录，默认移除
-    -e pg_rm_backup=true           # 是否一并移除 pgBackRest 备份（主库删 stanza；所有移除实例清本地备份目录与配置），默认移除
-    -e pg_rm_pkg=true              # 是否卸载 PostgreSQL 软件包，默认卸载
+./pgsql-rm.yml -l pg-test --check \
+  -e pg_rm_data=false -e pg_rm_backup=false -e pg_rm_pkg=false
 ```
+
+核对目标与保留策略后，从所选预检命令中去掉 `--check` 才会执行。启用 `pg_safeguard` 的集群还需要明确解除保护。即便保留三项，剧本仍会停服、注销监控并清理相关配置和元数据。
 
 **包装脚本**
 
@@ -361,18 +347,20 @@ pg_users:
 
 ## `pgsql-db.yml`
 
+更新已有数据库前，检查 `state` 和 [`baseline`](/docs/pgsql/config/db/#baseline)。`cmdb.sql` 会在每次置备时删除并重建 `pigsty` 和 `pglog`。下面两条命令任选一条，先在 `pg_databases` 中定义 `appdb`。
+
 剧本 [`pgsql-db.yml`](https://github.com/pgsty/pigsty/blob/main/pgsql-db.yml) 用于在现有的 PostgreSQL 集群中添加新的业务数据库。
 
 **基本用法**
 
 ```bash
-./pgsql-db.yml -l pg-meta -e dbname=meta
+./pgsql-db.yml -i pigsty.yml -l pg-meta -e dbname=appdb
 ```
 
 **包装脚本**
 
 ```bash
-bin/pgsql-db pg-meta meta  # 在集群 pg-meta 上创建数据库 meta
+bin/pgsql-db pg-meta appdb
 ```
 
 **工作流程**
@@ -380,24 +368,24 @@ bin/pgsql-db pg-meta meta  # 在集群 pg-meta 上创建数据库 meta
 1. 在配置清单中定义数据库: `all.children.<pg_cluster>.vars.pg_databases[i]`
 2. 执行剧本时指定集群和数据库名: `pgsql-db.yml -l <pg_cluster> -e dbname=<name>`
 
-剧本会：
-1. 在 `/pg/tmp/pg-db-{{ database.name }}.sql` 生成数据库创建 SQL
-2. 在集群主库上执行数据库创建/更新 SQL
-3. 如果 `db.register_datasource` 为 true，将数据库注册为 grafana 数据源
-4. 更新 `/etc/pgbouncer/database.txt` 并重载 pgbouncer
+创建或更新数据库时，剧本依次执行以下操作。
+
+1. 在主库节点生成 `/pg/tmp/pg-db-{{ database.name }}.sql`。
+2. 执行创建或更新 SQL。如果定义了 `baseline`，再执行该文件。
+3. 默认在 INFRA 节点注册 Grafana 数据源。`register_datasource: false` 跳过注册。
+4. 启用 PgBouncer 且该库参与连接池时，更新 `/etc/pgbouncer/database.txt` 并重载 PgBouncer。
 
 **数据库定义示例**
 
 ```yaml
 pg_databases:
-  - name: meta                      # 必填，数据库名是唯一必须的字段
-    baseline: cmdb.sql              # 可选，数据库初始化 SQL 文件路径
+  - name: appdb                     # 必填，数据库名是唯一必须的字段
     pgbouncer: true                 # 可选，是否添加到 pgbouncer，默认 true
-    schemas: [pigsty]               # 可选，额外创建的 schema
+    schemas: [app]                  # 可选，额外创建的 schema
     extensions:                     # 可选，要安装的扩展
       - { name: postgis, schema: public }
       - { name: timescaledb }
-    comment: pigsty meta database   # 可选，数据库注释
+    comment: application database   # 可选，数据库注释
     owner: postgres                 # 可选，数据库所有者
     template: template1             # 可选，模板数据库
     encoding: UTF8                  # 可选，字符编码
@@ -555,6 +543,22 @@ pg_monitor_password: DBUser.Monitor
 
 
 ----------------
+
+## `pgsql-tde.yml`
+
+对于全新单节点 `fork/mimus` 或 `fork/pgtde` 部署，先用 `deploy.yml` 建好数据库，核对初始备份，另行备份 pgBackRest 仓库口令。需要 OpenBao 管理密钥时，在管理节点按顺序执行以下命令。
+
+```bash
+./vault.yml -i pigsty.yml -l vault
+./pgsql-tde.yml -i pigsty.yml -l pg-meta --check
+./pgsql-tde.yml -i pigsty.yml -l pg-meta
+```
+
+`--check` 会检查已部署的数据库、清单和本地文件。执行后请让应用和连接池重新连接。指定用户在目标库新建的表默认使用 `tde_heap`，现有普通表需另行迁移。不要在同一实例中混用本地文件密钥演示与 OpenBao 流程。
+
+`pgbackrest_tde_wal` 控制归档和恢复辅助程序。启用 WAL 加密还需配置 `pg_tde.wal_encrypt`，应用 `pg_param`，重启并核验，再做全量备份。如果要求第一笔业务写入即受保护，请在核验通过后再接入业务。详见 [完整操作步骤](/docs/pgsql/admin/tde/)。
+
+--------
 
 ## `pgsql-pitr.yml`
 

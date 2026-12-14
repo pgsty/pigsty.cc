@@ -24,6 +24,8 @@ PostgresML 官方支持 Ubuntu 22.04，Pigsty 也为 EL 8/9/10 提供无 CUDA �
 
 ## 配置
 
+此示例用 `cmdb.sql` 初始化空的 `meta` 库。更新已有库前请先移除 [`baseline`](/docs/pgsql/config/db/#baseline)，以免重建 `pigsty` 和 `pglog` 两个模式。
+
 PostgresML 是一个用 Rust 编写的扩展。Pigsty 仓库为 EL8/9/10、Debian 和 Ubuntu 提供 PG15–17 的 [**PostgresML 软件包**](/ext/e/pgml/)。
 
 

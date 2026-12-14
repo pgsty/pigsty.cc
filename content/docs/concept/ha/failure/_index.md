@@ -1,6 +1,6 @@
 ---
 title: 故障切换模型
-weight: 210
+weight: 220
 description: 详细分析三种经典故障检测/恢复路径下，最差，最优，平均 RTO 的计算逻辑与结果
 icon: fa-solid fa-bomb
 module: [PGSQL]

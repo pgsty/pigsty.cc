@@ -30,7 +30,8 @@ categories: [参考]
 |    [**`INFRA`**](/docs/infra)     |          **`dnsmasq`**           |  `53`   | [**`dns_port`**](/docs/infra/param#dns_port)                                 | ✅ 默认启用   |
 |     [**`ETCD`**](/docs/etcd)      |            **`etcd`**            | `2379`  | [**`etcd_port`**](/docs/etcd/param#etcd_port)                                | ✅ 默认启用   |
 |     [**`ETCD`**](/docs/etcd)      |            **`etcd`**            | `2380`  | [**`etcd_peer_port`**](/docs/etcd/param#etcd_peer_port)                      | ✅ 默认启用   |
-|    [**`VAULT`**](/docs/vault)     |        **`openbao` API**         | `8200`  | [**`vault_port`**](/docs/vault/param#vault_port)（OpenBao 直接监听客户端 HTTPS API，持有 VIP 的成员接入请求） | ⚠️ 按需启用  |
+|    [**`VAULT`**](/docs/vault)     |        **`openbao` API**         | `8200`  | [**`vault_port`**](/docs/vault/param#vault_port)（OpenBao 直接监听客户端 HTTPS API，可选用 VIP 访问） | ⚠️ 按需启用  |
+| [**`NODE`**](/docs/node) | **OpenBao 本地代理** | `18200` | [`demo/vault`](/docs/conf/vault/) 通过 [`haproxy_services`](/docs/node/param/#haproxy_services) 仅监听 `127.0.0.1`，转发到 active 成员 | 仅示例启用 |
 |    [**`VAULT`**](/docs/vault)     |        **`openbao` Raft**        | `8201`  | `vault_port + 1`（OpenBao Raft 集群内部对等 mTLS 通信）                                | ⚠️ 按需启用  |
 |    [**`MINIO`**](/docs/minio)     |          **Silo S3 API**          | `9000`  | [**`minio_port`**](/docs/minio/param#minio_port)                             | ⚠️ 按需启用  |
 |    [**`MINIO`**](/docs/minio)     |          **Silo 管理端口**            | `9001`  | [**`minio_admin_port`**](/docs/minio/param#minio_admin_port)                 | ⚠️ 按需启用  |
@@ -69,7 +70,7 @@ Kafka 的 `9404` 端口仅在 [`kafka_jmx_exporter_enabled`](/docs/kafka/param/#
 
 ## 公网开放端口建议
 
-如果您使用防火墙 [**`zone`**](/docs/node/param#node_firewall_mode) 模式，建议通过 [**`node_firewall_public_port`**](/docs/node/param#node_firewall_public_port) 仅开放最小必要端口：
+若将 [**`node_firewall_mode`**](/docs/node/param#node_firewall_mode) 设为 `zone`，建议通过 [**`node_firewall_public_port`**](/docs/node/param#node_firewall_public_port) 仅开放最小必要端口：
 
 - 最小管理面：`22, 80, 443`（推荐）
 - 需要公网直连数据库：额外开放 `5432`

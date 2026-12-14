@@ -10,7 +10,7 @@ categories: [参考]
 
 `olap.yml` 是针对 **在线分析处理**（OLAP）负载优化的配置模板。适用于 4-128 核 CPU 的服务器，特点是支持大查询、高并行度、宽松的超时设置和激进的 Vacuum 策略。
 
-> 建议同时使用 [**`node_tune`**](/docs/node/param#node_tune) = `olap` 进行操作系统级别的配套调优。
+> 建议同时使用 [**`node_tune`**](/docs/node/param#node_tune-1) = `olap` 进行操作系统级别的配套调优。
 
 
 ----------------
@@ -292,7 +292,7 @@ pg-mixed:
 ## 参考资料
 
 - [**`pg_conf`**](/docs/pgsql/param#pg_conf)：PostgreSQL 配置模板选择参数
-- [**`node_tune`**](/docs/node/param#node_tune)：操作系统调优模板，应与 `pg_conf` 配套
+- [**`node_tune`**](/docs/node/param#node_tune-1)：操作系统调优模板，应与 `pg_conf` 配套
 - [**OLTP 模板**](/docs/pgsql/template/oltp/)：事务处理模板对比
 - [**CRIT 模板**](/docs/pgsql/template/crit/)：关键业务模板对比
 - [**TINY 模板**](/docs/pgsql/template/tiny/)：微型实例模板对比

@@ -45,7 +45,7 @@ bin/pgsql-hba pg-meta 10.10.10.11 10.10.10.12  # 刷新多个实例
 | 操作                                  | 说明                    | 风险 |
 |:------------------------------------|:----------------------|:--:|
 | [**刷新 HBA 规则**](#刷新-hba-规则)         | 重新渲染配置文件并重载服务         | 低  |
-| [**验证 HBA 规则**](#验证-hba-规则)         | 查看当前生效规则，测试连接认证       | 只读 |
+| [**验证 HBA 规则**](#验证-hba-规则)         | 检查文件规则，测试新连接认证       | 只读 |
 | [**常见管理场景**](#常见管理场景)               | 添加规则、封禁 IP、角色区分、扩容刷新  | 低  |
 | [**故障排查**](#故障排查)                   | 连接被拒绝、认证失败、规则未生效      | -  |
 | [**Pgbouncer HBA**](#pgbouncer-hba) | Pgbouncer 连接池的 HBA 管理 | 低  |
@@ -100,6 +100,10 @@ bin/pgsql-hba pg-meta 10.10.10.10          # 仅刷新 10.10.10.10 实例
 | `pgbouncer_reload` | 重载 Pgbouncer 配置                        |
 {.full-width}
 
+`pg_reload` 既是 PostgreSQL 的重载标签，也有同名的布尔参数。参数默认为 `true`，同时控制 PostgreSQL 与 PgBouncer 的重载。若设为 `false`，文件仍会渲染，服务暂不重载。`pgbouncer_enabled=false` 会跳过 PgBouncer 任务。
+
+这两份模板的文件头都含分钟级生成时间。跨分钟重跑可能只更新注释，显式重载也会计入 Ansible 的 `changed`。请同时核对规则内容和新连接的认证结果。
+
 
 ----------------
 
@@ -107,13 +111,14 @@ bin/pgsql-hba pg-meta 10.10.10.10          # 仅刷新 10.10.10.10 实例
 
 刷新 HBA 规则后，可以通过以下方式验证配置是否正确生效。
 
-**查看当前生效的 HBA 规则**
+**检查 HBA 文件中的规则**
 
 ```sql {tab="SQL" group="sql-bash-tab3" value="sql"}
 -- 查看 PostgreSQL HBA 规则（推荐）
 TABLE pg_hba_file_rules;
+SELECT line_number, error FROM pg_hba_file_rules WHERE error IS NOT NULL;
 
--- 查看特定数据库的匹配规则
+-- 筛选显式列出该数据库名的规则
 SELECT * FROM pg_hba_file_rules WHERE database @> ARRAY['mydb']::text[];
 ```
 
@@ -136,14 +141,12 @@ psql -h <host> -p 5432 -U <user> -d <database> -c "SELECT 1"
 psql -h <host> -p 6432 -U <user> -d <database> -c "SELECT 1"
 ```
 
-**检查 HBA 配置语法**
+**确认重载结果**
 
-```bash
-# 重载配置（会验证语法）
-psql -c "SELECT pg_reload_conf()"
+`pg_hba_file_rules` 解析的是磁盘上的文件。先排除 `error` 非空的行，再执行重载。`pg_reload_conf()` 返回 `true` 仅表示已发送重载信号。检查 PostgreSQL 日志后，从实际客户端新建连接测试。已有会话不会重新认证。PgBouncer 有独立的 HBA 和重载步骤。
 
-# 如果有语法错误，查看日志
-tail -f /pg/log/postgres/postgresql-*.csv
+```sql
+SELECT pg_current_logfile();
 ```
 
 

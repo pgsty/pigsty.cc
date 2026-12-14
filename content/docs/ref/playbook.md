@@ -8,6 +8,8 @@ categories: [参考]
 
 本文汇总 Pigsty v4.x 各模块剧本入口与执行要点，详细任务标签请进入对应模块 `playbook` 文档。
 
+顶层共有 32 个剧本，下表按模块列出 28 个，另有 [4 个辅助剧本](#辅助剧本)。
+
 ## 模块剧本导航
 
 | 模块                                    | 数量 | 剧本                                                                                                                              |
@@ -16,7 +18,7 @@ categories: [参考]
 | [**`NODE`**](/docs/node/playbook)     | 2  | `node.yml` `node-rm.yml`                                                                                                        |
 | [**`ETCD`**](/docs/etcd/playbook)     | 2  | `etcd.yml` `etcd-rm.yml`                                                                                                        |
 | [**`VAULT`**](/docs/vault/playbook)   | 2  | `vault.yml` `vault-rm.yml`                                                                                                      |
-| [**`PGSQL`**](/docs/pgsql/playbook)   | 7  | `pgsql.yml` `pgsql-rm.yml` <br> `pgsql-user.yml` `pgsql-db.yml` <br> `pgsql-monitor.yml` `pgsql-migration.yml` `pgsql-pitr.yml` |
+| [**`PGSQL`**](/docs/pgsql/playbook)   | 8  | `pgsql.yml` `pgsql-rm.yml` <br> `pgsql-user.yml` `pgsql-db.yml` <br> `pgsql-monitor.yml` `pgsql-migration.yml` `pgsql-pitr.yml` `pgsql-tde.yml` |
 | [**`REDIS`**](/docs/redis/playbook)   | 2  | `redis.yml` `redis-rm.yml`                                                                                                      |
 | [**`MINIO`**](/docs/minio/playbook)   | 2  | `minio.yml` `minio-rm.yml`                                                                                                      |
 | [**`DOCKER`**](/docs/docker/playbook) | 1  | `docker.yml`                                                                                                                    |
@@ -32,7 +34,7 @@ categories: [参考]
 
 | 剧本                                                                   |    模块    | 主要用途                                                        |
 |:---------------------------------------------------------------------|:--------:|:------------------------------------------------------------|
-| [**`deploy.yml`**](/docs/infra/playbook#deployyml)                   | `INFRA`  | 一次性串联部署核心链路（`infra -> node -> etcd -> vault -> minio -> pgsql`） |
+| [**`deploy.yml`**](/docs/infra/playbook#deployyml)                   | `INFRA`  | 按清单交错初始化 NODE、INFRA，再依次处理 ETCD、MINIO、PGSQL |
 | [**`infra.yml`**](/docs/infra/playbook#infrayml)                     | `INFRA`  | 初始化基础设施节点                                                   |
 | [**`infra-rm.yml`**](/docs/infra/playbook#infra-rmyml)               | `INFRA`  | 移除基础设施组件                                                    |
 | [**`node.yml`**](/docs/node/playbook#nodeyml)                        |  `NODE`  | 节点纳管与基线配置                                                   |
@@ -48,6 +50,7 @@ categories: [参考]
 | [**`pgsql-monitor.yml`**](/docs/pgsql/playbook#pgsql-monitoryml)     | `PGSQL`  | 纳管远程 PostgreSQL 监控                                          |
 | [**`pgsql-migration.yml`**](/docs/pgsql/playbook#pgsql-migrationyml) | `PGSQL`  | 生成迁移手册与脚本                                                   |
 | [**`pgsql-pitr.yml`**](/docs/pgsql/playbook#pgsql-pitryml)           | `PGSQL`  | 时间点恢复（PITR）                                                 |
+| [**`pgsql-tde.yml`**](/docs/pgsql/playbook/#pgsql-tdeyml) | `PGSQL` | 为单节点 Mimus 或 Percona 配置 OpenBao 与表加密 |
 | [**`redis.yml`**](/docs/redis/playbook#redisyml)                     | `REDIS`  | Redis 部署                                                    |
 | [**`redis-rm.yml`**](/docs/redis/playbook#redis-rmyml)               | `REDIS`  | Redis 移除                                                    |
 | [**`minio.yml`**](/docs/minio/playbook#minioyml)                     | `MINIO`  | Silo 部署                                                     |
@@ -96,12 +99,12 @@ PGSQL、ETCD、MINIO、REDIS 与 KAFKA 的角色默认值均为 `false`，生产
 当保护开关为 `true` 时，对应的 `*-rm.yml` 剧本会立即中止执行。确认风险与备份后，可通过命令行参数覆盖：
 
 ```bash
-./pgsql-rm.yml -l pg-test -e pg_safeguard=false
+./pgsql-rm.yml -l pg-test -e pg_safeguard=false --check
 ./etcd-rm.yml  -l etcd -e etcd_safeguard=false
 ./vault-rm.yml -l vault -e vault_safeguard=false
 ./minio-rm.yml -l minio -e minio_type=silo -e minio_safeguard=false
 ./redis-rm.yml -l redis-test -e redis_safeguard=false
-./kafka-rm.yml -l kf-main -e kafka_safeguard=false
+./kafka-rm.yml -l kf-main -e kafka_safeguard=false --check
 ./mysql-rm.yml -l my-test -e mysql_safeguard=false
 ```
 
@@ -230,11 +233,13 @@ bin/pgmon-add <cls>              # 监控远程集群 (包装脚本)
 ```bash
 ./kafka.yml -l <cls>             # 创建/收敛完整 Kafka 集群
 ./kafka.yml -l <cls> --check     # 只读预检
-./kafka-rm.yml -l <cls>          # 移除完整集群
-./kafka-rm.yml -l <ip>           # 从集群退役单个成员
+./kafka.yml -l <cls> -t kafka_provision            # 在线更新资源
+./kafka-rm.yml -l <cls> --check                    # 下线预检，实际执行默认清盘
+./kafka-rm.yml -l <ip> --check                     # 单成员退役预检，要求迁空所有副本
+./kafka-rm.yml -l <ip> -e kafka_replace=true --check # 替换预检，先隔离旧机
 ```
 
-普通收敛的 `-l` 必须包含所选 Kafka 集群的全部已声明成员；`kafka-rm.yml` 才支持选择单个成员执行退役。
+`kafka.yml` 要求选中每个目标集群的全部成员。[移除剧本](/docs/kafka/playbook#kafka-rmyml) 要求精确组名或单个成员。整组下线默认删除数据，单成员退役默认保留，故障替换必须保留数据和软件包。
 
 ### MYSQL 模块
 

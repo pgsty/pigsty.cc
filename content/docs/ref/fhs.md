@@ -32,7 +32,7 @@ Pigsty 的主目录默认放置于 `~/pigsty`，该目录下的文件结构如�
   - demo/   {open=false}
     - 演示模板
   - build/   {open=false}
-    - 多平台构建清单
+    - 多平台构建清单，仅 Git 工作树包含此目录
 - files/
   - victoria/   {open=false}
     - 规则与运维脚本
@@ -55,7 +55,8 @@ Pigsty 的主目录默认放置于 `~/pigsty`，该目录下的文件结构如�
 - terraform/   {open=false}
   - OpenTofu 云资源模板（兼容 Terraform）
 - AGENTS.md · 生产环境与 AI 代理运维护栏指南
-- configure
+- bootstrap · 准备控制节点的依赖与 SSH 访问
+- configure · 生成部署清单
 - ansible.cfg
 - pigsty.yml
 - deploy.yml / infra.yml / node.yml / etcd.yml / vault.yml / minio.yml / pgsql.yml / …
@@ -218,7 +219,7 @@ lego 使用 `/var/lib/lego/` 保存账户、私钥与证书（目录权限 `0700
 - etcd · etcd:etcd 0700，etcd_data/   {open=false}
 - infra · root:infra 0771，infra 模块数据目录/   {open=false}
 - docker · root:root 0755，Docker 数据目录/   {open=false}
-- kafka · kafka:kafka 0700，kafka_data/   {open=false}
+- kafka · kafka:kafka 0750，kafka_data/   {open=false}
 - mysql · mysql:mysql 0750，默认 mysql_data（原生 MySQL 8.4 数据目录）/   {open=false}
 - juice · root:root 0755，默认 juice_cache/   {open=false}
 - … · 其他组件的数据目录/   {open=false}
@@ -374,13 +375,15 @@ Pigsty 自行渲染的 INFRA 单元统一位于 `/etc/systemd/system/`，包括 
 
 Patroni 使用 `/pg/conf/pgpass` 管理自身连接凭据。数据库操作系统用户的 `~/.pgpass` 单独维护，供运维命令与 Citus 成员连接使用。
 
+`pg_key` 标签还会写入 `/pg/conf/pg.key`（`pg_dbsu:postgres 0600`）和 `/pg/bin/pg-getkey`（`root:postgres 0750`）。后者默认读取前者。使用依赖此密钥的扩展时，须另行保全原密钥和自定义取密脚本。参见 [服务器密钥](/docs/pgsql/param/#pg_secret_key) 和 [TDE 恢复](/docs/pgsql/admin/tde/)。
+
 **数据文件结构**
 
 ```filetree {title="PostgreSQL 数据目录（pg-test，PostgreSQL 18）"}
 - data/
   - postgres · postgres:postgres 0700，pg_fs_main/
     - pg-test-18 · postgres:postgres 0700，pg_cluster_dir/
-      - bin · postgres:postgres 0700，脚本为 root:postgres 0755/   {open=false}
+      - bin · postgres:postgres 0700，常规脚本为 root:postgres 0755，pg-getkey 为 0750/   {open=false}
       - log · postgres:postgres 0750，日志目录/   {open=false}
       - tmp · postgres:postgres 0700，临时文件/   {open=false}
       - cert · postgres:postgres 0700，证书/   {open=false}
@@ -525,8 +528,10 @@ VAULT 模块在操作系统层运行 OpenBao 服务（`openbao.service`），节
       - server.key · root:openbao 0640
   - profile.d/
     - bao.sh · root:root 0644，CLI 环境变量（BAO_ADDR / BAO_CACERT）
+  - cron.d/vault-backup · root:root 0644，每个成员错峰备份
   - systemd/system/
     - openbao.service · root:root 0644，Pigsty 渲染的服务单元
+- usr/local/bin/vault-backup · root:root 0755，向 active 成员请求快照
 - data/vault · openbao:openbao 0700，默认 vault_data/
   - raft · openbao:openbao 0700，内置 Raft 存储引擎数据/   {open=false}
   - backup · root:root 0700，每日快照 vault-*.snap（0600）与 .backup.lock/   {open=false}
@@ -536,3 +541,45 @@ VAULT 模块在操作系统层运行 OpenBao 服务（`openbao.service`），节
 - infra/targets/vault/
   - <cluster>-<seq>.yml · victoria:infra 0640，FileSD 目标
 ```
+
+管理节点在 `files/pki/vault/` 下保存 `init.json`、`unseal.key` 和 `backup.token`。`backup/` 默认收回初始快照、整组清除数据前的最终快照，以及配置 TDE 后的 `vault-tde-<pg_cluster>.snap`。每日快照留在成员本地。请将近期快照异地备份，与对应的解封密钥分开保管。详见 [VAULT 备份与恢复](/docs/vault/admin/)。
+
+
+----------------
+
+## Kafka FHS
+
+以下为 [Kafka](/docs/kafka/config/) 的默认路径。两个存储子目录都以 `kafka_data` 为根目录。
+
+| 路径 | 用途 |
+|---|---|
+| `/data/kafka/` | kafka:kafka 0750，`data/` 存放分区日志，`metadata/` 存放 KRaft 元数据 |
+| `/etc/kafka/manifest.yml` | 成员持有的集群身份与初始控制器信息，0600 |
+| `/etc/kafka/secrets.yml` | SCRAM 集群内部凭据，恢复时需要与集群匹配 |
+| `/etc/kafka/pki/` | SCRAM 模式下节点的 TLS 材料 |
+| `/etc/kafka/` | `server.properties` 为服务配置，`admin.properties` 与 `controller.properties` 供管理命令使用 |
+| `/etc/default/kafka` | 服务环境变量，选作采集节点时另有 `/etc/default/kafka_exporter` |
+| `/etc/systemd/system/` | `kafka.service` 和按需部署的 `kafka_exporter.service` |
+| `/usr/local/bin/pigsty-kafka-health` | 节点健康检查脚本 |
+
+`metadata/meta.properties` 中的身份必须与清单和 Manifest 一致。管理节点的 `files/pki/kafka/` 只存放证书材料。不要通过删除 `meta.properties`、Manifest 或 Secret 来绕过检查。需要保留数据时，请先核对 [退役与清理策略](/docs/kafka/playbook/)。
+
+
+----------------
+
+## MySQL FHS
+
+以下为 [原生 MySQL](/docs/mysql/config/) 的默认路径。备份示例使用本地仓库。
+
+| 路径 | 用途 |
+|---|---|
+| `/data/mysql/` | mysql:mysql 0750，`mysql_data`，含 `.pigsty-mysql-initialized` 身份标记 |
+| `pigsty.cnf` | RPM 系统位于 `/etc/my.cnf.d/`，DEB 系统位于 `/etc/mysql/mysql.conf.d/` |
+| `/etc/mysql/pigsty/` | root:root 0700，管理连接、集群管理脚本与备份配置 |
+| `/etc/mysql/pki/` | 服务器证书和私钥，共用 `/etc/pki/ca.crt` |
+| `/var/log/mysql/` | MySQL 日志，运行文件位于 `/var/run/mysqld/` |
+| `/usr/local/bin/mysql-backup` | 由 `mysql-backup.timer` 触发的 `mysql-backup.service` 调用 |
+| `/data/backups/mysql/<mysql_cluster>/<UTC>/` | 本地全备目录，例如 `20260101T030000Z` |
+| `/var/lib/pigsty/mysql-backup/` | 备份状态，采集指标位于 `/var/lib/node_exporter/textfile/mysql.prom` |
+
+恢复前检查 `backup.ok` 的备份标识和来源 UUID，并核对 `xtrabackup_checkpoints` 中的 `full-prepared`。`.partial` 目录是未提交的备份。详见 [MySQL 备份与恢复](/docs/mysql/admin/)。

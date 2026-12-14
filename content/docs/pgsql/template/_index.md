@@ -20,7 +20,7 @@ Pigsty 提供四种预置的 Patroni/PostgreSQL 配置模板，针对不同的�
 
 您可以通过 [**`pg_conf`**](/docs/pgsql/param#pg_conf) 参数来选择使用哪个配置模板，默认为 [**`/docs/pgsql/template/oltp.yml`**](/docs/pgsql/template/oltp)。
 
-> 通常，数据库调优模板 [**`pg_conf`**](/docs/pgsql/param#pg_conf) 应当与机器调优模板 [**`node_tune`**](/docs/node/param#node_tune) 配套使用。
+> 通常，数据库调优模板 [**`pg_conf`**](/docs/pgsql/param#pg_conf) 应当与机器调优模板 [**`node_tune`**](/docs/node/param#node_tune-1) 配套使用。
 
 四套标准模板都将 `wal_level` 设为 `logical`。从 PostgreSQL 18.6 起，服务端新增 `output_plugin_libraries` 安全白名单；四套模板默认预授权 12 个逻辑解码输出插件（`pgoutput`、`test_decoding`、`wal2json`、`wal2mongo`、`decoder_raw`、`decoderbufs`、`pglogical_output`、`pgactive`、`spock_output`、`pgmqtt`、`kafgres` 与 `pg_squeeze`，使用第三方插件仍需安装对应软件包）。如果要使用名单外的其他逻辑解码输出插件，应在评审其代码与权限边界后，将准确的库名加入 [`pg_parameters`](/docs/pgsql/param#pg_parameters)；Patroni 会在不支持该参数的旧 PostgreSQL 版本上过滤模板项。
 
@@ -30,7 +30,7 @@ Pigsty 提供四种预置的 Patroni/PostgreSQL 配置模板，针对不同的�
 ## 使用模板
 
 要使用特定的配置模板，只需在集群定义中设置 [**`pg_conf`**](/docs/pgsql/param#pg_conf) 参数。
-建议同时设置 [**`node_tune`**](/docs/node/param#node_tune) 参数，使操作系统级别的调优与数据库调优保持一致：
+建议同时设置 [**`node_tune`**](/docs/node/param#node_tune-1) 参数，使操作系统级别的调优与数据库调优保持一致：
 
 ```yaml
 pg-test:
@@ -204,7 +204,7 @@ pg-myapp:
 ## 相关参数
 
 - [**`pg_conf`**](/docs/pgsql/param#pg_conf)：指定使用的 PostgreSQL 配置模板
-- [**`node_tune`**](/docs/node/param#node_tune)：指定使用的操作系统调优模板，应与 `pg_conf` 配套
+- [**`node_tune`**](/docs/node/param#node_tune-1)：指定使用的操作系统调优模板，应与 `pg_conf` 配套
 - [**`pg_rto`**](/docs/pgsql/param#pg_rto)：恢复时间目标，影响故障切换超时
 - [**`pg_rpo`**](/docs/pgsql/param#pg_rpo)：候选副本落后阈值；设为 0 时通用模板启用同步复制
 - [**`pg_max_conn`**](/docs/pgsql/param#pg_max_conn)：覆盖模板的最大连接数

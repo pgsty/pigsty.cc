@@ -85,13 +85,42 @@ bin/pgmon-rm <cls|ins>    # 从所有 infra 节点中移除监控目标
 
 | 告警 | 触发条件 |
 |:---|:---|
-| `PostgresReplicationBreak` | 最近五分钟内，发送端处于流复制状态的下游数量有变化。断开和重连都可能触发。 |
+| `PostgresReplicationBreak` | 发送端最近 5 分钟的采样中，处于 `streaming` 状态的下游数量发生变化。`changes_prometheus` 不把首次采样算作一次变化，断开和重连都可能触发。 |
 | `PostgresReceiverDown` | 自管备库在线且配置了上游，连续一分钟没有处于 `streaming` 状态的 WAL 接收器。即使接收器记录消失，告警仍会持续。 |
 | `PostgresReplicationLag` | 发送端观测到的回放延迟超过 1 MiB 或 1 秒，持续一分钟。 |
 
 Pigsty 的 Patroni 模板通过 `/pg/conf/pgpass` 提供复制密码，因此保留 `pg_meta_info` 的 `primary_conninfo` 标签。备库提升后仍可能保留原来的连接设置，判断主备角色请看 `pg_in_recovery`。接收器告警只检查 `job="pgsql"` 且上游配置非空、非 `N/A` 的备库。仅从归档恢复且未配置上游的实例和远程 `pgrds` 目标不在检查范围内。
 
 详见 [**指标说明**](/docs/pgsql/metric/#exporter-collectors) 和 [**升级步骤**](/docs/pgsql/admin/component/#upgrade-pg-exporter)。
+
+----------------
+
+## 按告警名排查 {#alert-reference}
+
+[PGSQL 告警规则](https://github.com/pgsty/pigsty/blob/main/files/victoria/rules/pgsql.yml) 共有 17 条。下表的持续时间来自 `for`，表示条件需要连续成立多久。没有 `for` 的规则在求值命中时即可触发，实际通知时间还受 Alertmanager 分组与路由影响。
+
+| 告警 | 级别 | 持续 | 触发条件与首查项 |
+|:---|:---:|:---:|:---|
+| `PatroniFailSafeActive` | CRIT | 即时 | 至少一个 Patroni 实例处于 failsafe 模式。核对 DCS 连通性和集群成员状态。 |
+| `PostgresDown` | CRIT | 1 分钟 | `pg_up < 1`。核对本地 SQL 连接、监控账号和数据库进程。 |
+| `PgbouncerDown` | CRIT | 1 分钟 | `pgbouncer_up < 1`。核对连接池进程和管理库连接。 |
+| `PatroniDown` | CRIT | 1 分钟 | `patroni_up < 1`。检查 Patroni 服务和 REST 端点。 |
+| `PgExporterDown` | WARN | 1 分钟 | `pg_exporter_agent_up < 1`。检查 PostgreSQL 采集端点和抓取目标。 |
+| `PgbouncerExporterDown` | WARN | 1 分钟 | `pgbouncer_exporter_agent_up < 1`。检查连接池采集端点和抓取目标。 |
+| `PostgresRestart` | INFO | 1 分钟 | `pg_uptime < 300` 秒。核对计划重启、切换记录和启动日志。 |
+| `PostgresPartition` | CRIT | 1 分钟 | `pg:cls:partition != 1`。用 Patroni 核实主库数量。所有主库时序消失时，聚合结果可能为空，不能据此排除无主。 |
+| `PostgresPressureHigh` | WARN | 1 分钟 | `ins:pressure1 > 0.70`。对照 CPU 使用率、数据库负载与连接池排队情况。 |
+| `PostgresReplicationBreak` | WARN | 即时 | 发送端的流复制下游数在最近 5 分钟有变化。结合 [接收端状态](#streaming) 判断。 |
+| `PostgresReceiverDown` | WARN | 1 分钟 | 在线的自管备库配置了上游，但没有处于流复制状态的 WAL 接收器。检查复制连接和备库日志。 |
+| `PostgresReplicationLag` | WARN | 1 分钟 | 回放落后超过 1 MiB 或 1 秒。区分网络传输、落盘与回放瓶颈。 |
+| `PostgresXidWarpAround` | CRIT | 1 分钟 | `pg:db:age > 0.80`。核对冻结进度、最老事务和阻塞清理的会话。 |
+| `PgbouncerClientQueue` | CRIT | 1 分钟 | 同一库等待连接的客户端超过 1 个。检查池容量与长事务。 |
+| `PgbouncerQuerySlow` | WARN | 3 分钟 | `pgbouncer:db:query_rt_1m > 0.016`。对照慢查询和锁等待。 |
+| `PostgresConnUsageHigh` | WARN | 3 分钟 | 数据库连接使用率超过 70%。核对库级连接上限与实例连接上限。 |
+| `PostgresIdleInXact` | INFO | 3 分钟 | 同一数据库空闲事务会话超过 1 个。核对事务年龄与应用归还连接的路径。 |
+{.full-width .wide .expand}
+
+告警名称保留规则文件中的拼写。先区分采集端点是否可达、数据库是否可连接以及复制是否正常，这三项由不同指标判断。
 
 ----------------
 

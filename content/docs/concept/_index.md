@@ -43,7 +43,7 @@ Pigsty 为您提供：
 
 - **惊艳的可观测性**
 
-  基于 Victoria 与 Grafana 的可观测性技术栈，提供无与伦比的 [**监控最佳实践**](/docs/concept/monitor)。通过 68 个仪表盘、791 条预计算规则与 80 条告警规则，覆盖数据库、主机与基础设施的运行状态；具体统计口径见 [**监控系统**](/docs/concept/monitor#监控规模与统计口径)。
+  [**监控系统**](/docs/concept/monitor/) 使用 VictoriaMetrics 与 Grafana 展示数据库、主机和基础设施的运行状态。当前提供 {{< param dashboard_count >}} 个仪表盘、{{< param recording_rule_count >}} 条预计算规则和 {{< param alert_rule_count >}} 条告警规则。详见 [**各模块统计口径**](/docs/concept/monitor/#监控规模与统计口径)。
 
 - **声明式的配置管理**
 

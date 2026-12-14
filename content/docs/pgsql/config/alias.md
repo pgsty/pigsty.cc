@@ -26,10 +26,14 @@ Pigsty 通过 **软件包别名（Package Alias）** 机制解决了这个问题
 ```yaml
 # 使用别名 —— 简单、统一、跨平台
 pg_extensions: [ postgis, pgvector, timescaledb ]
+```
 
+```yaml
 # 等效于 EL9 + PG18 上的实际包名
 pg_extensions: [ postgis37_18, pgvector_18, timescaledb-tsl_18 ]
+```
 
+```yaml
 # 等效于 Ubuntu 24 + PG18 上的实际包名
 pg_extensions: [ postgresql-18-postgis-3, postgresql-18-pgvector, postgresql-18-timescaledb-tsl ]
 ```

@@ -94,7 +94,7 @@ pg-test:
     pg_cluster: pg-test
 ```
 
-专用离线实例的工作方式与常见的从库实例类似，但它在 `pg-test-replica` 服务中用作备份服务器。 也就是说，只有当所有 `replica` 实例都宕机时，离线和主实例才会提供此项只读服务。
+在这个例子中，`pg-test-3` 是 [离线服务](/docs/pgsql/service/#offline服务) 的首选后端。它和 `pg-test-1` 都是 [在线只读服务](/docs/pgsql/service/#replica服务) 的备用后端。只有 `pg-test-2` 未通过健康检查或不可用时，HAProxy 才会选用合格的备用后端。
 
 许多情况下，数据库资源有限，单独使用一台服务器作为离线实例是不经济的做法。作为折中，您可以选择一台现有的从库实例，打上 [`pg_offline_query`](/docs/pgsql/param#pg_offline_query) 标记，将其标记为一台可以承载"离线查询"的实例。在这种情况下，这台只读从库会同时承担在线只读请求与离线类查询。您可以使用 [`pg_default_hba_rules`](/docs/pgsql/param#pg_default_hba_rules) 和 [`pg_hba_rules`](/docs/pgsql/param#pg_hba_rules) 对离线实例进行额外的访问控制。
 
@@ -379,6 +379,8 @@ all:
   vars:                               # 所有 Citus 集群的全局参数
     pg_mode: citus                    # pgsql 集群模式需要设置为： citus
     pg_shard: pg-citus                # citus 水平分片名称： pg-citus
+    pg_extensions: [ citus, postgis, timescaledb ]
+    pg_libs: 'citus, timescaledb, pg_stat_statements, auto_explain'
     pg_primary_db: meta               # citus 数据库名称：meta
     pg_dbsu_password: DBUser.Postgres # 如果使用 dbsu ，那么需要为其配置一个密码
     pg_users: [ { name: dbuser_meta ,password: DBUser.Meta ,pgbouncer: true ,roles: [ dbrole_admin ] } ]

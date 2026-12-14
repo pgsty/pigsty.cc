@@ -254,7 +254,7 @@ pgbackrest_repo:
 
 - **`ivory`（IvorySQL）**：自动写入 `archive-header-check=n` 与 `pg-version-force=<pg_version>`（两处同步）。
 - **`agens`（AgensGraph）**：自动写入 `pg-version-force=<pg_version>`（两处同步），并在 `pgbackrest.conf` 中设置 `checksum-page=n` 以跳过非标准数据页文件 `AG_VERSION` 的页级校验。
-- 使用 `pg_tde` 并启用 WAL 加密时，还需配置归档、恢复与 pgBackRest 选项。见 [**Percona 内核的备份说明**](/docs/pgsql/kernel/percona/)。
+- Mimus 和 Percona 启用 WAL 加密后，`pg_tde_archive_decrypt` 会在归档前解密 WAL。请单独加密备份仓库，并同时保留仓库口令和携带 TDE 密钥的 OpenBao 快照。详见 [单节点透明加密指南](/docs/pgsql/admin/tde/)。
 - **`polar`（PolarDB）** 的备份与 `check` 命令使用 `archive-timeout=600`，为备份结束记录所在的 WAL 段留出归档时间。新集群使用 16 MiB WAL 段，并启用备份切段。
 
 差异备份和增量备份会继承先前备份的 `checksum-page` 设置。修改此项后，在主库执行 `pg-backup full` 开始新的备份链。
@@ -291,12 +291,17 @@ pg_crontab:
 
 ## 部署细节
 
-pgBackRest 组件在 [**`pgsql.yml`**](/docs/pgsql/playbook/#pgsqlyml) 剧本中完成安装与配置：
+在默认包配置中，[`pg_packages`](/docs/pgsql/param#pg_packages) 的 `pgsql-common` 组安装 pgBackRest。启用 [`pgbackrest_enabled`](/docs/pgsql/param#pgbackrest_enabled) 后，`pgsql.yml` 的 `pg_backup` 阶段渲染配置并初始化仓库。
 
-- 随 [**`pg_packages`**](/docs/pgsql/param#pg_packages) 中的 `pgsql-common` 组安装，二进制位于 `/usr/bin/pgbackrest`
-- `pg_backup` 子任务负责渲染配置、创建 stanza；由 [**`pgbackrest_enabled`**](/docs/pgsql/param#pgbackrest_enabled) 控制（默认启用）
-- 集群初始化后默认尝试执行一次 **初始全量备份**，且只在备份成功后留下 `/etc/pgbackrest/initial.done` 标记防止重复；
-  由 [**`pgbackrest_init_backup`**](/docs/pgsql/param#pgbackrest_init_backup) 控制
+- 本地仓库在每个实例上创建 stanza。其他仓库只由清单中的主库创建，且该实例不能定义 `pg_upstream`。
+- [`pgbackrest_init_backup`](/docs/pgsql/param#pgbackrest_init_backup) 默认开启。没有上游的主库在 stanza 创建未报错且不存在 `/etc/pgbackrest/initial.done` 时尝试初始备份，成功后才写标记。
+- 这两步失败时剧本可能继续运行并在 `pg_done` 输出警告。先以 [`pg_dbsu`](/docs/pgsql/param#pg_dbsu) 身份检查仓库和备份链，排除问题后在管理节点按实际清单和实例重试。
+
+```bash
+./pgsql.yml -i pigsty.yml -l 10.10.10.10 -t pgbackrest_init,pgbackrest_backup,pg_done
+```
+
+在主库运行 `pig pb info` 与 `pig pb check` 核验结果。标记文件只能说明之前成功执行过一次，单跑 `pg_done` 无法验证当前备份可恢复。
 
 ### 文件层次
 

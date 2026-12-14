@@ -14,7 +14,7 @@ categories: [概念]
 
 ## 参数列表
 
-按照 `files/cmdb.sql` 默认参数基线统计，Pigsty 的 12 个模块共有 **406** 个公开配置参数，用于精细控制系统的各个方面；完整列表见 [**参考 - 参数列表**](/docs/ref/param)。
+按 `files/cmdb.sql` 统计，Pigsty v4.7 的 12 个模块共有 **406** 个公开配置参数。请参阅 [**参数列表与升级变更**](/docs/ref/param/)。
 
 | 模块                               | 参数组 | 参数数 | 说明                                   |
 |:---------------------------------|:---:|:---:|:-------------------------------------|
@@ -44,7 +44,7 @@ categories: [概念]
 
 ```yaml
 all:                            # <------- 顶级对象：all
-  vars: 
+  vars:
     admin_ip: 10.10.10.10       # <------- 全局配置参数
   children:
     pg-meta:                    # <------- pg-meta 分组
@@ -54,14 +54,13 @@ all:                            # <------- 顶级对象：all
         10.10.10.10:            # <------- 主机节点 IP
           pg_seq: 1
           pg_role: primary      # <------- 实例级别参数
-  
 ```
 
 ------
 
 ## 参数优先级
 
-参数可以在不同级别设置，具有以下优先级：
+在清单和命令行中配置同一个参数时，常用的优先级从高到低如下。
 
 | 级别        | 位置                         | 描述           | 优先级    |
 |:----------|:---------------------------|:-------------|:-------|
@@ -79,14 +78,16 @@ all:                            # <------- 顶级对象：all
 - 使用全局变量上的全局参数 `node_ntp_servers` 指定全局 NTP 服务器
 - 如果没有设置 [**`pg_version`**](/docs/pgsql/param#pg_version)，Pigsty 将使用 [**`pgsql`**](https://github.com/pgsty/pigsty/blob/main/roles/pgsql/defaults/main.yml#L43) 角色实现的默认值（默认为 `18`）
 
-除了 **身份参数** 外，每个参数都有适当的默认值，因此无需显式设置。
+`bin/validate` 校验 PostgreSQL 身份时，先合并 `all.vars` 与各组变量。同级组按 `ansible_group_priority` 从小到大排序，优先级相同则按组名排序。最后按 YAML 声明顺序合并各组的主机变量。同名参数以后合并的值为准。
+
+`files/cmdb.sql` 登记公开参数、类型和默认值。实际部署还会读取角色默认值、平台变量和清单覆盖值，部分值由任务动态计算。例如 `pg_version` 默认为 `18`，具体软件包由目标平台和启用的仓库决定。
 
 
 ------
 
 ## 身份参数
 
-身份参数是特殊的参数，它们会作为实体的 ID 标识符，因此 **没有默认值**，必须 **显式设置**。
+身份参数用于标识集群、实例或节点。各模块的必填项不同，有些身份可从组变量继承或由任务自动生成。
 
 | 模块                                        | 身份参数                                             |
 |:------------------------------------------|:-------------------------------------------------|
@@ -100,6 +101,10 @@ all:                            # <------- 顶级对象：all
 | [**`MYSQL`**](/docs/mysql/param/)         | `mysql_cluster`, `mysql_seq`                     |
 | [**`INFRA`**](/docs/infra/param#infra_id) | `infra_seq`                                      |
 
-例外是运行在固定分组上的 [**`etcd_cluster`**](/docs/etcd/param#etcd_cluster) 与 [**`vault_cluster`**](/docs/vault/param#vault_cluster)，分别提供默认值 `etcd` 与 `vault`（实例序号 `etcd_seq`、`vault_seq` 仍须显式指定）。
-对象存储的 [**`minio_cluster`**](/docs/minio/param#minio_cluster) 已不再提供默认值，必须在每个对象存储集群的变量中显式定义；
-不要放在 `all.vars` 中，否则会把所有主机标记为 MINIO 模块成员。
+PostgreSQL 主机合并变量后必须有 `pg_cluster`、`pg_seq` 和 `pg_role`。每个物理集群内的序号必须是互不重复的非负整数，且恰有一个 `primary`。详见 [**PGSQL 身份参数**](/docs/pgsql/param/#pg_id)。
+
+[**节点身份**](/docs/node/param/#node_id) 默认从 PostgreSQL 实例派生。若需保留清单中的自定义 `nodename`，请设置 `node_id_from_pg: false`。
+
+运行在固定分组上的 [**`etcd_cluster`**](/docs/etcd/param#etcd_cluster) 与 [**`vault_cluster`**](/docs/vault/param#vault_cluster)，分别提供默认值 `etcd` 与 `vault`（实例序号 `etcd_seq`、`vault_seq` 仍须显式指定）。
+
+对象存储的 [**`minio_cluster`**](/docs/minio/param#minio_cluster) 没有默认值，必须在每个对象存储集群的变量中显式定义。不要放在 `all.vars` 中，否则会把所有主机标记为 MINIO 模块成员。

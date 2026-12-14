@@ -1,6 +1,6 @@
 ---
 title: 参数配置
-weight: 70
+weight: 80
 description: 如何配置集群、实例、用户和数据库级别的 PostgreSQL 参数
 icon: fa-solid fa-sliders
 module: [PGSQL]

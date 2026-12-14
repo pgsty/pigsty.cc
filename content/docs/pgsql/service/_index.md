@@ -34,7 +34,7 @@ psql postgres://dbuser_view:DBUser.Viewer@pg-meta/meta     # 用默认的只读�
 ## 服务概述
 
 在真实世界生产环境中，我们会使用基于复制的主从数据库集群。集群中有且仅有一个实例作为领导者（[主库](/docs/pgsql/config/cluster#读写主库)）可以接受写入。
-而其他实例（[从库](/docs/pgsql/config/cluster#只读从库)）则会从持续从集群领导者获取变更日志，与领导者保持一致。同时，从库还可以承载只读请求，在读多写少的场景下可以显著分担主库的负担，
+而其他实例（[从库](/docs/pgsql/config/cluster#只读从库)）则会持续从集群领导者获取变更日志，与领导者保持一致。同时，从库还可以承载只读请求，在读多写少的场景下可以显著分担主库的负担，
 因此对集群的写入请求与只读请求进行区分，是一种十分常见的实践。
 
 此外对于高频短连接的生产环境，我们还会通过连接池中间件（Pgbouncer）对请求进行池化，减少连接与后端进程的创建开销。但对于 ETL 与变更执行等场景，我们又需要绕过连接池，直接访问数据库。
@@ -48,13 +48,13 @@ psql postgres://dbuser_view:DBUser.Viewer@pg-meta/meta     # 用默认的只读�
 对于生产数据库集群，至少应当提供这两种服务：
 
 - **读写服务（primary）**：写入数据：只能由主库所承载。
-- **只读服务（replica）**：读取数据：可以由从库承载，没有从库时也可由主库承载
+- **只读服务（replica）** 承载读流量，默认也允许主库通过健康检查。
 
 此外，根据具体的业务场景，可能还会有其他的服务，例如：
 
 - **默认直连服务（default）**：允许（管理）用户，绕过连接池直接访问数据库的服务
-- **离线从库服务（offline）**：不承接线上只读流量的专用从库，用于 ETL 与分析查询
-- **同步从库服务（standby）**：没有复制延迟的只读服务，由 [同步备库](/docs/pgsql/config/cluster#同步备库)/主库处理只读查询
+- **离线从库服务（offline）** 用于 ETL 与分析查询，优先直连指定的健康从库。
+- **同步从库服务（standby）** 可按需定义，优先将查询路由到 [同步备库](/docs/pgsql/config/cluster#同步备库)。
 - **延迟从库服务（delayed）**：访问同一个集群在一段时间之前的旧数据，由 [延迟从库](/docs/pgsql/config/cluster#延迟集群) 来处理
 
 
@@ -68,25 +68,27 @@ Pigsty 默认为每个 PostgreSQL 数据库集群提供四种不同的服务，�
 | 服务                    | 端口   | 描述                    |
 |-----------------------|------|-----------------------|
 | [primary](#primary服务) | 5433 | 生产读写，连接到主库连接池（6432）   |
-| [replica](#replica服务) | 5434 | 生产只读，连接到备库连接池（6432）   |
+| [replica](#replica服务) | 5434 | 读流量，连接到可读节点的连接池（6432） |
 | [default](#default服务) | 5436 | 管理，ETL 写入，直接访问主库（5432） |
-| [offline](#offline服务) | 5438 | OLAP、ETL、个人用户、交互式查询   |
+| [offline](#offline服务) | 5438 | 离线查询，直接访问合格的从库（5432） |
 {.full-width}
 
-以默认的 `pg-meta` 集群为例，它提供四种默认服务：
+在默认的单节点 `pg-meta` 集群中，`5433` 和 `5434` 都通向主库的连接池，`5436` 直连主库。**`5438` 没有可用后端**，因为集群里没有从库。
+
+以下示例使用 [`ha/full`](/docs/conf/full/) 中的三节点 `pg-test` 集群，假定域名已解析，并已通过 `PGUSER` 等方式指定有相应权限的用户。
 
 ```bash
-psql postgres://dbuser_meta:DBUser.Meta@pg-meta:5433/meta   # pg-meta-primary : 通过主要的 pgbouncer(6432) 进行生产读写
-psql postgres://dbuser_meta:DBUser.Meta@pg-meta:5434/meta   # pg-meta-replica : 通过备份的 pgbouncer(6432) 进行生产只读
-psql postgres://dbuser_dba:DBUser.DBA@pg-meta:5436/meta     # pg-meta-default : 通过主要的 postgres(5432) 直接连接
-psql postgres://dbuser_stats:DBUser.Stats@pg-meta:5438/meta # pg-meta-offline : 通过离线的 postgres(5432) 直接连接
+psql -h pg-test -p 5433 -d test  # 读写，经过主库连接池
+psql -h pg-test -p 5434 -d test  # 读流量，默认经过连接池
+psql -h pg-test -p 5436 -d test  # 管理与批量写入，直连主库
+psql -h pg-test -p 5438 -d test  # 离线查询，优先直连 pg-test-3
 ```
 
 从示例集群 [架构图](/docs/concept/arch) 上可以看出这四种服务的工作方式：
 
 [![pigsty-ha.png](/img/pigsty/ha.png)](/docs/concept/ha)
 
-这里 `pg-meta` 的实际 DNS 目标由 [`pg_dns_target`](/docs/pgsql/param#pg_dns_target) 决定：默认 `auto` 在启用 L2 VIP 时指向 VIP，否则指向清单中的主实例 IP。默认配置并不启用 VIP，详见 [服务接入](#接入服务)。
+集群域名的目标由 [`pg_dns_target`](/docs/pgsql/param#pg_dns_target) 决定。默认的 `auto` 在启用 L2 VIP 时指向 VIP，否则指向清单主实例的 IP。`ha/full` 为 `pg-test` 配置了 VIP `10.10.10.3`。
 
 
 
@@ -134,16 +136,16 @@ Pigsty 允许您定义自己的服务：
 
 对于 PostgreSQL 集群来说，通常只需要关注前两者即可。
 每一条服务定义都会在所有相关 HAProxy 实例的配置目录下生成一个新的配置文件：[`/etc/haproxy/conf.d/<pg_cluster>-<service>.cfg`](https://github.com/pgsty/pigsty/blob/main/roles/pgsql/templates/service.cfg)
-下面是一个自定义的服务样例 `standby`：当您想要对外提供没有复制延迟的只读服务时，就可以在  [`pg_services`](/docs/pgsql/param#pg_services) 新增这条记录：
+下面的 `standby` 服务优先使用同步备库，并允许主库作为备用后端。可将这条记录加入 [`pg_services`](/docs/pgsql/param#pg_services)。
 
 ```yaml
 - name: standby                   # 必选，服务名称，最终的 svc 名称会使用 `pg_cluster` 作为前缀，例如：pg-meta-standby
   port: 5435                      # 必选，暴露的服务端口（作为 kubernetes 服务节点端口模式）
   ip: "*"                         # 可选，服务绑定的 IP 地址，默认情况下为所有 IP 地址
   selector: "[]"                  # 必选，服务成员选择器，使用 JMESPath 来筛选配置清单
-  backup: "[? pg_role == `primary`]"  # 可选，服务成员选择器（备份），也就是当默认选择器选中的实例都宕机后，服务才会由这里选中的实例成员来承载
+  backup: "[? pg_role == `primary`]"  # 将清单中标为 primary 的实例列为备用后端
   dest: default                   # 可选，目标端口，default|postgres|pgbouncer|<port_number>，默认为 'default'，即由 pg_default_service_dest 决定
-  check: /sync                    # 可选，健康检查 URL 路径，默认为 /，这里使用 Patroni API：/sync ，只有同步备库和主库才会返回 200 健康状态码 
+  check: /read-only-sync          # 允许同步备库和主库，若只允许同步备库则使用 /sync
   maxconn: 5000                   # 可选，允许的前端连接最大数，默认为5000
   balance: roundrobin             # 可选，haproxy 负载均衡算法（默认为 roundrobin，其他选项：leastconn）
   options: 'inter 2s fastinter 1s downinter 2s rise 3 fall 3 on-marked-down shutdown-sessions slowstart 30s maxconn 3000 maxqueue 128 weight 100'
@@ -164,17 +166,18 @@ listen pg-test-standby
     balance roundrobin     # <--- 负载均衡算法为 rr 轮询，还可以使用 leastconn 
     option httpchk         # <--- 启用 HTTP 健康检查
     option http-keep-alive # <--- 保持HTTP连接
-    http-check send meth OPTIONS uri /sync   # <---- 这里使用 /sync ，Patroni 健康检查 API ，只有同步备库和主库才会返回 200 健康状态码。 
+    http-check send meth OPTIONS uri /read-only-sync
     http-check expect status 200             # <---- 健康检查返回代码 200 代表正常
     default-server inter 2s fastinter 1s downinter 2s rise 3 fall 3 on-marked-down shutdown-sessions slowstart 30s maxconn 3000 maxqueue 128 weight 100
-    # servers： # pg-test 集群全部三个实例都被 selector: "[]" 圈中，成为 pg-test-standby 服务的后端；/sync 健康检查只放行主库和同步备库。
-    server pg-test-1 10.10.10.11:6432 check port 8008 weight 100 backup  # <----- 唯独主库满足条件 pg_role == `primary`， 被 backup selector 选中。
-    server pg-test-3 10.10.10.13:6432 check port 8008 weight 100         #        因此作为服务的兜底实例：平时不承载请求，其他从库全部宕机后，才会承载只读请求，从而最大避免了读写服务受到只读服务的影响
-    server pg-test-2 10.10.10.12:6432 check port 8008 weight 100         #        
+    # 健康检查只放行主库和同步备库
+    server pg-test-1 10.10.10.11:6432 check port 8008 weight 100 backup
+    server pg-test-3 10.10.10.13:6432 check port 8008 weight 100
+    server pg-test-2 10.10.10.12:6432 check port 8008 weight 100
 ```
 
-在这里，`pg-test` 集群全部三个实例都被 `selector: "[]"` 给圈中了，渲染进入 `pg-test-standby` 服务的后端服务器列表中。但是因为还有 `/sync` 健康检查，Patroni Rest API 只有在主库和 [同步备库](/docs/pgsql/config/cluster#同步备库) 上才会返回代表健康的 HTTP 200 状态码，因此只有主库和同步备库才能真正承载请求。
-此外，主库因为满足条件 `pg_role == primary`， 被 backup selector 选中，被标记为了备份服务器，只有当没有其他实例（也就是同步备库）可以满足需求时，才会顶上。
+`selector: "[]"` 把三个实例都写入 HAProxy 配置。初始拓扑下，`pg-test-1` 带有 `backup` 标记，因此先使用通过检查的同步备库。没有合格的非备用后端时，仍可使用通过检查的主库。
+
+[Patroni 健康检查](https://patroni.readthedocs.io/en/latest/rest_api.html#health-check-endpoints) 中，`/sync` 只接受同步备库，`/read-only-sync` 还接受主库。同步备库收到 WAL 后可能尚未完成回放。要求立即读到刚提交的变更时，可在主库上读取。
 
 
 ---------------
@@ -213,9 +216,7 @@ Primary 服务可能是生产环境中最关键的服务，它在 5433 端口提
 >     server pg-test-2 10.10.10.12:6432 check port 8008 weight 100
 > ```
 
-Patroni 的 [高可用](/docs/concept/ha) 机制确保任何时候最多只会有一个实例的 `/primary` 健康检查为真，因此 Primary 服务将始终将流量路由到主实例。
-
-使用 Primary 服务而不是直连数据库的一个好处是，如果集群因为某种情况出现了双主（比如在没有 watchdog 的情况下 kill -9杀死主库 Patroni），Haproxy 在这种情况下仍然可以避免脑裂，因为它只会在 Patroni 存活且返回主库状态时才会分发流量。
+Patroni 的 `/primary` 检查要求 PostgreSQL 处于主库角色，且 Patroni 持有领导者锁。故障切换期间可能暂时没有合格后端。HAProxy 按健康检查结果转发新连接，客户端需要在连接中断后重连。防止双主还取决于 [高可用机制](/docs/concept/ha) 和故障节点隔离。
 
 
 
@@ -230,13 +231,8 @@ Replica 服务在生产环境中的重要性仅次于 Primary 服务，它在 54
 - { name: replica ,port: 5434 ,dest: default  ,check: /read-only ,selector: "[]" , backup: "[? pg_role == `primary` || pg_role == `offline` ]" }
 ```
 
-- 选择器参数 `selector: "[]"` 意味着所有集群成员都将被包括在 Replica 服务中
-- 所有实例都能够通过健康检查（`check: /read-only`），承载 Replica 服务的流量。
-- 备份选择器：`[? pg_role == 'primary' || pg_role == 'offline' ]` 将主库和 [离线从库](/docs/pgsql/config/cluster#离线从库) 标注为备份服务器。
-- 只有当所有 [普通从库](/docs/pgsql/config/cluster#只读从库) 都宕机后，Replica 服务才会由主库或离线从库来承载。
-- 目的地参数 `dest: default` 意味着 Replica 服务的目的地也受到 [`pg_default_service_dest`](/docs/pgsql/param#pg_default_service_dest) 参数的影响
-- `dest` 默认值 `default` 会被替换为 `pg_default_service_dest` 的值，默认为 `pgbouncer`，这一点和 [Primary服务](#primary服务) 相同
-- 默认情况下 Replica 服务的目的地默认是从库上的连接池，也就是由 [`pgbouncer_port`](/docs/pgsql/param#pgbouncer_port) 指定的端口，默认为 6432
+- `selector: "[]"` 选中所有成员。清单中的 `primary` 和 [`offline`](/docs/pgsql/config/cluster#离线从库) 实例标为 `backup`，仅在没有合格的非备用后端时参与路由。
+- `/read-only` 允许主库及符合条件的副本通过检查。HAProxy 使用 [`pg_default_service_dest`](/docs/pgsql/param#pg_default_service_dest) 指定的后端，默认为 PgBouncer（`6432`）。
 
 > [!DETAILS]- 示例：pg-test-replica 的 haproxy 配置
 > ```ini
@@ -256,9 +252,9 @@ Replica 服务在生产环境中的重要性仅次于 Primary 服务，它在 54
 >     server pg-test-2 10.10.10.12:6432 check port 8008 weight 100
 > ```
 
-Replica 服务非常灵活：如果有存活的专用 Replica 实例，那么它会优先使用这些实例来承载只读请求，只有当从库实例全部宕机后，才会由主库来兜底只读请求。对于常见的一主一从双节点集群就是：只要从库活着就用从库，从库挂了再用主库。
+**`5434` 不强制只读。** 以一主一从为例，初始主库标为 `backup`，正常情况下流量走从库。若从库被提升为主库，Patroni 的健康检查会随之变化，但 HAProxy 配置中的 `backup` 标记会保留。新主库仍可能优先承担读流量。
 
-此外，除非专用只读实例全部宕机，Replica 服务也不会使用专用 Offline 实例，这样就避免了在线快查询与离线慢查询混在一起，相互影响。
+需要限制写入时，请为客户端分配只读权限。若只允许连接从库，可通过 [`pg_services`](/docs/pgsql/param/#pg_services) 另建使用 `check: /replica` 的服务，并考虑没有合格从库时的连接失败。
 
 
 
@@ -307,13 +303,11 @@ Offline 服务在 5438 端口上提供服务，它绕开连接池直接访问 Po
 - { name: offline ,port: 5438 ,dest: postgres ,check: /replica   ,selector: "[? pg_role == `offline` || pg_offline_query ]" , backup: "[? pg_role == `replica` && !pg_offline_query]"}
 ```
 
-Offline 服务将流量直接路由到专用的 [离线从库](/docs/pgsql/config/cluster#离线从库) 上，或者带有 [`pg_offline_query`](/docs/pgsql/param#pg_offline_query) 标记的普通 [只读实例](/docs/pgsql/config/cluster#只读从库)。
+- **首选后端** 为清单中 [`pg_role`](/docs/pgsql/param#pg_role) 等于 `offline` 或 [`pg_offline_query`](/docs/pgsql/param#pg_offline_query) 为 `true` 的实例。
+- **备用后端** 为 `pg_role: replica` 且未启用 `pg_offline_query` 的实例。首选后端都不可用时，HAProxy 才选用备用后端。
+- 两组都必须通过 `/replica` 检查。当前主库无法通过检查，因此只有主库时没有可用后端。
 
-- 选择器参数从集群中筛选出了两种实例：[`pg_role`](/docs/pgsql/param#pg_role) = `offline` 的离线从库，或是带有 [`pg_offline_query`](/docs/pgsql/param#pg_offline_query) = `true` 标记的普通 [只读实例](/docs/pgsql/config/cluster#只读从库)
-- 专用离线从库和打标记的普通从库主要的区别在于：前者默认不承载 [Replica服务](#replica服务) 的请求，避免快慢请求混在一起，而后者默认会承载。
-- 备份选择器参数从集群中筛选出了一种实例：不带 offline 标记的普通从库，这意味着如果离线实例或者带 Offline 标记的普通从库挂了之后，其他普通的从库可以用来承载 Offline 服务。
-- 健康检查 `/replica` 只会针对从库返回 200， 主库会返回错误，因此 Offline 服务 永远不会将流量分发到主库实例上去，哪怕集群中只剩这一台主库。
-- 同时，主库实例既不会被选择器圈中，也不会被备份选择器圈中，因此它永远不会承载 Offline 服务。因此 Offline 服务总是可以避免用户访问主库，从而避免对主库的影响。
+在 `ha/full` 模板中，`pg-test-3` 是带有 `pg_offline_query: true` 标记的普通副本，既是 `5438` 的首选后端，也正常承载 `5434` 的读流量。若将它改为 `pg_role: offline`，它在 `5434` 上就会成为备用后端。
 
 > [!DETAILS]- 示例：pg-test-offline 的 haproxy 配置
 > ```ini
@@ -384,9 +378,9 @@ Pigsty 使用不同的 **端口** 来区分 [pg services](#服务概述)
 | 5432 | postgres  | 数据库 | 直接访问 postgres 服务器           |
 | 6432 | pgbouncer | 中间件 | 访问 postgres 前先通过连接池中间件      |
 | 5433 | primary   | 服务  | 访问主 pgbouncer (或 postgres)  |
-| 5434 | replica   | 服务  | 访问备份 pgbouncer (或 postgres) |
+| 5434 | replica   | 服务  | 读流量，主库也可通过健康检查 |
 | 5436 | default   | 服务  | 访问主 postgres                |
-| 5438 | offline   | 服务  | 访问离线 postgres               |
+| 5438 | offline   | 服务  | 离线查询，仅直连合格的从库 |
 {.full-width}
 
 **组合**

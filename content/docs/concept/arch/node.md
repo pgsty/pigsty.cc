@@ -156,3 +156,32 @@ PGSQL 节点在 [**普通节点**](#普通节点) 的基础上，还会额外运
 
 其中，`vip-manager` 只有当用户配置了 **PG VIP** 时才会启用。
 在 [**`pg_services`**](/docs/pgsql/service) 中可以定义更多的 [**自定义服务**](/docs/pgsql/service#定义服务)，这些服务会被 `haproxy` 对外暴露，并使用更多的服务端口。
+
+
+--------
+
+## 节点关系
+
+管理节点运行 Ansible，INFRA 节点提供软件仓库、域名解析和监控等服务。单机部署中这些职责由同一台机器承担。分开部署时，按节点实际能访问的服务地址设置 [`admin_ip`](/docs/infra/param/#admin_ip)。它也用于替换下列配置中的 `${admin_ip}` 占位符。
+
+| 参数 | 默认行为或用途 |
+|:---|:---|
+| [`repo_endpoint`](/docs/infra/param/#repo_endpoint) | 本地仓库服务入口为 `http://${admin_ip}:80` |
+| [`repo_upstream`](/docs/infra/param/#repo_upstream) | `local` 软件源指向 `http://${admin_ip}/pigsty`，APT 使用平面仓库 `./` |
+| [`infra_portal`](/docs/infra/param/#infra_portal) | 默认首页使用 `i.pigsty`。自定义反向代理可在 `endpoint` 中引用该地址 |
+| [`dns_records`](/docs/infra/param/#dns_records) | dnsmasq 将 `i.pigsty` 等域名指向该地址 |
+| [`node_default_etc_hosts`](/docs/node/param/#node_default_etc_hosts) | 默认静态记录包含 `${admin_ip} i.pigsty` |
+| [`node_etc_hosts`](/docs/node/param/#node_etc_hosts) | 追加自定义静态记录，默认空列表 |
+| [`node_dns_servers`](/docs/node/param/#node_dns_servers) | 默认名称服务器为 `${admin_ip}`，实际写入取决于 `node_dns_method` |
+| [`node_ntp_servers`](/docs/node/param/#node_ntp_servers) | 默认使用 `pool pool.ntp.org iburst`，也可显式指定内部时钟源。含该占位符的条目会在管理地址所在节点跳过 |
+{.full-width .wide .expand}
+
+多套 INFRA 时，为不同机房或网段选定可达的服务节点，分别检查仓库、DNS 和时间同步。管理节点可以独立部署。下表只列举拓扑，同一主机可承担多个角色。
+
+| 规模       | ADMIN | INFRA | ETCD | MINIO | PGSQL |
+|:-----------:|:-----:|:-----:|:----:|:-----:|:-----:|
+| 单机 |   1   |   1   |  1   |   0   |   1   |
+| 三节点      |   1   |   3   |  3   |   0   |   3   |
+| 小型生产  |   1   |   2   |  3   |   0   |   N   |
+| 大型生产  |   2   |   3   |  5   |  4+   |   N   |
+{.full-width .wide .expand}

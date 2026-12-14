@@ -1,7 +1,7 @@
 ---
 title: Pgbouncer 连接池管理
 linkTitle: 连接池管理
-weight: 50
+weight: 55
 description: 使用 Pgbouncer 管理连接池，包括暂停、恢复、禁用、启用、重连、终止、重载等操作。
 icon: fa-solid fa-filter
 module: [PGSQL]
@@ -77,19 +77,30 @@ Pgbouncer 的配置文件位于 `/etc/pgbouncer/` 目录，由 Pigsty 统一生�
 
 Pigsty 会自动管理 `database.txt` 和 `userlist.txt`，在 [**创建数据库**](/docs/pgsql/admin/db#创建数据库) 或 [**创建用户**](/docs/pgsql/admin/user#创建用户) 时自动更新这些文件。
 
-您也可以手动编辑配置文件后执行 `RELOAD` 使其生效：
+持久修改请先更新清单，再用 `pgbouncer_config,pgbouncer_reload` 应用。手工编辑会在下次渲染时被覆盖。若仅需重新加载现有文件，可在节点上执行 `sudo systemctl reload pgbouncer`。
 
-```bash
-# 编辑配置
-$ vim /etc/pgbouncer/pgbouncer.ini
+### 客户端 TLS
 
-# 重载生效：通过 systemctl
-$ sudo systemctl reload pgbouncer
+连接 PostgreSQL 与连接 PgBouncer 使用不同的 TLS 设置。默认情况下，PostgreSQL 直连端口 `5432` 支持 TLS，PgBouncer 的 `6432` 端口关闭客户端 TLS。默认读写服务 `5433` 和只读服务 `5434` 经 HAProxy 转发至连接池，因此也受该设置影响。使用自定义服务时，先确认实际后端。
 
-# 重载生效，本身是 pg_dbsu / postgres 用户
-$ pgb -c "RELOAD;"
+在目标集群的 `vars` 中设置 [`pgbouncer_sslmode`](/docs/pgsql/param/#pgbouncer_sslmode)。迁移期间可先使用 `allow`，逐一验证客户端，再改为 `require`。切换到 `require` 后，使用明文 TCP 的客户端将无法建立新连接。
+
+```yaml
+pgbouncer_sslmode: require
 ```
 
+```bash
+./pgsql.yml -l pg-meta -t pgbouncer_config,pgbouncer_reload --check
+./pgsql.yml -l pg-meta -t pgbouncer_config,pgbouncer_reload
+```
+
+以上命令会重新渲染该集群的连接池配置、HBA 和用户文件。确认 `pg_reload` 为 `true`。PgBouncer 默认复用 `/pg/cert/server.crt` 与对应私钥。用已加入连接池的数据库和用户设置 `PGDATABASE` 与 `PGUSER`，把以下主机名、地址及 CA 路径换成实际值，在客户端验证新连接。
+
+```bash
+psql "host=pg-meta hostaddr=10.10.10.10 port=6432 sslmode=verify-full sslrootcert=/etc/pki/ca.crt" -c '\conninfo'
+```
+
+再通过应用实际使用的地址和端口验证一次。`host` 必须匹配证书 SAN。服务端的 `require` 要求加密，客户端的 `verify-full` 负责验证证书链与服务端身份。这里验证的是客户端到连接池这一段，数据库里的 `pg_stat_ssl` 反映的是连接池到 PostgreSQL 的连接。
 
 
 ----------------

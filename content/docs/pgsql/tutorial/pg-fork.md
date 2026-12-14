@@ -1,7 +1,7 @@
 ---
 title: 克隆与旁路恢复 PostgreSQL 实例
 linkTitle: Fork 实例
-weight: 1708
+weight: 1709
 description: 使用 pg-fork 创建本机物理副本，并以 pg-pitr 对停止的数据目录执行低层恢复。
 icon: fa-solid fa-code-fork
 categories: [任务]

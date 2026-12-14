@@ -16,8 +16,10 @@ Mimus 19 软件包覆盖 EL 9/10、Debian 12/13 和 Ubuntu 22.04/24.04/26.04 的
 ```bash
 ./bootstrap
 ./configure -c fork/mimus -g
-./deploy.yml
+./deploy.yml -i pigsty.yml -l 'localhost,pg-meta'
 ```
+
+此时 PostgreSQL 已预加载 `pg_tde`，新建普通表仍使用 `heap`。要启用加密，请按 [单节点透明加密指南](/docs/pgsql/admin/tde/) 运行 `vault.yml` 和 `pgsql-tde.yml`，再单独启用 WAL 加密。
 
 ## 配置与运维说明
 

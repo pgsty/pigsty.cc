@@ -80,6 +80,8 @@ pgbackrest_repo:
 或使用 `pgsodium`、`pgcrypto`、`anonymizer` 等 [**安全扩展**](/ext/cate/sec/) 在列级实现加密与脱敏 —— safe 模板已预装这一类扩展。
 此外，全盘加密（LUKS、dm-crypt）在操作系统层解决介质被盗问题，与数据库层方案互补。
 
+`fork/mimus` 和 `fork/pgtde` 预先加密本地备份仓库。表加密需要另行配置数据库密钥，WAL 加密还需要重启。详见 [单节点透明加密指南](/docs/pgsql/admin/tde/)。
+
 
 ---------------------
 

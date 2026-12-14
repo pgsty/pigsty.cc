@@ -7,7 +7,9 @@ module: [PGSQL]
 categories: [参考]
 ---
 
-Pigsty 提供 [**{{< param pgext_count >}} 个已打包扩展**](/ext/list/)，覆盖时序、地理、向量、全文检索、分析、特性增强等 16 大类别，开箱即用。
+Pigsty 提供 [**{{< param pgext_count >}} 个已打包扩展**](/ext/list/)，覆盖时序、地理、向量、全文检索、分析、特性增强等 16 大类别。其中 73 个随 PostgreSQL contrib 提供，其余扩展对应 465 个独立包族。同一个包可以包含多个扩展。
+
+PGEXT 1.11.0 目录中，628 个扩展标注支持 PG18，561 个标注支持 PG19。安装前请核对 [**操作系统与架构**](/ext/os/) 和 [**目标大版本的包矩阵**](https://pgext.cloud/matrix)。
 
 在 Pigsty 中使用扩展涉及四个核心步骤：[**下载**](/docs/pgsql/ext/download)、[**安装**](/docs/pgsql/ext/install)、[**配置/加载**](/docs/pgsql/ext/config) 与 [**启用**](/docs/pgsql/ext/create)。
 

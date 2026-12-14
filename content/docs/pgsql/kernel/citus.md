@@ -62,6 +62,8 @@ all:
   vars:                               # 所有 Citus 集群的全局参数
     pg_mode: citus                    # pgsql 集群模式需要设置为： citus
     pg_shard: pg-citus                # citus 水平分片名称： pg-citus
+    pg_extensions: [ citus, postgis, timescaledb ]
+    pg_libs: 'citus, timescaledb, pg_stat_statements, auto_explain'
     pg_primary_db: meta               # citus 数据库名称：meta
     pg_dbsu_password: DBUser.Postgres # 如果使用 dbsu ，那么需要为其配置一个密码
     pg_users: [ { name: dbuser_meta ,password: DBUser.Meta ,pgbouncer: true ,roles: [ dbrole_admin ] } ]

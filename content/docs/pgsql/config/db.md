@@ -23,6 +23,8 @@ Pigsty 会对默认模板数据库 `template1` 进行修改与定制，创建默
 
 ## 定义数据库
 
+下面的 `cmdb.sql` 用于初始化空库。更新已有数据库之前，请先检查 [基线 SQL](#baseline) 是否可以重复执行。
+
 业务数据库定义在数据库集群参数 [**`pg_databases`**](/docs/pgsql/param#pg_databases) 中，这是一个数据库定义构成的对象数组。
 在集群初始化时，数组内的数据库按照 **定义顺序** 依次创建，因此后面定义的数据库可以使用先前定义的数据库作为 **模板**。
 
@@ -451,12 +453,25 @@ ALTER DATABASE "limited_db" CONNECTION LIMIT 50;
 基线文件通常包含表结构定义、初始数据、存储过程等，用于初始化新数据库。
 路径是相对于 Ansible 搜索路径的相对路径，通常放在 `files/` 目录下。
 
-只要定义了 `baseline`，当前角色在每次为该数据库执行置备任务时都会运行该文件，即使数据库已经存在；`state: recreate` 时也会重新执行。因此基线 SQL 应设计为幂等脚本，或避免在现有数据库上重复执行。
+只要定义了 `baseline`，[置备任务](https://github.com/pgsty/pigsty/blob/main/roles/pgsql/tasks/database.yml) 每次都会执行该文件。数据库已存在时，跳过建库并不会跳过基线。使用 `state: recreate` 重建后也会加载基线。
 
 ```yaml
 - name: myapp
   baseline: myapp_schema.sql  # 会查找 files/myapp_schema.sql
 ```
+
+> [!WARNING] `cmdb.sql` 会清空已有模式
+> [`files/cmdb.sql`](https://github.com/pgsty/pigsty/blob/main/files/cmdb.sql) 先后删除并重建 `pigsty` 和 `pglog` 两个模式，连同其中的数据及依赖对象一起删除。只在空库初始化 [CMDB](/docs/concept/iac/cmdb/) 时使用它。一次性初始化结束后，从该库的 `pg_databases` 条目移除 `baseline` 字段，不要留空。
+
+如果只想在本次更新跳过基线，先确认目标库是 `state: create`（默认），核对其余配置和备份，再直接运行剧本。下例更新 `pg-meta` 上已有的 `meta` 库。
+
+```bash
+./pgsql-db.yml -i pigsty.yml -l pg-meta -e dbname=meta --skip-tags pg_db_baseline
+```
+
+`bin/pgsql-db` 不会转发这个选项。`--skip-tags pg_db_baseline` 只跳过执行基线 SQL，仍会复制基线文件并应用其他配置。它无法阻止 `state: absent` 删除数据库，也无法阻止 `state: recreate` 重建数据库。
+
+`pgsql.yml -t pg_db` 会处理集群中 `pg_databases` 列出的所有数据库，`pg_provision` 和完整部署也可能执行同一组任务。只更新一个库时，请使用上面的 `pgsql-db.yml`，并核对 `dbname`。
 
 ### `schemas`
 

@@ -1,17 +1,35 @@
 ---
 title: 参数列表
 weight: 475
-description: Pigsty v4.x 配置参数总览与模块参数导航
+description: Pigsty v4.7 配置参数总览、升级变更与模块参数导航
 icon: fa-solid fa-sliders
 categories: [参考]
 ---
 
-本文是 Pigsty v4.x 的参数导航页，不重复展开每个参数的详细解释。
-参数细节请进入各模块的 `param` 页面查看。
+按 `files/cmdb.sql` 统计，12 个模块合计收录 **406** 个公开配置参数（包含各模块的部署与受保护移除参数）。各模块成熟度详见 [**模块列表**](/docs/ref/module/)。
 
-下表按 `files/cmdb.sql` 默认参数基线统计，12 个模块合计收录 **406** 个公开配置参数（包含各模块的部署与受保护移除参数）。各模块成熟度详见 [**模块列表**](/docs/ref/module/)。
+## 从 v4.6 升级
 
-v4.7.0 新增的模块开关与配置项包括 [**PG 服务端证书的附加 SAN**](/docs/pgsql/param/#pg_sans)、[**dnsmasq 的上游 DNS**](/docs/infra/param/#dns_upstreams)、[**Grafana 的匿名访问开关**](/docs/infra/param/#grafana_anon_enabled)、[**PostgreSQL TLS 密钥交换组**](/docs/pgsql/param/#pg_ssl_groups)、[**Docker 防火墙后端**](/docs/docker/param/#docker_firewall_backend) 和 [**OpenBao 审计日志的轮转保留份数**](/docs/vault/param/#vault_audit_retention)。Nginx 的三项 Certbot 配置由 [`acme_sign`](/docs/infra/param/#acme_sign)、[`acme_curve`](/docs/infra/param/#acme_curve) 和 [`acme_options`](/docs/infra/param/#acme_options) 替换。Supabase Vault 与 pgsodium 共用 [`pg_secret_key`](/docs/pgsql/param/#pg_secret_key) 和 [`pg_getkey_script`](/docs/pgsql/param/#pg_getkey_script)。 新增 [**`pgbackrest_tde_wal`**](/docs/pgsql/param/#pgbackrest_tde_wal)，供 Percona TDE 和 Mimus 处理 WAL 归档与恢复。
+对比两个版本的 [`files/cmdb.sql`](https://github.com/pgsty/pigsty/blob/main/files/cmdb.sql)，v4.7 新增 12 个参数名，移除 5 个旧名，公开参数从 **399** 个增至 **406** 个。升级时请检查现有清单中的旧参数和显式覆盖值。
+
+| 模块 | 新参数 | 默认行为与迁移要点 |
+|:-----|:------|:-----------------|
+| INFRA | [`acme_sign`](/docs/infra/param/#acme_sign)、[`acme_curve`](/docs/infra/param/#acme_curve)、[`acme_options`](/docs/infra/param/#acme_options) | 默认不签发，密钥类型为 `ec384`。未指定 `acme_sign` 时兼容 `certbot_sign`。`certbot_email` 和 `certbot_options` 需按 lego 语法迁移。 |
+| INFRA | [`dns_upstreams`](/docs/infra/param/#dns_upstreams)、[`grafana_anon_enabled`](/docs/infra/param/#grafana_anon_enabled) | 空列表让 dnsmasq 使用 `/etc/resolv.conf`。Grafana 默认允许匿名查看，`ha/safe` 模板关闭匿名访问。 |
+| PGSQL | [`pg_sans`](/docs/pgsql/param/#pg_sans)、[`pg_ssl_groups`](/docs/pgsql/param/#pg_ssl_groups) | 默认不追加服务端证书 SAN。PG 18 及以上的 TLS 密钥交换组默认为 `auto`，可在全局或集群级指定。 |
+| PGSQL | [`pg_secret_key`](/docs/pgsql/param/#pg_secret_key)、[`pg_getkey_script`](/docs/pgsql/param/#pg_getkey_script) | Supabase Vault 与 pgsodium 共用。旧密钥参数 `pgsodium_key` 仍可回退使用，`pgsodium_getkey_script` 需改名。迁移时保留原密钥。 |
+| PGSQL | [`pgbackrest_tde_wal`](/docs/pgsql/param/#pgbackrest_tde_wal) | 默认关闭。Percona TDE 和 Mimus 启用此项后，归档前解密 WAL，恢复时重新加密。请单独保护备份仓库。 |
+| DOCKER | [`docker_firewall_backend`](/docs/docker/param/#docker_firewall_backend) | 默认 `auto`，按平台选择防火墙后端。 |
+| VAULT | [`vault_audit_retention`](/docs/vault/param/#vault_audit_retention) | OpenBao 审计日志默认保留 7 份轮转文件。 |
+{.wide .expand}
+
+已有参数也有以下变化。
+
+- [`pg_role`](/docs/pgsql/param/#pg_role) 取消隐式的 `replica` 默认值。可以在组变量中指定共同角色，再给主库单独设置 `primary`。每个物理集群必须恰有一个 `primary`。
+- [`pg_parameters`](/docs/pgsql/param/#pg_parameters) 的登记范围从集群级扩展到全局、集群和实例级。[`pg_default_roles`](/docs/pgsql/param/#pg_default_roles) 为 `dbuser_monitor` 增加 `pg_stat_statements.track: none`。
+- [`node_admin_ssh_exchange`](/docs/node/param/#node_admin_ssh_exchange) 默认改为 `false`，节点间不再默认互换管理员 SSH 公钥。
+- [`kafka_rm_data`](/docs/kafka/param/#kafka_rm_data) 默认改为 `null`。移除整个集群时默认删除数据，移除单个成员时默认保留。
+- [`claude_package`](/docs/vibe/param/#claude_package) 默认软件包名从 `claude` 改为 `claude-code`。
 
 --------
 

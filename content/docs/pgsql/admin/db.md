@@ -10,6 +10,9 @@ categories: [任务]
 
 ## 快速上手
 
+> [!WARNING] 在已有库上先检查 `state` 和 `baseline`
+> 日常更新使用 `state: create`（默认）。`state: recreate` 会先删库。即使数据库已存在，`bin/pgsql-db` 仍会执行配置的 [基线 SQL](/docs/pgsql/config/db/#baseline)。如果 `meta` 沿用了 `baseline: cmdb.sql`，先移除该字段或跳过基线，以保留 `pigsty` 和 `pglog` 中的数据。
+
 Pigsty 使用声明式管理方式，首先在 [**配置清单**](/docs/concept/iac/inventory) 中 [**定义数据库**](/docs/pgsql/config/db)，然后使用 `bin/pgsql-db <cls> <dbname>` 创建或修改数据库。
 
 ```yaml
@@ -89,12 +92,24 @@ bin/pgsql-db pg-meta myapp    # 例子，在 pg-meta 集群中创建 myapp 数�
 > [!NOTE] 建议使用剧本创建数据库
 > 如果您需要手工创建数据库，那么需要自行确保 pgbouncer 连接池 / grafana 数据源同步。
 
+### 验证连接池和监控注册
+
+- `pgbouncer_enabled: false` 会跳过连接池任务。启用连接池时，数据库默认加入，用户需单独声明 `pgbouncer: true`。检查 `/etc/pgbouncer/database.txt` 并用业务账号通过实际入口连接。
+- 默认情况下，`pgsql-db.yml` 在各 INFRA 节点上为每个实例生成 `/infra/datasources/<pg_cluster>-<pg_seq>.<dbname>.json`，并通过 Grafana API 先删除同名数据源再注册。数据源直连实例的 `pg_port`。文件包含敏感连接信息，请勿公开。
+- 注册任务允许失败。数据库创建成功后，还要到 Grafana 核对数据源名称并测试连接。修复 INFRA 或 Grafana 配置后，可单独重试已声明的数据库。
+
+```bash
+./pgsql-db.yml -l pg-meta -e dbname=meta -t add_ds
+```
+
+在数据库定义中设置 `register_datasource: false` 可跳过注册与注销。若已有同名数据源需要清理，请先检查 Grafana 中的实际状态。
+
 
 ----------------
 
 ## 修改数据库
 
-修改数据库与创建数据库使用相同的命令，在没有定义 `baseline` SQL 的情况下剧本是幂等的。
+修改与创建数据库使用相同的命令。执行前检查会变更的属性、扩展、模式和连接池设置。
 
 当目标数据库已存在时，Pigsty 会修改目标数据库的属性使其符合配置。然而，一些属性只能在数据库创建时设置。
 

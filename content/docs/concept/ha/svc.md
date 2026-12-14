@@ -37,7 +37,7 @@ psql postgres://dbuser_view:DBUser.Viewer@pg-meta/meta     # 用默认的只读�
 ## 服务概述
 
 在真实世界生产环境中，我们会使用基于复制的主从数据库集群。集群中有且仅有一个实例作为领导者（[主库](/docs/pgsql/config/cluster#读写主库)）可以接受写入。
-而其他实例（[从库](/docs/pgsql/config/cluster#只读从库)）则会从持续从集群领导者获取变更日志，与领导者保持一致。同时，从库还可以承载只读请求，在读多写少的场景下可以显著分担主库的负担，
+而其他实例（[从库](/docs/pgsql/config/cluster#只读从库)）则会持续从集群领导者获取变更日志，与领导者保持一致。同时，从库还可以承载只读请求，在读多写少的场景下可以显著分担主库的负担，
 因此对集群的写入请求与只读请求进行区分，是一种十分常见的实践。
 
 此外对于高频短连接的生产环境，我们还会通过连接池中间件（Pgbouncer）对请求进行池化，减少连接与后端进程的创建开销。但对于 ETL 与变更执行等场景，我们又需要绕过连接池，直接访问数据库。
@@ -51,13 +51,13 @@ psql postgres://dbuser_view:DBUser.Viewer@pg-meta/meta     # 用默认的只读�
 对于生产数据库集群，至少应当提供这两种服务：
 
 - **读写服务（primary）**：写入数据：只能由主库所承载。
-- **只读服务（replica）**：读取数据：可以由从库承载，没有从库时也可由主库承载
+- **只读服务（replica）** 承载读流量，默认也允许主库通过健康检查。
 
 此外，根据具体的业务场景，可能还会有其他的服务，例如：
 
 - **默认直连服务（default）**：允许（管理）用户，绕过连接池直接访问数据库的服务
-- **离线从库服务（offline）**：不承接线上只读流量的专用从库，用于 ETL 与分析查询
-- **同步从库服务（standby）**：没有复制延迟的只读服务，由 [同步备库](/docs/pgsql/config/cluster#同步备库) /主库处理只读查询
+- **离线从库服务（offline）** 用于 ETL 与分析查询，优先直连指定的健康从库。
+- **同步从库服务（standby）** 可按需定义，优先将查询路由到 [同步备库](/docs/pgsql/config/cluster#同步备库)。
 - **延迟从库服务（delayed）**：访问同一个集群在一段时间之前的旧数据，由 [延迟从库](/docs/pgsql/config/cluster#延迟集群) 来处理
 
 
@@ -93,10 +93,12 @@ Pigsty 使用不同的 **端口** 来区分 [pg services](#服务概述)
 | 5432 | postgres  | 数据库 | 直接访问 postgres 服务器           |
 | 6432 | pgbouncer | 中间件 | 访问 postgres 前先通过连接池中间件      |
 | 5433 | primary   | 服务  | 访问主 pgbouncer (或 postgres)  |
-| 5434 | replica   | 服务  | 访问备份 pgbouncer (或 postgres) |
+| 5434 | replica   | 服务  | 读流量，主库也可通过健康检查 |
 | 5436 | default   | 服务  | 访问主 postgres                |
-| 5438 | offline   | 服务  | 访问离线 postgres               |
+| 5438 | offline   | 服务  | 离线查询，仅直连合格的从库 |
 {.full-width}
+
+默认 [`replica` 服务](/docs/pgsql/service/#replica服务) 的 `/read-only` 检查允许主库通过。要限制写入，请使用只读角色。[`offline` 服务](/docs/pgsql/service/#offline服务) 使用 `/replica` 检查，单机只有主库时没有可用后端。
 
 **组合**
 

@@ -353,6 +353,8 @@ ORDER BY rolvaliduntil;
 
 ## 连接池管理
 
+`pgbouncer_enabled: false` 时，`pgsql-user.yml` 只管理数据库角色并跳过连接池任务。启用连接池后，用户定义中的 `pgbouncer: true` 才会触发用户文件刷新。修改后应通过连接池入口新建连接验证。
+
 `pgb-user` 在文件锁内更新 `userlist.txt`，写入临时文件后通过重命名替换，清理未修改的上游示例。`/etc/pgbouncer` 由 `pg_dbsu:postgres` 持有，权限为 `0750`，用户列表和锁文件为 `0600`。口令更新任务的 Ansible 输出已隐藏。
 
 在用户定义中配置的 [**连接池参数**](/docs/pgsql/config/user#pgbouncer) 会在创建/修改用户时应用到 Pgbouncer 连接池中。

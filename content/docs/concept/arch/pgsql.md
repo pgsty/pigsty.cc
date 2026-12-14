@@ -67,9 +67,9 @@ PGSQL 模块在生产环境中以 **集群** 的形式组织，这些 **集群**
 - 集群服务由节点上的 [**HAProxy**](#haproxy) 对外暴露，不同服务通过节点的不同端口（543x）区分。
     - HAProxy 端口 9101：监控指标 & 统计 & 管理页面
     - HAProxy 端口 5433：默认路由至主 [pgbouncer](#pgbouncer)：[读写服务](/docs/pgsql/service/#primary服务)
-    - HAProxy 端口 5434：默认路由至从库 [pgbouncer](#pgbouncer)：[只读服务](/docs/pgsql/service/#replica服务)
+    - HAProxy 端口 5434：默认路由至可读节点的 [PgBouncer](#pgbouncer)：[只读服务](/docs/pgsql/service/#replica服务)
     - HAProxy 端口 5436：默认路由至主 [postgres](#postgresql)：[默认服务](/docs/pgsql/service/#default服务)
-    - HAProxy 端口 5438：默认路由至离线 [postgres](#postgresql)：[离线服务](/docs/pgsql/service/#offline服务)
+    - HAProxy 端口 5438：直连符合条件的从库 [PostgreSQL](#postgresql)：[离线服务](/docs/pgsql/service/#offline服务)
     - [HAProxy](#haproxy) 将根据 [patroni](#patroni) 提供的健康检查信息路由流量。
 - [**Pgbouncer**](#pgbouncer) 是连接池中间件，默认监听 6432 端口，可以缓冲连接、暴露额外的指标，并提供额外的灵活性。
     - [Pgbouncer](#pgbouncer) 是无状态的，并通过本地 Unix 套接字以 1:1 的方式与 [Postgres](#postgresql) 服务器部署。
@@ -127,9 +127,9 @@ PGSQL 模块在生产环境中以 **集群** 的形式组织，这些 **集群**
 
 **服务端口**：
 - `5433` primary：读写服务，路由至主库 [Pgbouncer](#pgbouncer)
-- `5434` replica：只读服务，路由至从库 [Pgbouncer](#pgbouncer)
+- `5434` replica：读流量经 [PgBouncer](#pgbouncer) 转发，主库也可通过健康检查
 - `5436` default：默认服务，直连主库（绕过连接池）
-- `5438` offline：离线服务，直连离线从库（ETL/分析）
+- `5438` offline：离线服务，直连合格的从库，单节点主库没有可用后端
 
 **关键特性**：
 - [HAProxy](#haproxy) 通过 [Patroni](#patroni) REST API 判断实例角色，自动路由流量
@@ -271,9 +271,9 @@ Pigsty 使用 pgBackRest 实现 PostgreSQL 的 [**PITR**](/docs/concept/pitr) �
 |:-------|:--------|:-----------------------------|:--------------------|
 | `9101` | 管理接口    | -                            | HAProxy 统计与管理页面     |
 | `5433` | primary | 主库 [Pgbouncer](#pgbouncer)   | 读写服务，路由至主库连接池       |
-| `5434` | replica | 从库 [Pgbouncer](#pgbouncer)   | 只读服务，路由至从库连接池       |
+| `5434` | replica | 可读节点 [PgBouncer](#pgbouncer) | 读流量，主库也能通过检查       |
 | `5436` | default | 主库 [Postgres](#postgresql)   | 默认服务，直连主库（绕过连接池）    |
-| `5438` | offline | 离线库 [Postgres](#postgresql)  | 离线服务，直连离线从库（ETL/分析） |
+| `5438` | offline | 从库 [Postgres](#postgresql)  | 离线服务，直连合格的从库，单节点主库没有可用后端 |
 
 **HAProxy** 通过 [**Patroni**](#patroni) REST API 提供的健康检查信息判断实例角色，将流量路由至对应的主库或从库。
 服务定义由 [**`pg_default_services`**](/docs/pgsql/param#pg_default_services) 与 [**`pg_services`**](/docs/pgsql/param#pg_services) 组合而成。

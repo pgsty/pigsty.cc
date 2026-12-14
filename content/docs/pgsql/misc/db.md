@@ -21,6 +21,8 @@ Pigsty 会对默认模板数据库 `template1` 进行修改与定制，创建默
 
 ## 定义数据库
 
+示例中的 `baseline: cmdb.sql` 只适用于初始化空库。再次置备会删除并重建 `pigsty` 和 `pglog` 两个模式。更新已有库请先阅读 [跳过基线的方法](/docs/pgsql/config/db/#baseline)。
+
 业务数据库定义在数据库集群参数  [`pg_databases`](/docs/pgsql/param#pg_databases) 中，这是一个数据库定义构成的对象数组。
 数组内的数据库按照 **定义顺序** 依次创建，因此后面定义的数据库可以使用先前定义的数据库作为 **模板**。
 
@@ -89,7 +91,7 @@ pg-meta:
 - `parameters`：KV 对象，每一个 KV 定义了一个需要针对数据库通过 `ALTER DATABASE` 修改的参数。
 - `pgbouncer`：布尔选项，是否将该数据库加入到 Pgbouncer 中。所有数据库都会加入至 Pgbouncer 列表，除非显式指定 `pgbouncer: false`。
 - `comment`：数据库备注信息。
-- `pool_auth_user` 指定 PgBouncer 执行 [`auth_query`](/docs/pgsql/param#pgbouncer_auth_query) 时使用的角色。登录用户不在 `auth_file` 中时，PgBouncer 通过此角色调用 `SECURITY DEFINER` 函数 `monitor.pgbouncer_auth(text)`。该角色需要认证查询所在数据库的 `CONNECT`、`monitor` 模式的 `USAGE`，以及该函数的 `EXECUTE` 权限。
+- 启用 [`pgbouncer_auth_query`](/docs/pgsql/param#pgbouncer_auth_query) 后，`pool_auth_user` 指定 PgBouncer 执行 `auth_query` 时使用的角色。登录用户不在 `auth_file` 中时，PgBouncer 通过此角色调用 `SECURITY DEFINER` 函数 `monitor.pgbouncer_auth(text)`。该角色需要认证查询所在数据库的 `CONNECT`、`monitor` 模式的 `USAGE`，以及该函数的 `EXECUTE` 权限。
 - `pool_mode`：数据库级别的 pgbouncer 池化模式，默认为 transaction，即事物池化。如果留空，会使用 [`pgbouncer_poolmode`](/docs/pgsql/param#pgbouncer_poolmode) 参数作为默认值。
 - `pool_size`：数据库级别的 pgbouncer 默认池子大小，默认为 50
 - `pool_reserve`：数据库级别的 pgbouncer 池子保留空间，默认为 30，当默认池子不够用时，最多再申请这么多条突发连接。
@@ -116,7 +118,7 @@ bin/pgsql-db <cls> <dbname>    # pgsql-db.yml -l <cls> -e dbname=<dbname>
 
 下面是新建数据库时的一些注意事项：
 
-创建数据库的剧本默认为幂等剧本，不过当您当使用 `baseline` 脚本时就不一定了：这种情况下，通常不建议在现有数据库上重复执行此操作，除非您确定所提供的 baseline SQL 也是幂等的。
+更新已有数据库时，确认 `state` 为 `create`（默认）并检查 `baseline`。只保留可以重复执行的 SQL 脚本。
 
 我们不建议您手工创建新的数据库，特别当您使用默认的 pgbouncer 连接池时：除非您愿意手工负责维护 Pgbouncer 中的数据库列表并与 PostgreSQL 保持一致。
 使用 `pgsql-db` 工具或 `pgsql-db.yml` 剧本创建新数据库时，会将此数据库一并添加到 [Pgbouncer 数据库](#pgbouncer数据库) 列表中。

@@ -62,6 +62,20 @@ psql "host=pg-meta dbname=postgres user=dbuser_dba sslmode=verify-full sslrootce
 
 `verify-full` 会同时验证证书链与连接主机名，因此客户端使用的 DNS 名称或 IP 地址必须出现在服务端证书的 SAN 中。外部客户端需要先安装 `ca.crt`，或通过 `sslrootcert` 指定 CA 文件。
 
+### PostgreSQL 的 TLS 密钥交换
+
+使用 PostgreSQL 18 及以上版本时，在服务端运行 `SHOW ssl_groups;` 可查看允许的密钥交换组。配置由 [`pg_ssl_groups`](/docs/pgsql/param/#pg_ssl_groups) 控制。`auto` 在满足条件的平台上同时提供混合组和传统组，实际选用的组取决于双方协商。`sslmode=verify-full` 负责验证证书链和连接目标，仍应单独设置。
+
+以下示例使用支持 `X25519MLKEM768` 的 OpenSSL 客户端，直接连接 PostgreSQL。把 `pg-meta` 换成证书 SAN 中的名称，按需修改地址、端口与 CA 文件路径。
+
+```bash
+openssl s_client -starttls postgres -connect 10.10.10.10:5432 \
+  -servername pg-meta -verify_hostname pg-meta -verify_return_error \
+  -CAfile /etc/pki/ca.crt -groups X25519MLKEM768 -brief </dev/null
+```
+
+检查 `Verification: OK` 和协商结果中的 `X25519MLKEM768`。去掉 `-groups X25519MLKEM768` 后重试，即可查看这个客户端按默认偏好选中的组。该命令只验证 TLS 握手，数据库登录和 HBA 规则需要另外验证。
+
 
 ---------------
 

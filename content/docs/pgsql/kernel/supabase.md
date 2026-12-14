@@ -29,7 +29,7 @@ Pigsty 为您提供完整的 Supabase 一键自建方案。自建的 Supabase �
 ## 快速上手
 
 Pigsty 默认提供的 [`supabase.yml`](https://github.com/pgsty/pigsty/blob/main/conf/supabase.yml) 配置模板定义了一套单节点 Supabase。
-当前应用组合跟随 `self-hosted/v0.8.6`（提交 `d65dacd`），默认使用 Envoy 网关和 Pigsty 管理的外置 PostgreSQL 18；模板仍支持 PostgreSQL 15–18。完整版本与既有部署升级步骤见 [自建手册](/docs/app/supabase)。
+当前应用组合跟随 `self-hosted/v0.8.6`（提交 `d65dacd`），默认使用 Envoy 网关和 Pigsty 管理的外置 PostgreSQL 18；模板支持 PG15–19，EL8 最高支持 PG18。完整版本与既有部署升级步骤见 [自建手册](/docs/app/supabase)。
 
 在全新主机上，按 [**标准安装流程**](/docs/setup/install/) 准备 Pigsty，生成清单并检查 [**应用参数**](#配置细节)。
 

@@ -115,7 +115,7 @@ psql -X -h /pg/tmp -p 5432 -d pitr_drill -c \
 
 ## 提升与阶段三：重建 HA
 
-核对 200 笔事务后，在管理节点用同一份计划执行接管。
+确认历史表中恰好有 200 笔事务后，保持主库暂停。回到管理节点，用同一份计划执行 `up`，由剧本结束恢复并交还 Patroni。
 
 ```bash
 ./pgsql-pitr.yml -i pigsty.yml -l pg-test -e @pitr.yml -t up
@@ -129,17 +129,33 @@ pig pg list pg-test
 
 ## 恢复后验收
 
-在三个成员上分别执行第一条查询，历史记录都应为 **200**。再在主库检查两个复制连接、WAL 归档和新全备。
+在主库和两个从库上分别确认历史表只有 **200** 行，再在两个从库上检查 WAL 接收状态和时间线。
 
 ```bash
 psql -X -d pitr_drill -c 'SELECT count(*) FROM pgbench_history'
-psql -X -d postgres -c 'SELECT application_name, state, replay_lsn FROM pg_stat_replication'
+# 仅在从库执行
+psql -X -d postgres -c 'SELECT status, received_tli, latest_end_lsn FROM pg_stat_wal_receiver'
+```
+
+在主库检查两路复制的发送状态与回放差距（字节）。
+
+```bash
+psql -X -d postgres -c '
+  SELECT application_name, state, replay_lsn,
+         pg_wal_lsn_diff(pg_current_wal_flush_lsn(), replay_lsn) AS lag_bytes
+  FROM pg_stat_replication'
+```
+
+从库接收端已显示 `streaming` 时，主库发送端仍可能处于 `catchup`。稍后重复查询，确认两路都进入 `streaming`，且回放差距持续收敛。空闲沙箱中差距应降至 0。核对 Patroni 显示的三个成员和两个从库的 `received_tli` 都在同一条新时间线上。若差距持续扩大，检查复制连接、归档与从库日志。
+
+最后在主库确认归档可用，建立并核验恢复后的全备。
+
+```bash
 pgbackrest --stanza=pg-test check
 pgbackrest --stanza=pg-test --type=full backup
 pgbackrest --stanza=pg-test info
+pgbackrest --stanza=pg-test verify
 ```
-
-两条复制连接都应为 `streaming`，Patroni 应显示三个成员位于同一条新时间线。
 
 
 --------

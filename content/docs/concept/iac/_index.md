@@ -94,15 +94,19 @@ bin/pgsql-add pg-test   # 创建 pg-test 集群
 
 ## 定制集群内容
 
+示例中的 `baseline: cmdb.sql` 只用来初始化空库。置备已有库时，清单中保留这个字段会再次删除并重建 `pigsty` 和 `pglog` 两个模式。一次性初始化后请移除 [`baseline`](/docs/pgsql/config/db/#baseline)。
+
 您不仅可以使用声明式的方式定义集群，还可以定义集群中的数据库、用户、服务、[**HBA 规则**](/docs/concept/sec/auth) 等内容，例如，下面的配置文件对默认的 `pg-meta` 单节点数据库集群的内容进行了深度定制：
 
-包括：声明了六个业务数据库与七个业务用户，添加了一个额外的 `standby` 服务（同步备库，提供无复制延迟的读取能力），定义了一些额外的 `pg_hba` 规则，一个指向集群主库的 L2 VIP 地址，与自定义的备份策略。
+示例声明了六个业务数据库和七个业务用户，添加了 HBA 规则、L2 VIP、定时备份和一个 `standby` 服务。此服务使用 `/read-only-sync`，允许同步备库和主库通过健康检查。单节点上只有主库可用。
 
 ```yaml
 pg-meta:
   hosts: { 10.10.10.10: { pg_seq: 1, pg_role: primary , pg_offline_query: true } }
   vars:
     pg_cluster: pg-meta
+    pg_extensions: [ postgis, timescaledb ]
+    pg_libs: 'timescaledb, pg_stat_statements, auto_explain'
     pg_databases:                       # define business databases on this cluster, array of database definition
       - name: meta                      # REQUIRED, `name` is the only mandatory field of a database definition
         baseline: cmdb.sql              # optional, database sql baseline path, (relative path among ansible search path, e.g files/)
@@ -160,13 +164,13 @@ pg-meta:
       - {name: dbuser_gitea    ,password: DBUser.Gitea    ,pgbouncer: true ,roles: [dbrole_admin]    ,comment: admin user for gitea service      }
       - {name: dbuser_wiki     ,password: DBUser.Wiki     ,pgbouncer: true ,roles: [dbrole_admin]    ,comment: admin user for wiki.js service    }
     pg_services:                        # extra services in addition to pg_default_services, array of service definition
-      # standby service will route {ip|name}:5435 to sync replica's pgbouncer (5435->6432 standby)
+      # standby 使用同步备库的连接池，清单中的主库作为备用后端
       - name: standby                   # required, service name, the actual svc name will be prefixed with `pg_cluster`, e.g: pg-meta-standby
         port: 5435                      # required, service exposed port (work as kubernetes service node port mode)
         ip: "*"                         # optional, service bind ip address, `*` for all ip by default
         selector: "[]"                  # required, service member selector, use JMESPath to filter inventory
         dest: default                   # optional, destination port, default|postgres|pgbouncer|<port_number>, 'default' by default
-        check: /sync                    # optional, health check url path, / by default
+        check: /read-only-sync          # synchronous standbys and primary
         backup: "[? pg_role == `primary`]"  # backup server selector
         maxconn: 3000                   # optional, max allowed front-end connection
         balance: roundrobin             # optional, haproxy load balance algorithm (roundrobin by default, other: leastconn)
@@ -192,9 +196,9 @@ pg-meta:
 
 您还可以通过声明式的配置，深度定制 Pigsty 的 [**访问控制**](/docs/concept/sec/ac) 能力。例如下面的配置文件对 `pg-meta` 集群进行了深度安全定制：
 
-使用三节点核心集群模板：`crit.yml`，确保数据一致性有限，故障切换数据零丢失。
+三节点主集群使用 `crit.yml` 模板启用严格同步复制。没有可用同步备库时，需要同步确认的提交会等待。
 启用了 L2 VIP，并将数据库与连接池的监听地址限制在了本地环回 IP + 内网 IP + VIP 三个特定地址。
-模板强制启用了 Patroni API 与 Pgbouncer 的 [**SSL**](/docs/concept/sec/ca)，并在 HBA 规则中强制要求使用 SSL 访问数据库集群。
+示例通过清单显式启用 Patroni API 与 PgBouncer 的 [**TLS**](/docs/concept/sec/ca)，并要求内网业务连接通过 TLS 访问。使用 `pgbackrest_method: minio` 前，请先配置可用的 S3 备份仓库。
 同时还在 `pg_libs` 中启用了 `$libdir/passwordcheck` 扩展，来强制执行 [**密码强度策略**](/docs/concept/sec/auth#密码策略)。
 
 最后，还单独声明了一个 `pg-meta-delay` 集群，作为 `pg-meta` 在一个小时前的延迟镜像从库，用于紧急数据误删恢复。
@@ -208,6 +212,7 @@ pg-meta:      # 3 instance postgres cluster `pg-meta`
   vars:
     pg_cluster: pg-meta
     pg_conf: crit.yml
+    pg_extensions: [ postgis, timescaledb ]
     pg_users:
       - { name: dbuser_meta , password: DBUser.Meta   , pgbouncer: true , roles: [ dbrole_admin ] , comment: pigsty admin user }
       - { name: dbuser_view , password: DBUser.Viewer , pgbouncer: true , roles: [ dbrole_readonly ] , comment: read-only viewer for meta database }
@@ -215,7 +220,7 @@ pg-meta:      # 3 instance postgres cluster `pg-meta`
       - {name: meta ,baseline: cmdb.sql ,comment: pigsty meta database ,schemas: [pigsty] ,extensions: [{name: postgis, schema: public}, {name: timescaledb}]}
     pg_default_service_dest: postgres
     pg_services:
-      - { name: standby ,src_ip: "*" ,port: 5435 , dest: default ,selector: "[]" , backup: "[? pg_role == `primary`]" }
+      - { name: standby, ip: "*", port: 5435, dest: default, check: /read-only-sync, selector: "[]", backup: "[? pg_role == `primary`]" }
     pg_vip_enabled: true
     pg_vip_address: 10.10.10.2/24
     pg_vip_interface: eth1
@@ -266,7 +271,7 @@ pg-meta-delay:                    # delayed instance for pg-meta (1 hour ago)
 
 ## Citus 分布式集群
 
-下面是一个四节点的 Citus 分布式集群的声明式配置：
+下面的示例有四个物理集群、五个节点。`pg-citus0` 是协调组，`pg-citus1` 到 `pg-citus3` 是工作组，最后一组有一个副本。完整部署示例见 [`ha/citus`](/docs/conf/citus/)。
 
 ```yaml
 all:
@@ -288,7 +293,9 @@ all:
   vars:                               # global parameters for all citus clusters
     pg_mode: citus                    # pgsql cluster mode: citus
     pg_shard: pg-citus                # citus shard name: pg-citus
-    patroni_citus_db: meta            # citus distributed database name
+    pg_extensions: [ citus, postgis, timescaledb ]
+    pg_libs: 'citus, timescaledb, pg_stat_statements, auto_explain'
+    pg_primary_db: meta               # 由 Patroni 管理的 Citus 数据库
     pg_dbsu_password: DBUser.Postgres # all dbsu password access for citus cluster
     pg_users: [ { name: dbuser_meta ,password: DBUser.Meta ,pgbouncer: true ,roles: [ dbrole_admin ] } ]
     pg_databases: [ { name: meta ,extensions: [ { name: citus }, { name: postgis }, { name: timescaledb } ] } ]

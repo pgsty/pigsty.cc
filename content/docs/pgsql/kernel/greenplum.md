@@ -1,14 +1,14 @@
 ---
 title: Greenplum
 weight: 2111
-description: 使用 Pigsty 部署/监控 Greenplum 集群，构建大规模并行处理（MPP）的 PostgreSQL 数据仓库集群！
+description: Greenplum 历史软件包的适用平台，以及在 Pigsty v4.7 中接入已有 MPP 数仓的方式。
 icon: fas fa-leaf
 module: [PGSQL]
 categories: [概念]
 toc_hide: true
 ---
 
-Pigsty 支持部署 Greenplum 集群，及其衍生发行版 YMatrixDB，并提供了将现有 Greenplum 部署纳入 Pigsty 监控的能力。
+已有 Greenplum 或 YMatrixDB 集群可按需接入 Pigsty 的主机监控。数据库监控需按内核版本核对连接方式和采集 SQL。
 
 --------
 
@@ -21,76 +21,19 @@ Greenplum / YMatrix 集群部署能力仅在专业版本/企业版本中提供�
 
 ## 安装
 
-Pigsty 提供了 Greenplum 6 (@el7) 与 Greenplum 7 (@el8) 的安装包，开源版本用户可以自行安装配置。
+历史仓库曾在 EL7 提供 `open-source-greenplum-db-6`，在 EL8 提供 `open-source-greenplum-db-7`。EL7 已不在 [v4.7 的操作系统支持列表](/docs/ref/linux/) 内。接管已有部署时，先确认原有软件包、操作系统和架构，继续使用对应发行版的管理工具维护数据库。
 
-```bash
-# EL 7 Only (Greenplum6)
-./node.yml -t node_install  -e '{"node_repo_modules":"pgsql","node_packages":["open-source-greenplum-db-6"]}'
+对于新建的开源 MPP 环境，可参阅 [Cloudberry 的软件包与节点配置](/docs/pgsql/kernel/cloudberry/)。
 
-# EL 8 Only (Greenplum7)
-./node.yml -t node_install  -e '{"node_repo_modules":"pgsql","node_packages":["open-source-greenplum-db-7"]}'
-```
 
 --------
 
 ## 配置
 
-要定义 Greenplum 集群，需要用到 `pg_mode` = `gpsql`，并使用额外的身份参数 `pg_shard` 与 `gp_role`。  
+旧清单用 `pg_mode: gpsql`、`pg_shard` 和 [`gp_role`](/docs/pgsql/param/#gp_role) 描述拓扑。`master` 表示协调节点，`segment` 表示数据节点。迁移到 v4.7 开源版时请区分以下用途。
 
-```yaml
-#================================================================#
-#                        GPSQL Clusters                          #
-#================================================================#
+- **主机监控** 通过 [NODE](/docs/node/) 纳管机器，用 `node_cluster` 和 `nodename` 标识主机。仅纳管主机时无需填写 `pg_cluster`。
+- **协调节点监控** 可参照 [远程数据库监控](/docs/pgsql/monitor/#监控rds) 使用 [`pg_exporters`](/docs/pgsql/param/#pg_exporters)。先核对内核兼容的系统视图和监控权限，必要时用 `pg_exporter_config` 指定适配的采集模板。
+- **数据节点监控** 需要按实例端口单独配置采集器。直接连接 segment 时，通常需要在连接参数中指定 `gp_role=utility`。请按实际版本、认证和 TLS 策略验证连接。
 
-#----------------------------------#
-# cluster: mx-mdw (gp master)
-#----------------------------------#
-mx-mdw:
-  hosts:
-    10.10.10.10: { pg_seq: 1, pg_role: primary , nodename: mx-mdw-1 }
-  vars:
-    gp_role: master          # this cluster is used as greenplum master
-    pg_shard: mx             # pgsql sharding name & gpsql deployment name
-    pg_cluster: mx-mdw       # this master cluster name is mx-mdw
-    pg_databases:
-      - { name: matrixmgr , extensions: [ { name: matrixdbts } ] }
-      - { name: meta }
-    pg_users:
-      - { name: meta , password: DBUser.Meta , pgbouncer: true }
-      - { name: dbuser_monitor , password: DBUser.Monitor , roles: [ dbrole_readonly ], superuser: true }
-
-    pgbouncer_enabled: true                # enable pgbouncer for greenplum master
-    pgbouncer_exporter_enabled: false      # enable pgbouncer_exporter for greenplum master
-    pg_exporter_params: 'host=127.0.0.1&sslmode=disable'  # use 127.0.0.1 as local monitor host
-
-#----------------------------------#
-# cluster: mx-sdw (gp master)
-#----------------------------------#
-mx-sdw:
-  hosts:
-    10.10.10.11:
-      nodename: mx-sdw-1        # greenplum segment node
-      pg_instances:             # greenplum segment instances
-        6000: { pg_cluster: mx-seg1, pg_seq: 1, pg_role: primary , pg_exporter_port: 9633 }
-        6001: { pg_cluster: mx-seg2, pg_seq: 2, pg_role: replica , pg_exporter_port: 9634 }
-    10.10.10.12:
-      nodename: mx-sdw-2
-      pg_instances:
-        6000: { pg_cluster: mx-seg2, pg_seq: 1, pg_role: primary , pg_exporter_port: 9633  }
-        6001: { pg_cluster: mx-seg3, pg_seq: 2, pg_role: replica , pg_exporter_port: 9634  }
-    10.10.10.13:
-      nodename: mx-sdw-3
-      pg_instances:
-        6000: { pg_cluster: mx-seg3, pg_seq: 1, pg_role: primary , pg_exporter_port: 9633 }
-        6001: { pg_cluster: mx-seg1, pg_seq: 2, pg_role: replica , pg_exporter_port: 9634 }
-  vars:
-    gp_role: segment               # these are nodes for gp segments
-    pg_shard: mx                   # pgsql sharding name & gpsql deployment name
-    pg_cluster: mx-sdw             # these segment clusters name is mx-sdw
-    pg_preflight_skip: true        # skip preflight check (since pg_seq & pg_role & pg_cluster not exists)
-    pg_exporter_config: pg_exporter.yml                                   # use default pg_exporter config
-    pg_exporter_params: 'options=-c%20gp_role%3Dutility&sslmode=disable'  # use gp_role = utility to connect to segments
-
-```
-
-此外，PG Exporter 需要额外的连接参数，才能连接到 Greenplum Segment 实例上采集监控指标。
+v4.7 的 [`pg_instances`](/docs/pgsql/param/#pg_instances) 仍是预留参数。`bin/validate` 与 `pg_id` 不会读取旧清单中的 `pg_preflight_skip` 来跳过身份校验。将多个 segment 放入 `pg_instances`，不能代替主机层的 `pg_seq` 和 `pg_role`。

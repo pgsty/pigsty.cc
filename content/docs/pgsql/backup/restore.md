@@ -114,6 +114,8 @@ SELECT pg_create_restore_point('before_migration');
 
 ### 按事务 ID 恢复
 
+`xid` 必须是 `1` 到 `4294967295` 之间的十进制整数。建议使用带引号的数字字符串，例如 `"250000"`，不要加前导零、符号或小数点。
+
 如果误删数据的事务号已知（从监控仪表盘或 CSVLOG 的 `TXID` 字段获取），
 设置 `exclusive` 可停在该事务的提交记录之前：
 
@@ -124,7 +126,7 @@ SELECT pg_create_restore_point('before_migration');
 ### 按 LSN 恢复
 
 [LSN](https://www.postgresql.org/docs/current/datatype-pg-lsn.html)（日志序列号）标识 WAL 流中的精确位置，
-可从 Pigsty 仪表盘的 PG LSN 面板获取；需要时可以用 `timeline` 指定目标时间线（默认 `latest`）：
+可从 Pigsty 仪表盘的 PG LSN 面板获取。`lsn` 必须由两段各 1 至 8 位的十六进制数字组成，中间用 `/` 分隔，大小写均可。请勿附加空格或其他字符。需要时可以用 `timeline` 指定目标时间线（默认 `latest`）。
 
 ```bash
 ./pgsql-pitr.yml -l pg-meta -e '{"pg_pitr": { "lsn": "0/4001C80", "timeline": "1", "action": "promote" }}'
@@ -172,7 +174,11 @@ pg_pitr:
 ./pgsql-pitr.yml -i pigsty.yml -l pg-meta -e @pitr.yml -t pitr
 ```
 
-`down` 停止各成员的 Patroni 和 PostgreSQL。`pitr` 还原文件并验证 WAL 回放。显式目标默认暂停，在主库以 `postgres` 用户检查本次日志、回放状态及目标前后的业务记录。
+`down` 停止各成员的 Patroni 和 PostgreSQL。`pitr` 在主库上启动 pgBackRest 还原，读取实际选中的备份标签，确定时间线，再让需要并行还原的从库使用同一份备份。
+
+如果主库还原命令在读取标签前就以非零状态退出，剧本会报告退出码和日志中的 `ERROR:` 或 `PITR:` 信息。若无法确定唯一的备份标签，剧本也会中止。此时请先排查源仓库、备份集和目标参数，修正后重新执行 `pitr`，不要直接执行 `up`。
+
+显式目标默认暂停，在主库以 `postgres` 用户检查本次日志、回放状态及目标前后的业务记录。
 
 ```bash
 tail -n 30 /pg/tmp/recovery.log
@@ -180,7 +186,7 @@ psql -X -h /pg/tmp -p 5432 -d postgres -c \
   'SELECT pg_is_in_recovery(), pg_get_wal_replay_pause_state(), pg_last_wal_replay_lsn()'
 ```
 
-`action: shutdown` 在目标处停机，此时查看本次日志中的目标和停机记录。若目标有误，更新计划后重跑 `pitr`。确认目标正确后，保留当前恢复状态，回到管理节点执行接管。
+`action: shutdown` 在目标处停机，此时查看本次日志中的目标和停机记录。若目标有误，更新计划后重跑 `pitr`。确认目标正确后，保持主库当前状态，回到管理节点执行接管。`up` 会结束恢复，无需手工调用 `pg_wal_replay_resume()` 或执行提升。
 
 ```bash
 ./pgsql-pitr.yml -i pigsty.yml -l pg-meta -e @pitr.yml -t up
@@ -197,7 +203,32 @@ psql -X -h /pg/tmp -p 5432 -d postgres -c \
 | `basebackup` | 保留原数据 | 从新主库执行流式基备 |
 {.full-width}
 
-有兼容备份链时，新主库为所有走备份还原的从库做 **一次** 增量备份。各从库并行还原，剧本验证新时间线上的流复制和回放位置。重试 `up` 会复用本次恢复已生成的备份。目标缺少兼容备份链或关闭归档时，从库改用流式基备。使用其他主库目录或端口进行探索性恢复时，从库的旧数据保留到接管。
+有兼容备份链时，新主库为所有走备份还原的从库做 **一次** 增量备份。各从库并行还原，剧本验证新时间线上的流复制和回放位置。在同一次恢复中重试 `up`，剧本会复用已发布的备份，跳过已完成的从库克隆。
+
+关闭归档或目标仓库没有兼容备份链时，从库改用流式基备。若仓库不可达，或者本次恢复已发布的备份丢失，剧本会报错。先检查目标仓库的访问权限、保留策略和备份标签。用其他主库目录或端口进行探索性恢复时，`pitr` 阶段保留从库原数据。
+
+
+### 混用从库策略
+
+以 `ha/full` 的 `pg-test` 为例，主库和两台从库必须使用相同的备份来源和目标。将以下内容保存为 `pitr-hosts.yml`，替换地址、备份标签和恢复点名。`10.10.10.12` 在 `pitr` 阶段预还原，`10.10.10.13` 保留原数据直到 `up` 执行流式基备。
+
+```yaml
+all:
+  hosts:
+    10.10.10.11:
+      pg_pitr: &plan { set: "20261210-145322F", name: drill_after_200, action: pause }
+    10.10.10.12:
+      pg_pitr: { <<: *plan, replica: delta }
+    10.10.10.13:
+      pg_pitr: { <<: *plan, replica: basebackup }
+```
+
+把它作为第二份清单加载。`-e @pitr.yml` 中统一的 `pg_pitr` 会覆盖主机级设置，因此以下命令不带该选项。确认只选中这三个成员，再按上面的分步流程执行，每个阶段都保留两个 `-i` 和相同的 `-l`。
+
+```bash
+./pgsql-pitr.yml -i pigsty.yml -i pitr-hosts.yml -l pg-test --list-hosts --list-tasks
+./pgsql-pitr.yml -i pigsty.yml -i pitr-hosts.yml -l pg-test --check
+```
 
 
 --------

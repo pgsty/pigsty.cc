@@ -51,7 +51,7 @@ categories: [参考]
 | [`pg_cluster`](#pg_cluster)             | `string` | `C` | pgsql 集群名称，必选身份参数                                           |
 | [`pg_seq`](#pg_seq)                     |  `int`   | `I` | pgsql 实例号，必选身份参数                                            |
 | [`pg_role`](#pg_role)                   |  `enum`  | `I` | pgsql 实例角色，必选身份参数，可为 primary、replica、standby、offline、delayed |
-| [`pg_instances`](#pg_instances)         |  `dict`  | `I` | 在一个节点上定义多个 pg 实例，使用 `{port:ins_vars}` 格式                    |
+| [`pg_instances`](#pg_instances)         |  `dict`  | `I` | 多实例部署预留参数，当前未实现                    |
 | [`pg_upstream`](#pg_upstream)           |   `ip`   | `I` | 级联从库或备份集群的复制上游节点 IP 地址                                      |
 | [`pg_shard`](#pg_shard)                 | `string` | `C` | pgsql 分片名；水平分片集群建议显式指定                                      |
 | [`pg_group`](#pg_group)                 |  `int`   | `C` | pgsql 分片号，可使用非负整数；水平分片集群建议显式指定                            |
@@ -131,7 +131,7 @@ categories: [参考]
 | [`pg_rto`](#pg_rto)                                 |   `enum`   |  `C`  | RTO 模式：`fast`,`norm`,`safe`,`wide`，默认 `norm`          |
 | [`pg_rto_plan`](#pg_rto_plan)                       |   `dict`   | `G/C` | RTO 预设配置，定义 Patroni HA 与 HAProxy 健康检查的超时参数            |
 | [`pg_rpo`](#pg_rpo)                                 |   `int`    |  `C`  | Patroni 故障切换候选从库的采样落后阈值，默认为 `1MiB`                    |
-| [`pg_libs`](#pg_libs)                               |  `string`  |  `C`  | 预加载的库，默认为 `pg_stat_statements,auto_explain`           |
+| [`pg_libs`](#pg_libs)                               |  `string`  |  `C`  | 预加载的库，默认为 `pg_stat_statements, auto_explain`           |
 | [`pg_delay`](#pg_delay)                             | `interval` |  `I`  | 备份集群主库的 WAL 重放应用延迟，用于制备延迟从库                           |
 | [`pg_checksum`](#pg_checksum)                       |   `bool`   |  `C`  | 为 postgres 集群启用数据校验和？                                 |
 | [`pg_pwd_enc`](#pg_pwd_enc)                         |   `enum`   |  `C`  | 密码加密算法：固定为 scram-sha-256                              |
@@ -262,7 +262,7 @@ categories: [参考]
 # pg_cluster:           #CLUSTER  # pgsql 集群名称，必需的标识参数
 # pg_seq: 0             #INSTANCE # pgsql 实例序列号，必需的标识参数
 # pg_role: replica      #INSTANCE # 必填，可选 primary、replica、standby、offline、delayed
-# pg_instances: {}      #INSTANCE # 在节点上定义多个 pg 实例，使用 `{port:ins_vars}` 格式
+# pg_instances: {}      #INSTANCE # 多实例部署预留参数，当前未实现
 # pg_upstream:          #INSTANCE # 备用集群或级联副本的 repl 上游 ip 地址
 # pg_shard:             #CLUSTER  # pgsql 分片名称，分片集群的可选标识
 # pg_group: 0           #CLUSTER  # pgsql 分片索引号，分片集群的可选标识
@@ -285,22 +285,23 @@ pg_offline_query: false #INSTANCE # 设置为 true 以在此实例上启用离�
 - [`pg_role`](#pg_role) 指定实例角色。可以在集群变量中声明共同的角色，再在主机变量中覆盖，例如给主库单独设置 `primary`。
 - [`pg_seq`](#pg_seq)：用于在集群内标识 ins，通常是从 0 或 1 递增的整数，一旦分配就不会更改。
 - `{{ pg_cluster }}-{{ pg_seq }}` 用于唯一标识 ins，即 `pg_instance`。
-- `{{ pg_cluster }}-{{ pg_role }}` 用于标识集群内的服务，即 `pg_service`。
+- `pg_id` 角色将 `pg_service` 派生为 `{{ pg_cluster }}-{{ pg_role }}`。HAProxy 的监听名称由集群名和服务定义中的 `name` 拼成，例如 `pg-test-default`。
 - [`pg_shard`](#pg_shard) 和 [`pg_group`](#pg_group) 用于水平分片集群，仅用于 citus、greenplum 和 matrixdb。
 
-[`pg_cluster`](#pg_cluster)、[`pg_role`](#pg_role)、[`pg_seq`](#pg_seq) 是核心 **标识参数**，对于任何 Postgres 集群都是 **必选** 的，并且必须显式指定。以下是一个示例：
+下面的清单将共同的 [`pg_role`](#pg_role) 放在组变量中，只为主库单独指定角色。
 
 ```yaml
 pg-test:
   hosts:
-    10.10.10.11: {pg_seq: 1, pg_role: replica}
+    10.10.10.11: {pg_seq: 1}
     10.10.10.12: {pg_seq: 2, pg_role: primary}
-    10.10.10.13: {pg_seq: 3, pg_role: replica}
+    10.10.10.13: {pg_seq: 3}
   vars:
     pg_cluster: pg-test
+    pg_role: replica
 ```
 
-所有其他参数都可以从全局配置或默认配置继承，但标识参数必须 **明确指定** 和 **手动分配**。
+`bin/validate` 根据合并后的主机变量校验这三项。每个 `pg_cluster` 必须恰有一个 `primary`，各实例的 `pg_seq` 不能重复。
 
 
 
@@ -351,7 +352,7 @@ PostgreSQL 集群名称，必选的身份标识参数，没有默认值
 
 PostgreSQL 实例序列号，必选的身份标识参数，无默认值。
 
-此实例的序号，在其 **集群** 内是唯一分配的，通常使用自然数，从0或1开始分配，通常不会回收重用。
+实例序号必须是集群内唯一的非负整数。通常从 0 或 1 开始分配，不建议回收重用。
 
 
 
@@ -360,12 +361,12 @@ PostgreSQL 实例序列号，必选的身份标识参数，无默认值。
 
 参数名称： `pg_role`， 类型： `enum`， 层次：`I`
 
-PostgreSQL 实例角色，必选的身份标识参数，无默认值。当前校验接受：`primary`、`replica`、`standby`、`offline`、`delayed`。
+PostgreSQL 实例角色。v4.7 取消了隐式的 `replica` 默认值，每台主机必须指定或继承一个角色。可选值为 `primary`、`replica`、`standby`、`offline`、`delayed`。
 
 常用的服务成员标签如下：
 
 - `primary`：主实例，在集群中有且仅有一个。
-- `replica`：用于承载在线只读流量的副本，高负载下可能会有轻微复制延迟（10ms~100ms, 100KB）。
+- `replica`：用于承载在线只读流量的副本，读取的数据可能落后于主库。
 - `offline`：用于处理离线只读流量的离线副本，如统计分析/ETL/个人查询等。
 
 `standby` 与 `delayed` 也是合法的清单角色值，但当前角色逻辑不会仅凭这两个字符串自动创建备份集群或延迟复制；相应拓扑仍需通过 [`pg_upstream`](#pg_upstream) 与 [`pg_delay`](#pg_delay) 配置。按角色筛选的 HBA 规则会直接使用这些清单标签。
@@ -441,12 +442,9 @@ PostgreSQL 水平分片集群的分片索引号，默认值为 `0`。对于包�
 
 参数名称： `gp_role`， 类型： `enum`， 层次：`C`
 
-PostgreSQL 集群的 Greenplum/Matrixdb 角色，可以是 `master` 或 `segment`。
+`gpsql` 模式的 MPP 拓扑标签。`master` 表示协调节点，`segment` 表示数据节点，`files/cmdb.sql` 中的登记默认值为 `master`。
 
-- `master`：标记 postgres 集群为 greenplum 主实例（协调节点），这是默认值。
-- `segment` 标记 postgres 集群为 greenplum 段集群（数据节点）。
-
-此参数仅用于 Greenplum/MatrixDB 数据库 （[`pg_mode`](#pg_mode) 为 `gpsql`），对于普通的 PostgreSQL 集群没有意义。
+v4.7 开源版的 `pg_id` 与 `pgsql` 角色不会根据 `gp_role` 初始化协调节点或数据节点。给主机设置 `pg_cluster` 后，仍需提供 `pg_seq` 和 `pg_role`。已有 MPP 集群的接入方式请参阅 [Cloudberry](/docs/pgsql/kernel/cloudberry/#配置) 与 [Greenplum](/docs/pgsql/kernel/greenplum/#配置)。
 
 
 
@@ -466,7 +464,7 @@ pg_exporters: # list all remote instances here, alloc a unique unused local port
     20001: { pg_cluster: pg-foo, pg_seq: 1, pg_host: 10.10.10.10 }
     20004: { pg_cluster: pg-foo, pg_seq: 2, pg_host: 10.10.10.11 }
     20002: { pg_cluster: pg-bar, pg_seq: 1, pg_host: 10.10.10.12 }
-    20003: { pg_cluster: pg-bar, pg_seq: 1, pg_host: 10.10.10.13 }
+    20003: { pg_cluster: pg-bar, pg_seq: 2, pg_host: 10.10.10.13 }
 ```
 
 
@@ -482,7 +480,7 @@ pg_exporters: # list all remote instances here, alloc a unique unused local port
 
 该标记会使实例进入默认 `offline` 服务的候选集合，并使 `role: offline` 的 HBA 规则在该实例上生效。它本身不会授予连接权限；用户能否连接仍取决于生成的 HBA 规则、数据库 `CONNECT` 权限和角色属性。
 
-带有此标记的实例在效果上类似于为实例设置 `pg_role` = `offline`，唯一的区别在于 `offline` 实例默认不会承载 `replica` 服务的请求，是作为专用的离线/分析从库实例而存在的。
+默认的 [`offline` 服务](/docs/pgsql/service/#offline服务)（5438）优先使用带此标记或 `pg_role: offline` 的健康从库。两者在 [`replica` 服务](/docs/pgsql/service/#replica服务)（5434）中的优先级不同。标记为 `offline` 的实例是备用后端，设置了 `pg_offline_query: true` 的普通 `replica` 仍正常承载在线查询。
 
 没有专用离线实例时，可以在普通从库的实例层配置中启用该参数。若要将 `dbrole_offline` 限制到这些实例，还需为对应 HBA 规则显式设置 `role: offline`。
 
@@ -581,10 +579,12 @@ PostgreSQL 业务数据库列表，需要在 PG 集群层面进行定义。默�
 
 每一个数组元素都是一个 [**业务数据库**](/docs/pgsql/config/db) 定义，例如：
 
+`baseline` 会在每次置备时执行。`cmdb.sql` 会删除并重建 `pigsty` 和 `pglog` 两个模式，详见 [基线 SQL](/docs/pgsql/config/db/#baseline)。
+
 ```yaml
 - name: meta                      # 必选，`name` 是数据库定义的唯一必选字段
   state: create                   # 可选，数据库状态：create（创建，默认）、absent（删除）、recreate（重建）
-  baseline: cmdb.sql              # 可选，数据库 sql 的基线定义文件路径（ansible 搜索路径中的相对路径，如 files/）
+  # baseline: cmdb.sql            # 可选，仅初始化空库时启用。每次置备都会执行
   pgbouncer: true                 # 可选，是否将此数据库添加到 pgbouncer 数据库列表？默认为 true
   schemas: [pigsty]               # 可选，要创建的附加模式，由模式名称字符串组成的数组
   extensions:                     # 可选，要安装的附加扩展：扩展对象的数组
@@ -643,9 +643,9 @@ PostgreSQL 服务列表，需要在 PG 集群层面进行定义。默认值为�
   port: 5435                      # 必选，暴露的服务端口（作为 kubernetes 服务节点端口模式）
   ip: "*"                         # 可选，服务绑定的 IP 地址，默认情况下为所有 IP 地址
   selector: "[]"                  # 必选，服务成员选择器，使用 JMESPath 来筛选配置清单
-  backup: "[? pg_role == `primary`]"  # 可选，服务成员选择器（备份），也就是当默认选择器选中的实例都宕机后，服务才会由这里选中的实例成员来承载
+  backup: "[? pg_role == `primary`]"  # 将清单中标为 primary 的实例列为备用后端
   dest: default                   # 可选，目标端口，default|postgres|pgbouncer|<port_number>，默认为 'default'，Default的意思就是使用 pg_default_service_dest 的取值来最终决定
-  check: /sync                    # 可选，健康检查 URL 路径，默认为 /，这里使用 Patroni API：/sync ，只有同步备库和主库才会返回 200 健康状态码
+  check: /read-only-sync          # 允许同步备库和主库，若只允许同步备库则使用 /sync
   maxconn: 5000                   # 可选，允许的前端连接最大数，默认为5000
   balance: roundrobin             # 可选，haproxy 负载均衡算法（默认为 roundrobin，其他选项：leastconn）
   #options: 'inter 2s fastinter 1s downinter 2s rise 3 fall 3 on-marked-down shutdown-sessions slowstart 30s maxconn 3000 maxqueue 128 weight 100'
@@ -1065,7 +1065,7 @@ pg_rto_plan:  # [ttl, loop, retry, start, margin, inter, fastinter, downinter, r
   safe: [ 60  ,10 ,20 ,45 ,10 ,'3s' ,'1500ms' ,'3s' ,3 ,3 ]  # rto < 90s
   wide: [ 120 ,20 ,30 ,95 ,15 ,'4s' ,'2s'     ,'4s' ,3 ,3 ]  # rto < 150s
 pg_rpo: 1048576                   # recovery point objective in bytes, `1MiB` at most by default
-pg_libs: 'pg_stat_statements, auto_explain'  # preloaded libraries, `pg_stat_statements,auto_explain` by default
+pg_libs: 'pg_stat_statements, auto_explain'  # preloaded libraries, `pg_stat_statements, auto_explain` by default
 pg_delay: 0                       # replication apply delay for standby cluster leader
 pg_checksum: true                 # enable data checksum for postgres cluster?
 pg_pwd_enc: scram-sha-256         # passwords encryption algorithm: fixed to scram-sha-256
@@ -1335,6 +1335,7 @@ pg-test:
     10.10.10.11: { pg_seq: 1, pg_role: primary , pg_parameters: { shared_buffers: '5GB' } }
     10.10.10.12: { pg_seq: 2, pg_role: replica , pg_parameters: { shared_buffers: '4GB' } }
     10.10.10.13: { pg_seq: 3, pg_role: replica , pg_parameters: { shared_buffers: '3GB' } }
+  vars: { pg_cluster: pg-test }
 ```
 
 请注意，一些 [重要的集群参数](https://patroni.readthedocs.io/en/latest/patroni_configuration.html#important-rules)（对主从库参数值有要求）是 Patroni 直接通过命令行参数管理的，具有最高优先级，无法通过此方式覆盖，对于这些参数，您必须使用 Patroni `edit-config` 进行管理与配置。
@@ -1470,7 +1471,7 @@ Pigsty 提供四种预设的 RTO 模式，分别针对不同的网络条件与�
 
 ```yaml
 pg_rto: norm   # 默认模式，适合同机房部署
-pg_rto: safe   # 跨机房部署推荐
+# pg_rto: safe   # 跨机房部署可改用此模式
 # pg_rto: 30   # 非法键；当前模板会回退到 norm，请勿用数字表达秒数
 ```
 
@@ -1542,7 +1543,7 @@ pg_rto_plan:
 
 参数名称： `pg_libs`， 类型： `string`， 层次：`C`
 
-预加载的动态共享库，默认为 `pg_stat_statements,auto_explain`，这是两个 PostgreSQL 自带的扩展，强烈建议启用。
+预加载的动态共享库，默认为 `pg_stat_statements, auto_explain`，这是两个 PostgreSQL 自带的扩展，强烈建议启用。
 
 对于现有集群，您可以直接 [配置集群](/docs/pgsql/admin/cluster#配置集群) 的 `shared_preload_libraries` 参数并应用生效。
 
@@ -1691,9 +1692,9 @@ PostgreSQL 的 IO 方法，默认为 `worker`。可选值包括：
 
 - `default`、空字符串或 `null`：沿用 PostgreSQL 内置的 `X25519:prime256v1`。
 - `auto`：在 EL 9.7+、EL 10.1+、Debian 13+ 或 Ubuntu 26.04+ 的 `pgsql`、`citus` 集群启用混合后量子密钥交换，并允许传统客户端连接。若 `pg_parameters` 已设置 `ssl_groups` 或 `ssl_ecdh_curve`，则保留现有设置。
-- `pqtls` 要求 OpenSSL 3.5+。`nist` 选择 `prime256v1:secp384r1`。也可以直接填写区分大小写的 OpenSSL 组列表。
+- `pqtls` 要求 OpenSSL 3.5+ 并支持 `X25519MLKEM768`，仍允许客户端协商传统组。`nist` 选择 `prime256v1:secp384r1`。也可以直接填写区分大小写的 OpenSSL 组列表。
 
-`auto` 按引导节点的操作系统版本选择配置。混合操作系统集群应指定所有成员均支持的组。已有集群通过 `patronictl edit-config` 修改 `ssl_groups`。
+`auto` 按引导节点的操作系统版本选择配置。混合操作系统集群应指定所有成员均支持的组。已有集群通过 `patronictl edit-config` 修改 `ssl_groups`。 修改后可 [验证实际协商的组](/docs/concept/sec/ca/#postgresql-的-tls-密钥交换)。
 
 
 <a id="pgsodium_key"></a>
@@ -1718,11 +1719,11 @@ openssl rand -hex 32   # 生成 64 位十六进制密钥
 
 参数名称： `pg_getkey_script`， 类型： `path`， 层次：`C`
 
-获取服务端根密钥的脚本模板路径，默认使用 Pigsty 模板中的 `pg-getkey` 脚本。升级已有清单时，请将自定义脚本设置从 `pgsodium_getkey_script` 改名为 `pg_getkey_script`。
+Pigsty 将模板渲染为 `/pg/bin/pg-getkey`。当 `pg_libs` 包含 `supabase_vault` 或 `pgsodium` 时，Patroni 模板将相应的 `vault.getkey_script` 或 `pgsodium.getkey_script` 指向这个脚本。默认脚本读取 `/pg/conf/pg.key`。
 
-该模板会被渲染至 `/pg/bin/pg-getkey`。当 `pg_libs` 中预加载了 `supabase_vault` 或 `pgsodium` 时，Patroni 模板会自动将 `vault.getkey_script` / `pgsodium.getkey_script` 指向 `/pg/bin/pg-getkey`，在 PostgreSQL 启动时读取 `/pg/conf/pg.key` 中的根密钥。
+自定义脚本可从外部密钥服务取密。`pg_key` 任务仍会写入 `/pg/conf/pg.key`，实际使用的密钥取决于脚本输出。切换脚本或重跑任务前，请确认所有成员及恢复环境都能取得原密钥。可用 `stat` 检查权限，避免直接运行取密脚本把密钥打印到终端。
 
-如果您有自定义的密钥管理需求（如对接 OpenBao / HashiCorp Vault、AWS KMS 等），可以提供自定义脚本模板路径。
+这里的扩展密钥与 [OpenBao 的解封密钥](/docs/vault/admin/)、[pg_tde 使用的密钥](/docs/pgsql/admin/tde/) 和 pgBackRest 仓库加密口令用途不同。恢复时按实际启用的功能分别准备。
 
 
 ## `PG_PROVISION`
@@ -1932,7 +1933,7 @@ pg_default_extensions: # default extensions to be created
   - { name: pg_repack }
 ```
 
-`pg_repack` 是第三方扩展。`pg_mode` 为 `ivory`、`mimus` 或 `pgedge` 且 `pg_version` 大于等于 19 时，默认清单省略该扩展，使用内核自带的 `REPACK`。
+`pg_repack` 是第三方扩展。`pg_mode` 为 `ivory`、`mimus` 或 `pgedge` 且 `pg_version` 大于等于 19 时，默认清单省略该扩展，使用内核自带的 `REPACK`。原生 PostgreSQL 19 的默认列表仍包含 `pg_repack`。
 
 监控相关的扩展默认安装在 `monitor` 模式中，该模式由 [`pg_default_schemas`](#pg_default_schemas) 创建。
 
@@ -2115,7 +2116,7 @@ Pigsty 默认使用 `local` 备份仓库，这将在主实例的 `/pg/backup` �
 
 设置为 `true` 后，归档前由 `pg_tde_archive_decrypt` 解密 WAL，恢复时由 `pg_tde_restore_encrypt` 重新加密，包括 PITR。pgBackRest 会关闭异步归档和 WAL 头校验。若已在 `pg_parameters` 中显式指定 `archive_command` 或 `restore_command`，对应的自定义命令优先。
 
-请先单独保护备份仓库，并保留恢复所需的密钥。此开关不会启用 `pg_tde.wal_encrypt`。
+请先单独保护备份仓库，并保留恢复所需的密钥。此开关不会启用 `pg_tde.wal_encrypt`。 操作示例见 [单节点透明加密指南](/docs/pgsql/admin/tde/)。
 
 
 ### `pgbackrest_repo`
@@ -2195,6 +2196,8 @@ pg_pitr:
   data: /pg/data                   # 恢复目录，默认取 pg_data
   port: 5432                       # 恢复端口，默认取 pg_port
 ```
+
+`time`、`name`、`xid` 和 `lsn` 只能选一项。`xid` 接受十进制整数 `1` 至 `4294967295`，不带前导零。`lsn` 的两部分各为 1 至 8 位十六进制数，以 `/` 分隔，例如 `0/4001C80`。指定 `type` 时须与目标字段一致。`type: immediate` 不带目标字段。
 
 `pg_pitr` 未定义时跳过恢复。空字典 `{}` 表示回放到连续可读 WAL 的末尾。`replica` 可按成员指定，所有成员须使用相同的恢复来源与目标。
 
@@ -2308,7 +2311,7 @@ Pgbouncer 连接池池化模式：`transaction`,`session`,`statement`，默认�
 
 Pgbouncer 客户端 ssl 模式，默认为 `disable`。
 
-注意，启用 SSL 可能会对你的 pgbouncer 产生巨大的性能影响。
+该参数映射到 `client_tls_sslmode`，仅控制客户端到连接池这一段。切换前确认入口、客户端能力和证书 SAN，并按实际连接频率测试握手开销。详见 [启用并验证客户端 TLS](/docs/pgsql/admin/pgbouncer/#客户端-tls)。
 
 - `disable`：如果客户端请求 TLS 则忽略（默认）
 - `allow`：如果客户端请求 TLS 则使用。如果没有则使用纯 TCP。不验证客户端证书。
@@ -2446,9 +2449,9 @@ L2 VIP 只能在相同的 L2 网络中使用，这可能会对您的网络拓扑
 
 参数名称： `pg_vip_interface`， 类型： `string`， 层次：`C/I`
 
-L2 VIP 监听的网卡接口，默认为 `auto`。Pigsty 会根据 inventory 中的实例 IP 自动探测对应网卡。
+L2 VIP 绑定的网卡名，默认为 `auto`。启用 `pg_vip_enabled` 且网卡名为空或 `auto` 时，`pg_vip_config` 在目标节点上用 `ip -o -4 addr show` 查找绑定了清单 IPv4 地址的接口。找不到匹配地址时任务失败。
 
-它应该是您节点的首要网卡名，即您在配置清单中使用的 IP 地址。
+`--check` 模式也会执行这项只读探测。`/etc/default/vip-manager.yml` 不再写入渲染时间，配置未变时，重新生成文件不会产生时间戳差异。
 
 自动探测不适用于非标准路由、策略路由等特殊网络环境时，您可以在实例变量上显式覆盖：
 
@@ -2459,6 +2462,7 @@ pg-test:
         10.10.10.12: {pg_seq: 2, pg_role: primary ,pg_vip_interface: eth1 }
         10.10.10.13: {pg_seq: 3, pg_role: replica ,pg_vip_interface: eth2 }
     vars:
+      pg_cluster: pg-test
       pg_vip_enabled: true          # 为这个集群启用L2 VIP，默认绑定到主实例
       pg_vip_address: 10.10.10.3/24 # L2网络CIDR: 10.10.10.0/24, vip地址: 10.10.10.3
       # pg_vip_interface: eth1      # 如果您的节点有统一的接口，您可以在这里定义它

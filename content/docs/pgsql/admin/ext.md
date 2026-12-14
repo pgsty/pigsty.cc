@@ -201,6 +201,8 @@ pg restart pg-meta   # 修改 pg-meta 集群的参数，并重启集群使配置
 
 ## 启用扩展
 
+通过剧本给已有数据库添加扩展时，请先核对 `state: create` 和完整的 `pg_databases` 条目。下例跳过 [基线 SQL](/docs/pgsql/config/db/#baseline)，避免重新加载 `cmdb.sql`，仍会应用该库的其他配置。
+
 安装扩展软件包后，需要在数据库中执行 `CREATE EXTENSION` 才能使用扩展提供的功能。
 
 **集群初始化时启用**
@@ -231,7 +233,7 @@ psql -d meta -c 'CREATE EXTENSION postgis SCHEMA public;'   # 指定 Schema
 
 ```bash {tab="剧本" value="tab3"}
 # 修改数据库定义后使用剧本启用扩展
-bin/pgsql-db pg-meta meta    # 创建/修改数据库会自动启用定义的扩展
+./pgsql-db.yml -i pigsty.yml -l pg-meta -e dbname=meta --skip-tags pg_db_baseline
 ```
 
 **执行效果**：在数据库中创建扩展对象（函数、类型、操作符、索引方法等），之后即可使用扩展提供的功能。

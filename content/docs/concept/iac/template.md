@@ -45,7 +45,7 @@ Pigsty 提供了 [**`configure`**](https://github.com/pgsty/pigsty/blob/main/con
 ./configure -c mongo            # FerretDB / MongoDB 协议兼容栈，等价于 fork/mongo
 ./configure -c mysql            # 原生 MySQL 8.4 部署模板，等价于 demo/mysql
 ./configure -c ha/citus         # Citus 分布式高可用集群（默认 PG18）
-./configure -c supabase -g      # 全新安装 Supabase（PG15–18）
+./configure -c supabase -g      # 全新安装 Supabase（PG15–19，EL8 最高 18）
 ./configure -c app/keycloak -g  # 全新安装 Keycloak（默认 PG18）
 
 # 使用多节点高可用模板
@@ -92,7 +92,7 @@ v4.7.0 源码含 54 份独立模板，另有兼容入口 `app/supa` 指向 `supa
 | [**`fork/pgedge.yml`**](/docs/conf/pgedge/)  | pgEdge 分布式数据库内核 (15–19，EL8 最高 18，默认 18)         |
 | [**`fork/mimus.yml`**](/docs/conf/mimus/)    | Mimus 19 与全部 17 个扩展包，演示库启用 pg_tde 和 pg_mysql |
 | [**`fork/mongo.yml`**](/docs/conf/mongo/)    | FerretDB / MongoDB 协议兼容示例             |
-| [**`supabase.yml`**](/docs/conf/supabase/)   | Supabase 自托管配置 (15~18)                |
+| [**`supabase.yml`**](/docs/conf/supabase/)   | Supabase 自托管配置（PG15–19，EL8 最高 18）                |
 {.full-width .wide .expand}
 
 您可以后续添加更多节点，或使用 [高可用模板](#高可用模板) 在一开始就规划好集群。
@@ -157,7 +157,7 @@ v4.7.0 源码含 54 份独立模板，另有兼容入口 `app/supa` 指向 `supa
 | [**`demo/redis.yml`**](/docs/conf/redis/)    | Redis 集群示例配置                                            |
 | [**`demo/minio.yml`**](/docs/conf/minio/)    | 4 节点 Silo 多盘集群示例                                        |
 | [**`demo/kafka.yml`**](/docs/conf/kafka/)    | 单节点开发集群 + 三节点安全集群的 Kafka dynamic KRaft 示例               |
-| [**`demo/vault.yml`**](/docs/conf/vault/) | 一个管理节点、三个 OpenBao Raft 成员与一个 VIP |
+| [**`demo/vault.yml`**](/docs/conf/vault/) | 一个管理节点、三个 OpenBao Raft 成员，四台主机均配置本地 HAProxy |
 | [**`demo/mysql.yml`**](/docs/conf/mysql84/)  | 原生 MySQL 8.4 单节点/三节点试点示例（区别于 OpenHalo `fork/halo.yml`）  |
 | [**`demo/kernel.yml`**](/docs/conf/kernel/)  | 10 节点内核矩阵演示配置                                           |
 | [**`demo/saas.yml`**](/docs/conf/saas/)      | 含全部扩展的富功能单节点模板                                          |

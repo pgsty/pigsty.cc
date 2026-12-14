@@ -1,6 +1,6 @@
 ---
 title: 内核分支
-weight: 2200
+weight: 2150
 description: 点击内核名查功能与手册，点击版号对照 EL10 和 Debian 13 的完整版本字符串。
 icon: fa-solid fa-code-branch
 module: [PGSQL]
@@ -8,6 +8,8 @@ categories: [参考, 概念]
 page_width: wide
 no_list: true
 ---
+
+除原生 PostgreSQL 外，Pigsty v4.7 提供 **{{< param pg_kernel_count >}} 种内核与方案**，包括 10 个内核分支和 Supabase、Citus、DocumentDB 三种方案。下表还列出纳管、企业定制和试点项目。选择部署模板时，请核对 [**内核模式**](/docs/pgsql/config/kernel/) 与 [**可选大版本**](/docs/concept/iac/configure/#功能说明)。
 
 | 内核 | 核心特性 | 版本导航 · [SQL 原文](#版本) |
 | :--- | :--- | :--- |
@@ -108,7 +110,7 @@ no_list: true
 
 ### PostgreSQL {#about-postgres}
 
-原生 PostgreSQL 是 Pigsty 的默认内核。v4.7.0 默认安装 PG18.7，在 EL10 和 Debian 13 上也可选择 PG15–19。扩展目录收录 {{< param pgext_count >}} 个扩展，具体可安装的集合取决于系统、架构和 PG 大版本。 [**部署指南**](/docs/pgsql/kernel/postgres/) · [**PostgreSQL 中文手册**](https://pg.center/zh/docs/)
+原生 PostgreSQL 是 Pigsty 的默认内核。v4.7.0 默认安装 PG18.7，在 EL10 和 Debian 13 上也可选择 PG15–19。扩展目录中有 {{< param pgext_count >}} 个已打包扩展，具体可安装的集合取决于系统、架构和 PG 大版本。 [**部署指南**](/docs/pgsql/kernel/postgres/) · [**PostgreSQL 中文手册**](https://pg.center/zh/docs/)
 
 ### Supabase {#about-supabase}
 
@@ -152,7 +154,7 @@ PolarDB 的共享存储架构允许多个计算节点访问同一份数据，应
 
 ### Apache Cloudberry {#about-cloudberry}
 
-Cloudberry 延续 Greenplum 的 MPP 架构，由协调节点安排查询，多个 segment 并行扫描和聚合数据。Pigsty 通过 `gpsql` 纳管节点、配置和监控，集群初始化与扩容使用上游工具。实测版本取自协调节点的 utility 模式，包含构建号与编译时间。 [**纳管指南**](/docs/pgsql/kernel/cloudberry/) · [**Cloudberry 2.2 中文手册**](https://doc.pg.center/cloudberry/zh/v2.2/)
+Cloudberry 延续 Greenplum 的 MPP 架构，由协调节点安排查询，多个 segment 并行扫描和聚合数据。Pigsty 提供软件包与节点管理，集群初始化与扩容使用上游工具。实测版本取自协调节点的 utility 模式，包含构建号与编译时间。 [**纳管指南**](/docs/pgsql/kernel/cloudberry/) · [**Cloudberry 2.2 中文手册**](https://doc.pg.center/cloudberry/zh/v2.2/)
 
 ### AgensGraph {#about-agensgraph}
 
@@ -160,11 +162,11 @@ AgensGraph 在 PostgreSQL 中加入顶点、边和属性图模型，可以在一
 
 ### pgEdge {#about-pgedge}
 
-pgEdge 将 Spock 随内核一起交付，可在多个可写节点间进行逻辑复制，适合需要在不同地点就近写入的应用。多主拓扑需要约定复制范围和冲突处理策略。`version()` 中的 5.0.15 是 Spock 版本。仓库有 PG15–19 的包，`fork/pgedge` 部署模板支持 PG15–18。 [**部署指南**](/docs/pgsql/kernel/pgedge/) · [**Spock 5.0.15 中文手册**](https://doc.pg.center/pgedge/zh/v5.0/)
+pgEdge 将 Spock 随内核一起交付，可在多个可写节点间进行逻辑复制，适合需要在不同地点就近写入的应用。多主拓扑需要约定复制范围和冲突处理策略。`version()` 中的 5.0.15 是 Spock 版本。`fork/pgedge` 默认使用 PG18，支持 PG15–19，EL8 最高支持 PG18。 [**部署指南**](/docs/pgsql/kernel/pgedge/) · [**Spock 5.0.15 中文手册**](https://doc.pg.center/pgedge/zh/v5.0/)
 
 ### Greenplum {#about-greenplum}
 
-Greenplum 将数据分布到多个 segment 上执行并行分析。已有 Greenplum 或 YMatrixDB 集群可接入 Pigsty 的 `gpsql` 监控。历史安装包覆盖 EL7 上的 Greenplum 6 和 EL8 上的 Greenplum 7。 [**Greenplum 部署与监控指南**](/docs/pgsql/kernel/greenplum/)
+Greenplum 将数据分布到多个 segment 上执行并行分析。历史安装包覆盖 EL7 上的 Greenplum 6 和 EL8 上的 Greenplum 7。已有集群可接入主机监控，数据库采集需按版本适配。 [**Greenplum 纳管指南**](/docs/pgsql/kernel/greenplum/)
 
 ### PolarDB for Oracle {#about-polardb-o}
 

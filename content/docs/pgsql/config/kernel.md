@@ -30,6 +30,8 @@ all:
 
 > 效果：Ansible 在安装阶段会拉取与 `pg_version=18` 对应的包，将扩展预装到系统中，随后数据库初始化脚本即可直接 `CREATE EXTENSION`。
 
+使用本地软件仓库时，先通过 [`repo_extra_packages`](/docs/infra/param#repo_extra_packages) 缓存额外的内核或扩展包，再用 `pg_packages` 和 `pg_extensions` 声明安装范围。直接使用上游源时，核对 `node_repo_modules` 是否包含对应的软件源。
+
 扩展的可用性取决于大版本、发行版与架构。EL8 的原生包覆盖 PG15–18，其余支持平台覆盖 PG15–19。在这些平台上，`configure` 正常探测到操作系统时会拒绝原生 PG14。请按 [**扩展矩阵**](https://pgext.cloud/matrix) 选择包。
 
 

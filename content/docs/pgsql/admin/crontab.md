@@ -181,10 +181,11 @@ pg_crontab:
 ```bash {tab="基本" group="tab1-tab2-sql" value="tab1"}
 pg-vacuum                    # 冻结所有数据库中的老化表
 pg-vacuum mydb               # 仅处理指定数据库
+pg-vacuum mydb1 mydb2        # 处理多个指定数据库
 ```
 
 ```bash {tab="选项" value="tab2"}
-pg-vacuum -n mydb            # 空跑模式，只显示不执行
+pg-vacuum -n mydb1 mydb2     # 预览多个库的处理计划，不执行 VACUUM
 pg-vacuum -a 80000000 mydb   # 使用自定义年龄阈值（默认1亿）
 pg-vacuum -r 50 mydb         # 使用自定义老化比例阈值（默认40%）
 ```

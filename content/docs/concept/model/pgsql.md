@@ -35,7 +35,7 @@ PGSQL 模块在生产环境中以 **集群** 的形式组织，这些 **集群**
       hosts:
         10.10.10.11: { pg_seq: 1, pg_role: primary }
         10.10.10.12: { pg_seq: 2, pg_role: replica }
-        10.10.10.13: { pg_seq: 3, pg_role: replica }
+        10.10.10.13: { pg_seq: 3, pg_role: replica, pg_offline_query: true }
       vars: { pg_cluster: pg-test }
 ```
 
@@ -50,13 +50,13 @@ PGSQL 模块在生产环境中以 **集群** 的形式组织，这些 **集群**
 |                     **`pg-test-3`**                     | 3 号 PostgreSQL 实例，初始为从库                         |
 |          <span class="text-info">**服务**</span>          | <span class="text-info">**Service**</span>      |
 | [**`pg-test-primary`**](/docs/pgsql/service/#primary服务) | 读写服务（路由到主库 pgbouncer）                           |
-| [**`pg-test-replica`**](/docs/pgsql/service/#replica服务) | 只读服务（路由到从库 pgbouncer）                           |
+| [**`pg-test-replica`**](/docs/pgsql/service/#replica服务) | 读流量经 PgBouncer 转发，主库也能通过检查                           |
 | [**`pg-test-default`**](/docs/pgsql/service/#default服务) | 直连读写服务（路由到主库 postgres）                          |
-| [**`pg-test-offline`**](/docs/pgsql/service/#offline服务) | 离线读取服务（路由到专用 postgres）                          |
+| [**`pg-test-offline`**](/docs/pgsql/service/#offline服务) | 离线查询，优先直连 `pg-test-3`                          |
 |         <span class="text-danger">**节点**</span>         | <span class="text-danger">**Nodes**</span>      |
-|                      **`node-1`**                       | `10.10.10.11`  1 号节点，对应 `pg-test-1` PG 实例       |
-|                      **`node-2`**                       | `10.10.10.12`  2 号节点，对应 `pg-test-2` PG 实例       |
-|                      **`node-3`**                       | `10.10.10.13`  3 号节点，对应 `pg-test-3` PG 实例       |
+|                      **`pg-test-1`**                       | `10.10.10.11`  1 号节点，对应 `pg-test-1` PG 实例       |
+|                      **`pg-test-2`**                       | `10.10.10.12`  2 号节点，对应 `pg-test-2` PG 实例       |
+|                      **`pg-test-3`**                       | `10.10.10.13`  3 号节点，对应 `pg-test-3` PG 实例       |
 {.full-width .wide .expand}
 
 ![ha](/img/pigsty/ha.png)
@@ -70,22 +70,26 @@ Pigsty 使用 [**`PG_ID`**](/docs/pgsql/param#pg_id) 参数组为 PGSQL 模块�
 
 | 参数                                               |    类型    | 级别 | 说明             | 形式                                   |
 |:-------------------------------------------------|:--------:|:--:|:---------------|--------------------------------------|
-| [**`pg_cluster`**](/docs/pgsql/param#pg_cluster) | `string` | 集群 | PG 集群名称，必选身份参数 | 有效的 DNS 名称，满足正则表达式 `[a-zA-Z0-9-]+`   |
-| [**`pg_seq`**](/docs/pgsql/param#pg_seq)         |  `int`   | 实例 | PG 实例编号，必选身份参数 | 自然数，可从 0 或 1 开始分配，集群内不重复             |
-| [**`pg_role`**](/docs/pgsql/param#pg_role)       |  `enum`  | 实例 | PG 实例角色，必选身份参数 | 枚举值，可为 `primary`，`replica`，`offline` |
+| [**`pg_cluster`**](/docs/pgsql/param#pg_cluster) | `string` | 集群 | PG 集群名称，必选身份参数 | 匹配 `^[A-Za-z0-9-]+$`，不能为 `root`   |
+| [**`pg_seq`**](/docs/pgsql/param#pg_seq)         |  `int`   | 实例 | PG 实例编号，必选身份参数 | 非负整数，集群内不重复             |
+| [**`pg_role`**](/docs/pgsql/param#pg_role)       |  `enum`  | 实例 | PG 实例角色，必选身份参数 | `primary`、`replica`、`standby`、`offline`、`delayed` |
 {.full-width .wide .expand}
 
-只要在集群层面定义了集群名称，实例层面分配了实例编号与角色，Pigsty 就能自动根据规则为每个实体生成唯一标识符。
+`bin/validate` 按合并后的主机变量校验身份。可在集群中设置 `pg_role: replica`，并在一台主机上覆盖为 `primary`。每个物理集群必须恰有一个 `primary`，这个清单标签不会随 Patroni 选主自动变化。
+
+Pigsty 按以下规则为实体命名。
 
 | 实体     | 生成规则                             | 示例                                                    |
 |--------|----------------------------------|-------------------------------------------------------|
 | **实例** | `{{ pg_cluster }}-{{ pg_seq }}`  | `pg-test-1`，`pg-test-2`，`pg-test-3`                   |
-| **服务** | `{{ pg_cluster }}-{{ pg_role }}` | `pg-test-primary`，`pg-test-replica`，`pg-test-offline` |
-| **节点** | 显示指定覆盖，或自动从 PG 实例借用              | `pg-test-1`，`pg-test-2`，`pg-test-3`                   |
+| **服务** | `{{ pg_cluster }}-{{ service.name }}` | `pg-test-primary`，`pg-test-replica`，`pg-test-offline` |
+| **节点** | 默认从 PG 实例派生              | `pg-test-1`，`pg-test-2`，`pg-test-3`                   |
 {.full-width}
 
-因为 Pigsty 采用节点与 PG 实例 1:1 的独占部署模型，因此默认情况下，主机节点的标识符会直接借用 PG 实例的标识符（[**`node_id_from_pg`**](/docs/node/param#node_id_from_pg)）。
-当然您也可以显式指定 [**`nodename`**](/docs/node/param#nodename) 进行覆盖，或者关闭 [**`nodename_overwrite`**](/docs/node/param#nodename_overwrite)，直接使用当前默认值。
+`pg_id` 角色另有一个基于清单角色的标识 `pg_service = {{ pg_cluster }}-{{ pg_role }}`。HAProxy 根据服务定义生成监听名称，因此即使没有 `default` 这个实例角色，也有 `pg-test-default` 服务。
+
+默认启用 [**`node_id_from_pg`**](/docs/node/param#node_id_from_pg)。当 `pg_cluster` 和 `pg_seq` 均非空时，`node_id` 角色会按实例名生成节点名，覆盖清单中的 [**`nodename`**](/docs/node/param#nodename)。
+若要自定义节点名，请同时设置 `node_id_from_pg: false` 和 `nodename`。[**`nodename_overwrite`**](/docs/node/param#nodename_overwrite) 只控制是否将节点名写入系统主机名。
 
 
 --------
@@ -94,9 +98,7 @@ Pigsty 使用 [**`PG_ID`**](/docs/pgsql/param#pg_id) 参数组为 PGSQL 模块�
 
 当你使用多套 PostgreSQL （**分片** / Sharding）集群服务同一业务时，还会使用到另外两个身份参数：[**`pg_shard`**](/docs/pgsql/param#pg_shard) 与 [**`pg_group`**](/docs/pgsql/param#pg_group)。
 
-在这种情况下，这一组 PostgreSQL 集群将拥有相同的 `pg_shard` 名称，以及各自的 `pg_group` 编号，例如下面的 [**Citus 集群**](/docs/pgsql/config/cluster#citus集群)：
-
-在这种情况下，`pg_cluster` 集群名通常由：`{{ pg_shard }}{{ pg_group }}` 组合而成，例如 `pg-citus0`、`pg-citus1` 等。
+同一个 [**Citus 集群**](/docs/pgsql/config/cluster#citus集群) 的各组共享 `pg_shard`，以 `pg_group` 区分。编号 0 为协调组。下例仅展示身份参数，物理集群名采用 `pg-citus0`、`pg-citus1` 等名称，也可以像 [`ha/citus`](/docs/conf/citus/) 那样单独指定。
 
 ```yaml
 all:
@@ -113,6 +115,9 @@ all:
     pg-citus3: # citus 3号分片
       hosts: { 10.10.10.13: { pg_seq: 1, pg_role: primary } }
       vars: { pg_cluster: pg-citus3 , pg_group: 3 }
+  vars:
+    pg_mode: citus
+    pg_shard: pg-citus
 ```
 
 Pigsty 专门为水平分片集群提供专门的监控面板，便于对比各分片的性能与负载情况，但这需要您使用上述实体命名规则。

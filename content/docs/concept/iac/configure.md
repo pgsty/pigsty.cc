@@ -35,8 +35,8 @@ cd ~/pigsty
 - 检测当前节点 IP 地址，如果有多个 IP，则要求用户输入一个 **首要的 IP 地址** 作为当前节点的身份标识
 - 使用 IP 地址替换配置模板中的占位符 **`10.10.10.10`**，并将其配置为 [**`admin_ip`**](/docs/infra/param#admin_ip) 参数的值。 若目标地址已用于模板中的另一台主机，脚本会退出。固定拓扑可用 `-s` 保留原地址。
 - 检测当前区域，将 [**`region`**](/docs/infra/param#region) 设置为 **`default`** （全球默认仓库）或 **`china`** （使用中国镜像仓库）
-- 针对小微实例（vCPU < 4），为 [**`node_tune`**](/docs/node/param#node_tune) 和 [**`pg_conf`**](/docs/pgsql/param#pg_conf) 参数使用 **`tiny`** 参数模板，优化资源使用。
-- 如果指定了 **`-v`** PG 大版本，将 [**`pg_version`**](/docs/pgsql/param#pg_version) 与模板中的 `pg18-*` 包组别名切换到对应大版本；`polar`、`pg19` 是固定内核模板，不执行该替换。
+- 针对小微实例（vCPU < 4），为 [**`node_tune`**](/docs/node/param#node_tune-1) 和 [**`pg_conf`**](/docs/pgsql/param#pg_conf) 参数使用 **`tiny`** 参数模板，优化资源使用。
+- 如果指定了 **`-v`** PG 大版本，将 [**`pg_version`**](/docs/pgsql/param#pg_version) 与模板中的 `pg18-*` 包组别名切换到对应大版本；`polar`、`pg19` 是固定内核模板，不执行该替换。`fat` 仅改写实例的 `pg_extensions`，保留跨大版本的缓存清单。
 - 如果指定了 **`-g`** 参数，将配置向导识别的默认密码替换为随机生成的强密码；仍需按 [**默认凭证清单**](/docs/concept/sec/compliance#默认凭证清单) 检查未覆盖的凭据。（**强烈推荐**）
 - 当 PG 大版本 ≥ 17 时优先使用内置的 **`C.UTF-8`** Locale，次选由操作系统支持的 **`C.UTF-8`**。
 - 先在目标目录内生成临时清单。已安装 PyYAML 时，`bin/validate` 会检查重复键和每个托管 PG 集群是否恰有一个主库。写入或校验失败时保留原清单。成功后以 `0600` 权限原子替换目标文件。
@@ -45,7 +45,23 @@ cd ~/pigsty
 
 
 
-`-v` 的取值由模板决定。`fat`、`rich`、`vibe`、`docker`、`supabase`、`app/supa`、`demo/demo` 和 `demo/saas` 接受 PG15–18。`fork/pgsql`、`fork/pgedge`、`ha/citus` 和 `build/oss` 接受 PG15–19，`fork/mongo` 和 `app/jumpserver` 接受 PG16–19，`fork/oriole` 接受 PG16–18，`fork/mssql` 接受 PG17–18。`fork/polar` 仅接受 PG17，`fork/agens` 仅接受 PG18，`fork/ivory` 和 `fork/pgtde` 接受 PG18–19，`fork/halo`、`fork/mimus` 和 `pg19` 仅接受 PG19。`demo/kernel` 为各集群分别指定版本，因此不接受 `-v`。在 EL8 上，原生 PostgreSQL 支持 PG15–18，`fork/ivory` 也支持 PG19。
+`-v` 可以选择的 PostgreSQL 大版本取决于模板和操作系统。下表按 `configure` 的模板检查列出范围。
+
+| 可选版本 | 清单模板 |
+|:--|:--|
+| PG15–19 | `fat`、`rich`、`docker`、`supabase`（含 `app/supa`）、`demo/demo`、`demo/saas`、`fork/pgsql`、`fork/pgedge`、`ha/citus`、`build/oss` |
+| PG15–18 | `vibe`，因为示例库依赖 Apache AGE |
+| PG16–19 | `fork/mongo`、`app/jumpserver` |
+| PG16–18 | `fork/oriole` |
+| PG17–18 | `fork/mssql` |
+| PG18–19 | `fork/ivory`、`fork/pgtde` |
+| 仅 PG17 | `fork/polar` |
+| 仅 PG18 | `fork/agens` |
+| 仅 PG19 | `fork/halo`、`fork/mimus`、`pg19` |
+| 不接受 `-v` | `demo/kernel` 为各集群分别指定版本 |
+{.wide .expand}
+
+EL8 的原生 PostgreSQL 最高支持 PG18，`fork/ivory` 也可选择 PG19。`fork/pgtde` 在 EL8 上需要显式指定 `-v 18`。`-s` 会跳过平台探测，仍保留模板检查。
 
 [`app/keycloak`](/docs/conf/keycloak/) 默认使用 PG18。模板检查接受 PG14–18，但常规 Linux 探测会拒绝已退役的 PG14，实际部署请选择 PG15–18。
 
@@ -222,7 +238,7 @@ curl -I -s --max-time 2 https://www.google.com
 ```
 
 - 将 [`pg_conf`](/docs/pgsql/param#pg_conf) 从 `oltp.yml` 改为 `tiny.yml`
-- 将 [`node_tune`](/docs/node/param#node_tune) 从 `oltp` 改为 `tiny`
+- 将 [`node_tune`](/docs/node/param#node_tune-1) 从 `oltp` 改为 `tiny`
 
 这样可以确保在低配虚拟机上也能顺利运行。
 
@@ -302,6 +318,8 @@ $ ./configure -g
 conf/ → conf/ha/ → conf/fork/ → conf/app/ → conf/demo/ → conf/build/
 ```
 
+查找范围取决于本地文件。`bin/release` 生成的标准源码包不含 `conf/build/`。使用 [`build/oss`](/docs/conf/oss/) 时，请从 Git 工作树运行，或单独保存构建清单并通过 `-i` 传给剧本。
+
 根目录优先；不会递归搜索其他目录。去掉可选前后缀后仍带目录的名称，例如 `ha/full`，只查找该路径，
 不存在时直接报错，不会回退到其他同名模板。`./`、`conf/` 前缀和 `.yml` 后缀均可省略：
 
@@ -317,7 +335,7 @@ conf/ → conf/ha/ → conf/fork/ → conf/app/ → conf/demo/ → conf/build/
 
 选择大版本时，`configure` 先按模板检查 `-v`。例如 `fork/mssql` 接受 17/18，`fork/halo` 只接受 19，`demo/kernel` 中各集群分别指定版本，不能统一传 `-v`。正常探测目标平台时，EL8 的原生 PostgreSQL 最高可选 18，IvorySQL 19 是例外。受支持的 RPM 和 DEB 平台会拒绝显式选择 PG14。`-s` 可离线生成清单，仍会检查模板自身的版本范围。
 
-生成后可运行 `bin/validate pigsty.yml` 检查清单。每台 PostgreSQL 主机都需显式填写非负整数 `pg_seq`，并将 `pg_role` 设为 `primary`、`replica`、`standby`、`offline` 或 `delayed`。`pg_services[].dest` 接受 `default`、`postgres`、`pgbouncer` 或 1–65535 的整数端口。
+生成后可运行 `bin/validate pigsty.yml` 检查清单。合并组变量与主机变量后，每台 PostgreSQL 主机都需要有效的 `pg_cluster`、非负整数 `pg_seq` 和 `pg_role`。同一物理集群内序号不能重复，且必须恰有一个 `primary`。其他可选角色为 `replica`、`standby`、`offline` 和 `delayed`。`pg_services[].dest` 接受 `default`、`postgres`、`pgbouncer` 或 1–65535 的整数端口。
 
 ### 核心模板
 
@@ -400,7 +418,7 @@ OpenHalo 使用 `halo` 或 `fork/halo`；其内部配置值仍为 `pg_mode: mysq
 | `demo/redis`  | Redis 主从、哨兵与原生集群演示     |
 | `demo/minio`  | Silo 多节点多盘集群演示         |
 | `demo/kafka`  | Kafka KRaft 开发与安全集群演示  |
-| [**`demo/vault`**](/docs/conf/vault/) | 一个管理节点、三个 OpenBao Raft 成员与一个 VIP |
+| [**`demo/vault`**](/docs/conf/vault/) | 一个管理节点、三个 OpenBao Raft 成员，四台主机均配置本地 HAProxy |
 | `demo/mysql`  | 原生 MySQL 8.4 试点演示      |
 | `demo/remote` | 远程 PostgreSQL/RDS 监控示例 |
 |  `demo/saas`  | 传统单节点 SaaS 组件组合示例      |

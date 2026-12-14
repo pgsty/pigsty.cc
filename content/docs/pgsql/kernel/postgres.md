@@ -1,7 +1,7 @@
 ---
 title: PostgreSQL
 weight: 2101
-description: 原版 PostgreSQL 内核，可按平台选用 Pigsty 目录中的 632 个已打包扩展
+description: 原版 PostgreSQL 内核，可按平台选用 Pigsty 目录中的 636 个已打包扩展
 icon: fa-solid fa-database
 module: [PGSQL]
 categories: [概念]
@@ -35,6 +35,8 @@ Pigsty v4.7.0 默认安装 PostgreSQL 18.7。EL8 提供 PG15–18，其他受支
 ------
 
 ## 配置
+
+此示例用 `cmdb.sql` 初始化空的 `meta` 库。更新已有库前请先移除 [`baseline`](/docs/pgsql/config/db/#baseline)，以免重建 `pigsty` 和 `pglog` 两个模式。
 
 原版 PostgreSQL 内核不需要特殊调整：
 

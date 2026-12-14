@@ -1,7 +1,7 @@
 ---
 title: 升级 PostgreSQL 大小版本
 linktitle: 版本升级
-weight: 90
+weight: 95
 description: 版本升级：小版本滚动升级、大版本迁移、扩展升级
 icon: fa-solid fa-plane-up
 module: [PGSQL]

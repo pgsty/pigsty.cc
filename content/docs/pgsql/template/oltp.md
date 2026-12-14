@@ -10,7 +10,7 @@ categories: [参考]
 
 `oltp.yml` 是 Pigsty 的默认配置模板，针对 **在线事务处理**（OLTP）负载进行了优化。适用于 4-128 核 CPU 的服务器，特点是高并发连接、低延迟响应、高事务吞吐量。
 
-> 建议同时使用 [**`node_tune`**](/docs/node/param#node_tune) = `oltp` 进行操作系统级别的配套调优。
+> 建议同时使用 [**`node_tune`**](/docs/node/param#node_tune-1) = `oltp` 进行操作系统级别的配套调优。
 
 
 ----------------
@@ -250,6 +250,7 @@ pg-oltp:
     10.10.10.11: { pg_seq: 1, pg_role: primary }
     10.10.10.12: { pg_seq: 2, pg_role: replica }
     10.10.10.13: { pg_seq: 3, pg_role: replica }
+  vars: { pg_cluster: pg-oltp }
 ```
 
 ### 监控指标
@@ -268,7 +269,7 @@ pg-oltp:
 ## 参考资料
 
 - [**`pg_conf`**](/docs/pgsql/param#pg_conf)：PostgreSQL 配置模板选择参数
-- [**`node_tune`**](/docs/node/param#node_tune)：操作系统调优模板，应与 `pg_conf` 配套
+- [**`node_tune`**](/docs/node/param#node_tune-1)：操作系统调优模板，应与 `pg_conf` 配套
 - [**OLAP 模板**](/docs/pgsql/template/olap/)：分析处理模板对比
 - [**CRIT 模板**](/docs/pgsql/template/crit/)：关键业务模板对比
 - [**TINY 模板**](/docs/pgsql/template/tiny/)：微型实例模板对比

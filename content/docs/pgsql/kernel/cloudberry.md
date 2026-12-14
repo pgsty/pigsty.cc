@@ -1,7 +1,7 @@
 ---
 title: Cloudberry
 weight: 2113
-description: 在 Pigsty 中使用 Cloudberry 开源 MPP 数仓内核，通过 `gpsql` 模式统一纳管节点、监控与配置。
+description: 使用 Pigsty 管理 Cloudberry 节点、安装内核包，并按需接入已有协调节点的监控。
 icon: fas fa-leaf
 module: [PGSQL]
 categories: [概念]
@@ -14,7 +14,7 @@ categories: [概念]
 
 ## 概览
 
-在 Pigsty 中，Cloudberry 沿用 `gpsql` 模式接入，与 Greenplum / MatrixDB 共享一套身份模型、监控逻辑与目录约定。
+Pigsty v4.7 提供 Cloudberry 软件包。受支持平台的 `node_id` 变量将 `gpsql` 模式的二进制目录映射到 `/usr/cloudberry`。
 
 - 内核包名：`cloudberry`
 - 模式标识：`pg_mode: gpsql`
@@ -25,7 +25,7 @@ categories: [概念]
 
 [**完整版本字符串**](/docs/pgsql/kernel/#cloudberry) · [**Cloudberry 2.2 中文手册**](https://doc.pg.center/cloudberry/zh/v2.2/)
 
-需要特别说明的是，Pigsty 当前对 Cloudberry 的支持重点在于：软件包交付、节点管理、监控纳管、访问控制与配置编排。
+Pigsty 可负责软件包交付和主机管理。数据库监控需要按目标版本验证采集查询。
 对于 MPP 集群初始化、扩容、重平衡和上游专有运维动作，仍建议使用 Cloudberry 官方工具链完成。
 
 > 当前 Pigsty 仓库同时提供 DEB 与 RPM 的 `cloudberry`、`cloudberry-backup`、`cloudberry-pxf` 包。
@@ -35,69 +35,43 @@ categories: [概念]
 
 ## 安装
 
-当前版本暂未提供独立的 `cloudberry` 一键模板。更常见的使用方式是：
+先将目标主机纳入 [NODE](/docs/node/) 管理，确认启用的软件仓库提供目标架构的 `cloudberry` 包。下面用一个单独的清单组限定安装范围。
 
-1. 将目标节点纳入 Pigsty 管理。
-2. 安装 `cloudberry` 内核包。
-3. 通过 `gpsql` 模式描述 coordinator / segment 拓扑。
-4. 使用 Pigsty 统一接入监控、账号、访问控制与备份体系。
-
-如果只是为节点安装内核包，可直接执行：
-
-```bash
-./node.yml -t node_repo    -e '{"node_repo_modules":"local,node,pgsql"}'
-./node.yml -t node_install -e '{"node_packages":["cloudberry"]}'
+```yaml
+# 合并到 all.children
+cb-nodes:
+  hosts:
+    10.10.10.10: { nodename: cb-mdw-1 }
+    10.10.10.11: { nodename: cb-sdw-1 }
+    10.10.10.12: { nodename: cb-sdw-2 }
+  vars:
+    node_cluster: cb
+    node_packages: [ cloudberry ]
 ```
 
-如果是已有 Cloudberry 集群纳管，建议先保留原有初始化方式，再逐步补齐 Pigsty inventory 与监控配置。
+```bash
+./node.yml -i pigsty.yml -l cb-nodes -t node_pkg_extra --list-hosts
+./node.yml -i pigsty.yml -l cb-nodes -t node_pkg_extra
+```
+
+`node_pkg_extra` 安装或更新 `node_packages` 中列出的软件包。这里仅安装主包。已有集群请先确认包版本及升级计划，保留原有的部署和初始化方式。
 
 
 --------
 
 ## 配置
 
-Cloudberry 使用 `gpsql` 模式，而不是单独的 `cloudberry` 模式。与原生 PostgreSQL 相比，至少需要额外关注 `pg_shard` 与 `gp_role` 两个身份参数；如需显式标注分片组，也可以补充 `pg_group`。
+[`gp_role`](/docs/pgsql/param/#gp_role) 中的 `master` 和 `segment` 分别表示协调节点和数据节点。v4.7 开源版的 `pgsql.yml` 不会根据这些标签创建 MPP 拓扑。[`pg_instances`](/docs/pgsql/param/#pg_instances) 是预留参数，不能用来部署一台主机上的多个 segment。旧示例中的 `pg_preflight_skip` 也不能跳过身份校验。
 
-下面是一个最小可读的拓扑示例：
+接入已有集群时，可以先在 INFRA 节点为协调节点配置独立的 [远程采集器](/docs/pgsql/monitor/#监控rds)。以下片段假定协调节点监听 `10.10.10.10:5432`，INFRA 节点的 `20001` 端口空闲。
 
 ```yaml
-all:
-  children:
-    cb-mdw:
-      hosts:
-        10.10.10.10: { pg_seq: 1, pg_role: primary }
-      vars:
-        pg_cluster: cb-mdw
-        pg_mode: gpsql
-        pg_shard: cb
-        gp_role: master
-        pg_packages: [ cloudberry, pgsql-common ]
-
-    cb-sdw:
-      hosts:
-        10.10.10.11:
-          nodename: cb-sdw-1
-          pg_instances:
-            6000: { pg_cluster: cb-seg1, pg_seq: 1, pg_role: primary, pg_exporter_port: 9633 }
-        10.10.10.12:
-          nodename: cb-sdw-2
-          pg_instances:
-            6000: { pg_cluster: cb-seg2, pg_seq: 1, pg_role: primary, pg_exporter_port: 9633 }
-      vars:
-        pg_cluster: cb-sdw
-        pg_mode: gpsql
-        pg_shard: cb
-        gp_role: segment
-        pg_preflight_skip: true
-        pg_packages: [ cloudberry, pgsql-common ]
-        pg_exporter_config: pg_exporter.yml
-        pg_exporter_params: 'options=-c%20gp_role%3Dutility&sslmode=disable'
+# 合并到 all.children.infra.vars，保留已有的采集器
+pg_exporters:
+  20001: { pg_cluster: cb-mdw, pg_seq: 1, pg_host: 10.10.10.10, pg_port: 5432 }
 ```
 
-其中有两点最容易忽略：
-
-- `gp_role: master` 用于 coordinator / master 节点，业务访问通常落在这里。
-- `gp_role: segment` 节点采集监控时，通常需要让 `pg_exporter` 以 `utility` 模式连接。
+先确认监控账号、连接参数和采集 SQL 适用于目标版本，再执行 `./pgsql-monitor.yml -i pigsty.yml -l infra -e clsname=cb-mdw`。此步骤仅配置采集器与监控目标。直接采集 segment 时还需按上游要求配置 utility 模式并验证权限。
 
 
 --------
@@ -110,7 +84,7 @@ all:
 
 - 应用与分析查询应连接到 master / coordinator，而不是直接访问 segment 节点。
 - segment 节点更适合承载数据与计算分片，以及被 Pigsty 纳入监控采集。
-- 如果需要统一接入地址，可以继续使用 Pigsty 的 HAProxy / PgBouncer / DNS 服务抽象。
+- 如需统一入口，可通过 DNS 或 [`haproxy_services`](/docs/node/param/#haproxy_services) 对接协调节点。默认 PGSQL 服务依赖 Patroni 健康检查，不能直接套用。
 
 
 --------
@@ -130,7 +104,7 @@ Cloudberry 虽然源自 PostgreSQL 生态，但它不是“原生 PostgreSQL + �
 
 ## 注意事项
 
-- Cloudberry 当前没有单独的 Pigsty 配置模板，使用时应以 `gpsql` 模式手工描述拓扑。
+- v4.7 没有单独的 Cloudberry 部署模板。`pg_mode: gpsql` 不会启动 MPP 初始化流程。
 - 当前仓库交付重点是包、配置与监控，并不替代 Cloudberry 官方的 MPP 初始化与扩缩容工具。
 - 由于这是 MPP 分布式内核，Patroni / PgBouncer / PgBackRest 的原生 PostgreSQL 经验并不能无条件套用到所有节点角色。
 - 如果你只需要 PostgreSQL 水平扩展而不是完整 MPP 数仓，通常应优先考虑 [Citus](/docs/pgsql/kernel/citus/)。

@@ -44,7 +44,9 @@ Pigsty 会根据操作系统和 PostgreSQL 版本自动翻译为正确的包名�
 ```yaml
 # 使用通用类别别名（自动适配当前 PG 版本）
 pg_extensions: [ pgsql-gis, pgsql-rag, pgsql-fts ]
+```
 
+```yaml
 # 或使用版本特定的类别别名
 pg_extensions: [ pg18-gis, pg18-rag, pg18-fts ]
 ```

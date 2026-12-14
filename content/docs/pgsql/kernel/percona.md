@@ -22,15 +22,19 @@ categories: [概念]
 
 ```bash
 cd ~/pigsty
-./configure -c fork/pgtde # 使用 Percona PostgreSQL 内核
-./deploy.yml              # 部署 Pigsty 核心链路与 Percona PostgreSQL
+./configure -c fork/pgtde -g
+./deploy.yml -i pigsty.yml -l 'localhost,pg-meta'
 ```
+
+此时 PostgreSQL 已预加载 `pg_tde`，新建普通表仍使用 `heap`。要启用加密，请按 [单节点透明加密指南](/docs/pgsql/admin/tde/) 运行 `vault.yml` 和 `pgsql-tde.yml`，再单独启用 WAL 加密。
 
 
 
 ------
 
 ## 配置
+
+此示例用 `cmdb.sql` 初始化空的 `meta` 库。更新已有库前请先移除 [`baseline`](/docs/pgsql/config/db/#baseline)，以免重建 `pigsty` 和 `pglog` 两个模式。
 
 需要调整以下参数来部署 Percona 集群：
 

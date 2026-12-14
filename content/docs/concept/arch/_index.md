@@ -46,8 +46,11 @@ Pigsty 采用模块化设计，基础架构通常围绕以下六个模块组合�
 
 ## 单机安装
 
-默认情况下，Pigsty 将在单个 **节点**（物理机/虚拟机）上安装。[`deploy.yml`](https://github.com/pgsty/pigsty/blob/main/deploy.yml) 剧本将在 **当前** 节点上安装 [`INFRA`](/docs/infra)、[`ETCD`](/docs/etcd)、[`PGSQL`](/docs/pgsql) 以及可选的 [`VAULT`](/docs/vault) 与 [`MINIO`](/docs/minio) 模块，
-这将为你提供一个功能完备的可观测性技术栈全家桶（VictoriaMetrics、VictoriaLogs、VictoriaTraces、Grafana、Alertmanager、Blackbox Exporter 等），以及一个内置的 PostgreSQL 单机实例作为 CMDB，也可以开箱即用。（集群名 `pg-meta`，库名为 `meta`）
+默认的单机模板在本机部署 [`NODE`](/docs/node)、[`INFRA`](/docs/infra)、[`ETCD`](/docs/etcd) 和 [`PGSQL`](/docs/pgsql)。
+[`deploy.yml`](https://github.com/pgsty/pigsty/blob/main/deploy.yml) 还会处理清单中定义的 [`MINIO`](/docs/minio) 集群。
+要部署 [`VAULT`](/docs/vault)，请在节点纳管后单独运行 `./vault.yml -i pigsty.yml -l vault`。
+
+单机环境提供监控、日志、追踪与告警服务，以及作为 CMDB 的 PostgreSQL 实例（集群 `pg-meta`，数据库 `meta`）。
 
 这个节点现在会有完整的自我监控系统、可视化工具集，以及一个自动配置有 PITR 的 Postgres 数据库（HA 不可用，因为你只有一个节点）。你可以使用此节点作为开发箱、测试、运行演示以及进行数据可视化和分析。或者，还可以把这个节点当作管理节点，部署纳管更多的节点！
 

@@ -10,7 +10,7 @@ categories: [参考]
 
 `tiny.yml` 是针对 **微型实例** 和资源受限环境优化的配置模板。适用于 1-3 核 CPU 的服务器，特点是最小化资源占用、保守的内存分配、禁用并行查询。
 
-> 建议同时使用 [**`node_tune`**](/docs/node/param#node_tune) = `tiny` 进行操作系统级别的配套调优。
+> 建议同时使用 [**`node_tune`**](/docs/node/param#node_tune-1) = `tiny` 进行操作系统级别的配套调优。
 
 
 ----------------
@@ -349,7 +349,7 @@ pg-growing:
 ## 参考资料
 
 - [**`pg_conf`**](/docs/pgsql/param#pg_conf)：PostgreSQL 配置模板选择参数
-- [**`node_tune`**](/docs/node/param#node_tune)：操作系统调优模板，应与 `pg_conf` 配套
+- [**`node_tune`**](/docs/node/param#node_tune-1)：操作系统调优模板，应与 `pg_conf` 配套
 - [**OLTP 模板**](/docs/pgsql/template/oltp/)：事务处理模板，4核8GB 以上可升级使用
 - [**OLAP 模板**](/docs/pgsql/template/olap/)：分析处理模板
 - [**CRIT 模板**](/docs/pgsql/template/crit/)：关键业务模板

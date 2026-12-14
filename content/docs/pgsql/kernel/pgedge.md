@@ -54,6 +54,8 @@ psql -d meta -c "SELECT extname, extversion FROM pg_extension WHERE extname IN (
 
 ## 配置
 
+此示例用 `cmdb.sql` 初始化空的 `meta` 库。更新已有库前请先移除 [`baseline`](/docs/pgsql/config/db/#baseline)，以免重建 `pigsty` 和 `pglog` 两个模式。
+
 `fork/pgedge` 模板的关键参数如下（与 `conf/fork/pgedge.yml` 一致）：
 
 ```yaml

@@ -31,6 +31,8 @@ PostgreSQL 安全由身份认证、权限控制、网络边界、加密通信、
 ## 配置参考
 
 - 客户端使用 `sslmode=verify-full` 时，可用 [`pg_sans`](/docs/pgsql/param/#pg_sans) 为服务端证书添加业务域名、IPv4 或 IPv6 地址。
+- [`pg_ssl_groups`](/docs/pgsql/param/#pg_ssl_groups) 决定新集群允许的 TLS 密钥交换组，详见 [验证 TLS 握手](/docs/concept/sec/ca/#postgresql-的-tls-密钥交换)。
+- [`pg_secret_key`](/docs/pgsql/param/#pg_secret_key) 和 [`pg_getkey_script`](/docs/pgsql/param/#pg_getkey_script) 供 `supabase_vault` 与 `pgsodium` 等扩展取密。初次使用前为每个集群生成独立随机密钥，备份时保留与数据匹配的密钥及取密方式。
 - [**HBA 配置**](/docs/pgsql/config/hba)：声明 PostgreSQL 与 PgBouncer 的认证规则。
 - [**访问控制配置**](/docs/pgsql/config/acl)：配置默认角色、业务用户、对象权限与数据库 ACL。
 - [**用户配置**](/docs/pgsql/config/user)：定义用户属性、角色成员关系和连接池选项。
@@ -41,6 +43,7 @@ PostgreSQL 安全由身份认证、权限控制、网络边界、加密通信、
 
 ## 管理与验证
 
+- [单节点透明加密指南](/docs/pgsql/admin/tde/) 介绍如何使用 OpenBao 托管密钥，验证表和 WAL 加密并演练恢复。
 - [**用户管理**](/docs/pgsql/admin/user)：创建、更新和删除用户。
 - [**HBA 管理**](/docs/pgsql/admin/hba/)：刷新规则、检查生效配置并排查认证问题。
 - [**安全考量**](/docs/deploy/security)：生产部署的加固与验收清单。
