@@ -115,7 +115,7 @@ make exec            # 进入容器
 
 ```bash
 cd ~/pigsty/docker
-make build           # 本地构建镜像
+make build PIG_VERSION=1.14.1  # 本地构建镜像
 make launch          # 启动容器 + 生成配置 + 执行部署
 ```
 
@@ -189,9 +189,9 @@ make pass         # 查看配置中的密码
 
 ```bash
 make source       # 将当前 Git 检出源码打包为 pigsty.tgz
-make build        # 本地构建镜像（自动依赖 make source）
-make buildnc      # 不使用缓存构建镜像（自动依赖 make source）
-make push         # 构建并推送多架构镜像（自动依赖 make source）
+make build PIG_VERSION=1.14.1  # 本地构建镜像（自动依赖 make source）
+make buildnc PIG_VERSION=1.14.1  # 不使用缓存构建镜像（自动依赖 make source）
+make push PIG_VERSION=1.14.1   # 构建并推送多架构镜像（自动依赖 make source）
 ```
 
 若不通过 `Makefile` 而直接手动执行 `docker build`，请务必先执行 `make source` 在 `docker/` 目录下生成构建所需的 `pigsty.tgz` 源码归档。

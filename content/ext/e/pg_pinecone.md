@@ -165,6 +165,8 @@ CREATE EXTENSION "pg_pinecone" CASCADE;  -- 依赖: vector
 
 来源：
 
+- [PGSTY PG18 DEB（Debian 12）](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-pinecone/postgresql-18-pg-pinecone_0.15.0-1PGSTY~bookworm_amd64.deb)
+- [PGSTY PG18 RPM（EL9）](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_pinecone_18-0.15.0-1PGSTY.el9.x86_64.rpm)
 - [使用说明](https://github.com/pinecone-io/pg_pinecone/blob/v0.15.0/README.md)
 - [扩展控制文件](https://github.com/pinecone-io/pg_pinecone/blob/v0.15.0/pg_pinecone/pg_pinecone.control)
 - [构建配置](https://github.com/pinecone-io/pg_pinecone/blob/v0.15.0/pg_pinecone/Cargo.toml)
@@ -191,6 +193,8 @@ SELECT id FROM items ORDER BY embedding <=> '[1,2,4]' LIMIT 2;
 ### 安装与升级
 
 上游 0.15.0 支持 PostgreSQL 17、18，使用 cargo-pgrx 0.19.2。PGSTY 的 RPM 和 DEB 配方共用同一组补丁，将 pgrx 升至 0.20.1，并适配 PostgreSQL 19。
+
+PGSTY 为 EL9/10、Debian 12/13 和 Ubuntu 22.04/24.04/26.04 的 x86_64 和 ARM64 提供 PostgreSQL 17–19 软件包。以 PostgreSQL 18 为例，EL 安装 `pg_pinecone_18`，Debian 和 Ubuntu 安装 `postgresql-18-pg-pinecone`，同时安装对应主版本的 pgvector。
 
 从 0.10.0 或更高版本原地升级时，先安装新版本文件，重启 PostgreSQL 以加载新库，再在每个数据库运行 `ALTER EXTENSION pg_pinecone UPDATE`。用 `pinecone.worker_version()` 检查编译版本与已安装版本是否一致。对 0.11.0 之前创建的原生内积索引，还需单独执行 `REINDEX`。旧的 `pinegres` 扩展不支持原地升级。
 

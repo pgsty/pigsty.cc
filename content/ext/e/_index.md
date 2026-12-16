@@ -47,8 +47,8 @@ Pigsty 中扩展的完整清单，请参考 [**扩展列表**](/ext/list)，[**R
 |   1   |  `c`   | Contrib | `contrib`     | 内核自带   | 是否为 PostgreSQL 内核自带的 contrib 扩展          |
 |   2   |  `b`   |   Bin   | `has_bin`     | 二进制    | 扩展包是否包含额外的可执行二进制文件/命令行工具                 |
 |   3   |  `s`   |  Solib  | `has_lib`     | 共享库    | 扩展是否包含共享库文件（`.so`），即 C/Rust 编译产物         |
-|   4   |  `L`   |  Load   | `need_ddl`    | 显式加载   | 是否需要通过 `shared_preload_libraries` 预加载并重启 |
-|   5   |  `d`   |   DDL   | `need_load`   | 需要创建   | 是否需要执行 `CREATE EXTENSION` DDL 语句完成安装     |
+|   4   |  `L`   |  Load   | `need_load`   | 显式加载   | 是否需要 `LOAD` 或通过 `shared_preload_libraries` 预加载 |
+|   5   |  `d`   |   DDL    | `need_ddl`    | 需要创建   | 是否需要执行 `CREATE EXTENSION` DDL 语句完成安装     |
 |   6   |  `t`   |  Trust  | `trusted`     | 信任扩展   | 是否为受信任的扩展，普通用户（非超级用户）可直接创建               |
 |   7   |  `r`   |  Reloc  | `relocatable` | 可重定位   | 扩展是否可以被安装到指定的 Schema 中                   |
 {.ext-table .wide .expand}
@@ -62,7 +62,7 @@ Pigsty 中扩展的完整清单，请参考 [**扩展列表**](/ext/list)，[**R
 
 ## 可用性状态
 
-Pigsty 为每一个扩展都提供了 **版本可用性矩阵**，这是一个表格，行为操作系统（例如 `el9.x86_64`），列为 PG 大版本（`18`, `17`, ...）。
+Pigsty 为每一个扩展都提供了 **版本可用性矩阵**，这是一个表格，行为操作系统（例如 `el9.x86_64`），列为 PG 大版本（`19`、`18`、`17` 等）。
 
 每一个单元格代表这个 Linux 操作系统与 PG 大版本组合下的扩展状态，包括：
 
@@ -84,7 +84,7 @@ Pigsty 为每一个扩展都提供了 **版本可用性矩阵**，这是一个�
 
 ## 数据库模式
 
-Pigsty 扩展目录的模式定义于 [`github.com/pgsty/pgext`](https://github.com/pgsty/pgext/blob/main/db/schema.sql)，数据位于 [`extension.csv`](https://github.com/pgsty/pgext/blob/main/db/extension.csv) 中。
+Pigsty 扩展目录的模式定义于 [`github.com/pgsty/pgext`](https://github.com/pgsty/pgext/blob/v1.11.2/db/schema.sql)，数据位于 [`extension.csv`](https://github.com/pgsty/pgext/blob/v1.11.2/db/extension.csv) 中。
 
 > [!DETAILS]- Extension 表结构定义
 > ```sql
@@ -97,10 +97,10 @@ Pigsty 扩展目录的模式定义于 [`github.com/pgsty/pgext`](https://github.
 >     category    TEXT,                     -- Category classification (TIME, GIS, RAG, FTS, etc.)
 >     state       TEXT,                     -- Extension state: available, deprecated, removed, not-ready
 >     url         TEXT,                     -- Extension homepage or source repository URL
->     license     TEXT,                     -- Software license (PostgreSQL, MIT, Apache-2.0, etc.)
+>     license     TEXT CONSTRAINT extension_primary_license CHECK (license !~* '(^|[[:space:]()])(and|or)($|[[:space:]()])'),
 >     tags        TEXT[],                   -- Additional classification tags
 >     version     TEXT,                     -- Latest available version of this extension
->     repo        TEXT,                     -- Source repository type (github, gitlab, etc.)
+>     repo        TEXT,                     -- Principal package supplier (PGDG, PIGSTY, MIXED, CONTRIB)
 >     lang        TEXT,                     -- Primary programming language (C, SQL, PLpgSQL, Rust, etc.)
 >     contrib     BOOLEAN,                  -- Whether this is a PostgreSQL contrib extension
 >     lead        BOOLEAN,                  -- Whether this is the lead extension in its package
@@ -116,12 +116,12 @@ Pigsty 扩展目录的模式定义于 [`github.com/pgsty/pgext`](https://github.
 >     require_by  TEXT[],                   -- Extensions that depend on this extension
 >     see_also    TEXT[],                   -- Related or similar extensions
 >     rpm_ver     TEXT,                     -- Latest RPM package version
->     rpm_repo    TEXT,                     -- RPM repository source (PGDG, PIGSTY, etc.)
+>     rpm_repo    TEXT,                     -- Principal RPM supplier; Pigsty gap builds do not replace PGDG
 >     rpm_pkg     TEXT,                     -- RPM package name template ($v for PG version)
 >     rpm_pg      TEXT[],                   -- PostgreSQL versions available in RPM
 >     rpm_deps    TEXT[],                   -- RPM package dependencies
 >     deb_ver     TEXT,                     -- Latest DEB package version
->     deb_repo    TEXT,                     -- DEB repository source (PGDG, PIGSTY, etc.)
+>     deb_repo    TEXT,                     -- Principal DEB supplier; independent of local build capability
 >     deb_pkg     TEXT,                     -- DEB package name template ($v for PG version)
 >     deb_deps    TEXT[],                   -- DEB package dependencies
 >     deb_pg      TEXT[],                   -- PostgreSQL versions available in DEB
@@ -135,7 +135,7 @@ Pigsty 扩展目录的模式定义于 [`github.com/pgsty/pgext`](https://github.
 >
 > CREATE INDEX IF NOT EXISTS ext_name_pkg_idx ON pgext.extension (name, pkg);
 >
-> COMMENT ON TABLE pgext.extension IS 'PostgreSQL Extension Central Catalog Table';
+> COMMENT ON TABLE pgext.extension IS 'Packaged PostgreSQL extension standard catalog; pgext.universe is its ecosystem superset';
 > COMMENT ON COLUMN pgext.extension.id IS 'Unique integer identifier for each extension';
 > COMMENT ON COLUMN pgext.extension.name IS 'Extension name as it appears in PostgreSQL system catalog (pg_extension)';
 > COMMENT ON COLUMN pgext.extension.pkg IS 'Normalized package name used for package management (may differ from extension name)';
@@ -143,10 +143,10 @@ Pigsty 扩展目录的模式定义于 [`github.com/pgsty/pgext`](https://github.
 > COMMENT ON COLUMN pgext.extension.category IS 'Functional category: TIME, GIS, RAG, FTS, OLAP, FEAT, LANG, TYPE, UTIL, FUNC, ADMIN, STAT, SEC, FDW, SIM, ETL';
 > COMMENT ON COLUMN pgext.extension.state IS 'Extension lifecycle state: available, deprecated, removed, not-ready';
 > COMMENT ON COLUMN pgext.extension.url IS 'Extension homepage or source code repository URL (GitHub, GitLab, etc.)';
-> COMMENT ON COLUMN pgext.extension.license IS 'Software license (e.g., PostgreSQL, MIT, Apache-2.0, GPL, BSD)';
+> COMMENT ON COLUMN pgext.extension.license IS 'Single short primary license name for the packaged extension source, such as PostgreSQL, MIT or Apache-2.0.';
 > COMMENT ON COLUMN pgext.extension.tags IS 'Additional classification tags as string array for flexible categorization';
 > COMMENT ON COLUMN pgext.extension.version IS 'Latest available version of this extension';
-> COMMENT ON COLUMN pgext.extension.repo IS 'Source repository hosting platform (github, gitlab, bitbucket, etc.)';
+> COMMENT ON COLUMN pgext.extension.repo IS 'Principal package supplier (PGDG, PIGSTY, MIXED, CONTRIB); local gap builds do not change the principal supplier';
 > COMMENT ON COLUMN pgext.extension.lang IS 'Primary implementation language (C, SQL, PLpgSQL, Rust, Go, Python, etc.)';
 > COMMENT ON COLUMN pgext.extension.contrib IS 'Whether this is an official PostgreSQL contrib extension';
 > COMMENT ON COLUMN pgext.extension.lead IS 'Whether this is the primary/lead extension in a multi-extension package';
@@ -157,22 +157,22 @@ Pigsty 扩展目录的模式定义于 [`github.com/pgsty/pgext`](https://github.
 > COMMENT ON COLUMN pgext.extension.trusted IS 'Whether non-superuser can install this extension (trusted extension feature)';
 > COMMENT ON COLUMN pgext.extension.relocatable IS 'Whether extension can be relocated to a different schema after installation';
 > COMMENT ON COLUMN pgext.extension.schemas IS 'Fixed schema names if extension is not relocatable (must be installed in specific schema)';
-> COMMENT ON COLUMN pgext.extension.pg_ver IS 'Array of supported PostgreSQL major versions (e.g., {14,15,16,17,18})';
+> COMMENT ON COLUMN pgext.extension.pg_ver IS 'Array of supported PostgreSQL major versions (e.g., {14,15,16,17,18,19})';
 > COMMENT ON COLUMN pgext.extension.requires IS 'Array of extension dependencies (other extensions that must be installed first)';
 > COMMENT ON COLUMN pgext.extension.require_by IS 'Array of extensions that depend on this extension (reverse dependency list)';
 > COMMENT ON COLUMN pgext.extension.see_also IS 'Array of related or similar extensions (for discovery and comparison)';
 > COMMENT ON COLUMN pgext.extension.rpm_ver IS 'Latest available RPM package version';
-> COMMENT ON COLUMN pgext.extension.rpm_repo IS 'RPM repository source (PGDG, PIGSTY, EPEL, etc.)';
+> COMMENT ON COLUMN pgext.extension.rpm_repo IS 'Principal RPM package supplier (PGDG, PIGSTY, EPEL, etc.); independent of local SPEC/build capability';
 > COMMENT ON COLUMN pgext.extension.rpm_pkg IS 'RPM package name template where $v is replaced with PostgreSQL major version';
-> COMMENT ON COLUMN pgext.extension.rpm_pg IS 'Array of PostgreSQL versions available as RPM packages';
+> COMMENT ON COLUMN pgext.extension.rpm_pg IS 'PostgreSQL package range across RPM suppliers; not limited to the current Pigsty build batch';
 > COMMENT ON COLUMN pgext.extension.rpm_deps IS 'Array of RPM package dependencies (system libraries and other packages)';
 > COMMENT ON COLUMN pgext.extension.deb_ver IS 'Latest available DEB package version';
-> COMMENT ON COLUMN pgext.extension.deb_repo IS 'DEB repository source (PGDG, PIGSTY, etc.)';
+> COMMENT ON COLUMN pgext.extension.deb_repo IS 'Principal DEB package supplier (PGDG, PIGSTY, etc.); independent of local recipe/build capability';
 > COMMENT ON COLUMN pgext.extension.deb_pkg IS 'DEB package name template where $v is replaced with PostgreSQL major version';
 > COMMENT ON COLUMN pgext.extension.deb_deps IS 'Array of DEB package dependencies (system libraries and other packages)';
-> COMMENT ON COLUMN pgext.extension.deb_pg IS 'Array of PostgreSQL versions available as DEB packages';
+> COMMENT ON COLUMN pgext.extension.deb_pg IS 'PostgreSQL package range across DEB suppliers; not limited to the current Pigsty build batch';
 > COMMENT ON COLUMN pgext.extension.source IS 'Source code tarball filename if built and distributed by Pigsty';
-> COMMENT ON COLUMN pgext.extension.extra IS 'Additional extension metadata stored as JSONB for extensibility';
+> COMMENT ON COLUMN pgext.extension.extra IS 'Additional metadata; rpm/deb flags indicate local build recipes, not repository ownership or publication';
 > COMMENT ON COLUMN pgext.extension.en_desc IS 'English description of extension functionality and purpose';
 > COMMENT ON COLUMN pgext.extension.zh_desc IS 'Chinese description of extension functionality and purpose';
 > COMMENT ON COLUMN pgext.extension.comment IS 'Additional notes, special instructions, or warnings';
