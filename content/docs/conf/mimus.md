@@ -20,7 +20,7 @@ categories: [参考]
 - 适用架构：`x86_64`, `aarch64`
 - 相关配置：[`pg19`](/docs/conf/pg19/)、[`meta`](/docs/conf/meta/)
 
-Pigsty 的 `pgsql` 仓库在上述 14 个系统与架构组合上提供 `mimus-19`、`mimus-19-contrib` 和全部 17 个 `mimus-extra` 扩展包。请在含有 `conf/fork/mimus.yml` 的 Pigsty 开发版源码目录中执行以下命令。
+Pigsty 的 `pgsql` 仓库在上述 14 个系统与架构组合上提供 `mimus-19`、`mimus-19-contrib` 和全部 17 个 `mimus-extra` 扩展包。请在含有 `conf/fork/mimus.yml` 的 Pigsty v4.7 源码目录中执行以下命令。
 
 ```bash
 ./bootstrap

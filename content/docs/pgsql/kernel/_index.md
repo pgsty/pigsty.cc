@@ -16,7 +16,7 @@ no_list: true
 | [**PostgreSQL**](#about-postgres) | 原生内核与扩展 | [19.0](#postgres-19)、[18.7](#postgres-18)、[17.12](#postgres-17)、[16.16](#postgres-16)、[15.20](#postgres-15) |
 | [**Supabase**](#about-supabase) | 后端即服务 | 自建版 v0.8.6 · [默认宿主 PG18](#postgres-18) |
 | [**Citus**](#about-citus) | 水平分片与多租户 | 扩展 15.0.0、14.4.1、13.6.0 · [宿主 PG](#postgres-19) |
-| [**Mimus**](#about-mimus) | 多协议与透明加密 | [19.0.1](#mimus) |
+| [**Mimus**](#about-mimus) | 多协议与透明加密 | [19.0.2](/docs/pgsql/kernel/mimus/) · [19.0.1 实测](#mimus) |
 | [**Babelfish**](#about-babelfish) | SQL Server 兼容 | [7.0.0-alpha1](#babelfish-19)、[6.2.0](#babelfish)、[5.7.0](#babelfish-17) |
 | [**IvorySQL**](#about-ivorysql) | Oracle 语法与 PL/SQL | [6.0](#ivorysql)、[5.6](#ivorysql-18)、[4.6](#ivorysql-17)、[3.4](#ivorysql-16)、[2.3](#ivorysql-15) |
 | [**OpenHalo**](#about-openhalo) | MySQL 协议与方言 | [19.0.0](#openhalo)、[1.0（PG14）](#openhalo-14) |

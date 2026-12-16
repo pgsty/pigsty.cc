@@ -1,7 +1,7 @@
 ---
 title: PostgreSQL
 weight: 2101
-description: 原版 PostgreSQL 内核，可按平台选用 Pigsty 目录中的 636 个已打包扩展
+description: 原版 PostgreSQL 内核，可按平台选用 Pigsty 目录中的 637 个已打包扩展
 icon: fa-solid fa-database
 module: [PGSQL]
 categories: [概念]

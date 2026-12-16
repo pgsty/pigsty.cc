@@ -105,7 +105,7 @@ pg_monitor_password: DBUser.Monitor
 ./copy-progress  # 打印逻辑复制进度
 ./copy-diff      # 通过计数表快速比较 src 和 dst 的差异
 
-# 这些脚本将在线迁移中运行，该迁移将停止 src 集群，复制序列号（逻辑复制不复制序列号！）
+# 先停止源端业务写入，保持数据库在线。等待订阅追平后，检查并同步序列。
 ./copy-seq [n]   # 同步序列号，如果给出了 n，则会应用额外的偏移
 
 # 你必须根据你的访问方式（dns,vip,haproxy,pgbouncer等），将应用流量切换至新的集群！
@@ -120,7 +120,11 @@ pg_monitor_password: DBUser.Monitor
 
 **注意事项**
 
-如果担心拷贝序列号时出现主键冲突，您可以在拷贝时将所有序列号向前推进一段距离，例如 +1000，你可以使用 `./copy-seq` 加一个参数 `1000` 来实现这一点。
+> [!WARNING] 切换前单独核对序列
+> `copy-diff` 在新连接里调用 `currval()`，两边都报错时输出可能同为空。检查每条 SQL 的执行结果。
+> `copy-seq` 跳过 `pg_sequences.last_value` 为空的记录，生成的双参数 `setval()` 也不会保留 `is_called = false`。
+> 逐条核对源端和目标端的 `last_value`、`is_called`、步长与方向。统一增加 `1000` 仍可能造成主键冲突，尤其要留意递减序列和刚重置的序列。
+> 在隔离副本上验证首笔业务写入，确认无误后再切流。
 
 你必须实现自己的 `./re-routing` 脚本，以将你的应用流量从 src 路由到 dst。 因为我们不知道你的流量是如何路由的（例如 dns, VIP, haproxy 或 pgbouncer）。 当然，您也可以手动完成这项操作...
 

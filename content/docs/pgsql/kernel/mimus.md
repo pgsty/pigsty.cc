@@ -7,11 +7,11 @@ module: [PGSQL]
 categories: [概念]
 ---
 
-Mimus 19.0.1 基于 PostgreSQL 19.0。Pigsty 的内核包名是 `mimus-19`，安装在 `/usr/mimus-19`。通过 PostgreSQL 连接执行 `SELECT version();`，返回值以 `PostgreSQL 19.0 (Mimus 19.0.1)` 开头，后面是目标架构和编译器信息。 [**EL10 和 Debian 13 的完整版本字符串**](/docs/pgsql/kernel/#mimus)
+Mimus 19 基于 PostgreSQL 19.0。软件包 `mimus-19` 安装在 `/usr/mimus-19`。v4.7 的在线仓库提供 19.0.2，12 月 11 日的 [**EL10 和 Debian 13 实测结果**](/docs/pgsql/kernel/#mimus) 来自 19.0.1。连接实例后可用 `SELECT version();` 查看实际内核版本。
 
 ## 快速开始
 
-Mimus 19 软件包覆盖 EL 9/10、Debian 12/13 和 Ubuntu 22.04/24.04/26.04 的 `x86_64` 与 `aarch64` 架构。在包含 `conf/fork/mimus.yml` 的 Pigsty 开发版源码目录中，可使用 [**单节点模板**](/docs/conf/mimus/) 部署。
+Mimus 19 软件包覆盖 EL 9/10、Debian 12/13 和 Ubuntu 22.04/24.04/26.04 的 `x86_64` 与 `aarch64` 架构。在包含 `conf/fork/mimus.yml` 的 Pigsty v4.7 源码目录中，可使用 [**单节点模板**](/docs/conf/mimus/) 部署。
 
 ```bash
 ./bootstrap
@@ -25,7 +25,7 @@ Mimus 19 软件包覆盖 EL 9/10、Debian 12/13 和 Ubuntu 22.04/24.04/26.04 的
 
 `fork/mimus` 模板使用 `pg_mode: mimus`，安装内核与常用工具（`pg_packages: [ mimus, pgsql-common ]`）以及全部 17 个 Mimus 扩展包（`pg_extensions: [ mimus-extra ]`）。单节点示例在 `mimus` 数据库启用 `pg_tde` 和 `pg_mysql`（MySQL 协议默认监听 `127.0.0.1:3306`），可通过 MySQL 创建加密表，再从 PostgreSQL 查询。 [**Mimus 配置模板**](/docs/conf/mimus/)
 
-开发版模板针对 `pg_mode: mimus` 做了以下配置。
+v4.7 模板针对 `pg_mode: mimus` 做了以下配置。
 
 - **备份校验（`checksum-page=n`）**：由于 `pg_tde` 会对 8 KiB 表数据页执行存储层加密，pgBackRest 配置会自动设置 `checksum-page=n`。差异与增量备份会继承前一次备份的该设置，对已有备份链切换此参数后，请先在主库执行一次全量备份（`/pg/bin/pg-backup full`）。
 - Patroni 通过 `/pg/bin/pg-tde-basebackup` 建立副本。源库的 `mimus_wal_requires_tde` 为 `on` 时使用 `fetch`，为 `off` 时使用 `stream`。使用 `fetch` 时，副本需要能够读取密钥，源库的 `wal_keep_size` 要足以保留整个基础备份期间的 WAL。 启用 WAL 加密时，请先保护备份仓库并配置 [**`pgbackrest_tde_wal`**](/docs/pgsql/param/#pgbackrest_tde_wal)。

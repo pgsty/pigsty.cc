@@ -29,7 +29,7 @@ Pigsty 监控覆盖的核心对象包括：
 
 ## 监控规模与统计口径
 
-Pigsty v4.7.0 开发版的 [**仪表盘目录**](https://github.com/pgsty/pigsty/tree/main/files/grafana) 与 [**Victoria 规则目录**](https://github.com/pgsty/pigsty/tree/main/files/victoria/rules) 包含以下配置：
+Pigsty v4.7.0 的 [**仪表盘目录**](https://github.com/pgsty/pigsty/tree/main/files/grafana) 与 [**Victoria 规则目录**](https://github.com/pgsty/pigsty/tree/main/files/victoria/rules) 包含以下配置：
 
 | 源码分组 | 仪表盘 | 预计算规则 | 告警规则 |
 |:-----|-------:|-----------:|---------:|
