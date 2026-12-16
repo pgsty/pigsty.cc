@@ -11,10 +11,10 @@ weight: 2655
     <div class="ext-card__title">pgq/pgq-node</div>
     <div class="ext-card__desc">https://github.com/pgq/pgq-node</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pgq_node-3.5.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pgq_node-3.5.1.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">pgq_node-3.5.tar.gz</div>
-    <div class="ext-card__desc">pgq_node-3.5.tar.gz</div>
+    <div class="ext-card__title">pgq_node-3.5.1.tar.gz</div>
+    <div class="ext-card__desc">pgq_node-3.5.1.tar.gz</div>
   </a>
 </div>
 
@@ -25,7 +25,7 @@ weight: 2655
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`pgq_node`**](/ext/e/pgq_node) | `3.5` | <a class="ext-badge ext-badge--cate feat" href="/ext/cate/feat">FEAT</a> | <a class="ext-badge ext-badge--license isc" href="/ext/license#isc">ISC</a> | <a class="ext-badge ext-badge--lang sql" href="/ext/language#sql">SQL</a> |
+| [**`pgq_node`**](/ext/e/pgq_node) | `3.5.1` | <a class="ext-badge ext-badge--cate feat" href="/ext/cate/feat">FEAT</a> | <a class="ext-badge ext-badge--license isc" href="/ext/license#isc">ISC</a> | <a class="ext-badge ext-badge--lang sql" href="/ext/language#sql">SQL</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -45,8 +45,8 @@ weight: 2655
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#feat) | <a class="ext-badge ext-badge--repo mixed" href="/ext/repo#mixed">MIXED</a> | `3.5` | {{< pgvers "19,18,17,16,15" >}} | `pgq_node` | `pgq` |
-| [**RPM**](/ext/rpm#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `3.5` | {{< pgvers "19,18,17,16,15" >}} | `pgq_node_$v` | `pgq_$v` |
+| [**EXT**](/ext/list#feat) | <a class="ext-badge ext-badge--repo mixed" href="/ext/repo#mixed">MIXED</a> | `3.5.1` | {{< pgvers "19,18,17,16,15" >}} | `pgq_node` | `pgq` |
+| [**RPM**](/ext/rpm#feat) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `3.5.1` | {{< pgvers "19,18,17,16,15" >}} | `pgq_node_$v` | `pgq_$v` |
 | [**DEB**](/ext/deb#feat) | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `3.5` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pgq-node` | `postgresql-$v-pgq3` |
 {.ext-table .wide .expand}
 
@@ -55,10 +55,10 @@ weight: 2655
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 3.5 1 | AVAIL PIGSTY 3.5 1 | AVAIL PIGSTY 3.5 1 | AVAIL PIGSTY 3.5 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 3.5 1 | AVAIL PIGSTY 3.5 1 | AVAIL PIGSTY 3.5 1 | AVAIL PIGSTY 3.5 1 |
-| el9.x86_64 | AVAIL PIGSTY 3.5 1 | AVAIL PIGSTY 3.5 1 | AVAIL PIGSTY 3.5 1 | AVAIL PIGSTY 3.5 1 | AVAIL PIGSTY 3.5 1 |
-| el9.aarch64 | AVAIL PIGSTY 3.5 1 | AVAIL PIGSTY 3.5 1 | AVAIL PIGSTY 3.5 1 | AVAIL PIGSTY 3.5 1 | AVAIL PIGSTY 3.5 1 |
-| el10.x86_64 | AVAIL PIGSTY 3.5 1 | AVAIL PIGSTY 3.5 1 | AVAIL PIGSTY 3.5 1 | AVAIL PIGSTY 3.5 1 | AVAIL PIGSTY 3.5 1 |
-| el10.aarch64 | AVAIL PIGSTY 3.5 1 | AVAIL PIGSTY 3.5 1 | AVAIL PIGSTY 3.5 1 | AVAIL PIGSTY 3.5 1 | AVAIL PIGSTY 3.5 1 |
+| el9.x86_64 | AVAIL PIGSTY 3.5.1 1 | AVAIL PIGSTY 3.5.1 1 | AVAIL PIGSTY 3.5.1 1 | AVAIL PIGSTY 3.5.1 1 | AVAIL PIGSTY 3.5.1 1 |
+| el9.aarch64 | AVAIL PIGSTY 3.5.1 1 | AVAIL PIGSTY 3.5.1 1 | AVAIL PIGSTY 3.5.1 1 | AVAIL PIGSTY 3.5.1 1 | AVAIL PIGSTY 3.5.1 1 |
+| el10.x86_64 | AVAIL PIGSTY 3.5.1 1 | AVAIL PIGSTY 3.5.1 1 | AVAIL PIGSTY 3.5.1 1 | AVAIL PIGSTY 3.5.1 1 | AVAIL PIGSTY 3.5.1 1 |
+| el10.aarch64 | AVAIL PIGSTY 3.5.1 1 | AVAIL PIGSTY 3.5.1 1 | AVAIL PIGSTY 3.5.1 1 | AVAIL PIGSTY 3.5.1 1 | AVAIL PIGSTY 3.5.1 1 |
 | d12.x86_64 | AVAIL PGDG 3.5 1 | AVAIL PGDG 3.5 3 | AVAIL PGDG 3.5 3 | AVAIL PGDG 3.5 3 | AVAIL PGDG 3.5 3 |
 | d12.aarch64 | AVAIL PGDG 3.5 1 | AVAIL PGDG 3.5 3 | AVAIL PGDG 3.5 3 | AVAIL PGDG 3.5 3 | AVAIL PGDG 3.5 3 |
 | d13.x86_64 | AVAIL PGDG 3.5 1 | AVAIL PGDG 3.5 3 | AVAIL PGDG 3.5 3 | AVAIL PGDG 3.5 3 | AVAIL PGDG 3.5 3 |
@@ -69,10 +69,10 @@ weight: 2655
 | u24.aarch64 | AVAIL PGDG 3.5 1 | AVAIL PGDG 3.5 3 | AVAIL PGDG 3.5 3 | AVAIL PGDG 3.5 3 | AVAIL PGDG 3.5 3 |
 | u26.x86_64 | AVAIL PGDG 3.5 1 | AVAIL PGDG 3.5 3 | AVAIL PGDG 3.5 3 | AVAIL PGDG 3.5 3 | AVAIL PGDG 3.5 3 |
 | u26.aarch64 | AVAIL PGDG 3.5 1 | AVAIL PGDG 3.5 3 | AVAIL PGDG 3.5 3 | AVAIL PGDG 3.5 3 | AVAIL PGDG 3.5 3 |
-@ el9.x86_64 19 pgq_node_19 pgq_node_19-3.5-1PGSTY.el9.noarch.rpm pigsty 3.5 18.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgq_node_19-3.5-1PGSTY.el9.noarch.rpm
-@ el9.aarch64 19 pgq_node_19 pgq_node_19-3.5-1PGSTY.el9.noarch.rpm pigsty 3.5 18.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgq_node_19-3.5-1PGSTY.el9.noarch.rpm
-@ el10.x86_64 19 pgq_node_19 pgq_node_19-3.5-1PGSTY.el10.noarch.rpm pigsty 3.5 18.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgq_node_19-3.5-1PGSTY.el10.noarch.rpm
-@ el10.aarch64 19 pgq_node_19 pgq_node_19-3.5-1PGSTY.el10.noarch.rpm pigsty 3.5 18.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgq_node_19-3.5-1PGSTY.el10.noarch.rpm
+@ el9.x86_64 19 pgq_node_19 pgq_node_19-3.5.1-1PGSTY.el9.noarch.rpm pigsty 3.5.1 19.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgq_node_19-3.5.1-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 19 pgq_node_19 pgq_node_19-3.5.1-1PGSTY.el9.noarch.rpm pigsty 3.5.1 19.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgq_node_19-3.5.1-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 19 pgq_node_19 pgq_node_19-3.5.1-1PGSTY.el10.noarch.rpm pigsty 3.5.1 19.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgq_node_19-3.5.1-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 19 pgq_node_19 pgq_node_19-3.5.1-1PGSTY.el10.noarch.rpm pigsty 3.5.1 19.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgq_node_19-3.5.1-1PGSTY.el10.noarch.rpm
 @ d12.x86_64 19 postgresql-19-pgq-node postgresql-19-pgq-node_3.5-11.pgdg12+1_all.deb pgdg 3.5 12.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq-node/postgresql-19-pgq-node_3.5-11.pgdg12+1_all.deb
 @ d12.aarch64 19 postgresql-19-pgq-node postgresql-19-pgq-node_3.5-11.pgdg12+1_all.deb pgdg 3.5 12.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq-node/postgresql-19-pgq-node_3.5-11.pgdg12+1_all.deb
 @ d13.x86_64 19 postgresql-19-pgq-node postgresql-19-pgq-node_3.5-11.pgdg13+1_all.deb pgdg 3.5 12.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq-node/postgresql-19-pgq-node_3.5-11.pgdg13+1_all.deb
@@ -85,10 +85,10 @@ weight: 2655
 @ u26.aarch64 19 postgresql-19-pgq-node postgresql-19-pgq-node_3.5-11.pgdg26.04+1_all.deb pgdg 3.5 12.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq-node/postgresql-19-pgq-node_3.5-11.pgdg26.04+1_all.deb
 @ el8.x86_64 18 pgq_node_18 pgq_node_18-3.5-1PGSTY.el8.noarch.rpm pigsty 3.5 19.6KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgq_node_18-3.5-1PGSTY.el8.noarch.rpm
 @ el8.aarch64 18 pgq_node_18 pgq_node_18-3.5-1PGSTY.el8.noarch.rpm pigsty 3.5 19.6KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgq_node_18-3.5-1PGSTY.el8.noarch.rpm
-@ el9.x86_64 18 pgq_node_18 pgq_node_18-3.5-1PGSTY.el9.noarch.rpm pigsty 3.5 18.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgq_node_18-3.5-1PGSTY.el9.noarch.rpm
-@ el9.aarch64 18 pgq_node_18 pgq_node_18-3.5-1PGSTY.el9.noarch.rpm pigsty 3.5 18.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgq_node_18-3.5-1PGSTY.el9.noarch.rpm
-@ el10.x86_64 18 pgq_node_18 pgq_node_18-3.5-1PGSTY.el10.noarch.rpm pigsty 3.5 18.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgq_node_18-3.5-1PGSTY.el10.noarch.rpm
-@ el10.aarch64 18 pgq_node_18 pgq_node_18-3.5-1PGSTY.el10.noarch.rpm pigsty 3.5 18.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgq_node_18-3.5-1PGSTY.el10.noarch.rpm
+@ el9.x86_64 18 pgq_node_18 pgq_node_18-3.5.1-1PGSTY.el9.noarch.rpm pigsty 3.5.1 19.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgq_node_18-3.5.1-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 18 pgq_node_18 pgq_node_18-3.5.1-1PGSTY.el9.noarch.rpm pigsty 3.5.1 19.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgq_node_18-3.5.1-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 18 pgq_node_18 pgq_node_18-3.5.1-1PGSTY.el10.noarch.rpm pigsty 3.5.1 19.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgq_node_18-3.5.1-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 18 pgq_node_18 pgq_node_18-3.5.1-1PGSTY.el10.noarch.rpm pigsty 3.5.1 19.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgq_node_18-3.5.1-1PGSTY.el10.noarch.rpm
 @ d12.x86_64 18 postgresql-18-pgq-node postgresql-18-pgq-node_3.5-11.pgdg12+1_all.deb pgdg 3.5 12.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq-node/postgresql-18-pgq-node_3.5-11.pgdg12+1_all.deb
 @ d12.x86_64 18 postgresql-18-pgq-node postgresql-18-pgq-node_3.5-10.pgdg12+1_all.deb pgdg 3.5 12.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq-node/postgresql-18-pgq-node_3.5-10.pgdg12+1_all.deb
 @ d12.x86_64 18 postgresql-18-pgq-node postgresql-18-pgq-node_3.5-9.pgdg12+1_all.deb pgdg 3.5 12.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq-node/postgresql-18-pgq-node_3.5-9.pgdg12+1_all.deb
@@ -121,10 +121,10 @@ weight: 2655
 @ u26.aarch64 18 postgresql-18-pgq-node postgresql-18-pgq-node_3.5-9.pgdg26.04+1_all.deb pgdg 3.5 12.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq-node/postgresql-18-pgq-node_3.5-9.pgdg26.04+1_all.deb
 @ el8.x86_64 17 pgq_node_17 pgq_node_17-3.5-1PGSTY.el8.noarch.rpm pigsty 3.5 19.6KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgq_node_17-3.5-1PGSTY.el8.noarch.rpm
 @ el8.aarch64 17 pgq_node_17 pgq_node_17-3.5-1PGSTY.el8.noarch.rpm pigsty 3.5 19.6KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgq_node_17-3.5-1PGSTY.el8.noarch.rpm
-@ el9.x86_64 17 pgq_node_17 pgq_node_17-3.5-1PGSTY.el9.noarch.rpm pigsty 3.5 18.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgq_node_17-3.5-1PGSTY.el9.noarch.rpm
-@ el9.aarch64 17 pgq_node_17 pgq_node_17-3.5-1PGSTY.el9.noarch.rpm pigsty 3.5 18.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgq_node_17-3.5-1PGSTY.el9.noarch.rpm
-@ el10.x86_64 17 pgq_node_17 pgq_node_17-3.5-1PGSTY.el10.noarch.rpm pigsty 3.5 18.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgq_node_17-3.5-1PGSTY.el10.noarch.rpm
-@ el10.aarch64 17 pgq_node_17 pgq_node_17-3.5-1PGSTY.el10.noarch.rpm pigsty 3.5 18.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgq_node_17-3.5-1PGSTY.el10.noarch.rpm
+@ el9.x86_64 17 pgq_node_17 pgq_node_17-3.5.1-1PGSTY.el9.noarch.rpm pigsty 3.5.1 19.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgq_node_17-3.5.1-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 17 pgq_node_17 pgq_node_17-3.5.1-1PGSTY.el9.noarch.rpm pigsty 3.5.1 19.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgq_node_17-3.5.1-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 17 pgq_node_17 pgq_node_17-3.5.1-1PGSTY.el10.noarch.rpm pigsty 3.5.1 19.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgq_node_17-3.5.1-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 17 pgq_node_17 pgq_node_17-3.5.1-1PGSTY.el10.noarch.rpm pigsty 3.5.1 19.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgq_node_17-3.5.1-1PGSTY.el10.noarch.rpm
 @ d12.x86_64 17 postgresql-17-pgq-node postgresql-17-pgq-node_3.5-11.pgdg12+1_all.deb pgdg 3.5 12.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq-node/postgresql-17-pgq-node_3.5-11.pgdg12+1_all.deb
 @ d12.x86_64 17 postgresql-17-pgq-node postgresql-17-pgq-node_3.5-10.pgdg12+1_all.deb pgdg 3.5 12.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq-node/postgresql-17-pgq-node_3.5-10.pgdg12+1_all.deb
 @ d12.x86_64 17 postgresql-17-pgq-node postgresql-17-pgq-node_3.5-9.pgdg12+1_all.deb pgdg 3.5 12.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq-node/postgresql-17-pgq-node_3.5-9.pgdg12+1_all.deb
@@ -157,10 +157,10 @@ weight: 2655
 @ u26.aarch64 17 postgresql-17-pgq-node postgresql-17-pgq-node_3.5-9.pgdg26.04+1_all.deb pgdg 3.5 12.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq-node/postgresql-17-pgq-node_3.5-9.pgdg26.04+1_all.deb
 @ el8.x86_64 16 pgq_node_16 pgq_node_16-3.5-1PGSTY.el8.noarch.rpm pigsty 3.5 19.6KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgq_node_16-3.5-1PGSTY.el8.noarch.rpm
 @ el8.aarch64 16 pgq_node_16 pgq_node_16-3.5-1PGSTY.el8.noarch.rpm pigsty 3.5 19.6KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgq_node_16-3.5-1PGSTY.el8.noarch.rpm
-@ el9.x86_64 16 pgq_node_16 pgq_node_16-3.5-1PGSTY.el9.noarch.rpm pigsty 3.5 18.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgq_node_16-3.5-1PGSTY.el9.noarch.rpm
-@ el9.aarch64 16 pgq_node_16 pgq_node_16-3.5-1PGSTY.el9.noarch.rpm pigsty 3.5 18.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgq_node_16-3.5-1PGSTY.el9.noarch.rpm
-@ el10.x86_64 16 pgq_node_16 pgq_node_16-3.5-1PGSTY.el10.noarch.rpm pigsty 3.5 18.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgq_node_16-3.5-1PGSTY.el10.noarch.rpm
-@ el10.aarch64 16 pgq_node_16 pgq_node_16-3.5-1PGSTY.el10.noarch.rpm pigsty 3.5 18.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgq_node_16-3.5-1PGSTY.el10.noarch.rpm
+@ el9.x86_64 16 pgq_node_16 pgq_node_16-3.5.1-1PGSTY.el9.noarch.rpm pigsty 3.5.1 19.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgq_node_16-3.5.1-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 16 pgq_node_16 pgq_node_16-3.5.1-1PGSTY.el9.noarch.rpm pigsty 3.5.1 19.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgq_node_16-3.5.1-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 16 pgq_node_16 pgq_node_16-3.5.1-1PGSTY.el10.noarch.rpm pigsty 3.5.1 19.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgq_node_16-3.5.1-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 16 pgq_node_16 pgq_node_16-3.5.1-1PGSTY.el10.noarch.rpm pigsty 3.5.1 19.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgq_node_16-3.5.1-1PGSTY.el10.noarch.rpm
 @ d12.x86_64 16 postgresql-16-pgq-node postgresql-16-pgq-node_3.5-11.pgdg12+1_all.deb pgdg 3.5 12.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq-node/postgresql-16-pgq-node_3.5-11.pgdg12+1_all.deb
 @ d12.x86_64 16 postgresql-16-pgq-node postgresql-16-pgq-node_3.5-10.pgdg12+1_all.deb pgdg 3.5 12.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq-node/postgresql-16-pgq-node_3.5-10.pgdg12+1_all.deb
 @ d12.x86_64 16 postgresql-16-pgq-node postgresql-16-pgq-node_3.5-9.pgdg12+1_all.deb pgdg 3.5 12.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq-node/postgresql-16-pgq-node_3.5-9.pgdg12+1_all.deb
@@ -193,10 +193,10 @@ weight: 2655
 @ u26.aarch64 16 postgresql-16-pgq-node postgresql-16-pgq-node_3.5-9.pgdg26.04+1_all.deb pgdg 3.5 12.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq-node/postgresql-16-pgq-node_3.5-9.pgdg26.04+1_all.deb
 @ el8.x86_64 15 pgq_node_15 pgq_node_15-3.5-1PGSTY.el8.noarch.rpm pigsty 3.5 19.6KiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgq_node_15-3.5-1PGSTY.el8.noarch.rpm
 @ el8.aarch64 15 pgq_node_15 pgq_node_15-3.5-1PGSTY.el8.noarch.rpm pigsty 3.5 19.6KiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgq_node_15-3.5-1PGSTY.el8.noarch.rpm
-@ el9.x86_64 15 pgq_node_15 pgq_node_15-3.5-1PGSTY.el9.noarch.rpm pigsty 3.5 18.7KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgq_node_15-3.5-1PGSTY.el9.noarch.rpm
-@ el9.aarch64 15 pgq_node_15 pgq_node_15-3.5-1PGSTY.el9.noarch.rpm pigsty 3.5 18.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgq_node_15-3.5-1PGSTY.el9.noarch.rpm
-@ el10.x86_64 15 pgq_node_15 pgq_node_15-3.5-1PGSTY.el10.noarch.rpm pigsty 3.5 18.8KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgq_node_15-3.5-1PGSTY.el10.noarch.rpm
-@ el10.aarch64 15 pgq_node_15 pgq_node_15-3.5-1PGSTY.el10.noarch.rpm pigsty 3.5 18.8KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgq_node_15-3.5-1PGSTY.el10.noarch.rpm
+@ el9.x86_64 15 pgq_node_15 pgq_node_15-3.5.1-1PGSTY.el9.noarch.rpm pigsty 3.5.1 19.0KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgq_node_15-3.5.1-1PGSTY.el9.noarch.rpm
+@ el9.aarch64 15 pgq_node_15 pgq_node_15-3.5.1-1PGSTY.el9.noarch.rpm pigsty 3.5.1 19.0KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgq_node_15-3.5.1-1PGSTY.el9.noarch.rpm
+@ el10.x86_64 15 pgq_node_15 pgq_node_15-3.5.1-1PGSTY.el10.noarch.rpm pigsty 3.5.1 19.1KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgq_node_15-3.5.1-1PGSTY.el10.noarch.rpm
+@ el10.aarch64 15 pgq_node_15 pgq_node_15-3.5.1-1PGSTY.el10.noarch.rpm pigsty 3.5.1 19.1KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgq_node_15-3.5.1-1PGSTY.el10.noarch.rpm
 @ d12.x86_64 15 postgresql-15-pgq-node postgresql-15-pgq-node_3.5-11.pgdg12+1_all.deb pgdg 3.5 12.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq-node/postgresql-15-pgq-node_3.5-11.pgdg12+1_all.deb
 @ d12.x86_64 15 postgresql-15-pgq-node postgresql-15-pgq-node_3.5-10.pgdg12+1_all.deb pgdg 3.5 12.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq-node/postgresql-15-pgq-node_3.5-10.pgdg12+1_all.deb
 @ d12.x86_64 15 postgresql-15-pgq-node postgresql-15-pgq-node_3.5-9.pgdg12+1_all.deb pgdg 3.5 12.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pgq-node/postgresql-15-pgq-node_3.5-9.pgdg12+1_all.deb
@@ -287,11 +287,12 @@ CREATE EXTENSION "pgq_node" CASCADE;  -- 依赖: pgq
 
 来源：
 
-- [上游 README](https://github.com/pgq/pgq-node/blob/f06df0f82f026b4067e2d0252dd02ff60f193c2a/README.rst)
-- [扩展控制文件](https://github.com/pgq/pgq-node/blob/f06df0f82f026b4067e2d0252dd02ff60f193c2a/pgq_node.control)
-- [安装 SQL](https://github.com/pgq/pgq-node/blob/f06df0f82f026b4067e2d0252dd02ff60f193c2a/structure/install.sql)
-- [节点表](https://github.com/pgq/pgq-node/blob/f06df0f82f026b4067e2d0252dd02ff60f193c2a/structure/tables.sql)
-- [节点信息函数](https://github.com/pgq/pgq-node/blob/f06df0f82f026b4067e2d0252dd02ff60f193c2a/functions/pgq_node.get_node_info.sql)
+- [pgq_node 3.5.1](https://github.com/pgq/pgq-node/releases/tag/v3.5.1)
+- [上游 README](https://github.com/pgq/pgq-node/blob/v3.5.1/README.rst)
+- [扩展控制文件](https://github.com/pgq/pgq-node/blob/v3.5.1/pgq_node.control)
+- [安装 SQL](https://github.com/pgq/pgq-node/blob/v3.5.1/structure/install.sql)
+- [节点表](https://github.com/pgq/pgq-node/blob/v3.5.1/structure/tables.sql)
+- [节点信息函数](https://github.com/pgq/pgq-node/blob/v3.5.1/functions/pgq_node.get_node_info.sql)
 
 `pgq_node` 管理级联 PgQ 队列的拓扑。`pgq` 管理队列、事件和消费者，`pgq_node` 记录根节点、分支节点、叶节点及其上游，并用 tick 跟踪订阅者处理事件的进度。
 
@@ -309,4 +310,6 @@ SELECT node_name, node_type, provider_node, global_watermark
 FROM pgq_node.get_node_info('orders');
 ```
 
-控制文件将安装模式固定为 `pg_catalog`，节点表和函数位于 `pgq_node` 模式。核心与节点扩展独立发布。节点包依赖 `pgq`，对核心发行版本号没有限制。节点版 3.5 已与核心 3.5、3.5.1、3.5.2 验证，打包覆盖 PostgreSQL 15–19。
+控制文件将安装模式固定为 `pg_catalog`，节点表和函数位于 `pgq_node` 模式。核心与节点扩展独立发布。节点包依赖 `pgq`，对核心发行版本号没有限制。
+
+3.5.1 为 `SECURITY DEFINER` 函数设置了 `search_path`。截至 2026-12-16，PGSTY 在 EL9 和 EL10 上为 PostgreSQL 15–19 提供 3.5.1 版 RPM。EL8 上的 PostgreSQL 15–18 RPM 和 PGDG 的 PostgreSQL 15–19 DEB 仍为 3.5。请分别核对两个扩展的安装版本与发行方修订说明，确认是否包含修复。

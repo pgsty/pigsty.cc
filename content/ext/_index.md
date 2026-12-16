@@ -3,7 +3,7 @@ title: PG 扩展目录
 linkTitle: PG 扩展目录
 icon: fas fa-puzzle-piece
 description: >
-  扩展是 PostgreSQL 的灵魂所在，Pigsty 制作、打包、收录并整合了 636 个 PG 生态扩展，供用户开箱即用。
+  扩展是 PostgreSQL 的灵魂所在，Pigsty 制作、打包、收录并整合了 637 个 PG 生态扩展，供用户开箱即用。
 weight: 100
 outputs:
   - HTML
@@ -15,8 +15,8 @@ cascade:
 
 Pigsty 提供了以下三样基础设施，帮助用户更好的利用 PostgreSQL 扩展生态系统的协同超能力：
 
-- [**已打包扩展目录**](/ext/list)：查阅 [**636 个已打包扩展**](/ext/list) 的详细信息，使用方法，元数据，下载链接与文档
-- [**扩展仓库**](/docs/repo/pgsql)：获取预先打包的 RPM/DEB 二进制包，在 [**16 种 Linux 平台组合**](/ext/os) 上可用
+- [**已打包扩展目录**](/ext/list)：查阅 [**637 个已打包扩展**](/ext/list) 的详细信息，使用方法，元数据，下载链接与文档
+- [**扩展仓库**](/docs/repo/pgsql)：获取预先打包的 RPM/DEB 二进制包，在 [**16 个 Linux 系统**](/ext/os) 上可用
 - [**包管理器**](https://pig.pgsty.com/zh)：使用 [**`pig`**](https://pig.pgsty.com/zh) 命令行工具，屏蔽复杂度与操作系统与架构差异
 
 ```bash
@@ -34,7 +34,7 @@ pig install pg_duckdb -v 18                   # 例：针对 PG 18 安装 pg_duc
 
 ## 核心特点
 
-- **数量**：**636 个已打包扩展**，含 73 个 contrib 扩展。其余扩展按主扩展归并为 465 个独立包族。
+- **数量**：无与伦比的扩展数量：**637 个已打包扩展**，为 PG 扩展生态之最
 - **质量**：原生 Linux RPM/DEB 包，完全兼容 PGDG 打包规范
 - **易用**：提供包管理器 [**`pig`**](https://pig.pgsty.com/zh)，屏蔽操作系统与架构差异，开箱即用
 - **兼容**：扩展完全兼容 PGDG 打包规范，可与 PGDG 仓库无缝混用
@@ -46,18 +46,14 @@ pig install pg_duckdb -v 18                   # 例：针对 PG 18 安装 pg_duc
 
 ## 扩展统计
 
-本页采用 [**PGEXT 1.11.0**](https://github.com/pgsty/pgext/tree/v1.11.0/db) 的目录快照。2,954 个收录条目中有 636 个已打包，其中 561 个标注支持 PG19。选择具体版本与架构时，请查 [**平台明细**](/ext/os/)。
-
 | **分类** | **All** | **PGDG** | **PIGSTY** | **CONTRIB** | | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:------:|:------:|:------:|:------:|:------:|:---:|:------:|:------:|:------:|:------:|:------:|
-| **ALL** | 636 | 171 | 471 | 73 | | 561 | 628 | 617 | 596 | 561 |
-| **EL** | 635 | 145 | 417 | 73 | | 560 | 627 | 616 | 598 | 565 |
-| **Debian** | 629 | 114 | 442 | 73 | | 556 | 621 | 610 | 592 | 560 |
+| **ALL** | 637 | 172 | 472 | 73 | | 563 | 629 | 618 | 596 | 561 |
+| **EL** | 636 | 145 | 418 | 73 | | 562 | 628 | 617 | 598 | 565 |
+| **Debian** | 630 | 115 | 442 | 73 | | 558 | 622 | 611 | 592 | 560 |
 {.ext-table .wide .expand}
 
-> **ALL** 行按目录的 `pg_ver` 统计支持各 PG 大版本的扩展数。**EL** 和 **Debian** 行分别按 `rpm_pg` 与 `deb_pg` 统计，后者也包括 Ubuntu。三个字段独立维护，因此某些大版本的 RPM 数会高于 ALL 行。具体平台能否安装，以对应的包矩阵为准。
->
-> ALL 行的 PGDG 和 PIGSTY 两列分别统计至少一种包格式由该仓库主要供应的扩展。同一扩展的 RPM 与 DEB 可能来自不同仓库，两列会有重叠。
+> **637** 是已打包扩展总目录口径。EL、Debian/Ubuntu 和各 PG 大版本按目录中的支持范围统计。ALL 行分别统计至少一种包格式由 PGDG 或 PIGSTY 主要供应的扩展，两列可以重叠。
 >
 > 详见：[扩展列表](/ext/list)，[RPM 列表](/ext/rpm)，[DEB 列表](/ext/deb)，[归属仓库](/ext/repo)
 
@@ -70,7 +66,7 @@ pig install pg_duckdb -v 18                   # 例：针对 PG 18 安装 pg_duc
 |:--|:--|
 | <a class="ext-badge ext-badge--cate time" href="/ext/cate/time">TIME</a> | [`timescaledb`](/ext/e/timescaledb)  [`timescaledb_toolkit`](/ext/e/timescaledb_toolkit)  [`pg_timeseries`](/ext/e/timeseries)  [`periods`](/ext/e/periods)  [`temporal_tables`](/ext/e/temporal_tables)  [`emaj`](/ext/e/emaj)  [`table_version`](/ext/e/table_version)  [`pg_cron`](/ext/e/pg_cron)  [`pg_task`](/ext/e/pg_task)  [`pg_later`](/ext/e/pg_later)  [`pg_dispatch`](/ext/e/pg_dispatch)  [`pg_background`](/ext/e/pg_background)  [`pg_when`](/ext/e/pg_when)  [`edtf_postgres`](/ext/e/edtf_postgres)  [`pg_stl`](/ext/e/pg_stl)  [`cron_utils`](/ext/e/cron_utils) |
 | <a class="ext-badge ext-badge--cate gis" href="/ext/cate/gis">GIS</a> | [`postgis`](/ext/e/postgis)  [`postgis_tiger_geocoder`](/ext/e/postgis_tiger_geocoder)  [`address_standardizer`](/ext/e/address_standardizer)  [`pgrouting`](/ext/e/pgrouting)  [`pointcloud`](/ext/e/pointcloud)  [`pg_h3`](/ext/e/h3)  [`q3c`](/ext/e/q3c)  [`ogr_fdw`](/ext/e/ogr_fdw)  [`geoip`](/ext/e/geoip)  [`pg_polyline`](/ext/e/pg_polyline)  [`pg_eviltransform`](/ext/e/pg_eviltransform)  [`pg_geohash`](/ext/e/pg_geohash)  [`pghydro`](/ext/e/pghydro)  [`mobilitydb`](/ext/e/mobilitydb)  [`pg_tzf`](/ext/e/tzf)  [`qdgc`](/ext/e/qdgc) |
-| <a class="ext-badge ext-badge--cate rag" href="/ext/cate/rag">RAG</a> | [`pgvector`](/ext/e/vector)  [`vchord`](/ext/e/vchord)  [`pgvectorscale`](/ext/e/vectorscale)  [`pg_vectorize`](/ext/e/vectorize)  [`pg_similarity`](/ext/e/pg_similarity)  [`pg_rrf`](/ext/e/pg_rrf)  [`smlar`](/ext/e/smlar)  [`pg_summarize`](/ext/e/pg_summarize)  [`pg_tiktoken`](/ext/e/pg_tiktoken)  [`pg_tiktoken_c`](/ext/e/pg_tiktoken_c)  [`pg_grammar_guard`](/ext/e/pg_grammar_guard)  [`jev`](/ext/e/jev)  [`pg4ml`](/ext/e/pg4ml)  [`pgml`](/ext/e/pgml)  [`pgmnemo`](/ext/e/pgmnemo)  [`pgcontext`](/ext/e/pgcontext)  [`pg_turbovec`](/ext/e/pg_turbovec)  [`pg_vectorsearch`](/ext/e/pg_vectorsearch) |
+| <a class="ext-badge ext-badge--cate rag" href="/ext/cate/rag">RAG</a> | [`pgvector`](/ext/e/vector)  [`vchord`](/ext/e/vchord)  [`pgvectorscale`](/ext/e/vectorscale)  [`pg_vectorize`](/ext/e/vectorize)  [`pg_similarity`](/ext/e/pg_similarity)  [`pg_rrf`](/ext/e/pg_rrf)  [`smlar`](/ext/e/smlar)  [`pg_summarize`](/ext/e/pg_summarize)  [`pg_tiktoken`](/ext/e/pg_tiktoken)  [`pg_tiktoken_c`](/ext/e/pg_tiktoken_c)  [`pg_grammar_guard`](/ext/e/pg_grammar_guard)  [`jev`](/ext/e/jev)  [`pg4ml`](/ext/e/pg4ml)  [`pgml`](/ext/e/pgml)  [`pgmnemo`](/ext/e/pgmnemo)  [`pgcontext`](/ext/e/pgcontext)  [`pg_turbovec`](/ext/e/pg_turbovec)  [`pg_vectorsearch`](/ext/e/pg_vectorsearch)  [`pg_pinecone`](/ext/e/pg_pinecone) |
 | <a class="ext-badge ext-badge--cate fts" href="/ext/cate/fts">FTS</a> | [`pg_search`](/ext/e/pg_search)  [`pgroonga`](/ext/e/pgroonga)  [`pg_bigm`](/ext/e/pg_bigm)  [`vgram`](/ext/e/vgram)  [`zhparser`](/ext/e/zhparser)  [`pg_bestmatch`](/ext/e/pg_bestmatch)  [`vchord_bm25`](/ext/e/vchord_bm25)  [`pg_tokenizer`](/ext/e/pg_tokenizer)  [`pg_biscuit`](/ext/e/biscuit)  [`pg_textsearch`](/ext/e/pg_textsearch)  [`pgx-bm25`](/ext/e/bm25_native)  [`pg_pinyin`](/ext/e/pg_pinyin)  [`pg_kazsearch`](/ext/e/pg_kazsearch)  [`psql_bm25s`](/ext/e/psql_bm25s)  [`pg_fts`](/ext/e/pg_fts)  [`pg_cjk_parser`](/ext/e/pg_cjk_parser)  [`pg_jieba`](/ext/e/pg_jieba)  [`acdat`](/ext/e/acdat)  [`addressing_dictionary`](/ext/e/addressing_dictionary)  [`hunspell`](/ext/e/hunspell_cs_cz)  [`textsearch_intl`](/ext/e/textsearch_intl)  [`pg_icu_parser`](/ext/e/pg_icu_parser)  [`lead`](/ext/e/tin)  [`stannum`](/ext/e/stannum)  [`pg_tre`](/ext/e/pg_tre) |
 | <a class="ext-badge ext-badge--cate olap" href="/ext/cate/olap">OLAP</a> | [`citus`](/ext/e/citus)  [`hydra`](/ext/e/columnar)  [`pg_duckdb`](/ext/e/pg_duckdb)  [`pg_mooncake`](/ext/e/pg_mooncake)  [`storage_engine`](/ext/e/storage_engine)  [`pg_clickhouse`](/ext/e/pg_clickhouse)  [`duckdb_fdw`](/ext/e/duckdb_fdw)  [`pg_parquet`](/ext/e/pg_parquet)  [`pg_ducklake`](/ext/e/pg_ducklake)  [`pg_fkpart`](/ext/e/pg_fkpart)  [`pg_partman`](/ext/e/pg_partman)  [`plproxy`](/ext/e/plproxy)  [`pg_strom`](/ext/e/pg_strom)  [`pg_orca`](/ext/e/pg_orca)  [`pg_sorted_heap`](/ext/e/pg_sorted_heap)  [`pg_lake`](/ext/e/pg_lake)  [`pg_table_range`](/ext/e/pg_table_range)  [`pg_improv`](/ext/e/pg_improv) |
 | <a class="ext-badge ext-badge--cate feat" href="/ext/cate/feat">FEAT</a> | [`age`](/ext/e/age)  [`pg_liquid`](/ext/e/pg_liquid)  [`one_sparse`](/ext/e/onesparse)  [`pggraph`](/ext/e/graph)  [`pgrdf`](/ext/e/pgrdf)  [`pg_warren`](/ext/e/pg_warren)  [`pgq`](/ext/e/pgq)  [`pgq_node`](/ext/e/pgq_node)  [`pgmq`](/ext/e/pgmq)  [`pgmb`](/ext/e/pgmb)  [`ulak`](/ext/e/ulak)  [`fsm_core`](/ext/e/fsm_core)  [`pg_statecharts`](/ext/e/pg_statecharts)  [`hll`](/ext/e/hll)  [`rum`](/ext/e/rum)  [`pg_lion`](/ext/e/pg_lion)  [`pg_ai_query`](/ext/e/pg_ai_query)  [`pg_ttl_index`](/ext/e/pg_ttl_index)  [`pg_graphql`](/ext/e/pg_graphql)  [`pg_jsonschema`](/ext/e/pg_jsonschema)  [`jsonschema`](/ext/e/jsonschema)  [`is_jsonb_valid`](/ext/e/is_jsonb_valid)  [`jsquery`](/ext/e/jsquery)  [`pg_hint_plan`](/ext/e/pg_hint_plan)  [`hypopg`](/ext/e/hypopg)  [`index_advisor`](/ext/e/index_advisor)  [`pg_plan_filter`](/ext/e/plan_filter)  [`pg_variables`](/ext/e/pg_variables)  [`imgsmlr`](/ext/e/imgsmlr)  [`pg_ivm`](/ext/e/pg_ivm)  [`pg_incremental`](/ext/e/pg_incremental)  [`pg_trickle`](/ext/e/pg_trickle)  [`pg_durable`](/ext/e/pg_durable)  [`pg_disorder`](/ext/e/pg_disorder)  [`pg_local_cache`](/ext/e/pg_local_cache)  [`pg_kv`](/ext/e/pg_kv)  [`provsql`](/ext/e/provsql)  [`orioledb`](/ext/e/orioledb)  [`pg_cardano`](/ext/e/pg_cardano)  [`rdkit`](/ext/e/rdkit)  [`omnigres`](/ext/e/omni)  [`pg_mentat`](/ext/e/pg_mentat) |
@@ -102,11 +98,9 @@ pig install pg_duckdb -v 18                   # 例：针对 PG 18 安装 pg_duc
 
 ## 兼容系统
 
-8 个系统大版本各有 x86_64 和 aarch64 两种架构，共 16 种平台组合。EL8 保留原生 PG15–18，其余 14 种组合覆盖 PG15–19。465 个独立包族 × 16 种平台 × 5 个 PG 大版本，共有 **37,200 个矩阵位置**，其中包含不适用和缺包的组合。各平台实际可安装的软件包见 [**构建矩阵**](https://pgext.cloud/matrix)。
-
 | **系统** | **版本** | **x86_64** | **aarch64** | **PG版本** |
 |:------:|:------:|:----------:|:-----------:|:--------:|
-| `RockyLinux 8` | `8` | [`el8.x86_64`](/ext/os/el8.x86_64) | [`el8.aarch64`](/ext/os/el8.aarch64) | {{< pgvers "18,17,16,15" >}} |
+| `RockyLinux 8` | `8` | [`el8.x86_64`](/ext/os/el8.x86_64) | [`el8.aarch64`](/ext/os/el8.aarch64) | {{< pgvers "19,18,17,16,15" >}} |
 | `RockyLinux 9` | `9` | [`el9.x86_64`](/ext/os/el9.x86_64) | [`el9.aarch64`](/ext/os/el9.aarch64) | {{< pgvers "19,18,17,16,15" >}} |
 | `RockyLinux 10` | `10` | [`el10.x86_64`](/ext/os/el10.x86_64) | [`el10.aarch64`](/ext/os/el10.aarch64) | {{< pgvers "19,18,17,16,15" >}} |
 | `Debian 12` | `12` | [`d12.x86_64`](/ext/os/d12.x86_64) | [`d12.aarch64`](/ext/os/d12.aarch64) | {{< pgvers "19,18,17,16,15" >}} |

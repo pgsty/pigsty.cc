@@ -45,8 +45,14 @@ weight: 2989
 
 > **提示**：这是 PostgreSQL 内核自带的 contrib 扩展
 
+
+请按用法说明显式加载或启用此扩展。具体配置和重启要求见扩展文档。
+
+
+**创建扩展**：
+
 ```sql
-CREATE EXTENSION "pg_stash_advice";
+CREATE EXTENSION "pg_stash_advice" CASCADE;  -- 依赖: pg_plan_advice
 ```
 
 ## 用法

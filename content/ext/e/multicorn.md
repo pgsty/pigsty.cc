@@ -6,10 +6,10 @@ weight: 8510
 ---
 
 <div class="ext-cards">
-  <a class="ext-card ext-card--repo" href="https://github.com/pgsql-io/multicorn2">
+  <a class="ext-card ext-card--repo" href="https://github.com/ShaheedHaque/multicorn2/tree/91d26f01a3ab6da47770fe1a530d184e7ebe11ee">
     <div class="ext-card__kicker">仓库</div>
-    <div class="ext-card__title">pgsql-io/multicorn2</div>
-    <div class="ext-card__desc">https://github.com/pgsql-io/multicorn2</div>
+    <div class="ext-card__title">tree/91d26f01a3ab6da47770fe1a530d184e7ebe11ee</div>
+    <div class="ext-card__desc">https://github.com/ShaheedHaque/multicorn2/tree/91d26f01a3ab6da47770fe1a530d184e7ebe11ee</div>
   </a>
   <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/multicorn2-3.2.tar.gz">
     <div class="ext-card__kicker">源码</div>
@@ -36,6 +36,9 @@ weight: 8510
 | **相关扩展** | [`odbc_fdw`](/ext/e/odbc_fdw) [`wrappers`](/ext/e/wrappers) [`jdbc_fdw`](/ext/e/jdbc_fdw) |
 |:--------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 {.ext-table .ext-table--rel}
+
+
+> Use separate PL/Python sessions on PG15–18.
 
 
 ## 版本
@@ -70,36 +73,36 @@ weight: 8510
 @ el9.aarch64 19 multicorn2_19 multicorn2_19-3.2-1PGSTY.el9.aarch64.rpm pigsty 3.2 193.3KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/multicorn2_19-3.2-1PGSTY.el9.aarch64.rpm
 @ el10.x86_64 19 multicorn2_19 multicorn2_19-3.2-1PGSTY.el10.x86_64.rpm pigsty 3.2 194.9KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/multicorn2_19-3.2-1PGSTY.el10.x86_64.rpm
 @ el10.aarch64 19 multicorn2_19 multicorn2_19-3.2-1PGSTY.el10.aarch64.rpm pigsty 3.2 193.6KiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/multicorn2_19-3.2-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 19 postgresql-19-multicorn postgresql-19-multicorn_3.2-1PGSTY~bookworm_amd64.deb pigsty 3.2 82.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-19-multicorn_3.2-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 19 postgresql-19-multicorn postgresql-19-multicorn_3.2-1PGSTY~bookworm_arm64.deb pigsty 3.2 80.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-19-multicorn_3.2-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 19 postgresql-19-multicorn postgresql-19-multicorn_3.2-1PGSTY~trixie_amd64.deb pigsty 3.2 83.2KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-19-multicorn_3.2-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 19 postgresql-19-multicorn postgresql-19-multicorn_3.2-1PGSTY~trixie_arm64.deb pigsty 3.2 81.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-19-multicorn_3.2-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 19 postgresql-19-multicorn postgresql-19-multicorn_3.2-1PGSTY~jammy_amd64.deb pigsty 3.2 88.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-19-multicorn_3.2-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 19 postgresql-19-multicorn postgresql-19-multicorn_3.2-1PGSTY~jammy_arm64.deb pigsty 3.2 87.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-19-multicorn_3.2-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 19 postgresql-19-multicorn postgresql-19-multicorn_3.2-1PGSTY~noble_amd64.deb pigsty 3.2 86.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/multicorn/postgresql-19-multicorn_3.2-1PGSTY~noble_amd64.deb
-@ u24.aarch64 19 postgresql-19-multicorn postgresql-19-multicorn_3.2-1PGSTY~noble_arm64.deb pigsty 3.2 84.8KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/multicorn/postgresql-19-multicorn_3.2-1PGSTY~noble_arm64.deb
-@ u26.x86_64 19 postgresql-19-multicorn postgresql-19-multicorn_3.2-1PGSTY~resolute_amd64.deb pigsty 3.2 85.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-19-multicorn_3.2-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 19 postgresql-19-multicorn postgresql-19-multicorn_3.2-1PGSTY~resolute_arm64.deb pigsty 3.2 84.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-19-multicorn_3.2-1PGSTY~resolute_arm64.deb
+@ d12.x86_64 19 postgresql-19-multicorn postgresql-19-multicorn_3.2-2PGSTY~bookworm_amd64.deb pigsty 3.2 82.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-19-multicorn_3.2-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-multicorn postgresql-19-multicorn_3.2-2PGSTY~bookworm_arm64.deb pigsty 3.2 80.7KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-19-multicorn_3.2-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-multicorn postgresql-19-multicorn_3.2-2PGSTY~trixie_amd64.deb pigsty 3.2 83.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-19-multicorn_3.2-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-multicorn postgresql-19-multicorn_3.2-2PGSTY~trixie_arm64.deb pigsty 3.2 81.8KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-19-multicorn_3.2-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-multicorn postgresql-19-multicorn_3.2-2PGSTY~jammy_amd64.deb pigsty 3.2 88.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-19-multicorn_3.2-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-multicorn postgresql-19-multicorn_3.2-2PGSTY~jammy_arm64.deb pigsty 3.2 88.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-19-multicorn_3.2-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-multicorn postgresql-19-multicorn_3.2-2PGSTY~noble_amd64.deb pigsty 3.2 86.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/multicorn/postgresql-19-multicorn_3.2-2PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-multicorn postgresql-19-multicorn_3.2-2PGSTY~noble_arm64.deb pigsty 3.2 85.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/multicorn/postgresql-19-multicorn_3.2-2PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-multicorn postgresql-19-multicorn_3.2-2PGSTY~resolute_amd64.deb pigsty 3.2 85.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-19-multicorn_3.2-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-multicorn postgresql-19-multicorn_3.2-2PGSTY~resolute_arm64.deb pigsty 3.2 84.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-19-multicorn_3.2-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 multicorn2_18 multicorn2_18-3.2-10PGDG.rhel8.10.x86_64.rpm pgdg 3.2 144.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/multicorn2_18-3.2-10PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 18 multicorn2_18 multicorn2_18-3.2-1PGDG.rhel8.x86_64.rpm pgdg 3.2 138.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/multicorn2_18-3.2-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 18 multicorn2_18 multicorn2_18-3.1-1PGDG.rhel8.x86_64.rpm pgdg 3.1 135.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/multicorn2_18-3.1-1PGDG.rhel8.x86_64.rpm
 @ el8.aarch64 18 multicorn2_18 multicorn2_18-3.2-10PGDG.rhel8.10.aarch64.rpm pgdg 3.2 142.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/multicorn2_18-3.2-10PGDG.rhel8.10.aarch64.rpm
 @ el8.aarch64 18 multicorn2_18 multicorn2_18-3.2-1PGDG.rhel8.aarch64.rpm pgdg 3.2 136.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/multicorn2_18-3.2-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 18 multicorn2_18 multicorn2_18-3.1-1PGDG.rhel8.aarch64.rpm pgdg 3.1 133.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/multicorn2_18-3.1-1PGDG.rhel8.aarch64.rpm
-@ el9.x86_64 18 multicorn2_18 multicorn2_18-3.2-10PGDG.rhel9.8.x86_64.rpm pigsty 3.2 141.9KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/multicorn2_18-3.2-10PGDG.rhel9.8.x86_64.rpm
 @ el9.x86_64 18 multicorn2_18 multicorn2_18-3.2-10PGDG.rhel9.8.x86_64.rpm pgdg 3.2 141.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/multicorn2_18-3.2-10PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 18 multicorn2_18 multicorn2_18-3.2-10PGDG.rhel9.8.x86_64.rpm pigsty 3.2 141.9KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/multicorn2_18-3.2-10PGDG.rhel9.8.x86_64.rpm
 @ el9.x86_64 18 multicorn2_18 multicorn2_18-3.2-10PGDG.rhel9.7.x86_64.rpm pgdg 3.2 141.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/multicorn2_18-3.2-10PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 18 multicorn2_18 multicorn2_18-3.2-3PGDG.rhel9.8.x86_64.rpm pgdg 3.2 134.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/multicorn2_18-3.2-3PGDG.rhel9.8.x86_64.rpm
 @ el9.x86_64 18 multicorn2_18 multicorn2_18-3.2-1PGDG.rhel9.x86_64.rpm pgdg 3.2 134.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/multicorn2_18-3.2-1PGDG.rhel9.x86_64.rpm
 @ el9.x86_64 18 multicorn2_18 multicorn2_18-3.1-1PGDG.rhel9.x86_64.rpm pgdg 3.1 111.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/multicorn2_18-3.1-1PGDG.rhel9.x86_64.rpm
-@ el9.aarch64 18 multicorn2_18 multicorn2_18-3.2-10PGDG.rhel9.8.aarch64.rpm pigsty 3.2 140.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/multicorn2_18-3.2-10PGDG.rhel9.8.aarch64.rpm
 @ el9.aarch64 18 multicorn2_18 multicorn2_18-3.2-10PGDG.rhel9.8.aarch64.rpm pgdg 3.2 140.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/multicorn2_18-3.2-10PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 18 multicorn2_18 multicorn2_18-3.2-10PGDG.rhel9.8.aarch64.rpm pigsty 3.2 140.7KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/multicorn2_18-3.2-10PGDG.rhel9.8.aarch64.rpm
 @ el9.aarch64 18 multicorn2_18 multicorn2_18-3.2-10PGDG.rhel9.7.aarch64.rpm pgdg 3.2 140.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/multicorn2_18-3.2-10PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 18 multicorn2_18 multicorn2_18-3.2-3PGDG.rhel9.8.aarch64.rpm pgdg 3.2 133.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/multicorn2_18-3.2-3PGDG.rhel9.8.aarch64.rpm
 @ el9.aarch64 18 multicorn2_18 multicorn2_18-3.2-1PGDG.rhel9.aarch64.rpm pgdg 3.2 133.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/multicorn2_18-3.2-1PGDG.rhel9.aarch64.rpm
 @ el9.aarch64 18 multicorn2_18 multicorn2_18-3.1-1PGDG.rhel9.aarch64.rpm pgdg 3.1 110.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/multicorn2_18-3.1-1PGDG.rhel9.aarch64.rpm
-@ el10.x86_64 18 multicorn2_18 multicorn2_18-3.2-10PGDG.rhel10.2.x86_64.rpm pigsty 3.2 142.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/multicorn2_18-3.2-10PGDG.rhel10.2.x86_64.rpm
 @ el10.x86_64 18 multicorn2_18 multicorn2_18-3.2-10PGDG.rhel10.2.x86_64.rpm pgdg 3.2 142.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/multicorn2_18-3.2-10PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 18 multicorn2_18 multicorn2_18-3.2-10PGDG.rhel10.2.x86_64.rpm pigsty 3.2 142.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/multicorn2_18-3.2-10PGDG.rhel10.2.x86_64.rpm
 @ el10.x86_64 18 multicorn2_18 multicorn2_18-3.2-10PGDG.rhel10.1.x86_64.rpm pgdg 3.2 142.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/multicorn2_18-3.2-10PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 18 multicorn2_18 multicorn2_18-3.2-3PGDG.rhel10.2.x86_64.rpm pgdg 3.2 135.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/multicorn2_18-3.2-3PGDG.rhel10.2.x86_64.rpm
 @ el10.x86_64 18 multicorn2_18 multicorn2_18-3.2-1PGDG.rhel10.x86_64.rpm pgdg 3.2 135.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/multicorn2_18-3.2-1PGDG.rhel10.x86_64.rpm
@@ -109,16 +112,16 @@ weight: 8510
 @ el10.aarch64 18 multicorn2_18 multicorn2_18-3.2-3PGDG.rhel10.2.aarch64.rpm pgdg 3.2 134.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/multicorn2_18-3.2-3PGDG.rhel10.2.aarch64.rpm
 @ el10.aarch64 18 multicorn2_18 multicorn2_18-3.2-1PGDG.rhel10.aarch64.rpm pgdg 3.2 134.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/multicorn2_18-3.2-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 18 multicorn2_18 multicorn2_18-3.1-1PGDG.rhel10.aarch64.rpm pgdg 3.1 131.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/multicorn2_18-3.1-1PGDG.rhel10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-multicorn postgresql-18-multicorn_3.2-1PGSTY~bookworm_amd64.deb pigsty 3.2 82.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-18-multicorn_3.2-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-multicorn postgresql-18-multicorn_3.2-1PGSTY~bookworm_arm64.deb pigsty 3.2 80.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-18-multicorn_3.2-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-multicorn postgresql-18-multicorn_3.2-1PGSTY~trixie_amd64.deb pigsty 3.2 83.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-18-multicorn_3.2-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-multicorn postgresql-18-multicorn_3.2-1PGSTY~trixie_arm64.deb pigsty 3.2 81.6KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-18-multicorn_3.2-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-multicorn postgresql-18-multicorn_3.2-1PGSTY~jammy_amd64.deb pigsty 3.2 88.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-18-multicorn_3.2-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-multicorn postgresql-18-multicorn_3.2-1PGSTY~jammy_arm64.deb pigsty 3.2 87.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-18-multicorn_3.2-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-multicorn postgresql-18-multicorn_3.2-1PGSTY~noble_amd64.deb pigsty 3.2 86.3KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/multicorn/postgresql-18-multicorn_3.2-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-multicorn postgresql-18-multicorn_3.2-1PGSTY~noble_arm64.deb pigsty 3.2 85.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/multicorn/postgresql-18-multicorn_3.2-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-multicorn postgresql-18-multicorn_3.2-1PGSTY~resolute_amd64.deb pigsty 3.2 85.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-18-multicorn_3.2-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-multicorn postgresql-18-multicorn_3.2-1PGSTY~resolute_arm64.deb pigsty 3.2 84.5KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-18-multicorn_3.2-1PGSTY~resolute_arm64.deb
+@ d12.x86_64 18 postgresql-18-multicorn postgresql-18-multicorn_3.2-2PGSTY~bookworm_amd64.deb pigsty 3.2 82.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-18-multicorn_3.2-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-multicorn postgresql-18-multicorn_3.2-2PGSTY~bookworm_arm64.deb pigsty 3.2 80.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-18-multicorn_3.2-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-multicorn postgresql-18-multicorn_3.2-2PGSTY~trixie_amd64.deb pigsty 3.2 83.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-18-multicorn_3.2-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-multicorn postgresql-18-multicorn_3.2-2PGSTY~trixie_arm64.deb pigsty 3.2 82.0KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-18-multicorn_3.2-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-multicorn postgresql-18-multicorn_3.2-2PGSTY~jammy_amd64.deb pigsty 3.2 88.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-18-multicorn_3.2-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-multicorn postgresql-18-multicorn_3.2-2PGSTY~jammy_arm64.deb pigsty 3.2 88.1KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-18-multicorn_3.2-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-multicorn postgresql-18-multicorn_3.2-2PGSTY~noble_amd64.deb pigsty 3.2 86.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/multicorn/postgresql-18-multicorn_3.2-2PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-multicorn postgresql-18-multicorn_3.2-2PGSTY~noble_arm64.deb pigsty 3.2 85.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/multicorn/postgresql-18-multicorn_3.2-2PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-multicorn postgresql-18-multicorn_3.2-2PGSTY~resolute_amd64.deb pigsty 3.2 86.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-18-multicorn_3.2-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-multicorn postgresql-18-multicorn_3.2-2PGSTY~resolute_arm64.deb pigsty 3.2 84.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-18-multicorn_3.2-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 multicorn2_17 multicorn2_17-3.2-10PGDG.rhel8.10.x86_64.rpm pgdg 3.2 144.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/multicorn2_17-3.2-10PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 17 multicorn2_17 multicorn2_17-3.2-1PGDG.rhel8.x86_64.rpm pgdg 3.2 138.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/multicorn2_17-3.2-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 17 multicorn2_17 multicorn2_17-3.1-1PGDG.rhel8.x86_64.rpm pgdg 3.1 135.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/multicorn2_17-3.1-1PGDG.rhel8.x86_64.rpm
@@ -127,22 +130,22 @@ weight: 8510
 @ el8.aarch64 17 multicorn2_17 multicorn2_17-3.2-1PGDG.rhel8.aarch64.rpm pgdg 3.2 136.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/multicorn2_17-3.2-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 17 multicorn2_17 multicorn2_17-3.1-1PGDG.rhel8.aarch64.rpm pgdg 3.1 133.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/multicorn2_17-3.1-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 17 multicorn2_17 multicorn2_17-3.0-1PGDG.rhel8.aarch64.rpm pgdg 3.0 113.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/multicorn2_17-3.0-1PGDG.rhel8.aarch64.rpm
-@ el9.x86_64 17 multicorn2_17 multicorn2_17-3.2-10PGDG.rhel9.8.x86_64.rpm pigsty 3.2 141.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/multicorn2_17-3.2-10PGDG.rhel9.8.x86_64.rpm
 @ el9.x86_64 17 multicorn2_17 multicorn2_17-3.2-10PGDG.rhel9.8.x86_64.rpm pgdg 3.2 141.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/multicorn2_17-3.2-10PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 17 multicorn2_17 multicorn2_17-3.2-10PGDG.rhel9.8.x86_64.rpm pigsty 3.2 141.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/multicorn2_17-3.2-10PGDG.rhel9.8.x86_64.rpm
 @ el9.x86_64 17 multicorn2_17 multicorn2_17-3.2-10PGDG.rhel9.7.x86_64.rpm pgdg 3.2 141.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/multicorn2_17-3.2-10PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 17 multicorn2_17 multicorn2_17-3.2-3PGDG.rhel9.8.x86_64.rpm pgdg 3.2 134.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/multicorn2_17-3.2-3PGDG.rhel9.8.x86_64.rpm
 @ el9.x86_64 17 multicorn2_17 multicorn2_17-3.2-1PGDG.rhel9.x86_64.rpm pgdg 3.2 134.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/multicorn2_17-3.2-1PGDG.rhel9.x86_64.rpm
 @ el9.x86_64 17 multicorn2_17 multicorn2_17-3.1-1PGDG.rhel9.x86_64.rpm pgdg 3.1 111.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/multicorn2_17-3.1-1PGDG.rhel9.x86_64.rpm
 @ el9.x86_64 17 multicorn2_17 multicorn2_17-3.0-1PGDG.rhel9.x86_64.rpm pgdg 3.0 110.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/multicorn2_17-3.0-1PGDG.rhel9.x86_64.rpm
-@ el9.aarch64 17 multicorn2_17 multicorn2_17-3.2-10PGDG.rhel9.8.aarch64.rpm pigsty 3.2 140.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/multicorn2_17-3.2-10PGDG.rhel9.8.aarch64.rpm
 @ el9.aarch64 17 multicorn2_17 multicorn2_17-3.2-10PGDG.rhel9.8.aarch64.rpm pgdg 3.2 140.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/multicorn2_17-3.2-10PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 17 multicorn2_17 multicorn2_17-3.2-10PGDG.rhel9.8.aarch64.rpm pigsty 3.2 140.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/multicorn2_17-3.2-10PGDG.rhel9.8.aarch64.rpm
 @ el9.aarch64 17 multicorn2_17 multicorn2_17-3.2-10PGDG.rhel9.7.aarch64.rpm pgdg 3.2 140.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/multicorn2_17-3.2-10PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 17 multicorn2_17 multicorn2_17-3.2-3PGDG.rhel9.8.aarch64.rpm pgdg 3.2 133.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/multicorn2_17-3.2-3PGDG.rhel9.8.aarch64.rpm
 @ el9.aarch64 17 multicorn2_17 multicorn2_17-3.2-1PGDG.rhel9.aarch64.rpm pgdg 3.2 133.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/multicorn2_17-3.2-1PGDG.rhel9.aarch64.rpm
 @ el9.aarch64 17 multicorn2_17 multicorn2_17-3.1-1PGDG.rhel9.aarch64.rpm pgdg 3.1 109.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/multicorn2_17-3.1-1PGDG.rhel9.aarch64.rpm
 @ el9.aarch64 17 multicorn2_17 multicorn2_17-3.0-1PGDG.rhel9.aarch64.rpm pgdg 3.0 109.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/multicorn2_17-3.0-1PGDG.rhel9.aarch64.rpm
-@ el10.x86_64 17 multicorn2_17 multicorn2_17-3.2-10PGDG.rhel10.2.x86_64.rpm pigsty 3.2 142.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/multicorn2_17-3.2-10PGDG.rhel10.2.x86_64.rpm
 @ el10.x86_64 17 multicorn2_17 multicorn2_17-3.2-10PGDG.rhel10.2.x86_64.rpm pgdg 3.2 142.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/multicorn2_17-3.2-10PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 17 multicorn2_17 multicorn2_17-3.2-10PGDG.rhel10.2.x86_64.rpm pigsty 3.2 142.5KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/multicorn2_17-3.2-10PGDG.rhel10.2.x86_64.rpm
 @ el10.x86_64 17 multicorn2_17 multicorn2_17-3.2-10PGDG.rhel10.1.x86_64.rpm pgdg 3.2 142.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/multicorn2_17-3.2-10PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 17 multicorn2_17 multicorn2_17-3.2-3PGDG.rhel10.2.x86_64.rpm pgdg 3.2 135.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/multicorn2_17-3.2-3PGDG.rhel10.2.x86_64.rpm
 @ el10.x86_64 17 multicorn2_17 multicorn2_17-3.2-1PGDG.rhel10.x86_64.rpm pgdg 3.2 135.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/multicorn2_17-3.2-1PGDG.rhel10.x86_64.rpm
@@ -154,16 +157,16 @@ weight: 8510
 @ el10.aarch64 17 multicorn2_17 multicorn2_17-3.2-1PGDG.rhel10.aarch64.rpm pgdg 3.2 134.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/multicorn2_17-3.2-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 17 multicorn2_17 multicorn2_17-3.1-1PGDG.rhel10.aarch64.rpm pgdg 3.1 132.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/multicorn2_17-3.1-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 17 multicorn2_17 multicorn2_17-3.0-2PGDG.rhel10.aarch64.rpm pgdg 3.0 131.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/multicorn2_17-3.0-2PGDG.rhel10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-multicorn postgresql-17-multicorn_3.2-1PGSTY~bookworm_amd64.deb pigsty 3.2 82.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-17-multicorn_3.2-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-multicorn postgresql-17-multicorn_3.2-1PGSTY~bookworm_arm64.deb pigsty 3.2 80.1KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-17-multicorn_3.2-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-multicorn postgresql-17-multicorn_3.2-1PGSTY~trixie_amd64.deb pigsty 3.2 83.1KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-17-multicorn_3.2-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-multicorn postgresql-17-multicorn_3.2-1PGSTY~trixie_arm64.deb pigsty 3.2 81.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-17-multicorn_3.2-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-multicorn postgresql-17-multicorn_3.2-1PGSTY~jammy_amd64.deb pigsty 3.2 107.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-17-multicorn_3.2-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-multicorn postgresql-17-multicorn_3.2-1PGSTY~jammy_arm64.deb pigsty 3.2 106.5KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-17-multicorn_3.2-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-multicorn postgresql-17-multicorn_3.2-1PGSTY~noble_amd64.deb pigsty 3.2 86.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/multicorn/postgresql-17-multicorn_3.2-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-multicorn postgresql-17-multicorn_3.2-1PGSTY~noble_arm64.deb pigsty 3.2 84.7KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/multicorn/postgresql-17-multicorn_3.2-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-multicorn postgresql-17-multicorn_3.2-1PGSTY~resolute_amd64.deb pigsty 3.2 85.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-17-multicorn_3.2-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-multicorn postgresql-17-multicorn_3.2-1PGSTY~resolute_arm64.deb pigsty 3.2 84.2KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-17-multicorn_3.2-1PGSTY~resolute_arm64.deb
+@ d12.x86_64 17 postgresql-17-multicorn postgresql-17-multicorn_3.2-2PGSTY~bookworm_amd64.deb pigsty 3.2 82.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-17-multicorn_3.2-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-multicorn postgresql-17-multicorn_3.2-2PGSTY~bookworm_arm64.deb pigsty 3.2 80.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-17-multicorn_3.2-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-multicorn postgresql-17-multicorn_3.2-2PGSTY~trixie_amd64.deb pigsty 3.2 83.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-17-multicorn_3.2-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-multicorn postgresql-17-multicorn_3.2-2PGSTY~trixie_arm64.deb pigsty 3.2 81.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-17-multicorn_3.2-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-multicorn postgresql-17-multicorn_3.2-2PGSTY~jammy_amd64.deb pigsty 3.2 107.6KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-17-multicorn_3.2-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-multicorn postgresql-17-multicorn_3.2-2PGSTY~jammy_arm64.deb pigsty 3.2 106.8KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-17-multicorn_3.2-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-multicorn postgresql-17-multicorn_3.2-2PGSTY~noble_amd64.deb pigsty 3.2 86.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/multicorn/postgresql-17-multicorn_3.2-2PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-multicorn postgresql-17-multicorn_3.2-2PGSTY~noble_arm64.deb pigsty 3.2 85.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/multicorn/postgresql-17-multicorn_3.2-2PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-multicorn postgresql-17-multicorn_3.2-2PGSTY~resolute_amd64.deb pigsty 3.2 85.9KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-17-multicorn_3.2-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-multicorn postgresql-17-multicorn_3.2-2PGSTY~resolute_arm64.deb pigsty 3.2 84.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-17-multicorn_3.2-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 multicorn2_16 multicorn2_16-3.2-10PGDG.rhel8.10.x86_64.rpm pgdg 3.2 144.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/multicorn2_16-3.2-10PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 16 multicorn2_16 multicorn2_16-3.2-1PGDG.rhel8.x86_64.rpm pgdg 3.2 138.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/multicorn2_16-3.2-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 16 multicorn2_16 multicorn2_16-3.1-1PGDG.rhel8.x86_64.rpm pgdg 3.1 135.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/multicorn2_16-3.1-1PGDG.rhel8.x86_64.rpm
@@ -172,22 +175,22 @@ weight: 8510
 @ el8.aarch64 16 multicorn2_16 multicorn2_16-3.2-1PGDG.rhel8.aarch64.rpm pgdg 3.2 136.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/multicorn2_16-3.2-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 16 multicorn2_16 multicorn2_16-3.1-1PGDG.rhel8.aarch64.rpm pgdg 3.1 134.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/multicorn2_16-3.1-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 16 multicorn2_16 multicorn2_16-3.0-1PGDG.rhel8.aarch64.rpm pgdg 3.0 113.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/multicorn2_16-3.0-1PGDG.rhel8.aarch64.rpm
-@ el9.x86_64 16 multicorn2_16 multicorn2_16-3.2-10PGDG.rhel9.8.x86_64.rpm pigsty 3.2 141.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/multicorn2_16-3.2-10PGDG.rhel9.8.x86_64.rpm
 @ el9.x86_64 16 multicorn2_16 multicorn2_16-3.2-10PGDG.rhel9.8.x86_64.rpm pgdg 3.2 141.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/multicorn2_16-3.2-10PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 16 multicorn2_16 multicorn2_16-3.2-10PGDG.rhel9.8.x86_64.rpm pigsty 3.2 141.8KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/multicorn2_16-3.2-10PGDG.rhel9.8.x86_64.rpm
 @ el9.x86_64 16 multicorn2_16 multicorn2_16-3.2-10PGDG.rhel9.7.x86_64.rpm pgdg 3.2 141.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/multicorn2_16-3.2-10PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 16 multicorn2_16 multicorn2_16-3.2-3PGDG.rhel9.8.x86_64.rpm pgdg 3.2 134.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/multicorn2_16-3.2-3PGDG.rhel9.8.x86_64.rpm
 @ el9.x86_64 16 multicorn2_16 multicorn2_16-3.2-1PGDG.rhel9.x86_64.rpm pgdg 3.2 134.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/multicorn2_16-3.2-1PGDG.rhel9.x86_64.rpm
 @ el9.x86_64 16 multicorn2_16 multicorn2_16-3.1-1PGDG.rhel9.x86_64.rpm pgdg 3.1 111.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/multicorn2_16-3.1-1PGDG.rhel9.x86_64.rpm
 @ el9.x86_64 16 multicorn2_16 multicorn2_16-3.0-1PGDG.rhel9.x86_64.rpm pgdg 3.0 110.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/multicorn2_16-3.0-1PGDG.rhel9.x86_64.rpm
-@ el9.aarch64 16 multicorn2_16 multicorn2_16-3.2-10PGDG.rhel9.8.aarch64.rpm pigsty 3.2 140.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/multicorn2_16-3.2-10PGDG.rhel9.8.aarch64.rpm
 @ el9.aarch64 16 multicorn2_16 multicorn2_16-3.2-10PGDG.rhel9.8.aarch64.rpm pgdg 3.2 140.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/multicorn2_16-3.2-10PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 16 multicorn2_16 multicorn2_16-3.2-10PGDG.rhel9.8.aarch64.rpm pigsty 3.2 140.8KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/multicorn2_16-3.2-10PGDG.rhel9.8.aarch64.rpm
 @ el9.aarch64 16 multicorn2_16 multicorn2_16-3.2-10PGDG.rhel9.7.aarch64.rpm pgdg 3.2 140.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/multicorn2_16-3.2-10PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 16 multicorn2_16 multicorn2_16-3.2-3PGDG.rhel9.8.aarch64.rpm pgdg 3.2 133.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/multicorn2_16-3.2-3PGDG.rhel9.8.aarch64.rpm
 @ el9.aarch64 16 multicorn2_16 multicorn2_16-3.2-1PGDG.rhel9.aarch64.rpm pgdg 3.2 133.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/multicorn2_16-3.2-1PGDG.rhel9.aarch64.rpm
 @ el9.aarch64 16 multicorn2_16 multicorn2_16-3.1-1PGDG.rhel9.aarch64.rpm pgdg 3.1 110.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/multicorn2_16-3.1-1PGDG.rhel9.aarch64.rpm
 @ el9.aarch64 16 multicorn2_16 multicorn2_16-3.0-1PGDG.rhel9.aarch64.rpm pgdg 3.0 109.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/multicorn2_16-3.0-1PGDG.rhel9.aarch64.rpm
-@ el10.x86_64 16 multicorn2_16 multicorn2_16-3.2-10PGDG.rhel10.2.x86_64.rpm pigsty 3.2 142.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/multicorn2_16-3.2-10PGDG.rhel10.2.x86_64.rpm
 @ el10.x86_64 16 multicorn2_16 multicorn2_16-3.2-10PGDG.rhel10.2.x86_64.rpm pgdg 3.2 142.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/multicorn2_16-3.2-10PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 16 multicorn2_16 multicorn2_16-3.2-10PGDG.rhel10.2.x86_64.rpm pigsty 3.2 142.6KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/multicorn2_16-3.2-10PGDG.rhel10.2.x86_64.rpm
 @ el10.x86_64 16 multicorn2_16 multicorn2_16-3.2-10PGDG.rhel10.1.x86_64.rpm pgdg 3.2 142.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/multicorn2_16-3.2-10PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 16 multicorn2_16 multicorn2_16-3.2-3PGDG.rhel10.2.x86_64.rpm pgdg 3.2 135.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/multicorn2_16-3.2-3PGDG.rhel10.2.x86_64.rpm
 @ el10.x86_64 16 multicorn2_16 multicorn2_16-3.2-1PGDG.rhel10.x86_64.rpm pgdg 3.2 135.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/multicorn2_16-3.2-1PGDG.rhel10.x86_64.rpm
@@ -199,16 +202,16 @@ weight: 8510
 @ el10.aarch64 16 multicorn2_16 multicorn2_16-3.2-1PGDG.rhel10.aarch64.rpm pgdg 3.2 134.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/multicorn2_16-3.2-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 16 multicorn2_16 multicorn2_16-3.1-1PGDG.rhel10.aarch64.rpm pgdg 3.1 132.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/multicorn2_16-3.1-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 16 multicorn2_16 multicorn2_16-3.0-2PGDG.rhel10.aarch64.rpm pgdg 3.0 131.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/multicorn2_16-3.0-2PGDG.rhel10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-multicorn postgresql-16-multicorn_3.2-1PGSTY~bookworm_amd64.deb pigsty 3.2 82.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-16-multicorn_3.2-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-multicorn postgresql-16-multicorn_3.2-1PGSTY~bookworm_arm64.deb pigsty 3.2 80.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-16-multicorn_3.2-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-multicorn postgresql-16-multicorn_3.2-1PGSTY~trixie_amd64.deb pigsty 3.2 83.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-16-multicorn_3.2-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-multicorn postgresql-16-multicorn_3.2-1PGSTY~trixie_arm64.deb pigsty 3.2 81.4KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-16-multicorn_3.2-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-multicorn postgresql-16-multicorn_3.2-1PGSTY~jammy_amd64.deb pigsty 3.2 107.3KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-16-multicorn_3.2-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-multicorn postgresql-16-multicorn_3.2-1PGSTY~jammy_arm64.deb pigsty 3.2 106.0KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-16-multicorn_3.2-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-multicorn postgresql-16-multicorn_3.2-1PGSTY~noble_amd64.deb pigsty 3.2 86.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/multicorn/postgresql-16-multicorn_3.2-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-multicorn postgresql-16-multicorn_3.2-1PGSTY~noble_arm64.deb pigsty 3.2 85.1KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/multicorn/postgresql-16-multicorn_3.2-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-multicorn postgresql-16-multicorn_3.2-1PGSTY~resolute_amd64.deb pigsty 3.2 85.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-16-multicorn_3.2-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-multicorn postgresql-16-multicorn_3.2-1PGSTY~resolute_arm64.deb pigsty 3.2 84.4KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-16-multicorn_3.2-1PGSTY~resolute_arm64.deb
+@ d12.x86_64 16 postgresql-16-multicorn postgresql-16-multicorn_3.2-2PGSTY~bookworm_amd64.deb pigsty 3.2 82.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-16-multicorn_3.2-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-multicorn postgresql-16-multicorn_3.2-2PGSTY~bookworm_arm64.deb pigsty 3.2 80.4KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-16-multicorn_3.2-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-multicorn postgresql-16-multicorn_3.2-2PGSTY~trixie_amd64.deb pigsty 3.2 83.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-16-multicorn_3.2-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-multicorn postgresql-16-multicorn_3.2-2PGSTY~trixie_arm64.deb pigsty 3.2 81.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-16-multicorn_3.2-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-multicorn postgresql-16-multicorn_3.2-2PGSTY~jammy_amd64.deb pigsty 3.2 107.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-16-multicorn_3.2-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-multicorn postgresql-16-multicorn_3.2-2PGSTY~jammy_arm64.deb pigsty 3.2 106.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-16-multicorn_3.2-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-multicorn postgresql-16-multicorn_3.2-2PGSTY~noble_amd64.deb pigsty 3.2 86.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/multicorn/postgresql-16-multicorn_3.2-2PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-multicorn postgresql-16-multicorn_3.2-2PGSTY~noble_arm64.deb pigsty 3.2 85.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/multicorn/postgresql-16-multicorn_3.2-2PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-multicorn postgresql-16-multicorn_3.2-2PGSTY~resolute_amd64.deb pigsty 3.2 86.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-16-multicorn_3.2-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-multicorn postgresql-16-multicorn_3.2-2PGSTY~resolute_arm64.deb pigsty 3.2 84.7KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-16-multicorn_3.2-2PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 multicorn2_15 multicorn2_15-3.2-10PGDG.rhel8.10.x86_64.rpm pgdg 3.2 146.1KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/multicorn2_15-3.2-10PGDG.rhel8.10.x86_64.rpm
 @ el8.x86_64 15 multicorn2_15 multicorn2_15-3.2-1PGDG.rhel8.x86_64.rpm pgdg 3.2 139.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/multicorn2_15-3.2-1PGDG.rhel8.x86_64.rpm
 @ el8.x86_64 15 multicorn2_15 multicorn2_15-3.1-1PGDG.rhel8.x86_64.rpm pgdg 3.1 136.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/multicorn2_15-3.1-1PGDG.rhel8.x86_64.rpm
@@ -221,8 +224,8 @@ weight: 8510
 @ el8.aarch64 15 multicorn2_15 multicorn2_15-3.0-1PGDG.rhel8.aarch64.rpm pgdg 3.0 114.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/multicorn2_15-3.0-1PGDG.rhel8.aarch64.rpm
 @ el8.aarch64 15 multicorn2_15 multicorn2_15-2.4-2.rhel8.aarch64.rpm pgdg 2.4 110.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/multicorn2_15-2.4-2.rhel8.aarch64.rpm
 @ el8.aarch64 15 multicorn2_15 multicorn2_15-2.4-1.rhel8.aarch64.rpm pgdg 2.4 35.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/multicorn2_15-2.4-1.rhel8.aarch64.rpm
-@ el9.x86_64 15 multicorn2_15 multicorn2_15-3.2-10PGDG.rhel9.8.x86_64.rpm pigsty 3.2 145.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/multicorn2_15-3.2-10PGDG.rhel9.8.x86_64.rpm
 @ el9.x86_64 15 multicorn2_15 multicorn2_15-3.2-10PGDG.rhel9.8.x86_64.rpm pgdg 3.2 145.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/multicorn2_15-3.2-10PGDG.rhel9.8.x86_64.rpm
+@ el9.x86_64 15 multicorn2_15 multicorn2_15-3.2-10PGDG.rhel9.8.x86_64.rpm pigsty 3.2 145.6KiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/multicorn2_15-3.2-10PGDG.rhel9.8.x86_64.rpm
 @ el9.x86_64 15 multicorn2_15 multicorn2_15-3.2-10PGDG.rhel9.7.x86_64.rpm pgdg 3.2 145.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/multicorn2_15-3.2-10PGDG.rhel9.7.x86_64.rpm
 @ el9.x86_64 15 multicorn2_15 multicorn2_15-3.2-3PGDG.rhel9.8.x86_64.rpm pgdg 3.2 138.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/multicorn2_15-3.2-3PGDG.rhel9.8.x86_64.rpm
 @ el9.x86_64 15 multicorn2_15 multicorn2_15-3.2-1PGDG.rhel9.x86_64.rpm pgdg 3.2 138.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/multicorn2_15-3.2-1PGDG.rhel9.x86_64.rpm
@@ -230,8 +233,8 @@ weight: 8510
 @ el9.x86_64 15 multicorn2_15 multicorn2_15-3.0-1PGDG.rhel9.x86_64.rpm pgdg 3.0 114.6KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/multicorn2_15-3.0-1PGDG.rhel9.x86_64.rpm
 @ el9.x86_64 15 multicorn2_15 multicorn2_15-2.4-2.rhel9.x86_64.rpm pgdg 2.4 109.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/multicorn2_15-2.4-2.rhel9.x86_64.rpm
 @ el9.x86_64 15 multicorn2_15 multicorn2_15-2.4-1.rhel9.x86_64.rpm pgdg 2.4 37.4KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/multicorn2_15-2.4-1.rhel9.x86_64.rpm
-@ el9.aarch64 15 multicorn2_15 multicorn2_15-3.2-10PGDG.rhel9.8.aarch64.rpm pigsty 3.2 143.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/multicorn2_15-3.2-10PGDG.rhel9.8.aarch64.rpm
 @ el9.aarch64 15 multicorn2_15 multicorn2_15-3.2-10PGDG.rhel9.8.aarch64.rpm pgdg 3.2 143.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/multicorn2_15-3.2-10PGDG.rhel9.8.aarch64.rpm
+@ el9.aarch64 15 multicorn2_15 multicorn2_15-3.2-10PGDG.rhel9.8.aarch64.rpm pigsty 3.2 143.9KiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/multicorn2_15-3.2-10PGDG.rhel9.8.aarch64.rpm
 @ el9.aarch64 15 multicorn2_15 multicorn2_15-3.2-10PGDG.rhel9.7.aarch64.rpm pgdg 3.2 143.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/multicorn2_15-3.2-10PGDG.rhel9.7.aarch64.rpm
 @ el9.aarch64 15 multicorn2_15 multicorn2_15-3.2-3PGDG.rhel9.8.aarch64.rpm pgdg 3.2 136.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/multicorn2_15-3.2-3PGDG.rhel9.8.aarch64.rpm
 @ el9.aarch64 15 multicorn2_15 multicorn2_15-3.2-1PGDG.rhel9.aarch64.rpm pgdg 3.2 136.7KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/multicorn2_15-3.2-1PGDG.rhel9.aarch64.rpm
@@ -239,8 +242,8 @@ weight: 8510
 @ el9.aarch64 15 multicorn2_15 multicorn2_15-3.0-1PGDG.rhel9.aarch64.rpm pgdg 3.0 112.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/multicorn2_15-3.0-1PGDG.rhel9.aarch64.rpm
 @ el9.aarch64 15 multicorn2_15 multicorn2_15-2.4-2.rhel9.aarch64.rpm pgdg 2.4 108.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/multicorn2_15-2.4-2.rhel9.aarch64.rpm
 @ el9.aarch64 15 multicorn2_15 multicorn2_15-2.4-1.rhel9.aarch64.rpm pgdg 2.4 35.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/multicorn2_15-2.4-1.rhel9.aarch64.rpm
-@ el10.x86_64 15 multicorn2_15 multicorn2_15-3.2-10PGDG.rhel10.2.x86_64.rpm pigsty 3.2 146.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/multicorn2_15-3.2-10PGDG.rhel10.2.x86_64.rpm
 @ el10.x86_64 15 multicorn2_15 multicorn2_15-3.2-10PGDG.rhel10.2.x86_64.rpm pgdg 3.2 146.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/multicorn2_15-3.2-10PGDG.rhel10.2.x86_64.rpm
+@ el10.x86_64 15 multicorn2_15 multicorn2_15-3.2-10PGDG.rhel10.2.x86_64.rpm pigsty 3.2 146.2KiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/multicorn2_15-3.2-10PGDG.rhel10.2.x86_64.rpm
 @ el10.x86_64 15 multicorn2_15 multicorn2_15-3.2-10PGDG.rhel10.1.x86_64.rpm pgdg 3.2 146.2KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/multicorn2_15-3.2-10PGDG.rhel10.1.x86_64.rpm
 @ el10.x86_64 15 multicorn2_15 multicorn2_15-3.2-3PGDG.rhel10.2.x86_64.rpm pgdg 3.2 139.0KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/multicorn2_15-3.2-3PGDG.rhel10.2.x86_64.rpm
 @ el10.x86_64 15 multicorn2_15 multicorn2_15-3.2-1PGDG.rhel10.x86_64.rpm pgdg 3.2 139.3KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/multicorn2_15-3.2-1PGDG.rhel10.x86_64.rpm
@@ -252,16 +255,16 @@ weight: 8510
 @ el10.aarch64 15 multicorn2_15 multicorn2_15-3.2-1PGDG.rhel10.aarch64.rpm pgdg 3.2 137.9KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/multicorn2_15-3.2-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 15 multicorn2_15 multicorn2_15-3.1-1PGDG.rhel10.aarch64.rpm pgdg 3.1 135.5KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/multicorn2_15-3.1-1PGDG.rhel10.aarch64.rpm
 @ el10.aarch64 15 multicorn2_15 multicorn2_15-3.0-2PGDG.rhel10.aarch64.rpm pgdg 3.0 134.8KiB https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/multicorn2_15-3.0-2PGDG.rhel10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-multicorn postgresql-15-multicorn_3.2-1PGSTY~bookworm_amd64.deb pigsty 3.2 83.3KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-15-multicorn_3.2-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-multicorn postgresql-15-multicorn_3.2-1PGSTY~bookworm_arm64.deb pigsty 3.2 81.2KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-15-multicorn_3.2-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-multicorn postgresql-15-multicorn_3.2-1PGSTY~trixie_amd64.deb pigsty 3.2 84.3KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-15-multicorn_3.2-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-multicorn postgresql-15-multicorn_3.2-1PGSTY~trixie_arm64.deb pigsty 3.2 82.5KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-15-multicorn_3.2-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-multicorn postgresql-15-multicorn_3.2-1PGSTY~jammy_amd64.deb pigsty 3.2 108.9KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-15-multicorn_3.2-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-multicorn postgresql-15-multicorn_3.2-1PGSTY~jammy_arm64.deb pigsty 3.2 107.7KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-15-multicorn_3.2-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-multicorn postgresql-15-multicorn_3.2-1PGSTY~noble_amd64.deb pigsty 3.2 88.2KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/multicorn/postgresql-15-multicorn_3.2-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-multicorn postgresql-15-multicorn_3.2-1PGSTY~noble_arm64.deb pigsty 3.2 87.6KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/multicorn/postgresql-15-multicorn_3.2-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-multicorn postgresql-15-multicorn_3.2-1PGSTY~resolute_amd64.deb pigsty 3.2 87.6KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-15-multicorn_3.2-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-multicorn postgresql-15-multicorn_3.2-1PGSTY~resolute_arm64.deb pigsty 3.2 86.0KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-15-multicorn_3.2-1PGSTY~resolute_arm64.deb
+@ d12.x86_64 15 postgresql-15-multicorn postgresql-15-multicorn_3.2-2PGSTY~bookworm_amd64.deb pigsty 3.2 83.6KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-15-multicorn_3.2-2PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-multicorn postgresql-15-multicorn_3.2-2PGSTY~bookworm_arm64.deb pigsty 3.2 81.5KiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-15-multicorn_3.2-2PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-multicorn postgresql-15-multicorn_3.2-2PGSTY~trixie_amd64.deb pigsty 3.2 84.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-15-multicorn_3.2-2PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-multicorn postgresql-15-multicorn_3.2-2PGSTY~trixie_arm64.deb pigsty 3.2 82.7KiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-15-multicorn_3.2-2PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-multicorn postgresql-15-multicorn_3.2-2PGSTY~jammy_amd64.deb pigsty 3.2 109.4KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-15-multicorn_3.2-2PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-multicorn postgresql-15-multicorn_3.2-2PGSTY~jammy_arm64.deb pigsty 3.2 108.2KiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-15-multicorn_3.2-2PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-multicorn postgresql-15-multicorn_3.2-2PGSTY~noble_amd64.deb pigsty 3.2 88.4KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/multicorn/postgresql-15-multicorn_3.2-2PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-multicorn postgresql-15-multicorn_3.2-2PGSTY~noble_arm64.deb pigsty 3.2 87.9KiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/m/multicorn/postgresql-15-multicorn_3.2-2PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-multicorn postgresql-15-multicorn_3.2-2PGSTY~resolute_amd64.deb pigsty 3.2 87.8KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-15-multicorn_3.2-2PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-multicorn postgresql-15-multicorn_3.2-2PGSTY~resolute_arm64.deb pigsty 3.2 86.3KiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-15-multicorn_3.2-2PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建
@@ -318,14 +321,15 @@ apt install -y postgresql-15-multicorn   # PG 15
 CREATE EXTENSION "multicorn";
 ```
 
-
-
-
 ## 用法
 
-来源：[README](https://github.com/pgsql-io/multicorn2/blob/v3.2/README.md)、[CHANGELOG](https://github.com/pgsql-io/multicorn2/blob/v3.2/CHANGELOG)
+来源：
 
-Multicorn2 允许您用 Python 编写外部数据包装器。您需要实现一个继承自 `multicorn.ForeignDataWrapper` 的 Python 类，Multicorn 负责将其桥接到 PostgreSQL 的 FDW 接口。版本 3.2 已使用 PostgreSQL 14-18 和 Python 3.9-3.13 测试，不过上游建议近期待发行版兼容性优先使用 Python 3.10-3.12。
+- [README.md](https://github.com/ShaheedHaque/multicorn2/blob/91d26f01a3ab6da47770fe1a530d184e7ebe11ee/README.md)
+- [multicorn.control](https://github.com/ShaheedHaque/multicorn2/blob/91d26f01a3ab6da47770fe1a530d184e7ebe11ee/multicorn.control)
+- [CHANGELOG](https://github.com/ShaheedHaque/multicorn2/blob/91d26f01a3ab6da47770fe1a530d184e7ebe11ee/CHANGELOG)
+
+`multicorn` 3.2 通过继承 `multicorn.ForeignDataWrapper` 的 Python 类访问外部数据。在 Debian 和 Ubuntu 上，请配套安装同版的 `python3-multicorn`。上方链接指向保留 3.2 原始源码的分叉提交 `91d26f01`，尚无官方迁移确认。
 
 ### 定义 Python FDW 类
 
@@ -341,20 +345,8 @@ class MyFDW(ForeignDataWrapper):
         self.columns = columns
 
     def execute(self, quals, columns):
-        """以字典形式返回行。quals 包含 WHERE 下推信息。"""
+        """Yield rows as dictionaries. quals contains WHERE pushdown info."""
         yield {"id": 1, "name": "example"}
-
-    def insert(self, new_values):
-        """处理 INSERT 操作。"""
-        pass
-
-    def update(self, old_values, new_values):
-        """处理 UPDATE 操作。"""
-        pass
-
-    def delete(self, old_values):
-        """处理 DELETE 操作。"""
-        pass
 ```
 
 ### 创建服务器和外部表
@@ -407,8 +399,8 @@ OPTIONS (
 
 ### 版本说明
 
-Multicorn 3.2 增加基本 OFFSET/LIMIT pushdown 和 LDAP paging support，并修复 LDAP right-parenthesis escaping。上游 3.1 增加 PostgreSQL 18 和 Python 3.13 支持，同时停止支持 PostgreSQL 14 之前的版本。
+Multicorn 3.2 支持基本的 OFFSET/LIMIT 下推和 LDAP 分页，并修复 LDAP 右括号转义问题。上游 3.1 增加 PostgreSQL 18 和 Python 3.13 支持，同时停止支持 PostgreSQL 14 之前的版本。
 
 ### 注意事项
 
-由于 CPython 限制，Multicorn2 和 PL/Python 在 Python 3.12 上不能在同一个 PostgreSQL 数据库中共存。它们可以安装在同一系统上，但避免在同一个数据库里同时启用。
+上游提示 Python 3.12 下与 PL/Python 混用有兼容风险。PostgreSQL 19 的 PGSTY DEB 修订版 `3.2-2PGSTY` 修复了 Python 初始化问题，两种加载顺序均通过测试。PostgreSQL 15–18 建议分会话使用。实测 PostgreSQL 15 在查询外表后调用 PL/Python 会导致后端进程中止。PostgreSQL 19 的 RPM 环境尚未验证两种顺序，也建议分会话使用。
