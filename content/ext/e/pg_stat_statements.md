@@ -49,6 +49,16 @@ weight: 6990
 
 > **提示**：这是 PostgreSQL 内核自带的 contrib 扩展
 
+
+**预加载配置**：
+
+```ini
+shared_preload_libraries = 'pg_stat_statements'
+```
+
+
+**创建扩展**：
+
 ```sql
 CREATE EXTENSION "pg_stat_statements";
 ```

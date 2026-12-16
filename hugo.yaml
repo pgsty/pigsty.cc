@@ -674,11 +674,11 @@ cascade:
 #=======================================#
 params:
   # metadata
-  description: 'Pigsty 是开源免费的 PostgreSQL 数据库发行版，提供本地优先的 RDS，以及开箱即用的监控、管控、IaC、高可用，以及 632 个已打包 PG 扩展与 12 种内核及方案'
+  description: 'Pigsty 是开源免费的 PostgreSQL 数据库发行版，提供本地优先的 RDS，以及开箱即用的监控、管控、IaC、高可用，以及 637 个已打包 PG 扩展与 12 种内核及方案'
   version: v4.7.0           # 安装命令、下载文件及软件版本元数据使用完整发布号。
   docs_version: v4.7        # 文档按 vX.Y 系列编写。
   pg_version: '18.7'        # PostgreSQL 最新小版本，正文用 {{< param pg_version >}}
-  pgext_count: 632          # pgsty/pgext v1.10.0
+  pgext_count: 637          # pgsty/pgext v1.11.2
   pg_kernel_count: 12      # 首页展示的 PostgreSQL 内核分支及 Supabase、DocumentDB 方案
   # 仪表盘与规则统计口径见 /docs/concept/monitor/。
   dashboard_count: 68

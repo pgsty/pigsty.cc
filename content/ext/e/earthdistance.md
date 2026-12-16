@@ -45,8 +45,11 @@ weight: 1690
 
 > **提示**：这是 PostgreSQL 内核自带的 contrib 扩展
 
+
+**创建扩展**：
+
 ```sql
-CREATE EXTENSION "earthdistance";
+CREATE EXTENSION "earthdistance" CASCADE;  -- 依赖: cube
 ```
 
 

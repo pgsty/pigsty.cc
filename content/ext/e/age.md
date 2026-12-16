@@ -1,7 +1,7 @@
 ---
 title: "age"
 linkTitle: "age"
-description: "Apache AGE，图数据库扩展 （Deb可用）"
+description: "Apache AGE 图数据库扩展"
 weight: 2600
 ---
 
@@ -358,9 +358,6 @@ shared_preload_libraries = 'age'
 ```sql
 CREATE EXTENSION "age";
 ```
-
-
-
 
 ## 用法
 

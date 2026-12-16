@@ -45,6 +45,7 @@ weight: 5950
 
 > **提示**：这是 PostgreSQL 内核自带的 contrib 扩展
 
+> 此扩展不需要执行 `CREATE EXTENSION` 语句
 
 
 

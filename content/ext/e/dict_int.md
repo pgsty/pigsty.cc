@@ -45,6 +45,9 @@ weight: 4980
 
 > **提示**：这是 PostgreSQL 内核自带的 contrib 扩展
 
+
+**创建扩展**：
+
 ```sql
 CREATE EXTENSION "dict_int";
 ```

@@ -309,11 +309,7 @@ apt install -y postgresql-15-mobilitydb   # PG 15
 ```
 
 
-**预加载配置**：
-
-```ini
-shared_preload_libraries = 'postgis-3'
-```
+请按用法说明显式加载或启用此扩展。具体配置和重启要求见扩展文档。
 
 
 **创建扩展**：

@@ -48,8 +48,11 @@ weight: 3293
 
 > **提示**：这是 PostgreSQL 内核自带的 contrib 扩展
 
+
+**创建扩展**：
+
 ```sql
-CREATE EXTENSION "hstore_plpython3u";
+CREATE EXTENSION "hstore_plpython3u" CASCADE;  -- 依赖: hstore, plpython3u
 ```
 
 

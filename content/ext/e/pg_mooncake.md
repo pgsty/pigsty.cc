@@ -1,7 +1,7 @@
 ---
 title: "pg_mooncake"
 linkTitle: "pg_mooncake"
-description: "PostgreSQL列式存储表"
+description: "为 PostgreSQL 表创建只读列存镜像"
 weight: 2440
 ---
 
@@ -11,10 +11,10 @@ weight: 2440
     <div class="ext-card__title">pgsty/pg_mooncake</div>
     <div class="ext-card__desc">https://github.com/pgsty/pg_mooncake</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_mooncake-0.3.4-source.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_mooncake-0.3.5-source.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">pg_mooncake-0.3.4-source.tar.gz</div>
-    <div class="ext-card__desc">pg_mooncake-0.3.4-source.tar.gz</div>
+    <div class="ext-card__title">pg_mooncake-0.3.5-source.tar.gz</div>
+    <div class="ext-card__desc">pg_mooncake-0.3.5-source.tar.gz</div>
   </a>
 </div>
 
@@ -25,7 +25,7 @@ weight: 2440
 
 | **扩展包名** | **版本** | **分类** | **许可证** | **语言** |
 |:---------------------------------------------------:|:-------:|:--------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|
-| [**`pg_mooncake`**](/ext/e/pg_mooncake) | `0.3.4` | <a class="ext-badge ext-badge--cate olap" href="/ext/cate/olap">OLAP</a> | <a class="ext-badge ext-badge--license mit" href="/ext/license#mit">MIT</a> | <a class="ext-badge ext-badge--lang rust" href="/ext/language#rust">Rust</a> |
+| [**`pg_mooncake`**](/ext/e/pg_mooncake) | `0.3.5` | <a class="ext-badge ext-badge--cate olap" href="/ext/cate/olap">OLAP</a> | <a class="ext-badge ext-badge--license mit" href="/ext/license#mit">MIT</a> | <a class="ext-badge ext-badge--lang rust" href="/ext/language#rust">Rust</a> |
 {.ext-table .wide .expand}
 
 |  ID   | **扩展名** | **Bin** | **Lib** | **Load** | **Create** | **Trust** | **Reloc** | **模式** |
@@ -38,16 +38,16 @@ weight: 2440
 {.ext-table .ext-table--rel}
 
 
-> Requires pg_duckdb 1.2.1+ and scanner 0.0.5 for the installed DuckDB engine.
+> Requires pg_duckdb ≥1.2.3 and scanner 0.0.6.
 
 
 ## 版本
 
 | 类型 | 仓库 | 版本 | PG 大版本 | 包名 | 依赖 |
 |:----:|:----:|:----:|:------:|:--------:|:----:|
-| [**EXT**](/ext/list#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.3.4` | {{< pgvers "19,18,17,16,15" >}} | `pg_mooncake` | `pg_duckdb` |
-| [**RPM**](/ext/rpm#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.3.4` | {{< pgvers "19,18,17,16,15" >}} | `pg_mooncake_$v` | `pg_duckdb_$v` |
-| [**DEB**](/ext/deb#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.3.4` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-mooncake` | `postgresql-$v-pg-duckdb` |
+| [**EXT**](/ext/list#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.3.5` | {{< pgvers "19,18,17,16,15" >}} | `pg_mooncake` | `pg_duckdb` |
+| [**RPM**](/ext/rpm#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.3.5` | {{< pgvers "19,18,17,16,15" >}} | `pg_mooncake_$v` | `pg_duckdb_$v` |
+| [**DEB**](/ext/deb#olap) | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `0.3.5` | {{< pgvers "19,18,17,16,15" >}} | `postgresql-$v-pg-mooncake` | `postgresql-$v-pg-duckdb` |
 {.ext-table .wide .expand}
 
 {{< pgext_matrix >}}
@@ -55,98 +55,98 @@ weight: 2440
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | el8.x86_64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
 | el8.aarch64 | N/A PIGSTY - 0 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 | AVAIL PIGSTY 0.3.0 1 |
-| el9.x86_64 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 |
-| el9.aarch64 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 |
-| el10.x86_64 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 |
-| el10.aarch64 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 |
-| d12.x86_64 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 |
-| d12.aarch64 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 |
-| d13.x86_64 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 |
-| d13.aarch64 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 |
-| u22.x86_64 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 |
-| u22.aarch64 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 |
-| u24.x86_64 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 |
-| u24.aarch64 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 |
-| u26.x86_64 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 |
-| u26.aarch64 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 | AVAIL PIGSTY 0.3.4 1 |
-@ el9.x86_64 19 pg_mooncake_19 pg_mooncake_19-0.3.4-1PGSTY.el9.x86_64.rpm pigsty 0.3.4 19.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_mooncake_19-0.3.4-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 19 pg_mooncake_19 pg_mooncake_19-0.3.4-1PGSTY.el9.aarch64.rpm pigsty 0.3.4 18.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_mooncake_19-0.3.4-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 19 pg_mooncake_19 pg_mooncake_19-0.3.4-1PGSTY.el10.x86_64.rpm pigsty 0.3.4 19.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_mooncake_19-0.3.4-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 19 pg_mooncake_19 pg_mooncake_19-0.3.4-1PGSTY.el10.aarch64.rpm pigsty 0.3.4 18.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_mooncake_19-0.3.4-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 19 postgresql-19-pg-mooncake postgresql-19-pg-mooncake_0.3.4-1PGSTY~bookworm_amd64.deb pigsty 0.3.4 13.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-mooncake/postgresql-19-pg-mooncake_0.3.4-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 19 postgresql-19-pg-mooncake postgresql-19-pg-mooncake_0.3.4-1PGSTY~bookworm_arm64.deb pigsty 0.3.4 11.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-mooncake/postgresql-19-pg-mooncake_0.3.4-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 19 postgresql-19-pg-mooncake postgresql-19-pg-mooncake_0.3.4-1PGSTY~trixie_amd64.deb pigsty 0.3.4 13.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-mooncake/postgresql-19-pg-mooncake_0.3.4-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 19 postgresql-19-pg-mooncake postgresql-19-pg-mooncake_0.3.4-1PGSTY~trixie_arm64.deb pigsty 0.3.4 11.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-mooncake/postgresql-19-pg-mooncake_0.3.4-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 19 postgresql-19-pg-mooncake postgresql-19-pg-mooncake_0.3.4-1PGSTY~jammy_amd64.deb pigsty 0.3.4 13.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-mooncake/postgresql-19-pg-mooncake_0.3.4-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 19 postgresql-19-pg-mooncake postgresql-19-pg-mooncake_0.3.4-1PGSTY~jammy_arm64.deb pigsty 0.3.4 13.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-mooncake/postgresql-19-pg-mooncake_0.3.4-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 19 postgresql-19-pg-mooncake postgresql-19-pg-mooncake_0.3.4-1PGSTY~noble_amd64.deb pigsty 0.3.4 13.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-mooncake/postgresql-19-pg-mooncake_0.3.4-1PGSTY~noble_amd64.deb
-@ u24.aarch64 19 postgresql-19-pg-mooncake postgresql-19-pg-mooncake_0.3.4-1PGSTY~noble_arm64.deb pigsty 0.3.4 13.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-mooncake/postgresql-19-pg-mooncake_0.3.4-1PGSTY~noble_arm64.deb
-@ u26.x86_64 19 postgresql-19-pg-mooncake postgresql-19-pg-mooncake_0.3.4-1PGSTY~resolute_amd64.deb pigsty 0.3.4 13.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-mooncake/postgresql-19-pg-mooncake_0.3.4-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 19 postgresql-19-pg-mooncake postgresql-19-pg-mooncake_0.3.4-1PGSTY~resolute_arm64.deb pigsty 0.3.4 13.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-mooncake/postgresql-19-pg-mooncake_0.3.4-1PGSTY~resolute_arm64.deb
+| el9.x86_64 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 |
+| el9.aarch64 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 |
+| el10.x86_64 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 |
+| el10.aarch64 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 |
+| d12.x86_64 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 |
+| d12.aarch64 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 |
+| d13.x86_64 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 |
+| d13.aarch64 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 |
+| u22.x86_64 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 |
+| u22.aarch64 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 |
+| u24.x86_64 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 |
+| u24.aarch64 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 |
+| u26.x86_64 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 |
+| u26.aarch64 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 | AVAIL PIGSTY 0.3.5 1 |
+@ el9.x86_64 19 pg_mooncake_19 pg_mooncake_19-0.3.5-1PGSTY.el9.x86_64.rpm pigsty 0.3.5 14.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_mooncake_19-0.3.5-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 19 pg_mooncake_19 pg_mooncake_19-0.3.5-1PGSTY.el9.aarch64.rpm pigsty 0.3.5 14.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_mooncake_19-0.3.5-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 19 pg_mooncake_19 pg_mooncake_19-0.3.5-1PGSTY.el10.x86_64.rpm pigsty 0.3.5 14.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_mooncake_19-0.3.5-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 19 pg_mooncake_19 pg_mooncake_19-0.3.5-1PGSTY.el10.aarch64.rpm pigsty 0.3.5 14.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_mooncake_19-0.3.5-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 19 postgresql-19-pg-mooncake postgresql-19-pg-mooncake_0.3.5-1PGSTY~bookworm_amd64.deb pigsty 0.3.5 13.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-mooncake/postgresql-19-pg-mooncake_0.3.5-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 19 postgresql-19-pg-mooncake postgresql-19-pg-mooncake_0.3.5-1PGSTY~bookworm_arm64.deb pigsty 0.3.5 11.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-mooncake/postgresql-19-pg-mooncake_0.3.5-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 19 postgresql-19-pg-mooncake postgresql-19-pg-mooncake_0.3.5-1PGSTY~trixie_amd64.deb pigsty 0.3.5 13.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-mooncake/postgresql-19-pg-mooncake_0.3.5-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 19 postgresql-19-pg-mooncake postgresql-19-pg-mooncake_0.3.5-1PGSTY~trixie_arm64.deb pigsty 0.3.5 11.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-mooncake/postgresql-19-pg-mooncake_0.3.5-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 19 postgresql-19-pg-mooncake postgresql-19-pg-mooncake_0.3.5-1PGSTY~jammy_amd64.deb pigsty 0.3.5 13.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-mooncake/postgresql-19-pg-mooncake_0.3.5-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 19 postgresql-19-pg-mooncake postgresql-19-pg-mooncake_0.3.5-1PGSTY~jammy_arm64.deb pigsty 0.3.5 13.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-mooncake/postgresql-19-pg-mooncake_0.3.5-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 19 postgresql-19-pg-mooncake postgresql-19-pg-mooncake_0.3.5-1PGSTY~noble_amd64.deb pigsty 0.3.5 13.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-mooncake/postgresql-19-pg-mooncake_0.3.5-1PGSTY~noble_amd64.deb
+@ u24.aarch64 19 postgresql-19-pg-mooncake postgresql-19-pg-mooncake_0.3.5-1PGSTY~noble_arm64.deb pigsty 0.3.5 13.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-mooncake/postgresql-19-pg-mooncake_0.3.5-1PGSTY~noble_arm64.deb
+@ u26.x86_64 19 postgresql-19-pg-mooncake postgresql-19-pg-mooncake_0.3.5-1PGSTY~resolute_amd64.deb pigsty 0.3.5 13.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-mooncake/postgresql-19-pg-mooncake_0.3.5-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 19 postgresql-19-pg-mooncake postgresql-19-pg-mooncake_0.3.5-1PGSTY~resolute_arm64.deb pigsty 0.3.5 13.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-mooncake/postgresql-19-pg-mooncake_0.3.5-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 18 pg_mooncake_18 pg_mooncake_18-0.3.0-1PGSTY.el8.x86_64.rpm pigsty 0.3.0 16.5MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_mooncake_18-0.3.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 18 pg_mooncake_18 pg_mooncake_18-0.3.0-1PGSTY.el8.aarch64.rpm pigsty 0.3.0 14.7MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_mooncake_18-0.3.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 18 pg_mooncake_18 pg_mooncake_18-0.3.4-1PGSTY.el9.x86_64.rpm pigsty 0.3.4 19.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_mooncake_18-0.3.4-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 18 pg_mooncake_18 pg_mooncake_18-0.3.4-1PGSTY.el9.aarch64.rpm pigsty 0.3.4 18.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_mooncake_18-0.3.4-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 18 pg_mooncake_18 pg_mooncake_18-0.3.4-1PGSTY.el10.x86_64.rpm pigsty 0.3.4 19.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_mooncake_18-0.3.4-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 18 pg_mooncake_18 pg_mooncake_18-0.3.4-1PGSTY.el10.aarch64.rpm pigsty 0.3.4 18.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_mooncake_18-0.3.4-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 18 postgresql-18-pg-mooncake postgresql-18-pg-mooncake_0.3.4-1PGSTY~bookworm_amd64.deb pigsty 0.3.4 13.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-mooncake/postgresql-18-pg-mooncake_0.3.4-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 18 postgresql-18-pg-mooncake postgresql-18-pg-mooncake_0.3.4-1PGSTY~bookworm_arm64.deb pigsty 0.3.4 11.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-mooncake/postgresql-18-pg-mooncake_0.3.4-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 18 postgresql-18-pg-mooncake postgresql-18-pg-mooncake_0.3.4-1PGSTY~trixie_amd64.deb pigsty 0.3.4 13.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-mooncake/postgresql-18-pg-mooncake_0.3.4-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 18 postgresql-18-pg-mooncake postgresql-18-pg-mooncake_0.3.4-1PGSTY~trixie_arm64.deb pigsty 0.3.4 11.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-mooncake/postgresql-18-pg-mooncake_0.3.4-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 18 postgresql-18-pg-mooncake postgresql-18-pg-mooncake_0.3.4-1PGSTY~jammy_amd64.deb pigsty 0.3.4 13.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-mooncake/postgresql-18-pg-mooncake_0.3.4-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 18 postgresql-18-pg-mooncake postgresql-18-pg-mooncake_0.3.4-1PGSTY~jammy_arm64.deb pigsty 0.3.4 13.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-mooncake/postgresql-18-pg-mooncake_0.3.4-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 18 postgresql-18-pg-mooncake postgresql-18-pg-mooncake_0.3.4-1PGSTY~noble_amd64.deb pigsty 0.3.4 13.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-mooncake/postgresql-18-pg-mooncake_0.3.4-1PGSTY~noble_amd64.deb
-@ u24.aarch64 18 postgresql-18-pg-mooncake postgresql-18-pg-mooncake_0.3.4-1PGSTY~noble_arm64.deb pigsty 0.3.4 13.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-mooncake/postgresql-18-pg-mooncake_0.3.4-1PGSTY~noble_arm64.deb
-@ u26.x86_64 18 postgresql-18-pg-mooncake postgresql-18-pg-mooncake_0.3.4-1PGSTY~resolute_amd64.deb pigsty 0.3.4 13.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-mooncake/postgresql-18-pg-mooncake_0.3.4-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 18 postgresql-18-pg-mooncake postgresql-18-pg-mooncake_0.3.4-1PGSTY~resolute_arm64.deb pigsty 0.3.4 13.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-mooncake/postgresql-18-pg-mooncake_0.3.4-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 18 pg_mooncake_18 pg_mooncake_18-0.3.5-1PGSTY.el9.x86_64.rpm pigsty 0.3.5 14.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_mooncake_18-0.3.5-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 18 pg_mooncake_18 pg_mooncake_18-0.3.5-1PGSTY.el9.aarch64.rpm pigsty 0.3.5 14.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_mooncake_18-0.3.5-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 18 pg_mooncake_18 pg_mooncake_18-0.3.5-1PGSTY.el10.x86_64.rpm pigsty 0.3.5 14.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_mooncake_18-0.3.5-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 18 pg_mooncake_18 pg_mooncake_18-0.3.5-1PGSTY.el10.aarch64.rpm pigsty 0.3.5 14.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_mooncake_18-0.3.5-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 18 postgresql-18-pg-mooncake postgresql-18-pg-mooncake_0.3.5-1PGSTY~bookworm_amd64.deb pigsty 0.3.5 13.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-mooncake/postgresql-18-pg-mooncake_0.3.5-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 18 postgresql-18-pg-mooncake postgresql-18-pg-mooncake_0.3.5-1PGSTY~bookworm_arm64.deb pigsty 0.3.5 11.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-mooncake/postgresql-18-pg-mooncake_0.3.5-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 18 postgresql-18-pg-mooncake postgresql-18-pg-mooncake_0.3.5-1PGSTY~trixie_amd64.deb pigsty 0.3.5 13.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-mooncake/postgresql-18-pg-mooncake_0.3.5-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 18 postgresql-18-pg-mooncake postgresql-18-pg-mooncake_0.3.5-1PGSTY~trixie_arm64.deb pigsty 0.3.5 11.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-mooncake/postgresql-18-pg-mooncake_0.3.5-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 18 postgresql-18-pg-mooncake postgresql-18-pg-mooncake_0.3.5-1PGSTY~jammy_amd64.deb pigsty 0.3.5 13.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-mooncake/postgresql-18-pg-mooncake_0.3.5-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 18 postgresql-18-pg-mooncake postgresql-18-pg-mooncake_0.3.5-1PGSTY~jammy_arm64.deb pigsty 0.3.5 13.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-mooncake/postgresql-18-pg-mooncake_0.3.5-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 18 postgresql-18-pg-mooncake postgresql-18-pg-mooncake_0.3.5-1PGSTY~noble_amd64.deb pigsty 0.3.5 13.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-mooncake/postgresql-18-pg-mooncake_0.3.5-1PGSTY~noble_amd64.deb
+@ u24.aarch64 18 postgresql-18-pg-mooncake postgresql-18-pg-mooncake_0.3.5-1PGSTY~noble_arm64.deb pigsty 0.3.5 13.2MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-mooncake/postgresql-18-pg-mooncake_0.3.5-1PGSTY~noble_arm64.deb
+@ u26.x86_64 18 postgresql-18-pg-mooncake postgresql-18-pg-mooncake_0.3.5-1PGSTY~resolute_amd64.deb pigsty 0.3.5 13.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-mooncake/postgresql-18-pg-mooncake_0.3.5-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 18 postgresql-18-pg-mooncake postgresql-18-pg-mooncake_0.3.5-1PGSTY~resolute_arm64.deb pigsty 0.3.5 13.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-mooncake/postgresql-18-pg-mooncake_0.3.5-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 17 pg_mooncake_17 pg_mooncake_17-0.3.0-1PGSTY.el8.x86_64.rpm pigsty 0.3.0 19.0MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_mooncake_17-0.3.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 17 pg_mooncake_17 pg_mooncake_17-0.3.0-1PGSTY.el8.aarch64.rpm pigsty 0.3.0 14.7MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_mooncake_17-0.3.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 17 pg_mooncake_17 pg_mooncake_17-0.3.4-1PGSTY.el9.x86_64.rpm pigsty 0.3.4 19.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_mooncake_17-0.3.4-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 17 pg_mooncake_17 pg_mooncake_17-0.3.4-1PGSTY.el9.aarch64.rpm pigsty 0.3.4 18.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_mooncake_17-0.3.4-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 17 pg_mooncake_17 pg_mooncake_17-0.3.4-1PGSTY.el10.x86_64.rpm pigsty 0.3.4 19.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_mooncake_17-0.3.4-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 17 pg_mooncake_17 pg_mooncake_17-0.3.4-1PGSTY.el10.aarch64.rpm pigsty 0.3.4 18.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_mooncake_17-0.3.4-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 17 postgresql-17-pg-mooncake postgresql-17-pg-mooncake_0.3.4-1PGSTY~bookworm_amd64.deb pigsty 0.3.4 13.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-mooncake/postgresql-17-pg-mooncake_0.3.4-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 17 postgresql-17-pg-mooncake postgresql-17-pg-mooncake_0.3.4-1PGSTY~bookworm_arm64.deb pigsty 0.3.4 11.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-mooncake/postgresql-17-pg-mooncake_0.3.4-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 17 postgresql-17-pg-mooncake postgresql-17-pg-mooncake_0.3.4-1PGSTY~trixie_amd64.deb pigsty 0.3.4 13.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-mooncake/postgresql-17-pg-mooncake_0.3.4-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 17 postgresql-17-pg-mooncake postgresql-17-pg-mooncake_0.3.4-1PGSTY~trixie_arm64.deb pigsty 0.3.4 11.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-mooncake/postgresql-17-pg-mooncake_0.3.4-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 17 postgresql-17-pg-mooncake postgresql-17-pg-mooncake_0.3.4-1PGSTY~jammy_amd64.deb pigsty 0.3.4 13.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-mooncake/postgresql-17-pg-mooncake_0.3.4-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 17 postgresql-17-pg-mooncake postgresql-17-pg-mooncake_0.3.4-1PGSTY~jammy_arm64.deb pigsty 0.3.4 13.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-mooncake/postgresql-17-pg-mooncake_0.3.4-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 17 postgresql-17-pg-mooncake postgresql-17-pg-mooncake_0.3.4-1PGSTY~noble_amd64.deb pigsty 0.3.4 13.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-mooncake/postgresql-17-pg-mooncake_0.3.4-1PGSTY~noble_amd64.deb
-@ u24.aarch64 17 postgresql-17-pg-mooncake postgresql-17-pg-mooncake_0.3.4-1PGSTY~noble_arm64.deb pigsty 0.3.4 13.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-mooncake/postgresql-17-pg-mooncake_0.3.4-1PGSTY~noble_arm64.deb
-@ u26.x86_64 17 postgresql-17-pg-mooncake postgresql-17-pg-mooncake_0.3.4-1PGSTY~resolute_amd64.deb pigsty 0.3.4 13.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-mooncake/postgresql-17-pg-mooncake_0.3.4-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 17 postgresql-17-pg-mooncake postgresql-17-pg-mooncake_0.3.4-1PGSTY~resolute_arm64.deb pigsty 0.3.4 13.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-mooncake/postgresql-17-pg-mooncake_0.3.4-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 17 pg_mooncake_17 pg_mooncake_17-0.3.5-1PGSTY.el9.x86_64.rpm pigsty 0.3.5 14.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_mooncake_17-0.3.5-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 17 pg_mooncake_17 pg_mooncake_17-0.3.5-1PGSTY.el9.aarch64.rpm pigsty 0.3.5 14.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_mooncake_17-0.3.5-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 17 pg_mooncake_17 pg_mooncake_17-0.3.5-1PGSTY.el10.x86_64.rpm pigsty 0.3.5 14.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_mooncake_17-0.3.5-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 17 pg_mooncake_17 pg_mooncake_17-0.3.5-1PGSTY.el10.aarch64.rpm pigsty 0.3.5 14.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_mooncake_17-0.3.5-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 17 postgresql-17-pg-mooncake postgresql-17-pg-mooncake_0.3.5-1PGSTY~bookworm_amd64.deb pigsty 0.3.5 13.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-mooncake/postgresql-17-pg-mooncake_0.3.5-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 17 postgresql-17-pg-mooncake postgresql-17-pg-mooncake_0.3.5-1PGSTY~bookworm_arm64.deb pigsty 0.3.5 11.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-mooncake/postgresql-17-pg-mooncake_0.3.5-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 17 postgresql-17-pg-mooncake postgresql-17-pg-mooncake_0.3.5-1PGSTY~trixie_amd64.deb pigsty 0.3.5 13.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-mooncake/postgresql-17-pg-mooncake_0.3.5-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 17 postgresql-17-pg-mooncake postgresql-17-pg-mooncake_0.3.5-1PGSTY~trixie_arm64.deb pigsty 0.3.5 11.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-mooncake/postgresql-17-pg-mooncake_0.3.5-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 17 postgresql-17-pg-mooncake postgresql-17-pg-mooncake_0.3.5-1PGSTY~jammy_amd64.deb pigsty 0.3.5 13.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-mooncake/postgresql-17-pg-mooncake_0.3.5-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 17 postgresql-17-pg-mooncake postgresql-17-pg-mooncake_0.3.5-1PGSTY~jammy_arm64.deb pigsty 0.3.5 13.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-mooncake/postgresql-17-pg-mooncake_0.3.5-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 17 postgresql-17-pg-mooncake postgresql-17-pg-mooncake_0.3.5-1PGSTY~noble_amd64.deb pigsty 0.3.5 13.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-mooncake/postgresql-17-pg-mooncake_0.3.5-1PGSTY~noble_amd64.deb
+@ u24.aarch64 17 postgresql-17-pg-mooncake postgresql-17-pg-mooncake_0.3.5-1PGSTY~noble_arm64.deb pigsty 0.3.5 13.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-mooncake/postgresql-17-pg-mooncake_0.3.5-1PGSTY~noble_arm64.deb
+@ u26.x86_64 17 postgresql-17-pg-mooncake postgresql-17-pg-mooncake_0.3.5-1PGSTY~resolute_amd64.deb pigsty 0.3.5 13.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-mooncake/postgresql-17-pg-mooncake_0.3.5-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 17 postgresql-17-pg-mooncake postgresql-17-pg-mooncake_0.3.5-1PGSTY~resolute_arm64.deb pigsty 0.3.5 13.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-mooncake/postgresql-17-pg-mooncake_0.3.5-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 16 pg_mooncake_16 pg_mooncake_16-0.3.0-1PGSTY.el8.x86_64.rpm pigsty 0.3.0 16.5MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_mooncake_16-0.3.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 16 pg_mooncake_16 pg_mooncake_16-0.3.0-1PGSTY.el8.aarch64.rpm pigsty 0.3.0 14.7MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_mooncake_16-0.3.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 16 pg_mooncake_16 pg_mooncake_16-0.3.4-1PGSTY.el9.x86_64.rpm pigsty 0.3.4 19.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_mooncake_16-0.3.4-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 16 pg_mooncake_16 pg_mooncake_16-0.3.4-1PGSTY.el9.aarch64.rpm pigsty 0.3.4 18.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_mooncake_16-0.3.4-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 16 pg_mooncake_16 pg_mooncake_16-0.3.4-1PGSTY.el10.x86_64.rpm pigsty 0.3.4 19.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_mooncake_16-0.3.4-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 16 pg_mooncake_16 pg_mooncake_16-0.3.4-1PGSTY.el10.aarch64.rpm pigsty 0.3.4 18.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_mooncake_16-0.3.4-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 16 postgresql-16-pg-mooncake postgresql-16-pg-mooncake_0.3.4-1PGSTY~bookworm_amd64.deb pigsty 0.3.4 13.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-mooncake/postgresql-16-pg-mooncake_0.3.4-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 16 postgresql-16-pg-mooncake postgresql-16-pg-mooncake_0.3.4-1PGSTY~bookworm_arm64.deb pigsty 0.3.4 11.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-mooncake/postgresql-16-pg-mooncake_0.3.4-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 16 postgresql-16-pg-mooncake postgresql-16-pg-mooncake_0.3.4-1PGSTY~trixie_amd64.deb pigsty 0.3.4 13.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-mooncake/postgresql-16-pg-mooncake_0.3.4-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 16 postgresql-16-pg-mooncake postgresql-16-pg-mooncake_0.3.4-1PGSTY~trixie_arm64.deb pigsty 0.3.4 11.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-mooncake/postgresql-16-pg-mooncake_0.3.4-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 16 postgresql-16-pg-mooncake postgresql-16-pg-mooncake_0.3.4-1PGSTY~jammy_amd64.deb pigsty 0.3.4 13.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-mooncake/postgresql-16-pg-mooncake_0.3.4-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 16 postgresql-16-pg-mooncake postgresql-16-pg-mooncake_0.3.4-1PGSTY~jammy_arm64.deb pigsty 0.3.4 13.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-mooncake/postgresql-16-pg-mooncake_0.3.4-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 16 postgresql-16-pg-mooncake postgresql-16-pg-mooncake_0.3.4-1PGSTY~noble_amd64.deb pigsty 0.3.4 13.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-mooncake/postgresql-16-pg-mooncake_0.3.4-1PGSTY~noble_amd64.deb
-@ u24.aarch64 16 postgresql-16-pg-mooncake postgresql-16-pg-mooncake_0.3.4-1PGSTY~noble_arm64.deb pigsty 0.3.4 13.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-mooncake/postgresql-16-pg-mooncake_0.3.4-1PGSTY~noble_arm64.deb
-@ u26.x86_64 16 postgresql-16-pg-mooncake postgresql-16-pg-mooncake_0.3.4-1PGSTY~resolute_amd64.deb pigsty 0.3.4 13.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-mooncake/postgresql-16-pg-mooncake_0.3.4-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 16 postgresql-16-pg-mooncake postgresql-16-pg-mooncake_0.3.4-1PGSTY~resolute_arm64.deb pigsty 0.3.4 13.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-mooncake/postgresql-16-pg-mooncake_0.3.4-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 16 pg_mooncake_16 pg_mooncake_16-0.3.5-1PGSTY.el9.x86_64.rpm pigsty 0.3.5 14.8MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_mooncake_16-0.3.5-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 16 pg_mooncake_16 pg_mooncake_16-0.3.5-1PGSTY.el9.aarch64.rpm pigsty 0.3.5 14.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_mooncake_16-0.3.5-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 16 pg_mooncake_16 pg_mooncake_16-0.3.5-1PGSTY.el10.x86_64.rpm pigsty 0.3.5 14.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_mooncake_16-0.3.5-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 16 pg_mooncake_16 pg_mooncake_16-0.3.5-1PGSTY.el10.aarch64.rpm pigsty 0.3.5 14.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_mooncake_16-0.3.5-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 16 postgresql-16-pg-mooncake postgresql-16-pg-mooncake_0.3.5-1PGSTY~bookworm_amd64.deb pigsty 0.3.5 13.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-mooncake/postgresql-16-pg-mooncake_0.3.5-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 16 postgresql-16-pg-mooncake postgresql-16-pg-mooncake_0.3.5-1PGSTY~bookworm_arm64.deb pigsty 0.3.5 11.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-mooncake/postgresql-16-pg-mooncake_0.3.5-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 16 postgresql-16-pg-mooncake postgresql-16-pg-mooncake_0.3.5-1PGSTY~trixie_amd64.deb pigsty 0.3.5 13.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-mooncake/postgresql-16-pg-mooncake_0.3.5-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 16 postgresql-16-pg-mooncake postgresql-16-pg-mooncake_0.3.5-1PGSTY~trixie_arm64.deb pigsty 0.3.5 11.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-mooncake/postgresql-16-pg-mooncake_0.3.5-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 16 postgresql-16-pg-mooncake postgresql-16-pg-mooncake_0.3.5-1PGSTY~jammy_amd64.deb pigsty 0.3.5 13.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-mooncake/postgresql-16-pg-mooncake_0.3.5-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 16 postgresql-16-pg-mooncake postgresql-16-pg-mooncake_0.3.5-1PGSTY~jammy_arm64.deb pigsty 0.3.5 13.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-mooncake/postgresql-16-pg-mooncake_0.3.5-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 16 postgresql-16-pg-mooncake postgresql-16-pg-mooncake_0.3.5-1PGSTY~noble_amd64.deb pigsty 0.3.5 13.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-mooncake/postgresql-16-pg-mooncake_0.3.5-1PGSTY~noble_amd64.deb
+@ u24.aarch64 16 postgresql-16-pg-mooncake postgresql-16-pg-mooncake_0.3.5-1PGSTY~noble_arm64.deb pigsty 0.3.5 13.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-mooncake/postgresql-16-pg-mooncake_0.3.5-1PGSTY~noble_arm64.deb
+@ u26.x86_64 16 postgresql-16-pg-mooncake postgresql-16-pg-mooncake_0.3.5-1PGSTY~resolute_amd64.deb pigsty 0.3.5 13.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-mooncake/postgresql-16-pg-mooncake_0.3.5-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 16 postgresql-16-pg-mooncake postgresql-16-pg-mooncake_0.3.5-1PGSTY~resolute_arm64.deb pigsty 0.3.5 13.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-mooncake/postgresql-16-pg-mooncake_0.3.5-1PGSTY~resolute_arm64.deb
 @ el8.x86_64 15 pg_mooncake_15 pg_mooncake_15-0.3.0-1PGSTY.el8.x86_64.rpm pigsty 0.3.0 16.5MiB https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_mooncake_15-0.3.0-1PGSTY.el8.x86_64.rpm
 @ el8.aarch64 15 pg_mooncake_15 pg_mooncake_15-0.3.0-1PGSTY.el8.aarch64.rpm pigsty 0.3.0 14.7MiB https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_mooncake_15-0.3.0-1PGSTY.el8.aarch64.rpm
-@ el9.x86_64 15 pg_mooncake_15 pg_mooncake_15-0.3.4-1PGSTY.el9.x86_64.rpm pigsty 0.3.4 19.1MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_mooncake_15-0.3.4-1PGSTY.el9.x86_64.rpm
-@ el9.aarch64 15 pg_mooncake_15 pg_mooncake_15-0.3.4-1PGSTY.el9.aarch64.rpm pigsty 0.3.4 18.1MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_mooncake_15-0.3.4-1PGSTY.el9.aarch64.rpm
-@ el10.x86_64 15 pg_mooncake_15 pg_mooncake_15-0.3.4-1PGSTY.el10.x86_64.rpm pigsty 0.3.4 19.1MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_mooncake_15-0.3.4-1PGSTY.el10.x86_64.rpm
-@ el10.aarch64 15 pg_mooncake_15 pg_mooncake_15-0.3.4-1PGSTY.el10.aarch64.rpm pigsty 0.3.4 18.1MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_mooncake_15-0.3.4-1PGSTY.el10.aarch64.rpm
-@ d12.x86_64 15 postgresql-15-pg-mooncake postgresql-15-pg-mooncake_0.3.4-1PGSTY~bookworm_amd64.deb pigsty 0.3.4 13.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-mooncake/postgresql-15-pg-mooncake_0.3.4-1PGSTY~bookworm_amd64.deb
-@ d12.aarch64 15 postgresql-15-pg-mooncake postgresql-15-pg-mooncake_0.3.4-1PGSTY~bookworm_arm64.deb pigsty 0.3.4 11.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-mooncake/postgresql-15-pg-mooncake_0.3.4-1PGSTY~bookworm_arm64.deb
-@ d13.x86_64 15 postgresql-15-pg-mooncake postgresql-15-pg-mooncake_0.3.4-1PGSTY~trixie_amd64.deb pigsty 0.3.4 13.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-mooncake/postgresql-15-pg-mooncake_0.3.4-1PGSTY~trixie_amd64.deb
-@ d13.aarch64 15 postgresql-15-pg-mooncake postgresql-15-pg-mooncake_0.3.4-1PGSTY~trixie_arm64.deb pigsty 0.3.4 11.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-mooncake/postgresql-15-pg-mooncake_0.3.4-1PGSTY~trixie_arm64.deb
-@ u22.x86_64 15 postgresql-15-pg-mooncake postgresql-15-pg-mooncake_0.3.4-1PGSTY~jammy_amd64.deb pigsty 0.3.4 13.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-mooncake/postgresql-15-pg-mooncake_0.3.4-1PGSTY~jammy_amd64.deb
-@ u22.aarch64 15 postgresql-15-pg-mooncake postgresql-15-pg-mooncake_0.3.4-1PGSTY~jammy_arm64.deb pigsty 0.3.4 13.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-mooncake/postgresql-15-pg-mooncake_0.3.4-1PGSTY~jammy_arm64.deb
-@ u24.x86_64 15 postgresql-15-pg-mooncake postgresql-15-pg-mooncake_0.3.4-1PGSTY~noble_amd64.deb pigsty 0.3.4 13.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-mooncake/postgresql-15-pg-mooncake_0.3.4-1PGSTY~noble_amd64.deb
-@ u24.aarch64 15 postgresql-15-pg-mooncake postgresql-15-pg-mooncake_0.3.4-1PGSTY~noble_arm64.deb pigsty 0.3.4 13.3MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-mooncake/postgresql-15-pg-mooncake_0.3.4-1PGSTY~noble_arm64.deb
-@ u26.x86_64 15 postgresql-15-pg-mooncake postgresql-15-pg-mooncake_0.3.4-1PGSTY~resolute_amd64.deb pigsty 0.3.4 13.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-mooncake/postgresql-15-pg-mooncake_0.3.4-1PGSTY~resolute_amd64.deb
-@ u26.aarch64 15 postgresql-15-pg-mooncake postgresql-15-pg-mooncake_0.3.4-1PGSTY~resolute_arm64.deb pigsty 0.3.4 13.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-mooncake/postgresql-15-pg-mooncake_0.3.4-1PGSTY~resolute_arm64.deb
+@ el9.x86_64 15 pg_mooncake_15 pg_mooncake_15-0.3.5-1PGSTY.el9.x86_64.rpm pigsty 0.3.5 14.7MiB https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_mooncake_15-0.3.5-1PGSTY.el9.x86_64.rpm
+@ el9.aarch64 15 pg_mooncake_15 pg_mooncake_15-0.3.5-1PGSTY.el9.aarch64.rpm pigsty 0.3.5 14.2MiB https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_mooncake_15-0.3.5-1PGSTY.el9.aarch64.rpm
+@ el10.x86_64 15 pg_mooncake_15 pg_mooncake_15-0.3.5-1PGSTY.el10.x86_64.rpm pigsty 0.3.5 14.8MiB https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_mooncake_15-0.3.5-1PGSTY.el10.x86_64.rpm
+@ el10.aarch64 15 pg_mooncake_15 pg_mooncake_15-0.3.5-1PGSTY.el10.aarch64.rpm pigsty 0.3.5 14.2MiB https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_mooncake_15-0.3.5-1PGSTY.el10.aarch64.rpm
+@ d12.x86_64 15 postgresql-15-pg-mooncake postgresql-15-pg-mooncake_0.3.5-1PGSTY~bookworm_amd64.deb pigsty 0.3.5 13.0MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-mooncake/postgresql-15-pg-mooncake_0.3.5-1PGSTY~bookworm_amd64.deb
+@ d12.aarch64 15 postgresql-15-pg-mooncake postgresql-15-pg-mooncake_0.3.5-1PGSTY~bookworm_arm64.deb pigsty 0.3.5 11.3MiB https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-mooncake/postgresql-15-pg-mooncake_0.3.5-1PGSTY~bookworm_arm64.deb
+@ d13.x86_64 15 postgresql-15-pg-mooncake postgresql-15-pg-mooncake_0.3.5-1PGSTY~trixie_amd64.deb pigsty 0.3.5 13.0MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-mooncake/postgresql-15-pg-mooncake_0.3.5-1PGSTY~trixie_amd64.deb
+@ d13.aarch64 15 postgresql-15-pg-mooncake postgresql-15-pg-mooncake_0.3.5-1PGSTY~trixie_arm64.deb pigsty 0.3.5 11.3MiB https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-mooncake/postgresql-15-pg-mooncake_0.3.5-1PGSTY~trixie_arm64.deb
+@ u22.x86_64 15 postgresql-15-pg-mooncake postgresql-15-pg-mooncake_0.3.5-1PGSTY~jammy_amd64.deb pigsty 0.3.5 13.9MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-mooncake/postgresql-15-pg-mooncake_0.3.5-1PGSTY~jammy_amd64.deb
+@ u22.aarch64 15 postgresql-15-pg-mooncake postgresql-15-pg-mooncake_0.3.5-1PGSTY~jammy_arm64.deb pigsty 0.3.5 13.3MiB https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-mooncake/postgresql-15-pg-mooncake_0.3.5-1PGSTY~jammy_arm64.deb
+@ u24.x86_64 15 postgresql-15-pg-mooncake postgresql-15-pg-mooncake_0.3.5-1PGSTY~noble_amd64.deb pigsty 0.3.5 13.9MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-mooncake/postgresql-15-pg-mooncake_0.3.5-1PGSTY~noble_amd64.deb
+@ u24.aarch64 15 postgresql-15-pg-mooncake postgresql-15-pg-mooncake_0.3.5-1PGSTY~noble_arm64.deb pigsty 0.3.5 13.4MiB https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-mooncake/postgresql-15-pg-mooncake_0.3.5-1PGSTY~noble_arm64.deb
+@ u26.x86_64 15 postgresql-15-pg-mooncake postgresql-15-pg-mooncake_0.3.5-1PGSTY~resolute_amd64.deb pigsty 0.3.5 13.9MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-mooncake/postgresql-15-pg-mooncake_0.3.5-1PGSTY~resolute_amd64.deb
+@ u26.aarch64 15 postgresql-15-pg-mooncake postgresql-15-pg-mooncake_0.3.5-1PGSTY~resolute_arm64.deb pigsty 0.3.5 13.2MiB https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-mooncake/postgresql-15-pg-mooncake_0.3.5-1PGSTY~resolute_arm64.deb
 {{< /pgext_matrix >}}
 
 ## 构建

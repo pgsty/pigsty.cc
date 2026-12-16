@@ -48,6 +48,9 @@ weight: 6950
 
 > **提示**：这是 PostgreSQL 内核自带的 contrib 扩展
 
+
+**创建扩展**：
+
 ```sql
 CREATE EXTENSION "pg_freespacemap";
 ```
