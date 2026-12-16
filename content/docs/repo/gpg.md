@@ -61,7 +61,7 @@ curl -fsSL https://repo.pigsty.cc/key | sudo gpg --dearmor -o /etc/apt/keyrings/
 
 ## GitHub 发布资产验证
 
-从 [**GitHub 发布列表**](https://github.com/pgsty/pigsty/releases) 选择 v4.7.0。下载所需文件，核对发布页列出的 SHA-256。源码包与离线包各有独立摘要。如果附件提供同名的 `.asc` 签名，请下载签名并使用 Pigsty 的 GPG 公钥验证。以下命令以源码包为例。
+在 [**GitHub 发布列表**](https://github.com/pgsty/pigsty/releases) 中找到与下载文件对应的版本，核对发布页列出的 SHA-256。若该版本的校验清单尚未公布，请等待清单发布后再验证。源码包与离线包各有独立摘要。如果附件提供同名的 `.asc` 签名，请下载签名并使用 Pigsty 的 GPG 公钥验证。以下命令以源码包为例。
 
 ```bash
 curl -fsSLo pigsty-release-key.asc https://repo.pigsty.cc/key

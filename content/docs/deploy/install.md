@@ -15,7 +15,7 @@ categories: [教程]
 ## 摘要
 
 > [!NOTE] v4.7 版本选择
-> 下文的安装脚本和归档命令指定 `{{< param version >}}`。请先核对 [**发布列表**](https://github.com/pgsty/pigsty/releases)。发布包就绪前，可按 [**源码安装步骤**](#source-v47) 在测试环境体验 v4.7。
+> 以下命令固定安装 `{{< param version >}}`。在全新的管理节点上执行。需要手动下载归档或使用 Git 获取源码时，请参阅 [**手动安装**](#source-v47)。已有部署请先阅读 [**升级说明**](/docs/about/release/#v470-upgrade)。
 
 [**准备**](/docs/deploy/prepare) [**几台**](/docs/deploy/planning) 具有 [**SSH 权限**](/docs/deploy/admin#ssh) 的 [**节点**](/docs/deploy/prepare#节点)，
 安装 [**兼容的 Linux 系统**](/docs/ref/linux/)，使用具有免密 [**`ssh`**](/docs/deploy/admin#ssh) 和 [**`sudo`**](/docs/deploy/admin#sudo) 权限的 [**管理用户**](/docs/deploy/admin) 执行：
@@ -88,16 +88,7 @@ curl -fsSL https://repo.pigsty.io/get | bash -s {{< param version >}}
 
 以下方式任选一种，适用于全新的管理节点。请先确认 `~/pigsty` 目录不存在，避免覆盖已有的清单、证书和密钥。
 
-**体验开发版**。在隔离的测试环境中，可以从 Git 获取 `main` 分支。在运行 `bootstrap` 前核对版本，并记录此次使用的提交。分支会继续更新，实际功能以检出的代码为准。
-
-```bash
-git clone --branch main https://github.com/pgsty/pigsty.git ~/pigsty
-cd ~/pigsty
-git rev-parse HEAD
-grep '^PIGSTY_VERSION=' bootstrap
-```
-
-**安装正式版**。确认 [**发布列表**](https://github.com/pgsty/pigsty/releases) 中已有目标版本和源码包，下载并核对 [**发布资产摘要**](/docs/repo/gpg/#github-发布资产验证) 后再解压。
+**下载源码包**。解压前请核对 [**发布资产摘要**](/docs/repo/gpg/#github-发布资产验证)。
 
 ```bash
 cd ~
@@ -106,11 +97,12 @@ tar -xzf pigsty-{{< param version >}}.tgz
 cd pigsty
 ```
 
-需要 Git 工作树时，先在 [**发布列表**](https://github.com/pgsty/pigsty/releases) 核对版本标签，再按标签克隆。
+需要 Git 工作树时，克隆仓库后检出 [**v4.7.0 对应的提交**](https://github.com/pgsty/pigsty/commit/aa5d4ca0907b5b9a3a083459e3e0f953901506f2)。
 
 ```bash
-git clone --branch {{< param version >}} https://github.com/pgsty/pigsty.git ~/pigsty
+git clone https://github.com/pgsty/pigsty.git ~/pigsty
 cd ~/pigsty
+git checkout --detach aa5d4ca0907b5b9a3a083459e3e0f953901506f2
 ```
 
 在源码目录执行 [**`bootstrap`**](/docs/setup/offline#bootstrap) 脚本，安装 Ansible 等部署依赖，您也可以 [**自行安装**](/docs/setup/playbook#安装-ansible)。

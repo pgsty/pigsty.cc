@@ -21,9 +21,11 @@ Pigsty 旨在运行于原生 Linux 系统上，但也可以在带有 systemd 的
 
 [**Makefile**](https://github.com/pgsty/pigsty/blob/main/docker/Makefile) 和 [**Dockerfile**](https://github.com/pgsty/pigsty/blob/main/docker/Dockerfile) 的 `PIG_VERSION` 均默认为 `1.13.0`。构建时按目标架构下载 PIG 的 DEB 发行包与 `checksums.txt`，通过 SHA-256 校验后再从本地文件安装。
 
+如需使用 [**PIG 1.14.1**](https://pig.pgsty.com/zh/release/pig-1.14.1/) 构建镜像，请像下例一样显式设置 `PIG_VERSION`。
+
 ```bash
 cd ~/pigsty/docker
-make build
+make build PIG_VERSION=1.14.1
 make launch
 ```
 

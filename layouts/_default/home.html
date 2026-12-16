@@ -170,7 +170,7 @@
               <i class="fas fa-copy"></i>
             </button>
           </div>
-          <p class="anim" style="--d:4"><small>此命令适用于 {{ .Site.Params.version }} 发布包。发布前请<a class="hero-sub-link" href="/docs/deploy/install/#source-v47">从源码安装开发版</a>。</small></p>
+          <p class="anim" style="--d:4"><small>默认安装 PostgreSQL 18。<a class="hero-sub-link" href="/docs/about/release/#v470">查看 {{ .Site.Params.version }} 发布注记</a></small></p>
         </div>
 
         <div class="hero-board anim" style="--d:2">
@@ -358,7 +358,7 @@
       <div class="section-head" data-reveal>
         <p class="section-eyebrow"><span class="silkscreen">SOCKETS · 内核与扩展</span><span class="eyebrow-trace" aria-hidden="true"></span></p>
         <h2 class="section-title">{{ .Site.Params.pg_kernel_count }} 种内核与方案，{{ .Site.Params.pgext_count }} 扩展插件</h2>
-        <p class="section-subtitle">PGEXT 1.11.0 共收录 {{ lang.FormatNumberCustom 0 (len hugo.Data.pgext.extension) }} 个扩展，其中 {{ .Site.Params.pgext_count }} 个已打包。除下列分支和方案外，还可用 <a href="/docs/pgsql/kernel/citus/">Citus</a> 水平分片。</p>
+        <p class="section-subtitle">PGEXT 1.11.2 共收录 {{ lang.FormatNumberCustom 0 (len hugo.Data.pgext.extension) }} 个扩展，其中 {{ .Site.Params.pgext_count }} 个已打包。除下列分支和方案外，还可用 <a href="/docs/pgsql/kernel/citus/">Citus</a> 水平分片。</p>
       </div>
 
       {{ partial "landing/pgext-stats.html" . }}
@@ -1066,7 +1066,7 @@
       <div class="section-head" data-reveal>
         <p class="section-eyebrow"><span class="silkscreen">GET STARTED · 快速开始</span><span class="eyebrow-trace" aria-hidden="true"></span></p>
         <h2 class="section-title">轻松交付，立等可取</h2>
-        <p class="section-subtitle">下列命令适用于 {{ .Site.Params.version }} 发布包。发布前请按<a href="/docs/deploy/install/#source-v47">源码安装步骤</a>体验开发版。</p>
+        <p class="section-subtitle">下列命令安装 {{ .Site.Params.version }}。已有部署请先阅读<a href="/docs/about/release/#v470-upgrade">升级说明</a>。</p>
       </div>
 
       <div class="steps-rail" data-reveal>

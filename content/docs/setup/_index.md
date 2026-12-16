@@ -31,7 +31,7 @@ Pigsty 提供了开箱即用的 [**Vagrant**](/docs/deploy/vagrant/) 模板与 [
 ## 快速开始
 
 > [!NOTE] v4.7 版本选择
-> 下文的安装脚本和归档命令指定 `{{< param version >}}`。请先核对 [**发布列表**](https://github.com/pgsty/pigsty/releases)。发布包就绪前，可按 [**源码安装步骤**](/docs/deploy/install/#source-v47) 在测试环境体验 v4.7。
+> 以下命令固定安装 `{{< param version >}}`。在全新的管理节点上执行。需要手动下载归档或按标签克隆时，请参阅 [**手动安装**](/docs/deploy/install/#source-v47)。已有部署请先阅读 [**升级说明**](/docs/about/release/#v470-upgrade)。
 
 [**准备**](/docs/deploy/prepare) 一台具有 [**SSH 权限**](/docs/deploy/admin#ssh) 的 [**节点**](/docs/deploy/prepare#节点)，
 安装 [**兼容的 Linux 系统**](/docs/ref/linux/)，使用具有免密 [**`ssh`**](/docs/deploy/admin#ssh) 和 [**`sudo`**](/docs/deploy/admin#sudo) 权限的 [**管理用户**](/docs/deploy/admin) 执行：

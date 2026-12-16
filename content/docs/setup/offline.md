@@ -43,6 +43,8 @@ Pigsty 默认从互联网上游 [**安装**](/docs/setup/install/) 所需软件�
 
 v4.7.0 的离线构建清单覆盖七种 Linux 系统，每种系统有两种 CPU 架构。用 `uname -m` 查看架构，用 `/etc/os-release` 确认系统小版本。下表中的平台代码可直接传给 `bin/get-pkg -o`。
 
+这批离线包以 PostgreSQL 18.7 为基线，包含 PIG 1.12.2、PG Exporter 1.7.2 和 lego 5.9.0。联网安装从所选仓库解析版本。EL8 支持在线安装原生 PG15–18，本批未提供 EL8 离线包。
+
 | 目标系统 | x86_64 | aarch64 |
 |:---|:---|:---|
 | Rocky Linux 9 | `el9.x86_64` | `el9.aarch64` |
@@ -53,9 +55,9 @@ v4.7.0 的离线构建清单覆盖七种 Linux 系统，每种系统有两种 CP
 | Ubuntu 24.04 | `u24.x86_64` | `u24.aarch64` |
 | Ubuntu 26.04 | `u26.x86_64` | `u26.aarch64` |
 
-在联网节点上打开 [**GitHub 发布列表**](https://github.com/pgsty/pigsty/releases)，选择 v4.7.0，核对所需平台的附件及制包时的系统小版本。若尚无匹配的发布附件，可在相同系统小版本和架构上 [**制作离线包**](#制作离线软件包)。同一 EL 大版本下，OpenSSL 等系统库的依赖也可能随小版本变化。
+在联网节点上打开 [**GitHub 发布列表**](https://github.com/pgsty/pigsty/releases)，确认是否有适用于目标平台的 v4.7.0 附件，并核对制包时的系统小版本。若尚无匹配的发布附件，可在相同系统小版本和架构上 [**制作离线包**](#制作离线软件包)。同一 EL 大版本下，OpenSSL 等系统库的依赖也可能随小版本变化。
 
-发布附件就绪后，可在 Pigsty 源码目录中运行以下示例，下载 Rocky Linux 9 x86_64 的离线包。省略 `-o` 可自动识别当前平台。
+确认附件可用后，在联网节点的 Pigsty 源码目录中运行以下命令，下载 Rocky Linux 9 x86_64 的离线包。省略 `-o` 可自动识别当前平台。
 
 ```bash
 bin/get-pkg -v {{< param version >}} -o el9.x86_64 -p /var/tmp/pkg.tgz

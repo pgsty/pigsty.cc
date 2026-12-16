@@ -6,11 +6,11 @@ icon: fa-solid fa-clipboard-list
 categories: [参考]
 ---
 
-本页记录 [**Pigsty v4.7.0**](#v470) 的功能、升级步骤及验证结果。
+本页记录 Pigsty 各版本的功能、软件包更新与升级说明。[**v4.7.0 源码**](#v470) 已可下载，离线包请查阅 [**GitHub 发布列表**](https://github.com/pgsty/pigsty/releases)。
 
 |      版本       |  发布日期  | 摘要                                                                     |                                         发布页面                                          |
 |:---------------:|:----------:|--------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------:|
-| [v4.7.0](#v470) | 开发中 | Mimus 19、PG19 稳定仓库、636 个已打包扩展、PIG 1.13.0、VAULT 正式版、分阶段 PITR、lego 门户证书、SSH 互信默认关闭 | [发布资产](https://github.com/pgsty/pigsty/releases) |
+| [v4.7.0](#v470) | 2026-12-16 | PG19 稳定，Mimus 内核，637 扩展，VAULT 模块，安全加固 | [源码](https://github.com/pgsty/pigsty/tree/aa5d4ca0907b5b9a3a083459e3e0f953901506f2) |
 | [v4.6.0](#v460) | 2026-11-13 | VAULT 密钥管理、MySQL 8.4 重构、PG 18.7、625 个扩展与基础设施升级        |               [v4.6.0](https://github.com/pgsty/pigsty/releases/tag/v4.6.0)               |
 | [v4.5.0](#v450) | 2026-08-15 | Silo、Kafka、MySQL、Valkey、575 个扩展与安全编排改进                     |               [v4.5.0](https://github.com/pgsty/pigsty/releases/tag/v4.5.0)               |
 | [v4.4.0](#v440) | 2026-07-10 | PG 19 beta 支持，531 个扩展，内核更新与 Pig CLI 改进                     |               [v4.4.0](https://github.com/pgsty/pigsty/releases/tag/v4.4.0)               |
@@ -76,280 +76,870 @@ categories: [参考]
 
 ------
 
-## v4.7.0（开发版） {#v470}
+## v4.7.0 {#v470}
 
-Pigsty **v4.7.0 开发版** 默认安装 **PostgreSQL 18.7**（清单指定大版本，小版本由软件仓库提供），将 **PG19** 纳入稳定仓库并同步退役原生 PG14 仓库与包组，加入 **Mimus 19** 后，除原生 PostgreSQL 外共提供 [**13 种内核与方案**](/docs/pgsql/kernel/)，包括 10 个内核分支及 Supabase、Citus、DocumentDB 三种方案。扩展目录收录 **636** 个已打包扩展。本版本同时将基于 OpenBao 的 **VAULT** 模块升格为正式支持，定型 **Kafka 4.4** 动态 KRaft 编排，实现目标核验的分阶段 PITR 与并行从库重入，切换公网门户证书至 **lego v5+**，并默认关闭节点管理员之间的 SSH 互信。
+Pigsty **v4.7.0**（2026-12-16）将 **PostgreSQL 19** 纳入稳定仓库。新集群仍默认安装 **PostgreSQL 18**，本次发布基线为 **18.7**。要使用 PG19，可直接选用 [**`pg19` 模板**](/docs/conf/pg19/)。已有集群升级 Pigsty 时，请在清单中保留原来的 `pg_version`。
 
-截至 2026 年 12 月 14 日，开发提交 `fa288cc07` 相比 `v4.6.0` 增加 **195 个提交**（其中 174 个非合并提交），两个版本之间有 **569 个文件** 发生变化。下文的配置、参数与监控统计以该提交为准。
+[**发布博客**](/blog/pigsty/v4.7/) · [**安装指南**](/docs/deploy/install/) · [**源码比较**](https://github.com/pgsty/pigsty/compare/v4.6.0...aa5d4ca0907b5b9a3a083459e3e0f953901506f2) · [**English**](https://pigsty.io/docs/about/release/#v470)
 
-[**安装指南**](/docs/deploy/install/) · [**版本亮点**](#v470-highlights) · [**参数与模板变更**](#v470-params) · [**升级注意事项**](#v470-upgrade) · [**English**](https://pigsty.io/docs/about/release/#v470)
+[**版本亮点**](#v470-highlights) · [**参数与模板**](#v470-params) · [**升级说明**](#v470-upgrade) · [**已知限制**](#v470-limits) · [**部署验证**](#v470-validation) · [**PGSQL 软件包**](#v470-pgsql-packages) · [**INFRA 软件包**](#v470-infra-packages)
 
-### 版本亮点 {#v470-highlights}
+**版本亮点**
+{#v470-highlights}
 
-- **PG19 稳定仓库与 13 种内核及方案** 原生 PostgreSQL 在 EL9/10、Debian 12/13、Ubuntu 22/24/26 上全面支持 PG15–19（EL8 支持 PG15–18），退役原生 PG14 仓库与包组。新增 [**Mimus 19**](/docs/pgsql/kernel/mimus/) （`fork/mimus`），IvorySQL 6.0、OpenHalo 19 与 Percona TDE 19.0.1 模板默认切至 PG19，pgEdge 补齐 PG19（Spock 5.0.15），PolarDB 升至 `17.12.1.0`。
-- **636 个已打包扩展与 PIG 1.13.0**。扩展目录较 v4.6.0（625 项）净增 11 项，非 contrib 独立包族增至 **465** 个。对比 PIG 1.11.0 与 1.13.0 随附的目录，118 个既有扩展更新了版本，包括 `pgvector 1.0.0`、`Citus 15.0.0`、`TimescaleDB 2.32.3`、`DocumentDB 1.2`、`VectorChord 1.5.0`、`pg_lake 3.7`、`pg_search 0.28.0`。其中 `pg_lake` 的 RPM 和 DEB 软件包版本为 `3.7.4`。容器默认构建改为下载并校验 **PIG 1.13.0** 的 SHA-256 发行包。
-- **分阶段 PITR、TLS 加固与置备修正：** `pgsql-pitr.yml` 锁定备份集与目标时间线并校验恢复达成，支持从库 `preserve` / `delta` / `basebackup` 并行重入；新增 PG18+ 混合后量子密钥交换 [`pg_ssl_groups`](/docs/pgsql/param/#pg_ssl_groups) 与扩展证书 [`pg_sans`](/docs/pgsql/param/#pg_sans) ；逻辑解码预授权插件由 3 项扩至 12 项；角色置备原子化，PgBouncer 加锁原子写入并收紧权限，Mimus 和 Percona TDE 支持加密 WAL 的归档与恢复，共享备份仓库为从库配置 `archive-get`。
-- **VAULT 正式支持与 Kafka 4.4 定型：** VAULT 移出 Beta，直接监听 `0.0.0.0:8200` 并采用 `Type=notify`，管理令牌经 tmpfs 隔离传递，退出与整群删除前强制检查解封密钥和快照；Kafka 4.4 将扩容与滚动重启合并为单节点门禁流程，支持 `kafka_restart=true` 与有效 `minISR` 预检。
-- **lego 门户证书与安全默认收紧：** 用 **lego v5+** 替代 Certbot 签发公网门户 HTTP-01 证书（`acme_sign` / `acme_curve` / `acme_options`）；[`node_admin_ssh_exchange`](/docs/node/param/#node_admin_ssh_exchange) 默认改为 `false`，新建 SSH 密钥改用 ECDSA P-384；[`grafana_anon_enabled`](/docs/infra/param/#grafana_anon_enabled) 支持开关匿名访问（`ha/safe` 默认关闭）；EL10+ Docker 默认使用 `nftables`。
-- **监控与 PG Exporter 1.8.0。** 更新全部 68 套 Grafana 仪表盘和 9 份 Victoria 规则文件中的 8 份，现有 **791 条记录规则**、**81 条告警**。PG Exporter 更新了本地 PostgreSQL、远程 PostgreSQL 和 PgBouncer 采集配置，新增备库断流告警。修复 CMDB `pigsty.inventory` 空库、空组输出及 `pigsty.pg_instance` 继承视图。
-- **离线交付与工程校准：** 精简默认包组与单仓库 DEB 独占依赖，14 份离线包单包体积收敛至 **1.47–1.71 GiB**，校验清单全面转向 SHA-256；公共 CMDB 参数增至 **406** 项，独立配置模板增至 **54** 套，全面校准命令行包装器、顶层剧本与 32 个角色手册。
+- **PostgreSQL 19 与 Mimus。** 新增 [**Mimus 19**](/docs/pgsql/kernel/mimus/)，可在同一数据库中使用 MySQL 协议和透明加密。IvorySQL、OpenHalo 和 Percona TDE 模板默认切至 PG19，pgEdge 补齐 PG19。原生 PG14 仓库和包组退役。 [**内核与平台**](#v470-kernels)
+- **637 个已打包扩展中，563 个支持 PG19。** 与 v4.6.0 相比，新增 12 个扩展，120 个既有扩展更新了版本。重点更新包括 pgvector 1.0.0、Citus 15.0.0、TimescaleDB 2.32.3、DocumentDB 1.2 和 VectorChord 1.5.0。 [**扩展与仓库**](#v470-packages)
+- **时间点恢复。** `pgsql-pitr.yml` 锁定备份集和时间线，确认 WAL 回放到指定目标后才将主库交还 Patroni。从库可并行重新加入集群。Mimus 和 Percona TDE 支持加密 WAL 的归档与恢复。 [**数据库运维**](#v470-operations)
+- **TLS、SSH 与门户证书。** PG18+ 支持混合后量子密钥交换。新建 SSH 密钥使用 ECDSA P-384，节点管理员之间默认关闭 SSH 互信。公网门户改用 lego v5+ 签发和续期证书。 [**门户与节点**](#v470-infra)
+- **VAULT 与 Kafka。** 基于 OpenBao 的 VAULT 模块转为正式支持。Kafka 4.4 的动态 KRaft 集群在扩容和滚动重启前逐节点检查控制器多数派与副本状态。 [**模块变更**](#v470-modules)
+- **监控与告警。** 更新 68 套 Grafana 仪表盘和 8 份 Victoria 规则文件，现有 791 条记录规则和 81 条告警。PG Exporter 1.8.0 配合新增的备库断流告警，帮助区分复制中断与复制延迟。 [**监控与动态清单**](#v470-monitor)
+- **安装与离线交付。** 新增 Keycloak 单节点模板，精简默认包组。PG18 的 14 份离线包每份为 1.47–1.71 GiB，校验清单改用 SHA-256。 [**应用与离线包**](#v470-delivery)
 
-### PostgreSQL 与兼容内核 {#v470-kernels}
+**PostgreSQL 与兼容内核**
+{#v470-kernels}
+
+原生 PostgreSQL 的版本基线为 **15.20、16.16、17.12、18.7 和 19.0**。EL9/10、Debian 12/13 和 Ubuntu 22.04/24.04/26.04 支持 PG15–19，EL8 支持 PG15–18，均覆盖 x86_64 与 ARM64。清单指定大版本，实际安装的小版本由所选仓库决定。
+
+除原生 PostgreSQL 外，Pigsty 还提供 [**13 种内核与方案**](/docs/pgsql/kernel/)，包括 10 个内核分支和 Supabase、Citus、DocumentDB 三种方案。
 
 | 清单 | 默认版本 | 选择与兼容性 |
 |:---|:---|:---|
-| [**`meta`**](/docs/conf/meta/) / [**`pg19`**](/docs/conf/pg19/) | PG 18.7 / PG 19.0 | `pg19` 从稳定的 `pgsql` 仓库安装内核、PostGIS、pgvector 和 pg_repack，在 `meta` 库创建 `postgis`、`vector`。原生 PostgreSQL 维护基线覆盖 PG 15.20、16.16、17.12、18.7 与 19.0；EL8 支持 PG15–18，EL9/10、Debian 12/13、Ubuntu 22.04/24.04/26.04 支持 PG15–19（均含 x86_64 与 aarch64）。原生 PG14 仓库定义与 `pg14-*` 包组已退役。 |
-| [**`fork/mimus`**](/docs/conf/mimus/) | Mimus 19.0.1 / PG19 | 新增 `pg_mode: mimus` 与 `/usr/mimus-19` 安装目录，在 EL9/10、Debian 12/13、Ubuntu 22/24/26 上使用 `mimus` 与 `mimus-extra`（含 17 个配套扩展包）。使用内核自带 `REPACK`（默认省略 `pg_repack`），示例在同一库中启用 `pg_tde` 2.3.0 与 `pg_mysql` 1.0，MySQL 监听 `127.0.0.1:3306`。 |
-| [**`fork/ivory`**](/docs/conf/ivory/) | IvorySQL 6.0 / PG19 | 预加载 `liboracle_parser`、`ivorysql_ora`，使用内核自带的 `REPACK`，新增 `ivorysql18` / `ivorysql19` 别名。EL8 也有 IvorySQL 的 PG19 包；`-v 18` 可选 IvorySQL 5.6 和 `ivorysql-18-contrib`（已更新内置 pgvector 1.0.0、PGroonga 4.1.1 及 PostGIS 栅格安全修复）。仓库另补齐 `ivorysql-15`（2.3）、`16`（3.4）、`17`（4.6）。 |
-| [**`fork/halo`**](/docs/conf/mysql/) | OpenHalo 19.0.0 / PG19 | 从 PG14 迁至 `openhalodb-19`，安装目录改为 `/usr/halo-19`，新增 `openhalo19` / `openhalodb` 别名。模板预加载 `aux_mysql` 2.0 并在 `postgres` 库创建该扩展，MySQL 客户端通过 3306 端口连接。支持 EL9/10 和上述 DEB 平台。 |
-| [**`fork/pgtde`**](/docs/conf/pgtde/) | Percona 19.0.1 / PG19 | 支持 PG18（`18.7.1`，`pg_tde` 2.2.2）与 PG19（`19.0.1`，`pg_tde` 2.3.0），EL8 需显式选择 `-v 18`。12 月 11 日重建 `pgtde-18/19-contrib`，修复内置 PostGIS 栅格安全漏洞 `CVE-2026-144604` 与 `CVE-2026-144605`。 |
-| [**`fork/mssql`**](/docs/conf/mssql/) | Babelfish 6.2.0 / PG18 | 可选 `-v 17`（Babelfish 5.7.0 / PG17.11）。`configure` 同步修改全局与集群大版本。TDS 优先匹配的 MD5 规则限于 `mssql` 库，原有 SCRAM 规则对其他库仍优先匹配。PG19 的 `babelfish-19`（`7.0.0-alpha1`）作为预览包提供。 |
-| [**`ha/citus`**](/docs/conf/citus/) / [**`fork/mongo`**](/docs/conf/mongo/) | PG18 | Citus 模板支持 PG15–19（PG15 为 13.6.0，PG16 为 14.4.1，PG17–19 为 15.0.0），DocumentDB 后端升至 **1.2** 并支持 PG16–19，两者在 EL8 上最高 PG18。Citus HA 模板改从本地仓库安装所选大版本的包，`demo/kernel` 中的 Citus 演示升至 PG19。 |
-| [**`fork/pgedge`**](/docs/conf/pgedge/) / [**`fork/polar`**](/docs/conf/polar/) | PG18 / PolarDB 17.12 | pgEdge 全线升级至 **Spock 5.0.15**（带 LLVM JIT），覆盖 **PG15–19**（新增 `pgedge-19`）。`polardb-17` 升至 **17.12.1.0**（PG 17.12），下架旧 `polardb` 17.9.1.0；新集群对齐 16 MiB WAL 段并启用备份期 WAL 切换。OrioleDB 1.10.3（PG16–18）、AgensGraph 2.18.6.1 / 2.17.0 与 Cloudberry 2.2.0 保持可用。pgEdge 19 使用原生 `REPACK`，默认不创建 `pg_repack`。 |
-
-生成清单时，`configure` 先按操作系统与模板核对 PG 大版本，再探测 SSH 与 IP。常规 Linux 探测会拒绝原生 PG14 及 EL8 上的原生 PG19（`fork/ivory` 除外）；`-s` 跳过主机探测，仍检查模板支持范围。`fork/pgsql` 和 `fork/pgedge` 默认使用 PG18，支持 PG15–19。随着 TimescaleDB 支持 PG19，`fat`、`rich`、`docker`、`supabase`、`demo/demo` 和 `demo/saas` 也可以选择 `-v 19`。`vibe` 因依赖 Apache AGE 仍限定 PG15–18。`app/jumpserver` 要求 PG16+，`demo/kernel` 拦截 `-v` 与 EL8 默认值，移除过时的 `fork/polar` `C.UTF-8` 区域排除。`fat` 默认缓存 PG15–18 原生包组，另列 PolarDB 17 和 IvorySQL 18/19。选择 PG19 时额外缓存所需的 PG19 包。`-v`、`-x` 兼容 BSD/GNU `sed`/`awk` 和大小写代理变量，非交互 SSH 检查使用 `-n` 保留标准输入，IP 探测只选 IPv4，并支持无前缀解析 `build/*` 模板名。 [**配置生成**](/docs/concept/iac/configure/) · [**清单模板**](/docs/conf/) · [**内核矩阵**](/docs/pgsql/kernel/)
-
-生成清单时，`configure` 会拒绝将管理地址改为模板中另一台主机的地址。安装了 PyYAML 时，脚本还会调用 `bin/validate` 检查重复键和托管 PG 集群的主库数量。写入或校验失败会保留原文件。
-
-### 扩展与软件仓库 {#v470-packages}
-
-Pigsty 的 [**已打包扩展目录**](/ext/list/) 按 PGEXT 1.11.0 统计，共 **636** 个扩展，较 v4.6.0 新增 **11** 个。非 contrib 独立包族从 457 个增至 **465** 个。
-
-从 PIG 1.11.0 到 1.13.0，随附的目录新增了其中 7 个扩展。`pg_plan_advice`、`pg_stash_advice` 和 `pg_plan_guard` 用于描述、保存或核对查询计划，`pg_promise_guard` 检查约束与索引，`pgq_node` 管理级联 PgQ 节点，`iban` 和 `postcode` 提供带校验的数据类型。
-
-相比 PIG 1.13.0 随附的目录，[**PGEXT 1.11.0**](https://github.com/pgsty/pgext/releases/tag/v1.11.0) 又收录了 4 个扩展，分别是 `aiven_extras`、`bm25_native`、`pg_lake_spatial` 和 `pg_lock_tree`。各包族在 PG15–19 和 16 种 Linux 平台上的可用性见 [**扩展矩阵**](https://pgext.cloud/matrix)。
-
-Pigsty v4.7 的 Docker 构建仍默认使用 PIG 1.13.0，内嵌目录含 632 个扩展，其中 557 个标注支持 PG19。独立发行的 [**PIG 1.14.0**](https://github.com/pgsty/pig/releases/tag/v1.14.0) 内嵌目录含 636 个扩展，其中 561 个标注支持 PG19。
-
-PIG 1.13.0 提供 Mimus 19 包组和实例工具选择。下表比较 PIG 各版本随附的 `extension.csv`。 [**PIG 1.13.0 发布说明**](https://github.com/pgsty/pig/releases/tag/v1.13.0)
-
-<details>
-<summary>展开 PIG 1.11.0 至 1.13.0 的版本明细（新增 7 个扩展，更新 118 个）</summary>
-
-| 扩展 | PIG 1.11.0 | PIG 1.12.0 | PIG 1.12.2 | PIG 1.13.0 |
-| :--- | :--- | :--- | :--- | :--- |
-| `anon` | `3.3.2` | `3.3.2` | `3.4.0` | `3.4.0` |
-| `aux_mysql` | `1.5` | `2.0` | `2.0` | `2.0` |
-| `babelfishpg_common` | `6.2.0` | `6.2.0` | `7.0.0` | `7.0.0` |
-| `babelfishpg_tsql` | `6.2.0` | `6.2.0` | `7.0.0` | `7.0.0` |
-| `biscuit` | `3.1.0` | `3.1.1` | `3.1.1` | `3.1.1` |
-| `btree_gin` | `1.3` | `1.4` | `1.4` | `1.4` |
-| `btree_gist` | `1.8` | `1.9` | `1.9` | `1.9` |
-| `citus` | `14.3.0` | `14.3.0` | `15.0.0` | `15.0.0` |
-| `citus_columnar` | `14.3.0` | `14.3.0` | `15.0.0` | `15.0.0` |
-| `db2_fdw` | `18.2.0` | `18.2.0` | `19.0.0` | `19.0.0` |
-| `ddlx` | `0.31` | `0.32` | `0.32` | `0.32` |
-| `decoderbufs` | `3.7.0` | `3.7.1` | `3.7.1` | `3.7.1` |
-| `documentdb` | `1.0` | `1.2` | `1.2` | `1.2` |
-| `documentdb_core` | `1.0` | `1.2` | `1.2` | `1.2` |
-| `documentdb_extended_rum` | `1.0` | `1.2` | `1.2` | `1.2` |
-| `edtf_postgres` | `1.3.2` | `2.0.0` | `2.0.1` | `2.0.4` |
-| `fsm_core` | `1.1.0` | `1.2.0` | `1.4.0` | `1.4.1` |
-| `hypopg` | `1.4.5` | `1.4.5` | `1.4.5` | `1.4.6` |
-| `iban` | — | `1.2.0` | `1.2.0` | `1.2.0` |
-| `ivorysql_ora` | `1.0` | `1.0` | `1.1` | `1.1` |
-| `kafgres` | `0.3.2` | `0.3.3` | `0.3.3` | `0.3.3` |
-| `logerrors` | `2.1.5` | `2.1.6` | `2.1.6` | `2.1.6` |
-| `macavity` | `0.2.0` | `0.2.1` | `0.2.1` | `0.2.1` |
-| `mobilitydb` | `1.3.1` | `1.3.2` | `1.3.3` | `1.3.3` |
-| `mobilitydb_datagen` | `1.3.1` | `1.3.2` | `1.3.3` | `1.3.3` |
-| `mongo_fdw` | `5.5.3` | `5.6.0` | `5.6.0` | `5.6.0` |
-| `mysql_fdw` | `2.9.3` | `2.10.0` | `2.10.0` | `2.10.0` |
-| `orafce` | `4.17.1` | `4.17.3` | `4.17.3` | `4.17.3` |
-| `pg_agent_gate` | `0.4.1` | `0.4.4` | `0.4.5` | `0.4.5` |
-| `pg_background` | `2.0.4` | `2.0.5` | `2.0.5` | `2.0.5` |
-| `pg_buffercache` | `1.6` | `1.7` | `1.7` | `1.7` |
-| `pg_cardano` | `1.2.0` | `1.2.1` | `1.2.3` | `1.3.0` |
-| `pg_dbms_job` | `2.0` | `2.0` | `2.1.0` | `2.1.0` |
-| `pg_dbms_metadata` | `1.0.0` | `1.1.0` | `1.1.0` | `1.1.0` |
-| `pg_duckdb` | `1.2.0` | `1.2.2` | `1.2.2` | `1.2.2` |
-| `pg_eviltransform` | `0.0.7` | `0.0.9` | `0.0.9` | `0.0.9` |
-| `pg_extension_base` | `3.6` | `3.7` | `3.7` | `3.7` |
-| `pg_extension_updater` | `3.6` | `3.7` | `3.7` | `3.7` |
-| `pg_fts` | `1.16.0` | `1.18.1` | `1.18.6` | `1.18.6` |
-| `pg_grammar_guard` | `0.4.9` | `0.4.10` | `0.5.0` | `0.5.0` |
-| `pg_hint_plan` | `1.8.1` | `1.9.0` | `1.9.0` | `1.9.0` |
-| `pg_improv` | `0.14.0` | `0.15.0` | `0.15.0` | `0.15.0` |
-| `pg_integrity_checksums` | `2.2.0` | `2.9.2` | `2.9.2` | `2.9.2` |
-| `pg_kpart` | `1.0` | `1.0` | `2.0` | `2.0` |
-| `pg_lake` | `3.6` | `3.7` | `3.7` | `3.7` |
-| `pg_lake_copy` | `3.6` | `3.7` | `3.7` | `3.7` |
-| `pg_lake_engine` | `3.6` | `3.7` | `3.7` | `3.7` |
-| `pg_lake_iceberg` | `3.6` | `3.7` | `3.7` | `3.7` |
-| `pg_lake_table` | `3.6` | `3.7` | `3.7` | `3.7` |
-| `pg_later` | `0.4.0` | `0.5.0` | `0.5.0` | `0.5.0` |
-| `pg_living_assertions` | `0.5.10` | `0.5.11` | `0.5.12` | `0.5.12` |
-| `pg_local_cache` | `3.1.0` | `3.1.0` | `3.1.1` | `3.1.1` |
-| `pg_map` | `3.6` | `3.7` | `3.7` | `3.7` |
-| `pg_mentat` | `1.20.0` | `1.22.0` | `1.22.0` | `1.22.0` |
-| `pg_mooncake` | `0.3.0` | `0.3.4` | `0.3.4` | `0.3.4` |
-| `pg_nanotime` | `0.3.0` | `0.4.0` | `0.4.0` | `0.4.0` |
-| `pg_orca` | `1.0.0` | `1.1.0` | `1.1.0` | `1.1.0` |
-| `pg_parquet` | `0.5.1` | `0.6.2` | `0.6.2` | `0.6.2` |
-| `pg_partman` | `5.5.0` | `5.5.1` | `5.5.1` | `5.5.1` |
-| `pg_permissions` | `1.4.1` | `1.6` | `1.6` | `1.6` |
-| `pg_pinyin` | `0.0.8` | `0.0.9` | `0.0.10` | `0.0.10` |
-| `pg_plan_advice` | — | `-` | `-` | `-` |
-| `pg_plan_guard` | — | `1.1.12` | `1.2.0` | `1.2.0` |
-| `pg_promise_guard` | — | `0.2.11` | `0.2.12` | `0.2.12` |
-| `pg_regresql` | `2.1.0` | `2.2.1` | `2.2.1` | `2.2.1` |
-| `pg_render` | `0.1.3` | `0.1.4` | `0.1.4` | `0.1.4` |
-| `pg_search` | `0.26.6` | `0.27.1` | `0.28.0` | `0.28.0` |
-| `pg_squeeze` | `1.9.4` | `1.9.6` | `1.9.6` | `1.9.6` |
-| `pg_stash_advice` | — | `1.0` | `1.0` | `1.0` |
-| `pg_stat_ch` | `0.4.0` | `0.4.2` | `0.4.3` | `0.4.3` |
-| `pg_stat_monitor` | `2.4.0` | `2.4.1` | `2.4.1` | `2.4.1` |
-| `pg_stat_statements` | `1.12` | `1.13` | `1.13` | `1.13` |
-| `pg_statecharts` | `0.1.0` | `0.2.0` | `0.2.0` | `0.2.0` |
-| `pg_statecharts_dev` | `0.1.0` | `0.2.0` | `0.2.0` | `0.2.0` |
-| `pg_strict` | `1.0.5` | `1.1.0` | `1.1.0` | `1.1.0` |
-| `pg_tde` | `2.2.2` | `2.3.0` | `2.3.0` | `2.3.0` |
-| `pg_textsearch` | `1.5.1` | `1.6.0` | `1.6.1` | `1.6.1` |
-| `pg_tokenizer` | `1.1.0` | `1.3.0` | `1.3.0` | `1.3.0` |
-| `pg_tre` | `4.6.2` | `4.6.6` | `4.6.7` | `4.6.7` |
-| `pg_turbovec` | `2.15.0` | `2.16.4` | `2.17.1` | `2.17.1` |
-| `pg_uuidv7` | `1.7.0` | `1.8.0` | `1.8.0` | `1.8.0` |
-| `pg_vectorsearch` | `0.1.0` | `0.2.0` | `0.2.0` | `0.2.0` |
-| `pg_when` | `0.1.10` | `0.1.11` | `0.1.11` | `0.1.11` |
-| `pgactive` | `2.1.9` | `2.1.10` | `2.1.10` | `2.1.10` |
-| `pgaudit` | `18.0` | `19.0` | `19.0` | `19.0` |
-| `pgclone` | `4.4.2` | `4.10.0` | `4.10.0` | `4.10.0` |
-| `pglite_fusion` | `0.0.7` | `0.0.8` | `0.0.8` | `0.0.8` |
-| `pgmq` | `1.13.1` | `1.13.2` | `1.13.2` | `1.13.2` |
-| `pgpool_adm` | `4.7.3` | `4.7.3` | `4.7.3` | `4.7.4` |
-| `pgpool_recovery` | `4.7.3` | `4.7.3` | `4.7.3` | `4.7.4` |
-| `pgpool_regclass` | `4.7.3` | `4.7.3` | `4.7.3` | `4.7.4` |
-| `pgq_node` | — | `3.5` | `3.5` | `3.5` |
-| `pgrdf` | `0.6.40` | `0.6.41` | `0.6.41` | `0.6.41` |
-| `pgroonga` | `4.1.0` | `4.1.0` | `4.1.0` | `4.1.1` |
-| `pgroonga_database` | `4.1.0` | `4.1.0` | `4.1.0` | `4.1.1` |
-| `pgrouting` | `4.0.2` | `4.0.3` | `4.0.3` | `4.0.3` |
-| `pgs3` | `0.1.1` | `0.1.2` | `0.1.2` | `0.1.2` |
-| `pgx_ulid` | `0.2.3` | `0.3.0` | `0.3.1` | `0.3.1` |
-| `pldbgapi` | `1.10` | `1.11` | `1.11` | `1.11` |
-| `pljs` | `1.0.5` | `1.0.5` | `1.0.6` | `1.0.6` |
-| `plpgsql_check` | `2.10` | `2.11` | `2.12` | `2.12` |
-| `plr` | `8.4.8.10` | `8.4.8.12` | `8.4.8.12` | `8.4.8.12` |
-| `plx` | `2.0.1` | `3.1.0` | `3.1.0` | `3.1.0` |
-| `postcode` | — | `2.1.1` | `2.1.1` | `2.1.1` |
-| `postgres_fdw` | `1.2` | `1.3` | `1.3` | `1.3` |
-| `pre_prepare` | `0.9` | `0.10` | `0.10` | `0.10` |
-| `provsql` | `1.13.1` | `1.14.0` | `1.14.1` | `1.14.1` |
-| `rdkit` | `202609.2` | `202609.3` | `202609.3` | `202609.3` |
-| `redis_fdw` | `2.0` | `2.0` | `2.1` | `2.1` |
-| `repmgr` | `5.5.1` | `5.5.2` | `5.5.2` | `5.5.2` |
-| `semver` | `0.42.0` | `0.43.0` | `0.43.0` | `0.43.0` |
-| `snowflake` | `2.6.0` | `2.6.1` | `2.6.1` | `2.6.1` |
-| `spock` | `5.0.13` | `5.0.15` | `5.0.15` | `5.0.15` |
-| `sslutils` | `1.4.1` | `1.4.2` | `1.4.2` | `1.4.2` |
-| `supautils` | `4.0.0` | `4.0.1` | `4.0.1` | `4.0.1` |
-| `tds_fdw` | `2.0.5` | `2.0.5` | `2.0.6` | `2.0.6` |
-| `timescaledb` | `2.31.0` | `2.32.1` | `2.32.2` | `2.32.3` |
-| `timescaledb_toolkit` | `1.27.0` | `1.29.0` | `1.30.0` | `1.30.0` |
-| `tzf` | `0.3.1` | `0.4.0` | `0.4.0` | `0.4.0` |
-| `uint128` | `1.2.0` | `1.4.0` | `1.4.0` | `1.4.0` |
-| `ulak` | `0.2.0` | `0.3.0` | `0.3.0` | `0.3.0` |
-| `unit` | `7.10` | `7.11` | `7.11` | `7.11` |
-| `vchord` | `1.3.0` | `1.5.0` | `1.5.0` | `1.5.0` |
-| `vchord_bm25` | `1.1.0` | `1.3.0` | `1.3.0` | `1.3.0` |
-| `vector` | `0.8.7` | `0.8.7` | `1.0.0` | `1.0.0` |
-
-</details>
-
-- **重点扩展与兼容说明。** Citus 在 PG15、PG16、PG17–19 上分别提供 `13.6.0`、`14.4.1`、`15.0.0`；`citus` 和 `citus_columnar` 缺少从 SQL 版本 `14.3-1` 到 `15.0-1` 的直接升级路径。TimescaleDB 更新至 `2.32.3`（`2.32.2` 起要求至少 PG16.16、17.12 或 18.7，PG15 对应 `2.28.3`），Toolkit 升至 `1.30.0`。同期重要更新包括 `pgvector 1.0.0`、`DocumentDB 1.2`、`VectorChord 1.5.0`（升级须经 `1.4.0`）、`vchord_bm25 1.3.0`、`pg_tokenizer 1.3.0`、`pg_lake 3.7.4`、`pg_duckdb 1.2.2`（DuckDB 2.0.1）、`pg_mooncake 0.3.4`、`pg_search 0.28.0`、`pg_fts 1.18.6`、`anon 3.4.0`、`pgaudit 19.0`、`PGroonga 4.1.1`（Groonga 16.1.8 / Arrow 26.0.1）与 `MobilityDB 1.3.3`（`mobilitydb_datagen` 无 `1.3.2 → 1.3.3` 升级 SQL）。PG19 的 Babelfish `7.0.0-alpha1` 属于预览包，`fork/mssql` 支持的仍为 PG17/18。 [**完整包变更记录**](https://github.com/pgsty/pgext/blob/v1.10.0/db/changelog.csv)
-- **仓库选择与优先级。** EL8/9/10 的 NODE 仓库定义按 `pigsty-local`（1）、`pigsty-pgsql`（10）、`pigsty-infra`（20）、PGDG common 和稳定大版本（40）排列优先级，与 PIG 1.12+ 一致。REPO 角色单独生成的本地文件源沿用 DNF 默认值。EPEL 排除 `pgbouncer`，安装和缓存均优先选用 PGDG 包。移除退役的 `pgdg14`、`pgdg14-nonfree` 与 `pgdg-beta` 仓库定义，新增 `pgdg19` 与 EL9/10 x86_64 的 `pgdg19-nonfree`。内置 ClickHouse 服务端源 `click` 与包别名 `clickhouse` 退役，部署服务端的清单需自配源，`pg_clickhouse` 扩展仍可安装。 [**PGSQL 仓库**](/docs/repo/pgsql/)
-- **包组精简与新映射。** 通用节点包组 `node-package2` 加入 WireGuard 工具 `wg`，`node-package3` 移除 `flamegraph`，`pgsql-utility` 精简移除 `pgbadger`、`pgFormatter` 与 `timescaledb-event-streamer`（同时修正 RPM 别名 `pgformatter: pgFormatter`）。INFRA 默认包组用 `lego` 取代 Certbot，将 `openbao`、`kes`、`juicefs`、`duckdb`、`vray` 迁入可选的 `infra-extra`。依赖较重的扩展从默认分类包组中隐藏，改为按需单独安装，包括 `pgrouting`、`mobilitydb`（GIS）、`pgroonga`（FTS）、`omnigres`（FEAT）、`plruby`、`postgresql_faker`（LANG）、`pgpdf`、`postgresbson`（TYPE）、`pg_snakeoil`（SEC）以及 `mysql_fdw`、`firebird_fdw`（FDW）。PG19 新增 Citus、PL/JS、tds_fdw 等平台别名，全文检索组加入 `pg_search`；Debian/Ubuntu 补齐 jsquery、PL/Lua、PL/Profiler、pgpool 和 `pg_failover_slots` 的 PG19 映射。 [**包别名**](/docs/pgsql/config/alias/)
-- **INFRA 软件包。** 截至 12 月 9 日已发布至中国与全球公开源的核心更新包括 Grafana `13.4.0`、VictoriaMetrics `1.158.0`、VictoriaLogs `1.55.0`、Vector `0.63.0`、AlertManager `0.35.1`、`node-exporter 1.13.1`、`blackbox-exporter 0.30.0`、`redis-exporter 1.99.0`、`kafka-exporter 1.12.0`、`PG Exporter 1.7.2`、etcd `3.7.4`、OpenBao `2.7.3`、Silo `20261207`（内置 Console `2.8.2` 与 `mcli 20261207`）、KES `20261207`、SOW `0.9.1`、Barn `1.6.0`、OpenTofu `1.13.11`、Go `1.27.5`、Rust `1.100.1`、`cargo-pgrx` `0.19.4`–`0.20.1`、Node.js `26.15.0`、DuckDB `2.0.1`、K3s `1.37.3`、lego `5.9.0` 与 `wg 1.0.20260223`。12 月 11 日的中国与全球 APT、YUM 索引均已列出本批 41 个软件包，覆盖 x86_64 和 ARM64，含 18 个新增包以及 PIG 1.13.0、lego 5.10.0 和 vip-manager 5.1.0。 [**完整 INFRA 更新记录**](/docs/repo/infra/log/)
-
-### PostgreSQL 置备、复制与连接 {#v470-operations}
-
-- **用户、数据库与 PgBouncer。** 在可写实例上，角色创建、属性修改和成员授权合并为幂等单事务执行，出错时整体回滚；移动数据库表空间时先连维护库再切回目标库。PgBouncer 池引导查询失败时可用配置的数据库超级用户重试；`pgb-user` 将 root 调用降权至 `pg_dbsu`，在 `/etc/pgbouncer`（`0750`）与认证文件/锁文件（`0600`）属主校验后持锁原子替换，清理未修改的 56 字节上游示例，并在 Ansible 刷新任务中通过 `no_log` 隐藏口令。PgBouncer 启动与重载统一经 `/run/postgresql` Unix 套接字调用 `pg_isready` 探活；显式空 `pg_listen` 保持 PgBouncer 仅监听 Unix 套接字，PostgreSQL 回退至 `127.0.0.1`。修正 `pgsql.yml -t pg_provision`、`pgsql-monitor.yml -t pg_exporters`、`pgsql-rm.yml -t pg_monitor` 及 `pgsql-db.yml -t postgres|grafana|unregister` 的动态 `include_tasks` 标签传递。 [**用户管理**](/docs/pgsql/admin/user/) · [**数据库配置**](/docs/pgsql/config/db/)
-- **Citus 与兼容协议。** 置备初始化、用户与数据库时通过 `PGOPTIONS` 关闭当前会话的 Citus DDL 传播，各组独立应用声明，避免协调节点与工作节点并发竞争。业务账号的明文口令经参数安全的 `pg-pass-add` 同步到所有分片成员的 `.pgpass`，Patroni 改用独立的 `/pg/conf/pgpass` 防止覆盖。修复 `patronictl pause` 的系统用户与 Citus 分组定位。IvorySQL、OpenHalo 和 Babelfish 的兼容协议监听地址随 `pg_listen` 展开 `${ip}`、`${lo}`、`${vip}`（除非在 `pg_parameters` 中显式覆盖），并对其做 YAML 引号保护。 [**Citus**](/docs/pgsql/kernel/citus/) · [**监听地址**](/docs/pgsql/param/#pg_listen)
-- **实例参数与清单校验。** `pg_parameters` 作用域扩展至 `G/C/I`，渲染 `postgresql.auto.conf` 时过滤 `listen_addresses` 与 `null` 条目，对所有参数值统一转义 `\`、单引号与换行并写成合法的带引号字符串，同时兼容旧清单中为 `search_path`、`shared_preload_libraries` 等列表类 GUC 自带单引号的写法（旧清单若曾在普通标量 `pg_parameters` 中为绕过旧版未转义行为而手工预转义 `''` 或 `\\`，升级时需还原为原始字符串）。`bin/validate` 全面增强：支持拆分或合并的 Citus 拓扑、主机级 VIP、数值服务目标端口、严格布尔与整数区分、`pg_users.state`、`expire_at: 'infinity'`、PG16+ 成员授权对象、对象式数据库 `schemas`、数据库 `state`/`is_template`/`strategy`/`locale_provider` 字段、`pg_parameters` 映射/键名/NUL 校验、宿主变量映射校验，以及合并后的 `pg_role`、`pg_seq` 校验。每个物理集群的序号必须唯一，并且恰有一个 `primary`。CMDB `pigsty.pg_instance` 视图同步支持跨全局、分组与主机层继承。 [**实例级参数**](/docs/pgsql/config/param/) · [**CMDB**](/docs/concept/iac/cmdb/)
-- **TLS 与健康检查。** 新增 [`pg_sans`](/docs/pgsql/param/#pg_sans) （默认 `[]`），可向成员证书追加 DNS、IPv4 或 IPv6，并自动覆盖专用 HAProxy 节点及其 VIP。PG18+ 新增 [`pg_ssl_groups`](/docs/pgsql/param/#pg_ssl_groups) （基于本地事实静态推导，非 PG18+ 或 Greenplum 忽略），设为 `default` 时沿用 PostgreSQL 内置组。默认值 `auto` 在 EL 9.7+/10.1+、Debian 13+、Ubuntu 26+（OpenSSL 3.5+）上为原生 PostgreSQL/Citus 启用混合 ML-KEM 密钥交换（`?X25519MLKEM768/?X25519:prime256v1:secp384r1`），也支持 `pqtls`、`nist` 或自定义列表。HAProxy 常规与备用后端统一使用 `node_ca` 部署的 `/etc/pki/ca.crt` 校验 Patroni HTTPS 健康检查，修复 Rocky 9 SELinux Enforcing 下的重载失败。 [**成员证书**](/docs/pgsql/param/#pg_sans) · [**TLS 密钥交换**](/docs/pgsql/param/#pg_ssl_groups)
-- **逻辑解码与 WAL。** 四套 Patroni 引导模板将 `output_plugin_libraries` 从 3 项扩至 12 项，新增 `wal2mongo`、`decoder_raw`、`decoderbufs`、`pglogical_output`、`pgactive`、`spock_output`、`pgmqtt`、`kafgres` 和 `pg_squeeze`（使用第三方插件需安装相应包）。PolarDB 新集群改用 16 MiB WAL 段，并在备份期间设置 `polar_enable_switch_wal_in_backup=on` 与 `polar_skip_padding_zero_wal_pages=off`。 [**PostgreSQL 参数**](/docs/pgsql/config/param/) · [**PolarDB**](/docs/pgsql/kernel/polardb/)
-- **查询统计。** 新集群默认对 [**监控用户**](/docs/pgsql/monitor/#监控用户) `dbuser_monitor` 设置 `pg_stat_statements.track = 'none'`，避免采集 SQL 挤占 `pg_query` 的 128 个名额。已有集群需单独设置并重新连接。
-- **备份失败与重试。** 创建 stanza 失败时跳过本机的初始备份。两步中任一步失败，`pg_done` 都会显示 `[WARN]` 和 [**重试命令**](/docs/pgsql/backup/admin/#启用备份)。启用 `pg_pitr.backup` 后，恢复剧本会在暂停 Patroni 前检查主库上的 `<data>-backup`，路径已存在时提前退出。
-- **分阶段 PITR 与从库重入。** `pgsql-pitr.yml` 校验 XID 的十进制格式与范围、LSN 完整格式，主库还原提前退出时报告原始错误。剧本引入 `pg-recovery`、`pg-pitr-backup`、`pg-clone-replica` 辅助脚本，将 WAL 回放锁定到所选备份集与目标时间线，经 `/pg/tmp/recovery.log` 核验恢复目标达成后才交还 Patroni，未到达显式目标时阻断切换。新增 `pg_pitr.replica`（`preserve` / `delta` / `basebackup`）与 `pg_pitr.repo_shared`；目标仓库有兼容备份链时，主库在新时间线上创建一份增量备份，使用该仓库的从库可并行执行 `--delta --type=standby` 重入；无兼容链或选择 `basebackup` 时从新主库流式克隆；仓库校验失败中止恢复。主库交接阶段轮询 Patroni `/primary` 与 SQL 可写检查，待升主完成并再次确认持有主锁后放行。 [**时间点恢复**](/docs/pgsql/backup/restore/)
-- **备份、建副本与归档恢复。** pgBackRest 对 `agens`、`pgtde` 和 `mimus` 设置 `checksum-page=n`。AgensGraph 在 `base/` 中保存内核元数据，后两种内核可写入加密数据页。改变此项后须先做一次全量备份。为 Percona TDE 和 Mimus 建副本时，Patroni 调用 `/pg/bin/pg-tde-basebackup`，根据源库 WAL 密钥历史选择 `fetch` 或 `stream`。归档和恢复由 [`pgbackrest_tde_wal`](/docs/pgsql/param/#pgbackrest_tde_wal) 单独控制。启用后归档前解密 WAL，恢复时重新加密，请先保护备份仓库。新建普通主从集群若启用共享仓库，可从归档补取缺失 WAL。 [**备份机制**](/docs/pgsql/backup/mechanism/)
-- **Supabase。** `self-hosted/v0.8.6` 默认通过同机 Nginx 提供 HTTPS 入口，网关端口只绑定回环地址，清单默认关闭公开注册。新装基线预加载 `supabase_vault` 0.3.2+，取代弃用的 `pgsodium`，并在 `conf/supabase.yml` 中新增 EL10 与 Debian 13 支持。新版 `/pg/bin/pg-getkey`（`0750`）与 `/pg/conf/pg.key`（`0600`，`no_log`）同时服务两者，由 [`pg_secret_key`](/docs/pgsql/param/#pg_secret_key) （兼容回退旧 `pgsodium_key`，默认 `sha256(pg_cluster)`）与 [`pg_getkey_script`](/docs/pgsql/param/#pg_getkey_script) 配置，不触碰已有节点上的旧 pgsodium 密钥文件。`files/supabase.sql` 同步上游 `17.6.1.136` Vault 迁移并收回 Pigsty 默认角色在 `vault` 模式上的权限，防止 `dbrole_readonly` 读取解密机密；移除独立的 `files/supabase-0.8.2.sql`。 [**Supabase 内核配置**](/docs/pgsql/kernel/supabase/)
-
-### 门户、节点与容器 {#v470-infra}
-
-- **公网证书（lego v5+）。** Nginx 改用 **lego v5+** 通过 HTTP-01 签发公网门户证书，以 [`acme_sign`](/docs/infra/param/#acme_sign) （默认 `false`）、[`acme_curve`](/docs/infra/param/#acme_curve) （默认 `ec384`）和 [`acme_options`](/docs/infra/param/#acme_options) 取代旧 Certbot 参数，同时兼容旧 `certbot` 门户字段、`certbot_sign` 开关与 `nginx_certbot` 标签。公网 FQDN 默认按小写域名登记组（共用 `acme` 组名签发多域名 SAN 证书，`acme: false` 退出），自动跳过内部 `*.pigsty`、`.alt`、非公网后缀与自备 `cert`/`key` 的门户，并以 `-checkip` 校验 IPv4 SAN。首次签发单节点运行 `make cert`，多节点运行 `./infra.yml -i pigsty.yml -l <ip> -t nginx_config,nginx_reload,nginx_acme -e acme_sign=true` 指向承接 TCP 80 验证流量的节点（`nginx_clean` 与 `nginx_firewall` 已与 `nginx_config` 解耦）。`/etc/nginx/link-cert` 持锁发布证书并验证新 worker 代际，失败时进程内回滚；`lego.timer` 每日两次检查本机已签发证书；全部配置组签发并部署完成后尝试停用主机级 Certbot 定时器与钩子。同机另有 Certbot 站点时，应在迁移前另行安排续期。 [**证书配置**](/docs/infra/admin/cert/) · [**INFRA 角色**](https://github.com/pgsty/pigsty/blob/main/roles/infra/README.md)
-- **门户与日志。** [**反向代理门户**](/docs/infra/admin/portal/) 新增 `overwrite_forwarded_headers` 和 `proxy_read_timeout`，默认分别为 `false` 和 120 秒。Nginx 错误日志移至 `/var/log/nginx/error.log`，适配 SELinux Enforcing 与 logrotate，Vector 从访问日志匹配中排除该文件。重载保留活跃 `/run/nginx.pid`，HTTPS 重定向尊重自定义 `nginx_port`。中英文门户重构导航并加入亮暗主题切换，门户和 Grafana 按安装版本打开模块手册与 PITR 章节。 [**管理门户**](/docs/infra/admin/portal/)
-- **SSH 与 sudo。** `bootstrap` 复用已有的无口令密钥。控制机、节点管理员与 PostgreSQL 系统用户新建密钥统一使用 **ECDSA P-384**（`~/.ssh/id_ecdsa`），已有 RSA 密钥保持不动。[`node_admin_ssh_exchange`](/docs/node/param/#node_admin_ssh_exchange) 默认由 `true` 改为 `false`，防止单节点失陷后借免密 sudo 账号横向移动，控制机经 `node_admin_pk_current` / `node_admin_pk_list` 的单向登录不受影响。[`pg_dbsu_ssh_exchange`](/docs/pgsql/param/#pg_dbsu_ssh_exchange) 默认保持 `true`，`pg_ssh` 改为按当前集群成员本地批量写入 `authorized_keys`（移除 `delegate_to` + `throttle: 1`），规范 `.ssh`（`0700`）与 `.ssh/config`（`0600`）属主，并在 `bin/pgsql-add` 与 `pgsql.yml` 给出扩容交换提示。Redis 系统用户不再生成未使用的 SSH 密钥；NODE 停用 sudo FQDN 查询（`Defaults !fqdn`）以避免 DNS 停顿。 [**节点管理员**](/docs/node/param/#node_admin_ssh_exchange) · [**数据库系统用户**](/docs/pgsql/param/#pg_dbsu_ssh_exchange)
-- **DNS、Docker 与代理。** 新增 [`dns_upstreams`](/docs/infra/param/#dns_upstreams) （默认 `[]`）显式指定 dnsmasq 上游并在写入前校验配置；NODE 在 Debian 13 与 Ubuntu 等系统上移除 `nsswitch.conf` 中的 `resolve [!UNAVAIL=return]` 并提取 `systemd-resolved` 真实上游替代 `127.0.0.53/54` 存根，解决 `pg-meta` 等单标签名解析失败与转发回环。新增 [`docker_firewall_backend`](/docs/docker/param/#docker_firewall_backend) （默认 `auto`），在 EL10+（精简镜像缺 `xt_addrtype`）自动选择 `nftables`，将 `net.ipv4.ip_forward=1` 独立写入 `/etc/sysctl.d/99-z-pigsty-docker.conf`，并在切换后重置 Docker 遗留的 iptables/ip6tables `FORWARD DROP` 策略以保证发布端口免重启可达。节点包缓存刷新及原生 MySQL 的 RPM/DEB 安装全面遵从 `proxy_env`。 [**DNS 参数**](/docs/infra/param/#dns_upstreams) · [**Docker 防火墙**](/docs/docker/param/#docker_firewall_backend)
-
-### VAULT、Kafka 与其他模块 {#v470-modules}
-
-- **VAULT（正式支持）。** OpenBao 直接监听 `0.0.0.0:8200`，使用 systemd `Type=notify`。角色会清理 v4.6.0 占用服务端口的旧 `vault.cfg`。新清单 [`demo/vault`](/docs/conf/vault/) 通过 NODE 在管理节点和三个 Raft 成员上分别配置 `127.0.0.1:18200` 代理，只将请求转发到 active 成员。L2 VIP 可选。管理令牌改存 tmpfs `/run/.pigsty-bao-token`（`0600`）并在 `always` 块清理，消除 Ansible `-vvv` 日志泄露风险。新增 `VaultVipDown` 告警（按 `ip`/`vip` 匹配）与 [`vault_audit_retention`](/docs/vault/param/#vault_audit_retention) （默认保留 7 份每日轮转日志）；`vault.prom` 显式设 `0644`，`bao.sh` 优先选用 `/etc/pki/ca.crt`。初始化强化中断识别、JSON/`root_token` 核验并允许引导后离线保管 `init.json`；成员退役采用“预检 + 串行 `remove-peer`”两阶段流程，整群移除前在 `bin/vault-rm` 恢复集群名确认、校验全部成员 32 字节 `unseal.key`（含 `--check` 模式）、警告下游依赖并回收最终快照，这些护栏同时覆盖 `-t vault_data` 标签。 [**VAULT**](/docs/vault/) · [**示例清单**](/docs/conf/vault/)
-- **单节点透明加密。** `deploy.yml` 完成数据库部署后，单独执行 `vault.yml` 部署 OpenBao。Mimus 和 Percona 单机模板可再用 [`pgsql-tde.yml`](/docs/pgsql/admin/tde/) 配置密钥和指定用户的表加密默认值。WAL 加密需单独启用、重启并验证。
-- **Kafka 4.4（模块定型）。** 将 `admit`、`join`、`roll` 合并为单节点门禁流程 `node.yml`，以 systemd `ExecMainStartTimestamp` 对比配置 `mtime` 替代静态指纹文件，新增 `kafka_restart=true` 受控全集群滚动重启。重启前按 Kafka 4.4 有效 `minISR` 夹紧逻辑核验控制器多数派与 broker 状态，遇到静态 `min.insync.replicas >= RF`（`RF > 1`） 等永久阻塞时返回退出码 3 提前退出。安全层复用活跃 broker 槽位承载管理通道，按集群隔离控制器 mTLS 证书（`CN=pigsty-kafka-<cluster>`），经 `SASL_USER_PASSWORD` 传递 exporter 口令，对退役备用槽位采用轮换密钥而非删除以规避 `KAFKA-20774`，遇到冲突的 `secrets.yml` 失败关闭并限定 `--add-scram` 仅作用于首次引导控制器。修复分离控制器的默认复制因子、Topic 正则元字符转义、非 ASCII Java 属性 `\uXXXX` 编码、EL8 Python 3.6 兼容、`kafka-rm.yml --check` 及局部清盘前的有序退役门禁（拦截 `--skip-tags kafka_retire`）；新增 `roles/kafka/meta/main.yml`，exporter 偏移量速率规则改用 `deriv()`。 [**Kafka 剧本**](/docs/kafka/playbook/)
-- **Kafka 资源与退役。** `-t kafka_provision` 可单独应用 Topic、用户、ACL 和配额变更。声明用户省略 `acls` 会撤销受管授权。整组下线、单成员缩容和故障替换的目标选择与数据保留规则见 [移除剧本](/docs/kafka/playbook#kafka-rmyml)。
-- **JuiceFS 与 Silo。** Silo 创建用户失败时跳过该用户的策略绑定，任一步失败都会报告任务错误。JuiceFS 移除 `ansible-core 2.16` 断言与 `expand_argument_vars` 依赖，恢复 EL9、Debian 12 及 Ansible 2.9+ 控制端兼容；通过 `juice_split_args` 保留格式化选项中的空格与字面 `$VARS`，校验合法 POSIX 挂载/缓存路径，隐藏环境文件 diff，并将挂载检查与清理限定到单个实例（卸载失败时保留配置供重试）。Silo 内嵌 Console 按 `minio_cluster` 过滤指标；独立清单 `conf/app/silo.yml` 退役，单节点 Compose 入口为 `app/silo/`，原生部署和备份仓库由 MINIO 模块管理。 [**JuiceFS**](/docs/juice/admin/) · [**Silo**](/docs/minio/)
-
-### 监控与动态清单 {#v470-monitor}
-
-- **Grafana 数据源注册。** INFRA 与 PGSQL 改用 Ansible `uri` 模块调用各 INFRA 节点本机的 Grafana API，按名称删除再重新注册数据源。删除时接受 `404`，创建时接受 `200` 或 `201`。注册任务隐藏请求内容。
-- **同机部署 ETCD。** 同时属于 `infra` 和 `etcd` 组的主机上，`env_etcd` 保留已有的 `/etc/profile.d/etcdctl.sh`。成员端点和认证环境通过 [`etcd_conf`](/docs/etcd/admin/) 刷新。
-- **Grafana 与 Victoria。** 按 Grafana `13.4.0` 更新了全部 68 套仪表盘的面板元数据。HAProxy 路由矩阵按服务和后端展示 `UP` 状态。告警计数取所选时间范围结束时的状态，已恢复的告警可在历史图中查看。共更新 8 份 Victoria 规则文件（`etcd`、`infra`、`kafka`、`mysql`、`node`、`pgsql`、`redis`、`vault`）。原始日志面板补齐 `_time` 保留事件时间，统一使用 VictoriaLogs 数据源并修正 LogsQL 多选与全选筛选。修复多实例表关联、VIP 与多挂载点聚合、PGCAT 关联变量与下钻链接、扩展目录链接、告警链接（`etcd-overview`、`node-instance?var-id=`）和单位。PG 面板按实例块大小计算 I/O，修复 PG16–19 `pg:ins:buf_write_rate1m`、`node:ins:sched_timeslices_rate1m`、检查点、锁等待、复制延迟、Patroni 领导锁与 PgBouncer 状态。新增 [`grafana_anon_enabled`](/docs/infra/param/#grafana_anon_enabled) （默认 `true`，`ha/safe` 默认 `false`）。当前配置含 **776 条静态记录规则**、**15 条存活记录规则**（共 791 条）与 **81 条告警**；PGSQL 仪表盘新增 Mimus 与 Greenplum 内核识别及配色，新增 `bin/kernel-gfmap.py` 同步各面板内核/版本映射；`PgbouncerDown` 与 `PgbouncerExporterDown` 摘要分别标识连接池与采集器故障。 [**监控体系**](/docs/concept/monitor/)
-- **采集器与 PG Exporter 1.8.0。** 备库无法确认流复制状态时，`pg_lag` 返回 `NaN`。可连接且配置了上游的托管备库连续一分钟没有处于流复制状态的 WAL 接收进程时，触发 `PostgresReceiverDown`。发送端的 `PostgresReplicationBreak` 使用 `changes_prometheus`，首次采集到下游连接数时不再误报。PGSQL 告警增至 17 条。随节点部署的 PostgreSQL 采集模板面向 PG15–19，含 **73** 项查询定义；远程 PostgreSQL/RDS 模板保留 PG10+ 分支，共 **84** 项；PgBouncer 模板含 **13** 项，覆盖至 1.26 统计口径。远程 PG10–13 的订阅采集需监控账号具备 `pg_catalog.pg_subscription.oid` 列级读取权限。 [**采集器索引**](/docs/pgsql/metric/) · [**远程监控授权**](/docs/pgsql/monitor/) · [**PG Exporter 手册**](https://exp.pgsty.com/zh/docs/)
-- **CMDB。** `pigsty.inventory` 能为空库和无主机的组生成有效清单，已有 CMDB 可单独迁移这个视图。开发版 `files/cmdb.sql` 初始化的 `pigsty.pg_instance` 按全局、组、主机顺序解析 `pg_cluster`、`pg_seq`、`pg_role`、`pg_offline_query`、`pg_weight` 和 `pg_upstream`。`bin/validate` 会对同一有效 `pg_cluster` 内重复的 `pg_seq` 报错。 [**CMDB 迁移说明**](https://github.com/pgsty/pigsty/blob/3b8a69c73808f0462a4044c3d0dbb789265057b4/files/migration/cmdb-inventory/README.md)
-
-### 应用、平台与离线交付 {#v470-delivery}
-
-- **离线仓库目录。** 在默认 Web 根目录尚不存在时，`bootstrap` 创建 `/data` 和 `/data/nginx` 时显式指定 `0755`，避免在 `umask 077` 下新目录无法由 Nginx 访问。已有目录的权限保持不变。
-- **应用安装。** 新增 [**Keycloak 26.8.2**](/docs/app/keycloak/) 单节点模板。全新安装 Keycloak 或 Supabase 时，`configure -g` 会生成专用凭据。内置模板带有 `.env` 且指定了覆盖项时，`app_install` 一次写入合并后的配置。仅修改清单指定的键可单独运行 `app_config`。
-- **应用与 VIBE。** Dify 从 `1.19.0` 升至 **`1.20.0`**（配套 plugin daemon `0.6.15-local`、sandbox `0.2.15`）；Immich `v3` 模板按 `3.4.2` 更新 Valkey 9 镜像摘要；Hindsight `1.3.0` 使用容器自带 Python 探测 API 和 UI；补充 InsForge `2.3.5` 启动校验记录。[**JumpServer**](/docs/app/jumpserver/) 升至 `v5.2.1-ce`，[**Registry**](/docs/app/registry/) 升至 `3.1.4`，Dify 的插件调试端口默认只绑定回环地址。修正 Discourse 角色授权对象的清单校验。VIBE 默认将 `claude_package` 切换为 `claude-code` 并先卸载旧 `claude` 包，默认关闭厂商遥测和错误报告，仅在清单含 INFRA 组时注入 Victoria OTLP，并修复原生列表合并、`uv` 探测、code-server/JupyterLab 检查模式与口令输出脱敏。 [**应用目录**](/docs/app/) · [**VIBE 配置**](/docs/vibe/config/)
-- **Linux、云镜像与容器。** 推荐宿主机基线更新为 Rocky Linux **9.9 / 10.3**、Debian **12.15 / 13.8**，Ubuntu 对应 **22.04.5 / 24.04.5 / 26.04.1**。Terraform 刷新八个云供应商的镜像选择与说明，依实例规格和架构选择 Debian 镜像，阿里云切至 Rocky 9.9/10.3，Vagrant 同步更新；云端 SSH 示例与校验样例统一为 RSA-4096。Pigsty 容器将 Debian **13.8** 基础镜像固定到摘要，默认安装经 SHA-256 校验的 **PIG 1.13.0** 发行包。 [**Linux 支持**](/docs/ref/linux/) · [**Terraform**](/docs/deploy/terraform/) · [**Docker 镜像**](/docs/setup/docker/)
-- **离线包与缓存。** `conf/build/oss.yml` 替代旧的 `conf/build/dev.yml` 构建清单，覆盖 EL9/10、Debian 12/13、Ubuntu 22/24/26 七个构建目标。单仓库缓存由 SOW 通过 `--trim` 和 `--protect` 在建索引时裁剪可选包，并保留清单显式请求的包。多仓库打包跳过可选裁剪。结合包组精简，14 份 PG18 离线包体积收敛至 **1.47–1.71 GiB**。`cache_info` 为输出目录内所有 `*.tgz` 生成内容相同的 SHA-256 清单 `SHA256SUMS` 与 `checksums`（替代旧 MD5 格式），并支持在控制机执行 `--skip-tags always` 免收集构建机事实直接重算校验清单。 [**离线安装**](/docs/setup/offline/)
-- **包装器、剧本与文档校准。** 修正 `bin/node-add`、`bin/node-rm`、`bin/etcd-add`、`bin/etcd-rm`、`bin/install` 与 `Makefile`（空选择器拦截、去掉前导逗号、`etcd-rm` 整群移除限定于 etcd 组、修复 `SECONDARY_SRC_URL` 与 `add_ds`/`pg_rm_pkg`/`copy-src-*` 目标）。全面校准全部 **32 个角色 README**、顶层剧本标签注释以及应用和工具链手册，使其与真实任务代码一致。安装、缓存、容器与签名工作流升至 `4.7`，CI 更新 CodeQL `4.39.5` 与 Cosign `4.1.4`。发布版运维指南迁至 `files/AGENTS.md` 并在源码归档中落盘为 `pigsty/AGENTS.md`；`make release-dba` 支持打包 5 项 Codex/Claude 运维技能与 Claude 命令。
-
-### 参数与模板变更汇总 {#v470-params}
-
-公共 CMDB 参数由 v4.6.0 的 **399 项增至 406 项**（新增 12 项、替换 5 项，净增 7 项）；独立配置模板增至 **54 套**（新增 `conf/demo/vault.yml`、`conf/fork/mimus.yml`、`conf/app/keycloak.yml`，退役 `conf/app/silo.yml`、`conf/build/dev.yml`；另保留 `conf/app/supa.yml` 软链接）。 发布归档排除构建专用的 `conf/build/oss.yml`，包含 53 份独立模板和 1 个兼容入口。
-
-| 变更类型 | 参数 / 模板 | 说明 |
-|:---|:---|:---|
-| **新增参数（12）** | `acme_sign`、`acme_curve`、`acme_options` | INFRA / NGINX：lego v5+ 公网门户证书签发开关（`false`）、密钥曲线（`ec384`）与附加参数 |
-| | `dns_upstreams`、`grafana_anon_enabled` | INFRA：显式 dnsmasq 上游（`[]`）；Grafana 匿名 Viewer 开关（默认 `true`，`ha/safe` 为 `false`） |
-| | `pg_sans`、`pg_ssl_groups` | PGSQL：成员服务端证书额外 SAN（`[]`）；PG18+ TLS 密钥交换组（默认 `auto`） |
-| | [`pgbackrest_tde_wal`](/docs/pgsql/param/#pgbackrest_tde_wal) | PGSQL 集群级参数，默认 `false`。Percona TDE 和 Mimus 开启后，在归档前解密 WAL，恢复时重新加密 |
-| | `pg_secret_key`、`pg_getkey_script` | PGSQL：通用集群根密钥（默认 `sha256(pg_cluster)`）与 `/pg/bin/pg-getkey` 模板路径 |
-| | `docker_firewall_backend`、`vault_audit_retention` | DOCKER 防火墙后端（`auto`，EL10+ 选 `nftables`）；VAULT 默认保留 `7` 份按日轮转的审计日志 |
-| **替换 / 退役参数（5）** | `certbot_sign`、`certbot_email`、`certbot_options` | 由 `acme_*` 取代；旧 `certbot_sign`、门户 `certbot` 字段与 `nginx_certbot` 标签保持兼容 |
-| | `pgsodium_key`、`pgsodium_getkey_script` | 由 `pg_secret_key` / `pg_getkey_script` 取代；旧 `pgsodium_key` 仍可回退读取 |
-| **默认值与行为变更** | `node_admin_ssh_exchange`、`claude_package` | `node_admin_ssh_exchange` 默认由 `true` 改为 **`false`**；`claude_package` 默认改为 `claude-code` |
-| | `pg_mode`、`pg_parameters`、`pg_listen`、`pg_pitr`、`pg_role` | `pg_mode` 新增 `mimus`；`pg_parameters` 扩展为 `G/C/I` 并自动引号化列表 GUC；空 `pg_listen` 保持 PgBouncer 仅 Unix 套接字；`pg_pitr` 新增 `replica` 与 `repo_shared`；`pg_role` 移除隐式默认值并支持继承 |
-| | [`kafka_rm_data`](/docs/kafka/param/#kafka_rm_data) | 默认值由 `true` 改为 `null`。整组移除默认删除数据，单成员退役默认保留数据 |
-| **配置模板变更** | `+ demo/vault`、`+ fork/mimus`、`+ app/keycloak`<br>`- app/silo`、`- build/dev` | 新增 VAULT 四节点示例以及 Mimus 19 和 Keycloak 单节点示例；`app/silo` 归位至 `app/silo/` 与 MINIO 模块，保留构建专用的 `build/oss.yml` |
-| | `demo/vault`、`demo/minio`、`demo/mysql` | 三份清单均设置 `repo_enabled: false`。节点直接使用 `node,infra,pgsql` 上游源，MySQL 示例另加 `mysql` 源 |
+| [`meta`](/docs/conf/meta/) / [`pg19`](/docs/conf/pg19/) | PG 18.7 / PG 19.0 | `pg19` 从稳定的 `pgsql` 仓库安装内核、PostGIS、pgvector 和 pg_repack，在 `meta` 库创建 `postgis` 和 `vector`。 |
+| [`fork/mimus`](/docs/conf/mimus/) | Mimus 19.0.2 / PG19 | 新增 `pg_mode: mimus`，安装到 `/usr/mimus-19`。EL9/10 和上述 Debian、Ubuntu 平台均提供 `mimus` 和含 17 个扩展包的 `mimus-extra`。示例在同一库启用 `pg_tde` 2.3.0 和 `pg_mysql` 1.0，MySQL 监听 `127.0.0.1:3306`。 |
+| [`fork/ivory`](/docs/conf/ivory/) | IvorySQL 6.0 / PG19 | 预加载 `liboracle_parser` 和 `ivorysql_ora` 1.1。EL8 也提供 PG19 包。`-v 18` 可选 IvorySQL 5.6，配套包内含 pgvector 1.0.0 和 PGroonga 4.1.1。另补齐 PG15、16、17 的 2.3、3.4、4.6 版。 |
+| [`fork/halo`](/docs/conf/mysql/) | OpenHalo 19.0.0 / PG19 | EL9/10 和上述 Debian、Ubuntu 平台从 PG14 迁至 `openhalodb-19`，安装目录改为 `/usr/halo-19`。模板预加载 `aux_mysql` 2.0 并在 `postgres` 库创建该扩展，MySQL 客户端通过 3306 端口连接。 |
+| [`fork/pgtde`](/docs/conf/pgtde/) | Percona 19.0.1 / PG19 | PG19 配套 `pg_tde` 2.3.0，PG18 配套 `pg_tde` 2.2.2。EL8 须显式指定 `-v 18`，使用 18.6 系列包，其他平台提供 Percona 18.7.1。 |
+| [`fork/mssql`](/docs/conf/mssql/) | Babelfish 6.2.0 / PG18 | `-v 17` 可选 Babelfish 5.7.0。优先匹配的 TDS MD5 规则仅用于 `mssql` 库，其他库仍优先使用 SCRAM。PG19 的 7.0.0-alpha1 仅作预览。 |
+| [`ha/citus`](/docs/conf/citus/) | PG18 | PG15 使用 Citus 13.6.0，PG16 使用 14.4.1，PG17–19 使用 15.0.0。HA 模板从本地仓库安装对应大版本的包，`demo/kernel` 中的 Citus 示例改用 PG19。 |
+| [`fork/mongo`](/docs/conf/mongo/) | PG18 | DocumentDB 后端升级至 1.2，支持 PG16–19，EL8 最高支持 PG18。 |
+| [`fork/pgedge`](/docs/conf/pgedge/) | PG18 | 新增 `pgedge-19`。PG15–19 均配套 Spock 5.0.15，启用 LLVM JIT。 |
+| [`fork/polar`](/docs/conf/polar/) | PolarDB 17.12.1.0 / PG17 | 基于 PG17.12，下架旧版 `polardb` 17.9.1.0。新集群使用 16 MiB WAL 段，备份时启用 WAL 切换。 |
 {.full-width .wide .expand}
 
-### 升级到 v4.7.0 {#v470-upgrade}
+Mimus、IvorySQL 和 pgEdge 的 PG19 模板使用内核自带的 `REPACK`，默认省略 `pg_repack`。OrioleDB 1.10.3（PG16–18）、AgensGraph 2.18.6.1 / 2.17.0 和 Cloudberry 2.2.0 仍可选。
+
+- **选择版本。** `fork/pgsql` 和 `fork/pgedge` 默认使用 PG18，可选 PG15–19。`fat`、`rich`、`docker`、`supabase`、`demo/demo` 和 `demo/saas` 新增 `-v 19` 支持。`vibe` 依赖 Apache AGE，仍限 PG15–18。`app/jumpserver` 要求 PG16+。`demo/kernel` 不接受 `-v`，也不支持 EL8 默认配置。
+- **生成清单。** `configure` 先核对系统与模板支持的 PG 大版本，再探测 SSH 与 IPv4 地址。`-s` 跳过主机探测，仍检查模板支持范围。`fork/mssql` 会同步更新全局和集群大版本，`fork/polar` 解除对 `C.UTF-8` 的限制。`fat` 默认缓存 PG15–18、PolarDB 17 和 IvorySQL 18/19，选择 PG19 时再补充对应的包。
+- **校验清单。** `configure` 会拒绝与模板内其他主机重复的管理地址。若已安装 PyYAML，脚本会调用 `bin/validate` 检查重复键和托管 PG 集群的主库数量。写入或校验失败时保留原文件。`-v` 和 `-x` 兼容 BSD/GNU 的 `sed`、`awk` 和大小写代理变量。非交互 SSH 检查使用 `-n` 保留标准输入，`build/*` 模板可省略目录前缀。
+
+[**配置生成**](/docs/concept/iac/configure/) · [**清单模板**](/docs/conf/) · [**内核矩阵**](/docs/pgsql/kernel/)
+
+**扩展与软件仓库**
+{#v470-packages}
+
+[**PGEXT 1.11.2**](https://github.com/pgsty/pgext/releases/tag/v1.11.2) 收录 2,956 个扩展，其中 [**637 个已打包**](/ext/list/)。73 个随 PostgreSQL contrib 提供，其余扩展对应 466 个独立包族。PG18 支持 629 个，PG19 支持 563 个。各平台的实际供应情况见 [**扩展矩阵**](https://pgext.cloud/matrix)。可在目标主机上运行 `pig ext avail` 核对可用包。
+
+对比 [**PIG 1.11.0**](https://github.com/pgsty/pig/blob/v1.11.0/cli/ext/assets/extension.csv) 与 [**PIG 1.14.1**](https://github.com/pgsty/pig/blob/v1.14.1/cli/ext/assets/extension.csv) 随附的扩展目录，已打包扩展从 625 个增至 637 个，非 contrib 独立包族从 457 个增至 466 个。其中新增的 **12 个扩展** 涵盖执行计划、运维、检索和数据类型。
+
+- **执行计划。** PG19 自带的 [`pg_plan_advice`](/ext/e/pg_plan_advice/) 描述和约束执行计划，[`pg_stash_advice`](/ext/e/pg_stash_advice/) 按查询 ID 保存并应用计划建议。[`pg_plan_guard`](/ext/e/pg_plan_guard/) 检测计划变化。
+- **数据库运维。** [`pg_promise_guard`](/ext/e/pg_promise_guard/) 检查未生效的约束、无效索引和已禁用的触发器，[`pg_lock_tree`](/ext/e/pg_lock_tree/) 1.5.2 展示锁等待树，[`aiven_extras`](/ext/e/aiven_extras/) 1.1.22 允许普通用户执行部分受限操作，[`pgq_node`](/ext/e/pgq_node/) 管理级联 PgQ 节点。
+- **检索与分析。** [`bm25_native`](/ext/e/bm25_native/)（`pgx-bm25` 1.0.1）提供 BM25/BM25F 索引，[`pg_pinecone`](/ext/e/pg_pinecone/) 0.15.0 提供兼容 Pinecone 的检索接口，[`pg_lake_spatial`](/ext/e/pg_lake_spatial/) 为 pg_lake 增加地理空间格式与函数。
+- **数据类型。** [`iban`](/ext/e/iban/) 校验国际银行账户号码，[`postcode`](/ext/e/postcode/) 支持英国邮编校验、索引与前缀查询。
+
+**随 PostgreSQL 和 PGDG 更新的扩展**
+
+- PG19 的 contrib 更新了 `btree_gin`（1.3 → 1.4）、`btree_gist`（1.8 → 1.9）、`pg_buffercache`（1.6 → 1.7）、`pg_stat_statements`（1.12 → 1.13）和 `postgres_fdw`（1.2 → 1.3）。其他 PG 大版本沿用各自的扩展版本。
+- PIG 1.14.1 目录还记录了 `pg_hint_plan` 1.9.0（PG19）、`hypopg` 1.4.6、`pg_squeeze` 1.9.6、`pgrouting` 4.0.3、`orafce` 4.17.3、`mysql_fdw` 2.10.0、`tds_fdw` 2.0.6 和 `db2_fdw` 19.0.0（RPM）。
+
+**扩展升级注意事项**
+{#v470-extension-upgrade}
+
+- **Citus 和 TimescaleDB。** `citus` 和 `citus_columnar` 缺少 `14.3-1 → 15.0-1` 的直接升级脚本。TimescaleDB 2.32.2 起要求 PG16.16、17.12 或 18.7 及以上小版本。PG19 的 2.32.3 仍属实验性支持，PG15 对应 2.28.5。EL8 的 PG16–18 和 PG15 分别保留 2.32.2 和 2.28.3。
+- **向量与全文检索。** 更新 pgvector 1.0.0 软件包后，逐库更新 `vector` 扩展。VectorChord 从 1.3.0 升至 1.5.0 须先经过 1.4.0。`pg_search` 从 0.26.6 升至 0.28.0 时，先升级从库，再重建向量索引。
+- **分析与数据湖。** `pg_lake` 软件包升级至 3.7.5，SQL 版本仍为 3.7，须同步更新 `pgduck_server` 和已安装的 `pg_lake_spatial`。`pg_mooncake` 0.3.5 依赖 `pg_duckdb` 1.2.3+。`pg_ducklake` 1.1.0 已加入 14 个平台的 `pg19-olap` 包组。PG19 上建议与 `pg_duckdb` 分实例运行。
+- **升级脚本。** `mobilitydb_datagen`、`edtf_postgres`、`pg_strict` 和 PL/JS 的部分版本缺少直接升级脚本。升级前请核对 [**PGSQL 软件包更新**](#v470-pgsql-packages) 中列出的起止版本。
+
+**仓库与包组**
+
+- **仓库优先级。** EL8/9/10 的 NODE 仓库定义依次为 `pigsty-local`（1）、`pigsty-pgsql`（10）、`pigsty-infra`（20）、PGDG common 和稳定大版本（40）。REPO 角色单独生成的本地文件源沿用 DNF 默认值。EPEL 排除 `pgbouncer`，安装和缓存均优先选用 PGDG 包。
+- **仓库定义。** 移除 `pgdg14`、`pgdg14-nonfree` 和 `pgdg-beta`，新增 `pgdg19` 和 EL9/10 x86_64 的 `pgdg19-nonfree`。内置 ClickHouse 服务端源 `click` 和别名 `clickhouse` 退役，部署服务端需自配源。`pg_clickhouse` 扩展仍可安装。 [**PGSQL 仓库**](/docs/repo/pgsql/)
+- **默认包组。** `node-package2` 加入 WireGuard 工具 `wg`，`node-package3` 移除 `flamegraph`。`pgsql-utility` 移除 `pgbadger`、`pgFormatter` 和 `timescaledb-event-streamer`，并修正 RPM 别名 `pgformatter: pgFormatter`。INFRA 默认用 `lego` 替换 Certbot，将 `openbao`、`kes`、`juicefs`、`duckdb`、`vray` 移至可选的 `infra-extra`。
+- **按需安装。** `pgrouting`、`mobilitydb`、`pgroonga`、`omnigres`、`plruby`、`postgresql_faker`、`pgpdf`、`postgresbson`、`pg_snakeoil`、`mysql_fdw` 和 `firebird_fdw` 移出默认分类包组，仍可按包名单独安装。
+- **包别名。** 新增 `ivorysql18`、`ivorysql19`、`openhalo19` 和 `openhalodb`。PG19 补齐 Citus、PL/JS、tds_fdw 等别名，全文检索组加入 `pg_search`。Debian 和 Ubuntu 补齐 jsquery、PL/Lua、PL/Profiler、pgpool 和 `pg_failover_slots` 的 PG19 映射。 [**包别名**](/docs/pgsql/config/alias/)
+
+[**PGSQL 软件包更新（512 项）**](#v470-pgsql-packages) · [**INFRA 软件包更新（102 项）**](#v470-infra-packages)
+
+**PostgreSQL 置备、复制与连接**
+{#v470-operations}
+
+- **用户与数据库。** 可写实例在同一事务中创建角色、修改属性和授予成员资格，任一步出错都会回滚。移动数据库表空间时先连接维护库，完成后再切回目标库。 [**用户管理**](/docs/pgsql/admin/user/) · [**数据库配置**](/docs/pgsql/config/db/)
+- **PgBouncer。** 初始化连接池的查询失败时，可改用配置的数据库超级用户重试。`pgb-user` 以 `pg_dbsu` 身份运行，核对 `/etc/pgbouncer`（`0750`）、认证文件和锁文件（`0600`）的属主后，持锁原子替换认证文件。刷新任务隐藏口令并清理未修改的 56 字节上游示例。启动和重载均通过 `/run/postgresql` 下的 Unix 套接字执行 `pg_isready`。显式设置空 `pg_listen` 时，PgBouncer 只监听 Unix 套接字，PostgreSQL 回退到 `127.0.0.1`。
+- **按标签执行。** 修复动态 `include_tasks` 的标签传递，涉及 `pgsql.yml` 的 `pg_provision`、`pgsql-monitor.yml` 的 `pg_exporters`、`pgsql-rm.yml` 的 `pg_monitor` 和 `pgsql-db.yml` 的 `postgres`、`grafana`、`unregister`。
+- **Citus。** 初始化、用户和数据库置备时，通过 `PGOPTIONS` 关闭当前会话的 DDL 传播，各组独立应用清单，避免协调节点与工作节点并发修改。`pg-pass-add` 将业务账号口令同步到所有分片成员的 `.pgpass`。Patroni 改用独立的 `/pg/conf/pgpass`，避免覆盖业务配置。修复 `patronictl pause` 的系统用户和分组选择。 [**Citus**](/docs/pgsql/kernel/citus/)
+- **监听地址。** IvorySQL、OpenHalo 和 Babelfish 的兼容协议地址随 [`pg_listen`](/docs/pgsql/param/#pg_listen) 展开 `${ip}`、`${lo}` 和 `${vip}`，生成 YAML 时为地址加引号。`pg_parameters` 中的显式设置优先。
+- **实例参数。** [`pg_parameters`](/docs/pgsql/config/param/) 可在全局、集群和实例三级（`G/C/I`）设置。生成 `postgresql.auto.conf` 时跳过 `listen_addresses` 和 `null` 值，自动转义反斜杠、单引号和换行。`search_path`、`shared_preload_libraries` 等列表参数仍兼容旧清单中的单引号。
+- **清单校验。** `bin/validate` 支持拆分或合并的 Citus 拓扑、主机级 VIP、数字端口、PG16+ 成员授权对象、对象式 `schemas`、`pg_users.state`、`expire_at: 'infinity'` 和数据库的 `state`、`is_template`、`strategy`、`locale_provider` 字段。校验时区分布尔值与整数，检查主机变量映射，并按继承后的 `pg_role` 和 `pg_seq` 确认每个物理集群恰有一个主库且序号唯一。
+- **TLS 与健康检查。** [`pg_sans`](/docs/pgsql/param/#pg_sans) 可为成员证书追加 DNS 名、IPv4 和 IPv6 地址。证书自动覆盖专用 HAProxy 节点及其 VIP。HAProxy 使用 `/etc/pki/ca.crt` 校验所有 Patroni HTTPS 健康检查，并修复了 Rocky Linux 9 开启 SELinux Enforcing 时的重载问题。
+- **密钥交换。** PG18+ 的 [`pg_ssl_groups`](/docs/pgsql/param/#pg_ssl_groups) 默认为 `auto`。在 EL 9.7+/10.1+、Debian 13+、Ubuntu 26.04+ 等使用 OpenSSL 3.5+ 的系统上，原生 PostgreSQL 和 Citus 自动启用混合 ML-KEM 密钥交换，组列表为 `?X25519MLKEM768/?X25519:prime256v1:secp384r1`。可选 `pqtls`、`nist` 或自定义组列表，`default` 保留 PostgreSQL 内置组。PG17 及以下版本和 Greenplum 忽略该参数。
+- **逻辑解码与 WAL。** 四套 Patroni 引导模板将 `output_plugin_libraries` 从 3 项扩至 12 项，新增 `wal2mongo`、`decoder_raw`、`decoderbufs`、`pglogical_output`、`pgactive`、`spock_output`、`pgmqtt`、`kafgres` 和 `pg_squeeze`。第三方插件仍需安装对应包。PolarDB 备份期间设置 `polar_enable_switch_wal_in_backup=on` 和 `polar_skip_padding_zero_wal_pages=off`。 [**PostgreSQL 参数**](/docs/pgsql/config/param/) · [**PolarDB**](/docs/pgsql/kernel/polardb/)
+- **查询统计。** 新集群默认对 [**监控用户**](/docs/pgsql/monitor/#监控用户) `dbuser_monitor` 设置 `pg_stat_statements.track = 'none'`，避免采集 SQL 占用 `pg_query` 的 128 个名额。已有集群需单独设置并重新连接。
+
+**备份与时间点恢复**
+
+- **初始备份。** 创建 stanza 失败时跳过本机首备。任一步失败，`pg_done` 都会显示 `[WARN]` 和 [**重试命令**](/docs/pgsql/backup/admin/#启用备份)。启用 `pg_pitr.backup` 时，剧本在暂停 Patroni 前检查主库上的 `<data>-backup`，路径已存在就提前退出。
+- **恢复目标。** `pgsql-pitr.yml` 通过 `pg-recovery`、`pg-pitr-backup` 和 `pg-clone-replica` 分阶段执行恢复。剧本校验十进制事务 ID 的格式和范围，以及 LSN 的完整格式。恢复时锁定备份集和目标时间线，通过 `/pg/tmp/recovery.log` 核对 WAL 回放进度。若还原提前退出，剧本报告原始错误。若未到达指定目标，剧本停止切换。交接时检查 Patroni 的 `/primary`、SQL 可写性和主锁。 [**时间点恢复**](/docs/pgsql/backup/restore/)
+- **从库重新加入。** 新增 `pg_pitr.replica`（`preserve`、`delta`、`basebackup`）和 `pg_pitr.repo_shared`。仓库有兼容的备份链时，主库在新时间线上创建增量备份，从库可并行执行 `--delta --type=standby`。没有兼容链或选择 `basebackup` 时，从库通过流复制从新主库克隆。仓库校验失败会中止恢复。
+- **加密与归档。** pgBackRest 对 `agens`、`pgtde` 和 `mimus` 使用 `checksum-page=n`。AgensGraph 会在 `base/` 中存储内核元数据，后两个内核可写入加密数据页。为 Percona TDE 和 Mimus 建副本时，Patroni 通过 `/pg/bin/pg-tde-basebackup` 根据源库 WAL 密钥历史选择 `fetch` 或 `stream`。启用 [`pgbackrest_tde_wal`](/docs/pgsql/param/#pgbackrest_tde_wal) 后，归档前解密 WAL，恢复时重新加密。**请先保护备份仓库。** 普通主从集群启用共享仓库后，从库可通过 `archive-get` 补取缺失的 WAL。 [**备份机制**](/docs/pgsql/backup/mechanism/)
+
+**门户、节点与容器**
+{#v470-infra}
+
+- **公网证书。** Nginx 使用 lego v5+ 通过 HTTP-01 签发证书。公网域名默认按小写域名分组，多个门户共用 `acme` 组名即可申请多域名 SAN 证书。设置 `acme: false` 可跳过签发。内部 `*.pigsty`、`.alt`、非公网后缀和已提供 `cert`、`key` 的门户会自动跳过。IPv4 SAN 使用 `-checkip` 校验。 [**证书配置**](/docs/infra/admin/cert/)
+- **部署与续期。** `/etc/nginx/link-cert` 持锁部署证书，检查新的 Nginx 工作进程是否启动，失败时回滚。`lego.timer` 每天检查两次本机已签发的证书。全部证书组部署成功后，角色尝试停用主机级 Certbot 定时器和钩子。`nginx_clean` 和 `nginx_firewall` 已从 `nginx_config` 中拆出。 [**INFRA 角色**](https://github.com/pgsty/pigsty/blob/aa5d4ca0907b5b9a3a083459e3e0f953901506f2/roles/infra/README.md)
+- **门户与日志。** [**反向代理门户**](/docs/infra/admin/portal/) 新增 `overwrite_forwarded_headers` 和 `proxy_read_timeout`，默认分别为 `false` 和 120 秒。Nginx 错误日志移至 `/var/log/nginx/error.log`，适配 SELinux 和 logrotate，Vector 不再将其作为访问日志采集。重载时保留有效的 `/run/nginx.pid`，HTTPS 重定向使用自定义 `nginx_port`。中英文门户支持明暗主题切换，门户和 Grafana 按安装版本打开模块手册和 PITR 章节。
+- **SSH 与 sudo。** `bootstrap` 复用已有的无口令密钥。控制机、节点管理员和 PostgreSQL 系统用户新建密钥时统一使用 ECDSA P-384（`~/.ssh/id_ecdsa`）。[`node_admin_ssh_exchange`](/docs/node/param/#node_admin_ssh_exchange) 默认关闭，控制机通过 `node_admin_pk_current` 和 `node_admin_pk_list` 的单向登录不受影响。Redis 系统用户不再生成闲置密钥。NODE 通过 `Defaults !fqdn` 停用 sudo 的 FQDN 查询，避免等待 DNS 响应。
+- **数据库系统用户。** [`pg_dbsu_ssh_exchange`](/docs/pgsql/param/#pg_dbsu_ssh_exchange) 仍默认为 `true`。`pg_ssh` 按集群成员在本机批量写入 `authorized_keys`，设置 `.ssh` 和 `.ssh/config` 的属主及权限（`0700` 和 `0600`）。`bin/pgsql-add` 和 `pgsql.yml` 在扩容时提示交换公钥。
+- **DNS。** [`dns_upstreams`](/docs/infra/param/#dns_upstreams) 可显式指定 dnsmasq 上游，配置在写入前校验。Debian 13 和 Ubuntu 等系统会从 `nsswitch.conf` 移除 `resolve [!UNAVAIL=return]`，使用 systemd-resolved 的实际上游替代 `127.0.0.53/54`，解决单标签主机名解析失败与转发回环。
+- **Docker 与代理。** [`docker_firewall_backend`](/docs/docker/param/#docker_firewall_backend) 在 EL10+ 默认选择 `nftables`，适配缺少 `xt_addrtype` 的精简镜像。角色将 `net.ipv4.ip_forward=1` 写入 `/etc/sysctl.d/99-z-pigsty-docker.conf`，切换后重置 Docker 遗留的 iptables/ip6tables `FORWARD DROP` 策略。节点包缓存刷新和原生 MySQL 的 RPM、DEB 安装均使用 `proxy_env`。
+
+**VAULT、Kafka 与其他模块**
+{#v470-modules}
+
+- **VAULT 正式支持。** OpenBao 直接监听 `0.0.0.0:8200`，采用 systemd `Type=notify`。角色清理 v4.6.0 占用该端口的 `vault.cfg`。[`demo/vault`](/docs/conf/vault/) 在管理节点和三个 Raft 成员上分别配置 `127.0.0.1:18200` 代理，只转发到活跃成员。二层 VIP 可选，新增 `VaultVipDown` 告警。 [**VAULT**](/docs/vault/)
+- **初始化与退役。** 管理令牌临时写入 tmpfs 上的 `/run/.pigsty-bao-token`（`0600`），在 `always` 块中清理。`vault.prom` 权限设为 `0644`，`bao.sh` 优先使用 `/etc/pki/ca.crt`。初始化会识别中断并校验 JSON 和 `root_token`，引导完成后可离线保管 `init.json`。成员通过预检后依次执行 `remove-peer`。整群移除前，`bin/vault-rm` 要求确认集群名、校验所有成员的 32 字节 `unseal.key`、提示下游依赖并收回最终快照。`--check` 也校验密钥，`-t vault_data` 同样执行移除前检查。
+- **单节点透明加密。** `deploy.yml` 完成数据库部署后，单独运行 `vault.yml` 部署 OpenBao。Mimus 和 Percona 单机模板可再用 [`pgsql-tde.yml`](/docs/pgsql/admin/tde/) 配置密钥和指定用户的表加密默认值。WAL 加密需单独启用、重启并验证。
+- **Kafka 4.4。** `node.yml` 合并加入集群与滚动重启的检查流程。系统比较 `ExecMainStartTimestamp` 和配置文件的 `mtime`，判断是否需要重启。`kafka_restart=true` 可请求全集群滚动重启。重启前按有效 `minISR` 核对控制器多数派与 broker 状态。若 `RF > 1` 且静态 `min.insync.replicas >= RF` 等条件导致操作无法继续，剧本以退出码 3 提前结束。 [**Kafka 剧本**](/docs/kafka/playbook/)
+- **Kafka 认证。** 管理通道复用活跃 broker 槽位，控制器 mTLS 证书按集群隔离（`CN=pigsty-kafka-<cluster>`），采集器通过 `SASL_USER_PASSWORD` 接收口令。退役的备用槽位通过轮换密钥规避 `KAFKA-20774`。遇到冲突的 `secrets.yml` 时停止执行，`--add-scram` 仅用于首次引导控制器。
+- **Kafka 资源与退役。** `-t kafka_provision` 可单独应用 Topic、用户、ACL 和配额变更。声明用户时省略 `acls` 会撤销受管授权。修复分离控制器的默认复制因子、Topic 正则转义、Java 属性的 `\uXXXX` 编码、EL8 Python 3.6 兼容性和 `kafka-rm.yml --check`。局部清盘前须完成有序退役，不能用 `--skip-tags kafka_retire` 跳过。 [**移除剧本**](/docs/kafka/playbook/#kafka-rmyml)
+- **JuiceFS。** 移除 `ansible-core 2.16` 断言和 `expand_argument_vars` 依赖，恢复对 EL9、Debian 12 及 Ansible 2.9+ 控制端的支持。`juice_split_args` 保留格式化选项中的空格与字面 `$VARS`。角色校验挂载与缓存路径，隐藏环境文件差异，按实例检查和清理挂载。卸载失败时保留配置以便重试。 [**JuiceFS**](/docs/juice/admin/)
+- **Silo。** 创建用户失败时跳过该用户的策略绑定，任一步失败都会报告错误。内嵌 Console 按 `minio_cluster` 筛选指标。单节点 Compose 入口为 `app/silo/`，原生部署和备份仓库由 MINIO 模块管理。 [**Silo**](/docs/minio/)
+
+**监控与动态清单**
+{#v470-monitor}
+
+- **Grafana 13.4.0。** 更新全部 68 套仪表盘的面板元数据。HAProxy 路由矩阵按服务和后端展示 `UP` 状态。告警计数取所选时段结束时的状态，已恢复的告警可在历史图中查看。PGSQL 仪表盘增加 Mimus 和 Greenplum 识别与配色，`bin/kernel-gfmap.py` 统一同步内核及版本映射。新增 [`grafana_anon_enabled`](/docs/infra/param/#grafana_anon_enabled) 控制匿名访问。
+- **面板与日志。** 修复多实例表关联、VIP 和多挂载点聚合、PGCAT 下钻、扩展目录与告警链接。原始日志面板用 `_time` 保留事件时间，统一使用 VictoriaLogs 数据源，修复 LogsQL 多选与全选筛选。PG 面板按实例块大小计算 I/O，修正检查点、锁等待、复制延迟、Patroni 领导锁与 PgBouncer 状态显示。
+- **Victoria 规则。** 更新 etcd、infra、kafka、mysql、node、pgsql、redis 和 vault 的规则。现有 **776 条静态记录规则、15 条存活记录规则和 81 条告警**。修正 PG16–19 的 `pg:ins:buf_write_rate1m` 和节点的 `node:ins:sched_timeslices_rate1m`，Kafka 偏移量速率改用 `deriv()`。`PgbouncerDown` 和 `PgbouncerExporterDown` 分别指明连接池和采集器故障。 [**监控体系**](/docs/concept/monitor/)
+- **备库断流。** 无法确认流复制状态时，`pg_lag` 返回 `NaN`。已配置上游且可连接的托管备库连续一分钟没有处于流复制状态的 WAL 接收进程时，触发 `PostgresReceiverDown`。发送端的 `PostgresReplicationBreak` 使用 `changes_prometheus`，首次采集下游连接数时不再误报。PGSQL 告警增至 17 条。
+- **PG Exporter 1.8.0。** 随节点部署的 PostgreSQL 采集模板面向 PG15–19，含 73 项查询。远程 PostgreSQL/RDS 模板保留 PG10+ 分支，共 84 项。PgBouncer 模板含 13 项，覆盖至 1.26 的统计字段。 [**采集器索引**](/docs/pgsql/metric/) · [**PG Exporter 手册**](https://exp.pgsty.com/zh/docs/)
+- **数据源和 ETCD。** INFRA 和 PGSQL 通过 Ansible `uri` 调用各 INFRA 节点本机的 Grafana API，按名称删除并重新注册数据源，隐藏请求内容。删除时接受 `404`，创建时接受 `200` 或 `201`。同时属于 `infra` 和 `etcd` 组时，`env_etcd` 保留已有的 `/etc/profile.d/etcdctl.sh`。成员端点和认证环境通过 [`etcd_conf`](/docs/etcd/admin/) 刷新。
+- **动态清单。** `pigsty.inventory` 能为空库和无主机的组生成有效清单，已有 CMDB 可单独迁移这个视图。通过 `files/cmdb.sql` 初始化的 `pigsty.pg_instance` 按全局、组、主机的顺序解析 `pg_cluster`、`pg_seq`、`pg_role`、`pg_offline_query`、`pg_weight` 和 `pg_upstream`。 [**CMDB**](/docs/concept/iac/cmdb/)
+
+**应用、平台与离线交付**
+{#v470-delivery}
+
+- **应用安装。** 新增 [**Keycloak 26.8.2**](/docs/app/keycloak/) 单节点模板。全新安装 Keycloak 或 Supabase 时，`configure -g` 生成专用凭据。内置模板带有 `.env` 且清单指定了覆盖项时，`app_install` 一次写入合并后的配置。只修改清单指定的键可单独运行 `app_config`。
+- **Supabase。** `self-hosted/v0.8.6` 默认通过同机 Nginx 提供 HTTPS 入口，网关端口只绑定回环地址，默认关闭公开注册。`conf/supabase.yml` 新增 EL10 和 Debian 13 支持。新安装预加载 `supabase_vault` 0.3.2+，取代已弃用的 `pgsodium`。两者共用 `/pg/bin/pg-getkey`（`0750`）和 `/pg/conf/pg.key`（`0600`），已有节点上的旧密钥文件保持不变。`files/supabase.sql` 同步上游 17.6.1.136 的 Vault 迁移，收回默认角色在 `vault` 模式上的权限，避免 `dbrole_readonly` 读取解密后的机密。新版同时移除单独的 `files/supabase-0.8.2.sql`。 [**Supabase 内核配置**](/docs/pgsql/kernel/supabase/)
+- **其他应用。** Dify 从 1.19.0 升至 1.20.0，配套 plugin daemon 0.6.15-local 和 sandbox 0.2.15，插件调试端口默认只绑定回环地址。Immich v3 模板按 3.4.2 更新 Valkey 9 镜像摘要。Hindsight 1.3.0 使用容器内的 Python 探测 API 与 UI。补充 InsForge 2.3.5 启动校验记录，修正 Discourse 角色授权对象校验。[**JumpServer**](/docs/app/jumpserver/) 升至 v5.2.1-ce，[**Registry**](/docs/app/registry/) 升至 3.1.4。 [**应用目录**](/docs/app/)
+- **VIBE。** 安装 `claude-code` 前先卸载旧 `claude` 包。默认关闭厂商遥测和错误报告，清单含 INFRA 组时才注入 Victoria OTLP。修复列表合并、`uv` 探测、code-server 与 JupyterLab 检查模式和口令输出脱敏。 [**VIBE 配置**](/docs/vibe/config/)
+- **Linux 与云镜像。** 推荐基线为 Rocky Linux 9.9 / 10.3、Debian 12.15 / 13.8 和 Ubuntu 22.04.5 / 24.04.5 / 26.04.1。Terraform 更新八个云供应商的镜像选择，按实例规格和架构选择 Debian 镜像。阿里云和 Vagrant 同步更新 Rocky Linux 镜像，云端 SSH 示例与校验样例统一为 RSA-4096。 [**Linux 支持**](/docs/ref/linux/) · [**Terraform**](/docs/deploy/terraform/)
+- **Docker 镜像。** Pigsty 容器将 Debian 13.8 基础镜像固定到摘要。默认构建下载并校验 **PIG 1.13.0** 的 SHA-256，该版本内嵌 632 个扩展条目，其中 557 个标注支持 PG19。需要 [**PIG 1.14.1**](https://pig.pgsty.com/zh/release/pig-1.14.1/) 的 637 项目录时，构建镜像可指定 `PIG_VERSION=1.14.1`。 [**Docker 构建**](/docs/setup/docker/)
+- **离线包与缓存。** `conf/build/oss.yml` 替代 `conf/build/dev.yml`，覆盖 EL9/10、Debian 12/13 和 Ubuntu 22.04/24.04/26.04。单仓库缓存由 SOW 通过 `--trim` 和 `--protect` 裁剪可选包，保留清单显式请求的包。多仓库打包跳过裁剪。`cache_info` 为输出目录中的 `*.tgz` 生成内容相同的 `SHA256SUMS` 和 `checksums`，支持在控制机上用 `--skip-tags always` 跳过构建机事实收集，直接重算校验清单。 [**离线安装**](/docs/setup/offline/)
+- **安装与下载。** `bin/install` 和 `bin/get-pkg` 仅在下载成功且文件非空时替换目标归档。首次安装和重跑时均检查 `bootstrap` 是否可执行及源码版本是否匹配，仓库和软件包操作失败时返回错误。新建 `/data` 和 `/data/nginx` 时指定 `0755`，保证 `umask 077` 下 Nginx 仍可访问，已有目录的权限保持不变。
+- **脚本与手册。** `bin/node-add`、`bin/node-rm`、`bin/etcd-add` 和 `bin/etcd-rm` 拒绝空选择器并去掉前导逗号。`bin/etcd-rm` 整群移除限定到 etcd 组。修正 Makefile 的 `add_ds`、`pg_rm_pkg` 和 `copy-src-*` 目标，更新 32 个角色手册、顶层剧本标签和工具链说明。安装、缓存、容器与签名工作流切换到 4.7，CI 更新至 CodeQL 4.39.5 和 cosign-installer 4.1.4（Cosign 2.5.2）。
+- **运维指南。** 发布版运维指南由 `files/AGENTS.md` 打包到 `pigsty/AGENTS.md`。`make release-dba` 可打包 5 项 Codex/Claude 运维技能和 Claude 命令。
+
+**参数与模板变更**
+{#v470-params}
+
+公共 CMDB 参数从 **399 项增至 406 项**，新增 12 项，退役 5 项。Git 仓库有 **54 份独立模板**，标准源码包排除构建专用的 `conf/build/oss.yml`，包含 **53 份独立模板**。`conf/app/supa.yml` 是指向 `supabase.yml` 的兼容入口，不重复计数。
+
+| 变更 | 参数或模板 | 默认值与行为 |
+|:---|:---|:---|
+| 新增 · INFRA | [`acme_sign`](/docs/infra/param/#acme_sign)、[`acme_curve`](/docs/infra/param/#acme_curve)、[`acme_options`](/docs/infra/param/#acme_options) | 公网证书自动签发默认关闭，密钥类型默认为 `ec384`，附加选项默认为空。 |
+| 新增 · INFRA | [`dns_upstreams`](/docs/infra/param/#dns_upstreams)、[`grafana_anon_enabled`](/docs/infra/param/#grafana_anon_enabled) | dnsmasq 上游默认为 `[]`。Grafana 匿名访问默认为 `true`，`ha/safe` 设为 `false`。 |
+| 新增 · PGSQL | [`pg_sans`](/docs/pgsql/param/#pg_sans)、[`pg_ssl_groups`](/docs/pgsql/param/#pg_ssl_groups) | 成员证书额外 SAN 默认为 `[]`，PG18+ 的 TLS 密钥交换组默认为 `auto`。 |
+| 新增 · PGSQL | [`pgbackrest_tde_wal`](/docs/pgsql/param/#pgbackrest_tde_wal) | 默认 `false`。控制 Percona TDE 和 Mimus 的 WAL 归档解密与恢复加密。WAL 加密本身需另行启用。 |
+| 新增 · PGSQL | [`pg_secret_key`](/docs/pgsql/param/#pg_secret_key)、[`pg_getkey_script`](/docs/pgsql/param/#pg_getkey_script) | 集群根密钥未指定时回退到 `sha256(pg_cluster)`。后者指定 `/pg/bin/pg-getkey` 的模板路径。 |
+| 新增 · DOCKER | [`docker_firewall_backend`](/docs/docker/param/#docker_firewall_backend) | 默认 `auto`，EL10+ 选用 `nftables`。 |
+| 新增 · VAULT | [`vault_audit_retention`](/docs/vault/param/#vault_audit_retention) | 默认保留 7 份按日轮转的审计日志。 |
+| 退役 · INFRA | `certbot_sign`、`certbot_email`、`certbot_options` | 兼容旧开关 `certbot_sign`、门户字段 `certbot` 和标签 `nginx_certbot`。旧邮箱和命令行选项不会自动传给 lego。 |
+| 退役 · PGSQL | `pgsodium_key`、`pgsodium_getkey_script` | 迁至 `pg_secret_key` 和 `pg_getkey_script`。未设置新密钥时仍可读取旧 `pgsodium_key`。 |
+| 默认值 | [`node_admin_ssh_exchange`](/docs/node/param/#node_admin_ssh_exchange)、[`claude_package`](/docs/vibe/param/#claude_package) | 节点管理员 SSH 互信由 `true` 改为 `false`。Claude 默认包名由 `claude` 改为 `claude-code`。 |
+| 默认值 | [`kafka_rm_data`](/docs/kafka/param/#kafka_rm_data) | 由 `true` 改为 `null`。整组移除默认删除数据，单成员退役默认保留数据。 |
+| 行为变更 | `pg_mode`、`pg_parameters`、`pg_role` | 新增 `mimus` 模式。实例参数支持全局、集群与实例三级设置。`pg_role` 移除隐式默认值，允许继承。 |
+| 行为变更 | `pg_listen`、`pg_pitr` | 空监听地址使 PgBouncer 仅使用 Unix 套接字。恢复参数新增 `replica` 和 `repo_shared`。 |
+| 新增模板 | [`demo/vault`](/docs/conf/vault/)、[`fork/mimus`](/docs/conf/mimus/)、[`app/keycloak`](/docs/conf/keycloak/) | 分别提供 VAULT 四节点示例、Mimus 19 和 Keycloak 单节点示例。 |
+| 退役模板 | `app/silo`、`build/dev` | 单节点 Silo 使用 `app/silo/`，原生部署使用 MINIO 模块。离线包构建改用 `build/oss`。 |
+| 模板变更 | `demo/vault`、`demo/minio`、`demo/mysql` | 均设为 `repo_enabled: false`，节点直接使用 `node,infra,pgsql` 上游源，MySQL 示例另加 `mysql` 源。 |
+{.full-width .wide .expand}
+
+**升级到 v4.7.0**
+{#v470-upgrade}
+
+从 v4.6.0 升级时，先保留现有清单、密钥和备份，按下表核对涉及的组件。修改清单后运行 `bin/validate <inventory>`，检查参数和集群拓扑。
 
 | 使用场景 | 升级时要做的事 |
 |:---|:---|
-| PostgreSQL、兼容内核与 Supabase | 在现有清单中显式保留 `pg_version`（原生 PG14 仓库与包组已退役），跨大版本或内核另行迁移。现有集群通过 Patroni DCS 修改 `ssl_groups` 或 `output_plugin_libraries`。混合 OpenSSL 3.0/3.5 的成员需选择全员支持的组，例如 `nist`。变更 `pg_sans` 后用原 CA 重签并重载证书。`agens`、`pgtde`、`mimus` 启用 `checksum-page=n` 后需执行一次全量备份。Supabase 须保留原根密钥，旧 `pgsodium_key` 仍可读取，自定义脚本迁至 `pg_getkey_script`。 [**大版本升级**](/docs/pgsql/admin/upgrade/) · [**根密钥**](/docs/pgsql/param/#pg_secret_key) |
-| 既有应用 | 升级 [**Supabase**](/docs/app/supabase/#升级现有部署) 时保留原密钥，先备份业务库与日志库，Realtime 和 Logflare 在启动时执行单向迁移。核对网关端口和独立的门户配置。[**JumpServer**](/docs/app/jumpserver/) 如使用隔离作业，先迁移到独立执行器。 |
-| 实例参数 `pg_parameters` | 普通标量现在会自动转义。升级时将手工预转义的值还原，例如将 `O''Brien` 改为 `O'Brien`，手工加倍的反斜杠也改回原值。旧式列表值可保留原有的 PostgreSQL 单引号。运行 `bin/validate <inventory>` 检查各层组变量与主机变量中的参数映射、键名、非标量值和 NUL 字节。 [实例参数](/docs/pgsql/config/param/) |
-| 公网门户证书 | 沿用原证书组名。旧门户字段 `certbot`、开关 `certbot_sign`、标签 `nginx_certbot` 仍可使用，新配置采用 `acme`、`acme_sign`、`nginx_acme`。将 Certbot 专用选项改写为 lego 的 `acme_options`。单节点执行 `make cert`，多节点加 `-l <ip> -t nginx_config,nginx_reload,nginx_acme -e acme_sign=true` 指定接收验证流量的节点运行 `infra.yml`，检查线上证书和 `lego.timer`。多个 TLS 入口需分发证书，同机另管的 Certbot 站点在迁移前需安排独立续期。 |
-| SSH 互信 | 需要管理员互信时显式设置 `node_admin_ssh_exchange: true`，已有 RSA 密钥及已授权的公钥予以保留。只有旧 RSA 密钥的 PG 集群先运行 `./pgsql.yml -l <cls> -t pg_dbsu_create,pg_ssh`。之后每次扩容，如需交换公钥，对完整集群运行 `./pgsql.yml -l <cls> -t pg_ssh`。 |
-| PGSQL VIP | `pg_vip_interface: auto` 在 `--check` 下也会探测网卡。`vip-manager.yml` 移除动态时间戳，反复渲染相同配置时文件不变。 |
-| 现有 VAULT、Kafka、DNS、Docker 或 CMDB | 从客户端验证旧 VAULT VIP 的 `/v1/sys/health?standbyok=true`，确认旧 `vault.cfg` 已清理。Kafka 缩容前迁空所有副本，每次退役一个成员，默认保留数据。故障替换先隔离旧机并加 `-e kafka_replace=true`。整组下线必须指定精确组名，默认清盘。依赖 systemd-resolved 分域路由的节点可用 `node_dns_method: none` 保留原解析配置。EL10 切换 nftables 前核对 Engine 29+、Swarm 状态和自定义 `DOCKER-USER` 规则，Swarm 部署继续使用 iptables。已有 CMDB 可按 `files/migration/cmdb-inventory/` 先存回滚 SQL 再做视图迁移。 |
-| PIG、远程监控、扩展与离线介质 | 备份改过的本地目录文件，以使用缓存的账号执行 `pig repo reload`、`pig ext reload`。用 `pig repo add pgsql -u` 重写仓库定义，APT 重叠模块在一次调用中添加。在线 PIG 源使用发布方签名密钥，自动化按名运行 `pig repo rm` 需加 `-y`；多 stanza 的恢复、PITR、过期清理或删除脚本显式传入 `-s NAME`。远程监控 PG10–13 升级采集模板前为监控账号授予 `GRANT SELECT (oid) ON pg_catalog.pg_subscription`。注意 Citus `14.3-1 → 15.0-1` 无直接 SQL 升级路径，TimescaleDB `2.32.2+` 要求 PG16.16/17.12/18.7+。离线安装需匹配源码版本、系统小版本与架构，原先读取 MD5 的脚本改用 `sha256sum -c SHA256SUMS`。 [**1.12 的兼容性变更**](https://pig.pgsty.com/zh/release/pig-1.12.0/#upgrade) · [**升级到 PIG 1.13.0**](https://pig.pgsty.com/zh/release/pig-1.13.0/#upgrade) |
+| PostgreSQL 大版本 | 显式保留 `pg_version`。原生 PG14 仓库和 `pg14-*` 包组已退役。跨大版本或更换内核时，请单独安排 [**数据库迁移**](/docs/pgsql/admin/upgrade/)。 |
+| 兼容内核与备份 | Mimus 内核和已安装的配套组件须在同一次包管理事务中升级。`agens`、`pgtde` 和 `mimus` 切换到 `checksum-page=n` 后，先在主库执行一次全量备份。 |
+| 现有集群的 TLS 和逻辑解码 | 通过 Patroni DCS 更改 `ssl_groups` 或 `output_plugin_libraries`。混用 OpenSSL 3.0 和 3.5 时，选择所有成员均支持的组，例如 `nist`。修改 `pg_sans` 后使用原 CA 重签并重载证书。 |
+| `pg_parameters` | 还原手工预转义的普通标量，例如将 `O''Brien` 改为 `O'Brien`，手工加倍的反斜杠也改回原值。列表参数可保留原有的 PostgreSQL 单引号。检查各层参数映射、键名、非标量值和 NUL 字节。 [**实例参数**](/docs/pgsql/config/param/) |
+| 扩展 | 先确认目标 PG 大版本和小版本，再核对软件包版本、SQL 升级脚本和索引重建要求。重点检查 Citus、TimescaleDB、VectorChord 和 `pg_search`。 [**扩展升级注意事项**](#v470-extension-upgrade) |
+| Supabase | 保留原 [**根密钥**](/docs/pgsql/param/#pg_secret_key)，自定义脚本迁至 `pg_getkey_script`。先备份业务库和日志库，Realtime 和 Logflare 启动时会执行单向迁移。核对网关端口和独立门户配置。 [**升级现有部署**](/docs/app/supabase/#升级现有部署) |
+| JumpServer | 使用隔离作业时，先迁移到独立执行器。 [**JumpServer**](/docs/app/jumpserver/) |
+| 公网门户证书 | 沿用原证书组名。新配置使用 `acme`、`acme_sign` 和 `nginx_acme`。按 lego 语法迁移 Certbot 选项。同机还有其他 Certbot 站点时，先安排独立续期。 |
+| 签发与续期 | 单节点执行 `make cert`。多节点指定承接 TCP 80 验证流量的节点，运行 `./infra.yml -i pigsty.yml -l <ip> -t nginx_config,nginx_reload,nginx_acme -e acme_sign=true`。检查线上证书和 `lego.timer`，并将证书分发到其他 TLS 入口。 |
+| SSH 互信 | 需要管理员互信时显式设置 `node_admin_ssh_exchange: true`。保留已有 RSA 密钥和已授权公钥。只有旧 RSA 密钥的 PG 集群先运行 `./pgsql.yml -l <cls> -t pg_dbsu_create,pg_ssh`。后续扩容需要交换公钥时，对完整集群运行 `./pgsql.yml -l <cls> -t pg_ssh`。 |
+| PGSQL VIP | `pg_vip_interface: auto` 在 `--check` 下也会探测网卡。`vip-manager.yml` 移除动态时间戳，相同配置重复渲染时文件不变。 |
+| VAULT | 从客户端检查原 VIP 的 `/v1/sys/health?standbyok=true`，确认旧 `vault.cfg` 已清理。 |
+| Kafka | 缩容前迁空待退役成员的所有副本，每次退役一个成员，默认保留数据。故障替换前先隔离旧机，再加 `-e kafka_replace=true`。整组下线须指定精确组名，默认清空数据。 |
+| DNS 与 Docker | 依赖 systemd-resolved 分域路由的节点可用 `node_dns_method: none` 保留原配置。EL10 切换 nftables 前核对 Docker Engine 29+、Swarm 状态和自定义 `DOCKER-USER` 规则。Swarm 部署继续使用 iptables。 |
+| CMDB | 按 [**视图迁移说明**](https://github.com/pgsty/pigsty/blob/aa5d4ca0907b5b9a3a083459e3e0f953901506f2/files/migration/cmdb-inventory/README.md) 先保存回滚 SQL，再迁移 `pigsty.inventory`。 |
+| 远程监控 | 远程 PG10–13 升级订阅采集模板前，授予监控用户 `pg_catalog.pg_subscription.oid` 的列级读取权限。 [**远程监控授权**](/docs/pgsql/monitor/) |
+| PIG 仓库与目录 | 备份修改过的本地目录文件，以使用缓存的账号执行 `pig repo reload` 和 `pig ext reload`。用 `pig repo add pgsql -u` 重写仓库定义。APT 有重叠的模块应一次添加。在线 PIG 源使用发布方签名密钥。 [**PIG 1.12 兼容性变更**](https://pig.pgsty.com/zh/release/pig-1.12.0/#upgrade) |
+| PIG 自动化 | 按名运行 `pig repo rm` 需加 `-y`。多 stanza 的恢复、PITR、过期清理和删除脚本显式传入 `-s NAME`。`pig do` 的 `pgsql-rm`、`pgmon-rm`、`node-rm` 和 `redis-rm` 需确认，自动化脚本先用 `--plan` 核对范围。`--xid` 使用无前导零的十进制数。 [**PIG 1.13.0**](https://pig.pgsty.com/zh/release/pig-1.13.0/#upgrade) · [**PIG 1.14.1**](https://pig.pgsty.com/zh/release/pig-1.14.1/) |
+| 离线安装 | 源码包和离线包的 Pigsty 版本须一致，系统小版本与 CPU 架构须匹配制包环境。分别核对两个归档的 SHA-256。原先按 MD5 校验的脚本改用 `sha256sum -c SHA256SUMS`。 [**离线安装与校验**](/docs/setup/offline/) |
 {.full-width .wide .expand}
+
+**已知限制与切换前检查**
+{#v470-limits}
+
+- **逻辑迁移。** 停止源端写入，等订阅追平后再核对序列。`copy-diff` 的两个新会话都可能在查询 `currval()` 时报错，空输出相同也会漏报差异。`copy-seq` 可能跳过重置过的序列。逐条检查 `last_value`、`is_called` 和递增方向，在隔离环境验证目标端首笔写入。 [**迁移注意事项**](/docs/pgsql/migration/)
+- **写入口。** HAProxy 重载、重启或调整成员后，健康检查收敛前，新建写连接可能连到从库。通过业务入口持续新建连接并验证事务提交，同时记录只读错误 `25006` 和连接失败。主库与对象存储 VIP 共用宿主机时，分别演练断电后的写入和归档读取，按实测恢复时间安排切换。
+- **表空间。** 移动数据库表空间前排空目标库连接，完成后查询 `pg_database.dattablespace` 核对实际表空间。
+- **备份与恢复。** 大版本升级后，旧的 `initial.done` 可能让新集群跳过首备。显式执行全备，核对数据库系统标识，并在隔离环境试恢复。迁移备份仓库时保留旧仓，确认目标时间线所需的 WAL 和历史文件齐全。恢复后结合本次日志和目标前后的业务记录确认恢复边界，再开放写流量。 [**恢复流程**](/docs/pgsql/backup/restore/)
 
 <a id="v470-preview"></a>
 
-### 部署验证 {#v470-validation}
+**部署验证**
+{#v470-validation}
 
-12 月 8 日的验收覆盖两种架构、七种操作系统（EL9/10、Debian 12/13、Ubuntu 22/24/26）。14 台主库各完成 512 笔事务，共 7,168 笔；每台主库的 pgBackRest 增量备份均在独立目录中恢复到指定的具名恢复点，恢复实例只包含该点之前写入的测试行。12 月 11 日在 Rocky Linux 10.3 与 Debian 13.8 的 x86_64/ARM64 上通过 `SELECT version();` 核验了 10 个分支共 25 个内核包以及原生 PostgreSQL 15–19。 [**内核版本核验记录**](/docs/pgsql/kernel/#版本)
+- **12 月 8 日，部署和恢复。** 验收覆盖 EL9/10、Debian 12/13 和 Ubuntu 22.04/24.04/26.04 的 x86_64 与 ARM64。14 台主库各完成 512 笔事务，共 7,168 笔。每台主库的 pgBackRest 增量备份均在独立目录中恢复到指定的具名恢复点，恢复实例只包含该点之前写入的测试行。
+- **12 月 11 日，内核版本。** 在 Rocky Linux 10.3 和 Debian 13.8 的 x86_64 与 ARM64 上执行 `SELECT version();`，核对了 10 个分支的 25 个内核包和原生 PostgreSQL 15–19。当次验证的 Mimus 为 19.0.1，后续仓库版本更新到 19.0.2。 [**内核版本核验记录**](/docs/pgsql/kernel/#版本)
 
-移动数据库表空间前请排空目标库连接，完成后查询 `pg_database.dattablespace`，核对实际表空间。执行时间点恢复后，请用本次恢复日志及目标前后的业务记录核对恢复边界，再开放写流量。 [**时间点恢复**](/docs/pgsql/backup/restore/)
+**PGSQL 软件包更新**
+{#v470-pgsql-packages}
 
-离线安装请选用同一版本的源码包和系统包，分别核对发布清单中的 SHA-256。系统小版本和 CPU 架构也须与制包环境匹配。 [**离线安装与校验**](/docs/setup/offline/)
+从 [**v4.6.0**](#v460)（2026-11-13）到 **v4.7.0**（2026-12-16），[**RPM 日志**](https://doc.pgext.cloud/zh/release/rpm/) 和 [**DEB 日志**](https://doc.pgext.cloud/zh/release/deb/) 共记录 6 个批次，分别有 615 条和 582 条变更。按包名合并后共 **512 项**，包括兼容内核、扩展、工具和依赖库。Docker 和 Nginx 的上游包在备注中单独标明。 [**跳至 INFRA 软件包**](#v470-infra-packages)
+
+- 旧版本取本期首次变更前的版本，新版本取本期最后一次记录的版本。新增或补包的旧版本、下架包的新版本用「—」表示。新旧版本相同时，备注说明平台覆盖、重建、打包变更或暂缓支持的原因。
+- RPM 与 DEB 版本不同时分行列出。「仅 RPM」或「仅 DEB」表示本期只有该格式的日志记录了变更。可选包、仅有构建配方和暂缓发布的包均按日志列出，具体可用性请查 [**扩展矩阵**](https://pgext.cloud/matrix)。
+- TimescaleDB 按 PG 大版本分行标注，并用 [**PIG 1.14.1 的包矩阵**](https://github.com/pgsty/pig/blob/v1.14.1/cli/ext/assets/extension.csv) 补充 PG16–19 的版本。Mimus 19 和配套包均为本期新增，17 个外部扩展已用 19.0.2 SDK 重建。
+
+| 软件包 | 旧版本 | 新版本 | 备注 |
+|:---|:---:|:---:|:---|
+| [`acdat`](/ext/e/acdat/) | `0.1.1` | `0.1.1` | 新增 PG19 支持 |
+| [`address_standardizer`](/ext/e/address_standardizer/) | `3.7.0` | `3.7.0` | 新增 PG19 支持，由 PGDG 提供 |
+| [`addressing_dictionary`](/ext/e/addressing_dictionary/) | `1.1` | `1.1` | 新增 PG19 支持 |
+| [`age`](/ext/e/age/) | RPM `1.8.0-1`<br>DEB `1.7.0` | RPM `1.8.0-2`<br>DEB `1.8.0` | PG18 双架构。RPM 将位码并入主包，DEB 的 PG17 包保留 1.7.0 |
+| [`aggs_for_arrays`](/ext/e/aggs_for_arrays/) | `1.3.3` | `1.3.3` | 新增 PG19 支持 |
+| [`aggs_for_vecs`](/ext/e/aggs_for_vecs/) | `1.4.1` | `1.4.1` | 适配 PG19 的 `numeric` 运算 |
+| `apache-arrow` | `25.0.1` | `26.0.1` | 仅 DEB。更新运行库与开发包，保留 ABI 25 运行库。Debian 12 保留 Arrow 24 |
+| [`argm`](/ext/e/argm/) | `1.1.1` | `1.1.1` | 新增 PG19 支持 |
+| `arrow` | `25.0.1` | `26.0.1` | 仅 RPM。Arrow 与 Arrow Compute 升至 ABI 2600 |
+| [`asn1oid`](/ext/e/asn1oid/) | `1.6-2` | `1.6-3` | 仅 RPM。新增 PG19 支持，位码并入主包 |
+| [`aws_s3`](/ext/e/aws_s3/) | `0.0.1` | `0.0.1` | 新增 PG19 支持 |
+| `babelfish-17` | `5.7.0-1` | `5.7.0-3` | PG17.11，依赖同版 `-core` 包 |
+| `babelfish-18` | `6.2.0-1PGSTY` | `6.2.0-4` | PG18.6，依赖同版 `-core` 包。TDS 支持 PG18 默认 TLS 组，EL8 重启前须从 `ssl_tls13_ciphers` 移除 TLS 1.2 套件 |
+| `babelfish-19` | — | `7.0.0~alpha1-2` | PG19.0 移植预览版，含 `babelfishpg_common` 和 `babelfishpg_tsql`，依赖同版 `-core` 包。`fork/mssql` 仍使用 PG17/18 |
+| [`block_copy_command`](/ext/e/block_copy_command/) | `0.1.5-1` | `0.1.5-4` | 使用 pgrx 0.20.1 重建 |
+| [`cat_tools`](/ext/e/cat_tools/) | `0.4.0` | `0.4.0` | 新增 PG19 支持 |
+| `cgal54` | `5.4.2` | `5.4.2` | 仅 RPM。停用 EL8 配方目标 |
+| [`chkpass`](/ext/e/chkpass/) | `1.0` | `1.0` | 新增 PG19 支持 |
+| [`citus`](/ext/e/citus/) | `14.3.0` | `15.0.0` | PG17–19 用 15.0.0。PG15 从 13.5.0 升至 13.6.0，PG16 从 14.3.0 升至 14.4.1。`citus` 和 `citus_columnar` 缺少 `14.3-1 → 15.0-1` 升级脚本 |
+| [`codesystem`](/ext/e/codesystem/) | `0.2.1` | `0.2.1` | 仅 RPM。适配 PG19 的 C11 编译 |
+| [`colnames`](/ext/e/colnames/) | `1.7.1` | `1.7.1` | 新增 PG19 支持 |
+| [`column_encrypt`](/ext/e/column_encrypt/) | `4.0` | `4.0` | 新增 PG19 支持 |
+| `containerd.io` | `2.4.2-3` | `2.4.2-4` | 独立的 `docker` 上游仓库 |
+| [`count_distinct`](/ext/e/count_distinct/) | `3.0.2` | `3.0.2` | 新增 PG19 支持，RPM 由 PGDG 提供 |
+| [`credcheck`](/ext/e/credcheck/) | `6.0` | `6.0` | 仅 RPM。新增 PG19 支持，由 PGDG 提供 |
+| `cri-dockerd` | RPM `0.3.14`<br>DEB `0.3.16` | `0.3.26` | RPM 更新 EL8 并新增 EL9（x86_64），DEB 覆盖 Debian 12 和 Ubuntu 22.04/24.04 |
+| [`cron_utils`](/ext/e/cron_utils/) | `0.1.0` | `0.1.0` | 新增 PG19 支持 |
+| [`cryptint`](/ext/e/cryptint/) | `1.0.0` | `1.0.0` | 新增 PG19 支持 |
+| [`currency`](/ext/e/currency/) | `0.0.6` | `0.0.6-2` | `pg_currency` 沿用原 Git 快照，DEB 版本排序低于旧 `+git` 包 |
+| [`data_historization`](/ext/e/data_historization/) | `1.1.0` | `1.1.0` | 新增 PG19 支持 |
+| [`datasketches`](/ext/e/datasketches/) | `1.7.0` | `1.7.0` | 新增 PG19 支持，C++14 编译 |
+| [`db2fce`](/ext/e/db2fce/) | RPM `0.0.17`<br>DEB — | `0.0.17` | 新增 PG19 支持，DEB 补齐架构无关包 |
+| [`db_migrator`](/ext/e/db_migrator/) | `1.0.0` | `1.0.0` | 新增 PG19 支持 |
+| [`dbt2`](/ext/e/dbt2/) | `0.62.0` | `0.62.0` | 新增 PG19 支持。EL 的 PG17–19 包由 PGDG 提供 |
+| [`ddl_historization`](/ext/e/ddl_historization/) | `1.0.0` | `1.0.0-2` | 新增 PG19 支持，沿用原快照。DEB 版本排序低于旧 `+git` 包 |
+| [`ddlx`](/ext/e/ddlx/) | `0.31` | `0.32` | 新增 PG19 支持，DDL 排除内部触发器 |
+| [`ddsketch`](/ext/e/ddsketch/) | `1.0.1` | `1.0.1` | 新增 PG19 支持 |
+| [`decoder_raw`](/ext/e/decoder_raw/) | `1.0` | `1.0.0-1` | 新增 PG19 支持，沿用解码插件快照 |
+| [`decoderbufs`](/ext/e/decoderbufs/) | `3.7.0` | `3.8.0.Beta1` | PGDG 更新 PG15–18 RPM 和 PG15–19 DEB。PG19 的 PGSTY RPM 为 3.7.1，需登记逻辑解码插件。DEB 控制文件仍为 0.1.0 |
+| `docker-buildx-plugin` | `0.38.1` | `0.39.1` | 独立的 `docker` 上游仓库 |
+| `docker-ce` | `29.9.2` | `29.9.3` | 独立的 `docker` 上游仓库 |
+| `docker-ce-cli` | `29.9.2` | `29.9.3` | 独立的 `docker` 上游仓库 |
+| `docker-ce-rootless-extras` | `29.9.2` | `29.9.3` | 独立的 `docker` 上游仓库 |
+| `docker-compose-plugin` | `5.7.0` | `5.7.2` | 独立的 `docker` 上游仓库 |
+| [`documentdb`](/ext/e/documentdb/) | `1.0` | `1.2` | 含 `documentdb_core` 和 `documentdb_extended_rum`，支持 PG16–19。RPM 的 PG15 仅提供扩展，DEB 在 PG18+ 内置 RUM |
+| [`duckdb_fdw`](/ext/e/duckdb_fdw/) | `2.0.2-1` | `2.0.2-2` | PG15–19，随 DuckDB 2.0.1 重建 |
+| `duckdb_fdw_14` | — | — | 仅 RPM。EL9/10 因缺少依赖下架 |
+| [`edtf_postgres`](/ext/e/edtf_postgres/) | `1.3.2` | `2.0.4` | PG15–19，2.0 调整日期边界。缺少从 2.0.1 升级的 SQL 脚本 |
+| [`emaj`](/ext/e/emaj/) | `5.0.1` | `5.0.1` | 新增 PG19 支持，RPM 由 PGDG 提供 |
+| [`encsearch`](/ext/e/encsearch/) | `0.1.1-1` | `0.1.1-2` | 仅 RPM。使用 pgrx 0.20.1 重建 |
+| [`etcd_fdw`](/ext/e/etcd_fdw/) | `0.0.1` | `0.0.1` | 使用 pgrx 0.20.1 重建 |
+| [`external_file`](/ext/e/external_file/) | `1.2` | `1.2` | 新增 PG19 支持 |
+| [`faker`](/ext/e/faker/) | `0.5.3` | `0.5.3` | 仅 DEB。新增 PG19 支持 |
+| [`fbsql`](/ext/e/fbsql/) | `0.1.0` | `0.1.0` | PG16–19 |
+| [`firebird_fdw`](/ext/e/firebird_fdw/) | `1.4.2` | `1.4.2` | 新增 PG19 支持 |
+| [`first_last_agg`](/ext/e/first_last_agg/) | RPM `0.1.4`<br>DEB — | RPM `0.1.4`<br>DEB `0.1.4-2` | 新增 PG19 支持，DEB 补包的版本排序低于旧快照 |
+| [`floatfile`](/ext/e/floatfile/) | `1.3.1` | `1.3.1` | 新增 PG19 支持 |
+| [`floatvec`](/ext/e/floatvec/) | `1.1.1` | `1.1.1` | 新增 PG19 支持 |
+| [`fsm_core`](/ext/e/fsm_core/) | `1.1.0` | `1.4.2` | PG15–19，依赖 `pg_cron`。1.4.0 起采用 AGPL-3.0-only，附 `1.4.1 → 1.4.2` 升级脚本 |
+| `gdal38` | `3.8.5` | `3.8.5` | 仅 RPM。停用 EL8 配方目标 |
+| [`geoip`](/ext/e/geoip/) | `0.4.0` | `0.4.0-2` | 新增 PG19 支持，沿用原快照。DEB 版本排序低于旧 `+git` 包 |
+| `graphblas` | `10.5.2` | `10.5.3` | LAGraph、OneSparse 依赖库 |
+| `groonga` | RPM `16.1.5`<br>DEB `16.1.3` | RPM `16.1.9-1`<br>DEB `16.1.8` | 配套 MeCab 和 Arrow 26。EL9/10 使用 16.1.9，Debian 12 保留 16.0.5 |
+| `groonga-bin` | — | `16.0.5-1` | 仅 DEB。Debian 12 命令行工具 |
+| `groonga-token-filter-stem` | — | `16.0.5-1` | 仅 DEB。Debian 12 词干过滤器 |
+| [`h3`](/ext/e/h3/) | `4.5.0` | `4.5.0` | PG17–19，新增 PG19 支持 |
+| `haproxy` | `3.4.7` | `3.4.9` | 修复 HTTP/3 崩溃与 HTTP/2 连接泄漏。OpenSSL 兼容构建需在 `global` 中配置 `limited-quic` 才能启用 QUIC |
+| [`hashtypes`](/ext/e/hashtypes/) | `0.1.5` | `0.1.5` | 适配 PG19 的变长数据接口 |
+| [`hdfs_fdw`](/ext/e/hdfs_fdw/) | `2.3.3` | `2.4.0` | 仅 DEB。PG15–19，Debian 与 Ubuntu |
+| [`hdr_histogram`](/ext/e/hdr_histogram/) | `1.0.0` | `1.0.0` | 新增 PG19 支持 |
+| `hunspell_*` | `1.0` | `1.0` | 10 种词典新增 PG19 支持 |
+| [`hydra`](/ext/e/columnar/) | `1.1.2-1` | `1.1.2-2` | 重建 PG15–16 的 `columnar`，RPM 将位码并入主包 |
+| [`iban`](/ext/e/iban/) | — | `1.2.0` | PG15–18，支持校验和验证的 IBAN 类型 |
+| [`icu_ext`](/ext/e/icu_ext/) | `1.11.0` | `1.11.0` | 仅 RPM。新增 PG19 支持，由 PGDG 提供 |
+| [`imgsmlr`](/ext/e/imgsmlr/) | `1.0` | `1.0.0-1` | 新增 PG19 支持，沿用同一 Git 快照 |
+| [`index_advisor`](/ext/e/index_advisor/) | `0.2.1` | `0.2.1` | 新增 PG19 支持 |
+| [`is_jsonb_valid`](/ext/e/is_jsonb_valid/) | `0.1.4` | `0.1.4` | 新增 PG19 支持 |
+| [`istore`](/ext/e/istore/) | `0.1.12` | `0.1.12` | 新增 PG19 支持 |
+| `ivorysql-15` | — | `2.3-1` | PG15.3，含 PL/iSQL 与 orafce 3.18。RPM 覆盖 EL9/10 |
+| `ivorysql-16` | — | `3.4-1` | PG16.4，RPM 覆盖 EL9/10 |
+| `ivorysql-17` | — | `4.6-1` | PG17.6，RPM 覆盖 EL9/10 |
+| `ivorysql-18` | `5.6-1` | `5.6-2` | PG18.6，RPM 本批更新 EL9/10 |
+| `ivorysql-18-contrib` | RPM `5.6-1PGSTY`<br>DEB `5.6` | RPM `5.6-6`<br>DEB `5.6-4` | 内含 pgvector 1.0.0、PGroonga 4.1.1，修复 PostGIS 栅格问题。EL9/10 使用 Groonga 16.1.9 重建 |
+| `ivorysql-19` | — | `6.0-2` | PG19.0，内核和私有 libpq 位于 `/usr/ivory-19`。PG18 保留 5.6 |
+| [`jdbc_fdw`](/ext/e/jdbc_fdw/) | `0.5.0` | `0.5.0` | 应用 PG19 兼容补丁 |
+| [`jev`](/ext/e/jev/) | `0.2.1` | `0.2.1` | 新增 PG19 支持，补齐 PG18 双架构软件包 |
+| [`jsonschema`](/ext/e/jsonschema/) | `0.1.11-1` | `0.1.11-2` | 使用 pgrx 0.20.1 重建 |
+| [`jsquery`](/ext/e/jsquery/) | — | `1.2-1` | 仅 RPM。EL9/10 新增 PG19，上游提交 f43eabd |
+| [`kafgres`](/ext/e/kafgres/) | `0.3.2` | `0.3.3` | PG15–19，适配 PG19 逻辑解码 |
+| [`kafka_fdw`](/ext/e/kafka_fdw/) | `0.0.3` | RPM `0.0.3-3`<br>DEB `0.0.3-2` | 适配 PG19 的 tuplestore，沿用原快照。DEB 版本排序低于旧 `+git` 包 |
+| `keepalived` | `2.4.3-1` | `2.4.3-3` | 仅 RPM。EL9.9/10.3，PGDG 修订 3 |
+| `lagraph` | `1.2.2` | `1.2.2` | 随 GraphBLAS 10.5.3 重建 |
+| [`lead`](/ext/e/tin/) | `1.0.6-1` | `1.0.6-2` | PG17–19，适配 PG19 规划器钩子 |
+| `libduckdb` | `1.5.5` | `1.5.6` | 等待上游调试符号，1.5.6 暂缓发布 |
+| `libpgfeutils15` | `15.19` | `15.20` | 仅 RPM。更新前端静态库 |
+| `libpgfeutils16` | `16.15` | `16.16` | 仅 RPM。更新前端静态库 |
+| `libpgfeutils17` | `17.11` | `17.12` | 仅 RPM。更新前端静态库 |
+| `libpgfeutils18` | `18.6` | `18.7` | 仅 RPM。更新前端静态库 |
+| [`libx509pq`](/ext/e/libx509pq/) | `1.3` | `1.3` | 新增 PG19 支持 |
+| [`log_fdw`](/ext/e/log_fdw/) | `1.5` | `1.5` | 新增 PG19 支持 |
+| [`logerrors`](/ext/e/logerrors/) | `2.1.5` | `2.1.6` | 仅 DEB。新增 PG19 支持 |
+| [`logical_ddl`](/ext/e/logical_ddl/) | `0.1.0` | `0.1.0` | 应用 PG19 兼容补丁 |
+| [`login_hook`](/ext/e/login_hook/) | `1.9` | `1.9` | 新增 PG19 支持 |
+| [`lolor`](/ext/e/lolor/) | `1.2.3` | `1.2.3` | 随 pgEdge 15–18 重建 |
+| [`lower_quantile`](/ext/e/lower_quantile/) | `1.0.3` | `1.0.3` | 新增 PG19 支持 |
+| [`macavity`](/ext/e/macavity/) | `0.2.0` | `0.2.1` | 适配 PG19 服务端头文件 |
+| [`md5hash`](/ext/e/md5hash/) | `1.0.1` | `1.0.1` | 新增 PG19 支持 |
+| [`mimeo`](/ext/e/mimeo/) | `1.5.1` | `1.5.1` | 仅 RPM。新增 PG19 支持 |
+| `mimus-19` | — | `19.0.2-10` | PG19.0，启用 io_uring。修复 Babelfish 独立建索引与 `pg_dump` 选择性导出，内核与已安装的配套包须在同一事务中升级 |
+| `mimus-19-anon` | — | `3.4.0-10` | 数据脱敏 |
+| `mimus-19-babelfish` | — | `7.0.0-10` | T-SQL 与 TDS 协议，修复映射登录时的 guest 成员清理 |
+| `mimus-19-contrib` | — | `19.0.2-10` | Mimus 19.0.2 配套的 PostgreSQL contrib 模块 |
+| `mimus-19-credcheck` | — | `6.0-10` | 凭据策略 |
+| `mimus-19-cron` | — | `1.6.8-10` | 定时任务 |
+| `mimus-19-dev` | — | `19.0.2-10` | 仅 DEB。头文件和 PGXS，RPM 包名为 `mimus-19-devel` |
+| `mimus-19-devel` | — | `19.0.2-10` | 仅 RPM。头文件和 PGXS，DEB 包名为 `mimus-19-dev` |
+| `mimus-19-documentdb` | — | `1.2-10` | MongoDB 兼容扩展，修复逻辑备份 |
+| `mimus-19-lolor` | — | `1.2.3-10` | 大对象逻辑复制 |
+| `mimus-19-mysql` | — | `1.0-10` | `pg_mysql` 1.0，修复 `UPDATE` 赋值顺序和影响行数 |
+| `mimus-19-pg-stat-monitor` | — | `2.4.1-10` | SQL 统计 |
+| `mimus-19-pgaudit` | — | `19.0-10` | 审计日志 |
+| `mimus-19-pgtde` | — | `2.3.0-10` | TDE 备份、回退与升级工具 |
+| `mimus-19-postgis` | — | `3.7.0-10` | 几何与拓扑 |
+| `mimus-19-set-user` | — | `4.3.0-10` | 角色切换审计 |
+| `mimus-19-snowflake` | — | `2.6.1-10` | 雪花 ID |
+| `mimus-19-spock` | — | `5.0.15-10` | 多主复制。快照过期可能导致扩容失败，DEB 还需注意节点清理阻塞 |
+| `mimus-19-vchord` | — | `1.5.0-10` | VectorChord 向量索引 |
+| `mimus-19-vector` | — | `1.0.0-10` | pgvector 向量检索 |
+| `mimus-19-wal2json` | — | `2.7-10` | 逻辑解码输出 JSON |
+| [`mobilitydb`](/ext/e/mobilitydb/) | `1.3.1` | `1.3.3-2` | PG15–19，补充许可声明。`mobilitydb_datagen` 缺少 `1.3.2 → 1.3.3` 升级脚本 |
+| [`mongo_fdw`](/ext/e/mongo_fdw/) | `5.5.3` | RPM `5.5.3`<br>DEB `5.6.0` | 新增 PG19 支持。RPM 的 libmongoc 2 兼容旧 EJSON，DEB 补齐 PG15–19。PIG 1.14.1 目录中两者均为 5.6.0 |
+| [`multicorn`](/ext/e/multicorn/) | `3.2` | `3.2-2` | 仅 DEB。修复 PG19 的 Python 初始化问题，PG15–19 需配套安装同版 `python3-multicorn` |
+| `mysqlcompat` | `0.0.7` | `0.0.7` | 仅 DEB。SQL 配方，仅 resolute 有 PG14–18 包 |
+| `nginx` | `1.31.8` | `1.31.10` | 独立的 `nginx` 上游仓库，主线版 |
+| `nginx-module-acme` | `1.31.8+0.4.1` | `1.31.10+0.4.2` | 独立的 `nginx` 上游仓库，匹配 Nginx 构建版本 |
+| [`nominatim_fdw`](/ext/e/nominatim_fdw/) | `2.3` | `2.3` | 新增 PG19 支持，RPM 由 PGDG 提供 |
+| [`numeral`](/ext/e/numeral/) | `1.3-6` | `1.3-7` | 仅 RPM。新增 PG19 支持，位码并入主包 |
+| [`oai_fdw`](/ext/e/oai_fdw/) | `1.16.0` | `1.16.0` | 新增 PG19 支持 |
+| [`odbc_fdw`](/ext/e/odbc_fdw/) | `0.6.1` | `0.6.1` | 仅 DEB。新增 PG19 支持 |
+| [`omni_*`](/ext/e/omni/) | RPM `20250120` / `20250507` / `20251108`<br>DEB `20250120` / `20251108` | `20260212` | Omnigres，PG15–18。PG19 等待反解析器移植 |
+| [`omnisketch`](/ext/e/omnisketch/) | `1.0.2` | `1.0.2` | 适配 PG19 的服务端头文件 |
+| [`onesparse`](/ext/e/onesparse/) | `1.0.0` | `1.0.0` | GraphBLAS 10.5.3、LAGraph 1.2.2 |
+| [`online_advisor`](/ext/e/online_advisor/) | `1.0` | `1.0` | PG15–18，暂缓支持 PG19 |
+| `openhalodb-18` | `18.6` | `18.6.1` | 仅 RPM 配方，含 aux_mysql 1.9 |
+| `openhalodb-19` | — | `19.0.0-2` | PG19.0，含 `aux_mysql` 2.0。覆盖 EL9/10 和 5 个 Debian、Ubuntu 发行版 |
+| `orioledb-16` | `1.10.3-1` | `1.10.3-3` | PG16.15，使用同版 SDK 重建 |
+| `orioledb-17` | `1.10.3-1` | `1.10.3-3` | PG17.11，使用同版 SDK 重建 |
+| `orioledb-18` | `1.10.3-1` | `1.10.3-3` | PG18.6，使用同版 SDK 重建 |
+| [`pagevis`](/ext/e/pagevis/) | `0.1` | `0.1` | 新增 PG19 支持 |
+| [`parray_gin`](/ext/e/parray_gin/) | `1.5.0` | `1.5.0` | 新增 PG19 支持 |
+| [`passwordcheck_cracklib`](/ext/e/passwordcheck_cracklib/) | `3.2.1` | `3.2.1` | 新增 PG19 支持 |
+| [`passwordpolicy`](/ext/e/passwordpolicy/) | `2.0.6` | `2.0.6` | 新增 PG19 支持，RPM 由 PGDG 提供 |
+| `pdu` | `3.0.25.12` | `3.0.25.12-2` | PG15–18 命令行工具。沿用原快照，DEB 版本排序低于旧 `+git` 包 |
+| `percona-telemetry-agent` | `1.0.3` | — | 撤包 |
+| [`periods`](/ext/e/periods/) | RPM `1.2.3`<br>DEB — | `1.2.3` | 新增 PG19 支持，DEB 补包 |
+| [`permuteseq`](/ext/e/permuteseq/) | `1.2.2` | `1.2.2` | 适配 PG19 的元组头文件 |
+| [`pg4ml`](/ext/e/pg4ml/) | `2.0` | `2.0` | 新增 PG19 支持 |
+| [`pg_accumulator`](/ext/e/pg_accumulator/) | `1.2.0` | `1.2.0` | 新增 PG19 支持 |
+| [`pg_acl`](/ext/e/acl/) | `1.0.4` | `1.0.4` | 新增 PG19 支持 |
+| `pg_adhoc` | `19.0` | `19.1` | 仅 RPM。PG18–19，依赖同版 `pg_filedump`，PG19 使用静态链接 |
+| [`pg_agent_gate`](/ext/e/pg_agent_gate/) | `0.4.1` | `0.4.5` | PG18–19，使用 pgrx 0.20.1 构建 |
+| [`pg_ai_query`](/ext/e/pg_ai_query/) | `0.1.1` | `0.1.1` | 修复 EL9/10 的 PG19 构建，Debian 13 和 Ubuntu 24.04/26.04 新增 PG19 包 |
+| [`pg_anon`](/ext/e/anon/) | `3.3.2-1` | `3.4.0` | PG15–19，按上游 3.4 升级指南重建 `anon` |
+| [`pg_arraymath`](/ext/e/arraymath/) | `1.1` | `1.1.0-1` | 新增 PG19 支持，沿用同一 Git 快照 |
+| `pg_ash` | `1.2` | `2.0` | 扩展名为 `ash`。旧包为 1.2，1.5 仅有 PG19 配方。RPM 改用 noarch 包，DEB 扩展到 PG19 和更多发行版 |
+| [`pg_auditor`](/ext/e/pg_auditor/) | `0.3` | `0.3.0-1` | 新增 PG19 支持，沿用同一 Git 快照 |
+| [`pg_auth_mon`](/ext/e/pg_auth_mon/) | `5.0` | `5.0` | 新增 PG19 支持，RPM 由 PGDG 提供 |
+| [`pg_background`](/ext/e/pg_background/) | `2.0.4` | `2.0.5` | 新增 PG19 支持，报告登记 PID 前退出的情况。RPM 由 PGDG 提供 |
+| [`pg_base36`](/ext/e/base36/) | `1.1.1` | `1.1.1` | 新增 PG19 支持 |
+| [`pg_base58`](/ext/e/pg_base58/) | `0.0.1-2` | RPM `0.0.1-5`<br>DEB `0.0.1-6` | 使用 pgrx 0.20.1 重建 |
+| [`pg_base62`](/ext/e/base62/) | `0.0.1` | `0.0.1` | 新增 PG19 支持 |
+| [`pg_bestmatch`](/ext/e/pg_bestmatch/) | `0.0.2-1` | RPM `0.0.2-4`<br>DEB `0.0.2-5` | 使用 pgrx 0.20.1 重建 |
+| [`pg_bigm`](/ext/e/pg_bigm/) | `1.2` | `1.2` | PG15–19，11 月 18 日版。RPM 由 PGDG 提供 |
+| [`pg_bikram_sambat`](/ext/e/pg_bikram_sambat/) | `0.1.0` | `0.1.0` | 新增 PG19 支持 |
+| [`pg_biscuit`](/ext/e/biscuit/) | `3.1.0` | `3.1.1` | PG16–19，按上游清单安装 SQL |
+| [`pg_bulkload`](/ext/e/pg_bulkload/) | `3.1.23` | `3.1.23` | PG15–18，暂缓支持 PG19 |
+| [`pg_byteamagic`](/ext/e/byteamagic/) | `0.2.4` | `0.2.4` | 新增 PG19 支持 |
+| [`pg_bzip`](/ext/e/bzip/) | `1.0.0` | `1.0.0` | 适配 PG19 的变长属性头文件 |
+| [`pg_cardano`](/ext/e/pg_cardano/) | `1.2.0-1` | `1.3.0` | PG15–19，支持 Cardano 交易解码 |
+| [`pg_cheat_funcs`](/ext/e/pg_cheat_funcs/) | `1.0` | `1.0` | PG15–18，暂缓支持 PG19 |
+| [`pg_checksums`](/ext/e/pg_checksums/) | `1.4` | `1.4` | 新增 PG19 支持，由 PGDG 提供 |
+| [`pg_circuit`](/ext/e/pg_circuit/) | `0.1.0` | `0.1.0` | PG16–18，同版包摘要变化 |
+| [`pg_cjk_parser`](/ext/e/pg_cjk_parser/) | `0.1.0` | `0.1.0` | PG15–18，暂缓支持 PG19 |
+| [`pg_clickhouse`](/ext/e/pg_clickhouse/) | `0.11.1` | `0.11.1` | 新增 PG19 支持 |
+| [`pg_column_tetris`](/ext/e/pg_column_tetris/) | `0.1.0` | `0.1.0` | 新增 PG19 支持 |
+| [`pg_command_fw`](/ext/e/pg_command_fw/) | `0.1.0-1` | `0.1.0-4` | 使用 pgrx 0.20.1 重建 |
+| [`pg_convert`](/ext/e/convert/) | `0.1.0-1` | `0.1.0-4` | 使用 pgrx 0.20.1 重建 |
+| [`pg_cooldown`](/ext/e/pg_cooldown/) | `0.1` | `0.1` | 新增 PG19 支持 |
+| [`pg_country`](/ext/e/country/) | `0.0.4` | `0.0.4` | 新增 PG19 支持 |
+| [`pg_crash`](/ext/e/pg_crash/) | `0.3` | `0.3` | 新增 PG19 支持 |
+| [`pg_csv`](/ext/e/pg_csv/) | `1.0.2` | `1.0.2` | 仅 RPM。新增 PG19 支持，由 PGDG 提供 |
+| [`pg_curl`](/ext/e/pg_curl/) | `2.5.0` | `2.5.0` | 新增 PG19 支持 |
+| [`pg_datasentinel`](/ext/e/pg_datasentinel/) | `1.0` | `1.0` | PG15–18，PG19 测试失败 |
+| [`pg_dbms_errlog`](/ext/e/pg_dbms_errlog/) | `2.4` | `2.4` | 仅 DEB。新增 PG19 支持 |
+| [`pg_dbms_job`](/ext/e/pg_dbms_job/) | `2.0` | `2.1` | 仅 DEB。PG15–19，修复 worker 计数和调度器恢复 |
+| [`pg_dbms_lock`](/ext/e/pg_dbms_lock/) | `2.0` | `2.0` | 仅 DEB。新增 PG19 支持 |
+| [`pg_dbms_metadata`](/ext/e/pg_dbms_metadata/) | `1.0.0` | `1.1.0` | 新增 PG19 支持，处理枚举和重载 DDL。PGDG 提供 PG15/18/19 的 RPM |
+| [`pg_describe`](/ext/e/pg_describe/) | `1.0.0` | `1.0.0` | 适配 PG19 的 tuplestore 接口 |
+| [`pg_dirtyread`](/ext/e/pg_dirtyread/) | `2.8` | `2.8` | 仅 RPM。新增 PG19 支持 |
+| [`pg_disorder`](/ext/e/pg_disorder/) | `0.1.0` | `0.1.0` | 应用 PG19 兼容补丁 |
+| [`pg_dispatch`](/ext/e/pg_dispatch/) | `0.1.5` | `0.1.5` | 新增 PG19 支持，EL9/10 覆盖两种架构 |
+| [`pg_drop_events`](/ext/e/pg_drop_events/) | `0.1.0` | `0.1.0` | 新增 PG19 支持 |
+| [`pg_duckdb`](/ext/e/pg_duckdb/) | `1.2.0` | `1.2.3` | PG15–19，内嵌 DuckDB 2.0.1。新增外部服务器 `duckdb`，`duckdb.json` 更名为 `duckdb.any_json` |
+| [`pg_ducklake`](/ext/e/pg_ducklake/) | `1.0.3-1` | `1.1.0` | 新增 PG19 支持。在 PG19 上建议与 `pg_duckdb` 分实例运行 |
+| [`pg_durable`](/ext/e/pg_durable/) | `0.2.9-1` | `0.2.9-2` | 使用 pgrx 0.20.1 重建 |
+| [`pg_duration`](/ext/e/pg_duration/) | `1.0.2` | `1.0.2` | PG17–19 |
+| [`pg_ecdsa`](/ext/e/pguecc/) | `1.0` | `1.0` | 新增 PG19 支持 |
+| [`pg_emailaddr`](/ext/e/emailaddr/) | RPM `0-3`<br>DEB `0` | RPM `0-4`<br>DEB `0` | 新增 PG19 支持，RPM 将位码并入主包 |
+| [`pg_enigma`](/ext/e/pg_enigma/) | `0.5.0-1` | `0.5.0-4` | 使用 pgrx 0.20.1 重建 |
+| [`pg_envvar`](/ext/e/envvar/) | `1.0.1` | `1.0.1` | 新增 PG19 支持 |
+| [`pg_eviltransform`](/ext/e/pg_eviltransform/) | `0.0.7` | `0.0.9` | PG15–19，pgrx 0.20.1 |
+| [`pg_explain_ui`](/ext/e/explain_ui/) | `0.0.2-4` | `0.0.2-5` | 使用 pgrx 0.20.1 重建 |
+| [`pg_extra_time`](/ext/e/pg_extra_time/) | `2.1.0` | `2.1.0` | 新增 PG19 支持，RPM 由 PGDG 提供 |
+| [`pg_fact_loader`](/ext/e/pg_fact_loader/) | RPM —<br>DEB `2.0.1-1` | RPM `2.0.1`<br>DEB `2.0.1-3` | PG15–19，架构无关的 SQL 包。EL9/10 补包 |
+| [`pg_failover_slots`](/ext/e/pg_failover_slots/) | `1.2.1` | RPM `1.2.1-2`<br>DEB `1.2.1` | EL9/10 补齐 PG19 复制槽 API 适配包。DEB 的 PG19 包由 PGDG 提供 |
+| `pg_filedump` | `19.0` | `19.1` | 仅 RPM。新增空闲空间映射和可见性映射选项 `-F`、`-V` |
+| [`pg_financial`](/ext/e/financial/) | `1.0.1` | `1.0.1` | 新增 PG19 支持 |
+| [`pg_fio`](/ext/e/fio/) | `1.0` | `1.0` | 新增 PG19 支持 |
+| [`pg_fkpart`](/ext/e/pg_fkpart/) | `1.7.0` | `1.7.0` | 仅 DEB。新增 PG19 支持 |
+| [`pg_flight_recorder`](/ext/e/pgfr_record/) | `2.32.1` | `2.32.1` | 新增 PG19 支持 |
+| [`pg_fsql`](/ext/e/pg_fsql/) | `1.1.0` | `1.1.0` | 新增 PG19 支持 |
+| [`pg_fts`](/ext/e/pg_fts/) | `1.16.0` | `1.18.7` | PG17–19，修复大范围 BM25 布尔过滤。从 1.18.6 升级无需重建索引 |
+| [`pg_geohash`](/ext/e/pg_geohash/) | RPM `1.0-4`<br>DEB `1.0` | RPM `1.0-5`<br>DEB `1.0` | 新增 PG19 支持，RPM 将位码并入主包 |
+| [`pg_grammar_guard`](/ext/e/pg_grammar_guard/) | `0.4.9` | `0.5.0` | PG15–19（EL8 最高 PG18） |
+| [`pg_graphql`](/ext/e/pg_graphql/) | `1.6.3-1` | `1.6.3-2` | 使用 pgrx 0.20.1 重建 |
+| [`pg_gzip`](/ext/e/gzip/) | `1.1.1` | `1.1.1` | 新增 PG19 支持，RPM 由 PGDG 提供 |
+| [`pg_hashids`](/ext/e/pg_hashids/) | `1.3` | `1.3` | 新增 PG19 支持 |
+| [`pg_hashlib`](/ext/e/hashlib/) | `1.1` | `1.1` | 新增 PG19 支持 |
+| [`pg_html5_email_address`](/ext/e/pg_html5_email_address/) | `1.2.3` | `1.2.3` | 新增 PG19 支持 |
+| [`pg_http`](/ext/e/http/) | `1.7.2` | `1.7.2` | 新增 PG19 支持，由 PGDG 提供 |
+| [`pg_icu_parser`](/ext/e/pg_icu_parser/) | `1.0.0` | `1.0.0` | 新增 PG19 支持 |
+| [`pg_idkit`](/ext/e/pg_idkit/) | `0.4.0-1` | `0.4.0-4` | 使用 pgrx 0.20.1 重建 |
+| [`pg_improv`](/ext/e/pg_improv/) | `0.14.0-1` | `0.15.0` | 上游支持 PG19 |
+| [`pg_incremental`](/ext/e/pg_incremental/) | `1.6.1` | `1.6.1` | PG16–19 |
+| [`pg_integrity_checksums`](/ext/e/pg_integrity_checksums/) | `2.2.0` | `2.9.2` | 部分 XML 和索引校验值有变 |
+| [`pg_isok`](/ext/e/pg_isok/) | `1.4.1` | `1.4.1` | 新增 PG19 支持 |
+| [`pg_ivm`](/ext/e/pg_ivm/) | `1.17` | `1.17` | 新增 PG19 支持，由 PGDG 提供 |
+| [`pg_jieba`](/ext/e/pg_jieba/) | `2.0.1` | `2.0.1` | 新增 PG19 支持 |
+| [`pg_jobmon`](/ext/e/pg_jobmon/) | `1.4.1` | `1.4.1` | 仅 DEB。新增 PG19 支持 |
+| [`pg_json_diff`](/ext/e/pg_json_diff/) | `1.0` | `1.0` | 新增 PG19 支持 |
+| [`pg_jsonschema`](/ext/e/pg_jsonschema/) | RPM `0.3.4`<br>DEB `0.3.4-1` | RPM `0.3.4`<br>DEB `0.3.4-4` | 使用 pgrx 0.20.1 重建 |
+| [`pg_kazsearch`](/ext/e/pg_kazsearch/) | `2.3.0-1` | `2.3.0-2` | PG16–19，pgrx 0.20.1 |
+| [`pg_kpart`](/ext/e/pg_kpart/) | `1.0` | RPM `1.0`<br>DEB `2.0` | 适配 PG19 规划器钩子。DEB 升至 2.0，PIG 1.14.1 目录也已列出 2.0 的 RPM |
+| [`pg_kv`](/ext/e/pg_kv/) | `0.1.0-1` | `0.1.0-2` | 使用 pgrx 0.20.1 重建 |
+| [`pg_lake`](/ext/e/pg_lake/) | `3.6.0` | `3.7.5` | PG16–19，8 个扩展的 SQL 版本升至 3.7。同步更新 `pgduck_server` 和已安装的 `pg_lake_spatial` 子包。`pg_lake_benchmark` 仅提供源码 |
+| [`pg_later`](/ext/e/pg_later/) | `0.4.0-1` | `0.5.0` | PG15–19。EL9/10 下架缺少依赖的 PG13 包 |
+| [`pg_lease`](/ext/e/pg_lease/) | `0.1.0` | `0.1.0` | 仅 RPM。新增 PG19 支持 |
+| [`pg_lexo`](/ext/e/pg_lexo/) | `0.6.1-1` | `0.6.1-2` | PG16–19，pgrx 0.20.1 |
+| [`pg_lion`](/ext/e/pg_lion/) | `0.3.0` | `0.3.0` | PG16–19 |
+| [`pg_liquid`](/ext/e/pg_liquid/) | `0.1.7` | `0.1.7` | 新增 PG19 支持 |
+| [`pg_living_assertions`](/ext/e/pg_living_assertions/) | `0.5.10` | `0.5.12` | PG15–19（EL8 最高 PG18） |
+| [`pg_local_cache`](/ext/e/pg_local_cache/) | `3.1.0` | `3.1.1` | PG15–19（EL8 最高 PG18） |
+| [`pg_math`](/ext/e/pg_math/) | `1.1.0` | `1.1.0` | 新增 PG19 支持 |
+| [`pg_mentat`](/ext/e/pg_mentat/) | `1.20.0` | `1.22.0` | 使用 pgrx 0.20.1 重建 |
+| [`pg_meta`](/ext/e/meta/) | `0.4.0` | `0.4.0` | 新增 PG19 支持 |
+| [`pg_mockable`](/ext/e/pg_mockable/) | `1.1.0` | `1.1.0` | 新增 PG19 支持 |
+| `pg_mon` | `1.0` | `1.0` | 仅 DEB 配方，PG15–16 |
+| [`pg_money`](/ext/e/pg_money/) | `0.3.0-1` | `0.3.0-2` | 使用 pgrx 0.20.1 重建 |
+| [`pg_mooncake`](/ext/e/pg_mooncake/) | `0.3.0` | `0.3.5` | PG15–19，依赖 `pg_duckdb` 1.2.3+ 和扫描器 0.0.6。镜像支持 `COPY TO` |
+| [`pg_nanotime`](/ext/e/pg_nanotime/) | `0.3.0` | `0.4.0` | PG17–19（EL8 最高 PG18），升级保留纳秒精度 |
+| [`pg_net`](/ext/e/pg_net/) | RPM `0.20.5` / `0.9.2`<br>DEB `0.20.5` / `0.9.2-1` | RPM `0.20.5` / `0.9.2`<br>DEB `0.20.5` / `0.9.2-2` | 新增 PG19 支持。EL9 和 Ubuntu 22.04 使用 0.9.2 系列，EL10 和其余 DEB 平台使用 0.20.5 |
+| [`pg_noset`](/ext/e/noset/) | `0.3.0` | `0.3.0` | 新增 PG19 支持 |
+| [`pg_oidc_validator`](/ext/e/pg_oidc_validator/) | `1.1.0` | `1.1.0` | 仅 DEB。PG18–19，适配 jammy C++ 工具链 |
+| [`pg_oidc_validator_rust`](/ext/e/oidc_validator/) | `0.1.0-2` | `0.1.0-3` | PG18–19，pgrx 0.20.1 |
+| [`pg_opencc`](/ext/e/opencc/) | `0.1.0` | `0.1.0` | 新增 PG19 支持 |
+| [`pg_orca`](/ext/e/pg_orca/) | `1.0.0` | `1.1.0` | PG18–19，修正 Xerces 与优化器 |
+| [`pg_orphaned`](/ext/e/pg_orphaned/) | `1.0` | `1.0.0-1` | 新增 PG19 支持，沿用同一 Git 快照 |
+| [`pg_parquet`](/ext/e/pg_parquet/) | `0.5.1` | `0.6.2` | PG15–19，使用 pgrx 0.20.1 构建 |
+| [`pg_partman`](/ext/e/pg_partman/) | `5.5.0` | `5.5.1` | 新增 PG19 支持，修复分区锁等待 |
+| [`pg_pathcheck`](/ext/e/pg_pathcheck/) | `0.9.1` | `0.9.1` | PG17–18，改用 PGSTY 标识 |
+| [`pg_permissions`](/ext/e/pg_permissions/) | `1.4.1` | `1.6` | 新增 PG19 支持，权限视图纳入 PUBLIC |
+| [`pg_pinecone`](/ext/e/pg_pinecone/) | — | `0.15.0` | PG17–19，支持 EL9/10、Debian 12/13 和 Ubuntu 22.04/24.04/26.04 的两种架构。须先启用 `vector` |
+| [`pg_pinyin`](/ext/e/pg_pinyin/) | `0.0.8` | `0.0.10` | pgrx 0.20.1，最低 PG 版本为 15.20、16.16、17.12、18.7、19.0 |
+| [`pg_plan_filter`](/ext/e/plan_filter/) | `1.0.0` | `1.0.0` | 适配 PG19 的规划器钩子 |
+| [`pg_plan_guard`](/ext/e/pg_plan_guard/) | — | `1.2.0` | PG19，利用 `pg_plan_advice` 检测执行计划变化 |
+| [`pg_policy`](/ext/e/pg_policy/) | `0.1.0` | `0.1.0` | 新增 PG19 支持 |
+| [`pg_polyline`](/ext/e/pg_polyline/) | `0.0.1-1` | RPM `0.0.1-5`<br>DEB `0.0.1-4` | 使用 pgrx 0.20.1 重建 |
+| [`pg_prefix`](/ext/e/prefix/) | `1.2.11` | `1.2.11` | 仅 RPM。新增 PG19 支持，由 PGDG 提供 |
+| [`pg_prioritize`](/ext/e/prioritize/) | — | `1.0.4` | 仅 DEB。PG19 补包，修复 README 冲突 |
+| [`pg_profile`](/ext/e/pg_profile/) | `4.16` | `4.16` | 新增 PG19 支持，RPM 由 PGDG 提供 |
+| [`pg_projection`](/ext/e/pg_projection/) | `1.0.0` | `1.0.0` | 新增 PG19 支持 |
+| [`pg_promise_guard`](/ext/e/pg_promise_guard/) | — | `0.2.12` | PG15–19，检查未生效的约束、无效索引和已禁用的触发器 |
+| [`pg_protobuf`](/ext/e/pg_protobuf/) | `1.0` | `1.0` | 新增 PG19 支持 |
+| [`pg_qos`](/ext/e/qos/) | `1.1.0` | RPM `1.1.0-2`<br>DEB `1.1.0` | 适配 PG19，SQL 版本为 1.1。RPM 移除多余的 PGXS RUNPATH，兼容 EL10 |
+| [`pg_query_rewrite`](/ext/e/pg_query_rewrite/) | `0.0.5` | `0.0.5` | PG15–18，暂缓支持 PG19 |
+| [`pg_random`](/ext/e/random/) | `2.0.0` | `2.0.0` | 新增 PG19 支持 |
+| [`pg_rational`](/ext/e/pg_rational/) | `0.0.3` | `0.0.3` | 仅 RPM。新增 PG19 支持 |
+| [`pg_readme`](/ext/e/pg_readme/) | `0.7.1` | `0.7.1` | 新增 PG19 支持，RPM 由 PGDG 提供 |
+| [`pg_readonly`](/ext/e/pg_readonly/) | `1.0.6` | `1.0.6` | 新增 PG19 支持，RPM 由 PGDG 提供 |
+| [`pg_redis_pubsub`](/ext/e/redis/) | `0.0.1` | `0.0.1` | 新增 PG19 支持 |
+| [`pg_regresql`](/ext/e/pg_regresql/) | `2.1.0` | `2.2.1` | PG15–19，恢复统计，PG19 钩子 |
+| [`pg_relation_sql`](/ext/e/pg_relation_sql/) | `0.2.2` | `0.2.2` | 新增 PG19 支持 |
+| [`pg_relusage`](/ext/e/pg_relusage/) | `1.0.2` | `1.0.2` | 新增 PG19 支持 |
+| [`pg_render`](/ext/e/pg_render/) | `0.1.3-1` | `0.1.4` | PG15–19 |
+| [`pg_retry`](/ext/e/pg_retry/) | `1.0.0` | `1.0.0` | PG17–19 |
+| [`pg_rewrite`](/ext/e/pg_rewrite/) | `2.2` | `2.2` | 新增 PG19 支持，由 PGDG 提供 |
+| [`pg_roaringbitmap`](/ext/e/roaringbitmap/) | `1.3.0` | `1.3.0` | 新增 PG19 支持，由 PGDG 提供 |
+| [`pg_roast`](/ext/e/pg_roast/) | `1.0` | `1.0` | 新增 PG19 支持 |
+| [`pg_rrf`](/ext/e/pg_rrf/) | `0.0.3-1` | `0.0.3-4` | 使用 pgrx 0.20.1 重建 |
+| [`pg_rrule`](/ext/e/pg_rrule/) | `0.3.0` | `0.3.0` | 仅 RPM。新增 PG19 支持 |
+| [`pg_rusage`](/ext/e/pg_rusage/) | `1.0` | `1.0` | 新增 PG19 支持 |
+| [`pg_savior`](/ext/e/pg_savior/) | `0.1.0` | `0.1.0` | 应用 PG19 兼容补丁 |
+| [`pg_schedoc`](/ext/e/schedoc/) | `0.0.2` | `0.0.2-2` | 新增 PG19 支持，沿用原快照。DEB 版本排序低于旧 `+git` 包 |
+| `pg_schedoc_13` | — | — | 仅 RPM。EL9/10 因缺少依赖下架 |
+| [`pg_search`](/ext/e/pg_search/) | `0.26.6` | `0.28.0` | 新增 PG19 支持。跨 0.27.0 升级时先升级从库，再重建向量索引。EL8 从 0.26.6 升级 |
+| [`pg_semver`](/ext/e/semver/) | `0.42.0` | `0.43.0` | 新增 PG19 支持，由 PGDG 提供，升级前校验 SemVer |
+| [`pg_session_jwt`](/ext/e/pg_session_jwt/) | `0.5.0-1` | `0.5.0-3` | 使用 pgrx 0.20.1 重建 |
+| [`pg_similarity`](/ext/e/pg_similarity/) | RPM `1.0`<br>DEB — | `1.0` | 适配 PG19 的 8 位类型，DEB 补包 |
+| [`pg_slug_gen`](/ext/e/pg_slug_gen/) | `1.0.0` | `1.0.0` | 新增 PG19 支持 |
+| [`pg_smtp_client`](/ext/e/pg_smtp_client/) | `0.2.1-1` | `0.2.1-4` | 使用 pgrx 0.20.1 重建 |
+| [`pg_snakeoil`](/ext/e/pg_snakeoil/) | `1.4` | `1.4` | 仅 RPM。新增 PG19 支持，由 PGDG 提供 |
+| [`pg_sorted_heap`](/ext/e/pg_sorted_heap/) | `0.14.0` | `0.14.0` | PG16–18，暂缓支持 PG19。DEB 改用 PGSTY 标识 |
+| [`pg_sqlog`](/ext/e/pg_sqlog/) | `1.7` | `1.7.0-1` | 新增 PG19 支持，沿用同一 Git 快照 |
+| [`pg_stat_backtrace`](/ext/e/pg_stat_backtrace/) | `1.0.0` | `1.0.0` | 新增 PG19 支持 |
+| [`pg_stat_ch`](/ext/e/pg_stat_ch/) | `0.4.0` | `0.4.3` | PG16–19，SQL 版本为 0.4，修复错误事件采集和队列锁崩溃 |
+| [`pg_stat_monitor`](/ext/e/pg_stat_monitor/) | `2.4.0` | `2.4.1` | 按需生成计划文本。RPM 补齐 PG18–19，DEB 新增 PG19 支持 |
+| [`pg_stat_plans`](/ext/e/pg_stat_plans/) | `2.1.1` | `2.1.1` | PG16–19 |
+| [`pg_stat_tcpinfo`](/ext/e/pg_stat_tcpinfo/) | `1.1` | `1.1` | 新增 PG19 支持，由 PGDG 提供 |
+| [`pg_statecharts`](/ext/e/pg_statecharts/) | `0.1.0` | `0.2.0` | PG16–19，含 pg_statecharts_dev |
+| [`pg_statement_rollback`](/ext/e/pg_statement_rollback/) | `1.6` | `1.6` | 应用 PG19 兼容补丁 |
+| [`pg_statkit`](/ext/e/pg_statkit/) | `1.1.0-1` | `1.1.0-2` | 使用 pgrx 0.20.1 重建 |
+| [`pg_statvfs`](/ext/e/pg_statvfs/) | `1.0` | `1.0` | 新增 PG19 支持 |
+| [`pg_statviz`](/ext/e/pg_statviz/) | `1.2.1` | `1.2.1` | 新增 PG19 支持，DEB 由 PGDG 提供 |
+| [`pg_stl`](/ext/e/pg_stl/) | `1.0.0` | `1.0.0` | 适配 PG19 的元组头文件 |
+| [`pg_store_plans`](/ext/e/pg_store_plans/) | `1.10` | `1.10` | PG15–18，暂缓支持 PG19 |
+| [`pg_strict`](/ext/e/pg_strict/) | `1.0.5-1` | `1.1.0` | PG15–19（EL8 最高 PG18），缺少从 1.0.5 升级的 SQL |
+| [`pg_strom`](/ext/e/pg_strom/) | `3.5` | `6.1-2PGSTY` | 仅 RPM。EL9/10 x86_64，PG15–18，依赖 CUDA 13.1 和 Arrow 23。EL10 下架缺少依赖的 PG14 包 |
+| [`pg_summarize`](/ext/e/pg_summarize/) | `0.0.1-6` | `0.0.1-7` | 使用 pgrx 0.20.1 重建 |
+| [`pg_synonym`](/ext/e/pg_synonym/) | `1.0.0` | `1.0.0` | 新增 PG19 支持 |
+| [`pg_table_range`](/ext/e/pg_table_range/) | `0.1.2-1` | `0.1.2-2` | 仅 RPM。PG16–19，pgrx 0.20.1 |
+| [`pg_task`](/ext/e/pg_task/) | `3.0.0` | `3.0.0` | 新增 PG19 支持 |
+| [`pg_text_semver`](/ext/e/pg_text_semver/) | `1.2.1` | `1.2.1` | 新增 PG19 支持 |
+| [`pg_textsearch`](/ext/e/pg_textsearch/) | `1.5.1` | RPM `1.5.1`<br>DEB `1.6.1` | PG17–19。PGDG RPM 在 12 月 9 日为 1.6.0，PIG 1.14.1 目录中 RPM 和 DEB 均为 1.6.1 |
+| [`pg_tiktoken`](/ext/e/pg_tiktoken/) | RPM `0.0.1`<br>DEB `0.0.1-1` | RPM `0.0.1-6`<br>DEB `0.0.1-5` | 使用 pgrx 0.20.1 和原快照构建，DEB 版本排序低于旧 `+git` 包 |
+| [`pg_tiktoken_c`](/ext/e/pg_tiktoken_c/) | `1.1` | `1.1` | 新增 PG19 支持 |
+| `pg_timeit` | `1.0` | `1.0` | 仅 DEB。PG19 仅配方，包限 PG12–17 amd64 |
+| [`pg_timeseries`](/ext/e/timeseries/) | `0.2.1` | `0.2.1` | 新增 PG19 支持 |
+| [`pg_tle`](/ext/e/pg_tle/) | `1.5.3` | `1.5.3` | 新增 PG19 支持，RPM 由 PGDG 提供 |
+| [`pg_tokenizer`](/ext/e/pg_tokenizer/) | `1.1.0` | `1.3.0` | 缓存提速，原生 tsvector |
+| [`pg_tracing`](/ext/e/pg_tracing/) | `0.1.3` | `0.1.3` | PG15–18，暂缓支持 PG19 |
+| [`pg_track_optimizer`](/ext/e/pg_track_optimizer/) | `0.9.2` | `0.9.2` | PG17–18，暂缓支持 PG19。DEB 改用 PGSTY 标识 |
+| [`pg_tre`](/ext/e/pg_tre/) | `4.6.2` | `4.6.7` | PG17–19，修复索引漏查 |
+| [`pg_trickle`](/ext/e/pg_trickle/) | `0.108.3-1` | `0.108.3-2` | PG18–19，pgrx 0.20.1 |
+| [`pg_try_cast`](/ext/e/pg_try_cast/) | `1.0.0` | `1.0.0` | PG16–19 |
+| [`pg_ttl_index`](/ext/e/pg_ttl_index/) | `3.0.0` | `3.0.0` | 新增 PG19 支持 |
+| [`pg_turbovec`](/ext/e/pg_turbovec/) | `2.15.0` | `2.17.1` | PG15–19，修复索引事务与崩溃恢复，支持索引过滤列。从 2.16.4 升至 2.17.0 可保留索引 |
+| [`pg_typeid`](/ext/e/typeid/) | `0.4.1-1` | `0.4.1-2` | 使用 pgrx 0.20.1 重建 |
+| [`pg_tzf`](/ext/e/tzf/) | `0.3.1-1` | `0.4.0` | PG15–19 |
+| [`pg_uint128`](/ext/e/uint128/) | `1.2.0` | `1.4.0` | PG15–19，修复运算符交换子 |
+| [`pg_upless`](/ext/e/pg_upless/) | `0.0.3` | `0.0.3` | 新增 PG19 支持 |
+| [`pg_uri`](/ext/e/uri/) | `1.20251029` | `1.20251029` | 新增 PG19 支持，RPM 由 PGDG 提供 |
+| [`pg_utl_smtp`](/ext/e/pg_utl_smtp/) | RPM `2.0`<br>DEB `2.0.0` | RPM `2.0`<br>DEB `2.0.0` | 新增 PG19 支持，RPM 由 PGDG 提供 |
+| [`pg_uuid_v8`](/ext/e/pg_uuid_v8/) | `1.1.0` | `1.1.0` | 新增 PG19 支持 |
+| [`pg_uuidv7`](/ext/e/pg_uuidv7/) | `1.7.0` | `1.7.0` | 仅 DEB。新增 PG19 支持。PIG 1.14.1 目录版本为 1.8.0 |
+| [`pg_variables`](/ext/e/pg_variables/) | `1.2.5-1` | RPM `1.2.5-2PGSTY`<br>DEB `1.2.5-3` | 修复记录复制和 EL8 宏。PG15–18 更新至 1.2.5-2，另补齐 PG19 的 RPM 和 DEB |
+| [`pg_vault`](/ext/e/supabase_vault/) | `0.3.2` | `0.3.2` | 新增 PG19 支持 |
+| [`pg_vault_tde`](/ext/e/pg_vault_tde/) | `1.7.2` | `1.7.2` | EL9/10 同版本换包，DEB 拆分打包文件 |
+| [`pg_vectorize`](/ext/e/vectorize/) | `0.27.1-1` | `0.27.1-2` | 使用 pgrx 0.20.1 重建 |
+| [`pg_vectorsearch`](/ext/e/pg_vectorsearch/) | `0.1.0` | `0.2.0` | PG18–19，无版本号库名 |
+| [`pg_wait_sampling`](/ext/e/pg_wait_sampling/) | `1.1.11` | `1.1.11` | 仅 RPM。新增 PG19 支持，由 PGDG 提供 |
+| [`pg_warren`](/ext/e/pg_warren/) | `0.8.0-1` | `0.8.0-2` | 使用 pgrx 0.20.1 重建 |
+| [`pg_weighted_statistics`](/ext/e/weighted_statistics/) | `1.0.0` | `1.0.0` | 新增 PG19 支持 |
+| [`pg_when`](/ext/e/pg_when/) | `0.1.10` | `0.1.11` | 使用 pgrx 0.20.1 重建 |
+| [`pg_xenophile`](/ext/e/pg_xenophile/) | `0.8.3` | `0.8.3` | 新增 PG19 支持 |
+| [`pg_xxhash`](/ext/e/xxhash/) | `0.0.1` | `0.0.1` | 新增 PG19 支持 |
+| [`pg_zstd`](/ext/e/zstd/) | `1.1.2` | `1.1.2` | 新增 PG19 支持 |
+| [`pgactive`](/ext/e/pgactive/) | `2.1.9` | `2.1.10` | 新增 PG19 支持，需 11 月 PG 安全更新 |
+| [`pgaudit`](/ext/e/pgaudit/) | `1.6.3` / `1.7.1` | `1.7.2` | 仅 RPM。PG15 更新到 1.7.2，停用 PG14。PG16–19 由 PGDG 提供，PG19 对应 19.0 |
+| [`pgautofailover`](/ext/e/pgautofailover/) | `2.2` | `2.2` | 仅 RPM。PG18，暂缓支持 PG19 |
+| [`pgbouncer_fdw`](/ext/e/pgbouncer_fdw/) | `1.4.0` | `1.4.0` | 仅 DEB。新增 PG19 支持 |
+| [`pgbson`](/ext/e/pgbson/) | `2.2.0` | RPM `2.2.0-2PGSTY`<br>DEB `2.2.0` | 新增 PG19 支持。PG15–18 的 RPM 分别链接 libbson 1（EL9）和 2（EL10）。EL10 下架缺少依赖的 PG14 包 |
+| [`pgcalendar`](/ext/e/pgcalendar/) | `1.1.0` | `1.1.0` | 新增 PG19 支持，EL9/10 覆盖两种架构 |
+| [`pgclone`](/ext/e/pgclone/) | `4.4.2` | RPM `4.10.0`<br>DEB `4.10.0-2` | 新增 PG19 支持，重启 PostgreSQL 后再升级扩展。EL8 更新 PG15–18，DEB 补充 JIT 包版本约束 |
+| [`pgcollection`](/ext/e/collection/) | `2.1.3` | `2.1.3` | 新增 PG19 支持 |
+| `pgcopydb` | `0.18` | `0.18` | RPM 新增 PG19 支持并使用静态前端库。DEB 隔离克隆测试，匹配 PostgreSQL 工具 |
+| [`pgcozy`](/ext/e/pgcozy/) | `1.0` | `1.0` | 新增 PG19 支持 |
+| [`pgcryptokey`](/ext/e/pgcryptokey/) | `0.85` | `0.85` | 新增 PG19 支持 |
+| [`pgdd`](/ext/e/pgdd/) | `0.6.1-1` | `0.6.1-4` | PG15–19，使用 pgrx 0.20.1 构建。DEB 排除源码自带的软件包 |
+| [`pgdisablelogerror`](/ext/e/pgdisablelogerror/) | `1.0` | `1.0` | 仅 DEB。新增 PG19 支持 |
+| `pgdog` | `0.1.63` | `0.1.68` | 连接池新增 `SHOW CONNECTED_CLIENTS`，修复非 ASCII 参数处理 |
+| `pgedge-15` | `15.19` | `15.20-2` | Spock 5.0.15，LLVM JIT |
+| `pgedge-16` | `16.15` | `16.16-2` | Spock 5.0.15，LLVM JIT |
+| `pgedge-17` | `17.11` | RPM `17.12-3PGSTY`<br>DEB `17.12-2` | Spock 5.0.15，LLVM JIT。RPM 兼容 `lolor_17`、`snowflake_17` 和 `spock_17` 包名 |
+| `pgedge-18` | `18.6` | `18.7-2` | Spock 5.0.15，LLVM JIT |
+| `pgedge-19` | — | `19.0-1` | 新增 PG19.0，含 Spock 5.0.15。RPM 覆盖 EL9/10 |
+| [`pgelog`](/ext/e/pgelog/) | `1.0.2` | RPM `1.0.2-2PGSTY`<br>DEB `1.0.2` | 新增 PG19 支持，EL9/10 使用 `pg_variables_19` 重建 noarch 包 |
+| [`pgexporter_ext`](/ext/e/pgexporter_ext/) | `0.2.5` | `0.2.5` | 新增 PG19 支持，RPM 由 PGDG 提供 |
+| [`pgextwlist`](/ext/e/pgextwlist/) | `1.20` | `1.20` | 新增 PG19 支持，由 PGDG 提供 |
+| [`pgfaceting`](/ext/e/pgfaceting/) | `0.2.0` | `0.2.0` | 仅 RPM。新增 PG19 支持，由 PGDG 提供 |
+| [`pgfincore`](/ext/e/pgfincore/) | `1.4.0` | `1.4.0` | 新增 PG19 支持，由 PGDG 提供 |
+| [`pggraph`](/ext/e/graph/) | `1.2.1-1` | `1.2.1-2` | 使用 pgrx 0.20.1 重建 |
+| [`pghydro`](/ext/e/pghydro/) | `6.6` | RPM `6.6-3`<br>DEB `6.6-2` | 新增 PG19 支持，源码标签 v.7.1 |
+| [`pgjq`](/ext/e/pgjq/) | `0.1.0` | `0.1.0` | RPM 覆盖 PG15–17，DEB 覆盖 PG15–18。暂缓支持 PG19 |
+| [`pgjwt`](/ext/e/pgjwt/) | `0.2.0` | `0.2.0` | 新增 PG19 支持 |
+| [`pgl_ddl_deploy`](/ext/e/pgl_ddl_deploy/) | `2.2.1` | `2.2.1` | 新增 PG19 支持，由 PGDG 提供 |
+| [`pglinter`](/ext/e/pglinter/) | `2.0.0-1` | `2.0.0-3` | 使用 pgrx 0.20.1 重建 |
+| [`pglite_fusion`](/ext/e/pglite_fusion/) | `0.0.7` | `0.0.8` | 使用 pgrx 0.20.1 重建 |
+| [`pglock`](/ext/e/pglock/) | `1.0.0` | `1.0.0` | 新增 PG19 支持，EL9/10 覆盖两种架构 |
+| [`pglogical_ticker`](/ext/e/pglogical_ticker/) | `1.4.1` | `1.4.1` | 新增 PG19 支持，RPM 同时覆盖 PG15–17，DEB 由 PGDG 提供 |
+| [`pgmb`](/ext/e/pgmb/) | `1.0.0` | `1.0.0` | 新增 PG19 支持 |
+| [`pgmemcache`](/ext/e/pgmemcache/) | `2.3.0` | `2.3.0` | 仅 RPM。PG15/19 配方，EL 由 PGDG 供包 |
+| [`pgmemento`](/ext/e/pgmemento/) | `0.7.4` | `0.7.4` | 新增 PG19 支持 |
+| [`pgmeminfo`](/ext/e/pgmeminfo/) | `1.0.1` | `1.0.1` | 新增 PG19 支持 |
+| [`pgml`](/ext/e/pgml/) | `2.10.0` | `2.10.0` | 仅 RPM。停用 PG14，保留 PG15–17 |
+| [`pgmnemo`](/ext/e/pgmnemo/) | `0.21.0` | `0.21.0` | PG17–19 |
+| [`pgmonitor`](/ext/e/pgmonitor/) | `2.2.0` | `2.2.0` | 新增 PG19 支持 |
+| [`pgmp`](/ext/e/pgmp/) | `1.0.6` | `1.0.6` | 新增 PG19 支持，DEB 由 PGDG 提供 |
+| [`pgmq`](/ext/e/pgmq/) | `1.13.1` | `1.13.2` | 新增 PG19 支持，RPM 由 PGDG 提供 |
+| [`pgmqtt`](/ext/e/pgmqtt/) | `0.5.1-1` | `0.5.1-2` | 使用 pgrx 0.20.1 重建 |
+| [`pgnodemx`](/ext/e/pgnodemx/) | `2.0.1` | RPM `2.0.1-2`<br>DEB `2.0.1` | 适配 PG19 的 tuplestore 接口。EL9/10 的 PG19 包补充 PostgreSQL 许可证 |
+| [`pgpcre`](/ext/e/pgpcre/) | `0.20190509` | `0.20190509` | 仅 RPM。EL9 新增 PG19 支持，PCRE1 |
+| [`pgpdf`](/ext/e/pgpdf/) | `0.1.0` | `0.1.0` | 适配 PG19 的 Datum 指针 |
+| [`pgpool`](/ext/e/pgpool_adm/) | `4.7.3` | `4.7.4` | PGDG 提供 PG15–19 包，修复 `pgpool_regclass` 在 PG19 的编译问题。SQL 版本仍为 `pgpool_adm` 1.6、[`pgpool_recovery`](/ext/e/pgpool_recovery/) 1.4、`pgpool_regclass` 1.0 |
+| [`pgproto`](/ext/e/pgproto/) | `0.5.0` | `0.5.0` | 新增 PG19 支持 |
+| [`pgq`](/ext/e/pgq/) | `3.5.2` | `3.5.3` | PGDG 提供 PG15–19 包，为定义者权限函数设置 `search_path`。逐库更新 `pgq`，另行升级 `pgq_node` |
+| [`pgq_node`](/ext/e/pgq_node/) | — | `3.5.1` | 仅 RPM。依赖同一 PG 大版本的 `pgq`。EL9/10 更新至 3.5.1，为定义者权限函数设置 `search_path`。EL8 RPM 和 PGDG DEB 保留 3.5 |
+| [`pgqr`](/ext/e/pgqr/) | `1.0` | `1.0` | 新增 PG19 支持 |
+| [`pgrdf`](/ext/e/pgrdf/) | `0.6.40-1` | `0.6.41` | 重复导入时对三元组去重 |
+| [`pgroonga`](/ext/e/pgroonga/) | `4.1.0` | RPM `4.1.1-2`<br>DEB `4.1.1` | 含 `pgroonga_database`。EL9/10 使用 Groonga 16.1.9，DEB 使用 16.1.8 和 Arrow 26，Debian 12 保留 16.0.5 和 Arrow 24 |
+| [`pgs3`](/ext/e/pgs3/) | `0.1.1-1` | `0.1.2` | PG17–19 |
+| [`pgsentinel`](/ext/e/pgsentinel/) | `1.5.2` | `1.5.2` | 新增 PG19 支持，由 PGDG 提供 |
+| [`pgsmcrypto`](/ext/e/pgsmcrypto/) | `0.1.1-1` | `0.1.1-4` | 使用 pgrx 0.20.1 重建 |
+| [`pgsodium`](/ext/e/pgsodium/) | `3.1.11` | `3.1.11` | 新增 PG19 支持，RPM 由 PGDG 提供 |
+| [`pgsparql`](/ext/e/sparql/) | `1.0` | `1.0` | 新增 PG19 支持 |
+| [`pgsphere`](/ext/e/pg_sphere/) | RPM `1.5.2`<br>DEB — | `1.5.2` | 新增 PG19 支持，DEB 补包包含 HEALPix |
+| [`pgspider_ext`](/ext/e/pgspider_ext/) | `1.3.0` | `1.3.0` | 应用 PG19 兼容补丁 |
+| [`pgsql_tweaks`](/ext/e/pgsql_tweaks/) | `1.1.0` | `1.1.0` | 新增 PG19 支持，RPM 由 PGDG 提供 |
+| [`pgsqlmock`](/ext/e/pgsqlmock/) | `1.0.1` | `1.0.1` | 新增 PG19 支持 |
+| `pgtde-18` | `18.6` | `18.7-5` | Percona 18.7.1，`pg_tde` 2.2.2。拆分 `-core` 和 `-core-contrib`，EL8 为 18.6-3 |
+| `pgtde-18-contrib` | `18.6` | `18.7-5` | 含 pgvector 1.0.0，修复 PostGIS 栅格问题（CVE-2026-144604、CVE-2026-144605）。EL8 为 18.6-3 |
+| `pgtde-19` | — | `19.0-5` | Percona 19.0.1，`pg_tde` 2.3.0。拆分 `-core` 和 `-core-contrib` |
+| `pgtde-19-contrib` | — | `19.0-5` | 含 PostGIS 3.7.0 和 pgvector 1.0.0，修复栅格问题（CVE-2026-144604、CVE-2026-144605） |
+| [`pgtelemetry`](/ext/e/pgtelemetry/) | `1.7` | `1.7` | 新增 PG19 支持 |
+| [`pgtt`](/ext/e/pgtt/) | `4.6` | `4.6` | 新增 PG19 支持，由 PGDG 提供 |
+| [`pguint`](/ext/e/uint/) | `1.20260630` | `1.20260630` | 新增 PG19 支持 |
+| [`pgunit`](/ext/e/unit/) | `7.10` | `7.10` | 新增 PG19 支持。PIG 1.14.1 目录中 `unit` 为 7.11 |
+| [`pgvector`](/ext/e/vector/) | `0.8.7` | `1.0.0` | PGDG 提供 PG15–19 包。须逐库更新 `vector` 扩展。HNSW 默认启用迭代扫描，IVFFlat 默认探测 `sqrt(lists)` 个列表 |
+| [`pgvectorscale`](/ext/e/vectorscale/) | `0.9.1` | `0.9.1` | 仅 RPM。停用 PG14，保留 PG15–18 |
+| [`pgwasm`](/ext/e/pgwasm/) | `0.1.0-1` | `0.1.0-2` | 使用 pgrx 0.20.1 重建 |
+| [`pgx_ulid`](/ext/e/pgx_ulid/) | `0.2.3-1` | `0.3.1` | PG15–19（EL8 最高 PG18），0.3.1 补齐从 0.2.3 和 0.3.0 升级的 SQL |
+| [`pgxicor`](/ext/e/xicor/) | `0.1.1` | `0.1.1` | 应用 PG19 兼容补丁 |
+| `pgzint` | `0.2.0` | `0.2.0` | 仅 DEB 配方，trixie/resolute PG15–18 |
+| [`pldebugger`](/ext/e/pldbgapi/) | `1.10` | `1.11` | 补齐 PG19，PG15–18 由 PGDG 提供 |
+| [`pljs`](/ext/e/pljs/) | `1.0.5` | `1.0.7` | 新增 PG19 支持，修复 QuickJS 的 Unicode 规范化。DEB 由 PGDG 提供，1.0.7 缺少从 1.0.6 升级的 SQL 脚本 |
+| [`pllua`](/ext/e/pllua/) | `2.0.12` | `2.0.12-1` | 仅 RPM。EL9/10 新增 PG19 包，含 `plluau` 和两项 hstore 转换 |
+| [`plpgsql_check`](/ext/e/plpgsql_check/) | `2.10.16` | `2.11.0` | PGDG 新增 PG19 支持。PIG 1.14.1 目录已列出包版本 2.12.1，SQL 版本为 2.12 |
+| [`plpgsql_wrap`](/ext/e/plpgsql_wrap/) | `1.0` | `1.0` | 仅 DEB。新增 PG19 支持 |
+| [`plphp`](/ext/e/plphp/) | `2.6` | `2.6` | 新增 PG19 支持，EL9/10 嵌入 PHP 8.1+，DEB 适配 tuplestore 接口 |
+| [`plprofiler`](/ext/e/plprofiler/) | — | `4.2.5-1` | 仅 RPM。EL9/10 新增 PG19，含上游共享内存修复 |
+| [`plproxy`](/ext/e/plproxy/) | `2.12.0` | `2.12.0` | 新增 PG19 支持，由 PGDG 提供 |
+| [`plprql`](/ext/e/plprql/) | `18.0.2-1` | `18.0.2-2` | 使用 pgrx 0.20.1 重建 |
+| [`plr`](/ext/e/plr/) | `8.4.8.10` | `8.4.8.11` | PGDG 新增 PG19 支持。PIG 1.14.1 目录版本为 8.4.8.12 |
+| [`plruby`](/ext/e/plruby/) | `2.5.0` | `2.5.0` | PG15–18，暂缓支持 PG19 |
+| [`plv8`](/ext/e/plv8/) | `3.2.5-1` | `3.2.5-2` | PG15–19，保留 V8 调试符号 |
+| [`plx`](/ext/e/plx/) | `2.0.1` | `3.1.0` | PG15–19，新增 Lua、C# 方言 |
+| [`plxslt`](/ext/e/plxslt/) | `0.20140221` | `0.20140221` | 仅 DEB。新增 PG19 支持 |
+| [`pointcloud`](/ext/e/pointcloud/) | RPM `1.2.5`<br>DEB — | `1.2.5` | 适配 PG19，DEB 补包包含 `pointcloud_postgis` |
+| `PolarDB` | `17.9.1.0` | — | 仅 RPM。EL8–10 下架旧包，PG17 使用 `polardb-17` |
+| `polardb-17` | `17.11.1.0` | `17.12.1.0-2` | 基于 PostgreSQL 17.12，本批 RPM 更新 EL9/10 |
+| [`postbis`](/ext/e/postbis/) | `1.0` | `1.0` | 新增 PG19 支持 |
+| [`postcode`](/ext/e/postcode/) | — | `2.1.1` | PG15–19，英国邮编类型，支持索引和前缀查询 |
+| [`postgis_tiger_geocoder`](/ext/e/postgis_tiger_geocoder/) | `2025.2` | `2025.2` | PG16–19 |
+| `postgresql_anonymizer` | `1.3.2` | `1.3.2` | 仅 DEB。旧版 SQL 1.3.2，仅 PG15–18 |
+| [`powa`](/ext/e/powa/) | `5.3.0` | `5.3.0` | 新增 PG19 支持，由 PGDG 提供 |
+| [`preprepare`](/ext/e/pre_prepare/) | `0.9-2` | `0.10` | 仅 RPM。PG15–19，EL9/10。位码并入主包 |
+| `proj96` | `9.6.2` | `9.6.2` | 仅 RPM。停用 EL8 配方目标 |
+| [`provsql`](/ext/e/provsql/) | `1.13.1` | `1.14.1` | PG15–19（EL8 最高 PG18），依赖 uuid-ossp |
+| [`psql_bm25s`](/ext/e/psql_bm25s/) | `0.4.14` | `0.4.14` | 应用 PG19 兼容补丁 |
+| [`q3c`](/ext/e/q3c/) | `2.0.6` | `2.0.6` | 新增 PG19 支持，由 PGDG 提供 |
+| [`qdgc`](/ext/e/qdgc/) | `0.1.0` | `0.1.0` | PG15–19，PGXN 纯 SQL 版 |
+| [`quantile`](/ext/e/quantile/) | `1.1.8` | `1.1.8` | 新增 PG19 支持 |
+| [`rdf_fdw`](/ext/e/rdf_fdw/) | `3.1.0` | `3.1.0` | 新增 PG19 支持 |
+| [`rdkit`](/ext/e/rdkit/) | `202609.2` | `202609.3` | PG15–18，DEB 覆盖 Debian 13 和 Ubuntu 24.04/26.04。EL9/10 下架缺少依赖的 PG14 包 |
+| [`re2`](/ext/e/re2/) | `0.4.1` | `0.4.1` | PG16–19 |
+| `redis` | `7.2.17` | `7.2.17` | 服务端与开发包摘要变化 |
+| [`redis_fdw`](/ext/e/redis_fdw/) | `2.0` | `3.0.0` | 软件包 3.0.0，SQL 版本为 2.1。EL8 从 2.0 快照升级 |
+| [`repmgr`](/ext/e/repmgr/) | `5.5.1` | `5.5.1` | 适配 PG19 的 C11 编译。PIG 1.14.1 目录中的 RPM 为 5.5.2，DEB 为 5.5.1 |
+| [`rum`](/ext/e/rum/) | RPM `1.3.15`<br>DEB — | `1.3.15` | 适配 PG19，DEB 补包并验证 `rum_validate` |
+| [`safeupdate`](/ext/e/safeupdate/) | `1.7` | `1.7` | 新增 PG19 支持，RPM 由 PGDG 提供 |
+| `scws` | `1.2.3` | `1.2.3` | 仅 RPM。改用 PGSTY 标识 |
+| [`sequential_uuids`](/ext/e/sequential_uuids/) | `1.0.3` | `1.0.3` | 新增 PG19 支持 |
+| [`session_variable`](/ext/e/session_variable/) | `3.6` | `3.6` | 新增 PG19 支持 |
+| [`shacrypt`](/ext/e/shacrypt/) | `1.1` | `1.1` | 新增 PG19 支持 |
+| [`smlar`](/ext/e/smlar/) | RPM `1.0-2`<br>DEB `1.0` | RPM `1.0-3`<br>DEB `1.0` | 新增 PG19 支持，RPM 将位码并入主包 |
+| [`snowflake`](/ext/e/snowflake/) | `2.6.0` | `2.6.1` | 随 pgEdge 15–18 提供 |
+| `spat` | `0.1.0a4` | `0.1.0-a5PGSTY` | 仅 PG17，SQL 0.1.0a5，排序低于 a4 |
+| [`spock`](/ext/e/spock/) | `5.0.13` | `5.0.15` | 随 pgEdge 15–18 提供，PG18 有 DEB 转接包。新增的 pgEdge 19 也包含 5.0.15 |
+| [`sqlite_fdw`](/ext/e/sqlite_fdw/) | `2.5.0` | `2.5.0` | 应用 PG19 兼容补丁 |
+| [`sslutils`](/ext/e/sslutils/) | `1.4.1` | `1.4.2` | PG15–19，修复 SQL 与权限 |
+| [`stannum`](/ext/e/stannum/) | `0.1.0-1` | `0.1.0-2` | PG17–18，pgrx 0.20.1 |
+| [`storage_engine`](/ext/e/storage_engine/) | `2.4.0` | `2.4.0` | 新增 PG19 支持 |
+| [`supautils`](/ext/e/supautils/) | `4.0.0` | `4.0.1` | 新增 PG19 支持 |
+| [`system_stats`](/ext/e/system_stats/) | `4.1` | `4.1` | 新增 PG19 支持，RPM 由 PGDG 提供 |
+| [`table_log`](/ext/e/table_log/) | `0.6.4` | `0.6.4` | 仅 RPM。新增 PG19 支持 |
+| [`table_version`](/ext/e/table_version/) | `1.11.1` | `1.11.1` | 新增 PG19 支持，RPM 为 noarch 脚本包 |
+| [`temporal_tables`](/ext/e/temporal_tables/) | `1.2.2` | `1.2.2` | 适配 PG19 的哈希表分配器 |
+| [`textsearch_intl`](/ext/e/textsearch_intl/) | `1.0.1` | `1.0.1` | 新增 PG19 支持 |
+| [`timescaledb`](/ext/e/timescaledb/) | PG16–18 `2.31.0`<br>PG15 `2.28.3` | PG16–19 `2.32.3`<br>PG15 `2.28.5` | 2.28.5 修复 PG15.20 任务调度。EL8 的 PG16–18 保留 2.32.2，PG15 保留 2.28.3 |
+| [`timescaledb_toolkit`](/ext/e/timescaledb_toolkit/) | `1.27.0` | `1.30.0` | PG16–19 支持从 1.29.0 原位升级。PG15 保留 1.27.0 |
+| [`timestamp9`](/ext/e/timestamp9/) | `1.4.0` | `1.4.0` | 新增 PG19 支持，由 PGDG 提供 |
+| [`toastinfo`](/ext/e/toastinfo/) | `1.7` | `1.7` | 仅 RPM。新增 PG19 支持 |
+| [`topn`](/ext/e/topn/) | `2.7.1` | `2.7.1` | 新增 PG19 支持，RPM 由 PGDG 提供 |
+| [`ulak`](/ext/e/ulak/) | `0.2.0` | `0.3.0` | 适配 PG19 的 numeric 接口，EL8 回退到 curl 调用 |
+| [`url_encode`](/ext/e/url_encode/) | `1.2.5` | `1.2.5` | 新增 PG19 支持 |
+| `valkey` | `9.1.3` | `9.2.2` | 可与 Redis 7.2 共存。9.2.2 更新 EL9 和 Ubuntu 24.04 的 ARM64 服务包及双架构开发包 |
+| [`vasco`](/ext/e/vasco/) | `0.1.0` | `0.1.0` | 适配 PG19 的元组头文件 |
+| [`vchord`](/ext/e/vchord/) | `1.3.0` | `1.5.0` | 从 1.3.0 升级须先经过 1.4.0。EL8 保留 1.3.0 |
+| [`vchord_bm25`](/ext/e/vchord_bm25/) | `1.1.0` | `1.3.0` | 保留格式 4 索引 |
+| [`vgram`](/ext/e/vgram/) | `1.0` | `1.0` | 应用 PG19 兼容补丁 |
+| [`wal2mongo`](/ext/e/wal2mongo/) | `1.0.7` | `1.0.7` | 应用 PG19 兼容补丁 |
+| [`wrappers`](/ext/e/wrappers/) | `0.6.4-1` | `0.6.4-2` | PG15–19，使用 pgrx 0.20.1 重建，修复 x86_64 的 CityHash |
+| [`zhparser`](/ext/e/zhparser/) | `2.3` | `2.3` | 适配 PG19 的系统缓存头文件 |
+{.full-width .wide .expand}
+
+[**返回 v4.7.0**](#v470) · [**扩展升级注意事项**](#v470-extension-upgrade) · [**RPM 变更日志**](/docs/repo/pgsql/rpm/) · [**DEB 变更日志**](/docs/repo/pgsql/deb/)
+
+**INFRA 软件包更新**
+{#v470-infra-packages}
+
+[**INFRA 日志**](https://doc.pgext.cloud/zh/release/infra/) 在 2026 年 12 月 1 日、9 日、11 日和 16 日共记录 185 条变更。连续升级按包名合并后共 **102 项**，其中 **26 项新增**。旧版本取本期首次变更前的版本，新版本取日志中的最终目标版本。点击包名可查看上游发布记录。
+
+- **公开仓库。** 核对 [**12 月 16 日的软件清单**](/docs/repo/infra/list/) 时，34 个目标版本中有 31 个已在中外镜像的双架构 APT 和 YUM 仓库公开。PIG、PGEXT 和 etcd 的备注列出了当时的公开源版本。
+- **离线包。** 14 份 PG18 离线包使用制包时的 PIG 1.12.2、PG Exporter 1.7.2 和 lego 5.9.0。联网安装以所选仓库的实际索引为准。
+
+| 软件包 | 旧版本 | 新版本 | 备注 |
+|:---|:---:|:---:|:---|
+| [`agentsview`](https://github.com/kenn-io/agentsview/releases/tag/v0.52.0) | `0.47.0` | `0.52.0` |  |
+| [`alertmanager`](https://github.com/prometheus/alertmanager/releases/tag/v0.35.1) | `0.35.0` | `0.35.1` |  |
+| [`barn`](https://github.com/pgsty/barn/releases/tag/v1.7.0) | `1.2.0` | `1.7.0` | 先升级 Barn 再刷新镜像目录。`barn ps` 可跨工作目录列出虚拟机，恢复快照会覆盖虚拟机磁盘 |
+| [`bifrost-http`](https://github.com/maximhq/bifrost/releases/tag/transports/v2.9.1) | — | `2.9.1` | 大模型 API 网关。Relay 请求使用全局请求头过滤规则 |
+| [`blackbox-exporter`](https://github.com/prometheus/blackbox_exporter/releases/tag/v0.30.0) | `0.29.1` | `0.30.0` | 新增 TLS 密钥交换指标 |
+| [`cargo-pgrx-0194`](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.19.4) | — | `0.19.4` | PG13–19，修复 CVE-2026-6460 需重编扩展 |
+| [`cargo-pgrx-0195`](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.19.5) | — | `0.19.5` | PG13–19，Rust 1.96+ |
+| [`cargo-pgrx-0200`](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.20.0) | — | `0.20.0` | PG15–19，修复 CVE-2026-6460 需重编扩展 |
+| [`cargo-pgrx-0201`](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.20.1) | — | `0.20.1` | PG15–19，Rust 1.99.1+ |
+| [`claude-code`](https://github.com/anthropics/claude-code/releases/tag/v2.1.348) | `2.1.322` | `2.1.348` | VIBE 默认改用此包，替换旧 `claude` 包 |
+| [`cli-proxy-api`](https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.27) | — | `8.1.27` | AI 编码工具 API 代理。请在 2027-01-01 前迁至 `/v8/management` |
+| [`cloudflared`](https://github.com/cloudflare/cloudflared/releases/tag/2026.12.0) | `2026.10.7` | `2026.12.0` |  |
+| [`code`](https://code.visualstudio.com/updates/v1_151) | `1.146.0` | `1.151.0` | ARM64 的套接字过滤依赖 `apply-seccomp` |
+| [`code-server`](https://github.com/coder/code-server/releases/tag/v4.150.0) | `4.145.2` | `4.150.0` | 支持设置 Cookie 有效期和 `--app-icon`，ARM64 的套接字过滤依赖 `apply-seccomp` |
+| [`codex`](https://github.com/openai/codex/releases/tag/rust-v0.178.0) | `0.167.2` | `0.178.0` | 恢复 Linux musl 版对基线 x86-64 指令集的兼容性 |
+| [`crush`](https://github.com/charmbracelet/crush/releases/tag/v1.0.0) | `0.100.0` | `1.0.0` |  |
+| [`dblab`](https://github.com/danvergara/dblab/releases/tag/v0.55.3) | `0.55.2` | `0.55.3` |  |
+| [`doggo`](https://github.com/mr-karan/doggo/releases/tag/v1.5.0) | — | `1.5.0` | DNS 查询工具 |
+| [`duckdb`](https://github.com/duckdb/duckdb/releases/tag/v2.0.1) | `2.0.0` | `2.0.1` |  |
+| [`etcd`](https://github.com/etcd-io/etcd/releases/tag/v3.7.5) | `3.7.3` | `3.7.5` | 公开源为 `3.7.4`。修复 RBAC 授权问题 |
+| [`garage`](https://git.deuxfleurs.fr/Deuxfleurs/garage/releases/tag/v2.6.0) | `2.5.0` | `2.6.0` |  |
+| [`gh`](https://github.com/cli/cli/releases/tag/v2.107.0) | — | `2.107.0` | GitHub CLI |
+| [`golang`](https://go.dev/doc/devel/release#go1.27.5) | `1.27.4` | `1.27.5` | 修复 JSON、MIME 和 HTTP 标准库安全问题 |
+| [`grafana`](https://grafana.com/api/grafana/versions/13.4.0) | `13.3.1` | `13.4.0` | OSS 版，DEB 移除 systemd 依赖 |
+| [`grafana-gcx`](https://github.com/grafana/gcx/releases/tag/v1.11.0) | — | `1.11.0` | Grafana CLI，在 Debian 上与 `gcx` 冲突。OAuth 需直连 k6 API |
+| [`grafana-infinity-ds`](https://github.com/grafana/grafana-infinity-datasource/releases/tag/v4.1.9) | `4.1.6` | `4.1.9` | 重定向时逐跳检查允许的主机和基础 URL |
+| [`grafana-plugins`](https://grafana.com/api/plugins/marcusolsson-json-datasource) | `13.3.0` | `13.3.2` | 架构无关包，含 JSON 数据源 1.4.6 |
+| [`grafana-victorialogs-ds`](https://github.com/VictoriaMetrics/victorialogs-datasource/releases/tag/v0.36.1) | `0.34.0` | `0.36.1` | 要求 VictoriaLogs 1.54.0+，错误信息不再暴露服务地址 |
+| [`grafana-victoriametrics-ds`](https://github.com/VictoriaMetrics/victoriametrics-datasource/releases/tag/v1.0.3) | `1.0.1` | `1.0.3` |  |
+| [`headscale`](https://github.com/juanfont/headscale/releases/tag/v0.29.8) | `0.29.7` | `0.29.8` | Tailscale 客户端 ≥ 1.80.0 |
+| [`herdr`](https://github.com/herdrdev/herdr/releases/tag/v0.9.5) | — | `0.9.5` | 终端复用器 |
+| [`hugo`](https://github.com/gohugoio/hugo/releases/tag/v0.172.3) | `0.169.0` | `0.172.3` | Extended 版，新增内置客户端搜索，修复共享资源链接 |
+| [`ivorysql`](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_6.0) | `5.6` | `6.0` | 基于 PG19.0，包名改为 `ivorysql-6`（DEB）和 `ivorysql6`（RPM） |
+| [`k3s`](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1) | `1.37.2+k3s1` | `1.37.3+k3s1` |  |
+| [`k3s-images`](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1) | `1.37.2+k3s1` | `1.37.3+k3s1` | 与同版 K3s 配套使用 |
+| [`kafka-exporter`](https://github.com/danielqsj/kafka_exporter/releases/tag/v1.12.0) | `1.11.0` | `1.12.0` |  |
+| [`kes`](https://github.com/pgsty/kes/releases/tag/RELEASE.2026-12-16T00-00-00Z) | `20261026000000.0.0` | `20261216000000.0.0` | 待所有节点升级且回滚期结束后再轮换 Transit 密钥 |
+| [`lego`](https://github.com/go-acme/lego/releases/tag/v5.10.3) | — | `5.10.3` | 新增 ACME 客户端。由 [lego v4 升级](https://go-acme.github.io/lego/migration/cli/) 时先执行 `lego migrate`，续期改用 `lego run` |
+| [`logcli`](https://github.com/grafana/loki/releases/tag/v3.7.11) | `3.7.9` | `3.7.11` |  |
+| [`loki`](https://github.com/grafana/loki/releases/tag/v3.7.11) | `3.7.9` | `3.7.11` |  |
+| [`loki-canary`](https://github.com/grafana/loki/releases/tag/v3.7.11) | `3.7.9` | `3.7.11` |  |
+| [`maddy`](https://github.com/foxcpp/maddy/releases/tag/v0.9.8) | `0.9.7` | `0.9.8` |  |
+| [`magpie-cli`](https://github.com/yetone/magpie-releases/releases/tag/v0.1.6157) | — | `0.1.6157` | 模型服务商管理 CLI |
+| [`mcli`](https://github.com/pgsty/mc/releases/tag/RELEASE.2026-12-16T00-00-00Z) | `20261112000000.0.0` | `20261216000000.0.0` | 镜像删除前先双向预演 |
+| [`mcp-grafana`](https://github.com/grafana/mcp-grafana/releases/tag/v2.7.0) | — | `2.7.0` | Grafana MCP 服务 |
+| [`mcp-toolbox`](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.20.0) | `1.16.0` | `1.20.0` | 要求 glibc 2.28+ |
+| [`mongodb-exporter`](https://github.com/percona/mongodb_exporter/releases/tag/v0.55.0) | `0.54.0` | `0.55.0` |  |
+| [`mtail`](https://github.com/jaqx0r/mtail/releases/tag/v3.5.1) | `3.4.20` | `3.5.1` | 新增 `ipmatch()` 函数 |
+| [`nexttrace`](https://github.com/nxtrace/nexttrace-debs/releases/tag/v1.7.7) | — | `1.7.7` | 网络路径探测 |
+| [`nginx-exporter`](https://github.com/nginx/nginx-prometheus-exporter/releases/tag/v1.5.4) | `1.5.3` | `1.5.4` |  |
+| [`node-exporter`](https://github.com/prometheus/node_exporter/releases/tag/v1.13.1) | `1.12.1` | `1.13.1` |  |
+| [`nodejs`](https://nodejs.org/dist/v26.15.0/) | `26.13.1` | `26.15.0` | Lithium LTS，RPM 保留 Epoch 2 |
+| [`npgsqlrest`](https://github.com/NpgsqlRest/NpgsqlRest/releases/tag/v4.2.0) | `3.21.0` | `4.2.0` | 登录和授权机制有变化，amd64 要求 x86-64-v2 |
+| [`obi`](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/releases/tag/v1.0.1) | — | `1.0.1` | OpenTelemetry eBPF 探针 |
+| [`openbao`](https://github.com/openbao/openbao/releases/tag/v2.7.3) | `2.7.2` | `2.7.3` |  |
+| [`opencode`](https://github.com/anomalyco/opencode/releases/tag/v2.5.1) | `1.19.5-2PGSTY` | `2.5.1` | 健康检查改用带认证的 `GET /api/info` |
+| [`opentofu`](https://github.com/opentofu/opentofu/releases/tag/v1.13.11) | `1.13.9` | `1.13.11` | 包名 `tofu`，修复 GO-2026-6859 |
+| [`orca-ide`](https://github.com/stablyai/orca/releases/tag/v1.4.311) | — | `1.4.311` | Linux 桌面工具，支持多仓库 |
+| [`packslip`](https://github.com/jdx/packslip/releases/tag/v1.12.1) | — | `1.12.1` | 软件包验签与安装 |
+| [`pg-exporter`](https://github.com/pgsty/pg_exporter/releases/tag/v1.8.0) | `1.6.1` | `1.8.0` | 修复并发采集同一目标时的 503 错误，支持两段式 PgBouncer 版本号。升级时合并新版采集器 YAML |
+| [`pg-hardstorage`](https://github.com/cybertec-postgresql/pg_hardstorage/releases/tag/v1.7.2) | `1.7.0` | `1.7.2` | 支持按库恢复。修复备份进程被强制终止后阻塞后续备份的问题 |
+| [`pgbot`](https://github.com/pgrundev/pgbot/releases/tag/v0.11.1) | `0.9.0` | `0.11.1` |  |
+| [`pgext`](https://github.com/pgsty/pgext/releases/tag/v1.11.2) | `1.7.1` | `1.11.2` | 公开源为 `1.11.1`。独立目录先备份，1.9.0 用户先迁移四个 ID。执行 [`pgext schema`](https://github.com/pgsty/pgext/releases/tag/v1.11.0#upgrade-the-standalone-catalog) 并重建矩阵，`pg_pinecone` 的 ID 调整为 1995 |
+| [`pgfathom`](https://github.com/lvcas-dotcom/pgfathom/releases/tag/v0.2.0) | — | `0.2.0` | 检测 PostgreSQL 隐式外键 |
+| [`pgschema`](https://github.com/pgplex/pgschema/releases/tag/v2.0.1) | `1.14.1` | `2.0.1` | 将忽略规则从 `.pgschemaignore` 迁移到 `pgschema.toml` |
+| [`pgstream`](https://github.com/xataio/pgstream/releases/tag/v1.7.0) | `1.6.0` | `1.7.0` |  |
+| [`pgvector-filterbench`](https://github.com/lame13/pgvector-filterbench/releases/tag/v0.1.2) | — | `0.1.2` | pgvector 过滤查询基准测试 |
+| [`pi-coding-agent`](https://github.com/earendil-works/pi/releases/tag/v1.10.0) | `1.5.2` | `1.10.0` | 延迟注册工具改用 `pi.registerPendingNamespace()` |
+| [`pig`](https://github.com/pgsty/pig/releases/tag/v1.14.1) | `1.11.0` | `1.14.1` | 公开源为 `1.14.0`。支持 PG19 与 Mimus 19，内嵌 637 项扩展目录。`pig do` 移除操作需确认，`--xid` 只接受无前导零的十进制数 |
+| [`postgrest`](https://github.com/PostgREST/postgrest/releases/tag/v16.8) | `16.5` | `16.8` |  |
+| [`prometheus`](https://github.com/prometheus/prometheus/releases/tag/v3.17.0) | `3.16.0` | `3.17.0` | 实验性 PromQL 调用 `info(v, {})` 改用 `info(v)` |
+| [`rclone`](https://github.com/rclone/rclone/releases/tag/v1.76.1) | `1.76.0` | `1.76.1` |  |
+| [`redis-exporter`](https://github.com/oliver006/redis_exporter/releases/tag/v1.100.0) | `1.97.0` | `1.100.0` | 修复无效 URL 导致的集群发现崩溃 |
+| [`restic`](https://github.com/restic/restic/releases/tag/v0.20.0) | `0.19.1` | `0.20.0` |  |
+| [`rust-toolchain`](https://static.rust-lang.org/dist/2026-11-27/channel-rust-stable.toml) | `1.99.1` | `1.100.1` | glibc ≥ 2.17 |
+| [`rustfs`](https://github.com/rustfs/rustfs/releases/tag/1.0.7) | `1.0.5` | `1.0.7` |  |
+| [`sabiql`](https://github.com/riii111/sabiql/releases/tag/v3.4.0) | `3.0.3` | `3.4.0` | glibc ≥ 2.39 |
+| [`sccache`](https://github.com/mozilla/sccache/releases/tag/v0.21.0) | — | `0.21.0` | 编译缓存 |
+| [`sealos`](https://github.com/labring/sealos/releases/tag/v5.0.1) | `5.1.1` | `5.0.1-2PGSTY` | 锁定 Apache-2.0 版，须手动降级 |
+| [`seaweedfs`](https://github.com/seaweedfs/seaweedfs/releases/tag/4.58) | `4.53` | `4.58` |  |
+| [`silo`](https://github.com/pgsty/silo/releases/tag/RELEASE.2026-12-16T00-00-00Z) | `20261112000000.0.0` | `20261216000000.0.0` | 升级前暂停写入，所有节点统一重启 |
+| [`silo-console`](https://github.com/pgsty/silo-console/releases/tag/v2.8.5) | `2.7.2` | `2.8.5` | 独立 S3 管理控制台 |
+| [`sow`](https://github.com/pgsty/sow/releases/tag/v0.10.0) | `0.7.1` | `0.10.0` | 升级前用 0.7.1 完成中断的 GC，等待写入结束。严格校验使用 `--strict`，`--trim` 会原地删除可选包 |
+| [`sql-studio`](https://github.com/frectonz/sql-studio/releases/tag/0.1.54) | `0.1.53` | `0.1.54` |  |
+| [`sqlcmd`](https://github.com/microsoft/go-sqlcmd/releases/tag/v1.11.0) | `1.10.0` | `1.11.0` |  |
+| [`squawk`](https://github.com/sbdchd/squawk/releases/tag/v2.75.0) | — | `2.75.0` | PostgreSQL 迁移 SQL 检查 |
+| [`stalwart`](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.3) | `1.1.0` | `1.2.1` | 1.2.2 和 1.2.3 暂缓入库，等待确认 SELv2 分发授权 |
+| [`sub2api`](https://github.com/Wei-Shaw/sub2api/releases/tag/v0.2.29) | — | `0.2.29` | 多用户模型网关，升级后复核中转计费设置 |
+| [`syft`](https://github.com/anchore/syft/releases/tag/v1.57.2) | — | `1.57.2` | 生成软件物料清单（SBOM） |
+| [`t3code`](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16) | — | `0.1.16` | 要求 glibc 2.34+，可选组件要求 2.39+ |
+| [`tailcat`](https://github.com/tailscale/tailcat/releases/tag/v0.8.0) | `0.7.0` | `0.8.0` |  |
+| [`tigerbeetle`](https://github.com/tigerbeetle/tigerbeetle/releases/tag/0.18.1) | `0.17.9` | `0.18.1` | 先升级副本，再升级客户端。副本最低版本为 0.17.7，客户端最低版本为 0.16.4 |
+| [`timescaledb-tools`](https://github.com/timescale/timescaledb-parallel-copy/releases/tag/v0.14.1) | `0.19.1-1PGSTY` | `0.19.1-3PGSTY` | `parallel-copy` 从 0.13.2 升至 0.14.1 |
+| [`uv`](https://github.com/astral-sh/uv/releases/tag/0.13.15) | `0.13.7` | `0.13.15` |  |
+| [`vector`](https://github.com/vectordotdev/vector/releases/tag/v0.64.0) | `0.61.0` | `0.64.0` | MongoDB 源要求 4.4+。升级前核对 VRL、Kubernetes CA 和 [指标变更](https://vector.dev/releases/0.64.0/#upgrade-guide) |
+| [`victoria-logs`](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.56.0) | `1.53.0` | `1.56.0` | 慢查询日志中 `executionDuration` 改名为 `duration`，移除 `waitDuration` |
+| [`victoria-metrics`](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0) | `1.156.0` | `1.158.0` | 含 `victoria-metrics-cluster` 和 `vmutils`。写操作须用 POST，`vmctl vm-native` 需指定 `--vm-native-filter-time-end` |
+| [`vip-manager`](https://github.com/cybertec-postgresql/vip-manager/releases/tag/v5.1.0) | `5.0.0` | `5.1.0` | etcd 不可用时释放 VIP |
+| [`vlagent`](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.56.0) | `1.53.0` | `1.56.0` |  |
+| [`vlogscli`](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.56.0) | `1.53.0` | `1.56.0` |  |
+| [`waggle`](https://github.com/danielloader/waggle/releases/tag/v0.22.1) | — | `0.22.1` | 本地 OTLP 查看器 |
+| [`wg`](https://git.zx2c4.com/wireguard-tools/tag/?h=v1.0.20260223) | — | `1.0.20260223-1PGSTY` | WireGuard 用户态工具，与 `wireguard-tools` 冲突 |
+{.full-width .wide .expand}
+
+[**返回 v4.7.0**](#v470) · [**PGSQL 软件包更新**](#v470-pgsql-packages) · [**INFRA 变更日志**](/docs/repo/infra/log/) · [**PIG 发布记录**](https://pig.pgsty.com/zh/release/)
 
 ------
 
