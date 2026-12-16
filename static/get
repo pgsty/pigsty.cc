@@ -4,7 +4,7 @@ set -e
 # File      :   get
 # Desc      :   download & install pigsty src
 # Ctime     :   2022-10-30
-# Mtime     :   2026-12-10
+# Mtime     :   2026-12-16
 # Path      :   https://pigsty.cc/get (China)
 # Usage     :   curl -fsSL https://pigsty.cc/get | bash
 # Docs      :   https://pigsty.cc/docs/setup/install/
@@ -14,11 +14,11 @@ set -e
 #==============================================================#
 DEFAULT_VERSION=v4.6.0
 
-# To install the latest stable version of pigsty (v4.6.0):
+# To install the latest stable version of Pigsty:
 # curl -fsSL https://pigsty.cc/get | bash
 
-# To install a specific version of pigsty (e.g. v4.6.0)
-# curl -fsSL https://pigsty.cc/get | bash -s v4.6.0
+# To install a specific version of Pigsty (e.g. v4.7.0)
+# curl -fsSL https://pigsty.cc/get | bash -s v4.7.0
 
 
 #--------------------------------------------------------------#
@@ -77,17 +77,26 @@ SRC_FILENAME="pigsty-${VERSION}.tgz"
 DOWNLOAD_TO="${TMPDIR:-/tmp}/${SRC_FILENAME}"
 DOWNLOAD_URL="https://repo.pigsty.cc/src/${SRC_FILENAME}"
 
+if [[ -d "${DOWNLOAD_TO}" ]]; then
+    log_error "expected an archive filename: ${DOWNLOAD_TO}"
+    exit 2
+fi
 # A preview or release archive can be republished under the same name.
 download_tmp=$(mktemp "${DOWNLOAD_TO}.XXXXXX")
 trap 'rm -f -- "${download_tmp}"' EXIT
 log_hint "curl -fSL ${DOWNLOAD_URL} -o ${DOWNLOAD_TO}"
-if ! curl -# -fSL "${DOWNLOAD_URL}" -o "${download_tmp}"; then
+if ! curl -# -fSL "${DOWNLOAD_URL}" -o "${download_tmp}" || [[ ! -s "${download_tmp}" ]]; then
     log_error "fail to download pigsty source from ${DOWNLOAD_URL}"
     log_hint "check: https://pigsty.cc/docs/setup/install/"
     exit 2
 fi
 mv -f -- "${download_tmp}" "${DOWNLOAD_TO}"
-log_info "md5sums = $(md5sum "${DOWNLOAD_TO}")"
+trap - EXIT
+if command -v sha256sum >/dev/null; then
+    sha256sum "${DOWNLOAD_TO}"
+elif command -v shasum >/dev/null; then
+    shasum -a 256 "${DOWNLOAD_TO}"
+fi
 
 
 #--------------------------------------------------------------#
@@ -105,14 +114,21 @@ if [[ ! -d ${INSTALL_TO} ]]; then
     log_info "install = ${INSTALL_TO}, from ${DOWNLOAD_TO}"
     tar -xf "${DOWNLOAD_TO}" -C "${HOME}"
 else
-    log_warn "pigsty already installed on '${INSTALL_TO}', if you wish to overwrite:"
-    log_hint "sudo rm -rf /tmp/pigsty_bk; cp -r ${INSTALL_TO} /tmp/pigsty_bk; # backup old"
-    log_hint "sudo rm -rf /tmp/pigsty;    tar -xf ${DOWNLOAD_TO} -C /tmp/; # extract new"
-    log_hint "rsync -av --exclude='/pigsty.yml' --exclude='/files/pki/***' /tmp/pigsty/ ${INSTALL_TO}/; # rsync src"
-    if ! grep -Fxq "PIGSTY_VERSION=${VERSION}" "${INSTALL_TO}/bootstrap"; then
-        log_error "update the existing source tree to ${VERSION} before continuing"
-        exit 1
-    fi
+    log_warn "keeping the existing installation at ${INSTALL_TO}"
+    log_hint "downloaded archive: ${DOWNLOAD_TO}"
+    log_hint "back up pigsty.yml and files/pki/ before upgrading"
+fi
+
+if [[ ! -f "${INSTALL_TO}/bootstrap" || ! -x "${INSTALL_TO}/bootstrap" ]]; then
+    log_error "missing executable: ${INSTALL_TO}/bootstrap"
+    exit 1
+fi
+# Prerelease archives may carry only the base version in bootstrap.
+installed_version=$(sed -n 's/^PIGSTY_VERSION=//p' "${INSTALL_TO}/bootstrap")
+if [[ -z "${installed_version}" ||
+      ( "${installed_version}" != "${VERSION}" && "${installed_version}" != "${VERSION%%[-+]*}" ) ]]; then
+    log_error "expected ${VERSION} in ${INSTALL_TO}, found ${installed_version:-unknown version}"
+    exit 1
 fi
 
 

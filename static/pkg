@@ -4,7 +4,7 @@ set -e
 # File      :   pkg
 # Desc      :   download & install pigsty src & offline package
 # Ctime     :   2025-07-25
-# Mtime     :   2026-12-10
+# Mtime     :   2026-12-16
 # Path      :   https://pigsty.cc/pkg (China)
 # Usage     :   curl -fsSL https://pigsty.cc/pkg | bash
 # Docs      :   https://pigsty.cc/docs/setup/offline/
@@ -12,12 +12,12 @@ set -e
 # Author    :   Ruohang Feng (rh@vonng.com)
 # License   :   Apache-2.0
 #==============================================================#
-DEFAULT_VERSION=v4.7.0
+DEFAULT_VERSION=v4.6.0
 
-# To request the Pigsty v4.7.0 preview source and offline package:
+# To request the default Pigsty source and offline package:
 # curl -fsSL https://pigsty.cc/pkg | bash
 
-# To install the published Pigsty v4.6.0 offline package:
+# To request a specific Pigsty offline package:
 # curl -fsSL https://pigsty.cc/pkg | bash -s v4.6.0
 
 
@@ -77,17 +77,26 @@ SRC_FILENAME="pigsty-${VERSION}.tgz"
 DOWNLOAD_TO="${TMPDIR:-/tmp}/${SRC_FILENAME}"
 DOWNLOAD_URL="https://repo.pigsty.cc/src/${SRC_FILENAME}"
 
+if [[ -d "${DOWNLOAD_TO}" ]]; then
+    log_error "expected an archive filename: ${DOWNLOAD_TO}"
+    exit 2
+fi
 # A preview or release archive can be republished under the same name.
 download_tmp=$(mktemp "${DOWNLOAD_TO}.XXXXXX")
 trap 'rm -f -- "${download_tmp}"' EXIT
 log_hint "curl -fSL ${DOWNLOAD_URL} -o ${DOWNLOAD_TO}"
-if ! curl -# -fSL "${DOWNLOAD_URL}" -o "${download_tmp}"; then
+if ! curl -# -fSL "${DOWNLOAD_URL}" -o "${download_tmp}" || [[ ! -s "${download_tmp}" ]]; then
     log_error "fail to download pigsty source from ${DOWNLOAD_URL}"
     log_hint "check: https://pigsty.cc/docs/setup/offline/"
     exit 2
 fi
 mv -f -- "${download_tmp}" "${DOWNLOAD_TO}"
-log_info "md5sums = $(md5sum "${DOWNLOAD_TO}")"
+trap - EXIT
+if command -v sha256sum >/dev/null; then
+    sha256sum "${DOWNLOAD_TO}"
+elif command -v shasum >/dev/null; then
+    shasum -a 256 "${DOWNLOAD_TO}"
+fi
 
 
 #--------------------------------------------------------------#
@@ -105,14 +114,21 @@ if [[ ! -d ${INSTALL_TO} ]]; then
     log_info "install = ${INSTALL_TO}, from ${DOWNLOAD_TO}"
     tar -xf "${DOWNLOAD_TO}" -C "${HOME}"
 else
-    log_warn "pigsty already installed on '${INSTALL_TO}', if you wish to overwrite:"
-    log_hint "sudo rm -rf /tmp/pigsty_bk; cp -r ${INSTALL_TO} /tmp/pigsty_bk; # backup old"
-    log_hint "sudo rm -rf /tmp/pigsty;    tar -xf ${DOWNLOAD_TO} -C /tmp/; # extract new"
-    log_hint "rsync -av --exclude='/pigsty.yml' --exclude='/files/pki/***' /tmp/pigsty/ ${INSTALL_TO}/; # rsync src"
-    if ! grep -Fxq "PIGSTY_VERSION=${VERSION}" "${INSTALL_TO}/bootstrap"; then
-        log_error "update the existing source tree to ${VERSION} before continuing"
-        exit 1
-    fi
+    log_warn "keeping the existing installation at ${INSTALL_TO}"
+    log_hint "downloaded archive: ${DOWNLOAD_TO}"
+    log_hint "back up pigsty.yml and files/pki/ before upgrading"
+fi
+
+if [[ ! -f "${INSTALL_TO}/bootstrap" || ! -x "${INSTALL_TO}/bootstrap" ]]; then
+    log_error "missing executable: ${INSTALL_TO}/bootstrap"
+    exit 1
+fi
+# Prerelease archives may carry only the base version in bootstrap.
+installed_version=$(sed -n 's/^PIGSTY_VERSION=//p' "${INSTALL_TO}/bootstrap")
+if [[ -z "${installed_version}" ||
+      ( "${installed_version}" != "${VERSION}" && "${installed_version}" != "${VERSION%%[-+]*}" ) ]]; then
+    log_error "expected ${VERSION} in ${INSTALL_TO}, found ${installed_version:-unknown version}"
+    exit 1
 fi
 
 #--------------------------------------------------------------#
@@ -120,6 +136,7 @@ fi
 #--------------------------------------------------------------#
 log_info "try to get offline package if applicable"
 cd "${INSTALL_TO}"
+pkg_path=
 if [[ ! -x bin/get-pkg ]]; then
     log_warn "this source tree has no bin/get-pkg, continuing with bootstrap"
 else
@@ -128,7 +145,12 @@ else
     if grep -Eq '^PKG_PATH=/tmp/pkg\.tgz([[:space:]]|$)' ./bootstrap; then
         pkg_path=/tmp/pkg.tgz
     fi
+    if [[ -d "${pkg_path}" ]]; then
+        log_error "expected an archive filename: ${pkg_path}"
+        exit 2
+    fi
     download_tmp=$(mktemp "${pkg_path}.XXXXXX")
+    trap 'rm -f -- "${download_tmp}"' EXIT
     if ! bin/get-pkg -c -v "${VERSION}" -p "${download_tmp}"; then
         log_warn "offline package unavailable from the China mirror, trying GitHub Releases"
         bin/get-pkg -v "${VERSION}" -p "${download_tmp}" || {
@@ -136,7 +158,12 @@ else
             exit 2
         }
     fi
+    if [[ ! -s "${download_tmp}" ]]; then
+        log_error "empty offline package for ${VERSION}"
+        exit 2
+    fi
     mv -f -- "${download_tmp}" "${pkg_path}"
+    trap - EXIT
     log_info "offline package = ${pkg_path}"
 fi
 
@@ -144,7 +171,10 @@ fi
 # Bootstrap
 #--------------------------------------------------------------#
 log_line "Bootstrap"
-if command -v ansible-playbook >/dev/null ; then
+if [[ -n "${pkg_path:-}" ]]; then
+    # Prepare the local repository even if Ansible is already installed.
+    ./bootstrap
+elif command -v ansible-playbook >/dev/null ; then
     log_info "ansible = ready"
     log_info "bootstrap = skip"
     log_hint "you can run ./bootstrap to extract the offline package and install ansible"
