@@ -6,6 +6,12 @@ icon: fa-solid fa-clipboard-list
 categories: [参考]
 ---
 
+## 2026-12-16 {.update date="2026-12-16"}
+
+[**PIG 1.14.1**](https://pig.pgsty.com/zh/release/pig-1.14.1/) 已发布独立的 RPM、DEB 和二进制压缩包。此版本会拒绝带前导零的恢复目标 `--xid`，修复清单比较漏报类型变化的问题，并新增 `pg_pinecone`。手动下载时请核对 [SHA-256 校验清单](https://github.com/pgsty/pig/releases/download/v1.14.1/checksums.txt)。
+
+12 月 16 日核对时，APT 和 YUM 的 [**软件清单**](/docs/repo/infra/list/) 中仍为 `1.14.0-1PGSTY`。
+
 ## 2026-12-12 {.update date="2026-12-12"}
 
 本地 APT 和 YUM 仓库已更新 12 个软件包，覆盖 amd64 和 arm64，共 24 个 DEB 和 24 个 RPM，待 CDN 发布。

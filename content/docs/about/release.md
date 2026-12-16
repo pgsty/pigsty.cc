@@ -10,7 +10,7 @@ categories: [参考]
 
 |      版本       |  发布日期  | 摘要                                                                     |                                         发布页面                                          |
 |:---------------:|:----------:|--------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------:|
-| [v4.7.0](#v470) | 开发中 | Mimus 19、PG19 稳定仓库、632 个扩展、PIG 1.13.0、VAULT 正式版、分阶段 PITR、lego 门户证书、SSH 互信默认关闭 | [发布资产](https://github.com/pgsty/pigsty/releases) |
+| [v4.7.0](#v470) | 开发中 | Mimus 19、PG19 稳定仓库、独立版 PIG 1.14.1 与 637 项扩展目录、VAULT 正式版、分阶段 PITR、lego 门户证书、SSH 互信默认关闭 | [发布资产](https://github.com/pgsty/pigsty/releases) |
 | [v4.6.0](#v460) | 2026-11-13 | VAULT 密钥管理、MySQL 8.4 重构、PG 18.7、625 个扩展与基础设施升级        |               [v4.6.0](https://github.com/pgsty/pigsty/releases/tag/v4.6.0)               |
 | [v4.5.0](#v450) | 2026-08-15 | Silo、Kafka、MySQL、Valkey、575 个扩展与安全编排改进                     |               [v4.5.0](https://github.com/pgsty/pigsty/releases/tag/v4.5.0)               |
 | [v4.4.0](#v440) | 2026-07-10 | PG 19 beta 支持，531 个扩展，内核更新与 Pig CLI 改进                     |               [v4.4.0](https://github.com/pgsty/pigsty/releases/tag/v4.4.0)               |
@@ -78,7 +78,7 @@ categories: [参考]
 
 ## v4.7.0（开发版） {#v470}
 
-Pigsty **v4.7.0 开发版** 默认安装 **PostgreSQL 18.7**（清单指定大版本，小版本由软件仓库提供），将 **PG19** 纳入稳定仓库并同步退役原生 PG14 仓库与包组，加入 **Mimus 19** 后共提供 **13** 种替代内核与方案，并将扩展目录推进至 **632** 项。本版本同时将基于 OpenBao 的 **VAULT** 模块升格为正式支持，定型 **Kafka 4.4** 动态 KRaft 编排，实现目标核验的分阶段 PITR 与并行从库重入，切换公网门户证书至 **lego v5+**，并默认关闭节点管理员之间的 SSH 互信。
+Pigsty **v4.7.0 开发版** 默认安装 **PostgreSQL 18.7**（清单指定大版本，小版本由软件仓库提供），将 **PG19** 纳入稳定仓库并同步退役原生 PG14 仓库与包组，加入 **Mimus 19** 后共提供 **13** 种替代内核与方案。独立发行的 PIG 1.14.1 收录 **637** 个目录条目。本版本同时将基于 OpenBao 的 **VAULT** 模块升格为正式支持，定型 **Kafka 4.4** 动态 KRaft 编排，实现目标核验的分阶段 PITR 与并行从库重入，切换公网门户证书至 **lego v5+**，并默认关闭节点管理员之间的 SSH 互信。
 
 从 `v4.6.0` 到开发提交 `81337561` 共 **122 个提交**（其中 114 个非合并提交），两端相差 **430 个文件**。这段历史包含容器构建、清单继承和内核包别名的更新。参数渲染以含独立 `postgresql.auto.conf` 模板的开发源码为准。
 
@@ -87,7 +87,7 @@ Pigsty **v4.7.0 开发版** 默认安装 **PostgreSQL 18.7**（清单指定大�
 ### 版本亮点 {#v470-highlights}
 
 - **PG19 稳定仓库与 13 种内核方案：** 原生 PostgreSQL 在 EL9/10、Debian 12/13、Ubuntu 22/24/26 上全面支持 PG15–19（EL8 支持 PG15–18），退役原生 PG14 仓库与包组。新增 [**Mimus 19**](/docs/pgsql/kernel/mimus/) （`fork/mimus`），IvorySQL 6.0、OpenHalo 19 与 Percona TDE 19.0.1 模板默认切至 PG19，pgEdge 补齐 PG19（Spock 5.0.15），PolarDB 升至 `17.12.1.0`。
-- **632 个扩展与 PIG 1.13.0：** 扩展目录较 v4.6.0（625 项）净增 7 项至 **632** 项，覆盖 **462** 个非 contrib 独立包族，累计更新 118 个既有扩展版本（`pgvector 1.0.0`、`Citus 15.0.0`、`TimescaleDB 2.32.3`、`DocumentDB 1.2`、`VectorChord 1.5.0`、`pg_lake 3.7.4`、`pg_search 0.28.0`）。容器默认构建改为下载并校验 **PIG 1.13.0** 的 SHA-256 发行包。
+- **PIG 1.14.1 与 637 项扩展目录**。与 v4.6.0 所用的 PIG 1.11.0 相比，独立发行版的目录净增 12 项，覆盖 **466** 个非 contrib 独立包族。Pigsty 的 [Docker 构建](/docs/setup/docker/) 默认仍用 PIG 1.13.0。
 - **分阶段 PITR、TLS 加固与置备修正：** `pgsql-pitr.yml` 锁定备份集与目标时间线并校验恢复达成，支持从库 `preserve` / `delta` / `basebackup` 并行重入；新增 PG18+ 混合后量子密钥交换 [`pg_ssl_groups`](/docs/pgsql/param/#pg_ssl_groups) 与扩展证书 [`pg_sans`](/docs/pgsql/param/#pg_sans) ；逻辑解码预授权插件由 3 项扩至 12 项；角色置备原子化，PgBouncer 加锁原子写入并收紧权限，Mimus TDE 使用 `pg_tde_rewind`，共享备份仓库为从库配置 `archive-get`。
 - **VAULT 正式支持与 Kafka 4.4 定型：** VAULT 移出 Beta，直接监听 `0.0.0.0:8200` 并采用 `Type=notify`，管理令牌经 tmpfs 隔离传递，退出与整群删除前强制检查解封密钥和快照；Kafka 4.4 将扩容与滚动重启合并为单节点门禁流程，支持 `kafka_restart=true` 与有效 `minISR` 预检。
 - **lego 门户证书与安全默认收紧：** 用 **lego v5+** 替代 Certbot 签发公网门户 HTTP-01 证书（`acme_sign` / `acme_curve` / `acme_options`）；[`node_admin_ssh_exchange`](/docs/node/param/#node_admin_ssh_exchange) 默认改为 `false`，新建 SSH 密钥改用 ECDSA P-384；[`grafana_anon_enabled`](/docs/infra/param/#grafana_anon_enabled) 支持开关匿名访问（`ha/safe` 默认关闭）；EL10+ Docker 默认使用 `nftables`。
@@ -110,6 +110,10 @@ Pigsty **v4.7.0 开发版** 默认安装 **PostgreSQL 18.7**（清单指定大�
 生成清单时，`configure` 先按操作系统与模板核对 PG 大版本，再探测 SSH 与 IP。常规 Linux 探测会拒绝原生 PG14 及 EL8 上的原生 PG19（`fork/ivory` 除外）；`-s` 跳过主机探测，仍检查模板支持范围。`rich`、`vibe`、`docker`、`fork/pgsql`、`demo/demo`、`demo/saas` 等含 TimescaleDB/AGE 的模板限定 PG15–18，`app/jumpserver` 要求 PG16+，`demo/kernel` 拦截 `-v` 与 EL8 默认值，移除过时的 `fork/polar` `C.UTF-8` 区域排除。`fat` 缓存 PG15–18 原生包组，另列 PolarDB 17 和 IvorySQL 18/19。`-v`、`-x` 兼容 BSD/GNU `sed`/`awk` 和大小写代理变量，非交互 SSH 检查使用 `-n` 保留标准输入，IP 探测只选 IPv4，并支持无前缀解析 `build/*` 模板名。 [**配置生成**](/docs/concept/iac/configure/) · [**清单模板**](/docs/conf/) · [**内核矩阵**](/docs/pgsql/kernel/)
 
 ### 扩展与软件仓库 {#v470-packages}
+
+[**PIG 1.14.1**](https://pig.pgsty.com/zh/release/pig-1.14.1/) 的内嵌目录共有 **637** 项，其中 **629** 项标注支持 PG18，**563** 项标注支持 PG19。新增的 `pg_pinecone` 0.15.0 依赖 `vector`，支持 PG17–19。请用 `pig ext avail` 核对目标系统与架构的可用性。
+
+以下对比保留 PIG 1.11.0 至 1.13.0 的历史快照。
 
 PIG 1.11.0 的扩展目录包含 **625 项**，1.12.0、1.12.2 和 1.13.0 均包含 **632 项**。这四个版本间共新增 7 个扩展，另有 118 个既有条目的版本发生过变化。`pg_plan_advice`、`pg_stash_advice` 和 `pg_plan_guard` 用于描述、保存或核对查询计划，`pg_promise_guard` 检查约束与索引，`pgq_node` 管理级联 PgQ 节点，`iban` 和 `postcode` 提供带校验的数据类型。
 

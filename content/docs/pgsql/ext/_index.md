@@ -7,7 +7,9 @@ module: [PGSQL]
 categories: [参考]
 ---
 
-Pigsty 提供 [**{{< param pgext_count >}} 个已打包扩展**](/ext/list/)，覆盖时序、地理、向量、全文检索、分析、特性增强等 16 大类别，开箱即用。
+[**PIG 1.14.1**](https://pig.pgsty.com/zh/release/pig-1.14.1/) 的内嵌目录共有 **637** 项，其中 **629** 项标注支持 PG18，**563** 项标注支持 PG19。新增的 `pg_pinecone` 0.15.0 依赖 `vector`，支持 PG17–19。请用 `pig ext avail` 核对目标系统与架构的可用性。
+
+在 [**扩展目录**](/ext/list/) 中可以按类别查找扩展。单个软件包可能提供多个扩展。
 
 在 Pigsty 中使用扩展涉及四个核心步骤：[**下载**](/docs/pgsql/ext/download)、[**安装**](/docs/pgsql/ext/install)、[**配置/加载**](/docs/pgsql/ext/config) 与 [**启用**](/docs/pgsql/ext/create)。
 

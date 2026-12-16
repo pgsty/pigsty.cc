@@ -5,9 +5,11 @@ description: Infra 仓库中可用的软件清单
 weight: 5441
 ---
 
+截至 2026 年 12 月 16 日，中国与全球的 APT、YUM 索引在 x86_64 和 ARM64 上均提供 `pig` 的 `1.14.0-1PGSTY` 包。要安装独立发布的 [**PIG 1.14.1**](https://pig.pgsty.com/zh/release/pig-1.14.1/)，请使用 [**安装脚本**](https://pig.pgsty.com/zh/install/#script-installation)。已有 RPM 或 DEB 安装可执行 `sudo pig update -v 1.14.1`，再用 `pig version` 核对版本。
+
 12 月 12 日已在本地 APT 和 YUM 仓库更新 12 个软件包，覆盖 amd64 和 arm64，待 CDN 发布。版本栏保留公开索引版本，备注列出本地版本。[12 月 12 日变更日志](/docs/repo/infra/log/#2026-12-12)
 
-版本表以 12 月 11 日晚中国和全球公开 APT、YUM 索引为准。本批 18 个新增包和更新的软件包均覆盖 x86_64 与 ARM64。PIG 的 DEB 和 RPM 版本为 `1.13.0-1PGSTY`。 [**12 月 11 日变更日志**](/docs/repo/infra/log/#2026-12-11)
+版本表以 12 月 11 日晚中国和全球公开 APT、YUM 索引为准。本批 18 个新增包和更新的软件包均覆盖 x86_64 与 ARM64。[**12 月 11 日变更日志**](/docs/repo/infra/log/#2026-12-11)
 
 ## 12 月 11 日新增软件包
 
@@ -171,7 +173,7 @@ Pig 包管理器、PostgreSQL 工具和其他数据库相关实用程序
 
 | 名称                                                                                    | 版本            | 许可证                                                                                  | 备注                                                                                                  |
 |:----------------------------------------------------------------------------------------|:----------------|:----------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------|
-| [`pig`](https://github.com/pgsty/pig)                                                   | `1.13.0`        | [Apache-2.0](https://github.com/pgsty/pig/blob/main/LICENSE)                            | PG 包管理器 |
+| [`pig`](https://github.com/pgsty/pig)                                                   | `1.14.0`        | [Apache-2.0](https://github.com/pgsty/pig/blob/main/LICENSE)                            | PG 包管理器 |
 | [`sow`](https://github.com/pgsty/sow)                                                   | `0.9.1`         | [Apache-2.0](https://github.com/pgsty/sow/blob/main/LICENSE)                            | 软件仓库构建与发布工具。本地已入库 `0.10.0`，待发布 |
 | [`barn`](https://github.com/pgsty/barn)                                                 | `1.6.0`         | [Apache-2.0](https://github.com/pgsty/barn/blob/v1.6.0/LICENSE)                         | 虚拟机管理工具（稳定版） |
 | [`openbao`](https://github.com/openbao/openbao)                                         | `2.7.3`         | [MPL-2.0](https://github.com/openbao/openbao/blob/main/LICENSE)                         | 开源密钥与机密管理系统                                                            |
