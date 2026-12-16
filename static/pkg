@@ -12,13 +12,13 @@ set -e
 # Author    :   Ruohang Feng (rh@vonng.com)
 # License   :   Apache-2.0
 #==============================================================#
-DEFAULT_VERSION=v4.6.0
+DEFAULT_VERSION=v4.7.0
 
 # To request the default Pigsty source and offline package:
 # curl -fsSL https://pigsty.cc/pkg | bash
 
 # To request a specific Pigsty offline package:
-# curl -fsSL https://pigsty.cc/pkg | bash -s v4.6.0
+# curl -fsSL https://pigsty.cc/pkg | bash -s v4.7.0
 
 
 #--------------------------------------------------------------#
