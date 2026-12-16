@@ -6,6 +6,22 @@ icon: fa-brands fa-ubuntu
 categories: [参考]
 ---
 
+## 2026-12-16
+
+新增 [**`pg_pinecone` 0.15.0**](/ext/e/pg_pinecone/)，支持 PostgreSQL 17–19。请先启用 `vector` 扩展。
+
+## 2026-12-15
+
+- `pg_ducklake` 1.1.0 新增 PG19 支持。建议与 `pg_duckdb` 分实例运行。
+- `pg_lake` 软件包升至 3.7.5，SQL 版本仍为 3.7。请同步更新 `pgduck_server` 和独立的 `pg_lake_spatial` 包。
+- `fsm_core` 1.4.2 包含从 1.4.1 升级的 SQL 脚本。Multicorn 3.2-2 修复 PG19 的 Python 初始化问题。请同时安装匹配的 `python3-multicorn`。
+
+## 2026-12-14
+
+Mimus 19.0.2-10 修复了 Babelfish 建索引和 `pg_dump` 选择性导出问题，配套包使用同版 SDK 重建。同期更新 `pg_duckdb` 1.2.3、`pg_fts` 1.18.7 和 `pg_mooncake` 0.3.5。
+
+[**完整软件包变更记录**](https://github.com/pgsty/pgext/blob/v1.11.2/db/changelog.csv)
+
 ## 2026-12-09
 
 | 名称                 |   旧版本    |     新版本     | 备注                                                      |
