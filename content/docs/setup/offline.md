@@ -41,30 +41,39 @@ Pigsty 默认从互联网上游 [**安装**](/docs/setup/install/) 所需软件�
 
 ## 离线软件包
 
-v4.7.0 的离线构建清单覆盖七种 Linux 系统，每种系统有两种 CPU 架构。用 `uname -m` 查看架构，用 `/etc/os-release` 确认系统小版本。下表中的平台代码可直接传给 `bin/get-pkg -o`。
+[**Pigsty v4.7.0**](https://github.com/pgsty/pigsty/releases/tag/v4.7.0) 提供 14 份离线包，覆盖七种 Linux 系统和两种 CPU 架构，每份 1.48–1.72 GiB。用 `uname -m` 查看架构，用 `/etc/os-release` 确认系统小版本。点击表中的平台代码可从国内镜像下载，也可以将代码传给 `bin/get-pkg -o`。
 
-这批离线包以 PostgreSQL 18.7 为基线，包含 PIG 1.12.2、PG Exporter 1.7.2 和 lego 5.9.0。联网安装从所选仓库解析版本。EL8 支持在线安装原生 PG15–18，本批未提供 EL8 离线包。
+这批离线包以 PostgreSQL 18.7 为基线，包含 PIG 1.14.0、PG Exporter 1.8.0 和 lego 5.10.3。联网安装从所选仓库解析版本。EL8 支持在线安装原生 PG15–18，本批未提供 EL8 离线包。
 
 | 目标系统 | x86_64 | aarch64 |
 |:---|:---|:---|
-| Rocky Linux 9 | `el9.x86_64` | `el9.aarch64` |
-| Rocky Linux 10 | `el10.x86_64` | `el10.aarch64` |
-| Debian 12 | `d12.x86_64` | `d12.aarch64` |
-| Debian 13 | `d13.x86_64` | `d13.aarch64` |
-| Ubuntu 22.04 | `u22.x86_64` | `u22.aarch64` |
-| Ubuntu 24.04 | `u24.x86_64` | `u24.aarch64` |
-| Ubuntu 26.04 | `u26.x86_64` | `u26.aarch64` |
+| Rocky Linux 9.9 | [`el9.x86_64`](https://repo.pigsty.cc/pro/pigsty-pkg-v4.7.0.el9.x86_64.tgz) | [`el9.aarch64`](https://repo.pigsty.cc/pro/pigsty-pkg-v4.7.0.el9.aarch64.tgz) |
+| Rocky Linux 10.3 | [`el10.x86_64`](https://repo.pigsty.cc/pro/pigsty-pkg-v4.7.0.el10.x86_64.tgz) | [`el10.aarch64`](https://repo.pigsty.cc/pro/pigsty-pkg-v4.7.0.el10.aarch64.tgz) |
+| Debian 12.15 | [`d12.x86_64`](https://repo.pigsty.cc/pro/pigsty-pkg-v4.7.0.d12.x86_64.tgz) | [`d12.aarch64`](https://repo.pigsty.cc/pro/pigsty-pkg-v4.7.0.d12.aarch64.tgz) |
+| Debian 13.8 | [`d13.x86_64`](https://repo.pigsty.cc/pro/pigsty-pkg-v4.7.0.d13.x86_64.tgz) | [`d13.aarch64`](https://repo.pigsty.cc/pro/pigsty-pkg-v4.7.0.d13.aarch64.tgz) |
+| Ubuntu 22.04.5 | [`u22.x86_64`](https://repo.pigsty.cc/pro/pigsty-pkg-v4.7.0.u22.x86_64.tgz) | [`u22.aarch64`](https://repo.pigsty.cc/pro/pigsty-pkg-v4.7.0.u22.aarch64.tgz) |
+| Ubuntu 24.04.5 | [`u24.x86_64`](https://repo.pigsty.cc/pro/pigsty-pkg-v4.7.0.u24.x86_64.tgz) | [`u24.aarch64`](https://repo.pigsty.cc/pro/pigsty-pkg-v4.7.0.u24.aarch64.tgz) |
+| Ubuntu 26.04.1 | [`u26.x86_64`](https://repo.pigsty.cc/pro/pigsty-pkg-v4.7.0.u26.x86_64.tgz) | [`u26.aarch64`](https://repo.pigsty.cc/pro/pigsty-pkg-v4.7.0.u26.aarch64.tgz) |
 
-在联网节点上打开 [**GitHub 发布列表**](https://github.com/pgsty/pigsty/releases)，确认是否有适用于目标平台的 v4.7.0 附件，并核对制包时的系统小版本。若尚无匹配的发布附件，可在相同系统小版本和架构上 [**制作离线包**](#制作离线软件包)。同一 EL 大版本下，OpenSSL 等系统库的依赖也可能随小版本变化。
+同一 EL 大版本下，OpenSSL 等系统库的依赖也可能随小版本变化。如果目标系统不匹配，可在相同小版本和架构上 [**制作离线包**](#制作离线软件包)。
 
-确认附件可用后，在联网节点的 Pigsty 源码目录中运行以下命令，下载 Rocky Linux 9 x86_64 的离线包。省略 `-o` 可自动识别当前平台。
+在联网的 Linux 主机上新建一个空目录，下载 [**源码包**](https://repo.pigsty.cc/pro/pigsty-v4.7.0.tgz)、目标平台的离线包和 [**SHA256SUMS**](https://repo.pigsty.cc/pro/SHA256SUMS)。以 Rocky Linux 9 x86_64 为例，保留两个归档的原始文件名进行校验。
 
 ```bash
-bin/get-pkg -v {{< param version >}} -o el9.x86_64 -p /var/tmp/pkg.tgz
-sha256sum /var/tmp/pkg.tgz
+base=https://repo.pigsty.cc/pro
+curl -fSLO "$base/SHA256SUMS" &&
+  curl -fSLO "$base/pigsty-v4.7.0.tgz" &&
+  curl -fSLO "$base/pigsty-pkg-v4.7.0.el9.x86_64.tgz" &&
+  sha256sum --check --ignore-missing SHA256SUMS
 ```
 
-将输出与发布清单中 `pigsty-pkg-v4.7.0.el9.x86_64.tgz` 的 SHA-256 核对。另行下载同版源码包 `pigsty-v4.7.0.tgz` 并核对其摘要。两项均匹配后，再将文件传入隔离环境。 [**发布资产验证**](/docs/repo/gpg/#github-发布资产验证)
+确认两个归档都显示 `OK` 后再传入隔离环境。在目标节点将离线包放到 `/var/tmp/pkg.tgz`，源码包单独解压。 [**发布资产验证**](/docs/repo/gpg/#github-发布资产验证)
+
+已有 Pigsty 源码时，也可在联网节点的源码目录执行 `bin/get-pkg -c -v v4.7.0 -o el9.x86_64`。省略 `-o` 可自动识别当前平台。若全新的管理节点能联网，可直接下载源码、获取本机离线包并运行 `bootstrap`。
+
+```bash
+curl -fsSL https://repo.pigsty.cc/pkg | bash -s {{< param version >}}
+```
 
 ----------------
 

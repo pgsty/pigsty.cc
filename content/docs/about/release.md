@@ -6,11 +6,11 @@ icon: fa-solid fa-clipboard-list
 categories: [参考]
 ---
 
-本页记录 Pigsty 各版本的功能、软件包更新与升级说明。[**v4.7.0 源码**](#v470) 已可下载，离线包请查阅 [**GitHub 发布列表**](https://github.com/pgsty/pigsty/releases)。
+最新稳定版 [**Pigsty v4.7.0**](#v470) 于 2026-12-16 正式发布。可在 [**GitHub**](https://github.com/pgsty/pigsty/releases/tag/v4.7.0) 下载源码包、14 份离线包和 SHA-256 校验清单，也可按平台选择 [**国内镜像**](/docs/setup/offline/)。
 
 |      版本       |  发布日期  | 摘要                                                                     |                                         发布页面                                          |
 |:---------------:|:----------:|--------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------:|
-| [v4.7.0](#v470) | 2026-12-16 | PG19 稳定，Mimus 内核，637 扩展，VAULT 模块，安全加固 | [源码](https://github.com/pgsty/pigsty/tree/aa5d4ca0907b5b9a3a083459e3e0f953901506f2) |
+| [v4.7.0](#v470) | 2026-12-16 | PG19 稳定，Mimus 内核，637 扩展，VAULT 模块，安全加固 | [v4.7.0](https://github.com/pgsty/pigsty/releases/tag/v4.7.0) |
 | [v4.6.0](#v460) | 2026-11-13 | VAULT 密钥管理、MySQL 8.4 重构、PG 18.7、625 个扩展与基础设施升级        |               [v4.6.0](https://github.com/pgsty/pigsty/releases/tag/v4.6.0)               |
 | [v4.5.0](#v450) | 2026-08-15 | Silo、Kafka、MySQL、Valkey、575 个扩展与安全编排改进                     |               [v4.5.0](https://github.com/pgsty/pigsty/releases/tag/v4.5.0)               |
 | [v4.4.0](#v440) | 2026-07-10 | PG 19 beta 支持，531 个扩展，内核更新与 Pig CLI 改进                     |               [v4.4.0](https://github.com/pgsty/pigsty/releases/tag/v4.4.0)               |
@@ -80,7 +80,7 @@ categories: [参考]
 
 Pigsty **v4.7.0**（2026-12-16）将 **PostgreSQL 19** 纳入稳定仓库。新集群仍默认安装 **PostgreSQL 18**，本次发布基线为 **18.7**。要使用 PG19，可直接选用 [**`pg19` 模板**](/docs/conf/pg19/)。已有集群升级 Pigsty 时，请在清单中保留原来的 `pg_version`。
 
-[**发布博客**](/blog/pigsty/v4.7/) · [**安装指南**](/docs/deploy/install/) · [**源码比较**](https://github.com/pgsty/pigsty/compare/v4.6.0...aa5d4ca0907b5b9a3a083459e3e0f953901506f2) · [**English**](https://pigsty.io/docs/about/release/#v470)
+[**下载**](https://github.com/pgsty/pigsty/releases/tag/v4.7.0) · [**发布博客**](/blog/pigsty/v4.7/) · [**安装指南**](/docs/deploy/install/) · [**源码比较**](https://github.com/pgsty/pigsty/compare/v4.6.0...v4.7.0) · [**English**](https://pigsty.io/docs/about/release/#v470)
 
 [**版本亮点**](#v470-highlights) · [**参数与模板**](#v470-params) · [**升级说明**](#v470-upgrade) · [**已知限制**](#v470-limits) · [**部署验证**](#v470-validation) · [**PGSQL 软件包**](#v470-pgsql-packages) · [**INFRA 软件包**](#v470-infra-packages)
 
@@ -93,7 +93,7 @@ Pigsty **v4.7.0**（2026-12-16）将 **PostgreSQL 19** 纳入稳定仓库。新�
 - **TLS、SSH 与门户证书。** PG18+ 支持混合后量子密钥交换。新建 SSH 密钥使用 ECDSA P-384，节点管理员之间默认关闭 SSH 互信。公网门户改用 lego v5+ 签发和续期证书。 [**门户与节点**](#v470-infra)
 - **VAULT 与 Kafka。** 基于 OpenBao 的 VAULT 模块转为正式支持。Kafka 4.4 的动态 KRaft 集群在扩容和滚动重启前逐节点检查控制器多数派与副本状态。 [**模块变更**](#v470-modules)
 - **监控与告警。** 更新 68 套 Grafana 仪表盘和 8 份 Victoria 规则文件，现有 791 条记录规则和 81 条告警。PG Exporter 1.8.0 配合新增的备库断流告警，帮助区分复制中断与复制延迟。 [**监控与动态清单**](#v470-monitor)
-- **安装与离线交付。** 新增 Keycloak 单节点模板，精简默认包组。PG18 的 14 份离线包每份为 1.47–1.71 GiB，校验清单改用 SHA-256。 [**应用与离线包**](#v470-delivery)
+- **安装与离线交付。** 新增 Keycloak 单节点模板，精简默认包组。PG18 的 14 份离线包每份为 1.48–1.72 GiB，校验清单改用 SHA-256。 [**应用与离线包**](#v470-delivery)
 
 **PostgreSQL 与兼容内核**
 {#v470-kernels}
@@ -185,7 +185,7 @@ Mimus、IvorySQL 和 pgEdge 的 PG19 模板使用内核自带的 `REPACK`，默�
 {#v470-infra}
 
 - **公网证书。** Nginx 使用 lego v5+ 通过 HTTP-01 签发证书。公网域名默认按小写域名分组，多个门户共用 `acme` 组名即可申请多域名 SAN 证书。设置 `acme: false` 可跳过签发。内部 `*.pigsty`、`.alt`、非公网后缀和已提供 `cert`、`key` 的门户会自动跳过。IPv4 SAN 使用 `-checkip` 校验。 [**证书配置**](/docs/infra/admin/cert/)
-- **部署与续期。** `/etc/nginx/link-cert` 持锁部署证书，检查新的 Nginx 工作进程是否启动，失败时回滚。`lego.timer` 每天检查两次本机已签发的证书。全部证书组部署成功后，角色尝试停用主机级 Certbot 定时器和钩子。`nginx_clean` 和 `nginx_firewall` 已从 `nginx_config` 中拆出。 [**INFRA 角色**](https://github.com/pgsty/pigsty/blob/aa5d4ca0907b5b9a3a083459e3e0f953901506f2/roles/infra/README.md)
+- **部署与续期。** `/etc/nginx/link-cert` 持锁部署证书，检查新的 Nginx 工作进程是否启动，失败时回滚。`lego.timer` 每天检查两次本机已签发的证书。全部证书组部署成功后，角色尝试停用主机级 Certbot 定时器和钩子。`nginx_clean` 和 `nginx_firewall` 已从 `nginx_config` 中拆出。 [**INFRA 角色**](https://github.com/pgsty/pigsty/blob/v4.7.0/roles/infra/README.md)
 - **门户与日志。** [**反向代理门户**](/docs/infra/admin/portal/) 新增 `overwrite_forwarded_headers` 和 `proxy_read_timeout`，默认分别为 `false` 和 120 秒。Nginx 错误日志移至 `/var/log/nginx/error.log`，适配 SELinux 和 logrotate，Vector 不再将其作为访问日志采集。重载时保留有效的 `/run/nginx.pid`，HTTPS 重定向使用自定义 `nginx_port`。中英文门户支持明暗主题切换，门户和 Grafana 按安装版本打开模块手册和 PITR 章节。
 - **SSH 与 sudo。** `bootstrap` 复用已有的无口令密钥。控制机、节点管理员和 PostgreSQL 系统用户新建密钥时统一使用 ECDSA P-384（`~/.ssh/id_ecdsa`）。[`node_admin_ssh_exchange`](/docs/node/param/#node_admin_ssh_exchange) 默认关闭，控制机通过 `node_admin_pk_current` 和 `node_admin_pk_list` 的单向登录不受影响。Redis 系统用户不再生成闲置密钥。NODE 通过 `Defaults !fqdn` 停用 sudo 的 FQDN 查询，避免等待 DNS 响应。
 - **数据库系统用户。** [`pg_dbsu_ssh_exchange`](/docs/pgsql/param/#pg_dbsu_ssh_exchange) 仍默认为 `true`。`pg_ssh` 按集群成员在本机批量写入 `authorized_keys`，设置 `.ssh` 和 `.ssh/config` 的属主及权限（`0700` 和 `0600`）。`bin/pgsql-add` 和 `pgsql.yml` 在扩容时提示交换公钥。
@@ -275,11 +275,11 @@ Mimus、IvorySQL 和 pgEdge 的 PG19 模板使用内核自带的 `REPACK`，默�
 | VAULT | 从客户端检查原 VIP 的 `/v1/sys/health?standbyok=true`，确认旧 `vault.cfg` 已清理。 |
 | Kafka | 缩容前迁空待退役成员的所有副本，每次退役一个成员，默认保留数据。故障替换前先隔离旧机，再加 `-e kafka_replace=true`。整组下线须指定精确组名，默认清空数据。 |
 | DNS 与 Docker | 依赖 systemd-resolved 分域路由的节点可用 `node_dns_method: none` 保留原配置。EL10 切换 nftables 前核对 Docker Engine 29+、Swarm 状态和自定义 `DOCKER-USER` 规则。Swarm 部署继续使用 iptables。 |
-| CMDB | 按 [**视图迁移说明**](https://github.com/pgsty/pigsty/blob/aa5d4ca0907b5b9a3a083459e3e0f953901506f2/files/migration/cmdb-inventory/README.md) 先保存回滚 SQL，再迁移 `pigsty.inventory`。 |
+| CMDB | 按 [**视图迁移说明**](https://github.com/pgsty/pigsty/blob/v4.7.0/files/migration/cmdb-inventory/README.md) 先保存回滚 SQL，再迁移 `pigsty.inventory`。 |
 | 远程监控 | 远程 PG10–13 升级订阅采集模板前，授予监控用户 `pg_catalog.pg_subscription.oid` 的列级读取权限。 [**远程监控授权**](/docs/pgsql/monitor/) |
 | PIG 仓库与目录 | 备份修改过的本地目录文件，以使用缓存的账号执行 `pig repo reload` 和 `pig ext reload`。用 `pig repo add pgsql -u` 重写仓库定义。APT 有重叠的模块应一次添加。在线 PIG 源使用发布方签名密钥。 [**PIG 1.12 兼容性变更**](https://pig.pgsty.com/zh/release/pig-1.12.0/#upgrade) |
 | PIG 自动化 | 按名运行 `pig repo rm` 需加 `-y`。多 stanza 的恢复、PITR、过期清理和删除脚本显式传入 `-s NAME`。`pig do` 的 `pgsql-rm`、`pgmon-rm`、`node-rm` 和 `redis-rm` 需确认，自动化脚本先用 `--plan` 核对范围。`--xid` 使用无前导零的十进制数。 [**PIG 1.13.0**](https://pig.pgsty.com/zh/release/pig-1.13.0/#upgrade) · [**PIG 1.14.1**](https://pig.pgsty.com/zh/release/pig-1.14.1/) |
-| 离线安装 | 源码包和离线包的 Pigsty 版本须一致，系统小版本与 CPU 架构须匹配制包环境。分别核对两个归档的 SHA-256。原先按 MD5 校验的脚本改用 `sha256sum -c SHA256SUMS`。 [**离线安装与校验**](/docs/setup/offline/) |
+| 离线安装 | 源码包和离线包的 Pigsty 版本须一致，系统小版本与 CPU 架构须匹配制包环境。分别核对两个归档的 SHA-256。仅下载所需平台包和源码包时，运行 `sha256sum --check --ignore-missing SHA256SUMS`，确认两个文件均通过校验。 [**离线安装与校验**](/docs/setup/offline/) |
 {.full-width .wide .expand}
 
 **已知限制与切换前检查**
@@ -831,7 +831,7 @@ Mimus、IvorySQL 和 pgEdge 的 PG19 模板使用内核自带的 `REPACK`，默�
 [**INFRA 日志**](https://doc.pgext.cloud/zh/release/infra/) 在 2026 年 12 月 1 日、9 日、11 日和 16 日共记录 185 条变更。连续升级按包名合并后共 **102 项**，其中 **26 项新增**。旧版本取本期首次变更前的版本，新版本取日志中的最终目标版本。点击包名可查看上游发布记录。
 
 - **公开仓库。** 核对 [**12 月 16 日的软件清单**](/docs/repo/infra/list/) 时，34 个目标版本中有 31 个已在中外镜像的双架构 APT 和 YUM 仓库公开。PIG、PGEXT 和 etcd 的备注列出了当时的公开源版本。
-- **离线包。** 14 份 PG18 离线包使用制包时的 PIG 1.12.2、PG Exporter 1.7.2 和 lego 5.9.0。联网安装以所选仓库的实际索引为准。
+- **离线包。** 14 份 PG18 离线包使用制包时的 PIG 1.14.0、PG Exporter 1.8.0 和 lego 5.10.3。联网安装以所选仓库的实际索引为准。
 
 | 软件包 | 旧版本 | 新版本 | 备注 |
 |:---|:---:|:---:|:---|

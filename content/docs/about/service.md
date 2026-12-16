@@ -148,7 +148,7 @@ Pigsty 旨在聚集 PG 生态的合力，并用自动驾驶的数据库管控软
 Pigsty 开源版使用 [**Apache-2.0**](/docs/about/license) 许可证， 提供了完整核心功能，无需任何费用，但也不承诺任何质保服务。如果您发现了 Pigsty 的缺陷，我们非常欢迎您在 Github 上提出 [Issue](https://github.com/pgsty/pigsty/issues/)。
 
 Pigsty 开源版支持在 `x86_64` 和 `aarch64` 上在线部署，当前推荐 EL 10.3 / 9.9、Debian 13.8 / 12.15 和 Ubuntu 22.04.5 / 24.04.5 / 26.04.1。
-Pigsty {{< param version >}} 的离线构建覆盖七种 Linux 系统的 `x86_64` 和 `aarch64` 架构。请选择与目标系统小版本匹配的软件包，按发布清单核验源码和软件包。 [**离线安装**](/docs/setup/offline/) · [**发布资产**](https://github.com/pgsty/pigsty/releases)
+Pigsty {{< param version >}} 提供 14 份离线包，覆盖七种 Linux 系统的 `x86_64` 和 `aarch64` 架构。请选择与目标系统小版本匹配的软件包，按发布清单核验源码和软件包。 [**离线安装**](/docs/setup/offline/) · [**发布资产**](https://github.com/pgsty/pigsty/releases/tag/v4.7.0)
 
 使用 Pigsty 开源版本，可以让初级研发工程师 / 运维工程师拥有专业 DBA **70%+** 的能力，在缺少数据库专家的情况下，也能够轻松搭建一个高可用，高性能，易维护，安全可靠的 PostgreSQL 数据库集群。
 

@@ -2,7 +2,7 @@
 set -e
 #==============================================================#
 # File      :   beta
-# Desc      :   download & install pigsty beta
+# Desc      :   install Pigsty via the beta channel
 # Ctime     :   2022-10-30
 # Mtime     :   2026-12-16
 # Path      :   https://pigsty.cc/beta
@@ -14,7 +14,8 @@ set -e
 #==============================================================#
 DEFAULT_VERSION=v4.7.0
 
-# To install the Pigsty preview:
+# This channel currently defaults to the stable release, v4.7.0.
+# For the stable installer, use https://pigsty.cc/get.
 # curl -fsSL https://pigsty.cc/beta | bash
 
 # To install a specific version of pigsty (e.g. v4.7.0)

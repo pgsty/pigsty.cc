@@ -36,7 +36,7 @@ cascade:
 
 本文档按 **Pigsty {{< param docs_version >}}** 编写。默认大版本为 PostgreSQL 18，{{< param pg_version >}} 是当前基线，小版本随所选仓库更新。原生 PostgreSQL 支持 PG15–19，EL8 最高支持 PG18。
 
-下文的安装命令固定到 {{< param version >}}。需要 Git 工作树时，请按 [**手动安装**](/docs/deploy/install/#source-v47) 获取同版源码。已有部署请先阅读 [**升级说明**](/docs/about/release/#v470-upgrade)。
+`/get` 默认安装最新稳定版 [**v4.7.0**](https://github.com/pgsty/pigsty/releases/tag/v4.7.0)。下方命令用 `-s {{< param version >}}` 固定版本。需要 Git 工作树时，请按 [**手动安装**](/docs/deploy/install/#source-v47) 获取同版源码。已有部署请先阅读 [**升级说明**](/docs/about/release/#v470-upgrade)。
 
 - [**{{< param module_count >}} 个模块**](/docs/ref/module/) 共提供 [**{{< param parameter_count >}} 个公开参数**](/docs/ref/param/)。[**{{< param playbook_count >}} 个顶层剧本**](/docs/ref/playbook/) 包含部署、运维与辅助任务。
 - Git 工作树有 [**{{< param template_count >}} 份独立配置模板**](/docs/conf/)。标准源码包不含 `build/oss`，有 53 份。`app/supa` 是 `supabase` 的别名。

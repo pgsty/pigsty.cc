@@ -8,7 +8,7 @@ categories: [参考]
 main_menu: True
 ---
 
-以下模板来自 [**Pigsty v4.7.0 源码**](/docs/deploy/install/#source-v47)。
+以下模板来自 [**Pigsty v4.7.0 源码**](https://github.com/pgsty/pigsty/tree/v4.7.0/conf)。
 
 `conf/` 下有 55 个 YAML 路径，其中 `app/supa` 是 [`supabase`](/docs/conf/supabase/) 的软链接，合计 54 份独立模板。`bin/release` 生成的标准源码包省略 [`build/oss`](/docs/conf/oss/)，包含 54 个路径、53 份独立模板。
 

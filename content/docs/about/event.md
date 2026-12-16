@@ -12,8 +12,8 @@ categories: [参考]
 
 ## 最近新闻
 
-- **2026-12-16** · **Pigsty v4.7.0 源码开放下载**
-  - 新增 Mimus 19，PG19 进入稳定仓库，VAULT 正式可用。637 个已打包扩展中，563 个支持 PG19。
+- **2026-12-16** · [**Pigsty v4.7.0 正式发布**](https://github.com/pgsty/pigsty/releases/tag/v4.7.0)
+  - 新增 Mimus 19，PG19 进入稳定仓库，VAULT 正式可用。637 个已打包扩展中，563 个支持 PG19。另提供 [**14 份离线包**](/docs/setup/offline/)。
   - [**发布博客**](/blog/pigsty/v4.7/) · [**发布注记**](/docs/about/release/#v470) · [**升级说明**](/docs/about/release/#v470-upgrade)
 
 - **2026-11-13**：**Pigsty v4.6.0 正式发布！625 个扩展，VAULT 密钥管理模块，MySQL 8.4 原生高可用重构**
@@ -126,7 +126,7 @@ categories: [参考]
 
 | 版本                                 |    发布时间    | 摘要                                                         | 地址                                                                                        |
 |:-----------------------------------|:----------:|------------------------------------------------------------|-------------------------------------------------------------------------------------------|
-| [v4.7.0](/docs/about/release/#v470) | 2026-12-16 | PG19 稳定，Mimus 内核，637 扩展，VAULT 模块，安全加固 | [源码](https://github.com/pgsty/pigsty/tree/aa5d4ca0907b5b9a3a083459e3e0f953901506f2) |
+| [v4.7.0](/docs/about/release/#v470) | 2026-12-16 | PG19 稳定，Mimus 内核，637 扩展，VAULT 模块，安全加固 | [v4.7.0](https://github.com/pgsty/pigsty/releases/tag/v4.7.0) |
 | [v4.6.0](/docs/about/release#v460) | 2026-11-13 | PostgreSQL 18.7、625 个打包扩展、VAULT（Beta）、MySQL 8.4 高可用与 Kafka 4.4 | [v4.6.0](https://github.com/pgsty/pigsty/releases/tag/v4.6.0) |
 | [v4.5.0](/docs/about/release#v450) | 2026-08-15 | 575 个扩展，Silo / Valkey，Kafka / MySQL 试点，安全编排与监控更新 | [v4.5.0](https://github.com/pgsty/pigsty/releases/tag/v4.5.0) |
 | [v4.4.0](/docs/about/release#v440) | 2026-07-10 | PG19 Beta，531 个扩展，内核与软件包更新，Pig CLI 改进                      | [v4.4.0](https://github.com/pgsty/pigsty/releases/tag/v4.4.0)                             |

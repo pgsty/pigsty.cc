@@ -15,7 +15,7 @@ categories: [教程]
 ## 摘要
 
 > [!NOTE] v4.7 版本选择
-> 以下命令固定安装 `{{< param version >}}`。在全新的管理节点上执行。需要手动下载归档或使用 Git 获取源码时，请参阅 [**手动安装**](#source-v47)。已有部署请先阅读 [**升级说明**](/docs/about/release/#v470-upgrade)。
+> `/get` 默认安装最新稳定版 [**v4.7.0**](https://github.com/pgsty/pigsty/releases/tag/v4.7.0)。下方命令用 `-s {{< param version >}}` 固定版本。请在全新的管理节点上执行。需要手动下载归档或使用 Git 获取源码时，请参阅 [**手动安装**](#source-v47)。已有部署请先阅读 [**升级说明**](/docs/about/release/#v470-upgrade)。
 
 [**准备**](/docs/deploy/prepare) [**几台**](/docs/deploy/planning) 具有 [**SSH 权限**](/docs/deploy/admin#ssh) 的 [**节点**](/docs/deploy/prepare#节点)，
 安装 [**兼容的 Linux 系统**](/docs/ref/linux/)，使用具有免密 [**`ssh`**](/docs/deploy/admin#ssh) 和 [**`sudo`**](/docs/deploy/admin#sudo) 权限的 [**管理用户**](/docs/deploy/admin) 执行：
@@ -88,21 +88,21 @@ curl -fsSL https://repo.pigsty.io/get | bash -s {{< param version >}}
 
 以下方式任选一种，适用于全新的管理节点。请先确认 `~/pigsty` 目录不存在，避免覆盖已有的清单、证书和密钥。
 
-**下载源码包**。解压前请核对 [**发布资产摘要**](/docs/repo/gpg/#github-发布资产验证)。
+**下载源码包**。用 [**正式发布的 SHA-256 清单**](https://github.com/pgsty/pigsty/releases/download/v4.7.0/SHA256SUMS) 核对源码包，通过后再解压。详见 [**发布资产验证**](/docs/repo/gpg/#github-发布资产验证)。
 
 ```bash
 cd ~
-curl -fSLO https://repo.pigsty.cc/src/pigsty-{{< param version >}}.tgz
-tar -xzf pigsty-{{< param version >}}.tgz
-cd pigsty
+archive=pigsty-{{< param version >}}.tgz
+curl -fSLO "https://repo.pigsty.cc/src/$archive" &&
+  curl -fsSL "https://repo.pigsty.cc/pro/SHA256SUMS" | grep -F "  $archive" | sha256sum -c - &&
+  tar -xzf "$archive" && cd pigsty
 ```
 
-需要 Git 工作树时，克隆仓库后检出 [**v4.7.0 对应的提交**](https://github.com/pgsty/pigsty/commit/aa5d4ca0907b5b9a3a083459e3e0f953901506f2)。
+**使用 Git**。直接克隆 [**v4.7.0 正式标签**](https://github.com/pgsty/pigsty/tree/v4.7.0)。
 
 ```bash
-git clone https://github.com/pgsty/pigsty.git ~/pigsty
+git clone --branch {{< param version >}} --depth 1 https://github.com/pgsty/pigsty.git ~/pigsty
 cd ~/pigsty
-git checkout --detach aa5d4ca0907b5b9a3a083459e3e0f953901506f2
 ```
 
 在源码目录执行 [**`bootstrap`**](/docs/setup/offline#bootstrap) 脚本，安装 Ansible 等部署依赖，您也可以 [**自行安装**](/docs/setup/playbook#安装-ansible)。

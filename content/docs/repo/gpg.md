@@ -61,7 +61,13 @@ curl -fsSL https://repo.pigsty.cc/key | sudo gpg --dearmor -o /etc/apt/keyrings/
 
 ## GitHub 发布资产验证
 
-在 [**GitHub 发布列表**](https://github.com/pgsty/pigsty/releases) 中找到与下载文件对应的版本，核对发布页列出的 SHA-256。若该版本的校验清单尚未公布，请等待清单发布后再验证。源码包与离线包各有独立摘要。如果附件提供同名的 `.asc` 签名，请下载签名并使用 Pigsty 的 GPG 公钥验证。以下命令以源码包为例。
+[**Pigsty v4.7.0**](https://github.com/pgsty/pigsty/releases/tag/v4.7.0) 的 [**SHA256SUMS**](https://github.com/pgsty/pigsty/releases/download/v4.7.0/SHA256SUMS) 与 [**checksums**](https://github.com/pgsty/pigsty/releases/download/v4.7.0/checksums) 内容相同，包含源码包和 14 份离线包各自的 SHA-256。也可从 [**国内镜像**](https://repo.pigsty.cc/pro/SHA256SUMS) 下载清单。将清单和保留原名的归档放在同一个目录，执行以下命令，确认每个下载的文件都显示 `OK`。
+
+```bash
+sha256sum --check --ignore-missing SHA256SUMS
+```
+
+v4.7.0 未附带独立签名。下列示例仅适用于提供签名的版本，请将 `asset` 设为对应版本的文件名。如果有同名的 `.asc` 签名，可用 Pigsty 的 GPG 公钥验证。
 
 ```bash
 curl -fsSLo pigsty-release-key.asc https://repo.pigsty.cc/key
@@ -72,13 +78,12 @@ gpg --show-keys --with-fingerprint pigsty-release-key.asc
 
 ```bash
 gpg --import pigsty-release-key.asc
-gpg --verify pigsty-{{< param version >}}.tgz.asc pigsty-{{< param version >}}.tgz
+gpg --verify "$asset.asc" "$asset"
 ```
 
 若源码包随附 `.sig` 和 `.pem`，可使用 Cosign 核对签发工作流与签发者。
 
 ```bash
-asset=pigsty-{{< param version >}}.tgz
 cosign verify-blob --certificate "$asset.pem" --signature "$asset.sig" \
   --certificate-identity 'https://github.com/pgsty/pigsty/.github/workflows/release-sign.yml@refs/heads/main' \
   --certificate-oidc-issuer 'https://token.actions.githubusercontent.com' "$asset"
