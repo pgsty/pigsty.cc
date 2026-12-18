@@ -154,8 +154,8 @@
           </h1>
 
           <p class="hero-sub anim" style="--d:2">
-            <span>开箱即用的企业级开源 PostgreSQL 数据库发行版</span>
-            <span>自带高可用，PITR，IaC，监控，及 <a href="/ext/" class="hero-sub-link">{{ .Site.Params.pgext_count }} PG 扩展</a></span>
+            <span>开箱即用的企业级开源 PostgreSQL 发行版</span>
+            <span>高可用、PITR、IaC、监控和 <a href="/ext/" class="hero-sub-link">{{ .Site.Params.pgext_count }} 个扩展</a></span>
           </p>
 
           <div class="hero-ctas anim" style="--d:3">
@@ -165,8 +165,8 @@
 
           <div class="command-box anim" style="--d:4">
             <span class="command-prompt">$</span>
-            <code class="command-text">{{ $installCommand }}</code>
-            <button class="command-copy" data-copy-text="{{ $installCommand }}" title="复制安装命令" aria-label="复制安装命令">
+            <code class="command-text">{{ $installCommandBase }}</code>
+            <button class="command-copy" data-copy-text="{{ $installCommandBase }}" title="复制安装命令" aria-label="复制安装命令">
               <i class="fas fa-copy"></i>
             </button>
           </div>
@@ -259,9 +259,9 @@
           <h3 class="module-title"><a href="/docs/concept/ha/">高可用标杆架构</a></h3>
           <p class="module-motto"><i class="fas fa-shield-halved"></i> 故障自愈，高枕无忧</p>
           <ul class="module-list">
-            <li>基于 <strong>Patroni + Etcd</strong> 自动故障切换，HAProxy 流量自动均衡</li>
-            <li>预置 <strong>pgBackRest PITR</strong> 时间点恢复，删库跑路也能找回数据</li>
-            <li>内置 <strong>SSL/TLS</strong> 加密与访问控制模型，SELinux 防火墙全搞定</li>
+            <li><strong>Patroni + etcd</strong> 自动故障切换，HAProxy 负载均衡</li>
+            <li>用 <strong>pgBackRest</strong> 将数据恢复到误删前一刻</li>
+            <li>自动配置 <strong>TLS</strong>、访问控制、SELinux 和防火墙</li>
           </ul>
           <p class="module-value">告别半夜故障值班 OnCall，硬件故障睡醒起来再修复</p>
         </div>
@@ -279,9 +279,9 @@
           <h3 class="module-title"><a href="/docs/concept/iac/">基础设施即代码</a></h3>
           <p class="module-motto"><i class="fas fa-code-branch"></i> 言出法随，一键部署</p>
           <ul class="module-list">
-            <li>声明式配置，幂等性执行，Pigsty 式 IaC，无需操心细节</li>
-            <li>{{ .Site.Params.module_count }} 个模块、{{ .Site.Params.parameter_count }} 个公开参数，生产与测试共用一套配置结构</li>
-            <li>Ansible 幂等剧本，无需 K8s & Docker，<strong>裸机</strong>玩转云原生</li>
+            <li>生产与测试共用一套声明式配置格式</li>
+            <li>{{ .Site.Params.module_count }} 个模块，{{ .Site.Params.parameter_count }} 个公开参数按需配置</li>
+            <li>Ansible 幂等剧本，<strong>裸机</strong>部署无需 K8s 或 Docker</li>
           </ul>
           <p class="module-value">一键复刻完整生产环境，单枪匹马管理海量集群</p>
         </div>
@@ -313,9 +313,9 @@
           <h3 class="module-title"><a href="https://demo.pigsty.cc" target="_blank" rel="noopener">可观测性技术栈</a></h3>
           <p class="module-motto"><i class="fas fa-chart-line"></i> 洞若观火，尽在掌握</p>
           <ul class="module-list">
-            <li>基于 <strong>Grafana + Victoria</strong> 的 SOTA 可观测性技术栈</li>
-            <li><strong>{{ .Site.Params.dashboard_count }}</strong> 个仪表盘、<strong>{{ .Site.Params.recording_rule_count }}</strong> 条预计算规则与 <strong>{{ .Site.Params.alert_rule_count }}</strong> 条告警规则，开箱即用</li>
-            <li>可独立部署使用，监控现有 RDS / PostgreSQL 实例</li>
+            <li>集成 <strong>Grafana + Victoria</strong> 监控套件</li>
+            <li><strong>{{ .Site.Params.dashboard_count }}</strong> 个仪表盘、<strong>{{ .Site.Params.recording_rule_count }}</strong> 条预计算规则和 <strong>{{ .Site.Params.alert_rule_count }}</strong> 条告警规则</li>
+            <li>可独立部署，监控现有 RDS 或 PostgreSQL 实例</li>
           </ul>
           <p class="module-value">快速定位问题，数据驱动决策，告别空对空无效扯皮</p>
         </div>
@@ -333,9 +333,9 @@
           <h3 class="module-title"><a href="/ext/">数据库扩展生态</a></h3>
           <p class="module-motto"><i class="fas fa-cubes"></i> 海纳百川，开箱即用</p>
           <ul class="module-list">
-            <li><strong>{{ .Site.Params.pgext_count }}</strong> 个已打包扩展，覆盖 <strong>16</strong> 种 Linux 系统与架构组合</li>
-            <li><strong>{{ .Site.Params.pg_kernel_count }} 种内核与方案</strong>，涵盖 Oracle、SQL Server、MySQL 和 MongoDB 兼容方案</li>
-            <li>功能模块：MinIO、Redis、Docker、Vault、Kafka、MySQL</li>
+            <li><strong>{{ .Site.Params.pgext_count }}</strong> 个已打包扩展，覆盖 <strong>16</strong> 个 Linux 平台</li>
+            <li>兼容 Oracle、SQL&nbsp;Server、MySQL 和 MongoDB</li>
+            <li>可选 MinIO、Redis、Docker、Vault、Kafka 等模块</li>
           </ul>
           <p class="module-value">灵活组合搭配，自由按需拼接，完全自主可控</p>
         </div>
@@ -357,8 +357,8 @@
     <div class="landing-container">
       <div class="section-head" data-reveal>
         <p class="section-eyebrow"><span class="silkscreen">SOCKETS · 内核与扩展</span><span class="eyebrow-trace" aria-hidden="true"></span></p>
-        <h2 class="section-title">{{ .Site.Params.pg_kernel_count }} 种内核与方案，{{ .Site.Params.pgext_count }} 扩展插件</h2>
-        <p class="section-subtitle">PGEXT 1.11.2 共收录 {{ lang.FormatNumberCustom 0 (len hugo.Data.pgext.extension) }} 个扩展，其中 {{ .Site.Params.pgext_count }} 个已打包。除下列分支和方案外，还可用 <a href="/docs/pgsql/kernel/citus/">Citus</a> 水平分片。</p>
+        <h2 class="section-title"><span>{{ .Site.Params.pg_kernel_count }} 种内核与方案，</span><span>{{ .Site.Params.pgext_count }} 个扩展</span></h2>
+        <p class="section-subtitle">PGEXT 1.11.2 收录 {{ lang.FormatNumberCustom 0 (len hugo.Data.pgext.extension) }} 个扩展，<span>已打包 {{ .Site.Params.pgext_count }} 个，包括分片扩展 <a href="/docs/pgsql/kernel/citus/">Citus</a>。</span></p>
       </div>
 
       {{ partial "landing/pgext-stats.html" . }}
