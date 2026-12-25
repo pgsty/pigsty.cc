@@ -9,7 +9,7 @@ categories: [概念]
 
 [Percona Postgres](https://www.percona.com/postgresql/software/postgresql-distribution) 是一个带有 [`pg_tde`](https://docs.percona.com/pg-tde/index.html)（透明数据加密）扩展的补丁 Postgres 内核。
 
-`fork/pgtde` 默认安装 Percona Server for PostgreSQL 19.0.1（PG19，`pg_tde` 2.3）。需要 PG18 时使用 `./configure -c fork/pgtde -v 18`，在 EL8 上请选择 PG18。EL10 和 Debian 13 的 PG18 包对应 Percona Server for PostgreSQL 18.7.1。内核与 contrib 安装在 `/usr/pgtde-$v`，模板通过 `pgsql` 仓库获取配套包。 [**完整版本字符串**](/docs/pgsql/kernel/#percona) · [**pg_tde 2.3 中文手册**](https://doc.pg.center/pg_tde/zh/v2.3/)
+`fork/pgtde` 默认安装 Percona Server for PostgreSQL 19.0.1（PG19，`pg_tde` 2.3）。需要 PG18 时使用 `./configure -c fork/pgtde -v 18`，在 EL8 上请选择 PG18。EL10 和 Debian 13 的 PG18 包对应 Percona Server for PostgreSQL 18.7.1。内核与 contrib 安装在 `/usr/pgtde-$v`，模板通过 `pgsql` 仓库获取配套包。 [**完整版本字符串**](/docs/pgsql/kernel/#percona) · [**pg_tde 2.3.0 中文手册**](https://doc.pg.center/pg_tde/zh/v2.3/)
 
 - [Percona 透明数据加密（TDE）性能测试](https://andreas.scherbaum.la/post/2025-06-30_performance-test-for-percona-transparent-data-encryption-tde/)
 

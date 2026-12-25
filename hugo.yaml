@@ -142,7 +142,7 @@ menus:
   - identifier: docs-docs-patroni
     parent: docs
     name: Patroni
-    url: https://doc.pg.center/patroni/zh/v4.1/
+    url: https://doc.pg.center/patroni/zh/v5.0/
     weight: 100
     params:
       icon: fas fa-yin-yang

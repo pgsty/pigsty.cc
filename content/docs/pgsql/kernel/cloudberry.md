@@ -23,7 +23,7 @@ Pigsty v4.7 提供 Cloudberry 软件包。受支持平台的 `node_id` 变量将
 - EL10 主包版本为 `2.2.0-1PGSTY.el10`，Debian 13 主包版本为 `2.2.0-1PGSTY~trixie`。
 - 默认二进制目录：`/usr/cloudberry`
 
-[**完整版本字符串**](/docs/pgsql/kernel/#cloudberry) · [**Cloudberry 2.2 中文手册**](https://doc.pg.center/cloudberry/zh/v2.2/)
+[**完整版本字符串**](/docs/pgsql/kernel/#cloudberry) · [**Cloudberry 2.2.0-incubating 中文手册**](https://doc.pg.center/cloudberry/zh/v2.2/)
 
 Pigsty 可负责软件包交付和主机管理。数据库监控需要按目标版本验证采集查询。
 对于 MPP 集群初始化、扩容、重平衡和上游专有运维动作，仍建议使用 Cloudberry 官方工具链完成。

@@ -19,7 +19,7 @@ Pigsty 允许您使用 `mssql` 模式部署 Babelfish 内核，在 PostgreSQL �
 - T-SQL 语法兼容
 - 与 Pigsty 现有能力（高可用、备份、监控、IaC）统一集成
 
-EL10 和 Debian 13 的仓库提供 Babelfish 5.7.0（PostgreSQL 17.11）、6.2.0（18.6）以及预发布的 7.0.0-alpha1（19.0）。 [**完整版本字符串**](/docs/pgsql/kernel/#babelfish) · [**Babelfish 中文手册**](https://doc.pg.center/babelfish/zh/)
+EL10 和 Debian 13 的仓库提供 Babelfish 5.7.0（PostgreSQL 17.11）、6.2.0（18.6）以及预发布的 7.0.0-alpha1（19.0）。 [**完整版本字符串**](/docs/pgsql/kernel/#babelfish) · [**Babelfish 6.1.0 中文手册**](https://doc.pg.center/babelfish/zh/v6/)
 
 `fork/mssql` 模板支持 PG17 和 PG18，默认选用 PG18。使用 `./configure -c fork/mssql -v 17` 可生成 PG17 配置。其他平台的包见 [**软件包清单**](/docs/repo/pgsql/)。
 

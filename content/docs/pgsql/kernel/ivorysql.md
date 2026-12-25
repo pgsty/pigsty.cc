@@ -19,7 +19,7 @@ IvorySQL 6.0 基于 PostgreSQL 19.0。Pigsty 的 `pgsql` 仓库为 EL 8/9/10、D
 
 ![IvorySQL](/img/pigsty/ivory.jpg)
 
-`fork/ivory` 模板可选择下表的两个大版本。EL10 和 Debian 13 的仓库还提供 PG15、PG16 和 PG17 的内核包，分别对应 IvorySQL 2.3、3.4 和 4.6。 [**完整版本字符串**](/docs/pgsql/kernel/#ivorysql) · [**IvorySQL 中文手册**](https://doc.pg.center/ivorysql/zh/)
+`fork/ivory` 模板可选择下表的两个大版本。EL10 和 Debian 13 的仓库还提供 PG15、PG16 和 PG17 的内核包，分别对应 IvorySQL 2.3、3.4 和 4.6。 [**完整版本字符串**](/docs/pgsql/kernel/#ivorysql) · [**IvorySQL 6.0 中文手册**](https://doc.pg.center/ivorysql/zh/v6.0/)
 
 | `pg_version` | IvorySQL | 安装的软件包 | 安装目录 |
 |:--|:--|:--|:--|

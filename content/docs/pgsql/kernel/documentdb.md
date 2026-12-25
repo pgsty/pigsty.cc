@@ -12,7 +12,7 @@ aliases: [/docs/ferret/]
 两者组合，让标准 PostgreSQL 内核对外提供 MongoDB 线协议兼容端点——使用 MongoDB 驱动的应用程序可以直接对接，请求被转换为对 PostgreSQL 的操作。
 
 数据层运行原生 PostgreSQL，由标准 `PGSQL` 模块管理。`fork/mongo` 模板默认使用 PG18，可选 PG16–19，EL8 最高为 PG18。
-PostgreSQL 负责持久化、事务、高可用、备份、监控与访问控制。FerretDB 作为 Pigsty Docker APP 承担协议转换。 [**DocumentDB 1.2 中文手册**](https://doc.pg.center/documentdb/zh/v1.2/)
+PostgreSQL 负责持久化、事务、高可用、备份、监控与访问控制。FerretDB 作为 Pigsty Docker APP 承担协议转换。 [**DocumentDB 1.3.0 中文手册**](https://doc.pg.center/documentdb/zh/v1.3/)
 
 Pigsty 是 FerretDB 社区的合作伙伴，提供 FerretDB 与 DocumentDB 扩展的二进制打包，
 并通过 [**`mongo`**](/docs/conf/mongo/) 配置模板开箱即用地交付整套组合。

@@ -9,7 +9,7 @@ categories: [概念]
 
 [OrioleDB](https://orioledb.com/) 是一个 PostgreSQL 存储引擎扩展，支持将数据存储在 S3。其 MVCC 使用 UNDO 日志保存旧版本，减少主存储中的膨胀，并通过 64 位事务 ID 避免传统 XID 环绕问题；实现细节见 [**OrioleDB 上游说明**](https://github.com/orioledb/orioledb)。
 
-EL10 和 Debian 13 的三个内核包均使用 OrioleDB 1.10.3。`orioledb-16`、`orioledb-17` 和 `orioledb-18` 的 PostgreSQL 基线分别为 16.15、17.11 和 18.6。 [**完整版本字符串**](/docs/pgsql/kernel/#orioledb) · [**OrioleDB 1.10 中文手册**](https://doc.pg.center/orioledb/zh/v1.10/)
+EL10 和 Debian 13 的三个内核包均使用 OrioleDB 1.10.3。`orioledb-16`、`orioledb-17` 和 `orioledb-18` 的 PostgreSQL 基线分别为 16.15、17.11 和 18.6。 [**完整版本字符串**](/docs/pgsql/kernel/#orioledb) · [**OrioleDB 1.10.3 中文手册**](https://doc.pg.center/orioledb/zh/v1.10/)
 
 您可以使用 Pigsty 将 OrioleDB 作为 RDS 运行。`pg_mode` 仍使用 `oriole` 选择 `/usr/oriole-$v` 安装路径，
 `orioledb` 包别名会按 `pg_version` 解析为版本化内核包，例如 `orioledb-16`、`orioledb-17`、`orioledb-18`。

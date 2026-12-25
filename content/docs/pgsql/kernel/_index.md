@@ -118,7 +118,7 @@ Supabase 在 PostgreSQL 之上提供认证、数据 API、实时订阅和对象�
 
 ### Citus {#about-citus}
 
-Citus 按分布键把表拆到多个 PostgreSQL 工作节点。以租户 ID 作为分布键时，同一租户的数据可以共置并在本地完成连接查询。PG17–19 对应 Citus 15.0.0，PG16 对应 14.4.1，PG15 对应 13.6.0。查询 `pg_extension` 可以取得当前数据库的 Citus 版本。 [**部署指南**](/docs/pgsql/kernel/citus/) · [**Citus 中文手册**](https://doc.pg.center/citus/zh/)
+Citus 按分布键把表拆到多个 PostgreSQL 工作节点。以租户 ID 作为分布键时，同一租户的数据可以共置并在本地完成连接查询。PG17–19 对应 Citus 15.0.0，PG16 对应 14.4.1，PG15 对应 13.6.0。查询 `pg_extension` 可以取得当前数据库的 Citus 版本。 [**部署指南**](/docs/pgsql/kernel/citus/) · [**Citus 15.0.0 中文手册**](https://doc.pg.center/citus/zh/v15/)
 
 ### Mimus {#about-mimus}
 
@@ -126,39 +126,39 @@ Mimus 把多个协议入口接到同一个 PG19 实例。Pigsty 的示例组合�
 
 ### Babelfish {#about-babelfish}
 
-Babelfish 接受 SQL Server 客户端的 TDS 连接，数据库端解析 T-SQL。迁移应用时可沿用 SQL Server 驱动和 1433 端口，也可用 PostgreSQL 协议连接同一实例。`fork/mssql` 模板支持 PG17、PG18，仓库另有基于 PG19 的 7.0.0-alpha1 预发布包。 [**部署指南**](/docs/pgsql/kernel/babelfish/) · [**Babelfish 中文手册**](https://doc.pg.center/babelfish/zh/)
+Babelfish 接受 SQL Server 客户端的 TDS 连接，数据库端解析 T-SQL。迁移应用时可沿用 SQL Server 驱动和 1433 端口，也可用 PostgreSQL 协议连接同一实例。`fork/mssql` 模板支持 PG17、PG18，仓库另有基于 PG19 的 7.0.0-alpha1 预发布包。 [**部署指南**](/docs/pgsql/kernel/babelfish/) · [**Babelfish 6.1.0 中文手册**](https://doc.pg.center/babelfish/zh/v6/)
 
 ### IvorySQL {#about-ivorysql}
 
-IvorySQL 面向使用 Oracle SQL 和 PL/SQL 的应用，提供 Oracle 语法解析、兼容函数和 PL/iSQL 过程语言。Pigsty 模板在 5432 端口提供 PostgreSQL 语法、在 1521 端口提供 Oracle 语法，两者都使用 PostgreSQL 连接协议。`fork/ivory` 模板可选 PG18、PG19。 [**部署指南**](/docs/pgsql/kernel/ivorysql/) · [**IvorySQL 中文手册**](https://doc.pg.center/ivorysql/zh/)
+IvorySQL 面向使用 Oracle SQL 和 PL/SQL 的应用，提供 Oracle 语法解析、兼容函数和 PL/iSQL 过程语言。Pigsty 模板在 5432 端口提供 PostgreSQL 语法、在 1521 端口提供 Oracle 语法，两者都使用 PostgreSQL 连接协议。`fork/ivory` 模板可选 PG18、PG19。 [**部署指南**](/docs/pgsql/kernel/ivorysql/) · [**IvorySQL 6.0 中文手册**](https://doc.pg.center/ivorysql/zh/v6.0/)
 
 ### OpenHalo {#about-openhalo}
 
-OpenHalo 让 MySQL 客户端通过原有协议访问 PostgreSQL，并解析 MySQL 方言。当前模板使用基于 PG19 的内核，预加载 `aux_mysql` 2.0。历史包 `openhalodb-14` 的包版本是 1.0，服务端返回的产品名和版本为 `openHalo 14.18`。 [**部署指南**](/docs/pgsql/kernel/openhalo/) · [**OpenHalo 19 中文手册**](https://doc.pg.center/openhalo/zh/v19.0/)
+OpenHalo 让 MySQL 客户端通过原有协议访问 PostgreSQL，并解析 MySQL 方言。当前模板使用基于 PG19 的内核，预加载 `aux_mysql` 2.0。历史包 `openhalodb-14` 的包版本是 1.0，服务端返回的产品名和版本为 `openHalo 14.18`。 [**部署指南**](/docs/pgsql/kernel/openhalo/) · [**OpenHalo 19.0.0 中文手册**](https://doc.pg.center/openhalo/zh/v19.0/)
 
 ### Percona Server for PostgreSQL {#about-percona}
 
-Percona 的内核补丁为 `pg_tde` 提供存储层支持，可对表和 WAL 做透明加密。应用仍通过普通 SQL 读写数据，数据库按配置的密钥加解密。PG19 模板使用 Percona Server 19.0.1 和 `pg_tde` 2.3，两者有各自的版本号。 [**部署指南**](/docs/pgsql/kernel/percona/) · [**pg_tde 2.3 中文手册**](https://doc.pg.center/pg_tde/zh/v2.3/)
+Percona 的内核补丁为 `pg_tde` 提供存储层支持，可对表和 WAL 做透明加密。应用仍通过普通 SQL 读写数据，数据库按配置的密钥加解密。PG19 模板使用 Percona Server 19.0.1 和 `pg_tde` 2.3，两者有各自的版本号。 [**部署指南**](/docs/pgsql/kernel/percona/) · [**pg_tde 2.3.0 中文手册**](https://doc.pg.center/pg_tde/zh/v2.3/)
 
 ### DocumentDB {#about-documentdb}
 
-DocumentDB 是 PostgreSQL 上的 BSON 文档数据库扩展。FerretDB 接受 MongoDB 驱动的请求并转交给 DocumentDB，事务和持久化由 PostgreSQL 负责。`fork/mongo` 模板支持 PG16–19，默认使用 PG18。`version()` 显示宿主内核的版本。 [**部署指南**](/docs/pgsql/kernel/documentdb/) · [**DocumentDB 1.2 中文手册**](https://doc.pg.center/documentdb/zh/v1.2/)
+DocumentDB 是 PostgreSQL 上的 BSON 文档数据库扩展。FerretDB 接受 MongoDB 驱动的请求并转交给 DocumentDB，事务和持久化由 PostgreSQL 负责。`fork/mongo` 模板支持 PG16–19，默认使用 PG18。`version()` 显示宿主内核的版本。 [**部署指南**](/docs/pgsql/kernel/documentdb/) · [**DocumentDB 1.3.0 中文手册**](https://doc.pg.center/documentdb/zh/v1.3/)
 
 ### OrioleDB {#about-orioledb}
 
-OrioleDB 用索引组织表存储数据，将旧行版本保存在 UNDO 日志中，适用于频繁更新的 OLTP 负载，也支持 S3 存储。PG16、PG17、PG18 的内核包都包含 OrioleDB 1.10.3，各自的 PostgreSQL 基线不同。 [**部署指南**](/docs/pgsql/kernel/orioledb/) · [**OrioleDB 1.10 中文手册**](https://doc.pg.center/orioledb/zh/v1.10/)
+OrioleDB 用索引组织表存储数据，将旧行版本保存在 UNDO 日志中，适用于频繁更新的 OLTP 负载，也支持 S3 存储。PG16、PG17、PG18 的内核包都包含 OrioleDB 1.10.3，各自的 PostgreSQL 基线不同。 [**部署指南**](/docs/pgsql/kernel/orioledb/) · [**OrioleDB 1.10.3 中文手册**](https://doc.pg.center/orioledb/zh/v1.10/)
 
 ### PolarDB for PostgreSQL {#about-polardb}
 
-PolarDB 的共享存储架构允许多个计算节点访问同一份数据，应用沿用 PostgreSQL 驱动。Pigsty 的 `fork/polar` 模板固定使用 PG17，也提供本地存储下的 WAL 归档和备份配置。SQL 返回值末尾的 `479fdbb0` 是本次实测包的构建号。 [**部署指南**](/docs/pgsql/kernel/polardb/) · [**PolarDB PG17 中文手册**](https://doc.pg.center/polardb/zh/v17/)
+PolarDB 的共享存储架构允许多个计算节点访问同一份数据，应用沿用 PostgreSQL 驱动。Pigsty 的 `fork/polar` 模板固定使用 PG17，也提供本地存储下的 WAL 归档和备份配置。SQL 返回值末尾的 `479fdbb0` 是本次实测包的构建号。 [**部署指南**](/docs/pgsql/kernel/polardb/) · [**PolarDB 17.12.1.0 中文手册**](https://doc.pg.center/polardb/zh/v17/)
 
 ### Apache Cloudberry {#about-cloudberry}
 
-Cloudberry 延续 Greenplum 的 MPP 架构，由协调节点安排查询，多个 segment 并行扫描和聚合数据。Pigsty 提供软件包与节点管理，集群初始化与扩容使用上游工具。实测版本取自协调节点的 utility 模式，包含构建号与编译时间。 [**纳管指南**](/docs/pgsql/kernel/cloudberry/) · [**Cloudberry 2.2 中文手册**](https://doc.pg.center/cloudberry/zh/v2.2/)
+Cloudberry 延续 Greenplum 的 MPP 架构，由协调节点安排查询，多个 segment 并行扫描和聚合数据。Pigsty 提供软件包与节点管理，集群初始化与扩容使用上游工具。实测版本取自协调节点的 utility 模式，包含构建号与编译时间。 [**纳管指南**](/docs/pgsql/kernel/cloudberry/) · [**Cloudberry 2.2.0-incubating 中文手册**](https://doc.pg.center/cloudberry/zh/v2.2/)
 
 ### AgensGraph {#about-agensgraph}
 
-AgensGraph 在 PostgreSQL 中加入顶点、边和属性图模型，可以在一次查询中混用 SQL 与 openCypher。例如，先沿图中的边找出关联账户，再把结果与业务表连接。应用可继续使用 PostgreSQL 驱动与连接池。 [**部署指南**](/docs/pgsql/kernel/agensgraph/) · [**AgensGraph 中文手册**](https://doc.pg.center/agensgraph/zh/)
+AgensGraph 在 PostgreSQL 中加入顶点、边和属性图模型，可以在一次查询中混用 SQL 与 openCypher。例如，先沿图中的边找出关联账户，再把结果与业务表连接。应用可继续使用 PostgreSQL 驱动与连接池。 [**部署指南**](/docs/pgsql/kernel/agensgraph/) · [**AgensGraph 2.18.6.1 中文手册**](https://doc.pg.center/agensgraph/zh/v2.18/)
 
 ### pgEdge {#about-pgedge}
 

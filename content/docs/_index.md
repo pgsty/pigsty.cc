@@ -167,9 +167,9 @@ OpenBao 密钥管理集群，提供统一的 KMS、自动解封、TLS 与快照�
 
 [配置模板](/docs/conf/) [应用模板](/docs/app/)
 {{< /card >}}
-{{< card title="组件手册" link="https://pig.pgsty.com/zh/docs/" icon="fa-solid fa-toolbox" >}}
-Pigsty 所用周边组件与工具的中文文档：包管理、高可用、连接池、备份与监控。
+{{< card title="组件手册" link="https://doc.pg.center/zh/" icon="fa-solid fa-toolbox" >}}
+按版本查阅 Pigsty 常用工具的中文手册，涵盖包管理、高可用、连接池、备份与监控。
 
-[PIG 命令手册](https://pig.pgsty.com/zh/docs/) [piglet](/docs/piglet/) [patroni](https://doc.pg.center/patroni/zh/v4.1/) [pgbouncer](https://doc.pg.center/pgbouncer/zh/v1.26/) [pgbackrest](https://doc.pg.center/pgbackrest/zh/v2.60/) [pg_exporter](https://exp.pgsty.com/zh/docs/)
+[PIG 命令手册](https://pig.pgsty.com/zh/docs/) [piglet](/docs/piglet/) [Patroni 5.0.0](https://doc.pg.center/patroni/zh/v5.0/) [PgBouncer 1.26.2](https://doc.pg.center/pgbouncer/zh/v1.26/) [pgBackRest 2.60.2](https://doc.pg.center/pgbackrest/zh/v2.60/) [pg_exporter](https://exp.pgsty.com/zh/docs/)
 {{< /card >}}
 {{< /cards >}}

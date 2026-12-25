@@ -2,36 +2,39 @@
 patroni:
   name: Patroni documentation
   repository: https://github.com/patroni/patroni
-  documentation: https://doc.pg.center/patroni/zh/v4.1/
-  source_ref: v4.1.5
+  documentation: https://doc.pg.center/patroni/zh/v5.0/
+  source_ref: v5.0.0
+  source_commit: b9178e7f15aca3b2d260ae6ad84adcf87aca13ec
+  archive_url: https://codeload.github.com/patroni/patroni/tar.gz/refs/tags/v5.0.0
+  archive_sha256: 334f7117a598e2828853bac61065276b597ae95c831ce1be1adb612f8a7e205d
   copyright: Copyright (c) 2025 Compose, Zalando SE, Patroni Contributors
   license: MIT
-  notice: https://doc.pg.center/patroni/zh/v4.1/sources/
-  ref: v4.1.5
+  notice: https://doc.pg.center/patroni/zh/v5.0/sources/
+  ref: v5.0.0
   modified: true
 pgbouncer:
   name: PgBouncer documentation
   repository: https://github.com/pgbouncer/pgbouncer
   documentation: https://doc.pg.center/pgbouncer/zh/v1.26/
-  source_ref: pgbouncer_1_26_1
-  source_commit: f03e9bf263d7ccd5d1d152a61811bf3258dd6b87
-  archive_url: https://www.pgbouncer.org/downloads/files/1.26.1/pgbouncer-1.26.1.tar.gz
-  archive_sha256: 00886a2994b4844cd37110970df777772cfc42a74c400522c82fba509a3f42d9
+  source_ref: pgbouncer_1_26_2
+  source_commit: b346c7d623d50fd0e681ef4b9fded0da249a2d78
+  archive_url: https://www.pgbouncer.org/downloads/files/1.26.2/pgbouncer-1.26.2.tar.gz
+  archive_sha256: bc3c7241160cda1648d34a89bea317b2a0be5db0a276b4232b4a880d603956d7
   copyright: Copyright (c) 2007-2009 Marko Kreen, Skype Technologies OÜ
   license: ISC
   notice: https://doc.pg.center/pgbouncer/zh/v1.26/attribution/#software
-  ref: v1.26.1
+  ref: v1.26.2
   modified: true
 pgbackrest:
   name: pgBackRest documentation
   repository: https://github.com/pgbackrest/pgbackrest
   documentation: https://doc.pg.center/pgbackrest/zh/v2.60/
-  source_ref: release/2.60.1
-  source_commit: 7aeba299c49abd768ca741506569007a5cab0870
-  archive_url: https://github.com/pgbackrest/pgbackrest/releases/download/release/2.60.1/pgbackrest-2.60.1.tar.gz
-  archive_sha256: c6d8190fee982f0febdd2ca5ca112f83b4b0905ef9949e9cf64a46a6cc138026
+  source_ref: release/2.60.2
+  source_commit: 82d723fd00c246b7339e1d51285785d907a404cc
+  archive_url: https://github.com/pgbackrest/pgbackrest/releases/download/release/2.60.2/pgbackrest-2.60.2.tar.gz
+  archive_sha256: eef41e7fdafb9259fcbc5ffe7353933b25fbf8ddcafff5ad6ad8d5d1281b3857
   copyright: Portions Copyright (c) 2015-2026, The PostgreSQL Global Development Group. Portions Copyright (c) 2013-2026, David Steele
   license: MIT
   notice: https://doc.pg.center/pgbackrest/zh/v2.60/sources/
-  ref: v2.60.1
+  ref: v2.60.2
   modified: true

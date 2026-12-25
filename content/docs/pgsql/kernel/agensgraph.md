@@ -19,7 +19,7 @@ Pigsty 通过 `pg_mode: agens` 接入 AgensGraph，并保留标准 PostgreSQL �
 - 内核包别名：`agensgraph`，在 PG18 模板中解析为 `agensgraph-18`
 - 模式标识：`pg_mode: agens`
 - 当前软件包基线：`AgensGraph 2.18.6.1`（基于 `PostgreSQL 18.6`，`agensgraph-18`）
-- EL10 和 Debian 13 也提供 `agensgraph-17`，对应 AgensGraph 2.17.0 和 PostgreSQL 17.10。 [**完整版本字符串**](/docs/pgsql/kernel/#agensgraph) · [**AgensGraph 中文手册**](https://doc.pg.center/agensgraph/zh/)
+- EL10 和 Debian 13 也提供 `agensgraph-17`，对应 AgensGraph 2.17.0 和 PostgreSQL 17.10。 [**完整版本字符串**](/docs/pgsql/kernel/#agensgraph) · [**AgensGraph 2.18.6.1 中文手册**](https://doc.pg.center/agensgraph/zh/v2.18/)
 - 配置模板：[`fork/agens`](https://github.com/pgsty/pigsty/blob/main/conf/fork/agens.yml)（`-c agens` 与 `-c fork/agens` 等价）
 - 适用场景：关系数据之上叠加图关系分析、路径查询、知识图谱、风控关联
 
