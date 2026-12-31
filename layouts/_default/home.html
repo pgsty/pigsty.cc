@@ -358,7 +358,7 @@
       <div class="section-head" data-reveal>
         <p class="section-eyebrow"><span class="silkscreen">SOCKETS · 内核与扩展</span><span class="eyebrow-trace" aria-hidden="true"></span></p>
         <h2 class="section-title"><span>{{ .Site.Params.pg_kernel_count }} 种内核与方案，</span><span>{{ .Site.Params.pgext_count }} 个扩展</span></h2>
-        <p class="section-subtitle">PGEXT 1.11.2 收录 {{ lang.FormatNumberCustom 0 (len hugo.Data.pgext.extension) }} 个扩展，<span>已打包 {{ .Site.Params.pgext_count }} 个，包括分片扩展 <a href="/docs/pgsql/kernel/citus/">Citus</a>。</span></p>
+        <p class="section-subtitle">PGEXT 1.12.0 收录 {{ lang.FormatNumberCustom 0 (len hugo.Data.pgext.extension) }} 个扩展，<span>已打包 {{ .Site.Params.pgext_count }} 个，包括分片扩展 <a href="/docs/pgsql/kernel/citus/">Citus</a>。</span></p>
       </div>
 
       {{ partial "landing/pgext-stats.html" . }}

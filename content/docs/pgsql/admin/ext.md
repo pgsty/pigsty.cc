@@ -108,11 +108,13 @@ bin/pgsql-ext pg-meta pg_duckdb pg_mooncake   # 在 pg-meta 集群上安装指�
 
 您也可以使用 [**pig**](https://pig.pgsty.com/zh/cmd/#pig-install) 包管理器命令行工具在单个节点上安装扩展，同样会自动进行 [**包别名**](/docs/pgsql/config/alias) 解析。
 
-```bash
-pig install postgis timescaledb       # 安装多个扩展
-pig install pgvector -v 18            # 针对特定 PG 大版本安装
+以下命令为 PG 18 安装扩展。请根据各目标集群的 `pg_version` [选择大版本](https://pig.pgsty.com/zh/ext/#select-a-postgresql-installation)。
 
-ansible pg-test -b -a 'pig install pg_duckdb'   # 使用 Ansible 在集群上批量安装
+```bash
+pig install postgis timescaledb -v 18 # 安装多个扩展
+pig install pgvector -v 18            # 安装向量扩展
+
+ansible pg-test -b -a 'pig install pg_duckdb -v 18'   # 使用 Ansible 在集群上批量安装
 ```
 
 您也可以 **直接使用操作系统包管理器** (`apt/dnf`) 进行安装，但您必须知道具体操作系统/PG 下的 RPM/DEB 包名：

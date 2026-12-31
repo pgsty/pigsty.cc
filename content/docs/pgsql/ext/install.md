@@ -69,12 +69,14 @@ pg-meta:
 
 ### 使用 pig 包管理器
 
+以下示例以 PG 18 为目标。请根据集群的 `pg_version` [指定大版本](https://pig.pgsty.com/zh/ext/#select-a-postgresql-installation)，尤其是尚未安装 PostgreSQL 或同时装有多个大版本的主机。
+
 ```bash
 # 使用 pig 安装扩展
-pig install pg_duckdb
+pig install pg_duckdb -v 18
 
 # 批量安装
-ansible pg-meta -b -a 'pig install pg_duckdb pgvector'
+ansible pg-meta -b -a 'pig install pg_duckdb pgvector -v 18'
 ```
 
 ### 直接使用包管理器

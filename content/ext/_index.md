@@ -3,7 +3,7 @@ title: PG 扩展目录
 linkTitle: PG 扩展目录
 icon: fas fa-puzzle-piece
 description: >
-  扩展是 PostgreSQL 的灵魂所在，Pigsty 制作、打包、收录并整合了 637 个 PG 生态扩展，供用户开箱即用。
+  扩展是 PostgreSQL 的灵魂所在，Pigsty 制作、打包、收录并整合了 638 个 PG 生态扩展，供用户开箱即用。
 weight: 100
 outputs:
   - HTML
@@ -15,15 +15,15 @@ cascade:
 
 Pigsty 提供了以下三样基础设施，帮助用户更好的利用 PostgreSQL 扩展生态系统的协同超能力：
 
-- [**已打包扩展目录**](/ext/list)：查阅 [**637 个已打包扩展**](/ext/list) 的详细信息，使用方法，元数据，下载链接与文档
+- [**已打包扩展目录**](/ext/list)：查阅 [**638 个已打包扩展**](/ext/list) 的详细信息，使用方法，元数据，下载链接与文档
 - [**扩展仓库**](/docs/repo/pgsql)：获取预先打包的 RPM/DEB 二进制包，在 [**16 个 Linux 系统**](/ext/os) 上可用
 - [**包管理器**](https://pig.pgsty.com/zh)：使用 [**`pig`**](https://pig.pgsty.com/zh) 命令行工具，屏蔽复杂度与操作系统与架构差异
 
 ```bash
 curl -fsSL https://repo.pigsty.cc/pig | bash  # 安装 pig 命令行工具
 pig repo add pigsty pgdg -u                   # 在您的 Linux 发行版上配置软件仓库
-pig install pg18                              # 从 PGDG 官方仓库安装 PostgreSQL 18 内核包
-pig install pg_duckdb -v 18                   # 例：针对 PG 18 安装 pg_duckdb
+pig install pg19                              # 从 PGDG 官方仓库安装 PostgreSQL 19 内核包
+pig install pg_duckdb -v 19                   # 例：针对 PG 19 安装 pg_duckdb
 ```
 
 一切都皆可用 PostgreSQL 解决！请参阅我们的博客文章：[**PostgreSQL 正在吞噬数据库世界！**](/blog/pg/pg-eat-db-world)
@@ -34,7 +34,7 @@ pig install pg_duckdb -v 18                   # 例：针对 PG 18 安装 pg_duc
 
 ## 核心特点
 
-- **数量**：无与伦比的扩展数量：**637 个已打包扩展**，为 PG 扩展生态之最
+- **数量**：无与伦比的扩展数量：**638 个已打包扩展**，为 PG 扩展生态之最
 - **质量**：原生 Linux RPM/DEB 包，完全兼容 PGDG 打包规范
 - **易用**：提供包管理器 [**`pig`**](https://pig.pgsty.com/zh)，屏蔽操作系统与架构差异，开箱即用
 - **兼容**：扩展完全兼容 PGDG 打包规范，可与 PGDG 仓库无缝混用
@@ -48,12 +48,12 @@ pig install pg_duckdb -v 18                   # 例：针对 PG 18 安装 pg_duc
 
 | **分类** | **All** | **PGDG** | **PIGSTY** | **CONTRIB** | | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:------:|:------:|:------:|:------:|:------:|:---:|:------:|:------:|:------:|:------:|:------:|
-| **ALL** | 637 | 172 | 472 | 73 | | 563 | 629 | 618 | 596 | 561 |
-| **EL** | 636 | 145 | 418 | 73 | | 562 | 628 | 617 | 598 | 565 |
-| **Debian** | 630 | 115 | 442 | 73 | | 558 | 622 | 611 | 592 | 560 |
+| **ALL** | 638 | 172 | 472 | 73 | | 565 | 630 | 619 | 597 | 562 |
+| **EL** | 637 | 146 | 418 | 73 | | 564 | 629 | 618 | 599 | 566 |
+| **Debian** | 631 | 115 | 443 | 73 | | 559 | 623 | 612 | 593 | 561 |
 {.ext-table .wide .expand}
 
-> **637** 是已打包扩展总目录口径。EL、Debian/Ubuntu 和各 PG 大版本按目录中的支持范围统计。ALL 行分别统计至少一种包格式由 PGDG 或 PIGSTY 主要供应的扩展，两列可以重叠。
+> **638** 是已打包扩展总目录口径。EL、Debian/Ubuntu 和各 PG 大版本按目录中的支持范围统计。ALL 行分别统计至少一种包格式由 PGDG 或 PIGSTY 主要供应的扩展，两列可以重叠。
 >
 > 详见：[扩展列表](/ext/list)，[RPM 列表](/ext/rpm)，[DEB 列表](/ext/deb)，[归属仓库](/ext/repo)
 
@@ -69,7 +69,7 @@ pig install pg_duckdb -v 18                   # 例：针对 PG 18 安装 pg_duc
 | <a class="ext-badge ext-badge--cate rag" href="/ext/cate/rag">RAG</a> | [`pgvector`](/ext/e/vector)  [`vchord`](/ext/e/vchord)  [`pgvectorscale`](/ext/e/vectorscale)  [`pg_vectorize`](/ext/e/vectorize)  [`pg_similarity`](/ext/e/pg_similarity)  [`pg_rrf`](/ext/e/pg_rrf)  [`smlar`](/ext/e/smlar)  [`pg_summarize`](/ext/e/pg_summarize)  [`pg_tiktoken`](/ext/e/pg_tiktoken)  [`pg_tiktoken_c`](/ext/e/pg_tiktoken_c)  [`pg_grammar_guard`](/ext/e/pg_grammar_guard)  [`jev`](/ext/e/jev)  [`pg4ml`](/ext/e/pg4ml)  [`pgml`](/ext/e/pgml)  [`pgmnemo`](/ext/e/pgmnemo)  [`pgcontext`](/ext/e/pgcontext)  [`pg_turbovec`](/ext/e/pg_turbovec)  [`pg_vectorsearch`](/ext/e/pg_vectorsearch)  [`pg_pinecone`](/ext/e/pg_pinecone) |
 | <a class="ext-badge ext-badge--cate fts" href="/ext/cate/fts">FTS</a> | [`pg_search`](/ext/e/pg_search)  [`pgroonga`](/ext/e/pgroonga)  [`pg_bigm`](/ext/e/pg_bigm)  [`vgram`](/ext/e/vgram)  [`zhparser`](/ext/e/zhparser)  [`pg_bestmatch`](/ext/e/pg_bestmatch)  [`vchord_bm25`](/ext/e/vchord_bm25)  [`pg_tokenizer`](/ext/e/pg_tokenizer)  [`pg_biscuit`](/ext/e/biscuit)  [`pg_textsearch`](/ext/e/pg_textsearch)  [`pgx-bm25`](/ext/e/bm25_native)  [`pg_pinyin`](/ext/e/pg_pinyin)  [`pg_kazsearch`](/ext/e/pg_kazsearch)  [`psql_bm25s`](/ext/e/psql_bm25s)  [`pg_fts`](/ext/e/pg_fts)  [`pg_cjk_parser`](/ext/e/pg_cjk_parser)  [`pg_jieba`](/ext/e/pg_jieba)  [`acdat`](/ext/e/acdat)  [`addressing_dictionary`](/ext/e/addressing_dictionary)  [`hunspell`](/ext/e/hunspell_cs_cz)  [`textsearch_intl`](/ext/e/textsearch_intl)  [`pg_icu_parser`](/ext/e/pg_icu_parser)  [`lead`](/ext/e/tin)  [`stannum`](/ext/e/stannum)  [`pg_tre`](/ext/e/pg_tre) |
 | <a class="ext-badge ext-badge--cate olap" href="/ext/cate/olap">OLAP</a> | [`citus`](/ext/e/citus)  [`hydra`](/ext/e/columnar)  [`pg_duckdb`](/ext/e/pg_duckdb)  [`pg_mooncake`](/ext/e/pg_mooncake)  [`storage_engine`](/ext/e/storage_engine)  [`pg_clickhouse`](/ext/e/pg_clickhouse)  [`duckdb_fdw`](/ext/e/duckdb_fdw)  [`pg_parquet`](/ext/e/pg_parquet)  [`pg_ducklake`](/ext/e/pg_ducklake)  [`pg_fkpart`](/ext/e/pg_fkpart)  [`pg_partman`](/ext/e/pg_partman)  [`plproxy`](/ext/e/plproxy)  [`pg_strom`](/ext/e/pg_strom)  [`pg_orca`](/ext/e/pg_orca)  [`pg_sorted_heap`](/ext/e/pg_sorted_heap)  [`pg_lake`](/ext/e/pg_lake)  [`pg_table_range`](/ext/e/pg_table_range)  [`pg_improv`](/ext/e/pg_improv) |
-| <a class="ext-badge ext-badge--cate feat" href="/ext/cate/feat">FEAT</a> | [`age`](/ext/e/age)  [`pg_liquid`](/ext/e/pg_liquid)  [`one_sparse`](/ext/e/onesparse)  [`pggraph`](/ext/e/graph)  [`pgrdf`](/ext/e/pgrdf)  [`pg_warren`](/ext/e/pg_warren)  [`pgq`](/ext/e/pgq)  [`pgq_node`](/ext/e/pgq_node)  [`pgmq`](/ext/e/pgmq)  [`pgmb`](/ext/e/pgmb)  [`ulak`](/ext/e/ulak)  [`fsm_core`](/ext/e/fsm_core)  [`pg_statecharts`](/ext/e/pg_statecharts)  [`hll`](/ext/e/hll)  [`rum`](/ext/e/rum)  [`pg_lion`](/ext/e/pg_lion)  [`pg_ai_query`](/ext/e/pg_ai_query)  [`pg_ttl_index`](/ext/e/pg_ttl_index)  [`pg_graphql`](/ext/e/pg_graphql)  [`pg_jsonschema`](/ext/e/pg_jsonschema)  [`jsonschema`](/ext/e/jsonschema)  [`is_jsonb_valid`](/ext/e/is_jsonb_valid)  [`jsquery`](/ext/e/jsquery)  [`pg_hint_plan`](/ext/e/pg_hint_plan)  [`hypopg`](/ext/e/hypopg)  [`index_advisor`](/ext/e/index_advisor)  [`pg_plan_filter`](/ext/e/plan_filter)  [`pg_variables`](/ext/e/pg_variables)  [`imgsmlr`](/ext/e/imgsmlr)  [`pg_ivm`](/ext/e/pg_ivm)  [`pg_incremental`](/ext/e/pg_incremental)  [`pg_trickle`](/ext/e/pg_trickle)  [`pg_durable`](/ext/e/pg_durable)  [`pg_disorder`](/ext/e/pg_disorder)  [`pg_local_cache`](/ext/e/pg_local_cache)  [`pg_kv`](/ext/e/pg_kv)  [`provsql`](/ext/e/provsql)  [`orioledb`](/ext/e/orioledb)  [`pg_cardano`](/ext/e/pg_cardano)  [`rdkit`](/ext/e/rdkit)  [`omnigres`](/ext/e/omni)  [`pg_mentat`](/ext/e/pg_mentat) |
+| <a class="ext-badge ext-badge--cate feat" href="/ext/cate/feat">FEAT</a> | [`age`](/ext/e/age)  [`pg_liquid`](/ext/e/pg_liquid)  [`one_sparse`](/ext/e/onesparse)  [`pggraph`](/ext/e/graph)  [`pgrdf`](/ext/e/pgrdf)  [`pg_warren`](/ext/e/pg_warren)  [`pgq`](/ext/e/pgq)  [`pgq_node`](/ext/e/pgq_node)  [`pgmq`](/ext/e/pgmq)  [`pgmb`](/ext/e/pgmb)  [`ulak`](/ext/e/ulak)  [`fsm_core`](/ext/e/fsm_core)  [`pg_statecharts`](/ext/e/pg_statecharts)  [`hll`](/ext/e/hll)  [`rum`](/ext/e/rum)  [`pg_lion`](/ext/e/pg_lion)  [`pg_ai_query`](/ext/e/pg_ai_query)  [`pg_ttl_index`](/ext/e/pg_ttl_index)  [`pg_graphql`](/ext/e/pg_graphql)  [`pg_jsonschema`](/ext/e/pg_jsonschema)  [`jsonschema`](/ext/e/jsonschema)  [`is_jsonb_valid`](/ext/e/is_jsonb_valid)  [`jsquery`](/ext/e/jsquery)  [`pg_hint_plan`](/ext/e/pg_hint_plan)  [`hypopg`](/ext/e/hypopg)  [`index_advisor`](/ext/e/index_advisor)  [`pg_plan_filter`](/ext/e/plan_filter)  [`pg_variables`](/ext/e/pg_variables)  [`imgsmlr`](/ext/e/imgsmlr)  [`pg_ivm`](/ext/e/pg_ivm)  [`kyber`](/ext/e/kyber)  [`pg_incremental`](/ext/e/pg_incremental)  [`pg_trickle`](/ext/e/pg_trickle)  [`pg_durable`](/ext/e/pg_durable)  [`pg_disorder`](/ext/e/pg_disorder)  [`pg_local_cache`](/ext/e/pg_local_cache)  [`pg_kv`](/ext/e/pg_kv)  [`provsql`](/ext/e/provsql)  [`orioledb`](/ext/e/orioledb)  [`pg_cardano`](/ext/e/pg_cardano)  [`rdkit`](/ext/e/rdkit)  [`omnigres`](/ext/e/omni)  [`pg_mentat`](/ext/e/pg_mentat) |
 | <a class="ext-badge ext-badge--cate lang" href="/ext/cate/lang">LANG</a> | [`pg_tle`](/ext/e/pg_tle)  [`plv8`](/ext/e/plv8)  [`pljs`](/ext/e/pljs)  [`pllua`](/ext/e/pllua)  [`plprql`](/ext/e/plprql)  [`pldebugger`](/ext/e/pldbgapi)  [`plpgsql_check`](/ext/e/plpgsql_check)  [`plprofiler`](/ext/e/plprofiler)  [`plsh`](/ext/e/plsh)  [`pljava`](/ext/e/pljava)  [`plr`](/ext/e/plr)  [`plxslt`](/ext/e/plxslt)  [`pg_mockable`](/ext/e/pg_mockable)  [`pgsqlmock`](/ext/e/pgsqlmock)  [`plx`](/ext/e/plx)  [`pgwasm`](/ext/e/pgwasm)  [`plruby`](/ext/e/plruby)  [`plphp`](/ext/e/plphp)  [`pgtap`](/ext/e/pgtap)  [`faker`](/ext/e/faker)  [`dbt2`](/ext/e/dbt2)  [`pg_regresql`](/ext/e/pg_regresql) |
 | <a class="ext-badge ext-badge--cate type" href="/ext/cate/type">TYPE</a> | [`pg_prefix`](/ext/e/prefix)  [`pg_semver`](/ext/e/semver)  [`pg_text_semver`](/ext/e/pg_text_semver)  [`pg_lexo`](/ext/e/pg_lexo)  [`codesystem`](/ext/e/codesystem)  [`pgunit`](/ext/e/unit)  [`pgpdf`](/ext/e/pgpdf)  [`pglite_fusion`](/ext/e/pglite_fusion)  [`md5hash`](/ext/e/md5hash)  [`asn1oid`](/ext/e/asn1oid)  [`pg_roaringbitmap`](/ext/e/roaringbitmap)  [`pgfaceting`](/ext/e/pgfaceting)  [`pgsphere`](/ext/e/pg_sphere)  [`pg_country`](/ext/e/country)  [`pg_xenophile`](/ext/e/pg_xenophile)  [`pg_currency`](/ext/e/currency)  [`iban`](/ext/e/iban)  [`pg_money`](/ext/e/pg_money)  [`pgcollection`](/ext/e/collection)  [`istore`](/ext/e/istore)  [`pgmp`](/ext/e/pgmp)  [`numeral`](/ext/e/numeral)  [`pg_rational`](/ext/e/pg_rational)  [`pguint`](/ext/e/uint)  [`pg_uint128`](/ext/e/uint128)  [`hashtypes`](/ext/e/hashtypes)  [`postbis`](/ext/e/postbis)  [`ip4r`](/ext/e/ip4r)  [`pg_uri`](/ext/e/uri)  [`pg_emailaddr`](/ext/e/emailaddr)  [`postcode`](/ext/e/postcode)  [`pg_acl`](/ext/e/acl)  [`debversion`](/ext/e/debversion)  [`pg_duration`](/ext/e/pg_duration)  [`pg_bikram_sambat`](/ext/e/pg_bikram_sambat)  [`pg_nanotime`](/ext/e/pg_nanotime)  [`pg_rrule`](/ext/e/pg_rrule)  [`pgcalendar`](/ext/e/pgcalendar)  [`timestamp9`](/ext/e/timestamp9)  [`pgbson`](/ext/e/pgbson)  [`chkpass`](/ext/e/chkpass) |
 | <a class="ext-badge ext-badge--cate util" href="/ext/cate/util">UTIL</a> | [`pg_gzip`](/ext/e/gzip)  [`pg_bzip`](/ext/e/bzip)  [`pg_zstd`](/ext/e/zstd)  [`pg_http`](/ext/e/http)  [`pg_net`](/ext/e/pg_net)  [`pg_curl`](/ext/e/pg_curl)  [`pg_retry`](/ext/e/pg_retry)  [`pg_fsql`](/ext/e/pg_fsql)  [`pg_protobuf`](/ext/e/pg_protobuf)  [`pgproto`](/ext/e/pgproto)  [`pglock`](/ext/e/pglock)  [`pg_lease`](/ext/e/pg_lease)  [`pgjq`](/ext/e/pgjq)  [`pg_json_diff`](/ext/e/pg_json_diff)  [`pgjwt`](/ext/e/pgjwt)  [`pg_smtp_client`](/ext/e/pg_smtp_client)  [`pg_html5_email_address`](/ext/e/pg_html5_email_address)  [`url_encode`](/ext/e/url_encode)  [`pgsql_tweaks`](/ext/e/pgsql_tweaks)  [`pg_relation_sql`](/ext/e/pg_relation_sql)  [`pg_extra_time`](/ext/e/pg_extra_time)  [`pgpcre`](/ext/e/pgpcre)  [`re2`](/ext/e/re2)  [`icu_ext`](/ext/e/icu_ext)  [`pgqr`](/ext/e/pgqr)  [`pg_envvar`](/ext/e/envvar)  [`pg_byteamagic`](/ext/e/byteamagic)  [`floatfile`](/ext/e/floatfile)  [`external_file`](/ext/e/external_file)  [`pg_render`](/ext/e/pg_render)  [`pg_readme`](/ext/e/pg_readme)  [`ddl_historization`](/ext/e/ddl_historization)  [`data_historization`](/ext/e/data_historization)  [`pg_schedoc`](/ext/e/schedoc)  [`pg_isok`](/ext/e/pg_isok)  [`pg_describe`](/ext/e/pg_describe)  [`colnames`](/ext/e/colnames)  [`pg_hashlib`](/ext/e/hashlib)  [`pg_xxhash`](/ext/e/xxhash)  [`shacrypt`](/ext/e/shacrypt)  [`cryptint`](/ext/e/cryptint)  [`pg_ecdsa`](/ext/e/pguecc)  [`pgsparql`](/ext/e/sparql)  [`pg_opencc`](/ext/e/opencc) |

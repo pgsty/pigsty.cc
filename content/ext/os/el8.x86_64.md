@@ -134,6 +134,7 @@ icon: fa-brands fa-redhat
 | [`pg_variables`](/ext/e/pg_variables) | N/A PIGSTY - 0 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 | AVAIL PIGSTY 1.2.5 1 |
 | [`imgsmlr`](/ext/e/imgsmlr) | N/A PIGSTY - 0 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 | AVAIL PIGSTY 1.0 1 |
 | [`pg_ivm`](/ext/e/pg_ivm) | N/A PGDG - 0 | AVAIL PGDG 1.17 8 | AVAIL PGDG 1.17 10 | AVAIL PGDG 1.17 11 | AVAIL PGDG 1.17 16 |
+| [`kyber`](/ext/e/kyber) | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | [`pg_incremental`](/ext/e/pg_incremental) | N/A PGDG - 0 | AVAIL PGDG 1.6.1 5 | AVAIL PGDG 1.6.1 5 | AVAIL PGDG 1.6.1 5 | N/A PGDG - 0 |
 | [`pg_trickle`](/ext/e/pg_trickle) | N/A PIGSTY - 0 | AVAIL PIGSTY 0.108.3 1 | N/A PIGSTY - 0 | N/A PIGSTY - 0 | N/A PIGSTY - 0 |
 | [`pg_durable`](/ext/e/pg_durable) | N/A PIGSTY - 0 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 | AVAIL PIGSTY 0.2.9 1 |

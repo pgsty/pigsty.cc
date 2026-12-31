@@ -17,15 +17,13 @@ Pigsty 旨在运行于原生 Linux 系统上，但也可以在带有 systemd 的
 
 ## 快速开始
 
-按 [**手动安装**](/docs/deploy/install/#source-v47) 的 Git 方式获取 v4.7 源码，再进入 `docker/`。`make source` 调用 `bin/release`，从当前工作树的已跟踪文件打包源码。macOS 构建需要 GNU tar（`gtar`）。
+按 [**手动安装**](/docs/deploy/install/#source-v47) 的 Git 方式获取 `v4.7.0` 源码，再进入 `docker/`。`make source` 调用 `bin/release`，从当前工作树的已跟踪文件打包源码。macOS 构建需要 GNU tar（`gtar`）。
 
-[**Makefile**](https://github.com/pgsty/pigsty/blob/main/docker/Makefile) 和 [**Dockerfile**](https://github.com/pgsty/pigsty/blob/main/docker/Dockerfile) 的 `PIG_VERSION` 均默认为 `1.13.0`。构建时按目标架构下载 PIG 的 DEB 发行包与 `checksums.txt`，通过 SHA-256 校验后再从本地文件安装。
-
-如需使用 [**PIG 1.14.1**](https://pig.pgsty.com/zh/release/pig-1.14.1/) 构建镜像，请像下例一样显式设置 `PIG_VERSION`。
+Pigsty `v4.7.0` 的 [**Makefile**](https://github.com/pgsty/pigsty/blob/v4.7.0/docker/Makefile) 和 [**Dockerfile**](https://github.com/pgsty/pigsty/blob/v4.7.0/docker/Dockerfile) 的 `PIG_VERSION` 均默认为 `1.13.0`。构建时按目标架构下载 PIG 的 DEB 发行包与 `checksums.txt`，通过 SHA-256 校验后再从本地文件安装。
 
 ```bash
 cd ~/pigsty/docker
-make build PIG_VERSION=1.14.1
+make build
 make launch
 ```
 
@@ -83,7 +81,7 @@ Pigsty 提供开箱即用的 Docker 镜像，发布在 [**Docker Hub**](https://
 
 - 同时支持 **amd64**（x86_64）和 **arm64**（Apple Silicon、AWS Graviton）架构
 - v4.7.0 源码的本地构建标签默认为 `v4.7.0`。拉取已发布镜像时请使用 Docker Hub 上已有的标签。
-- 镜像内已预生成 `docker` 配置模板，可直接执行 `./deploy.yml` 部署（默认安装 **PostgreSQL 18.7**）
+- 镜像内已预生成 `docker` 配置模板，可直接执行 `./deploy.yml` 部署（默认安装 **PostgreSQL 18**）
 
 镜像基于 **Debian 13.8 (Trixie)** 构建，预装了 [**`pig`**](https://pig.pgsty.com/zh/docs/)（由 `PIG_VERSION` 指定版本）和 Ansible，并已初始化好 Pigsty 源码。
 
@@ -92,7 +90,7 @@ Pigsty 提供开箱即用的 Docker 镜像，发布在 [**Docker Hub**](https://
 
 ## 启动
 
-Pigsty 提供了开箱即用的 Docker 支持，位于源码的 [**`docker/`**](https://github.com/pgsty/pigsty/tree/main/docker) 目录中。
+Pigsty 提供了开箱即用的 Docker 支持，位于源码的 [**`docker/`**](https://github.com/pgsty/pigsty/tree/v4.7.0/docker) 目录中。
 
 首次部署可用 `make launch` 启动容器、生成随机密码并执行部署。已有数据的容器需要沿用原清单，重启可用 `make start`，不要重复生成凭据。
 
@@ -115,7 +113,7 @@ make exec            # 进入容器
 
 ```bash
 cd ~/pigsty/docker
-make build PIG_VERSION=1.14.1  # 本地构建镜像
+make build        # 本地构建镜像
 make launch          # 启动容器 + 生成配置 + 执行部署
 ```
 
@@ -124,7 +122,7 @@ make launch          # 启动容器 + 生成配置 + 执行部署
 
 ## 配置
 
-您可以通过修改 [**`.env`**](https://github.com/pgsty/pigsty/blob/main/docker/.env) 文件来自定义镜像版本和端口映射：
+您可以通过修改 [**`.env`**](https://github.com/pgsty/pigsty/blob/v4.7.0/docker/.env) 文件来自定义镜像版本和端口映射：
 
 ```bash
 PIGSTY_VERSION=v4.7.0         # Pigsty 镜像版本标签；拉取前请确认远端标签可用
@@ -189,12 +187,23 @@ make pass         # 查看配置中的密码
 
 ```bash
 make source       # 将当前 Git 检出源码打包为 pigsty.tgz
-make build PIG_VERSION=1.14.1  # 本地构建镜像（自动依赖 make source）
-make buildnc PIG_VERSION=1.14.1  # 不使用缓存构建镜像（自动依赖 make source）
-make push PIG_VERSION=1.14.1   # 构建并推送多架构镜像（自动依赖 make source）
+make build        # 本地构建镜像（自动依赖 make source）
+make buildnc      # 不使用缓存构建镜像（自动依赖 make source）
+make push         # 构建并推送多架构镜像（自动依赖 make source）
 ```
 
 若不通过 `Makefile` 而直接手动执行 `docker build`，请务必先执行 `make source` 在 `docker/` 目录下生成构建所需的 `pigsty.tgz` 源码归档。
+
+### 用 PIG 1.15.0 构建开发镜像
+
+[**Pigsty 开发分支的构建文件**](https://github.com/pgsty/pigsty/tree/877a2a7c429bbea745e3f41194930d02fb657fd4/docker) 默认使用 [**PIG 1.15.0**](https://pig.pgsty.com/zh/release/pig-1.15.0/)，`docker` 模板默认部署 PG 19。要试用这组版本，请进入该修订的 `docker/` 目录，执行 `make build TAG=dev PIG_VERSION=1.15.0`。`TAG=dev` 将开发镜像与稳定版镜像分开。
+
+新版 Dockerfile 先把配置写入新文件，再替换镜像内的示例清单，避免构建时等待覆盖确认。请配套使用该版本的构建文件和模板。
+
+```dockerfile
+RUN pig sty conf -c docker --ip 127.0.0.1 -O pigsty.docker.yml \
+    && mv pigsty.docker.yml pigsty.yml
+```
 
 ### 镜像管理命令
 
@@ -255,9 +264,9 @@ Pigsty Docker 镜像基于 **Debian 13.8 (Trixie)**，启用了 **systemd** 作�
 - **SSH 访问**：预配置了 SSH 服务，root 密码为 `pigsty`
 - **特权模式**：需要 `--privileged` 参数以支持 systemd
 - **数据持久化**：通过 `/data` 卷挂载实现数据持久化
-- **预装软件**：预装 `pig` CLI（版本由 `PIG_VERSION` 指定） 和 Ansible，已完成 Pigsty `v4.7.0` 源码初始化（默认部署 PostgreSQL 18.7）
+- **预装软件**：预装 `pig` CLI（版本由 `PIG_VERSION` 指定） 和 Ansible，已完成 Pigsty `v4.7.0` 源码初始化（默认部署 PostgreSQL 18）
 
-镜像构建时会执行以下初始化步骤：
+以下构建步骤摘自 [**Pigsty v4.7.0 的 Dockerfile**](https://github.com/pgsty/pigsty/blob/v4.7.0/docker/Dockerfile)。
 
 ```dockerfile
 # 按架构下载 PIG 发行包，验证 SHA-256 后安装
@@ -331,7 +340,7 @@ make purge        # 删除容器并直接删除当前目录的 ./data（无倒�
 ## 更多
 
 - **Docker Hub**：https://hub.docker.com/r/pgsty/pigsty
-- **源码目录**：https://github.com/pgsty/pigsty/tree/main/docker
+- **源码目录**：https://github.com/pgsty/pigsty/tree/v4.7.0/docker
 - **快速上手**：[**原生 Linux 安装**](/docs/setup/install/)
 - **离线安装**：[**离线安装**](/docs/setup/offline/)
 - **生产部署**：[**部署指南**](/docs/deploy/)

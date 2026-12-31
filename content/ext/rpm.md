@@ -5,14 +5,14 @@ weight: 130
 icon: fa-brands fa-redhat
 ---
 
-在 **637** 个已打包扩展总目录中，EL 系统当前覆盖 **636** 个 PostgreSQL 扩展，独立扩展包族共 **465** 个（不含 contrib）。
+在 **638** 个已打包扩展总目录中，EL 系统当前覆盖 **637** 个 PostgreSQL 扩展，独立扩展包族共 **466** 个（不含 contrib）。
 
 其中 **7** 个扩展包是 EL 独有，**1** 个 DEB 扩展包缺少对应的 RPM 包。
 
 | **分类** | **All** | **PGDG** | **PIGSTY** | **CONTRIB** | | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--------:|:------:|:--------:|:----------:|:-----------:|:---:|:--------:|:--------:|:--------:|:--------:|:--------:|
-| [**EXT**](/ext/rpm) | 636 | 145 | 418 | 73 | | 562 | 628 | 617 | 598 | 565 |
-| [**PKG**](/ext/repo) | 465 | 136 | 329 | 0 | | 435 | 461 | 453 | 436 | 416 |
+| [**EXT**](/ext/rpm) | 637 | 146 | 418 | 73 | | 564 | 629 | 618 | 599 | 566 |
+| [**PKG**](/ext/repo) | 466 | 137 | 329 | 0 | | 437 | 462 | 454 | 437 | 417 |
 {.ext-table .wide .expand}
 
 
@@ -146,7 +146,7 @@ icon: fa-brands fa-redhat
 | [`pg_fkpart`](/ext/e/pg_fkpart) | `1.7.0` | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `pg_fkpart_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`pg_partman`](/ext/e/pg_partman) | `5.5.1` | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `pg_partman_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`plproxy`](/ext/e/plproxy) | `2.12.0` | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `plproxy_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
-| [`pg_strom`](/ext/e/pg_strom) | `6.1` | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `pg_strom_$v` | {{< pgvers "18,17,16,15" >}} | - |
+| [`pg_strom`](/ext/e/pg_strom) | `6.2` | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `pg_strom_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`pg_orca`](/ext/e/pg_orca) | `1.1.0` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `pg_orca_$v` | {{< pgvers "18,19" >}} | - |
 | [`pg_sorted_heap`](/ext/e/pg_sorted_heap) | `0.14.0` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `pg_sorted_heap_$v` | {{< pgvers "16,17,18" >}} | - |
 | [`pg_lake`](/ext/e/pg_lake) | `3.7.5` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `pg_lake_$v` | {{< pgvers "19,18,17,16" >}} | - |
@@ -191,6 +191,7 @@ icon: fa-brands fa-redhat
 | [`pg_variables`](/ext/e/pg_variables) | `1.2.5` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `pg_variables_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`imgsmlr`](/ext/e/imgsmlr) | `1.0.0` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `imgsmlr_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`pg_ivm`](/ext/e/pg_ivm) | `1.17` | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `pg_ivm_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
+| [`kyber`](/ext/e/kyber) | `0.2.0` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `kyber_$v` | {{< pgvers "19,18,17,16,15" >}} | - |
 | [`pg_incremental`](/ext/e/pg_incremental) | `1.6.1` | <a class="ext-badge ext-badge--repo pgdg" href="/ext/repo#pgdg">PGDG</a> | `pg_incremental_$v` | {{< pgvers "19,18,17,16" >}} | - |
 | [`pg_trickle`](/ext/e/pg_trickle) | `0.108.3` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `pg_trickle_$v` | {{< pgvers "19,18" >}} | - |
 | [`pg_durable`](/ext/e/pg_durable) | `0.2.9` | <a class="ext-badge ext-badge--repo pigsty" href="/ext/repo#pigsty">PIGSTY</a> | `pg_durable_$v` | {{< pgvers "19,18,17,16,15" >}} | - |

@@ -6,6 +6,15 @@ icon: fa-solid fa-clipboard-list
 categories: [参考]
 ---
 
+## 2026-12-26 {.update date="2026-12-26"}
+
+中国和全球镜像的 APT、YUM 仓库均已提供 PIG 1.15.0，覆盖 x86_64 和 ARM64。
+
+| 名称 | 旧版本 | 新版本 | 备注 |
+| :--- | :---: | :---: | :--- |
+| [pig](https://github.com/pgsty/pig/releases/tag/v1.15.0) | 1.14.1 | 1.15.0 | [PIG 1.15.0](https://pig.pgsty.com/zh/release/pig-1.15.0/) 新主机默认选 PG 19，EL 8 和 Babelfish 自动选择最高为 PG 18。指定 `-v 18` 可安装 PG 18。 |
+{.wide .expand}
+
 ## 2026-12-16 {.update date="2026-12-16"}
 
 中外镜像的 APT 和 YUM [**公开索引**](/docs/repo/infra/list/) 在 x86_64 和 ARM64 上均已提供下表 34 个目标版本中的 31 个。12 月 16 日核对时，三个例外分别为 `pig` 1.14.0、`pgext` 1.11.1 和 `etcd` 3.7.4。
