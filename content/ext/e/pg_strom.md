@@ -11,10 +11,15 @@ weight: 2530
     <div class="ext-card__title">heterodb/pg-strom</div>
     <div class="ext-card__desc">https://github.com/heterodb/pg-strom</div>
   </a>
-  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_strom-6.2.0.tar.gz pg_strom-6.1.0.tar.gz">
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_strom-6.2.0.tar.gz">
     <div class="ext-card__kicker">源码</div>
-    <div class="ext-card__title">pg_strom-6.2.0.tar.gz pg_strom-6.1.0.tar.gz</div>
-    <div class="ext-card__desc">pg_strom-6.2.0.tar.gz pg_strom-6.1.0.tar.gz</div>
+    <div class="ext-card__title">pg_strom-6.2.0.tar.gz</div>
+    <div class="ext-card__desc">pg_strom-6.2.0.tar.gz</div>
+  </a>
+  <a class="ext-card ext-card--source" href="https://repo.pigsty.cc/ext/src/pg_strom-6.1.0.tar.gz">
+    <div class="ext-card__kicker">源码</div>
+    <div class="ext-card__title">pg_strom-6.1.0.tar.gz</div>
+    <div class="ext-card__desc">pg_strom-6.1.0.tar.gz</div>
   </a>
 </div>
 
